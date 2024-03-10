@@ -4,22 +4,24 @@ skinparam groupInheritance 2
 skinparam class {
     ArrowColor Black
     BorderColor Black
-    BackgroundColor<<master-data>> LightSalmon
-    BackgroundColor<<work-product-component>> Gold
-    BackgroundColor<<abstract>> LightSteelBlue
-    BackgroundColor<<dataset>> Ivory
-    BackgroundColor<<reference-data>> Turquoise
-    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
     BackgroundColor<<error>> Red
-    BackgroundColor<<Activity>> LightSkyBlue
-    BackgroundColor<<ReferenceType>> LightSkyBlue
-    BackgroundColor<<WorkProductComponent>> LightSkyBlue
-    BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<File>> LightSkyBlue
-    BackgroundColor<<FileCollection>> LightSkyBlue
-    BackgroundColor<<MasterData>> LightSkyBlue
-    BackgroundColor<<nested array>> WhiteSmoke
-    BackgroundColor<<nested>> WhiteSmoke
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
 package "SeismicLineGeometry Outgoing Relationships View" <<rectangle>>
@@ -68,9 +70,6 @@ class "NotionalSeismicLine" <<work-product-component>>
 "SeismicLineGeometry" --> "1" "NotionalSeismicLine" : "NotionalSeismicLineID"
 
 class "Reference Data Relationships" <<reference-data>> {
-==
-"data.Artefacts[].RoleID" → ArtefactRole
-==
 "data.FirstLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.FirstLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
 "data.FirstLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
@@ -79,11 +78,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.FirstLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
 "data.FirstLocation.SpatialGeometryTypeID" → SpatialGeometryType
 "data.FirstLocation.SpatialParameterTypeID" → SpatialParameterType
-==
-"data.GeoContexts[].GeoTypeID" → BasinType
-"data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
-"data.GeoContexts[].GeoTypeID" → PlayType
-"data.GeoContexts[].GeoTypeID" → ProspectType
 ==
 "data.HorizontalCRSID" → CoordinateReferenceSystem
 ==
@@ -95,54 +89,13 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.LastLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
 "data.LastLocation.SpatialGeometryTypeID" → SpatialGeometryType
 "data.LastLocation.SpatialParameterTypeID" → SpatialParameterType
-==
-"data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
-==
-"data.NameAliases[].AliasNameTypeID" → AliasNameType
-"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
-==
-"data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.SpatialArea.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
-==
-"data.SpatialArea.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
-"data.SpatialArea.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
-"data.SpatialArea.SpatialGeometryTypeID" → SpatialGeometryType
-"data.SpatialArea.SpatialParameterTypeID" → SpatialParameterType
-==
-"data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
-==
-"data.SpatialPoint.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
-"data.SpatialPoint.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
-"data.SpatialPoint.SpatialGeometryTypeID" → SpatialGeometryType
-"data.SpatialPoint.SpatialParameterTypeID" → SpatialParameterType
-==
-"data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
-"data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
-"data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
-"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
-"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
-"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
-"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
-==
-"data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
-"data.TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
-"data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID" → WorkflowPersonaType
-==
-"data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
-==
-"data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
-"data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
-"data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
-"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
-"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
-"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
-"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
 }
 "SeismicLineGeometry" .up.> "Reference Data Relationships"
+abstract "AbstractCommonResources" <<Abstraction>>
+"SeismicLineGeometry" -right-|>  "AbstractCommonResources"
 abstract "AbstractWPCGroupType" <<Abstraction>>
 "SeismicLineGeometry" -right-|>  "AbstractWPCGroupType"
+abstract "AbstractWorkProductComponent" <<Abstraction>>
+"SeismicLineGeometry" -right-|>  "AbstractWorkProductComponent"
 }
 @enduml

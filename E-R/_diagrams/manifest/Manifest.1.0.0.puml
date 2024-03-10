@@ -4,145 +4,229 @@ skinparam groupInheritance 2
 skinparam class {
     ArrowColor Black
     BorderColor Black
-    BackgroundColor<<master-data>> LightSalmon
-    BackgroundColor<<work-product-component>> Gold
-    BackgroundColor<<abstract>> LightSteelBlue
-    BackgroundColor<<dataset>> Ivory
-    BackgroundColor<<reference-data>> Turquoise
-    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
     BackgroundColor<<error>> Red
-    BackgroundColor<<Activity>> LightSkyBlue
-    BackgroundColor<<ReferenceType>> LightSkyBlue
-    BackgroundColor<<WorkProductComponent>> LightSkyBlue
-    BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<File>> LightSkyBlue
-    BackgroundColor<<FileCollection>> LightSkyBlue
-    BackgroundColor<<MasterData>> LightSkyBlue
-    BackgroundColor<<nested array>> WhiteSmoke
-    BackgroundColor<<nested>> WhiteSmoke
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
 package "Manifest Outgoing Relationships View" <<rectangle>>
 {
-class "<size:16>Manifest</size>" as Manifest <<Manifest>>
+class "<size:24>Manifest</size>" as Manifest <<Manifest>>
 class "AnyGroupTypeObject" <<any-group-type>>
+abstract "Data" <<nested>>
+"Manifest" *-- "1" "Data"
 abstract "Datasets[]" <<nested array>>
-"Manifest" *-- "*" "Datasets[]"
+"Data" *-- "*" "Datasets[]"
 abstract "ancestry" <<nested>>
 "Datasets[]" *-- "1" "ancestry"
 "ancestry" --> "*" "AnyGroupTypeObject" : "parents[]"
+abstract "WorkProduct" <<nested>>
+"Data" *-- "1" "WorkProduct"
+"WorkProduct" *-- "1" "ancestry"
+abstract "data" <<nested>>
+"WorkProduct" *-- "1" "data"
+abstract "LineageAssertions[]" <<nested array>>
+"data" *-- "*" "LineageAssertions[]"
+"LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
+abstract "WorkProductComponents[]" <<nested array>>
+"Data" *-- "*" "WorkProductComponents[]"
+"WorkProductComponents[]" *-- "1" "ancestry"
+"WorkProductComponents[]" *-- "1" "data"
 abstract "MasterData[]" <<nested array>>
 "Manifest" *-- "*" "MasterData[]"
 "MasterData[]" *-- "1" "ancestry"
 abstract "ReferenceData[]" <<nested array>>
 "Manifest" *-- "*" "ReferenceData[]"
 "ReferenceData[]" *-- "1" "ancestry"
-abstract "WorkProduct" <<nested>>
-"Manifest" *-- "1" "WorkProduct"
-abstract "LineageAssertions[]" <<nested array>>
-"WorkProduct" *-- "*" "LineageAssertions[]"
-"LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
-"WorkProduct" *-- "1" "ancestry"
-abstract "WorkProductComponents[]" <<nested array>>
-"Manifest" *-- "*" "WorkProductComponents[]"
-"WorkProductComponents[]" *-- "1" "ancestry"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"data" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+"MasterData[]" *-- "1" "data"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
 abstract "TechnicalAssurances[]" <<nested array>>
-"WorkProductComponents[]" *-- "*" "TechnicalAssurances[]"
+"data" *-- "*" "TechnicalAssurances[]"
 abstract "Reviewers[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "Reviewers[]"
 "Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+abstract "NameAliases[]" <<nested array>>
+"data" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+"ReferenceData[]" *-- "1" "data"
+abstract "NameAlias[]" <<nested array>>
+"data" *-- "*" "NameAlias[]"
+"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 
 class "Reference Data Relationships" <<reference-data>> {
+"Data.Datasets[].data.EncodingFormatTypeID" → EncodingFormatType
+"Data.Datasets[].data.ExistenceKind" → ExistenceKind
+"Data.Datasets[].data.ResourceCurationStatus" → ResourceCurationStatus
+"Data.Datasets[].data.ResourceHomeRegionID" → OSDURegion
+"Data.Datasets[].data.ResourceHostRegionIDs[]" → OSDURegion
+"Data.Datasets[].data.ResourceLifecycleStatus" → ResourceLifecycleStatus
+"Data.Datasets[].data.ResourceSecurityClassification" → ResourceSecurityClassification
+"Data.Datasets[].data.SchemaFormatTypeID" → SchemaFormatType
 ==
-"data.Datasets[].EncodingFormatTypeID" → EncodingFormatType
-"data.Datasets[].ExistenceKind" → ExistenceKind
-"data.Datasets[].ResourceCurationStatus" → ResourceCurationStatus
-"data.Datasets[].ResourceHomeRegionID" → OSDURegion
-"data.Datasets[].ResourceHostRegionIDs[]" → OSDURegion
-"data.Datasets[].ResourceLifecycleStatus" → ResourceLifecycleStatus
-"data.Datasets[].ResourceSecurityClassification" → ResourceSecurityClassification
-"data.Datasets[].SchemaFormatTypeID" → SchemaFormatType
-"data.Datasets[].TechnicalAssuranceID" → TechnicalAssuranceType
+"Data.Datasets[].meta[].coordinateReferenceSystemID" → CoordinateReferenceSystem
+"Data.Datasets[].meta[].unitOfMeasureID" → UnitOfMeasure
 ==
-"data.Datasets[].meta[].coordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.Datasets[].meta[].unitOfMeasureID" → UnitOfMeasure
+"Data.WorkProduct.data.Artefacts[].RoleID" → ArtefactRole
 ==
-"data.MasterData[].ExistenceKind" → ExistenceKind
-"data.MasterData[].ResourceCurationStatus" → ResourceCurationStatus
-"data.MasterData[].ResourceHomeRegionID" → OSDURegion
-"data.MasterData[].ResourceHostRegionIDs[]" → OSDURegion
-"data.MasterData[].ResourceLifecycleStatus" → ResourceLifecycleStatus
-"data.MasterData[].ResourceSecurityClassification" → ResourceSecurityClassification
-"data.MasterData[].TechnicalAssuranceID" → TechnicalAssuranceType
+"Data.WorkProduct.data.ExistenceKind" → ExistenceKind
 ==
-"data.MasterData[].meta[].coordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.MasterData[].meta[].unitOfMeasureID" → UnitOfMeasure
+"Data.WorkProduct.data.GeoContexts[].GeoTypeID" → BasinType
+"Data.WorkProduct.data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
+"Data.WorkProduct.data.GeoContexts[].GeoTypeID" → PlayType
+"Data.WorkProduct.data.GeoContexts[].GeoTypeID" → ProspectType
 ==
-"data.ReferenceData[].ExistenceKind" → ExistenceKind
-"data.ReferenceData[].ResourceCurationStatus" → ResourceCurationStatus
-"data.ReferenceData[].ResourceHomeRegionID" → OSDURegion
-"data.ReferenceData[].ResourceHostRegionIDs[]" → OSDURegion
-"data.ReferenceData[].ResourceLifecycleStatus" → ResourceLifecycleStatus
-"data.ReferenceData[].ResourceSecurityClassification" → ResourceSecurityClassification
-"data.ReferenceData[].TechnicalAssuranceID" → TechnicalAssuranceType
+"Data.WorkProduct.data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
 ==
-"data.ReferenceData[].meta[].coordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.ReferenceData[].meta[].unitOfMeasureID" → UnitOfMeasure
+"Data.WorkProduct.data.ResourceCurationStatus" → ResourceCurationStatus
+"Data.WorkProduct.data.ResourceHomeRegionID" → OSDURegion
+"Data.WorkProduct.data.ResourceHostRegionIDs[]" → OSDURegion
+"Data.WorkProduct.data.ResourceLifecycleStatus" → ResourceLifecycleStatus
+"Data.WorkProduct.data.ResourceSecurityClassification" → ResourceSecurityClassification
 ==
-"data.WorkProduct.ExistenceKind" → ExistenceKind
+"Data.WorkProduct.data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"Data.WorkProduct.data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
 ==
-"data.WorkProduct.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
+"Data.WorkProduct.data.SpatialArea.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"Data.WorkProduct.data.SpatialArea.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"Data.WorkProduct.data.SpatialArea.SpatialGeometryTypeID" → SpatialGeometryType
+"Data.WorkProduct.data.SpatialArea.SpatialParameterTypeID" → SpatialParameterType
 ==
-"data.WorkProduct.ResourceCurationStatus" → ResourceCurationStatus
-"data.WorkProduct.ResourceHomeRegionID" → OSDURegion
-"data.WorkProduct.ResourceHostRegionIDs[]" → OSDURegion
-"data.WorkProduct.ResourceLifecycleStatus" → ResourceLifecycleStatus
-"data.WorkProduct.ResourceSecurityClassification" → ResourceSecurityClassification
+"Data.WorkProduct.data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"Data.WorkProduct.data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
 ==
-"data.WorkProduct.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.WorkProduct.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"Data.WorkProduct.data.SpatialPoint.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"Data.WorkProduct.data.SpatialPoint.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"Data.WorkProduct.data.SpatialPoint.SpatialGeometryTypeID" → SpatialGeometryType
+"Data.WorkProduct.data.SpatialPoint.SpatialParameterTypeID" → SpatialParameterType
 ==
-"data.WorkProduct.SpatialArea.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
-"data.WorkProduct.SpatialArea.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
-"data.WorkProduct.SpatialArea.SpatialGeometryTypeID" → SpatialGeometryType
-"data.WorkProduct.SpatialArea.SpatialParameterTypeID" → SpatialParameterType
+"Data.WorkProduct.data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"Data.WorkProduct.data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
 ==
-"data.WorkProduct.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.WorkProduct.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"Data.WorkProduct.data.TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
 ==
-"data.WorkProduct.SpatialPoint.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
-"data.WorkProduct.SpatialPoint.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
-"data.WorkProduct.SpatialPoint.SpatialGeometryTypeID" → SpatialGeometryType
-"data.WorkProduct.SpatialPoint.SpatialParameterTypeID" → SpatialParameterType
+"Data.WorkProduct.data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
 ==
-"data.WorkProduct.TechnicalAssuranceID" → TechnicalAssuranceType
+"Data.WorkProduct.data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"Data.WorkProduct.data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
 ==
-"data.WorkProduct.meta[].coordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.WorkProduct.meta[].unitOfMeasureID" → UnitOfMeasure
+"Data.WorkProduct.meta[].coordinateReferenceSystemID" → CoordinateReferenceSystem
+"Data.WorkProduct.meta[].unitOfMeasureID" → UnitOfMeasure
 ==
-"data.WorkProductComponents[].Artefacts[].RoleID" → ArtefactRole
+"Data.WorkProductComponents[].data.Artefacts[].RoleID" → ArtefactRole
 ==
-"data.WorkProductComponents[].ExistenceKind" → ExistenceKind
-"data.WorkProductComponents[].ResourceCurationStatus" → ResourceCurationStatus
-"data.WorkProductComponents[].ResourceHomeRegionID" → OSDURegion
-"data.WorkProductComponents[].ResourceHostRegionIDs[]" → OSDURegion
-"data.WorkProductComponents[].ResourceLifecycleStatus" → ResourceLifecycleStatus
-"data.WorkProductComponents[].ResourceSecurityClassification" → ResourceSecurityClassification
-"data.WorkProductComponents[].TechnicalAssuranceID" → TechnicalAssuranceType
+"Data.WorkProductComponents[].data.ExistenceKind" → ExistenceKind
 ==
-"data.WorkProductComponents[].TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
-"data.WorkProductComponents[].TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"Data.WorkProductComponents[].data.GeoContexts[].GeoTypeID" → BasinType
+"Data.WorkProductComponents[].data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
+"Data.WorkProductComponents[].data.GeoContexts[].GeoTypeID" → PlayType
+"Data.WorkProductComponents[].data.GeoContexts[].GeoTypeID" → ProspectType
 ==
-"data.WorkProductComponents[].TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
+"Data.WorkProductComponents[].data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
 ==
-"data.WorkProductComponents[].TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
+"Data.WorkProductComponents[].data.ResourceCurationStatus" → ResourceCurationStatus
+"Data.WorkProductComponents[].data.ResourceHomeRegionID" → OSDURegion
+"Data.WorkProductComponents[].data.ResourceHostRegionIDs[]" → OSDURegion
+"Data.WorkProductComponents[].data.ResourceLifecycleStatus" → ResourceLifecycleStatus
+"Data.WorkProductComponents[].data.ResourceSecurityClassification" → ResourceSecurityClassification
 ==
-"data.WorkProductComponents[].TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
-"data.WorkProductComponents[].TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+"Data.WorkProductComponents[].data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"Data.WorkProductComponents[].data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
 ==
-"data.WorkProductComponents[].meta[].coordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.WorkProductComponents[].meta[].unitOfMeasureID" → UnitOfMeasure
+"Data.WorkProductComponents[].data.SpatialArea.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"Data.WorkProductComponents[].data.SpatialArea.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"Data.WorkProductComponents[].data.SpatialArea.SpatialGeometryTypeID" → SpatialGeometryType
+"Data.WorkProductComponents[].data.SpatialArea.SpatialParameterTypeID" → SpatialParameterType
+==
+"Data.WorkProductComponents[].data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"Data.WorkProductComponents[].data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+==
+"Data.WorkProductComponents[].data.SpatialPoint.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"Data.WorkProductComponents[].data.SpatialPoint.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"Data.WorkProductComponents[].data.SpatialPoint.SpatialGeometryTypeID" → SpatialGeometryType
+"Data.WorkProductComponents[].data.SpatialPoint.SpatialParameterTypeID" → SpatialParameterType
+==
+"Data.WorkProductComponents[].data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"Data.WorkProductComponents[].data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
+==
+"Data.WorkProductComponents[].data.TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
+==
+"Data.WorkProductComponents[].data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"Data.WorkProductComponents[].data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
+"Data.WorkProductComponents[].data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
+==
+"Data.WorkProductComponents[].meta[].coordinateReferenceSystemID" → CoordinateReferenceSystem
+"Data.WorkProductComponents[].meta[].unitOfMeasureID" → UnitOfMeasure
+==
+"MasterData[].data.ExistenceKind" → ExistenceKind
+==
+"MasterData[].data.GeoContexts[].GeoTypeID" → BasinType
+"MasterData[].data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
+"MasterData[].data.GeoContexts[].GeoTypeID" → PlayType
+"MasterData[].data.GeoContexts[].GeoTypeID" → ProspectType
+==
+"MasterData[].data.NameAliases[].AliasNameTypeID" → AliasNameType
+"MasterData[].data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"MasterData[].data.ResourceCurationStatus" → ResourceCurationStatus
+"MasterData[].data.ResourceHomeRegionID" → OSDURegion
+"MasterData[].data.ResourceHostRegionIDs[]" → OSDURegion
+"MasterData[].data.ResourceLifecycleStatus" → ResourceLifecycleStatus
+"MasterData[].data.ResourceSecurityClassification" → ResourceSecurityClassification
+==
+"MasterData[].data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"MasterData[].data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+==
+"MasterData[].data.SpatialLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"MasterData[].data.SpatialLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"MasterData[].data.SpatialLocation.SpatialGeometryTypeID" → SpatialGeometryType
+"MasterData[].data.SpatialLocation.SpatialParameterTypeID" → SpatialParameterType
+==
+"MasterData[].data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
+==
+"MasterData[].meta[].coordinateReferenceSystemID" → CoordinateReferenceSystem
+"MasterData[].meta[].unitOfMeasureID" → UnitOfMeasure
+==
+"ReferenceData[].data.ExistenceKind" → ExistenceKind
+==
+"ReferenceData[].data.NameAlias[].AliasNameTypeID" → AliasNameType
+"ReferenceData[].data.NameAlias[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"ReferenceData[].data.ResourceCurationStatus" → ResourceCurationStatus
+"ReferenceData[].data.ResourceHomeRegionID" → OSDURegion
+"ReferenceData[].data.ResourceHostRegionIDs[]" → OSDURegion
+"ReferenceData[].data.ResourceLifecycleStatus" → ResourceLifecycleStatus
+"ReferenceData[].data.ResourceSecurityClassification" → ResourceSecurityClassification
+==
+"ReferenceData[].meta[].coordinateReferenceSystemID" → CoordinateReferenceSystem
+"ReferenceData[].meta[].unitOfMeasureID" → UnitOfMeasure
 }
 "Manifest" .up.> "Reference Data Relationships"
 }
