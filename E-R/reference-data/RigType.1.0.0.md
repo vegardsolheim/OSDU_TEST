@@ -26,6 +26,16 @@ Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater
 
 ## Outgoing Relationships for RigType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![RigType](../_diagrams/reference-data/RigType.1.0.0.png)
 
 

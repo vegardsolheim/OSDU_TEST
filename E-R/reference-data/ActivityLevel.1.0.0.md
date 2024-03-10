@@ -26,6 +26,16 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 
 ## Outgoing Relationships for ActivityLevel
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![ActivityLevel](../_diagrams/reference-data/ActivityLevel.1.0.0.png)
 
 

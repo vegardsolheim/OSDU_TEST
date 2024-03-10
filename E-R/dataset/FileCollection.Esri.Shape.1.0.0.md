@@ -25,6 +25,17 @@ A dataset representing a shapefile format, i.e. a collection of files with speci
 
 ## Outgoing Relationships for FileCollection.Esri.Shape
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFileCollection](../_diagrams/FragmentRelations/AbstractFileCollection.1.0.0.png) |
+
+</details>
+
 ![FileCollection.Esri.Shape](../_diagrams/dataset/FileCollection.Esri.Shape.1.0.0.png)
 
 

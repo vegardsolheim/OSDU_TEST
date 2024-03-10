@@ -41,6 +41,17 @@ A document can be any document that is required to be stored in an electronic fo
 
 ## Outgoing Relationships for Document
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.1.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![Document](../_diagrams/work-product-component/Document.1.1.0.png)
 
 

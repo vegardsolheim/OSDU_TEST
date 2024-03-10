@@ -26,6 +26,16 @@ An enumeration of the pillar shape type based on the RESQML model, i.e., vertica
 
 ## Outgoing Relationships for PillarShapeType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![PillarShapeType](../_diagrams/reference-data/PillarShapeType.1.0.0.png)
 
 

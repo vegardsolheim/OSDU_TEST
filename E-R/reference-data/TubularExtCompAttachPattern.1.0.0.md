@@ -26,6 +26,16 @@ List of external component placement patterns which describe frequency of the eq
 
 ## Outgoing Relationships for TubularExtCompAttachPattern
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![TubularExtCompAttachPattern](../_diagrams/reference-data/TubularExtCompAttachPattern.1.0.0.png)
 
 

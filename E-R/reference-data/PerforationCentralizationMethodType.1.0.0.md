@@ -26,6 +26,16 @@ The Perforating Gun Centralization Method Type used in a perforation interval.
 
 ## Outgoing Relationships for PerforationCentralizationMethodType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![PerforationCentralizationMethodType](../_diagrams/reference-data/PerforationCentralizationMethodType.1.0.0.png)
 
 

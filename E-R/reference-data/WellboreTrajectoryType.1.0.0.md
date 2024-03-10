@@ -28,6 +28,16 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 
 ## Outgoing Relationships for WellboreTrajectoryType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![WellboreTrajectoryType](../_diagrams/reference-data/WellboreTrajectoryType.1.0.0.png)
 
 

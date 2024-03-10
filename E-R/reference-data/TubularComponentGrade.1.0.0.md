@@ -25,6 +25,16 @@ Id of tubing grade - eg. the tensile strength of the tubing material. A system o
 
 ## Outgoing Relationships for TubularComponentGrade
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![TubularComponentGrade](../_diagrams/reference-data/TubularComponentGrade.1.0.0.png)
 
 

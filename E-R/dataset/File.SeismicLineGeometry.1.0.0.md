@@ -25,6 +25,17 @@ A dedicated dataset type referring to seismic 2D line geometry. The associated f
 
 ## Outgoing Relationships for File.SeismicLineGeometry
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFile](../_diagrams/FragmentRelations/AbstractFile.1.0.0.png) |
+
+</details>
+
 ![File.SeismicLineGeometry](../_diagrams/dataset/File.SeismicLineGeometry.1.0.0.png)
 
 

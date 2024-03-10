@@ -26,6 +26,16 @@ DEPRECATED: (not used anywhere) Object that describes the actual planning status
 
 ## Outgoing Relationships for ActualIndicatorType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![ActualIndicatorType](../_diagrams/reference-data/ActualIndicatorType.1.0.0.png)
 
 

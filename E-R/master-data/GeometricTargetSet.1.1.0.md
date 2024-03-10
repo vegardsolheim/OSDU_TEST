@@ -40,6 +40,16 @@ Targets (in the geometrical point of view) for a drilling plan
 
 ## Outgoing Relationships for GeometricTargetSet
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+
+</details>
+
 ![GeometricTargetSet](../_diagrams/master-data/GeometricTargetSet.1.1.0.png)
 
 

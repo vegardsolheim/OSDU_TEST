@@ -25,6 +25,16 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
 
 ## Outgoing Relationships for LineageRelationshipType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![LineageRelationshipType](../_diagrams/reference-data/LineageRelationshipType.1.0.0.png)
 
 
@@ -143,6 +153,7 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
 | Referred to by | [AbstractWorkProductComponent.1.0.0](../abstract/AbstractWorkProductComponent.1.0.0.md) | LineageAssertions[].LineageRelationshipType | one |  |
 | Referred to by | [AbstractWorkProductComponent.1.1.0](../abstract/AbstractWorkProductComponent.1.1.0.md) | LineageAssertions[].LineageRelationshipType | one |  |
 | Referred to by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | data.LineageAssertions[].LineageRelationshipType | one |  |
+| Referred to by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | data.LineageAssertions[].LineageRelationshipType | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | LineageAssertions[].LineageRelationshipType | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

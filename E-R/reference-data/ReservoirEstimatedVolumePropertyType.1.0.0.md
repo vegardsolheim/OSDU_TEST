@@ -27,6 +27,16 @@ The list of estimated in-place or technical recoverable volume property types. U
 
 ## Outgoing Relationships for ReservoirEstimatedVolumePropertyType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![ReservoirEstimatedVolumePropertyType](../_diagrams/reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.png)
 
 

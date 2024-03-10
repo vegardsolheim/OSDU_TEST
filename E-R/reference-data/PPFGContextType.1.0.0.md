@@ -25,6 +25,16 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 
 ## Outgoing Relationships for PPFGContextType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![PPFGContextType](../_diagrams/reference-data/PPFGContextType.1.0.0.png)
 
 

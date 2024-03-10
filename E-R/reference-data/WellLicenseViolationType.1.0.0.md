@@ -26,6 +26,16 @@ The type of violation of a license that is being recorded. Can be as simple as f
 
 ## Outgoing Relationships for WellLicenseViolationType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![WellLicenseViolationType](../_diagrams/reference-data/WellLicenseViolationType.1.0.0.png)
 
 

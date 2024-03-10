@@ -26,6 +26,16 @@ Wireline Diameter as string value, always measured in inches  (=0.0254 m).
 
 ## Outgoing Relationships for PerforationIntervalWLSize
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![PerforationIntervalWLSize](../_diagrams/reference-data/PerforationIntervalWLSize.1.0.0.png)
 
 

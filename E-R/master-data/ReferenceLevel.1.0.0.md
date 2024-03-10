@@ -47,6 +47,16 @@ A reference level or horizontal reference surface, which can be re-used by many 
 
 ## Outgoing Relationships for ReferenceLevel
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.0.0.png) |
+
+</details>
+
 ![ReferenceLevel](../_diagrams/master-data/ReferenceLevel.1.0.0.png)
 
 

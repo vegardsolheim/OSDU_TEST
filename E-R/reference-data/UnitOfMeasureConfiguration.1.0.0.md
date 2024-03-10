@@ -55,6 +55,16 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 
 ## Outgoing Relationships for UnitOfMeasureConfiguration
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![UnitOfMeasureConfiguration](../_diagrams/reference-data/UnitOfMeasureConfiguration.1.0.0.png)
 
 

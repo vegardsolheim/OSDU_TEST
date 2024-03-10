@@ -39,6 +39,17 @@ Describes the non-contextual content of an OSDU Survey Program object.
 
 ## Outgoing Relationships for SurveyProgram
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.1.0.png) |
+| ![AbstractProject](../_diagrams/FragmentRelations/AbstractProject.1.0.0.png) |
+
+</details>
+
 ![SurveyProgram](../_diagrams/master-data/SurveyProgram.1.1.0.png)
 
 

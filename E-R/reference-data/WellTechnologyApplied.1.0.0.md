@@ -26,6 +26,16 @@ Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc.
 
 ## Outgoing Relationships for WellTechnologyApplied
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![WellTechnologyApplied](../_diagrams/reference-data/WellTechnologyApplied.1.0.0.png)
 
 

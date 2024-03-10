@@ -26,6 +26,16 @@ The type of condition applied to the well license, such as flaring rate, venting
 
 ## Outgoing Relationships for WellLicenseConditionType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![WellLicenseConditionType](../_diagrams/reference-data/WellLicenseConditionType.1.0.0.png)
 
 

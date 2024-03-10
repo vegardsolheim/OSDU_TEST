@@ -5826,7 +5826,10 @@
       "AbstractLegalTags.1.0.0",
       "AbstractLegalParentList.1.0.0",
       "AbstractMetaItem.1.0.0",
-      "AbstractCommonResources.1.0.0"
+      "AbstractCommonResources.1.0.0",
+      "AbstractAliasNames.1.0.0",
+      "AbstractGeoContext.1.0.0",
+      "AbstractSpatialLocation.1.0.0"
     ],
     "entity_name": "GenericMasterData",
     "group": "manifest",
@@ -5867,6 +5870,34 @@
         "targetEntity": "AbstractCommonResources.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "data.NameAliases[]",
+        "targetEntity": "AbstractAliasNames.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "data.GeoContexts[]",
+        "targetEntity": "AbstractGeoContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "data.SpatialLocation",
+        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "data.TechnicalAssuranceTypeID",
+        "targetEntity": "TechnicalAssuranceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -5876,7 +5907,8 @@
       "AbstractLegalTags.1.0.0",
       "AbstractLegalParentList.1.0.0",
       "AbstractMetaItem.1.0.0",
-      "AbstractCommonResources.1.0.0"
+      "AbstractCommonResources.1.0.0",
+      "AbstractAliasNames.1.0.0"
     ],
     "entity_name": "GenericReferenceData",
     "group": "manifest",
@@ -5917,6 +5949,13 @@
         "targetEntity": "AbstractCommonResources.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "data.NameAlias[]",
+        "targetEntity": "AbstractAliasNames.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -5927,7 +5966,9 @@
       "AbstractLegalParentList.1.0.0",
       "AbstractMetaItem.1.0.0",
       "AbstractCommonResources.1.0.0",
-      "AbstractSpatialLocation.1.0.0"
+      "AbstractTechnicalAssurance.1.0.0",
+      "AbstractSpatialLocation.1.0.0",
+      "AbstractGeoContext.1.0.0"
     ],
     "entity_name": "GenericWorkProduct",
     "group": "manifest",
@@ -5971,6 +6012,20 @@
       },
       {
         "cardinality": "1",
+        "name": "data.Artefacts[].RoleID",
+        "targetEntity": "ArtefactRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "data.TechnicalAssurances[]",
+        "targetEntity": "AbstractTechnicalAssurance.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
         "name": "data.SpatialPoint",
         "targetEntity": "AbstractSpatialLocation.1.0.0",
         "targetGroup": "abstract",
@@ -5980,6 +6035,13 @@
         "cardinality": "1",
         "name": "data.SpatialArea",
         "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "data.GeoContexts[]",
+        "targetEntity": "AbstractGeoContext.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -6006,7 +6068,9 @@
       "AbstractLegalParentList.1.0.0",
       "AbstractMetaItem.1.0.0",
       "AbstractCommonResources.1.0.0",
-      "AbstractTechnicalAssurance.1.0.0"
+      "AbstractTechnicalAssurance.1.0.0",
+      "AbstractSpatialLocation.1.0.0",
+      "AbstractGeoContext.1.0.0"
     ],
     "entity_name": "GenericWorkProductComponent",
     "group": "manifest",
@@ -6061,6 +6125,41 @@
         "targetEntity": "AbstractTechnicalAssurance.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "data.SpatialPoint",
+        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "data.SpatialArea",
+        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "data.GeoContexts[]",
+        "targetEntity": "AbstractGeoContext.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "data.LineageAssertions[].ID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "data.LineageAssertions[].LineageRelationshipType",
+        "targetEntity": "LineageRelationshipType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },

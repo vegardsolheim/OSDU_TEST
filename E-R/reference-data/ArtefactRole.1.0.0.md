@@ -25,6 +25,16 @@ A representation of some or all of an original product adapted to a purpose.
 
 ## Outgoing Relationships for ArtefactRole
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![ArtefactRole](../_diagrams/reference-data/ArtefactRole.1.0.0.png)
 
 
@@ -156,6 +166,7 @@ A representation of some or all of an original product adapted to a purpose.
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].RoleID | one |  |
 | Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].RoleID | one |  |
 | Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].RoleID | one |  |
+| Referred to by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | data.Artefacts[].RoleID | one |  |
 | Referred to by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | data.Artefacts[].RoleID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

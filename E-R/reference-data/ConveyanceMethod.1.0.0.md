@@ -26,6 +26,16 @@ The conveyance method captures the method used to acquire and convey the log inf
 
 ## Outgoing Relationships for ConveyanceMethod
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![ConveyanceMethod](../_diagrams/reference-data/ConveyanceMethod.1.0.0.png)
 
 

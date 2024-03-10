@@ -41,6 +41,16 @@ A named area that likely contains a combination of certain geological factors ma
 
 ## Outgoing Relationships for Play
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.0.0.png) |
+
+</details>
+
 ![Play](../_diagrams/master-data/Play.1.0.0.png)
 
 

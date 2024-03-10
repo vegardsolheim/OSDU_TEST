@@ -39,6 +39,16 @@ A generic storage facility for e.g., core and rock or fluid samples, seismic tap
 
 ## Outgoing Relationships for StorageFacility
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.1.0.png) |
+
+</details>
+
 ![StorageFacility](../_diagrams/master-data/StorageFacility.1.1.0.png)
 
 

@@ -28,6 +28,16 @@ DEPRECATED: superseded by DataQualityRuleSet. A set of data quality rules to ass
 
 ## Outgoing Relationships for QualityDataRuleSet
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![QualityDataRuleSet](../_diagrams/reference-data/QualityDataRuleSet.2.0.1.png)
 
 

@@ -28,6 +28,16 @@ Phase of the value chain where the custom stratigraphic column has been produced
 
 ## Outgoing Relationships for ValueChainStatusType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![ValueChainStatusType](../_diagrams/reference-data/ValueChainStatusType.1.0.0.png)
 
 

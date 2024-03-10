@@ -25,6 +25,17 @@ An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/
 
 ## Outgoing Relationships for File.Image.TIFF
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFile](../_diagrams/FragmentRelations/AbstractFile.1.0.0.png) |
+
+</details>
+
 ![File.Image.TIFF](../_diagrams/dataset/File.Image.TIFF.1.0.0.png)
 
 

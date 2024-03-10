@@ -27,6 +27,16 @@ Phase of the value chain to which the referring item has been associated with, e
 
 ## Outgoing Relationships for ValueChainStatusType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![ValueChainStatusType](../_diagrams/reference-data/ValueChainStatusType.1.0.1.png)
 
 

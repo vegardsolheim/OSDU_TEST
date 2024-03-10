@@ -26,6 +26,16 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 
 ## Outgoing Relationships for SeismicStackingType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SeismicStackingType](../_diagrams/reference-data/SeismicStackingType.1.0.0.png)
 
 

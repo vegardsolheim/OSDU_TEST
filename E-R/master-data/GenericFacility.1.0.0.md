@@ -36,6 +36,16 @@ A generic facility, which is not one of the explicitly modelled 'facilities', li
 
 ## Outgoing Relationships for GenericFacility
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+
+</details>
+
 ![GenericFacility](../_diagrams/master-data/GenericFacility.1.0.0.png)
 
 

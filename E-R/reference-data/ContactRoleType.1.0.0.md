@@ -26,6 +26,16 @@ Role of the contact within the associated organisation, such as Account owner, S
 
 ## Outgoing Relationships for ContactRoleType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![ContactRoleType](../_diagrams/reference-data/ContactRoleType.1.0.0.png)
 
 

@@ -27,6 +27,16 @@ A standard report of all drilling, completion or well work events conducted on a
 
 ## Outgoing Relationships for OperationsReport
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+
+</details>
+
 ![OperationsReport](../_diagrams/master-data/OperationsReport.1.4.0.png)
 
 

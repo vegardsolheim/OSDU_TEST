@@ -26,6 +26,16 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 
 ## Outgoing Relationships for RiskConsequenceCategory
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![RiskConsequenceCategory](../_diagrams/reference-data/RiskConsequenceCategory.1.0.0.png)
 
 

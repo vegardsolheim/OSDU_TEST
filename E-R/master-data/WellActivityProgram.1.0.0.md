@@ -35,6 +35,17 @@ A complete description of an Activity Program for a unique or a set of Well(s) a
 
 ## Outgoing Relationships for WellActivityProgram
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.0.0.png) |
+| ![AbstractProject](../_diagrams/FragmentRelations/AbstractProject.1.0.0.png) |
+
+</details>
+
 ![WellActivityProgram](../_diagrams/master-data/WellActivityProgram.1.0.0.png)
 
 

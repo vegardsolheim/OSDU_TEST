@@ -26,6 +26,16 @@ A traditional, commonly accepted, scheme to categorize wells by the general degr
 
 ## Outgoing Relationships for LaheeClass
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![LaheeClass](../_diagrams/reference-data/LaheeClass.1.0.0.png)
 
 

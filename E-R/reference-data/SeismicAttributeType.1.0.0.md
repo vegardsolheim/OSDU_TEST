@@ -25,6 +25,16 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 
 ## Outgoing Relationships for SeismicAttributeType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SeismicAttributeType](../_diagrams/reference-data/SeismicAttributeType.1.0.0.png)
 
 

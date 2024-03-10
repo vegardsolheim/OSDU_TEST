@@ -25,6 +25,17 @@ A generic representation for  SEGD dataset represented as set of files, e.g. rep
 
 ## Outgoing Relationships for FileCollection.SEGD
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFileCollection](../_diagrams/FragmentRelations/AbstractFileCollection.1.0.0.png) |
+
+</details>
+
 ![FileCollection.SEGD](../_diagrams/dataset/FileCollection.SEGD.1.1.0.png)
 
 

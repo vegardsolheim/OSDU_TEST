@@ -4,22 +4,24 @@ skinparam groupInheritance 2
 skinparam class {
     ArrowColor Black
     BorderColor Black
-    BackgroundColor<<master-data>> LightSalmon
-    BackgroundColor<<work-product-component>> Gold
-    BackgroundColor<<abstract>> LightSteelBlue
-    BackgroundColor<<dataset>> Ivory
-    BackgroundColor<<reference-data>> Turquoise
-    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
     BackgroundColor<<error>> Red
-    BackgroundColor<<Activity>> LightSkyBlue
-    BackgroundColor<<ReferenceType>> LightSkyBlue
-    BackgroundColor<<WorkProductComponent>> LightSkyBlue
-    BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<File>> LightSkyBlue
-    BackgroundColor<<FileCollection>> LightSkyBlue
-    BackgroundColor<<MasterData>> LightSkyBlue
-    BackgroundColor<<nested array>> WhiteSmoke
-    BackgroundColor<<nested>> WhiteSmoke
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
 package "ContactRoleType Referenced-by View" <<rectangle>>
@@ -46,154 +48,16 @@ BusinessDecision  →  DecisionOwners[].RoleTypeID
 WellOperationsReport  →  JobContact[].RoleTypeID
 }
 abstract "AbstractMaster" <<Abstraction>> {
-ActivityPlan  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-ActivityTemplate  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-ActivityTemplateArc  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Agreement  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-BHARun  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Basin  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-BoundaryFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-BusinessAssociate  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-BusinessDecision  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-CasingDesign  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-ConnectedSourceDataJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-ConnectedSourceRegistryEntry  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Coring  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-EvaluationPlan  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Field  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-FluidsProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GenericFacility  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GenericSite  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GeoPoliticalEntity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GeometricTargetSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-HoleSection  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-IsolatedInterval  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-ModelFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Organisation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-PerforationInterval  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-PerforationJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-PlannedCementJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Play  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Prospect  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-ReferenceLevel  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Reservoir  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-ReservoirSegment  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Rig  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-RigUtilization  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Risk  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-RockSample  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-RockVolumeFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Sample  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SampleAcquisitionJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SampleChainOfCustodyEvent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SampleContainer  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Seismic2DInterpretationSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Seismic3DInterpretationSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SeismicAcquisitionSurvey  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SeismicProcessingProject  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-StorageFacility  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SurveyProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-TubularAssembly  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-TubularComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-TubularUmbilical  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-UserProfile  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Well  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellActivity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellActivityProgram  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellBarrierElementTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellFluidsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellLicense  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellOperationsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellPlanningWell  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellPlanningWellbore  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Wellbore  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellboreArchitecture  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellboreOpening  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+All Entities including AbstractMaster  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 }
 abstract "AbstractTechnicalAssurance" <<abstract>> {
-GenericWorkProductComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Manifest  →  WorkProductComponents[].TechnicalAssurances[].Reviewers[].RoleTypeID
+GenericWorkProduct  →  data.TechnicalAssurances[].Reviewers[].RoleTypeID
+GenericWorkProductComponent  →  data.TechnicalAssurances[].Reviewers[].RoleTypeID
+Manifest  →  Data.WorkProduct.data.TechnicalAssurances[].Reviewers[].RoleTypeID
+Manifest  →  Data.WorkProductComponents[].data.TechnicalAssurances[].Reviewers[].RoleTypeID
 }
 abstract "AbstractWPCGroupType" <<Abstraction>> {
-Activity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-CementJob  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-DataQuality  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Document  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-DowntimeEvent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-FaultInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-FaultSystem  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-FlowTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-FluidBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-FormationIntegrityTest  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GenericImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GenericProperty  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GenericRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GeoLabelSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GeoReferencedImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GeobodyBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GeobodyInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GeologicUnitOccurrenceInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GpGridRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GridConnectionSetRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-HorizonInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-IjkGridRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-LocalBoundaryFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-LocalModelCompoundCrs  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-LocalModelFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-LocalRockVolumeFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-NotionalSeismicLine  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-PPFGDataset  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-PersistedCollection  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-PlannedLithology  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-ProductionValues  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-ReservoirEstimatedVolumes  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-ReservoirModelScenario  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-RockImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SamplesAnalysesReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SamplesAnalysis  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SealedVolumeFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SeismicAcquisitionDocuments  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SeismicBinGrid  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SeismicFault  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SeismicFieldTraceData  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SeismicHorizon  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SeismicLineGeometry  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SeismicTraceData  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SoilGasMonitoring  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-StratigraphicColumn  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-StratigraphicUnitInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-StructuralOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-SubRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-TimeSeries  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-TubularAssembly  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-TubularComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-TubularExternalComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-TubularUmbilical  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-UnsealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-UnstructuredGridRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-VelocityModeling  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellFluidsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellLog  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellMAASP  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellOperationsReport  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-WellboreTrajectory  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+All Entities including AbstractWPCGroupType  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 }
 }
 package "master-data Entities" as MasterData <<frame>>
@@ -204,6 +68,8 @@ UserContactRoleTypeID
 }
 "Abstract" -->  "ContactRoleType"
 "MasterData" -->  "ContactRoleType"
+abstract "AbstractCommonResources" <<Abstraction>>
+"ContactRoleType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ContactRoleType" -right-|>  "AbstractReferenceType"
 }

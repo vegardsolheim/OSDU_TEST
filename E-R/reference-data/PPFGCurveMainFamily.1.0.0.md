@@ -25,6 +25,16 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 
 ## Outgoing Relationships for PPFGCurveMainFamily
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![PPFGCurveMainFamily](../_diagrams/reference-data/PPFGCurveMainFamily.1.0.0.png)
 
 

@@ -4,63 +4,55 @@ skinparam groupInheritance 2
 skinparam class {
     ArrowColor Black
     BorderColor Black
-    BackgroundColor<<master-data>> LightSalmon
-    BackgroundColor<<work-product-component>> Gold
-    BackgroundColor<<abstract>> LightSteelBlue
-    BackgroundColor<<dataset>> Ivory
-    BackgroundColor<<reference-data>> Turquoise
-    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
     BackgroundColor<<error>> Red
-    BackgroundColor<<Activity>> LightSkyBlue
-    BackgroundColor<<ReferenceType>> LightSkyBlue
-    BackgroundColor<<WorkProductComponent>> LightSkyBlue
-    BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<File>> LightSkyBlue
-    BackgroundColor<<FileCollection>> LightSkyBlue
-    BackgroundColor<<MasterData>> LightSkyBlue
-    BackgroundColor<<nested array>> WhiteSmoke
-    BackgroundColor<<nested>> WhiteSmoke
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
 package "GenericWorkProductComponent Outgoing Relationships View" <<rectangle>>
 {
-class "<size:16>GenericWorkProductComponent</size>" as GenericWorkProductComponent <<work-product-component>>
+class "<size:24>GenericWorkProductComponent</size>" as GenericWorkProductComponent <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
 abstract "ancestry" <<nested>>
 "GenericWorkProductComponent" *-- "1" "ancestry"
 "ancestry" --> "*" "AnyGroupTypeObject" : "parents[]"
+abstract "LineageAssertions[]" <<nested array>>
+"GenericWorkProductComponent" *-- "*" "LineageAssertions[]"
+"LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"GenericWorkProductComponent" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
 abstract "TechnicalAssurances[]" <<nested array>>
 "GenericWorkProductComponent" *-- "*" "TechnicalAssurances[]"
 abstract "Reviewers[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "Reviewers[]"
 "Reviewers[]" --> "1" "Organisation" : "OrganisationID"
-
-class "Reference Data Relationships" <<reference-data>> {
-==
-"data.Artefacts[].RoleID" → ArtefactRole
-==
-"data.ExistenceKind" → ExistenceKind
-"data.ResourceCurationStatus" → ResourceCurationStatus
-"data.ResourceHomeRegionID" → OSDURegion
-"data.ResourceHostRegionIDs[]" → OSDURegion
-"data.ResourceLifecycleStatus" → ResourceLifecycleStatus
-"data.ResourceSecurityClassification" → ResourceSecurityClassification
-"data.TechnicalAssuranceID" → TechnicalAssuranceType
-==
-"data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
-"data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
-==
-"data.TechnicalAssurances[].Reviewers[].RoleTypeID" → ContactRoleType
-==
-"data.TechnicalAssurances[].TechnicalAssuranceTypeID" → TechnicalAssuranceType
-==
-"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
-"data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
-==
-"data.meta[].coordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.meta[].unitOfMeasureID" → UnitOfMeasure
-}
-"GenericWorkProductComponent" .up.> "Reference Data Relationships"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+abstract "AbstractCommonResources" <<Abstraction>>
+"GenericWorkProductComponent" -right-|>  "AbstractCommonResources"
 }
 @enduml

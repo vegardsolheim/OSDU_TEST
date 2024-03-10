@@ -26,6 +26,16 @@ Cement Job Quality Assessment - A post-job assessment of the quality of the ceme
 
 ## Outgoing Relationships for CementJobQuality
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![CementJobQuality](../_diagrams/reference-data/CementJobQuality.1.0.0.png)
 
 
