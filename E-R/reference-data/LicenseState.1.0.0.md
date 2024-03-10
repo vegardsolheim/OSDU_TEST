@@ -25,6 +25,16 @@ The record's license state. Typical values are: "Proprietary", "Licensed", "Unli
 
 ## Outgoing Relationships for LicenseState
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![LicenseState](../_diagrams/reference-data/LicenseState.1.0.0.png)
 
 

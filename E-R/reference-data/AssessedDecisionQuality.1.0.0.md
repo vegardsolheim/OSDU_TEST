@@ -26,6 +26,16 @@ It is a measure of how well a decision is made, taking into account factors such
 
 ## Outgoing Relationships for AssessedDecisionQuality
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![AssessedDecisionQuality](../_diagrams/reference-data/AssessedDecisionQuality.1.0.0.png)
 
 

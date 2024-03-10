@@ -26,6 +26,16 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
 
 ## Outgoing Relationships for RepresentationType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![RepresentationType](../_diagrams/reference-data/RepresentationType.1.0.0.png)
 
 

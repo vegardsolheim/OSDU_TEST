@@ -25,6 +25,17 @@ A representation for a SEG Format B dataset represented as a set of files or tap
 
 ## Outgoing Relationships for FileCollection.SEGB
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFileCollection](../_diagrams/FragmentRelations/AbstractFileCollection.1.0.0.png) |
+
+</details>
+
 ![FileCollection.SEGB](../_diagrams/dataset/FileCollection.SEGB.1.0.0.png)
 
 

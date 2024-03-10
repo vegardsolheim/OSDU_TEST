@@ -34,6 +34,16 @@ A ModelFeature is an explicit description of the relationships between geologic 
 
 ## Outgoing Relationships for ModelFeature
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+
+</details>
+
 ![ModelFeature](../_diagrams/master-data/ModelFeature.1.1.0.png)
 
 

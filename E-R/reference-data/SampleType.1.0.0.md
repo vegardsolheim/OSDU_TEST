@@ -26,6 +26,16 @@ The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cutting
 
 ## Outgoing Relationships for SampleType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SampleType](../_diagrams/reference-data/SampleType.1.0.0.png)
 
 

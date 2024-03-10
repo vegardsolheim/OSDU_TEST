@@ -26,6 +26,16 @@ Wellbore Opening State Type describes the physical state history of the Wellbore
 
 ## Outgoing Relationships for WellboreOpeningStateType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![WellboreOpeningStateType](../_diagrams/reference-data/WellboreOpeningStateType.1.0.0.png)
 
 

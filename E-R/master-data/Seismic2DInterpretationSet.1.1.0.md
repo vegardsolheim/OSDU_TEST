@@ -37,6 +37,18 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
 
 ## Outgoing Relationships for Seismic2DInterpretationSet
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.0.0.png) |
+| ![AbstractProject](../_diagrams/FragmentRelations/AbstractProject.1.0.0.png) |
+| ![AbstractProjectActivity](../_diagrams/FragmentRelations/AbstractProjectActivity.1.0.0.png) |
+
+</details>
+
 ![Seismic2DInterpretationSet](../_diagrams/master-data/Seismic2DInterpretationSet.1.1.0.png)
 
 

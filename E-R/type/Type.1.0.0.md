@@ -23,6 +23,14 @@ The generic type entity.
 
 ## Outgoing Relationships for Type
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+
+</details>
+
 ![Type](../_diagrams/type/Type.1.0.0.png)
 
 

@@ -26,6 +26,16 @@ Further details on the Cement plug placement methods (pump and pull, or balanced
 
 ## Outgoing Relationships for CementPlacementMethod
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![CementPlacementMethod](../_diagrams/reference-data/CementPlacementMethod.1.0.0.png)
 
 

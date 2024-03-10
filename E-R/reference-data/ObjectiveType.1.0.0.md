@@ -25,6 +25,16 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 
 ## Outgoing Relationships for ObjectiveType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![ObjectiveType](../_diagrams/reference-data/ObjectiveType.1.0.0.png)
 
 

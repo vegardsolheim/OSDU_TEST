@@ -26,6 +26,16 @@ DEPRECATED: Used to describe the type of materials. This catalog contains a mixt
 
 ## Outgoing Relationships for MaterialType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![MaterialType](../_diagrams/reference-data/MaterialType.1.0.0.png)
 
 

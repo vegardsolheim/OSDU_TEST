@@ -26,6 +26,16 @@ The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMa
 
 ## Outgoing Relationships for MarkerPropertyType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![MarkerPropertyType](../_diagrams/reference-data/MarkerPropertyType.1.0.0.png)
 
 

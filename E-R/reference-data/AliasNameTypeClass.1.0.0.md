@@ -25,6 +25,16 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 
 ## Outgoing Relationships for AliasNameTypeClass
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![AliasNameTypeClass](../_diagrams/reference-data/AliasNameTypeClass.1.0.0.png)
 
 

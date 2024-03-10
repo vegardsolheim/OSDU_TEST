@@ -26,6 +26,16 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 
 ## Outgoing Relationships for SeismicPickingType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SeismicPickingType](../_diagrams/reference-data/SeismicPickingType.1.0.0.png)
 
 

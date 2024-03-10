@@ -26,6 +26,16 @@ The temperature trend when rheometer readings are taken.
 
 ## Outgoing Relationships for FluidRheometerTempDirection
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![FluidRheometerTempDirection](../_diagrams/reference-data/FluidRheometerTempDirection.1.0.0.png)
 
 

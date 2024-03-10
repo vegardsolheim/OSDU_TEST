@@ -27,6 +27,16 @@ Type of stratigraphic body for which a geologist picks a wellbore intersection d
 
 ## Outgoing Relationships for MarkerType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![MarkerType](../_diagrams/reference-data/MarkerType.1.0.1.png)
 
 

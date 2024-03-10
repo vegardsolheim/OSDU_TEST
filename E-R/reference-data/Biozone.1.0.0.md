@@ -26,6 +26,16 @@ Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-e
 
 ## Outgoing Relationships for Biozone
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![Biozone](../_diagrams/reference-data/Biozone.1.0.0.png)
 
 

@@ -26,6 +26,16 @@ A classification of kinds of violations. This is a broad grouping of violations 
 
 ## Outgoing Relationships for WellLicenseViolationResolutionMethodClass
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![WellLicenseViolationResolutionMethodClass](../_diagrams/reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.png)
 
 

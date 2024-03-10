@@ -27,6 +27,17 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 
 ## Outgoing Relationships for FileCollection.Bluware.OpenVDS
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFileCollection](../_diagrams/FragmentRelations/AbstractFileCollection.1.0.0.png) |
+
+</details>
+
 ![FileCollection.Bluware.OpenVDS](../_diagrams/dataset/FileCollection.Bluware.OpenVDS.1.0.0.png)
 
 

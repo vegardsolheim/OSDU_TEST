@@ -26,6 +26,16 @@ Isolated interval isolation mechanism, for example, Swellable Packers, Cement, H
 
 ## Outgoing Relationships for IsolatedIntervalIsolationMechanism
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![IsolatedIntervalIsolationMechanism](../_diagrams/reference-data/IsolatedIntervalIsolationMechanism.1.0.0.png)
 
 

@@ -26,6 +26,16 @@ Key milestones in a well activity program, usually based on the major sections o
 
 ## Outgoing Relationships for WellActivityPhaseType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![WellActivityPhaseType](../_diagrams/reference-data/WellActivityPhaseType.1.0.0.png)
 
 

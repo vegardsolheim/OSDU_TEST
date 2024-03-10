@@ -36,6 +36,16 @@ A single cement job description for the purpose of planning.
 
 ## Outgoing Relationships for PlannedCementJob
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+
+</details>
+
 ![PlannedCementJob](../_diagrams/master-data/PlannedCementJob.1.2.0.png)
 
 

@@ -26,6 +26,16 @@ The data governance role a persona in data management can play as defined by the
 
 ## Outgoing Relationships for DataGovernanceRoleType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![DataGovernanceRoleType](../_diagrams/reference-data/DataGovernanceRoleType.1.0.0.png)
 
 

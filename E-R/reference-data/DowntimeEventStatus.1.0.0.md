@@ -26,6 +26,16 @@ Specifies the downtime event status, such as is 'suspended' or 'complete'.
 
 ## Outgoing Relationships for DowntimeEventStatus
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![DowntimeEventStatus](../_diagrams/reference-data/DowntimeEventStatus.1.0.0.png)
 
 

@@ -26,6 +26,16 @@ Main surface pump-through equipment (also referred to as 'line-up').
 
 ## Outgoing Relationships for CementPumpThroughEquipmentType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![CementPumpThroughEquipmentType](../_diagrams/reference-data/CementPumpThroughEquipmentType.1.0.0.png)
 
 

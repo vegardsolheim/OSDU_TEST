@@ -28,6 +28,16 @@ Name of the role or personas that the record is technical assurance value is val
 
 ## Outgoing Relationships for WorkflowPersonaType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![WorkflowPersonaType](../_diagrams/reference-data/WorkflowPersonaType.1.0.0.png)
 
 

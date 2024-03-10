@@ -27,6 +27,16 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 
 ## Outgoing Relationships for DataRuleDimensionType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![DataRuleDimensionType](../_diagrams/reference-data/DataRuleDimensionType.1.0.0.png)
 
 

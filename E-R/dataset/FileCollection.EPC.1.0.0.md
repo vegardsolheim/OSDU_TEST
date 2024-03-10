@@ -24,6 +24,16 @@ Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. T
 
 ## Outgoing Relationships for FileCollection.EPC
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+
+</details>
+
 ![FileCollection.EPC](../_diagrams/dataset/FileCollection.EPC.1.0.0.png)
 
 

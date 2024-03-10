@@ -26,6 +26,16 @@ The business authority level, e.g., Manager, Portfolio, Strategic.
 
 ## Outgoing Relationships for DecisionLevel
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![DecisionLevel](../_diagrams/reference-data/DecisionLevel.1.0.0.png)
 
 

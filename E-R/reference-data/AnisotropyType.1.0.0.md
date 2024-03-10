@@ -25,6 +25,16 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 
 ## Outgoing Relationships for AnisotropyType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![AnisotropyType](../_diagrams/reference-data/AnisotropyType.1.0.0.png)
 
 

@@ -25,6 +25,16 @@ The PPFG Curve Family reflects the level of probability associated to the Curve 
 
 ## Outgoing Relationships for PPFGCurveProbability
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![PPFGCurveProbability](../_diagrams/reference-data/PPFGCurveProbability.1.0.0.png)
 
 

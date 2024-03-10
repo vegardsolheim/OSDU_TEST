@@ -26,6 +26,16 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 
 ## Outgoing Relationships for WellFluidRole
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![WellFluidRole](../_diagrams/reference-data/WellFluidRole.1.0.0.png)
 
 

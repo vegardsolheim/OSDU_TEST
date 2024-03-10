@@ -25,6 +25,16 @@ Mathematical form of velocity interpolation between discretely sample nodes, suc
 
 ## Outgoing Relationships for InterpolationMethod
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![InterpolationMethod](../_diagrams/reference-data/InterpolationMethod.1.0.0.png)
 
 

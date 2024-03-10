@@ -51,6 +51,16 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 
 ## Outgoing Relationships for CoordinateTransformation
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![CoordinateTransformation](../_diagrams/reference-data/CoordinateTransformation.1.1.0.png)
 
 

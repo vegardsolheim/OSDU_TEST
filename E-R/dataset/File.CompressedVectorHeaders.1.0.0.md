@@ -24,6 +24,17 @@ A File type carrying compression and vector header mapping information.
 
 ## Outgoing Relationships for File.CompressedVectorHeaders
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFile](../_diagrams/FragmentRelations/AbstractFile.1.0.0.png) |
+
+</details>
+
 ![File.CompressedVectorHeaders](../_diagrams/dataset/File.CompressedVectorHeaders.1.0.0.png)
 
 

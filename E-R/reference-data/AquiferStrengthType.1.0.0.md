@@ -26,6 +26,16 @@ A classification of how well an aquifer delivers recharge water to the reservoir
 
 ## Outgoing Relationships for AquiferStrengthType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![AquiferStrengthType](../_diagrams/reference-data/AquiferStrengthType.1.0.0.png)
 
 

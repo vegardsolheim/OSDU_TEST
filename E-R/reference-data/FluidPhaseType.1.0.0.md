@@ -26,6 +26,16 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
 
 ## Outgoing Relationships for FluidPhaseType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![FluidPhaseType](../_diagrams/reference-data/FluidPhaseType.1.0.0.png)
 
 

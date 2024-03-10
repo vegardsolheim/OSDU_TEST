@@ -26,6 +26,16 @@ Reference list of facet names, includes items such as such as  Minimum, Maximum 
 
 ## Outgoing Relationships for FluidPropertyFacetName
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![FluidPropertyFacetName](../_diagrams/reference-data/FluidPropertyFacetName.1.0.0.png)
 
 

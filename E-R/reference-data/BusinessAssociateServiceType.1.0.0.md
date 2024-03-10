@@ -26,6 +26,16 @@ The service that a business associate provides. For example well logging, drilli
 
 ## Outgoing Relationships for BusinessAssociateServiceType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![BusinessAssociateServiceType](../_diagrams/reference-data/BusinessAssociateServiceType.1.0.0.png)
 
 

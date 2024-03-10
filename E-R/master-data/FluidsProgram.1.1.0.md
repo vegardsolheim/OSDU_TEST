@@ -36,6 +36,16 @@ The planned or actual drilling fluid program per hole section or depth interval.
 
 ## Outgoing Relationships for FluidsProgram
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+
+</details>
+
 ![FluidsProgram](../_diagrams/master-data/FluidsProgram.1.1.0.png)
 
 

@@ -26,6 +26,16 @@ Analytical method used by laboratory to complete soil gas analysis testing
 
 ## Outgoing Relationships for SoilGasAnalysisType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SoilGasAnalysisType](../_diagrams/reference-data/SoilGasAnalysisType.1.0.0.png)
 
 

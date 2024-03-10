@@ -27,6 +27,16 @@ The core preservation classification type, such as Wax-sealed, Resin-coated, Cli
 
 ## Outgoing Relationships for CorePreservationType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![CorePreservationType](../_diagrams/reference-data/CorePreservationType.1.0.0.png)
 
 

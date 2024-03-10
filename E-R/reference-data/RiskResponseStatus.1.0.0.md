@@ -26,6 +26,16 @@ Describes the status of the action such as In progress, done, cancelled…
 
 ## Outgoing Relationships for RiskResponseStatus
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![RiskResponseStatus](../_diagrams/reference-data/RiskResponseStatus.1.0.0.png)
 
 

@@ -25,6 +25,16 @@ The type of collar used to couple the tubular with another tubing string.
 
 ## Outgoing Relationships for TubularComponentPinBoxType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![TubularComponentPinBoxType](../_diagrams/reference-data/TubularComponentPinBoxType.1.0.0.png)
 
 

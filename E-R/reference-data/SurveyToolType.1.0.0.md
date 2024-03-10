@@ -26,6 +26,16 @@ Standardized Type of survey tool used. The content is generally derived from the
 
 ## Outgoing Relationships for SurveyToolType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SurveyToolType](../_diagrams/reference-data/SurveyToolType.1.0.0.png)
 
 

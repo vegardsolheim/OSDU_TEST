@@ -26,6 +26,16 @@ An enumeration of the face of a cell in an IJK grid.
 
 ## Outgoing Relationships for IjkCellFace
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![IjkCellFace](../_diagrams/reference-data/IjkCellFace.1.0.0.png)
 
 

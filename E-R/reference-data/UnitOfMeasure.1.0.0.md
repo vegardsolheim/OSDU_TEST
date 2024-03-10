@@ -55,6 +55,16 @@ Used to describe the unit of measures.
 
 ## Outgoing Relationships for UnitOfMeasure
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![UnitOfMeasure](../_diagrams/reference-data/UnitOfMeasure.1.0.0.png)
 
 

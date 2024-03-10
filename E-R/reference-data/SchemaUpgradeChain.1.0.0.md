@@ -33,6 +33,16 @@ Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to whic
 
 ## Outgoing Relationships for SchemaUpgradeChain
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SchemaUpgradeChain](../_diagrams/reference-data/SchemaUpgradeChain.1.0.0.png)
 
 

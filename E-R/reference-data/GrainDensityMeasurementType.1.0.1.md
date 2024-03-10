@@ -27,6 +27,16 @@ The type of measurement used to calculate the mass of solid material within a sa
 
 ## Outgoing Relationships for GrainDensityMeasurementType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![GrainDensityMeasurementType](../_diagrams/reference-data/GrainDensityMeasurementType.1.0.1.png)
 
 

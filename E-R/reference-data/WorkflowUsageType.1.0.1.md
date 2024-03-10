@@ -27,6 +27,16 @@ Describes the workflows that the technical assurance value is valid or not valid
 
 ## Outgoing Relationships for WorkflowUsageType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![WorkflowUsageType](../_diagrams/reference-data/WorkflowUsageType.1.0.1.png)
 
 

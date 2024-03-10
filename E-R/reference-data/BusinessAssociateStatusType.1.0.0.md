@@ -26,6 +26,16 @@ The current status of the Business Associate, such as Active, In Receivership, S
 
 ## Outgoing Relationships for BusinessAssociateStatusType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![BusinessAssociateStatusType](../_diagrams/reference-data/BusinessAssociateStatusType.1.0.0.png)
 
 

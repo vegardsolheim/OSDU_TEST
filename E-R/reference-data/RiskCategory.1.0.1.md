@@ -27,6 +27,16 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 
 ## Outgoing Relationships for RiskCategory
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![RiskCategory](../_diagrams/reference-data/RiskCategory.1.0.1.png)
 
 

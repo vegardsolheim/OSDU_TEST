@@ -25,6 +25,16 @@ Nature of the vertical axis in the trace data set, usually Depth or Time.  Indic
 
 ## Outgoing Relationships for SeismicDomainType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SeismicDomainType](../_diagrams/reference-data/SeismicDomainType.1.0.0.png)
 
 

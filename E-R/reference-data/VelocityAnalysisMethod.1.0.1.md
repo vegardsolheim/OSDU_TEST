@@ -27,6 +27,16 @@ The process of selecting the optimal wave speed (velocity) to stack or migrate s
 
 ## Outgoing Relationships for VelocityAnalysisMethod
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![VelocityAnalysisMethod](../_diagrams/reference-data/VelocityAnalysisMethod.1.0.1.png)
 
 

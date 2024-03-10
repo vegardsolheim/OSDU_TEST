@@ -25,6 +25,16 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
 
 ## Outgoing Relationships for SeismicBinGridType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SeismicBinGridType](../_diagrams/reference-data/SeismicBinGridType.1.0.0.png)
 
 

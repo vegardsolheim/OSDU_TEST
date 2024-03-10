@@ -26,6 +26,16 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 
 ## Outgoing Relationships for KDirectionType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![KDirectionType](../_diagrams/reference-data/KDirectionType.1.0.0.png)
 
 

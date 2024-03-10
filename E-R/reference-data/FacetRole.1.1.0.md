@@ -29,6 +29,16 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 
 ## Outgoing Relationships for FacetRole
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![FacetRole](../_diagrams/reference-data/FacetRole.1.1.0.png)
 
 

@@ -26,6 +26,16 @@ The type of vertical distance of a point in a well relative to a defined referen
 
 ## Outgoing Relationships for VerticalMeasurementPath
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![VerticalMeasurementPath](../_diagrams/reference-data/VerticalMeasurementPath.1.0.0.png)
 
 

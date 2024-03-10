@@ -26,6 +26,16 @@ FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Of
 
 ## Outgoing Relationships for FormationPressureTestType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![FormationPressureTestType](../_diagrams/reference-data/FormationPressureTestType.1.0.0.png)
 
 

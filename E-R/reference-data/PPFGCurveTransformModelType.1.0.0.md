@@ -25,6 +25,16 @@ Name of the empirical calibrated model used for pressure calculation from a petr
 
 ## Outgoing Relationships for PPFGCurveTransformModelType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![PPFGCurveTransformModelType](../_diagrams/reference-data/PPFGCurveTransformModelType.1.0.0.png)
 
 

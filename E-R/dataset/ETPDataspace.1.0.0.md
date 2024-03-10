@@ -24,6 +24,16 @@ Describes the location and attributes of a Dataspace accessible through ETP (Ene
 
 ## Outgoing Relationships for ETPDataspace
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+
+</details>
+
 ![ETPDataspace](../_diagrams/dataset/ETPDataspace.1.0.0.png)
 
 

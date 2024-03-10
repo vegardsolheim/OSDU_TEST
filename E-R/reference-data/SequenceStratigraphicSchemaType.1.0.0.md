@@ -26,6 +26,16 @@ Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is s
 
 ## Outgoing Relationships for SequenceStratigraphicSchemaType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SequenceStratigraphicSchemaType](../_diagrams/reference-data/SequenceStratigraphicSchemaType.1.0.0.png)
 
 

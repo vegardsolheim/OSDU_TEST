@@ -26,6 +26,16 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 
 ## Outgoing Relationships for SecuritySchemeType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SecuritySchemeType](../_diagrams/reference-data/SecuritySchemeType.1.0.0.png)
 
 

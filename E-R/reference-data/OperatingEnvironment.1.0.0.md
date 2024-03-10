@@ -26,6 +26,16 @@ The geographic environment in which operations occur or data is collected.
 
 ## Outgoing Relationships for OperatingEnvironment
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![OperatingEnvironment](../_diagrams/reference-data/OperatingEnvironment.1.0.0.png)
 
 

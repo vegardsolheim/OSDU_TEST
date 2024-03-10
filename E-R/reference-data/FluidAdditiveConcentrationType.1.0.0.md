@@ -26,6 +26,16 @@ Fluid Additive Concentration Type - Percentage concentration of additive in flui
 
 ## Outgoing Relationships for FluidAdditiveConcentrationType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![FluidAdditiveConcentrationType](../_diagrams/reference-data/FluidAdditiveConcentrationType.1.0.0.png)
 
 

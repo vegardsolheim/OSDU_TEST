@@ -26,6 +26,16 @@ The super class of Depositional Environment, referred to by DepositionalEnvironm
 
 ## Outgoing Relationships for DepositionalGrossEnvironment
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![DepositionalGrossEnvironment](../_diagrams/reference-data/DepositionalGrossEnvironment.1.0.0.png)
 
 

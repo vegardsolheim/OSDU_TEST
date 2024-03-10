@@ -45,6 +45,16 @@ A reservoir is a subsurface rock formation which 1) is a volume of porous and pe
 
 ## Outgoing Relationships for Reservoir
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+
+</details>
+
 ![Reservoir](../_diagrams/master-data/Reservoir.1.1.0.png)
 
 

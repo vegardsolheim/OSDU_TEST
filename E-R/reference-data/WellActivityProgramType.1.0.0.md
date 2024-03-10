@@ -26,6 +26,16 @@ Type of well activity program. Can be "Primary" or "Contingency"
 
 ## Outgoing Relationships for WellActivityProgramType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![WellActivityProgramType](../_diagrams/reference-data/WellActivityProgramType.1.0.0.png)
 
 

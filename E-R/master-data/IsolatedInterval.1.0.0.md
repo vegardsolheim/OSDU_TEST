@@ -42,6 +42,16 @@ A hydraulic/pressure isolated interval in one or more Wellbores that functions t
 
 ## Outgoing Relationships for IsolatedInterval
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.1.0.png) |
+
+</details>
+
 ![IsolatedInterval](../_diagrams/master-data/IsolatedInterval.1.0.0.png)
 
 

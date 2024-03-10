@@ -26,6 +26,16 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
 
 ## Outgoing Relationships for GrainSizeClassificationScheme
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![GrainSizeClassificationScheme](../_diagrams/reference-data/GrainSizeClassificationScheme.1.0.0.png)
 
 

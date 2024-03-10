@@ -26,6 +26,16 @@ The set of outcome types from a completed Formation Integrity Test.
 
 ## Outgoing Relationships for FormationIntegrityTestResult
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![FormationIntegrityTestResult](../_diagrams/reference-data/FormationIntegrityTestResult.1.0.0.png)
 
 
