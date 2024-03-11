@@ -25,6 +25,17 @@ Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record cont
 
 ## Outgoing Relationships for File.SeismicHistogram
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFile](../_diagrams/FragmentRelations/AbstractFile.1.0.0.png) |
+
+</details>
+
 ![File.SeismicHistogram](../_diagrams/dataset/File.SeismicHistogram.1.0.0.png)
 
 

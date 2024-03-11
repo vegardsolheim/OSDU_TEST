@@ -38,6 +38,16 @@ A rock sample retrieved from an outcrop or Well.  It can be core, sample cut fro
 
 ## Outgoing Relationships for RockSample
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.1.0.png) |
+
+</details>
+
 ![RockSample](../_diagrams/master-data/RockSample.1.0.0.png)
 
 

@@ -40,6 +40,16 @@ Information about a single well. A well is a unique surface location from which 
 
 ## Outgoing Relationships for WellPlanningWell
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+
+</details>
+
 ![WellPlanningWell](../_diagrams/master-data/WellPlanningWell.1.1.0.png)
 
 

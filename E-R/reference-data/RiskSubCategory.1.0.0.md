@@ -28,6 +28,16 @@ The reference values for risk sub-categories following the WITSML standard.
 
 ## Outgoing Relationships for RiskSubCategory
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![RiskSubCategory](../_diagrams/reference-data/RiskSubCategory.1.0.0.png)
 
 

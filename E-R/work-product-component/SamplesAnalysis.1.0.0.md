@@ -33,6 +33,18 @@ Attributes needed to find and retrieve the analysis of one particular rock or fl
 
 ## Outgoing Relationships for SamplesAnalysis
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.2.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+| ![AbstractWPCActivity](../_diagrams/FragmentRelations/AbstractWPCActivity.1.2.1.png) |
+
+</details>
+
 ![SamplesAnalysis](../_diagrams/work-product-component/SamplesAnalysis.1.0.0.png)
 
 

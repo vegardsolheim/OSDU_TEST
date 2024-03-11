@@ -54,6 +54,16 @@ PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy o
 
 ## Outgoing Relationships for PropertyType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![PropertyType](../_diagrams/reference-data/PropertyType.1.0.0.png)
 
 

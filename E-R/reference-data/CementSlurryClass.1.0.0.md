@@ -26,6 +26,16 @@ Cement slurry classes from Class A-H and unique blends like Diacell, Microsphere
 
 ## Outgoing Relationships for CementSlurryClass
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![CementSlurryClass](../_diagrams/reference-data/CementSlurryClass.1.0.0.png)
 
 

@@ -26,6 +26,16 @@ Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation
 
 ## Outgoing Relationships for OrderingCriteriaType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![OrderingCriteriaType](../_diagrams/reference-data/OrderingCriteriaType.1.0.0.png)
 
 

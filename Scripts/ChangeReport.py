@@ -699,7 +699,7 @@ class ChangeReport(object):
         SchemaInfo.reset()
         SchemaInfo.load_schema_status_dictionary()
         self.dependencies = dependencies
-        self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
+        ChangeReport.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
         print(f'ChangeReport.COMMUNITY: {str(self.COMMUNITY)}')
         self.report_dir = os.path.dirname(self.get_change_report_path())
         self.last_upd = Constants.MILESTONE_LAST_DATE
@@ -709,7 +709,7 @@ class ChangeReport(object):
         self.baseline_schemas = {}
         self.local_schemas = {}
         self.lines = ['[[_TOC_]]', '', '# Change Report']
-        if self.COMMUNITY is not None:
+        if ChangeReport.COMMUNITY is not None:
             print('\nPreparing Change Report...')
             MigrationGuide.reset()
             community_repo = CommunityRepo()
@@ -726,11 +726,11 @@ class ChangeReport(object):
         Logger.stage_info_pop()
 
     def __load_reference_schema_paths(self):
-        path = os.path.join(self.COMMUNITY, *Constants.LOAD_PATH, Constants.LOAD_SEQUENCE)
+        path = str(os.path.join(ChangeReport.COMMUNITY, *Constants.LOAD_PATH, Constants.LOAD_SEQUENCE))
         load_seq = Utility.load_json(path)
         for item in load_seq:
             kind = item.get(Constants.SYS_KIND).replace(self.AUTHORITY_VARIABLE, Constants.DEFAULT_KIND_AUTHORITY)
-            path = os.path.join(self.COMMUNITY, Constants.LOAD_PATH[0], item.get('relativePath'))
+            path = str(os.path.join(ChangeReport.COMMUNITY, Constants.LOAD_PATH[0], item.get('relativePath')))
             if os.path.isfile(path):
                 self.baseline_schemas[kind] = path
 
@@ -761,7 +761,6 @@ class ChangeReport(object):
             if gty != last_gty:
                 self.lines.extend(['', f'# `{gty}` Schemas', '', self.TBL_FMT.format(*self.TBL_HEADERS),
                                    self.TBL_FMT.format(*self.TBL_SEP)])
-
                 last_gty = gty
             fixed_kind = self.__hyperlinked_kind(e_to_md, kind, self.report_dir_w_date)
             if kind in self.baseline_schemas:
@@ -883,6 +882,8 @@ class ChangeReport(object):
                     print(f'Updated {l_path}')
 
     def __analyse(self, kind: str, schema: dict) -> str:
+        if Constants.is_generic_entity_type(kind):
+            return 'Original version 1.0.0 frozen'
         self.home_group_type = EntityInfo.from_kind(kind).group_type
         b_schema = Utility.load_json(self.baseline_schemas[kind])
         self.__swap_file_with_kind_reference(schema)

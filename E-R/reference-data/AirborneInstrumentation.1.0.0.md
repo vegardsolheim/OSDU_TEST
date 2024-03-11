@@ -26,6 +26,16 @@ The instruments or equipment used to measure the specified flying height. This c
 
 ## Outgoing Relationships for AirborneInstrumentation
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![AirborneInstrumentation](../_diagrams/reference-data/AirborneInstrumentation.1.0.0.png)
 
 

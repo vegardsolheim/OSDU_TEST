@@ -27,6 +27,16 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 
 ## Outgoing Relationships for LogCurveFamily
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![LogCurveFamily](../_diagrams/reference-data/LogCurveFamily.1.1.0.png)
 
 

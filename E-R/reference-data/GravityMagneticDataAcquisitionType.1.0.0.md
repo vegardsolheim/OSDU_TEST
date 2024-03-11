@@ -27,6 +27,16 @@ This could be one or several acquisition types that were acquired simultaneously
 
 ## Outgoing Relationships for GravityMagneticDataAcquisitionType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![GravityMagneticDataAcquisitionType](../_diagrams/reference-data/GravityMagneticDataAcquisitionType.1.0.0.png)
 
 

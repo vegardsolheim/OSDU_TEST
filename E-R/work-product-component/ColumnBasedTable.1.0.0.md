@@ -35,6 +35,17 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 
 ## Outgoing Relationships for ColumnBasedTable
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.0.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.0.0.png) |
+
+</details>
+
 ![ColumnBasedTable](../_diagrams/work-product-component/ColumnBasedTable.1.0.0.png)
 
 

@@ -26,6 +26,16 @@ The reference value type describing a record's overall suitability for general b
 
 ## Outgoing Relationships for TechnicalAssuranceType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![TechnicalAssuranceType](../_diagrams/reference-data/TechnicalAssuranceType.1.0.0.png)
 
 
@@ -160,6 +170,7 @@ The reference value type describing a record's overall suitability for general b
 | Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | TechnicalAssuranceTypeID | one |  |
 | Referred to by | [AbstractTechnicalAssurance.1.1.0](../abstract/AbstractTechnicalAssurance.1.1.0.md) | TechnicalAssuranceTypeID | one |  |
 | Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | TechnicalAssuranceTypeID | one |  |
+| Referred to by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | data.TechnicalAssuranceTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

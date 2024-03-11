@@ -26,6 +26,16 @@ The textual label of a grain size classification interval. GrainSizeClassificati
 
 ## Outgoing Relationships for GrainSizeClassification
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![GrainSizeClassification](../_diagrams/reference-data/GrainSizeClassification.1.0.0.png)
 
 

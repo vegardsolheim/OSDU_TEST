@@ -26,6 +26,16 @@ The base fluid type of the Mud/Drilling Fluid in well at time of the Formation I
 
 ## Outgoing Relationships for MudBaseType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![MudBaseType](../_diagrams/reference-data/MudBaseType.1.0.0.png)
 
 

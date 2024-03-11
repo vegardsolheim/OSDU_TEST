@@ -37,6 +37,18 @@ System-level object containing business and technical metadata for an external O
 
 ## Outgoing Relationships for ConnectedSourceRegistryEntry
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+| ![AbstractProject](../_diagrams/FragmentRelations/AbstractProject.1.0.0.png) |
+| ![AbstractProjectActivity](../_diagrams/FragmentRelations/AbstractProjectActivity.1.2.0.png) |
+
+</details>
+
 ![ConnectedSourceRegistryEntry](../_diagrams/master-data/ConnectedSourceRegistryEntry.1.4.0.png)
 
 

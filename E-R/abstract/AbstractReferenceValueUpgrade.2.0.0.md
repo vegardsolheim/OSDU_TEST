@@ -4,16 +4,43 @@
 
 [[_TOC_]]
 
-# AbstractReferenceValueUpgrade [Status: Pending]
+# AbstractReferenceValueUpgrade [Status: Accepted]
 Schema for reference-value upgrade usages and value look-up tables.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferenceValueUpgrade:2.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23.1, tag v0.26.1
 * **Migration Guide (M23.1)** [`osdu:wks:AbstractReferenceValueUpgrade:1.0.0` &rarr; `osdu:wks:AbstractReferenceValueUpgrade:2.0.0`](../../Guides/MigrationGuides/M23.1/abstract--AbstractReferenceValueUpgrade.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractReferenceValueUpgrade.2.0.0.xlsx](../../Proposals/abstract/AbstractReferenceValueUpgrade.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractReferenceValueUpgrade.2.0.0.json](../../Authoring/abstract/AbstractReferenceValueUpgrade.2.0.0.json)
 * Link to &rarr; [Generated Schema AbstractReferenceValueUpgrade.2.0.0.json](../../Generated/abstract/AbstractReferenceValueUpgrade.2.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractReferenceValueUpgrade.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractReferenceValueUpgrade.2.0.0.json)
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# E-R Diagrams AbstractReferenceValueUpgrade
+
+
+## Outgoing Relationships for AbstractReferenceValueUpgrade
+
+![AbstractReferenceValueUpgrade](../_diagrams/abstract/AbstractReferenceValueUpgrade.2.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## AbstractReferenceValueUpgrade Referenced by other Entities
+
+![AbstractReferenceValueUpgrade](../_diagrams/abstract/AbstractReferenceValueUpgrade.2.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

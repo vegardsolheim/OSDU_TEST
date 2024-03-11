@@ -40,6 +40,16 @@ A legal or administrative body, institution, or company, or any of its divisions
 
 ## Outgoing Relationships for Organisation
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.0.0.png) |
+
+</details>
+
 ![Organisation](../_diagrams/master-data/Organisation.1.1.0.png)
 
 

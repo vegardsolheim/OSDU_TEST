@@ -27,6 +27,16 @@ The template for SEG-Y trace header mappings to facilitate SEG-Y trace header pa
 
 ## Outgoing Relationships for SEGY-HeaderMappingTemplate
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SEGY-HeaderMappingTemplate](../_diagrams/reference-data/SEGY-HeaderMappingTemplate.1.0.0.png)
 
 

@@ -26,6 +26,16 @@ An external unit quantity definition to map to a platform standard UnitQuantity 
 
 ## Outgoing Relationships for ExternalUnitQuantity
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![ExternalUnitQuantity](../_diagrams/reference-data/ExternalUnitQuantity.1.0.0.png)
 
 

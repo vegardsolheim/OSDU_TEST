@@ -25,6 +25,16 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 
 ## Outgoing Relationships for TubularUmbilicalServiceType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![TubularUmbilicalServiceType](../_diagrams/reference-data/TubularUmbilicalServiceType.1.0.0.png)
 
 

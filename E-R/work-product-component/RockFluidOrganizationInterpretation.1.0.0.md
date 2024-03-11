@@ -35,6 +35,17 @@ A collection of RockFluid unit interpretations which are part of a same organiza
 
 ## Outgoing Relationships for RockFluidOrganizationInterpretation
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.0.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.0.0.png) |
+
+</details>
+
 ![RockFluidOrganizationInterpretation](../_diagrams/work-product-component/RockFluidOrganizationInterpretation.1.0.0.png)
 
 

@@ -26,6 +26,16 @@ A status attribute of the Cement plug (whether it is installed in place or has s
 
 ## Outgoing Relationships for CementPlugStatusType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![CementPlugStatusType](../_diagrams/reference-data/CementPlugStatusType.1.0.0.png)
 
 

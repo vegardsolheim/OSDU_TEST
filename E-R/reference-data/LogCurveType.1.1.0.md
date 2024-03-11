@@ -28,6 +28,16 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 
 ## Outgoing Relationships for LogCurveType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![LogCurveType](../_diagrams/reference-data/LogCurveType.1.1.0.png)
 
 

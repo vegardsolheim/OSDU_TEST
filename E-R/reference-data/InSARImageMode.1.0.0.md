@@ -26,6 +26,16 @@ The reference value type defining the radar imaging mode utilised for image acqu
 
 ## Outgoing Relationships for InSARImageMode
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![InSARImageMode](../_diagrams/reference-data/InSARImageMode.1.0.0.png)
 
 

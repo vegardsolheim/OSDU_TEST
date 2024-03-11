@@ -27,6 +27,17 @@ The dataset representation for optimized seismic access to the OpenZGY framework
 
 ## Outgoing Relationships for FileCollection.Slb.OpenZGY
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFileCollection](../_diagrams/FragmentRelations/AbstractFileCollection.1.0.0.png) |
+
+</details>
+
 ![FileCollection.Slb.OpenZGY](../_diagrams/dataset/FileCollection.Slb.OpenZGY.1.1.0.png)
 
 

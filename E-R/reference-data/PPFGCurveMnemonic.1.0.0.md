@@ -25,6 +25,16 @@ The mnemonic of the PPFG Curve is the value as received either from Raw Provider
 
 ## Outgoing Relationships for PPFGCurveMnemonic
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![PPFGCurveMnemonic](../_diagrams/reference-data/PPFGCurveMnemonic.1.0.0.png)
 
 

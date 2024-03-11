@@ -26,6 +26,16 @@ Fluid density measurement methods whether downhole or surface, automatic or manu
 
 ## Outgoing Relationships for FluidDensityMeasurementMethod
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![FluidDensityMeasurementMethod](../_diagrams/reference-data/FluidDensityMeasurementMethod.1.0.0.png)
 
 

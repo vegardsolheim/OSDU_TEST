@@ -26,6 +26,16 @@ An enumeration for column shape types based on RESQML, i.e. triangular, quadrila
 
 ## Outgoing Relationships for ColumnShapeType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![ColumnShapeType](../_diagrams/reference-data/ColumnShapeType.1.0.0.png)
 
 

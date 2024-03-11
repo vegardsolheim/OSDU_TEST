@@ -26,6 +26,16 @@ the reference value type defining the orbit or flight direction of the satellite
 
 ## Outgoing Relationships for SatelliteGeometry
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SatelliteGeometry](../_diagrams/reference-data/SatelliteGeometry.1.0.0.png)
 
 

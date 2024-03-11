@@ -68,6 +68,7 @@ class Constants(object):
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
+    FRAGMENT_RELATIONS = 'FragmentRelations'
     CHANGE_REPORTS_FOLDER = '_ChangeReports'
     CHANGE_REPORT_PREFIX = 'ChangeReport'
     GEO_JSON_FEATURES = 'features'
@@ -306,7 +307,18 @@ class Constants(object):
         return fmt.format(type_expression)
 
     @staticmethod
-    def unpack_pattern(in_pattern: str) -> Tuple[list, list]:
+    def unpack_pattern_to_type_list(in_pattern: Union[str, None]) -> list[str]:
+        """Given a regex pattern string or None :return a list of group-type--EntityType list"""
+        group_types, entity_types = Constants.unpack_pattern(in_pattern)
+        result = []
+        for i, gt in enumerate(group_types):
+            result.append(f'{gt}{Constants.SEPARATOR_UNESCAPED}{entity_types[i]}')
+        return result
+
+    @staticmethod
+    def unpack_pattern(in_pattern: Union[str, None]) -> Tuple[list, list]:
+        """in_patter None or pattern
+        :returns Tuple[group_types[], entity_types[]] or empty lists"""
         group_types = []
         entity_types = []
         if in_pattern is None or in_pattern in [Constants.ANY_KIND_PATTERN,
@@ -539,6 +551,15 @@ class Constants(object):
         return ''
 
     @staticmethod
+    def kind_from_entity_version(entity_version: str) -> str:
+        """given a key into the EntityDependencies dictionary :return the corresponding schema kind or '' on error"""
+        evp = entity_version.split(Constants.SEPARATOR_UNESCAPED, maxsplit=1)
+        path = os.path.sep.join(evp)
+        if not path.endswith(Constants.JSON_EXTENSION):
+            path += Constants.JSON_EXTENSION
+        return Constants.__entity_or_kind(path, 'kind')
+
+    @staticmethod
     def entity_version_from_kind(kind: str) -> str:
         """given a kind, return the semantic versioned entity-name (without group-type) in file name notation
         (: replaced by .)"""
@@ -597,6 +618,8 @@ class Constants(object):
     def doc_abstractions() -> dict:
         abstractions = copy.deepcopy(Constants.ABSTRACTIONS)
         abstractions['AbstractMaster'] = 'MasterData'
+        abstractions['AbstractWorkProductComponent'] = 'WorkProductComponent'
+        abstractions['AbstractCommonResources'] = 'CommonResources'
         return abstractions
 
     @staticmethod
@@ -613,10 +636,12 @@ class Constants(object):
                                                                              Constants.WPC_GROUP_TYPE]]
 
     @staticmethod
-    def is_generic_entity_type(kind_of_entity_name: str) -> bool:
-        if ':' in kind_of_entity_name:
-            entity_name = Constants.kind_to_entity_name(kind_of_entity_name)
-            return entity_name in Constants.generic_group_type_entity_names()
+    def is_generic_entity_type(kind_or_entity_name: str) -> bool:
+        if ':' in kind_or_entity_name:
+            entity_name = Constants.kind_to_entity_name(kind_or_entity_name)
+        else:
+            entity_name = Constants.entity_name_from_entity_version(kind_or_entity_name)
+        return entity_name in Constants.generic_group_type_entity_names()
 
     @staticmethod
     def get_proposal_path(path: str) -> Union[str, None]:

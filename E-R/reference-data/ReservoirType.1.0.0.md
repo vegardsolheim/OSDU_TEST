@@ -27,6 +27,16 @@ The type of hydrocarbon reservoir described (Could be conventional or oil sands 
 
 ## Outgoing Relationships for ReservoirType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![ReservoirType](../_diagrams/reference-data/ReservoirType.1.0.0.png)
 
 

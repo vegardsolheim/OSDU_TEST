@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# ReferenceValueUpgradeLookUp [Status: Pending]
+# ReferenceValueUpgradeLookUp [Status: Accepted]
 ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: osdu
 * Reference value type, governance model: LOCAL
@@ -17,6 +17,43 @@ ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated
 * Link to &rarr; [Generated Schema ReferenceValueUpgradeLookUp.2.0.0.json](../../Generated/reference-data/ReferenceValueUpgradeLookUp.2.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ReferenceValueUpgradeLookUp.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReferenceValueUpgradeLookUp.2.0.0.json)
 * Link to &rarr; [Example Record ReferenceValueUpgradeLookUp.2.0.0.json](../../Examples/reference-data/ReferenceValueUpgradeLookUp.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# E-R Diagrams ReferenceValueUpgradeLookUp
+
+
+## Outgoing Relationships for ReferenceValueUpgradeLookUp
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
+![ReferenceValueUpgradeLookUp](../_diagrams/reference-data/ReferenceValueUpgradeLookUp.2.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## ReferenceValueUpgradeLookUp Referenced by other Entities
+
+![ReferenceValueUpgradeLookUp](../_diagrams/reference-data/ReferenceValueUpgradeLookUp.2.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

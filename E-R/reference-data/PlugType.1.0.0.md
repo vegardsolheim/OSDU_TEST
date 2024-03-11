@@ -28,6 +28,16 @@ Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 
 ## Outgoing Relationships for PlugType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![PlugType](../_diagrams/reference-data/PlugType.1.0.0.png)
 
 

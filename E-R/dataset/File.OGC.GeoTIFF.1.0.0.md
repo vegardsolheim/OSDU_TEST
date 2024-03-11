@@ -25,6 +25,17 @@ File.OGC.GeoTIFF represents a standard, tagged image file format defined by the 
 
 ## Outgoing Relationships for File.OGC.GeoTIFF
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFile](../_diagrams/FragmentRelations/AbstractFile.1.0.0.png) |
+
+</details>
+
 ![File.OGC.GeoTIFF](../_diagrams/dataset/File.OGC.GeoTIFF.1.0.0.png)
 
 

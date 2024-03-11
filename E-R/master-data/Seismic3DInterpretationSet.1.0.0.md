@@ -35,6 +35,17 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 
 ## Outgoing Relationships for Seismic3DInterpretationSet
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.0.0.png) |
+| ![AbstractProject](../_diagrams/FragmentRelations/AbstractProject.1.0.0.png) |
+
+</details>
+
 ![Seismic3DInterpretationSet](../_diagrams/master-data/Seismic3DInterpretationSet.1.0.0.png)
 
 

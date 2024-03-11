@@ -26,6 +26,16 @@ Identifies the "Where" condition of the downtime event; i.e. which component of 
 
 ## Outgoing Relationships for DowntimeComponentType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![DowntimeComponentType](../_diagrams/reference-data/DowntimeComponentType.1.0.0.png)
 
 

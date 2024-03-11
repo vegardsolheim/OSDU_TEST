@@ -25,6 +25,16 @@ The dataset linked to a connected source.
 
 ## Outgoing Relationships for ConnectedSource.Generic
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+
+</details>
+
 ![ConnectedSource.Generic](../_diagrams/dataset/ConnectedSource.Generic.1.0.0.png)
 
 
