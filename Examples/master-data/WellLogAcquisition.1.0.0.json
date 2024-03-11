@@ -319,7 +319,9 @@
       "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
-    "LogClassID": "namespace:reference-data--WellLogClass:SomeUniqueWellLogClassID:",
+    "LogClassID": [
+      "namespace:reference-data--WellLogClass:SomeUniqueWellLogClassID:"
+    ],
     "LogRuns": [
       {
         "LogRunID": "Example LogRunID",
@@ -346,14 +348,16 @@
             "LogPassID": "Example LogPassID",
             "PassTypeID": "namespace:reference-data--WellLogPassType:SomeUniqueWellLogPassTypeID:",
             "LoggingDirectionID": "namespace:reference-data--WellLogDirection:SomeUniqueWellLogDirectionID:",
-            "SampleDomainTypeID": "namespace:reference-data--WellLogSamplingDomainType:Depth:",
-            "Flowing ConditionID": "namespace:reference-data--WellLogFlowingCondition:SomeUniqueWellLogFlowingConditionID:",
+            "IndexTypeID": "namespace:reference-data--WellLogSamplingDomainType:Depth:",
+            "FlowingConditionID": "namespace:reference-data--WellLogFlowingCondition:SomeUniqueWellLogFlowingConditionID:",
             "MinimumDepth": 12345.6,
             "MaximumDepth": 12345.6,
             "StartTime": 12345.6,
             "EndTime": 12345.6,
             "WellboreFluidTypeID": "namespace:reference-data--WellboreFluidType:Oil:",
-            "HoleTypeID": "namespace:reference-data--WellLogHoleType:SomeUniqueWellLogHoleTypeID:",
+            "HoleTypeIDs": [
+              "namespace:reference-data--WellLogHoleType:SomeUniqueWellLogHoleTypeID:"
+            ],
             "Remarks": [
               {
                 "RemarkSequenceNumber": 1,

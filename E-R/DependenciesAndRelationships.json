@@ -17586,8 +17586,8 @@
         "type": "composition"
       },
       {
-        "cardinality": "1",
-        "name": "LogClassID",
+        "cardinality": "*",
+        "name": "LogClassID[]",
         "targetEntity": "WellLogClass",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -17643,14 +17643,14 @@
       },
       {
         "cardinality": "*",
-        "name": "LogRuns[].LogPasses[].SampleDomainTypeID",
+        "name": "LogRuns[].LogPasses[].IndexTypeID",
         "targetEntity": "WellLogSamplingDomainType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "LogRuns[].LogPasses[].Flowing ConditionID",
+        "name": "LogRuns[].LogPasses[].FlowingConditionID",
         "targetEntity": "WellLogFlowingCondition",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -17664,7 +17664,7 @@
       },
       {
         "cardinality": "*",
-        "name": "LogRuns[].LogPasses[].HoleTypeID",
+        "name": "LogRuns[].LogPasses[].HoleTypeIDs[]",
         "targetEntity": "WellLogHoleType",
         "targetGroup": "reference-data",
         "type": "relation"

@@ -123,16 +123,19 @@
               "description": "The vertical measurement reference for this well logging acquisition activity. This object defines the vertical reference datum for the measured depths."
             },
             "LogClassID": {
-              "type": "string",
+              "type": "array",
               "title": "LogClass ID",
-              "description": "The classification of the well log as acquired, for example Raw, Checkshot, Production, Mud logs.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogClass:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "WellLogClass"
-                }
-              ]
+              "description": "The classification of the acquired well log e.g.  petrophysical evaluation logs (includes gamma, resistivity, density), production logs, mud logs, cement logs and intervention logs\n\nOther example can include; pressure, borehole image, and core measurements.",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogClass:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "reference-data",
+                    "EntityType": "WellLogClass"
+                  }
+                ]
+              }
             },
             "LogRuns": {
               "type": "array",
@@ -191,7 +194,7 @@
                   "WellboreFluidTypeID": {
                     "type": "string",
                     "title": "Wellbore Fluid Type ID",
-                    "description": "The type of fluid in the wellbore at time of logging \ne.g. oil based mud, water based mud, water",
+                    "description": "The type of fluid in the wellbore at time of logging \ne.g. oil based mud, water based mud, water. This property could be overridden by the LogPass wellbore fluid type.",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
@@ -235,7 +238,7 @@
                   "LogPasses": {
                     "type": "array",
                     "title": "LogPasses",
-                    "description": "Data acquisition passes within a single logging run",
+                    "description": "The logging passes within this single logging run",
                     "items": {
                       "type": "object",
                       "title": "LogPasses",
@@ -247,7 +250,7 @@
                         "PassTypeID": {
                           "type": "string",
                           "title": "Pass Type ID",
-                          "description": "The type of log pass such as Calibration Pass, Main Pass, Repeated Pass",
+                          "description": "The type of log pass such as Calibration Pass, Main Pass, Repeated Pass.",
                           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogPassType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                           "x-osdu-relationship": [
                             {
@@ -259,7 +262,7 @@
                         "LoggingDirectionID": {
                           "type": "string",
                           "title": "Logging Direction ID",
-                          "description": "The direction of logging for this log pass.\nSpecifies whether the logging information was collected in an downward or upward direction or stationary",
+                          "description": "The direction of logging for this log pass.\nSpecifies whether the logging information was collected in an downward or upward direction or stationary.",
                           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogDirection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                           "x-osdu-relationship": [
                             {
@@ -268,10 +271,10 @@
                             }
                           ]
                         },
-                        "SampleDomainTypeID": {
+                        "IndexTypeID": {
                           "type": "string",
-                          "title": "Sample Domain Type ID",
-                          "description": "The sample reference type for this log pass e.g. depth, time, counter, calendar time",
+                          "title": "Index Type ID",
+                          "description": "The index reference type for this log pass e.g. depth, time, counter, calendar time.\nIndexTypeID corresponds to WellLog data.SamplingDomainTypeID.",
                           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogSamplingDomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                           "x-osdu-relationship": [
                             {
@@ -280,10 +283,10 @@
                             }
                           ]
                         },
-                        "Flowing ConditionID": {
+                        "FlowingConditionID": {
                           "type": "string",
                           "title": "Flowing Condition ID",
-                          "description": "The flowing condition of the Wellbore during the log acquisition e.g. Static or Dynamic",
+                          "description": "The flowing condition of the wellbore during the log acquisition e.g. Static or Dynamic",
                           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogFlowingCondition:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                           "x-osdu-relationship": [
                             {
@@ -319,7 +322,7 @@
                         "WellboreFluidTypeID": {
                           "type": "string",
                           "title": "Wellbore Fluid Type ID",
-                          "description": "The type of fluid in the wellbore at time of logging e.g. oil based mud, water based mud, water.\nOnly populate this if the wellbore fluid is different to the LogRun wellbore fluid.",
+                          "description": "The type of fluid in the wellbore at time of logging  this log pass e.g. oil based mud, water based mud, water.\nOnly populate this wellbore fluid if it is different to the wellbore fluid identified in the log run.",
                           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                           "x-osdu-relationship": [
                             {
@@ -328,17 +331,20 @@
                             }
                           ]
                         },
-                        "HoleTypeID": {
-                          "type": "string",
-                          "title": "Hole Type ID",
-                          "description": "Description of the hole at type of logging this pass, for example, open hole,  cased hole, cemented hole.",
-                          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogHoleType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                          "x-osdu-relationship": [
-                            {
-                              "GroupType": "reference-data",
-                              "EntityType": "WellLogHoleType"
-                            }
-                          ]
+                        "HoleTypeIDs": {
+                          "type": "array",
+                          "title": "Hole Type IDs",
+                          "description": "The type of hole logged in this pass e.g. open hole, cased hole, cemented hole.",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogHoleType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                            "x-osdu-relationship": [
+                              {
+                                "GroupType": "reference-data",
+                                "EntityType": "WellLogHoleType"
+                              }
+                            ]
+                          }
                         },
                         "Remarks": {
                           "type": "array",

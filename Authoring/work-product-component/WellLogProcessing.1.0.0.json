@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/WellLogProcessing.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "WellLogProcessing",
-  "description": "Enter a meaningful description for WellLogProcessing.\n\nPlease do  this. \nThis is an Activity",
+  "description": "The well log processing object captures the inputs, outputs and parameters of a well log processing workflow.\nInputs typically consist of direct well log measurements and the outputs derived or interpreted data.\nFor example, neutron and density log inputs with the output of a porosity log.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

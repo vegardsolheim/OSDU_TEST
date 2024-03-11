@@ -110,7 +110,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.LogRuns[].ConveyanceMethodID" → ConveyanceMethod
 ==
-"data.LogRuns[].LogPasses[].SampleDomainTypeID" → WellLogSamplingDomainType
+"data.LogRuns[].LogPasses[].IndexTypeID" → WellLogSamplingDomainType
 "data.LogRuns[].LogPasses[].WellboreFluidTypeID" → WellboreFluidType
 ==
 "data.LogRuns[].WellboreFluidTypeID" → WellboreFluidType

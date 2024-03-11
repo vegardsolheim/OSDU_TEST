@@ -172,7 +172,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | SamplingDomainTypeID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | SamplingDomainTypeID | one |  |
 | Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | SamplingDomainTypeID | one |  |
-| Referred to by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].LogPasses[].SampleDomainTypeID | many (as array) |  |
+| Referred to by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].LogPasses[].IndexTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
