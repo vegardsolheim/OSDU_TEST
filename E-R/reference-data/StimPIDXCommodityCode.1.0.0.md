@@ -21,6 +21,43 @@ PIDX Commodity Codes associated to a Stimulation Job.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# E-R Diagrams StimPIDXCommodityCode
+
+
+## Outgoing Relationships for StimPIDXCommodityCode
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
+![StimPIDXCommodityCode](../_diagrams/reference-data/StimPIDXCommodityCode.1.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## StimPIDXCommodityCode Referenced by other Entities
+
+![StimPIDXCommodityCode](../_diagrams/reference-data/StimPIDXCommodityCode.1.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # StimPIDXCommodityCode Properties
 
 ## 1. Table of StimPIDXCommodityCode System Properties (Version 1.0.0)

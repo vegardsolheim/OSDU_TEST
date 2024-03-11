@@ -21,6 +21,43 @@ The pumping schedule Step Type that may be performed within a Simulation Stage.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# E-R Diagrams StimJobStepType
+
+
+## Outgoing Relationships for StimJobStepType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
+![StimJobStepType](../_diagrams/reference-data/StimJobStepType.1.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## StimJobStepType Referenced by other Entities
+
+![StimJobStepType](../_diagrams/reference-data/StimJobStepType.1.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # StimJobStepType Properties
 
 ## 1. Table of StimJobStepType System Properties (Version 1.0.0)

@@ -20,6 +20,44 @@ A stage treated during a Stimulation Job.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# E-R Diagrams StimulationStage
+
+
+## Outgoing Relationships for StimulationStage
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.2.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
+![StimulationStage](../_diagrams/work-product-component/StimulationStage.1.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## StimulationStage Referenced by other Entities
+
+![StimulationStage](../_diagrams/work-product-component/StimulationStage.1.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # StimulationStage Properties
 
 ## 1. Table of StimulationStage System Properties (Version 1.0.0)

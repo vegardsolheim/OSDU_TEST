@@ -21,6 +21,43 @@ The analysis methods used in a Fluid Efficiency Test for a Stimulation Job Pumpi
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# E-R Diagrams StimFETestAnalysisMethod
+
+
+## Outgoing Relationships for StimFETestAnalysisMethod
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
+![StimFETestAnalysisMethod](../_diagrams/reference-data/StimFETestAnalysisMethod.1.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## StimFETestAnalysisMethod Referenced by other Entities
+
+![StimFETestAnalysisMethod](../_diagrams/reference-data/StimFETestAnalysisMethod.1.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # StimFETestAnalysisMethod Properties
 
 ## 1. Table of StimFETestAnalysisMethod System Properties (Version 1.0.0)

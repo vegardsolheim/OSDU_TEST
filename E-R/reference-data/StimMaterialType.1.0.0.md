@@ -21,6 +21,43 @@ The types of materials that may be pumped during a Stimulation Job/Stage.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# E-R Diagrams StimMaterialType
+
+
+## Outgoing Relationships for StimMaterialType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
+![StimMaterialType](../_diagrams/reference-data/StimMaterialType.1.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## StimMaterialType Referenced by other Entities
+
+![StimMaterialType](../_diagrams/reference-data/StimMaterialType.1.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # StimMaterialType Properties
 
 ## 1. Table of StimMaterialType System Properties (Version 1.0.0)

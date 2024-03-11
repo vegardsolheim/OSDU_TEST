@@ -17,6 +17,33 @@ Usage and maximum mass or flow rates for a material used in the Stage.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# E-R Diagrams AbstractStimMaterialQuantity
+
+
+## Outgoing Relationships for AbstractStimMaterialQuantity
+
+![AbstractStimMaterialQuantity](../_diagrams/abstract/AbstractStimMaterialQuantity.1.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## AbstractStimMaterialQuantity Referenced by other Entities
+
+![AbstractStimMaterialQuantity](../_diagrams/abstract/AbstractStimMaterialQuantity.1.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # AbstractStimMaterialQuantity Properties
 
 ## Table of AbstractStimMaterialQuantity Properties (Version 1.0.0)

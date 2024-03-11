@@ -21,6 +21,43 @@ The Diversion Method used within a Stimulation Stage.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# E-R Diagrams StimJobDiversionMethod
+
+
+## Outgoing Relationships for StimJobDiversionMethod
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
+![StimJobDiversionMethod](../_diagrams/reference-data/StimJobDiversionMethod.1.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## StimJobDiversionMethod Referenced by other Entities
+
+![StimJobDiversionMethod](../_diagrams/reference-data/StimJobDiversionMethod.1.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # StimJobDiversionMethod Properties
 
 ## 1. Table of StimJobDiversionMethod System Properties (Version 1.0.0)

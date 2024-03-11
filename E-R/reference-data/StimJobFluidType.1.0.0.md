@@ -21,6 +21,43 @@ The Fluid Types and associated Sub-types which may be pumped during a Stimulatio
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# E-R Diagrams StimJobFluidType
+
+
+## Outgoing Relationships for StimJobFluidType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
+![StimJobFluidType](../_diagrams/reference-data/StimJobFluidType.1.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## StimJobFluidType Referenced by other Entities
+
+![StimJobFluidType](../_diagrams/reference-data/StimJobFluidType.1.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # StimJobFluidType Properties
 
 ## 1. Table of StimJobFluidType System Properties (Version 1.0.0)

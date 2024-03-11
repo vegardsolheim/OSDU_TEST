@@ -17,6 +17,33 @@ Properties of an additive mixed into a Drilling, Stimulation or other type of We
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# E-R Diagrams Fluid Additive
+
+
+## Outgoing Relationships for Fluid Additive
+
+![Fluid Additive](../_diagrams/abstract/AbstractFluidAdditive.1.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Fluid Additive Referenced by other Entities
+
+![Fluid Additive](../_diagrams/abstract/AbstractFluidAdditive.1.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # Fluid Additive Properties
 
 ## Table of Fluid Additive Properties (Version 1.0.0)

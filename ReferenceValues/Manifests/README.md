@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2024-03-06T09:33:22+00:00 UTC**
+**Youngest commit date for all manifests: 2024-03-11T06:37:58+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -358,7 +358,7 @@ There are some interdependencies between different reference value types, which 
 |StimJobDiversionMethod:1.0.0|OPEN|Authoring|8|`bdc4f034`|Committed|&rarr; [StimJobDiversionMethod.1.xlsx](../Authoring/StimJobDiversionMethod.1.xlsx)|&rarr; [StimJobDiversionMethod.1.json](reference-data/OPEN/StimJobDiversionMethod.1.json) [340]|<tt>2024&#8209;03&#8209;05T18:01:26</tt>|
 |StimJobFluidType:1.0.0|OPEN|Authoring|38|`bdc4f034`|Committed|&rarr; [StimJobFluidType.1.xlsx](../Authoring/StimJobFluidType.1.xlsx)|&rarr; [StimJobFluidType.1.json](reference-data/OPEN/StimJobFluidType.1.json) [341]|<tt>2024&#8209;03&#8209;05T18:01:26</tt>|
 |StimJobStepType:1.0.0|OPEN|Authoring|23|`bdc4f034`|Committed|&rarr; [StimJobStepType.1.xlsx](../Authoring/StimJobStepType.1.xlsx)|&rarr; [StimJobStepType.1.json](reference-data/OPEN/StimJobStepType.1.json) [342]|<tt>2024&#8209;03&#8209;05T18:01:26</tt>|
-|StimJobType:1.0.0|OPEN|Authoring|24|`4803b7d2`|Committed|&rarr; [StimJobType.1.xlsx](../Authoring/StimJobType.1.xlsx)|&rarr; [StimJobType.1.json](reference-data/OPEN/StimJobType.1.json) [343]|<tt>2024&#8209;03&#8209;06T09:33:22</tt>|
+|StimJobType:1.0.0|OPEN|Authoring|21|`df5d6c97`|Committed|&rarr; [StimJobType.1.xlsx](../Authoring/StimJobType.1.xlsx)|&rarr; [StimJobType.1.json](reference-data/OPEN/StimJobType.1.json) [343]|<tt>2024&#8209;03&#8209;11T06:37:58</tt>|
 |StimMaterialType:1.0.0|OPEN|Authoring|8|`4803b7d2`|Committed|&rarr; [StimMaterialType.1.xlsx](../Authoring/StimMaterialType.1.xlsx)|&rarr; [StimMaterialType.1.json](reference-data/OPEN/StimMaterialType.1.json) [344]|<tt>2024&#8209;03&#8209;06T09:33:22</tt>|
 |StimPIDXCommodityCode:1.0.0|OPEN|Authoring|31|`23186085`|Committed|&rarr; [StimPIDXCommodityCode.1.xlsx](../Authoring/StimPIDXCommodityCode.1.xlsx)|&rarr; [StimPIDXCommodityCode.1.json](reference-data/OPEN/StimPIDXCommodityCode.1.json) [345]|<tt>2024&#8209;03&#8209;06T09:18:25</tt>|
 |StimProppantAgentType:1.0.0|OPEN|Authoring|5|`4803b7d2`|Committed|&rarr; [StimProppantAgentType.1.xlsx](../Authoring/StimProppantAgentType.1.xlsx)|&rarr; [StimProppantAgentType.1.json](reference-data/OPEN/StimProppantAgentType.1.json) [346]|<tt>2024&#8209;03&#8209;06T09:33:22</tt>|

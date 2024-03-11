@@ -17,6 +17,33 @@ Defines the properties of a Proppant and it's test values.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# E-R Diagrams Proppant Agent
+
+
+## Outgoing Relationships for Proppant Agent
+
+![Proppant Agent](../_diagrams/abstract/AbstractProppantAgent.1.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Proppant Agent Referenced by other Entities
+
+![Proppant Agent](../_diagrams/abstract/AbstractProppantAgent.1.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # Proppant Agent Properties
 
 ## Table of Proppant Agent Properties (Version 1.0.0)

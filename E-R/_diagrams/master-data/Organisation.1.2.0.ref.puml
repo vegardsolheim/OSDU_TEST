@@ -89,6 +89,9 @@ All Entities including AbstractProject  →  Contractors[].ContractorOrganisatio
 All Entities including AbstractProject  →  Operator
 All Entities including AbstractProject  →  Personnel[].CompanyOrganisationID
 }
+abstract "AbstractProppantAgent" <<abstract>> {
+StimulationJob  →  MaterialCatalog[].ProppantAgents[].SupplierID
+}
 abstract "AbstractReferenceType" <<Abstraction>> {
 All Entities including AbstractReferenceType  →  NameAlias[].DefinitionOrganisationID
 }
@@ -208,6 +211,12 @@ LaboratoryIDs[]
 }
 class "SamplesAnalysis" <<work-product-component>> {
 LaboratoryIDs[]
+}
+class "StimulationJob" <<work-product-component>> {
+ContractorID
+}
+class "StimulationStage" <<work-product-component>> {
+JobStep[].Fluid.SupplierID
 }
 class "WellFluidsReport" <<work-product-component>> {
 Fluid[].CompanyID
