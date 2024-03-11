@@ -31,7 +31,7 @@
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "WellboreID"
+              "RelatedObjectID": "data.WellboreID"
             },
             "ValueExtraction": {
               "RelatedConditionMatches": [
@@ -40,7 +40,7 @@
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:RegulatoryName:$",
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:ShortName:$"
               ],
-              "RelatedConditionProperty": "NameAliases[].AliasNameTypeID",
+              "RelatedConditionProperty": "data.NameAliases[].AliasNameTypeID",
               "ValuePath": "NameAliases[].AliasName"
             }
           },
@@ -48,7 +48,7 @@
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "WellboreID"
+              "RelatedObjectID": "data.WellboreID"
             },
             "ValueExtraction": {
               "ValuePath": "VirtualProperties.DefaultName"
@@ -58,7 +58,7 @@
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "WellboreID"
+              "RelatedObjectID": "data.WellboreID"
             },
             "ValueExtraction": {
               "ValuePath": "FacilityName"
@@ -87,7 +87,7 @@
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Organisation:1.",
-              "RelatedObjectID": "TechnicalAssurances[].Reviewers[].OrganisationID"
+              "RelatedObjectID": "data.TechnicalAssurances[].Reviewers[].OrganisationID"
             },
             "ValueExtraction": {
               "ValuePath": "OrganisationName"

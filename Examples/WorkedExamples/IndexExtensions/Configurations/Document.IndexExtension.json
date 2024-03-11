@@ -30,11 +30,11 @@
           {
             "RelatedObjectsSpec": {
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "LineageAssertions[].ID",
+              "RelatedObjectID": "data.LineageAssertions[].ID",
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+$"
               ],
-              "RelatedConditionProperty": "LineageAssertions[].ID"
+              "RelatedConditionProperty": "data.LineageAssertions[].ID"
             },
             "ValueExtraction": {
               "ValuePath": "FacilityName"
@@ -43,11 +43,11 @@
           {
             "RelatedObjectsSpec": {
               "RelatedObjectKind": "osdu:wks:master-data--Well:1.",
-              "RelatedObjectID": "LineageAssertions[].ID",
+              "RelatedObjectID": "data.LineageAssertions[].ID",
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+$"
               ],
-              "RelatedConditionProperty": "LineageAssertions[].ID"
+              "RelatedConditionProperty": "data.LineageAssertions[].ID"
             },
             "ValueExtraction": {
               "ValuePath": "FacilityName"
