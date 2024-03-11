@@ -72,7 +72,7 @@ The configuration adds three new queryable properties to the index for master-da
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:reference-data--FacilityEventType:Spud:$"
               ],
-              "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
+              "RelatedConditionProperty": "data.FacilityEvents[].FacilityEventTypeID",
               "ValuePath": "FacilityEvents[].EffectiveDateTime"
             }
           }
@@ -110,7 +110,7 @@ The configuration adds three new queryable properties to the index for master-da
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:CommonName:$",
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:ShortName:$"
               ],
-              "RelatedConditionProperty": "NameAliases[].AliasNameTypeID",
+              "RelatedConditionProperty": "data.NameAliases[].AliasNameTypeID",
               "ValuePath": "NameAliases[].AliasName"
             }
           }
@@ -142,12 +142,12 @@ The configuration adds three new queryable properties to the index for master-da
           {
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
-              "RelatedObjectID": "GeoContexts[].GeoPoliticalEntityID",
+              "RelatedObjectID": "data.GeoContexts[].GeoPoliticalEntityID",
               "RelatedObjectKind": "osdu:wks:master-data--GeoPoliticalEntity:1.",
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:reference-data--GeoPoliticalEntityType:Country:$"
               ],
-              "RelatedConditionProperty": "GeoContexts[].GeoTypeID"
+              "RelatedConditionProperty": "data.GeoContexts[].GeoTypeID"
             },
             "ValueExtraction": {
               "ValuePath": "GeoPoliticalEntityName"
@@ -198,7 +198,7 @@ The configuration adds three new queryable properties to the index for master-da
           {
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
-              "RelatedObjectID": "WellID",
+              "RelatedObjectID": "data.WellID",
               "RelatedObjectKind": "osdu:wks:master-data--Well:1."
             },
             "ValueExtraction": {
@@ -235,7 +235,7 @@ The configuration adds three new queryable properties to the index for master-da
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:reference-data--FacilityEventType:Spud:$"
               ],
-              "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
+              "RelatedConditionProperty": "data.FacilityEvents[].FacilityEventTypeID",
               "ValuePath": "FacilityEvents[].EffectiveDateTime"
             }
           }
@@ -267,7 +267,7 @@ The configuration adds three new queryable properties to the index for master-da
           {
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ParentToChildren",
-              "RelatedObjectID": "WellboreID",
+              "RelatedObjectID": "data.WellboreID",
               "RelatedObjectKind": "osdu:wks:work-product-component--WellLog:1."
             },
             "ValueExtraction": {
@@ -317,7 +317,7 @@ WellLog index extensions for three properties:
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "WellboreID"
+              "RelatedObjectID": "data.WellboreID"
             },
             "ValueExtraction": {
               "RelatedConditionMatches": [
@@ -326,7 +326,7 @@ WellLog index extensions for three properties:
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:RegulatoryName:$",
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:ShortName:$"
               ],
-              "RelatedConditionProperty": "NameAliases[].AliasNameTypeID",
+              "RelatedConditionProperty": "data.NameAliases[].AliasNameTypeID",
               "ValuePath": "NameAliases[].AliasName"
             }
           },
@@ -334,7 +334,7 @@ WellLog index extensions for three properties:
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "WellboreID"
+              "RelatedObjectID": "data.WellboreID"
             },
             "ValueExtraction": {
               "ValuePath": "VirtualProperties.DefaultName"
@@ -344,7 +344,7 @@ WellLog index extensions for three properties:
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "WellboreID"
+              "RelatedObjectID": "data.WellboreID"
             },
             "ValueExtraction": {
               "ValuePath": "FacilityName"
@@ -407,7 +407,7 @@ WellLog index extensions for three properties:
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
               "RelatedObjectKind": "osdu:wks:master-data--Organisation:1.",
-              "RelatedObjectID": "TechnicalAssurances[].Reviewers[].OrganisationID"
+              "RelatedObjectID": "data.TechnicalAssurances[].Reviewers[].OrganisationID"
             },
             "ValueExtraction": {
               "ValuePath": "OrganisationName"
@@ -448,11 +448,11 @@ document.".
           {
             "RelatedObjectsSpec": {
               "RelatedObjectKind": "osdu:wks:master-data--Wellbore:1.",
-              "RelatedObjectID": "LineageAssertions[].ID",
+              "RelatedObjectID": "data.LineageAssertions[].ID",
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+$"
               ],
-              "RelatedConditionProperty": "LineageAssertions[].ID"
+              "RelatedConditionProperty": "data.LineageAssertions[].ID"
             },
             "ValueExtraction": {
               "ValuePath": "FacilityName"
@@ -461,11 +461,11 @@ document.".
           {
             "RelatedObjectsSpec": {
               "RelatedObjectKind": "osdu:wks:master-data--Well:1.",
-              "RelatedObjectID": "LineageAssertions[].ID",
+              "RelatedObjectID": "data.LineageAssertions[].ID",
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+$"
               ],
-              "RelatedConditionProperty": "LineageAssertions[].ID"
+              "RelatedConditionProperty": "data.LineageAssertions[].ID"
             },
             "ValueExtraction": {
               "ValuePath": "FacilityName"
