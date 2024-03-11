@@ -54612,6 +54612,13 @@
         "type": "relation"
       },
       {
+        "cardinality": "1",
+        "name": "ReservoirSegmentID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
         "cardinality": "*",
         "name": "MaterialUsageRateMax[]",
         "targetEntity": "AbstractStimMaterialQuantity.1.0.0",

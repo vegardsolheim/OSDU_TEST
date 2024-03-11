@@ -68,6 +68,8 @@ class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "Reservoir" <<master-data>>
 "StimulationStage" --> "1" "Reservoir" : "ReservoirID"
+class "ReservoirSegment" <<master-data>>
+"StimulationStage" --> "1" "ReservoirSegment" : "ReservoirSegmentID"
 class "WellActivity" <<master-data>>
 "StimulationStage" --> "1" "WellActivity" : "WellActivityID"
 class "Wellbore" <<master-data>>

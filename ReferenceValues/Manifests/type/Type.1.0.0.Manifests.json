@@ -42167,7 +42167,7 @@
       },
       "data": {
         "Name": "StimulationStage",
-        "Description": "A stage treated during a Stimulation Job.",
+        "Description": "A Stage treated during a Stimulation Job.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/StimulationStage.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--StimulationStage:1.0.0",
@@ -42199,7 +42199,7 @@
       },
       "data": {
         "Name": "StimulationStage.1",
-        "Description": "A stage treated during a Stimulation Job.",
+        "Description": "A Stage treated during a Stimulation Job.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/StimulationStage.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--StimulationStage:1.0.0",

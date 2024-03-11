@@ -6,7 +6,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/StimulationStage.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Stimulation Stage",
-  "description": "A stage treated during a Stimulation Job.",
+  "description": "A Stage treated during a Stimulation Job.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
@@ -39,11 +39,6 @@
     {
       "type": "object",
       "properties": {
-        "#REF!": {
-          "type": "string",
-          "title": "#REF!",
-          "description": "#REF!"
-        },
         "WellboreID": {
           "type": "string",
           "title": "Wellbore ID",
@@ -1286,6 +1281,12 @@
           "description": "Identifier to the Reservoir stimulated in the Job Stage",
           "x-osdu-existing-standard": "Y",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Reservoir:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ReservoirSegmentID": {
+          "type": "string",
+          "title": "Reservoir Segment ID",
+          "description": "Identifier to the Reservoir Segment stimulated in the Job Stage",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ReservoirSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "FormationTopMeasuredDepth": {
           "type": "number",
@@ -2757,7 +2758,6 @@
         }
       },
       "required": [
-        "#REF!",
         "WellboreID"
       ]
     }

@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # StimulationStage [Status: Pending]
-A stage treated during a Stimulation Job.
+A Stage treated during a Stimulation Job.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--StimulationStage:1.0.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M23.1, tag v0.26.1
@@ -213,7 +213,6 @@ A stage treated during a Stimulation Job.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.#REF!| |string|required|#REF!|#REF!|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreID<br> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)| |string|required|Wellbore ID|A link to the wellbore in which the stimulation took place.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellActivityID<br> &rarr; [WellActivity](../master-data/WellActivity.1.2.0.md)| |string|optional|Well Activity ID|A link to the well activity to which this stimulation job is associated.|<code>^[\w\-\.]+:master-data\-\-WellActivity:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellActivity](../master-data/WellActivity.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StimulationJobID<br> &rarr; [StimulationJob](StimulationJob.1.0.0.md)| |string|optional|Stimulation Job ID|The SRN of the parent Stimulation Job in which the Stage was performed.|<code>^[\w\-\.]+:work-product-component\-\-StimulationJob:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StimulationJob](StimulationJob.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -443,6 +442,7 @@ A stage treated during a Stimulation Job.
 |data.WellboreMarketSetID<br> &rarr; [WellboreMarkerSet](WellboreMarkerSet.1.4.0.md)| |string|optional|Wellbore Marker Set ID|ID to the Wellbore Marker Set containing the Marker (Formation Top) that is stimulated in the Job Stage|<code>^[\w\-\.]+:work-product-component\-\-WellboreMarkerSet:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreMarkerSet](WellboreMarkerSet.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreMarkerID| |string|optional|Wellbore Marker ID|ID to the Wellbore Marker within the Wellbore Marker Set that is stimulated in the Job Stage|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReservoirID<br> &rarr; [Reservoir](../master-data/Reservoir.1.2.0.md)| |string|optional|Reservoir ID|Identifier to the Reservoir stimulated in the Job Stage|<code>^[\w\-\.]+:master-data\-\-Reservoir:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Reservoir](../master-data/Reservoir.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ReservoirSegmentID<br> &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.1.0.md)| |string|optional|Reservoir Segment ID|Identifier to the Reservoir Segment stimulated in the Job Stage|<code>^[\w\-\.]+:master-data\-\-ReservoirSegment:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationTopMeasuredDepth| |number|optional|Formation Top Measured Depth|Measured depth of the top of the formation.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationTopTrueVerticalDepth| |number|optional|Formation Top True Vertical Depth|True vertical depth of the top of the formation.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormationBottomMeasuredDepth| |number|optional|Formation Bottom Measured Depth|Measured depth of the bottom of the formation.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

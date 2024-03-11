@@ -771,7 +771,6 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "#REF!": "Example #REF!",
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "WellActivityID": "namespace:master-data--WellActivity:SomeUniqueWellActivityID:",
     "StimulationJobID": "namespace:work-product-component--StimulationJob:StimulationJob-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
@@ -1037,6 +1036,7 @@
     "WellboreMarketSetID": "namespace:work-product-component--WellboreMarkerSet:WellboreMarkerSet-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "WellboreMarkerID": "Example Wellbore Marker ID",
     "ReservoirID": "namespace:master-data--Reservoir:SomeUniqueReservoirID:",
+    "ReservoirSegmentID": "namespace:master-data--ReservoirSegment:SomeUniqueReservoirSegmentID:",
     "FormationTopMeasuredDepth": 12345.6,
     "FormationTopTrueVerticalDepth": 12345.6,
     "FormationBottomMeasuredDepth": 12345.6,
