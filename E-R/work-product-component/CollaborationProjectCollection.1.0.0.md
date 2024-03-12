@@ -24,6 +24,17 @@ Enter a meaningful description for CollaborationProjectCollection.
 
 ## Outgoing Relationships for CollaborationProjectCollection
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.2.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![CollaborationProjectCollection](../_diagrams/work-product-component/CollaborationProjectCollection.1.0.0.png)
 
 
@@ -221,13 +232,21 @@ Enter a meaningful description for CollaborationProjectCollection.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractCollaborationLifecycleEvent.1.0.0](../abstract/AbstractCollaborationLifecycleEvent.1.0.0.md) | ResourceCollectionID | one |  |
 | Referred to by | [AbstractCollaborationLifecycleEvent.1.0.0](../abstract/AbstractCollaborationLifecycleEvent.1.0.0.md) | WIPResourceCollectionID | one |  |
+| Referred to by | [CollaborationProject.1.0.0](../master-data/CollaborationProject.1.0.0.md) | TrustedCollectionID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# CollaborationProjectCollection.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [CollaborationProject.1.0.0](../master-data/CollaborationProject.1.0.0.md) | TrustedCollectionID | one |  |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

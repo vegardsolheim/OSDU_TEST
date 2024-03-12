@@ -24,6 +24,18 @@ Enter a meaningful description for CollaborationProject.
 
 ## Outgoing Relationships for CollaborationProject
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+| ![AbstractProject](../_diagrams/FragmentRelations/AbstractProject.1.0.0.png) |
+| ![AbstractProjectActivity](../_diagrams/FragmentRelations/AbstractProjectActivity.1.2.0.png) |
+
+</details>
+
 ![CollaborationProject](../_diagrams/master-data/CollaborationProject.1.0.0.png)
 
 
@@ -284,7 +296,7 @@ Enter a meaningful description for CollaborationProject.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# CollaborationProject.1.0.0 Usage
+# CollaborationProject.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

@@ -459,6 +459,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Collaboration Project**<br>
   (OSDU entity type **CollaborationProject** in group-type master-data) Description: _Enter a meaningful description for CollaborationProject._<br>
     &rarr; _OSDU types/schemas:_ [master-data--CollaborationProject](../../E-R/master-data/CollaborationProject.1.0.0.md)
+<a name="Collaboration-Project-Collection"></a>
+* **Collaboration Project Collection**<br>
+  (OSDU entity type **CollaborationProjectCollection** in group-type work-product-component) Description: _Enter a meaningful description for CollaborationProjectCollection._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--CollaborationProjectCollection](../../E-R/work-product-component/CollaborationProjectCollection.1.0.0.md)
 <a name="Collaboration-Project-Lifecycle-Status"></a>
 * **Collaboration Project Lifecycle Status**<br>
   (OSDU entity type **CollaborationProjectLifecycleStatus** in group-type reference-data) Description: _The well-known lifecycle states for a CollaborationProject._<br>

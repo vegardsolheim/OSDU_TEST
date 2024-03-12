@@ -8556,6 +8556,7 @@
   },
   "master-data--CollaborationProject.1.0.0": {
     "dependencies": [
+      "AbstractCommonResources.1.0.0",
       "AbstractMaster.1.2.0",
       "AbstractProject.1.0.0",
       "AbstractProjectActivity.1.2.0",
@@ -8576,6 +8577,13 @@
     ],
     "kind": "osdu:wks:master-data--CollaborationProject:1.0.0",
     "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
       {
         "cardinality": "1",
         "name": "allOf",
@@ -24469,6 +24477,7 @@
   },
   "reference-data--CollaborationProjectLifecycleStatus.1.0.0": {
     "dependencies": [
+      "AbstractCommonResources.1.0.0",
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "CollaborationProjectLifecycleStatus",
@@ -24481,6 +24490,13 @@
     ],
     "kind": "osdu:wks:reference-data--CollaborationProjectLifecycleStatus:1.0.0",
     "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
       {
         "cardinality": "1",
         "name": "allOf",
@@ -39511,6 +39527,7 @@
   },
   "work-product-component--CollaborationProjectCollection.1.0.0": {
     "dependencies": [
+      "AbstractCommonResources.1.0.0",
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0"
     ],
@@ -39524,6 +39541,13 @@
     ],
     "kind": "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0",
     "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
       {
         "cardinality": "1",
         "name": "allOf",
