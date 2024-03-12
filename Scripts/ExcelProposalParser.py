@@ -77,9 +77,11 @@ class ExcelProposalParser(object):
             return
         main_entities = []
         self.named_objects = {}
+        has_errors = False
         sheets = self.__get_sheets_to_process(wb)
         for sheet in sheets:
             pps = ProposalSheet(wb[sheet], sheet, self.group_type)
+            has_errors = has_errors or pps.has_errors
             if pps.sem_version == ProposalSheet.NO_VERSION:
                 self.named_objects[pps.entity_type] = pps
             else:
@@ -90,7 +92,10 @@ class ExcelProposalParser(object):
             self.pps = pps
             self.spell.context = self.current_xlsx
             self.__create_main_entity()
-            ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
+            if not has_errors:
+                ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
+            else:
+                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
         wb.close()
 
     def __get_sheets_to_process(self, wb):

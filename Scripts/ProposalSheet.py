@@ -15,8 +15,10 @@ class ProposalSheet(object):
     IGNORE_PROPERTY = [NO_STATE, 'Rejected', 'Deferred', 'Move', 'Remove']
     REJECTED = IGNORE_PROPERTY[1]
     DEFERRED = IGNORE_PROPERTY[2]
+    ERRORS = ['#VALUE!', '#REF!', '#NUM', '#N/A', '#DIV/0!', '#NAME?']
 
     def __init__(self, sheet, sheet_name, group_type):
+        self.has_errors = False
         self.sheet = sheet
         self.approval_state = self.NO_STATE
         if Utility.assert_semantic_version_number(sheet_name):
@@ -94,8 +96,11 @@ class ProposalSheet(object):
 
     def __get_cell_value_cleaned(self, column, row_no):
         cell = self.sheet.cell(row_no, column)
-        # This only works for entire cell font settings: if cell.font.strike:
-        #     value = 'strike: {}'.format(value)  # nobody reacts on this either
+        if cell.value in self.ERRORS:
+            self.has_errors = True
+            msg = f'Error (critical): {self.group_type} {self.entity_type}, in cell {str(cell)}: {cell.value}.'
+            Logger.log_error_or_warning(msg, immediate=True)
+            Logger.log_error_or_warning(msg)
         return cell.value
 
     @staticmethod
