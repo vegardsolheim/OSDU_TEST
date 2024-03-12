@@ -32,7 +32,7 @@
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:reference-data--FacilityEventType:Spud:$"
               ],
-              "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
+              "RelatedConditionProperty": "data.FacilityEvents[].FacilityEventTypeID",
               "ValuePath": "FacilityEvents[].EffectiveDateTime"
             }
           }
@@ -46,7 +46,7 @@
           {
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
-              "RelatedObjectID": "WellID",
+              "RelatedObjectID": "data.WellID",
               "RelatedObjectKind": "osdu:wks:master-data--Well:1."
             },
             "ValueExtraction": {
@@ -63,7 +63,7 @@
           {
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ParentToChildren",
-              "RelatedObjectID": "WellboreID",
+              "RelatedObjectID": "data.WellboreID",
               "RelatedObjectKind": "osdu:wks:work-product-component--WellLog:1."
             },
             "ValueExtraction": {
