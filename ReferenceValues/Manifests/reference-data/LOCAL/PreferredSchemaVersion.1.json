@@ -1203,11 +1203,10 @@
         "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:master-data--ConnectedSourceDataJob:1\".",
         "Code": "osdu:wks:master-data--ConnectedSourceDataJob:1",
         "MinimumKindVersion": "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
-        "PreferredKindVersion": "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0",
-        "MaximumKindVersion": "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0",
+        "PreferredKindVersion": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
+        "MaximumKindVersion": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA bf8ec23b.",
-        "CommitDate": "2024-01-25T15:20:00+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -1234,11 +1233,10 @@
         "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:master-data--ConnectedSourceRegistryEntry:1\".",
         "Code": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1",
         "MinimumKindVersion": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0",
-        "PreferredKindVersion": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0",
-        "MaximumKindVersion": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0",
+        "PreferredKindVersion": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0",
+        "MaximumKindVersion": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA bf8ec23b.",
-        "CommitDate": "2024-01-25T15:20:00+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -15060,11 +15058,10 @@
         "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--WellboreOpeningType:1\".",
         "Code": "osdu:wks:reference-data--WellboreOpeningType:1",
         "MinimumKindVersion": "osdu:wks:reference-data--WellboreOpeningType:1.0.0",
-        "PreferredKindVersion": "osdu:wks:reference-data--WellboreOpeningType:1.0.0",
-        "MaximumKindVersion": "osdu:wks:reference-data--WellboreOpeningType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--WellboreOpeningType:1.0.1",
+        "MaximumKindVersion": "osdu:wks:reference-data--WellboreOpeningType:1.0.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA bf8ec23b.",
-        "CommitDate": "2024-01-25T15:20:00+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet."
       }
     },
     {

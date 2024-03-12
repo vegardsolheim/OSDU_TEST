@@ -8,10 +8,11 @@ from Scripts.EntityDependencies import EntityDependencies
 
 
 class SchemaPropertyDef(object):
-    def __init__(self, property_name: str, value_type: str, related_types: set[str]):
+    def __init__(self, property_name: str, value_type: str, related_types: set[str], deprecated: bool):
         self.__name = property_name
         self.__value_type = value_type
         self.__related_types = related_types
+        self.__deprecated = deprecated
 
     def merge_related_types(self, related_types: set[str]):
         for rt in related_types:
@@ -28,6 +29,10 @@ class SchemaPropertyDef(object):
     @property
     def related_types(self) -> set[str]:
         return self.__related_types
+
+    @property
+    def deprecated(self) -> bool:
+        return self.__deprecated
 
     def __str__(self):
         return f'{self.__name} | {self.__value_type} | {" ".join(self.__related_types)}'
@@ -240,7 +245,7 @@ class RelationshipCompositionChaser(object):
             rel = ' '.join(target_types) if target_types else ''
             to_add = f'{self.__get_instance_path(cumulative_path)}|{typ}|{rel}'
             self.property_set.add(to_add)
-            pd = SchemaPropertyDef(self.__get_instance_path(cumulative_path), typ, set(target_types))
+            pd = SchemaPropertyDef(self.__get_instance_path(cumulative_path), typ, set(target_types), deprecated)
             self.__schema_properties.add_property_def(pd)
         elif typ == Constants.ARRAY:
             items = schema[Constants.ITEMS]
@@ -266,7 +271,7 @@ class RelationshipCompositionChaser(object):
             self.__process_schema_properties(cumulative_path, schema, deprecated)
         else:
             self.property_set.add(f'{self.__get_instance_path(cumulative_path)}||')
-            pd = SchemaPropertyDef(self.__get_instance_path(cumulative_path), '', set())
+            pd = SchemaPropertyDef(self.__get_instance_path(cumulative_path), '', set(), deprecated)
             self.__schema_properties.add_property_def(pd)
 
     def __process_schema_properties(self, cumulative_name: str, schema: dict, in_deprecated: bool):
@@ -424,7 +429,7 @@ class AbstractSchemaFragments(object):
                    f'{os.path.splitext(os.path.basename(path))[0]}')
             relationships = {}
             for pd in rcc.schema_properties.property_list.values():
-                if pd.related_types:
+                if pd.related_types and not pd.deprecated:
                     pn = f'{prefix}{pd.property_name}'
                     relationships[pn] = pd.related_types
                     for rt in pd.related_types:
