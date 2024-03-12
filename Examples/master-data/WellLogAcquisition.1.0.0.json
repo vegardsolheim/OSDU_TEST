@@ -319,7 +319,7 @@
       "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
-    "LogClassID": [
+    "LogClassIDs": [
       "namespace:reference-data--WellLogClass:SomeUniqueWellLogClassID:"
     ],
     "LogRuns": [

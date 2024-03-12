@@ -119,12 +119,12 @@
             },
             "VerticalMeasurement": {
               "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
-              "title": "VerticalMeasurement",
+              "title": "Vertical Measurement",
               "description": "The vertical measurement reference for this well logging acquisition activity. This object defines the vertical reference datum for the measured depths."
             },
-            "LogClassID": {
+            "LogClassIDs": {
               "type": "array",
-              "title": "LogClass ID",
+              "title": "Log Class IDs",
               "description": "The classification of the acquired well log e.g.  petrophysical evaluation logs (includes gamma, resistivity, density), production logs, mud logs, cement logs and intervention logs\n\nOther example can include; pressure, borehole image, and core measurements.",
               "items": {
                 "type": "string",

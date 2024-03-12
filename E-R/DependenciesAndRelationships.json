@@ -17587,7 +17587,7 @@
       },
       {
         "cardinality": "*",
-        "name": "LogClassID[]",
+        "name": "LogClassIDs[]",
         "targetEntity": "WellLogClass",
         "targetGroup": "reference-data",
         "type": "relation"
