@@ -92,8 +92,8 @@ Content changes (schema unchanged) [osdu:wks:reference-data--FacetRole:1.1.0](..
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [Reference value workbook FacetRole.1.1.0.xlsx](../../../ReferenceValues/Published/FacetRole.1.1.0.xlsx)
-* &rarr; [Manifest record FacetRole.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/FacetRole.1.1.0.json)
+* &rarr; [Reference value workbook FacetRole.1.1.0.xlsx](../../../ReferenceValues/Published/FacetRole.1.xlsx)
+* &rarr; [Manifest record FacetRole.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/FacetRole.1.json)
 
 [Back to TOC](#TOC)
 

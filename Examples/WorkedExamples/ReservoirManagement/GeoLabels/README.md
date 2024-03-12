@@ -317,7 +317,7 @@ the "Area":
 <details>
 <summary markdown="span">GeoLabelType manifest record for Label "Area" <code>data</code> block</summary>
 
-<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json#only.ReferenceData[0].data)</OsduImportJSON>
+<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.json#only.ReferenceData[0].data)</OsduImportJSON>
 
 ```json
 {
@@ -411,7 +411,7 @@ to `"partition-id:reference-data--UnitQuantity:none:"`.
 <details>
 <summary markdown="span">GeoLabelType manifest record for Label "GeologicalDuration" <code>data</code> block</summary>
 
-<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json#only.ReferenceData[53].data)</OsduImportJSON>
+<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.json#only.ReferenceData[53].data)</OsduImportJSON>
 
 ```json
 {
@@ -469,7 +469,7 @@ to the `BaseForConversion` unit for Time `"s"`.
 <details>
 <summary markdown="span">GeoLabelType manifest record for Label "Water.Saturation.Initial.Average" <code>data</code> block</summary>
 
-<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json#only.ReferenceData[11].data)</OsduImportJSON>
+<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.json#only.ReferenceData[11].data)</OsduImportJSON>
 
 ```json
 {
@@ -594,7 +594,7 @@ reference value lists. The GeoLabelType sets the expectations and constraints.
 <details>
 <summary markdown="span">GeoLabelType manifest record for Label "GeologicalAgeID" <code>data</code> block</summary>
 
-<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json#only.ReferenceData[59].data)</OsduImportJSON>
+<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.json#only.ReferenceData[59].data)</OsduImportJSON>
 
 ```json
 {
@@ -660,7 +660,7 @@ Sometimes GeoLabels can carry free text - in this case a human-friendly name for
 <details>
 <summary markdown="span">GeoLabelType manifest record for Label "GeologicalAgeName" <code>data</code> block</summary>
 
-<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json#only.ReferenceData[58].data)</OsduImportJSON>
+<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.json#only.ReferenceData[58].data)</OsduImportJSON>
 
 ```json
 {
@@ -721,7 +721,7 @@ Notice the following in the expandable section above:
 <details>
 <summary markdown="span">GeoLabelType manifest record for Label "IsFractured" <code>data</code> block</summary>
 
-<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.0.0.json#only.ReferenceData[68].data)</OsduImportJSON>
+<OsduImportJSON>[Open the full manifest.](../../../../ReferenceValues/Manifests/reference-data/OPEN/GeoLabelType.1.json#only.ReferenceData[68].data)</OsduImportJSON>
 
 ```json
 {
@@ -784,7 +784,7 @@ records, which are not shipped by OSDU. These are found in the
 [records/GeoLabelType.Extensions.json](./records/GeoLabelType.Extensions.json).
 
 It is good practice to share the reference values with OSDU by requesting an augmentation of the
-[GeoLabelType reference value definition workbook](../../../../ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx).
+[GeoLabelType reference value definition workbook](../../../../ReferenceValues/Authoring/GeoLabelType.1.xlsx).
 
 [Back to TOC](#TOC)
 

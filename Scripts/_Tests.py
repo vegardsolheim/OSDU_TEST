@@ -1,0 +1,206 @@
+import unittest
+import os
+from Scripts.Constants import Constants
+from Scripts.Utility import Utility
+from Scripts.TypeCatalog import TypeCatalog
+from Scripts.ManifestGenerator import ReferenceCatalogs
+from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
+from Scripts.SchemaUpgradeConfiguration import (CreateReferenceValueUpgradeResources, ReferenceValueUsage,
+                                                SchemaUpgradeConfiguration)
+from Scripts.IndexerHintsReport import IndexerHintsReport
+from Scripts.ExtractPropertyList import ExtractPropertyList, RelationshipCompositionChaser, AbstractSchemaFragments
+from Scripts.ErDiagram import SimpleErDiagram, PumlHelper
+from Scripts.Report import Report
+
+
+class SchemaUtilityUnitTest(unittest.TestCase):
+    # def __init__(self):
+    #     self.__methods_in_constants()
+    #     self.__methods_in_type_catalog()
+    #     self.__methods_in_manifest_generator_reference_catalogs()
+    #     self.__methods_in_utility()
+    #     self.__methods_in_er_diagram()
+    #     self.__extract_property_list()
+    #     self.__ref_value_proposal_wb()
+    #     self.__indexer_hints()
+    #     self.__test_ref_value_upgrade()
+    #     print('Tests passed')
+
+    @staticmethod
+    def __path(path: str) -> str:
+        if os.name == 'nt':
+            return path.replace('/', os.path.sep)
+        return path
+
+    def test_methods_in_constants(self):
+        one_kind = 'osdu:wks:master-data--Wellbore:1.5.1'
+        self.assertEqual(Constants.kind_to_entity_dependency_key(
+            'osdu:wks:AbstractAnyCrs:1.2.3'), 'abstract--AbstractAnyCrs.1.2.3')
+        self.assertEqual(Constants.kind_to_entity_dependency_key(
+            'osdu:wks:master-data--Master:2.3.4'), 'master-data--Master.2.3.4')
+        self.assertEqual(Constants.kind_to_entity_dependency_key(
+            'osdu:wks:master-data--Master.Sub:2.3.4'), 'master-data--Master.Sub.2.3.4')
+        self.assertEqual(Constants.kind_to_entity_dependency_key(
+            'osdu:wks:master-data--Master:2.3.4.x'), '')
+        self.assertEqual(Constants.path_to_entity_dependency_key(
+            'E-R/abstract/AbstractAccessControlList.1.0.0.md'), 'abstract--AbstractAccessControlList.1.0.0')
+        self.assertEqual(Constants.path_to_entity_dependency_key(
+            'E-R/master-data/Wellbore.1.5.3.md'), 'master-data--Wellbore.1.5.3')
+        self.assertEqual(Constants.path_to_entity_dependency_key(
+            'E-R/Wellbore.1.5.2.md'), '')
+        self.assertEqual(Constants.path_to_kind(
+            'E-R/abstract/AbstractAccessControlList.1.0.0.md'), 'osdu:wks:AbstractAccessControlList:1.0.0')
+        self.assertEqual(Constants.path_to_kind(
+            'E-R/master-data/Wellbore.1.5.1.md'), one_kind)
+        self.assertEqual(Constants.path_to_kind(
+            'E-R/Wellbore.1.5.1.md'), '')
+        self.assertEqual(Constants.entity_name_from_entity_version('Wellbore.1.5.1'), 'Wellbore')
+        self.assertEqual(Constants.entity_name_from_entity_version('master-data--Wellbore.1.5.1'), 'Wellbore')
+        self.assertEqual(Constants.entity_version_from_kind(one_kind), 'Wellbore.1.5.1')
+        _, _, gt_et, _, minor, _ = Constants.kind_to_parts(one_kind)
+        self.assertEqual(gt_et, 'master-data--Wellbore')
+        self.assertEqual(minor, '5')
+        self.assertTrue(Constants.get_proposal_path(
+            'E-R/master-data/Wellbore.1.1.0.md').endswith(
+            SchemaUtilityUnitTest.__path('Proposals/master-data/Wellbore.1.1.0.xlsx')))
+        self.assertIsNone(Constants.get_proposal_path('E-R/master-data/Wellbore.0.0.0.md'))
+
+    def test_methods_in_type_catalog(self):
+        self.assertEqual(TypeCatalog.manifest_key('OPEN/SomeReferenceValue.1.0.4.json'), 'SomeReferenceValue.1')
+        self.assertEqual(TypeCatalog.manifest_key('OPEN/SomeReferenceValue.2.json'), 'SomeReferenceValue.2')
+        self.assertEqual(TypeCatalog.manifest_key('OPEN/SomeReferenceValue.1.0.4.xlsx'), 'SomeReferenceValue.1')
+        self.assertEqual(TypeCatalog.manifest_key('OPEN/SomeReferenceValue.2.xlsx'), 'SomeReferenceValue.2')
+        self.assertEqual(TypeCatalog.manifest_key('OPEN/SomeReferenceValue.1.0.4'), 'SomeReferenceValue.1')
+        self.assertEqual(TypeCatalog.manifest_key('OPEN/SomeReferenceValue.2'), 'SomeReferenceValue.2')
+        self.assertEqual(TypeCatalog.manifest_key('OPEN/SomeNonStandard.json'), 'SomeNonStandard.json')
+        self.assertEqual(TypeCatalog.extract_name('SomeReferenceValue.1.Cost'), 'SomeReferenceValue')
+        tc = TypeCatalog()
+        ts = tc.reference_types
+        self.assertGreater(len(ts), 0)
+        tn = tc.reference_type_names
+        self.assertGreater(len(tn), 0)
+        self.assertGreaterEqual(len(ts), len(tn))  # different major versions increase the ts
+        self.assertEqual(tc.governance_model('osdu:wks:reference-data--ActivityLevel:1.0.0'), 'FIXED')
+        self.assertEqual(tc.governance_model('osdu:wks:reference-data--DoesNotExist:1.0.0'), 'Missing')
+        self.assertTrue(TypeCatalog.kind_for_manifest('CoordinateReferenceSystem.1.json').startswith(
+            'osdu:wks:reference-data--CoordinateReferenceSystem:1'))
+        self.assertTrue(TypeCatalog.kind_for_manifest('reference-data/CoordinateReferenceSystem.1.json').startswith(
+            'osdu:wks:reference-data--CoordinateReferenceSystem:1'))
+        self.assertTrue(TypeCatalog.kind_for_manifest('LOCAL/CoordinateReferenceSystem.1.json').startswith(
+            'osdu:wks:reference-data--CoordinateReferenceSystem:1'))
+        self.assertEqual(TypeCatalog.kind_for_manifest('DoesNotExist.1.json'), '')
+        self.assertEqual(TypeCatalog.entity_major('OPEN/UnitQuantity.1.0.0.Cost.json'), 'UnitQuantity.1')
+        self.assertEqual(TypeCatalog.entity_major('OPEN/UnitQuantity.1.Cost.json'), 'UnitQuantity.1')
+        self.assertNotEqual(
+            tc.reference_entity_description('osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0'), '')
+        self.assertEqual(TypeCatalog.manifest_major_for_kind('osdu:wks:reference-data--ActivityCode:1.0.0'),
+                         'ActivityCode.1')
+
+    def test_methods_in_manifest_generator_reference_catalogs(self):
+        catalog = ReferenceCatalogs()
+        value = catalog.look_up('FlowTestMeasurementTypeID', 'AnnulusPressure')
+        self.assertEqual('{{NAMESPACE}}:reference-data--FlowTestMeasurementType:AnnulusPressure:', value)
+
+    def test_ref_value_proposal_wb(self):
+        properties = ReferenceValueProposalWorkbook.get_record_codes('reference-data--ChronoStratigraphy.1.1.0')
+        self.assertGreater(len(properties), 0)
+
+    def test_methods_in_utility(self):
+        path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
+                                'OSDU', 'SchemaAndValueUpgrade',
+                                'ReferenceValueUpgradeLookUp.1.json'))
+        label = Utility.json_pack_lookup_label(path=path, entity_key='ProspectType',
+                                               key=CreateReferenceValueUpgradeResources.LOOK_UP)
+        self.assertIsNotNone(label)
+        obj = Utility.json_unpack_lookup_label(label)
+        assert obj
+        path = os.path.join(Constants.SCHEMA_ROOT, 'SchemaUpgradeResources/ReferenceDataUsageBroken.json')
+        label = Utility.json_pack_lookup_label(path=path, entity_key='ProspectType',
+                                               key=CreateReferenceValueUpgradeResources.LOOK_UP)
+        self.assertEqual(label, '')
+
+    def test_ref_value_upgrade(self):
+        usage = ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
+        self.assertIsNotNone(usage)
+        resources = CreateReferenceValueUpgradeResources()
+        self.assertIsNotNone(resources)
+
+    def test_indexer_hints(self):
+        kind = 'osdu:wks:master-data--Basin:1.2.0'
+        cumulative = 'data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID'
+        mode = IndexerHintsReport.get_indexing_mode(kind, cumulative)
+        self.assertEqual(mode, 'flattened')
+        modes = IndexerHintsReport.get_indexing_modes(kind, cumulative)
+        self.assertEqual(modes, ['nested', 'flattened'])
+
+    def test_extract_property_list(self):
+        nvs = ['GenericReferenceData.1.0.0', 'Manifest.1.0.0', 'AbstractReferenceValueUpgrade.1.0.0', 'Well.1.1.0',
+               'DataCollection.1.0.0', 'GeoLabelSet.1.0.0', 'RockSampleAnalysis.1.3.0']
+        gts = [Constants.MANIFEST, Constants.MANIFEST, Constants.ABSTRACT, Constants.MASTER_DATA_GROUP_TYPE,
+               Constants.DATA_COLLECTION, Constants.WPC_GROUP_TYPE, Constants.WPC_GROUP_TYPE]
+        for i, nv in enumerate(nvs):
+            path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, gts[i],
+                                    nv + Constants.JSON_EXTENSION))
+            rc = RelationshipCompositionChaser(path)
+            rc_l = rc.schema_properties.property_list
+            rc_r = rc.direct_relationships
+            self.assertIsNotNone(rc_l)
+            rc2 = RelationshipCompositionChaser(Utility.load_json(path))
+            rc2_r = rc2.direct_relationships
+            self.assertListEqual(rc_r, rc2_r)
+        path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, Constants.ABSTRACT,
+                                'AbstractBinGrid.1.1.0.json'))
+        pl = ExtractPropertyList(path)
+        self.assertIsNotNone(pl.property_list())
+        pl = ExtractPropertyList.from_entity_name('CoordinateReferenceSystem.1.1.0')
+        self.assertIsNotNone(pl.property_data_list())
+        pl = ExtractPropertyList('')
+        self.assertEqual(pl.property_data_list(), [])
+
+    def test_extract_shared_abstract_relationships(self):
+        asf = AbstractSchemaFragments()
+        self.assertTrue(asf.fragment_relations)
+        self.assertEqual(len(asf.fragment_relations), len(Constants.doc_abstractions()) + 1)
+
+    def test_methods_in_er_diagram(self):
+        PumlHelper.create_legend()
+        PumlHelper.set_is_abstract_reference_data_relationship(
+            AbstractSchemaFragments.is_abstract_reference_value_property
+        )
+        kind = 'osdu:wks:work-product-component--CementJob:1.1.0'
+        sed = SimpleErDiagram.related_entities(kind)
+        self.assertTrue(sed.is_ok())
+        self.assertIsNone(sed.save_puml())
+        #  kind = 'osdu:wks:AbstractTechnicalAssurance:1.2.0'
+        p = 'CementJob.1.1.0'
+        sed = SimpleErDiagram.related_entities(kind)
+        self.assertTrue(sed.is_ok())
+        self.assertIsNone(sed.save_puml())
+        js_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, Constants.WPC_GROUP_TYPE,
+                                  p + Constants.JSON_EXTENSION))
+        md_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.WPC_GROUP_TYPE,
+                                  p + '.md'))
+        sections = sed.get_image_references(sed.title, js_path, md_path)
+        # self.assertTrue(sections)
+        lines = []
+        for section in sections:
+            lines.extend(section)
+        print('\n'.join(lines))
+        fragments = AbstractSchemaFragments()
+        asf = fragments
+        for key, value in asf.fragment_relations.items():
+            kind = Constants.kind_from_entity_version(key)
+            sed = SimpleErDiagram.schema_fragments(kind, value)
+            self.assertTrue(sed.is_ok())
+            self.assertIsNone(sed.save_puml())
+        kind = f'{Constants.MANIFEST_KIND}:1.0.0'
+        sed = SimpleErDiagram.referencing_entities(kind)
+        self.assertTrue(sed.is_ok())
+        self.assertIsNone(sed.save_puml())
+        sed = SimpleErDiagram.related_entities(kind)
+        self.assertTrue(sed.is_ok())
+        self.assertIsNone(sed.save_puml())
+        sed = SimpleErDiagram.related_entities('fail')
+        self.assertFalse(sed.is_ok())
+
+

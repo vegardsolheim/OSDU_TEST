@@ -72,6 +72,9 @@ A geographic context to an entity. It can be either a reference to a GeoPolitica
 | Included by | [AbstractMaster.1.2.0](AbstractMaster.1.2.0.md) | GeoContexts[] | many (as array) |  |
 | Included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | GeoContexts[] | many (as array) |  |
 | Included by | [AbstractWorkProductComponent.1.1.0](AbstractWorkProductComponent.1.1.0.md) | GeoContexts[] | many (as array) |  |
+| Included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | data.GeoContexts[] | many (as array) |  |
+| Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | data.GeoContexts[] | many (as array) |  |
+| Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | data.GeoContexts[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

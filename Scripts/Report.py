@@ -27,7 +27,8 @@ from Scripts.WorkedExamples import WorkedExamples
 from Scripts.UserGuide import UsageGuide
 from Scripts.DomainManagement import EntityDomainAssignments, DomainAssignment
 from Scripts.CommunityRepo import CommunityRepo
-from Scripts.PPDMLists import PPDMLists, PPDMList
+from Scripts.PPDMLists import PPDMLists
+from Scripts.TypeCatalog import TypeCatalog
 
 
 class Report(object):
@@ -297,10 +298,11 @@ class Report(object):
     def __reference_value_links(kind: str, model: str, md_path: str, lines: list[str]):
         if model:
             lines.append(f'* Reference value type, governance model: {model}')
-        search_for = f'{Constants.entity_version_from_kind(kind)}{Constants.EXCEL_EXTENSION}'
+
+        search_for = f'{TypeCatalog.manifest_key(Constants.entity_version_from_kind(kind))}{Constants.EXCEL_EXTENSION}'
         if xls := Utility.find_file(
                 search_for,
-                [Constants.REFERENCE_VALUES, 'Published'],
+                [Constants.REFERENCE_VALUES, *Constants.PUBLISHED_FOLDER],
                 Constants.SCHEMA_ROOT,
         ) or Utility.find_file(
             search_for,
@@ -349,11 +351,25 @@ class Report(object):
                 for item in relations:
                     self.__used_by_records(key, entity_version, entity, item, usage)
         if usage:
-            items_to_sort = []
-            for key in sorted(usage.keys(), key=str.casefold):
-                items_to_sort.extend(usage[key])
-            self.__usage_table_header(lines)
-            lines.extend(items_to_sort)
+            typed_usage, untyped_usage = self.__typed_and_untyped_usage(usage)
+            if typed_usage:
+                self.__usage_table_header(lines)
+                lines.extend(typed_usage)
+            if untyped_usage:
+                self.__usage_table_header(lines, '(Untyped References)')
+                lines.extend(untyped_usage)
+
+    @staticmethod
+    def __typed_and_untyped_usage(usage: dict) -> Tuple[list, list]:
+        typed_usage = []
+        untyped_usage = []
+        for key in sorted(usage.keys(), key=str.casefold):
+            for record in usage[key]:
+                if record.split('|')[-2].strip() == 'Untyped relationship':
+                    untyped_usage.append(record)
+                else:
+                    typed_usage.append(record)
+        return typed_usage, untyped_usage
 
     def __used_by_records(self, other_entity: str, entity_version: str, entity_name: str, dependency: dict,
                           lines: dict):
@@ -384,9 +400,10 @@ class Report(object):
             items.append(f"| {how} | [{other_entity_name}]({rel_path}) | {name} | {what} | {'; '.join(notes)} |")
             lines[other_entity_name] = items
 
-    def __usage_table_header(self, lines: list):
+    def __usage_table_header(self, lines: list, title=''):
         self.__back_to_overview(lines)
-        lines.extend(['', f'# {self.entity_wo_group} Usage', ''])
+        usage = f'Usage {title}' if title else 'Usage'
+        lines.extend(['', f'# {self.entity_wo_group} {usage}', ''])
         headers = ['Usage Kind', 'Target Entity', 'Target Property', 'Cardinality', 'Note']
         Report.__add_table_header(lines, headers)
 
@@ -943,7 +960,8 @@ class Report(object):
                 else:
                     group_count += 1
                     ppdm_suffix = ''
-                    if Report.__PPDM_INVENTORY.get(entity):
+                    key = TypeCatalog.manifest_key(entity)
+                    if Report.__PPDM_INVENTORY.get(key):
                         ppdm_lines.append(line)
                         ppdm_suffix = ' **(PPDM governed)**'
                     group_lines.append(line + ppdm_suffix)

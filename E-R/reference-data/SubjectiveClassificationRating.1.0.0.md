@@ -13,7 +13,7 @@ It’s important to note that these classifications are not designed for use whe
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SubjectiveClassificationRating.1.0.0.xlsx](../../ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx)
+* Reference value workbook [SubjectiveClassificationRating.1.xlsx](../../ReferenceValues/Authoring/SubjectiveClassificationRating.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SubjectiveClassificationRating.1.0.0.xlsx](../../Proposals/reference-data/schema-SubjectiveClassificationRating.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SubjectiveClassificationRating.1.0.0.json](../../Authoring/reference-data/SubjectiveClassificationRating.1.0.0.json)
 * Link to &rarr; [Generated Schema SubjectiveClassificationRating.1.0.0.json](../../Generated/reference-data/SubjectiveClassificationRating.1.0.0.json)
@@ -27,6 +27,16 @@ It’s important to note that these classifications are not designed for use whe
 
 
 ## Outgoing Relationships for SubjectiveClassificationRating
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![SubjectiveClassificationRating](../_diagrams/reference-data/SubjectiveClassificationRating.1.0.0.png)
 
@@ -130,13 +140,13 @@ It’s important to note that these classifications are not designed for use whe
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SubjectiveClassificationRating.1.0.0
+# Reference Values for SubjectiveClassificationRating
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 20 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SubjectiveClassificationRating](../../ReferenceValues/Manifests/reference-data/OPEN/SubjectiveClassificationRating.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SubjectiveClassificationRating.1.0.0.xlsx](../../ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SubjectiveClassificationRating](../../ReferenceValues/Manifests/reference-data/OPEN/SubjectiveClassificationRating.1.json).
+* Link to the reference value workbook for &rarr; [SubjectiveClassificationRating.1.xlsx](../../ReferenceValues/Authoring/SubjectiveClassificationRating.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SubjectiveClassificationRating:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
@@ -165,16 +175,17 @@ It’s important to note that these classifications are not designed for use whe
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# SubjectiveClassificationRating.1.0.0 Usage
+# SubjectiveClassificationRating.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

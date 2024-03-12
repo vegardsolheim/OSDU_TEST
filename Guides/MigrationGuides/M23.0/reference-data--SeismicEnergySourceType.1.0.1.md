@@ -40,7 +40,7 @@ Changes between [osdu:wks:reference-data--SeismicEnergySourceType:1.0.1](../../.
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Energy_Source_Type)
-* &rarr; [Manifest record SeismicEnergySourceType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicEnergySourceType.1.0.1.json)
+* &rarr; [Manifest record SeismicEnergySourceType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicEnergySourceType.1.json)
 
 [Back to TOC](#TOC)
 

@@ -3,9 +3,11 @@ import os
 import fnmatch
 import json
 import copy
-from urllib import request
+import re
+import hashlib
 import ssl
-from typing import Union
+from urllib import request
+from typing import Union, Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
@@ -14,6 +16,15 @@ from Scripts.Logger import Logger
 class Utility(object):
     """Utility methods find, load and write JSON files and a lot of other stuff."""
     EPSILON = 1e-07
+    # JSON LOOKUP
+    UNPACK_LOOKUP_JSON = 'UNPACK_LOOKUP_JSON: '
+    __UNPACK_LOOK_UP_JSON_RE = re.compile(r'^UNPACK_LOOKUP_JSON: '
+                                          r'File: "(.+.json)" '
+                                          r'EntityKey: "([\w\-\.]+)" '
+                                          r'Key: "([\w\-\.]+)" '
+                                          r'Checksum: "([a-f0-9]{32})"$')
+    __UNPACK_LOOK_UP_JSON_FMT = 'UNPACK_LOOKUP_JSON: File: "{}" EntityKey: "{}" Key: "{}" Checksum: "{}"'
+
     # Milestone status
     __MILESTONE_NEXT_TYPE = 'NextMilestoneType'
     __MILESTONE_LAST_NAME = 'LastMilestoneName'
@@ -36,7 +47,8 @@ class Utility(object):
         return None
 
     @staticmethod
-    def find_files(directory_parts=None, root=os.path.dirname(os.path.abspath(__file__)), search_expression='*.json'):
+    def find_files(directory_parts=None, root=os.path.dirname(os.path.abspath(__file__)),
+                   search_expression='*.json') -> list[str]:
         """Find all JSON files in optional sub-path components and root"""
         found = []
         if directory_parts is None:
@@ -45,7 +57,7 @@ class Utility(object):
         for part in directory_parts:
             path = os.path.join(path, part)
         for root, dirs, files in os.walk(path):
-            found.extend(os.path.join(root, one_file) for one_file in fnmatch.filter(files, search_expression))
+            found.extend(str(os.path.join(root, one_file)) for one_file in fnmatch.filter(files, search_expression))
 
         return found
 
@@ -56,7 +68,7 @@ class Utility(object):
     @staticmethod
     def load_json(path: str) -> Union[dict, list]:
         """Load a JSON file given as path"""
-        if path is None:
+        if not path:
             Logger.error_abort('Error loading JSON - source schema does not exist')
         try:
             with open(str(path), "r", encoding=Constants.UTF8) as text_file:
@@ -86,9 +98,9 @@ class Utility(object):
         return True
 
     @staticmethod
-    def get_relative_path(path, base_path=Constants.SCHEMA_ROOT):
+    def get_relative_path(path, base_path=Constants.SCHEMA_ROOT) -> str:
         """Given a base_path, obtain a relative path"""
-        return os.path.relpath(path, base_path)
+        return str(os.path.relpath(path, base_path))
 
     @staticmethod
     def get_target_path(path, top_path, sub_folder=None) -> str:
@@ -149,6 +161,30 @@ class Utility(object):
             else:
                 name += f'.*{Constants.JSON_EXTENSION}'
         return name
+
+    @staticmethod
+    def get_group_from_entity(entity: str):
+        group = os.path.basename(os.path.dirname(entity))
+        if group and group in [Constants.ABSTRACT, *Constants.GROUP_TYPES]:
+            return group
+        elif not entity.endswith(Constants.JSON_EXTENSION):
+            entity = Utility.make_json_extension(entity)
+        path = Utility.find_file(entity, Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
+        return os.path.basename(os.path.dirname(path)) if path is not None else ''
+
+    @staticmethod
+    def get_referenced_schema(ref: str, source_schema: dict) -> Tuple[str, dict]:
+        """Load a $ref schema reference; supports relative file paths or embedded #definition references"""
+        schema = None
+        is_definition = ref.startswith(Constants.HASH_DEFINITIONS)
+        schema_fragment = ref.split('/')[-1]
+        if is_definition:
+            schema = source_schema.get(Constants.DEFINITIONS, {}).get(schema_fragment)
+        elif path := Utility.get_generated_path(schema_fragment):
+            schema = Utility.load_json(path)
+        if schema is None:
+            schema = {}
+        return schema_fragment, schema
 
     @staticmethod
     def get_template_path(name, script=False, ignore_extension=False):
@@ -298,3 +334,59 @@ class Utility(object):
                 print(f'  Error {msg}, trying again')
                 n += 1
         Logger.error_abort(f'Error downloading {os.path.basename(target_file_path)}: {str(msg)}.')
+
+    @staticmethod
+    def __create_json_unpack_lookup_label(file_name: str,  entity_key: str, key: str,
+                                          json_object: Union[list, dict, str]) -> str:
+        s_obj = json.dumps(json_object)
+        cs = hashlib.md5(s_obj.encode(Constants.UTF8)).hexdigest()
+        label = Utility.__UNPACK_LOOK_UP_JSON_FMT.format(file_name, entity_key, key, cs)
+        if Utility.__UNPACK_LOOK_UP_JSON_RE.findall(label):
+            return label
+        return ''
+
+    @staticmethod
+    def json_unpack_lookup_label(cell_label: str) -> Union[dict, list, str]:
+        """Given a workbook lookup cell label, unpack it, load the referenced file, lookup the keyed object and return
+        it (dictionary, list or string). Return an empty dictionary on error"""
+        if matches := Utility.__UNPACK_LOOK_UP_JSON_RE.findall(cell_label):
+            path = str(os.path.join(Constants.SCHEMA_ROOT, matches[0][0]))
+            entity_key = matches[0][1]
+            key = matches[0][2]
+            if os.path.isfile(path):
+                if data := Utility.load_json(path):
+                    return Utility.__extract_from_dict(data=data, entity_key=entity_key, key=key)
+        return ''
+
+    @staticmethod
+    def __extract_from_dict(data: dict, entity_key: str, key: str) -> Union[dict, list, str]:
+        extract_from = data
+        if entity_key:
+            extract_from = extract_from.get(entity_key, {})
+        if key:
+            extract_from = extract_from.get(key, '')
+        return extract_from
+
+    @staticmethod
+    def json_pack_lookup_label(path: str, entity_key: str, key: str) -> str:
+        """given an absolute or SCHEMA_ROOT relative path to a JSON dictionary, look-up the object with entity_key, key
+        and create a cell 'lookup' label holding the relative path to the JSON dictionary, the lookup key and a HDF5
+        checksum of the object associated with the key"""
+        rel_path = Utility.get_relative_path(path)
+        abs_path = os.path.join(Constants.SCHEMA_ROOT, rel_path)
+        if not os.path.isfile(abs_path):
+            return ''  # this is an error
+        obj = Utility.load_json(abs_path)
+        if entity_key:
+            obj = obj.get(entity_key, {})
+        if key:
+            obj = obj.get(key, '')
+        if obj:
+            abs_path = str(os.path.join(Constants.SCHEMA_ROOT, path))
+            if not os.path.isfile(abs_path):
+                return ''
+            label = Utility.__create_json_unpack_lookup_label(rel_path, entity_key, key, obj)
+            if Utility.__UNPACK_LOOK_UP_JSON_RE.findall(label):
+                return label
+        return ''
+

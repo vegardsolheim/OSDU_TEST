@@ -407,8 +407,8 @@ Changes between [osdu:wks:reference-data--TubularComponentType:1.0.0](../../../E
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook TubularComponentType.1.1.0.xlsx](../../../ReferenceValues/Published/TubularComponentType.1.1.0.xlsx)
-* [Manifest record TubularComponentType.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentType.1.1.0.json)
+* [Reference value workbook TubularComponentType.1.1.0.xlsx](../../../ReferenceValues/Published/TubularComponentType.1.xlsx)
+* [Manifest record TubularComponentType.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentType.1.json)
 
 [Back to TOC](#TOC)
 

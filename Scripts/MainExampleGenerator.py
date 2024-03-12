@@ -120,7 +120,7 @@ class MainExampleGenerator(object):
         Logger.stage_info_push('Auto-generated example')
         skip = not (arguments.auto_generate_examples and arguments.validate_worked_examples) # thorough if both flags
         for entity in entities:
-            kind = Constants.kind_from_file_path(entity)
+            kind = Constants.path_to_kind(entity)
             if SchemaInfo.is_in_remote(kind) and skip:
                 Progress.increment_examples()
                 continue

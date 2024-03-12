@@ -33,7 +33,7 @@ Changes between [osdu:wks:reference-data--SeismicProcessingStageType:1.0.1](../.
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record SeismicProcessingStageType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicProcessingStageType.1.0.1.json)
+* [Manifest record SeismicProcessingStageType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicProcessingStageType.1.json)
 
 [Back to TOC](#TOC)
 

@@ -45,7 +45,7 @@ Changes between [osdu:wks:reference-data--SeismicEnergySourceType:1.0.1](../../.
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record SeismicEnergySourceType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicEnergySourceType.1.0.1.json)
+* [Manifest record SeismicEnergySourceType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicEnergySourceType.1.json)
 
 [Back to TOC](#TOC)
 

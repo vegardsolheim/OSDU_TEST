@@ -37,6 +37,18 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 
 ## Outgoing Relationships for Seismic3DInterpretationSet
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.0.0.png) |
+| ![AbstractProject](../_diagrams/FragmentRelations/AbstractProject.1.0.0.png) |
+| ![AbstractProjectActivity](../_diagrams/FragmentRelations/AbstractProjectActivity.1.0.0.png) |
+
+</details>
+
 ![Seismic3DInterpretationSet](../_diagrams/master-data/Seismic3DInterpretationSet.1.1.0.png)
 
 
@@ -241,6 +253,26 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [SeismicFault.1.3.0](../work-product-component/SeismicFault.1.3.0.md) | Seismic3DInterpretationSetID | one |  |
+| Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | Seismic3DInterpretationSetID | one |  |
+| Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | Seismic3DInterpretationSetID | one |  |
+| Referred to by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | Seismic3DInterpretationSetID | one |  |
+| Referred to by | [SeismicHorizon.1.3.0](../work-product-component/SeismicHorizon.1.3.0.md) | Seismic3DInterpretationSetID | one |  |
+| Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | Preferred3DInterpretationSetID | one |  |
+| Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | Preferred3DInterpretationSetID | one |  |
+| Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | Preferred3DInterpretationSetID | one |  |
+| Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | Preferred3DInterpretationSetID | one |  |
+| Referred to by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | Preferred3DInterpretationSetID | one |  |
+| Referred to by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | Preferred3DInterpretationSetID | one |  |
+| Referred to by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | Preferred3DInterpretationSetID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Seismic3DInterpretationSet.1.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
@@ -258,18 +290,6 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [SeismicFault.1.3.0](../work-product-component/SeismicFault.1.3.0.md) | Seismic3DInterpretationSetID | one |  |
-| Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | Seismic3DInterpretationSetID | one |  |
-| Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | Seismic3DInterpretationSetID | one |  |
-| Referred to by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | Seismic3DInterpretationSetID | one |  |
-| Referred to by | [SeismicHorizon.1.3.0](../work-product-component/SeismicHorizon.1.3.0.md) | Seismic3DInterpretationSetID | one |  |
-| Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | Preferred3DInterpretationSetID | one |  |
-| Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | Preferred3DInterpretationSetID | one |  |
-| Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | Preferred3DInterpretationSetID | one |  |
-| Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | Preferred3DInterpretationSetID | one |  |
-| Referred to by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | Preferred3DInterpretationSetID | one |  |
-| Referred to by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | Preferred3DInterpretationSetID | one |  |
-| Referred to by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | Preferred3DInterpretationSetID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

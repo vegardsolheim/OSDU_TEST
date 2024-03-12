@@ -34,6 +34,16 @@ Well Tubular data contains information on the tubular assemblies and their compo
 
 ## Outgoing Relationships for TubularComponent
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+
+</details>
+
 ![TubularComponent](../_diagrams/master-data/TubularComponent.2.1.0.png)
 
 
@@ -243,12 +253,22 @@ Well Tubular data contains information on the tubular assemblies and their compo
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementToolTubularComponentID | one |  |
+| Referred to by | [PlannedCementJob.1.3.0](PlannedCementJob.1.3.0.md) | CementToolTubularComponentID | one |  |
+| Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ConnectedTubularComponentID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# TubularComponent.2.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementToolTubularComponentID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
@@ -261,8 +281,6 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PlannedCementJob.1.3.0](PlannedCementJob.1.3.0.md) | CementToolTubularComponentID | one |  |
-| Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ConnectedTubularComponentID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

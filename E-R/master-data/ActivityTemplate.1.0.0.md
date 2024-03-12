@@ -35,6 +35,16 @@ Description of one type of activity, e.g., a work-step in a workflow.
 
 ## Outgoing Relationships for ActivityTemplate
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.0.0.png) |
+
+</details>
+
 ![ActivityTemplate](../_diagrams/master-data/ActivityTemplate.1.0.0.png)
 
 
@@ -197,25 +207,33 @@ Description of one type of activity, e.g., a work-step in a workflow.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.0.0](../abstract/AbstractProjectActivity.1.0.0.md) | ActivityTemplateID | one |  |
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ActivityTemplateID | one |  |
-| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ActivityTemplateID | one |  |
-| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractTrigger.1.0.0](../abstract/AbstractTrigger.1.0.0.md) | WorkflowIDs[] | many (as array) |  |
 | Referred to by | [AbstractWPCActivity.1.0.0](../abstract/AbstractWPCActivity.1.0.0.md) | ActivityTemplateID | one |  |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ActivityTemplateID | one |  |
-| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ActivityTemplateID | one |  |
-| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ActivityTemplateID | one |  |
+| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs[].ProducingActivityTemplateID | one |  |
+| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs[].ConsumingActivityTemplateID | one |  |
+| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs[].PrecedingActivityTemplateID | one |  |
+| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs[].SucceedingActivityTemplateID | one |  |
+| Referred to by | [ActivityTemplateArc.1.1.0](ActivityTemplateArc.1.1.0.md) | OutputInputArcs[].ProducingActivityTemplateID | one |  |
+| Referred to by | [ActivityTemplateArc.1.1.0](ActivityTemplateArc.1.1.0.md) | OutputInputArcs[].ConsumingActivityTemplateID | one |  |
+| Referred to by | [ActivityTemplateArc.1.1.0](ActivityTemplateArc.1.1.0.md) | ActivityArcs[].PrecedingActivityTemplateID | one |  |
+| Referred to by | [ActivityTemplateArc.1.1.0](ActivityTemplateArc.1.1.0.md) | ActivityArcs[].SucceedingActivityTemplateID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# ActivityTemplate.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs[].ProducingActivityTemplateID | many (as array) |  |
-| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | OutputInputArcs[].ConsumingActivityTemplateID | many (as array) |  |
-| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs[].PrecedingActivityTemplateID | many (as array) |  |
-| Referred to by | [ActivityTemplateArc.1.0.0](ActivityTemplateArc.1.0.0.md) | ActivityArcs[].SucceedingActivityTemplateID | many (as array) |  |
-| Referred to by | [ActivityTemplateArc.1.1.0](ActivityTemplateArc.1.1.0.md) | OutputInputArcs[].ProducingActivityTemplateID | many (as array) |  |
-| Referred to by | [ActivityTemplateArc.1.1.0](ActivityTemplateArc.1.1.0.md) | OutputInputArcs[].ConsumingActivityTemplateID | many (as array) |  |
-| Referred to by | [ActivityTemplateArc.1.1.0](ActivityTemplateArc.1.1.0.md) | ActivityArcs[].PrecedingActivityTemplateID | many (as array) |  |
-| Referred to by | [ActivityTemplateArc.1.1.0](ActivityTemplateArc.1.1.0.md) | ActivityArcs[].SucceedingActivityTemplateID | many (as array) |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

@@ -31,7 +31,7 @@ is now governed by PPDM. The description has been changed to _The position on a 
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record SeismicHorizonType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.0.1.json)
+* [Manifest record SeismicHorizonType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.json)
 
 [Back to TOC](#TOC)
 

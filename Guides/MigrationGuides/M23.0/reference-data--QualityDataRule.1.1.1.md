@@ -47,8 +47,8 @@ trailing dots. Sea also [Storage issue #213](https://community.opengroup.org/osd
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [Reference value workbook QualityDataRule.1.1.1.xlsx](../../../ReferenceValues/Published/QualityDataRule.1.1.1.xlsx)
-* &rarr; [Manifest record QualityDataRule.1.1.1.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.1.1.json)
+* &rarr; [Reference value workbook QualityDataRule.1.1.1.xlsx](../../../ReferenceValues/Published/QualityDataRule.1.xlsx)
+* &rarr; [Manifest record QualityDataRule.1.1.1.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.json)
 
 [Back to TOC](#TOC)
 

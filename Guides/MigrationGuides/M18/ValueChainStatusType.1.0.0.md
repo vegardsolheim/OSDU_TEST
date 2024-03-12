@@ -29,8 +29,8 @@ Changes between [osdu:wks:reference-data--ValueChainStatusType:1.0.0](../../../E
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook ValueChainStatusType.1.0.1.xlsx](../../../ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx)
-* [Manifest record ValueChainStatusType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/FIXED/ValueChainStatusType.1.0.1.json)
+* [Reference value workbook ValueChainStatusType.1.0.1.xlsx](../../../ReferenceValues/Published/ValueChainStatusType.1.xlsx)
+* [Manifest record ValueChainStatusType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/FIXED/ValueChainStatusType.1.json)
 
 [Back to TOC](#TOC)
 

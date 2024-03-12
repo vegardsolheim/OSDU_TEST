@@ -32,7 +32,7 @@ Changes between [osdu:wks:reference-data--SeismicGeometryType:1.0.0](../../../E-
 
 Superseded yet again by M19 changes
 
-* [Manifest record SeismicGeometryType.1.0.2.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.0.2.json)
+* [Manifest record SeismicGeometryType.1.0.2.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.json)
 
 [Back to TOC](#TOC)
 

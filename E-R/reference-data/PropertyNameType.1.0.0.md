@@ -11,7 +11,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [PropertyNameType.1.0.0.xlsx](../../ReferenceValues/Published/PropertyNameType.1.0.0.xlsx)
+* Reference value workbook [PropertyNameType.1.xlsx](../../ReferenceValues/Published/PropertyNameType.1.xlsx)
 * Link to &rarr; [Authoring Schema PropertyNameType.1.0.0.json](../../Authoring/reference-data/PropertyNameType.1.0.0.json)
 * Link to &rarr; [Generated Schema PropertyNameType.1.0.0.json](../../Generated/reference-data/PropertyNameType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource PropertyNameType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PropertyNameType.1.0.0.json)
@@ -24,6 +24,16 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 
 
 ## Outgoing Relationships for PropertyNameType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![PropertyNameType](../_diagrams/reference-data/PropertyNameType.1.0.0.png)
 
@@ -118,13 +128,13 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PropertyNameType.1.0.0
+# Reference Values for PropertyNameType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PropertyNameType](../../ReferenceValues/Manifests/reference-data/OPEN/PropertyNameType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PropertyNameType.1.0.0.xlsx](../../ReferenceValues/Published/PropertyNameType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PropertyNameType](../../ReferenceValues/Manifests/reference-data/OPEN/PropertyNameType.1.json).
+* Link to the reference value workbook for &rarr; [PropertyNameType.1.xlsx](../../ReferenceValues/Published/PropertyNameType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PropertyNameType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
@@ -144,12 +154,25 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | PropertyNameTypes[] | many (as array) |  |
+| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | PropertyNameTypes[] | many (as array) |  |
+| Referred to by | [VelocityModeling.1.2.0](../work-product-component/VelocityModeling.1.2.0.md) | PropertyNameTypes[] | many (as array) |  |
+| Referred to by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | PropertyNameTypes[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# PropertyNameType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -157,10 +180,6 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | PropertyNameTypes[] | many (as array) |  |
-| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | PropertyNameTypes[] | many (as array) |  |
-| Referred to by | [VelocityModeling.1.2.0](../work-product-component/VelocityModeling.1.2.0.md) | PropertyNameTypes[] | many (as array) |  |
-| Referred to by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | PropertyNameTypes[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

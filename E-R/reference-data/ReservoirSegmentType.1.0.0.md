@@ -11,7 +11,7 @@ List of brief reservoir segment description such as intent/purpose/use
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Reference value workbook [ReservoirSegmentType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx)
+* Reference value workbook [ReservoirSegmentType.1.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ReservoirSegmentType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirSegmentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirSegmentType.1.0.0.json](../../Authoring/reference-data/ReservoirSegmentType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirSegmentType.1.0.0.json](../../Generated/reference-data/ReservoirSegmentType.1.0.0.json)
@@ -26,6 +26,16 @@ List of brief reservoir segment description such as intent/purpose/use
 
 
 ## Outgoing Relationships for ReservoirSegmentType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![ReservoirSegmentType](../_diagrams/reference-data/ReservoirSegmentType.1.0.0.png)
 
@@ -129,13 +139,13 @@ List of brief reservoir segment description such as intent/purpose/use
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ReservoirSegmentType.1.0.0
+# Reference Values for ReservoirSegmentType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ReservoirSegmentType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirSegmentType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ReservoirSegmentType.1.0.0.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ReservoirSegmentType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirSegmentType.1.json).
+* Link to the reference value workbook for &rarr; [ReservoirSegmentType.1.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ReservoirSegmentType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
@@ -151,12 +161,23 @@ List of brief reservoir segment description such as intent/purpose/use
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ReservoirSegment.1.0.0](../master-data/ReservoirSegment.1.0.0.md) | ReservoirSegmentTypeID | one |  |
+| Referred to by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | ReservoirSegmentTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# ReservoirSegmentType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -164,8 +185,6 @@ List of brief reservoir segment description such as intent/purpose/use
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [ReservoirSegment.1.0.0](../master-data/ReservoirSegment.1.0.0.md) | ReservoirSegmentTypeID | one |  |
-| Referred to by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | ReservoirSegmentTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

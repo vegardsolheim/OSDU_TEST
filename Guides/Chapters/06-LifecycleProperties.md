@@ -37,7 +37,7 @@ characters ather than alphanumeric and underscore (`[a-zA-Z0-9_]`), dot (`.`), c
 character, the percent symbol (`%`).
 
 All reference-data types, with few exceptions like
-[PropertyType](../../ReferenceValues/Manifests/reference-data/OPEN/PropertyType.1.0.0.json), use natural keys as
+[PropertyType](../../ReferenceValues/Manifests/reference-data/OPEN/PropertyType.1.json), use natural keys as
 unique object identifier. The id values are derived from either `data.Code` or `data.Name`. If the `id` is derived this
 way, the `data.Code` or `data.Name` **_must_** be [URL-encoded](https://en.wikipedia.org/wiki/URL_encoding). Contrary
 to the [RFC 3986](https://datatracker.ietf.org/doc/html/rfc3986#section-2.2) reserved character list, the colon is

@@ -25,7 +25,7 @@ Changes between [osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](../..
 # Value Spreadsheet and Manifest
 
 * [Reference value workbook CRS_CT_EBCRS_list_OSDU.xlsx](../../../ReferenceValues/Resources/IOGP/OSDU/CRS_CT_EBCRS_list_OSDU.xlsx)
-* [Manifest record CoordinateReferenceSystem.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/CoordinateReferenceSystem.1.1.0.json)
+* [Manifest record CoordinateReferenceSystem.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/CoordinateReferenceSystem.1.json)
 
 [Back to TOC](#TOC)
 

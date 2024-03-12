@@ -11,6 +11,7 @@ Describes the workflows that the technical assurance value is valid or not valid
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* Reference value workbook [WorkflowUsageType.1.xlsx](../../ReferenceValues/Published/WorkflowUsageType.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--WorkflowUsageType:1.0.1`](WorkflowUsageType.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--WorkflowUsageType:1.0.0` &rarr; `osdu:wks:reference-data--WorkflowUsageType:1.0.1`](../../Guides/MigrationGuides/M17/WorkflowUsageType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WorkflowUsageType.1.0.0.xlsx](../../Proposals/reference-data/schema-WorkflowUsageType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -26,6 +27,16 @@ Describes the workflows that the technical assurance value is valid or not valid
 
 
 ## Outgoing Relationships for WorkflowUsageType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![WorkflowUsageType](../_diagrams/reference-data/WorkflowUsageType.1.0.0.png)
 
@@ -129,14 +140,14 @@ Describes the workflows that the technical assurance value is valid or not valid
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WorkflowUsageType.1.0.1
+# Reference Values for WorkflowUsageType
 
-* **Note:** The example records refer to a newer schema version WorkflowUsageType.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--WorkflowUsageType:1.0.1`.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 39 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WorkflowUsageType](../../ReferenceValues/Manifests/reference-data/OPEN/WorkflowUsageType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [WorkflowUsageType.1.0.1.xlsx](../../ReferenceValues/Published/WorkflowUsageType.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [WorkflowUsageType](../../ReferenceValues/Manifests/reference-data/OPEN/WorkflowUsageType.1.json).
+* Link to the reference value workbook for &rarr; [WorkflowUsageType.1.xlsx](../../ReferenceValues/Published/WorkflowUsageType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WorkflowUsageType:`|Code|Name|Alias|Description|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|
@@ -188,20 +199,29 @@ Describes the workflows that the technical assurance value is valid or not valid
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | AcceptableUsage[].WorkflowUsage | many (as array) |  |
-| Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | UnacceptableUsage[].WorkflowUsage | many (as array) |  |
-| Referred to by | [AbstractTechnicalAssurance.1.1.0](../abstract/AbstractTechnicalAssurance.1.1.0.md) | AcceptableUsage[].WorkflowUsage | many (as array) |  |
-| Referred to by | [AbstractTechnicalAssurance.1.1.0](../abstract/AbstractTechnicalAssurance.1.1.0.md) | UnacceptableUsage[].WorkflowUsage | many (as array) |  |
-| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | AcceptableUsage[].WorkflowUsageTypeID | many (as array) |  |
-| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | AcceptableUsage[].WorkflowUsage | many (as array) |  |
-| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | UnacceptableUsage[].WorkflowUsageTypeID | many (as array) |  |
-| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | UnacceptableUsage[].WorkflowUsage | many (as array) |  |
+| Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | AcceptableUsage[].WorkflowUsage | one |  |
+| Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | UnacceptableUsage[].WorkflowUsage | one |  |
+| Referred to by | [AbstractTechnicalAssurance.1.1.0](../abstract/AbstractTechnicalAssurance.1.1.0.md) | AcceptableUsage[].WorkflowUsage | one |  |
+| Referred to by | [AbstractTechnicalAssurance.1.1.0](../abstract/AbstractTechnicalAssurance.1.1.0.md) | UnacceptableUsage[].WorkflowUsage | one |  |
+| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | AcceptableUsage[].WorkflowUsageTypeID | one |  |
+| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | AcceptableUsage[].WorkflowUsage | one | Deprecated |
+| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | UnacceptableUsage[].WorkflowUsageTypeID | one |  |
+| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | UnacceptableUsage[].WorkflowUsage | one | Deprecated |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WorkflowUsageType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

@@ -21,6 +21,7 @@ from Scripts.EntityInfo import EntityInfo
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.MigrationGuideInventory import MigrationGuideInventory
 from Scripts.WorkbookReader import PPDMUtility
+from Scripts.TypeCatalog import TypeCatalog
 
 
 class MigrationGuide(object):
@@ -528,19 +529,16 @@ class ReferenceValueChanges(object):
     SUPERSEDED_PATTERN = '|'.join(map(re.escape, __DELIMITERS))
     NO_CHANGES = 'No change.'
     __FMT = '* &rarr; [{}]({})'
+    __MANIFEST_FOLDERS = [*Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE]
 
     def __init__(self, mig_md_path: str, superseded_md_path: str):
-        path = os.path.basename(os.path.splitext(superseded_md_path)[0])
-        old_manifest_search = f"{'.'.join(path.split('.')[:-3])}.*.json"
-        manifest_folders = [*Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE]
-        fns = Utility.find_files(manifest_folders, Constants.REFERENCE_VALUES_REPO, f'{path}.json')
+        manifest_key = TypeCatalog.manifest_key(os.path.splitext(superseded_md_path)[0] + Constants.JSON_EXTENSION)
+        fns = Utility.find_files(ReferenceValueChanges.__MANIFEST_FOLDERS, Constants.REFERENCE_VALUES_REPO, f'{manifest_key}.json')
         new_manifest_path = fns[0] if fns else ''
         self.__manifest_path = new_manifest_path
         self.__ok = False
         if community := os.environ.get('COMMUNITY_SCHEMA_REPO'):
-            mirror = os.path.join(community, Constants.REFERENCE_VALUES)
-            fns = Utility.find_files(manifest_folders, mirror, old_manifest_search)
-            old_manifest_path = sorted(fns)[-1] if fns else ''  # only the latest version counts
+            old_manifest_path = self.__find_community_manifest(community, manifest_key)
             self.__ok = os.path.isfile(old_manifest_path) and os.path.isfile(new_manifest_path)
             self.__old_data = []
             self.__new_data = []
@@ -552,6 +550,15 @@ class ReferenceValueChanges(object):
                 changes = self.__differences()
                 self.__changes.extend(changes[key] for key in sorted(changes.keys(), key=str.casefold))
                 self.__manifests = self.__manifest_and_spreadsheet(mig_md_path, superseded_md_path)
+
+    @staticmethod
+    def __find_community_manifest(community: str, manifest_key: str) -> str:
+        old_manifest_search = f'{manifest_key}.*.json'
+        mirror = os.path.join(community, Constants.REFERENCE_VALUES)
+        if fns := Utility.find_files(ReferenceValueChanges.__MANIFEST_FOLDERS, mirror, old_manifest_search):
+            sorted_files = sorted(fns, key=str.casefold)
+            return sorted_files[-1]
+        return ''
 
     def get_table(self) -> list[str]:
         result = []
@@ -641,9 +648,9 @@ class ReferenceValueChanges(object):
 
     def __manifest_and_spreadsheet(self, mig_md_path: str, superseded_md_path: str) -> list[str]:
         result = ['', MigrationGuide.MANIFEST_SPREADSHEET, '']
-        wb_name = os.path.basename(os.path.splitext(superseded_md_path)[0])
+        wb_name = TypeCatalog.manifest_key(os.path.splitext(superseded_md_path)[0])
         if wb_name.startswith('CoordinateReferenceSystem') or wb_name.startswith('CoordinateTransformation'):
-            wb_name = os.path.splitext(Constants.OSDU_CRS_CT_CATALOG_XLS)[0]
+            wb_name = os.path.splitext(Constants.OSDU_CRS_CT_CATALOG_XLS)[0]  # the real source is the workbook
         result.extend(self.__spreadsheet_link(wb_name, mig_md_path))
         rel_path = pathlib.Path(os.path.relpath(self.__manifest_path, os.path.dirname(mig_md_path))).as_posix()
         result.append(self.__FMT.format(f'Manifest record {os.path.basename(self.__manifest_path)}', rel_path))
@@ -692,7 +699,7 @@ class ChangeReport(object):
         SchemaInfo.reset()
         SchemaInfo.load_schema_status_dictionary()
         self.dependencies = dependencies
-        self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
+        ChangeReport.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
         print(f'ChangeReport.COMMUNITY: {str(self.COMMUNITY)}')
         self.report_dir = os.path.dirname(self.get_change_report_path())
         self.last_upd = Constants.MILESTONE_LAST_DATE
@@ -702,7 +709,7 @@ class ChangeReport(object):
         self.baseline_schemas = {}
         self.local_schemas = {}
         self.lines = ['[[_TOC_]]', '', '# Change Report']
-        if self.COMMUNITY is not None:
+        if ChangeReport.COMMUNITY is not None:
             print('\nPreparing Change Report...')
             MigrationGuide.reset()
             community_repo = CommunityRepo()
@@ -719,11 +726,11 @@ class ChangeReport(object):
         Logger.stage_info_pop()
 
     def __load_reference_schema_paths(self):
-        path = os.path.join(self.COMMUNITY, *Constants.LOAD_PATH, Constants.LOAD_SEQUENCE)
+        path = str(os.path.join(ChangeReport.COMMUNITY, *Constants.LOAD_PATH, Constants.LOAD_SEQUENCE))
         load_seq = Utility.load_json(path)
         for item in load_seq:
             kind = item.get(Constants.SYS_KIND).replace(self.AUTHORITY_VARIABLE, Constants.DEFAULT_KIND_AUTHORITY)
-            path = os.path.join(self.COMMUNITY, Constants.LOAD_PATH[0], item.get('relativePath'))
+            path = str(os.path.join(ChangeReport.COMMUNITY, Constants.LOAD_PATH[0], item.get('relativePath')))
             if os.path.isfile(path):
                 self.baseline_schemas[kind] = path
 
@@ -754,7 +761,6 @@ class ChangeReport(object):
             if gty != last_gty:
                 self.lines.extend(['', f'# `{gty}` Schemas', '', self.TBL_FMT.format(*self.TBL_HEADERS),
                                    self.TBL_FMT.format(*self.TBL_SEP)])
-
                 last_gty = gty
             fixed_kind = self.__hyperlinked_kind(e_to_md, kind, self.report_dir_w_date)
             if kind in self.baseline_schemas:
@@ -810,7 +816,7 @@ class ChangeReport(object):
         result = ''
         comparer = SemanticVersionComparison(older, younger)
         if older != '' and comparer.is_versioned():
-            kind = Constants.kind_from_file_path(younger)
+            kind = Constants.path_to_kind(younger)
             skip = (SchemaInfo.is_in_remote(kind) or os.path.dirname(older) != os.path.dirname(younger)) and not force
             msg = '; group-type migration' if os.path.dirname(older) != os.path.dirname(younger) else ''
             action = 'Skipping' if skip else 'Checking'
@@ -876,6 +882,8 @@ class ChangeReport(object):
                     print(f'Updated {l_path}')
 
     def __analyse(self, kind: str, schema: dict) -> str:
+        if Constants.is_generic_entity_type(kind):
+            return 'Original version 1.0.0 frozen'
         self.home_group_type = EntityInfo.from_kind(kind).group_type
         b_schema = Utility.load_json(self.baseline_schemas[kind])
         self.__swap_file_with_kind_reference(schema)

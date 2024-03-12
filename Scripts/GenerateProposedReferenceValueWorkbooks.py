@@ -8,6 +8,7 @@ from Scripts.Logger import Logger
 from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.PPDMLists import PPDMLists
+from Scripts.TypeCatalog import TypeCatalog
 
 
 class GenerateProposedReferenceValueWorkbooks(object):
@@ -15,11 +16,11 @@ class GenerateProposedReferenceValueWorkbooks(object):
     and check whether a proposal workbook in the reference-values repo path (via environment REFERENCE_VALUES_REPO)
     exists. If not, create an empty workbook with the schema's properties."""
     EXCLUDED = [
-        'IndexPropertyPathConfiguration.1.0.0',
-        'QualityDataRuleSet.2.0.0',
-        'QualityDataRuleSet.2.0.1',
-        'QualityDataRule.1.1.0',
-        'UnitOfMeasureConfiguration.1.0.0'
+        'IndexPropertyPathConfiguration.1',
+        'QualityDataRuleSet.2',
+        'QualityDataRuleSet.2',
+        'QualityDataRule.1',
+        'UnitOfMeasureConfiguration.1'
     ]
     PPDM_LISTS = []
 
@@ -52,9 +53,10 @@ class GenerateProposedReferenceValueWorkbooks(object):
             etv = f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{entity}'
             is_deprecated = EntityDependencies.ENTITY_DEPENDENCIES.get(etv, {}).get('superseded_by',
                                                                                     etv) != etv
-            if (entity not in existing and
-                    entity not in self.EXCLUDED and
-                    entity not in self.PPDM_LISTS and
+            entity_major = TypeCatalog.manifest_key(entity)
+            if (entity_major not in existing and
+                    entity_major not in self.EXCLUDED and
+                    entity_major not in self.PPDM_LISTS and
                     not is_deprecated):
                 book = ReferenceValueProposalWorkbook(entity)
                 book.save_wb()

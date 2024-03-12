@@ -18,6 +18,7 @@ from Scripts.MigrationGuideInventory import MigrationGuideInventory
 from Scripts.WorkedExamples import WorkedExamples
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.ErDiagram import SimpleErDiagram, ErDefinition
+from Scripts.ExtractPropertyList import AbstractSchemaFragments
 from Scripts.EntityInfo import EntityInfo
 from Scripts.LocalRepo import LocalRepo
 from Scripts.ChangeReport import ChangeReport, MigrationGuide
@@ -115,6 +116,11 @@ class ErAnalyzer(object):
 
     def __create_e_r_diagrams(self, entities: list):
         ErDefinition.reset()
+        AbstractSchemaFragments.reset()
+        AbstractSchemaFragments()
+        SimpleErDiagram.set_is_abstract_reference_data_relationship(
+            AbstractSchemaFragments.is_abstract_reference_value_property  # dependency injection
+        )
         for entity in entities:
             print(f'Working on E-R for {entity}')
             self.abstract_type = entity.startswith('Abstract')

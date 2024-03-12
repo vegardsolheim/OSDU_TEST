@@ -29,7 +29,7 @@ Changes between [osdu:wks:reference-data--PlayType:1.0.0](../../../E-R/reference
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Play_Type)
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
-* &rarr; [Manifest record PlayType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PlayType.1.0.0.json)
+* &rarr; [Manifest record PlayType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PlayType.1.json)
 
 [Back to TOC](#TOC)
 

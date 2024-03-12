@@ -35,8 +35,8 @@ Changes between [osdu:wks:reference-data--ColumnBasedTableType:1.0.0](../../../E
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [Reference value workbook ColumnBasedTableType.1.1.0.xlsx](../../../ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx)
-* &rarr; [Manifest record ColumnBasedTableType.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ColumnBasedTableType.1.1.0.json)
+* &rarr; [Reference value workbook ColumnBasedTableType.1.1.0.xlsx](../../../ReferenceValues/Published/ColumnBasedTableType.1.xlsx)
+* &rarr; [Manifest record ColumnBasedTableType.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ColumnBasedTableType.1.json)
 
 [Back to TOC](#TOC)
 

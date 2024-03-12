@@ -29,7 +29,7 @@ Changes between [osdu:wks:reference-data--VerticalMeasurementPath:1.0.1](../../.
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Depth_Measurement_Type)
-* &rarr; [Manifest record VerticalMeasurementPath.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementPath.1.0.1.json)
+* &rarr; [Manifest record VerticalMeasurementPath.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementPath.1.json)
 
 [Back to TOC](#TOC)
 

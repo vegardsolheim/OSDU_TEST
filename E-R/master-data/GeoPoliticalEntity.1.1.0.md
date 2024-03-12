@@ -49,6 +49,16 @@ A named geographical area which is defined and administered by an official entit
 
 ## Outgoing Relationships for GeoPoliticalEntity
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+
+</details>
+
 ![GeoPoliticalEntity](../_diagrams/master-data/GeoPoliticalEntity.1.1.0.png)
 
 
@@ -222,6 +232,17 @@ A named geographical area which is defined and administered by an official entit
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractGeoPoliticalContext.1.0.0](../abstract/AbstractGeoPoliticalContext.1.0.0.md) | GeoPoliticalEntityID | one |  |
+| Referred to by | [GeoPoliticalEntity.1.0.0](GeoPoliticalEntity.1.0.0.md) | ParentGeoPoliticalEntityID | one |  |
+| Referred to by | [WellPlanningWell.1.0.0](WellPlanningWell.1.0.0.md) | BlockID | one |  |
+| Referred to by | [WellPlanningWell.1.1.0](WellPlanningWell.1.1.0.md) | BlockID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# GeoPoliticalEntity.1.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
@@ -235,13 +256,10 @@ A named geographical area which is defined and administered by an official entit
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GeoPoliticalEntity.1.0.0](GeoPoliticalEntity.1.0.0.md) | ParentGeoPoliticalEntityID | one |  |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellPlanningWell.1.0.0](WellPlanningWell.1.0.0.md) | BlockID | one |  |
-| Referred to by | [WellPlanningWell.1.1.0](WellPlanningWell.1.1.0.md) | BlockID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

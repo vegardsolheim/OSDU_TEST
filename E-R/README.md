@@ -85,7 +85,7 @@ Total number of schemas in this group-type: 80
 * [AbstractReferenceLevel.1.0.0](abstract/AbstractReferenceLevel.1.0.0.md) &mdash; _A reference level or horizontal reference surface definition, which can be used embedded in other schemas._
 * [AbstractReferencePropertyType.1.2.0](abstract/AbstractReferencePropertyType.1.2.0.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
 * [AbstractReferenceType.1.0.0](abstract/AbstractReferenceType.1.0.0.md) &mdash; _Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_
-* [AbstractReferenceValueUpgrade.1.0.0](abstract/AbstractReferenceValueUpgrade.1.0.0.md) &mdash; _Schema for reference-value upgrade usages and value look-up tables._
+* [AbstractReferenceValueUpgrade.2.0.0](abstract/AbstractReferenceValueUpgrade.2.0.0.md) &mdash; _Schema for reference-value upgrade usages and value look-up tables._
 * [AbstractRemark.1.0.0](abstract/AbstractRemark.1.0.0.md) &mdash; _A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._
 * [AbstractRepresentation.1.0.0](abstract/AbstractRepresentation.1.0.0.md) &mdash; _The group of properties shared by all different kinds of representations._
 * [AbstractSampleProperties.1.1.0](abstract/AbstractSampleProperties.1.1.0.md) &mdash; _A nested object definition for ordinary sample properties._
@@ -530,7 +530,7 @@ Total number of schemas in this group-type: 421
 * [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value._ **(PPDM governed)**
 * [QuantityMethod.1.0.0](reference-data/QuantityMethod.1.0.0.md) &mdash; _The context as to how a production metric value was captured or created and the appropriateness of its use for analytics and reporting._
 * [ReasonTripType.1.0.0](reference-data/ReasonTripType.1.0.0.md) &mdash; _BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure_
-* [ReferenceValueUpgradeLookUp.1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) &mdash; _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values._
+* [ReferenceValueUpgradeLookUp.2.0.0](reference-data/ReferenceValueUpgradeLookUp.2.0.0.md) &mdash; _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values._
 * [ReportingPeriod.1.0.0](reference-data/ReportingPeriod.1.0.0.md) &mdash; _The time period covered by a production value record. Examples include Day, Month, Year._
 * [RepresentationRole.1.0.0](reference-data/RepresentationRole.1.0.0.md) &mdash; _A specification of the role, which the representation in context plays. For example: 'Map', 'Pick', 'FaultCenterLine', 'InnerRing', 'OuterRing'._
 * [RepresentationType.1.0.0](reference-data/RepresentationType.1.0.0.md) &mdash; _The type of a representation, such as, for example, 'PointSet', 'Polyline', 'PolylineSet', 'TriangulatedSurface', etc._

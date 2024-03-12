@@ -35,6 +35,16 @@ Description of the fluids program design
 
 ## Outgoing Relationships for FluidsProgram
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.0.0.png) |
+
+</details>
+
 ![FluidsProgram](../_diagrams/master-data/FluidsProgram.1.0.0.png)
 
 
@@ -192,7 +202,7 @@ Description of the fluids program design
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# FluidsProgram.1.0.0 Usage
+# FluidsProgram.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

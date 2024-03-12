@@ -11,7 +11,7 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: Energistics
 * Reference value type, governance model: LOCAL
-* Reference value workbook [LogCurveType.1.1.0.xlsx](../../ReferenceValues/Published/LogCurveType.1.1.0.xlsx)
+* Reference value workbook [LogCurveType.1.xlsx](../../ReferenceValues/Published/LogCurveType.1.xlsx)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--LogCurveType:1.1.0`](../../Guides/MigrationGuides/M23.0/reference-data--LogCurveType.1.1.0.md)
 * **Migration Guide (M10)** [`osdu:wks:reference-data--LogCurveType:1.0.0` &rarr; `osdu:wks:reference-data--LogCurveType:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-LogCurveType.1.1.0.xlsx](../../Proposals/reference-data/schema-LogCurveType.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -27,6 +27,16 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 
 
 ## Outgoing Relationships for LogCurveType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![LogCurveType](../_diagrams/reference-data/LogCurveType.1.1.0.png)
 
@@ -135,13 +145,13 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for LogCurveType.1.1.0
+# Reference Values for LogCurveType
 
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 42919 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LogCurveType](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveType.1.1.0.json).
-* Link to the reference value workbook for &rarr; [LogCurveType.1.1.0.xlsx](../../ReferenceValues/Published/LogCurveType.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [LogCurveType](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveType.1.json).
+* Link to the reference value workbook for &rarr; [LogCurveType.1.xlsx](../../ReferenceValues/Published/LogCurveType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--LogCurveType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionRevision|AcquisitionCompanyID|PropertyType|UnitQuantityID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -257,12 +267,26 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves[].LogCurveTypeID | one |  |
+| Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves[].LogCurveTypeID | one |  |
+| Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | Curves[].LogCurveTypeID | one |  |
+| Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | Curves[].LogCurveTypeID | one |  |
+| Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | Curves[].LogCurveTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# LogCurveType.1.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -270,11 +294,6 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves[].LogCurveTypeID | many (as array) |  |
-| Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves[].LogCurveTypeID | many (as array) |  |
-| Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | Curves[].LogCurveTypeID | many (as array) |  |
-| Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | Curves[].LogCurveTypeID | many (as array) |  |
-| Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | Curves[].LogCurveTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

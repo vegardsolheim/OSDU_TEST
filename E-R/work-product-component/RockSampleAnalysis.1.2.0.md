@@ -36,6 +36,18 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 
 ## Outgoing Relationships for RockSampleAnalysis
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.1.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+| ![AbstractWPCActivity](../_diagrams/FragmentRelations/AbstractWPCActivity.1.1.0.png) |
+
+</details>
+
 ![RockSampleAnalysis](../_diagrams/work-product-component/RockSampleAnalysis.1.2.0.png)
 
 
@@ -330,7 +342,7 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# RockSampleAnalysis.1.2.0 Usage
+# RockSampleAnalysis.1.2.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

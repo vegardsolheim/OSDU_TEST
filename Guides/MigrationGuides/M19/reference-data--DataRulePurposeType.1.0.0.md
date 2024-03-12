@@ -25,8 +25,8 @@ Changes between [osdu:wks:reference-data--DataRulePurposeType:1.0.0](../../../E-
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook DataRulePurposeType.1.0.0.xlsx](../../../ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx)
-* [Manifest record DataRulePurposeType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/DataRulePurposeType.1.0.0.json)
+* [Reference value workbook DataRulePurposeType.1.0.0.xlsx](../../../ReferenceValues/Published/DataRulePurposeType.1.xlsx)
+* [Manifest record DataRulePurposeType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/DataRulePurposeType.1.json)
 
 [Back to TOC](#TOC)
 

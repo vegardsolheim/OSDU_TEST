@@ -45,7 +45,7 @@ Changes between [osdu:wks:reference-data--VerticalMeasurementType:1.0.2](../../.
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Datum_Type)
-* &rarr; [Manifest record VerticalMeasurementType.1.0.2.json](../../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.2.json)
+* &rarr; [Manifest record VerticalMeasurementType.1.0.2.json](../../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementType.1.json)
 
 [Back to TOC](#TOC)
 

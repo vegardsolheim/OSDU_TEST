@@ -42,6 +42,16 @@ A Perforation Interval is associated to a Perforation Job. An interval is the To
 
 ## Outgoing Relationships for PerforationInterval
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.1.0.png) |
+
+</details>
+
 ![PerforationInterval](../_diagrams/master-data/PerforationInterval.1.0.0.png)
 
 
@@ -231,6 +241,17 @@ A Perforation Interval is associated to a Perforation Job. An interval is the To
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | PerforationIntervalID | one |  |
+| Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | PerforationIntervalID | one |  |
+| Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | PerforationIntervalID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# PerforationInterval.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
@@ -248,9 +269,6 @@ A Perforation Interval is associated to a Perforation Job. An interval is the To
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | PerforationIntervalID | one |  |
-| Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | PerforationIntervalID | one |  |
-| Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | PerforationIntervalID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -36,6 +36,17 @@ Unsealed structural model representations associated to geometric elements such 
 
 ## Outgoing Relationships for UnsealedSurfaceFramework
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.0.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.0.0.png) |
+
+</details>
+
 ![UnsealedSurfaceFramework](../_diagrams/work-product-component/UnsealedSurfaceFramework.1.1.0.png)
 
 
@@ -230,7 +241,7 @@ Unsealed structural model representations associated to geometric elements such 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# UnsealedSurfaceFramework.1.1.0 Usage
+# UnsealedSurfaceFramework.1.1.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

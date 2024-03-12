@@ -277,26 +277,52 @@
     "data.DatasetProperties.PreviousStorageLocations[]": "object",
     "data.DatasetProperties.NameAliases[]": "nested"
   },
+  "osdu:wks:master-data--GenericMasterData:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested"
+  },
+  "osdu:wks:reference-data--GenericReferenceData:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:work-product--GenericWorkProduct:1.0.0": {
-    "data.LineageAssertions[]": "object"
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "object",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened"
   },
   "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "object",
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
-    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened"
   },
   "osdu:wks:Manifest:1.0.0": {
     "ReferenceData[]": "object",
+    "ReferenceData[].data.NameAlias[]": "nested",
     "MasterData[]": "object",
-    "Data.WorkProduct.data.LineageAssertions[]": "object",
+    "MasterData[].data.NameAliases[]": "nested",
+    "MasterData[].data.GeoContexts[]": "nested",
+    "Data.WorkProduct.data.Artefacts[]": "flattened",
+    "Data.WorkProduct.data.TechnicalAssurances[]": "nested",
+    "Data.WorkProduct.data.TechnicalAssurances[].Reviewers[]": "object",
+    "Data.WorkProduct.data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "Data.WorkProduct.data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "Data.WorkProduct.data.GeoContexts[]": "nested",
+    "Data.WorkProduct.data.LineageAssertions[]": "flattened",
     "Data.WorkProductComponents[]": "object",
     "Data.WorkProductComponents[].data.Artefacts[]": "flattened",
     "Data.WorkProductComponents[].data.TechnicalAssurances[]": "nested",
     "Data.WorkProductComponents[].data.TechnicalAssurances[].Reviewers[]": "object",
     "Data.WorkProductComponents[].data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "Data.WorkProductComponents[].data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "Data.WorkProductComponents[].data.GeoContexts[]": "nested",
+    "Data.WorkProductComponents[].data.LineageAssertions[]": "flattened",
     "Data.Datasets[]": "object"
   },
   "osdu:wks:master-data--ActivityPlan:1.0.0": {
@@ -3159,6 +3185,11 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": {
+    "data.NameAlias[]": "nested",
+    "data.UsingKinds.AnyKind[].SearchModeID": "object",
+    "data.LookUp.AnyReferenceDataRecordID.SupersededBy": "object"
+  },
+  "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ReportingPeriod:1.0.0": {

@@ -52,6 +52,18 @@ Instance of a given activity
 
 ## Outgoing Relationships for Activity
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.0.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.0.0.png) |
+| ![AbstractWPCActivity](../_diagrams/FragmentRelations/AbstractWPCActivity.1.0.0.png) |
+
+</details>
+
 ![Activity](../_diagrams/work-product-component/Activity.1.0.0.png)
 
 
@@ -255,7 +267,7 @@ Instance of a given activity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Activity.1.0.0 Usage
+# Activity.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

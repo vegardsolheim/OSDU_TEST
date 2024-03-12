@@ -4,22 +4,24 @@ skinparam groupInheritance 2
 skinparam class {
     ArrowColor Black
     BorderColor Black
-    BackgroundColor<<master-data>> LightSalmon
-    BackgroundColor<<work-product-component>> Gold
-    BackgroundColor<<abstract>> LightSteelBlue
-    BackgroundColor<<dataset>> Ivory
-    BackgroundColor<<reference-data>> Turquoise
-    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
     BackgroundColor<<error>> Red
-    BackgroundColor<<Activity>> LightSkyBlue
-    BackgroundColor<<ReferenceType>> LightSkyBlue
-    BackgroundColor<<WorkProductComponent>> LightSkyBlue
-    BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<File>> LightSkyBlue
-    BackgroundColor<<FileCollection>> LightSkyBlue
-    BackgroundColor<<MasterData>> LightSkyBlue
-    BackgroundColor<<nested array>> WhiteSmoke
-    BackgroundColor<<nested>> WhiteSmoke
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
 package "IsolatedInterval Outgoing Relationships View" <<rectangle>>
@@ -65,7 +67,6 @@ class "WellboreTrajectory" <<work-product-component>>
 "VerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
 
 class "Reference Data Relationships" <<reference-data>> {
-==
 "data.FacilityEvents[].FacilityEventTypeID" → FacilityEventType
 ==
 "data.FacilitySpecifications[].ParameterTypeID" → ParameterType
@@ -74,29 +75,8 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.FacilityStates[].FacilityStateTypeID" → FacilityStateType
 ==
 "data.FacilityTypeID" → FacilityType
-==
-"data.GeoContexts[].GeoTypeID" → BasinType
-"data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType
-"data.GeoContexts[].GeoTypeID" → PlayType
-"data.GeoContexts[].GeoTypeID" → ProspectType
-==
 "data.IsolatedIntervalTypeID" → IsolatedIntervalType
-==
-"data.NameAliases[].AliasNameTypeID" → AliasNameType
-"data.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
-==
 "data.OperatingEnvironmentID" → OperatingEnvironment
-==
-"data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
-"data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
-==
-"data.SpatialLocation.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
-"data.SpatialLocation.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
-"data.SpatialLocation.SpatialGeometryTypeID" → SpatialGeometryType
-"data.SpatialLocation.SpatialParameterTypeID" → SpatialParameterType
-==
-"data.TechnicalAssuranceTypeID" → TechnicalAssuranceType
 ==
 "data.VerticalMeasurement.VerticalCRSID" → CoordinateReferenceSystem
 "data.VerticalMeasurement.VerticalMeasurementPathID" → VerticalMeasurementPath
@@ -105,6 +85,8 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID" → UnitOfMeasure
 }
 "IsolatedInterval" .up.> "Reference Data Relationships"
+abstract "AbstractCommonResources" <<Abstraction>>
+"IsolatedInterval" -right-|>  "AbstractCommonResources"
 abstract "AbstractMaster" <<Abstraction>>
 "IsolatedInterval" -right-|>  "AbstractMaster"
 }

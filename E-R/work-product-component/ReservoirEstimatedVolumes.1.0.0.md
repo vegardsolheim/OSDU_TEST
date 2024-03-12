@@ -38,6 +38,17 @@ Details on hydrocarbons estimated in place or estimated ultimate technical recov
 
 ## Outgoing Relationships for ReservoirEstimatedVolumes
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.2.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![ReservoirEstimatedVolumes](../_diagrams/work-product-component/ReservoirEstimatedVolumes.1.0.0.png)
 
 
@@ -269,7 +280,7 @@ Details on hydrocarbons estimated in place or estimated ultimate technical recov
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# ReservoirEstimatedVolumes.1.0.0 Usage
+# ReservoirEstimatedVolumes.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

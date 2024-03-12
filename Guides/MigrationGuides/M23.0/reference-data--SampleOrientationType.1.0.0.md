@@ -26,7 +26,7 @@ Changes between [osdu:wks:reference-data--SampleOrientationType:1.0.0](../../../
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sample_Orientation_Type)
-* &rarr; [Manifest record SampleOrientationType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/FIXED/SampleOrientationType.1.0.1.json)
+* &rarr; [Manifest record SampleOrientationType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/FIXED/SampleOrientationType.1.json)
 
 [Back to TOC](#TOC)
 

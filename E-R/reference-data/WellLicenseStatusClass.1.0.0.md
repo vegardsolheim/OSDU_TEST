@@ -11,7 +11,7 @@ Status often serves as a shortcut to summarize information derived from one or m
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellLicenseStatusClass.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseStatusClass.1.0.0.xlsx)
+* Reference value workbook [WellLicenseStatusClass.1.xlsx](../../ReferenceValues/Authoring/WellLicenseStatusClass.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLicenseStatusClass.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLicenseStatusClass.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLicenseStatusClass.1.0.0.json](../../Authoring/reference-data/WellLicenseStatusClass.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLicenseStatusClass.1.0.0.json](../../Generated/reference-data/WellLicenseStatusClass.1.0.0.json)
@@ -25,6 +25,16 @@ Status often serves as a shortcut to summarize information derived from one or m
 
 
 ## Outgoing Relationships for WellLicenseStatusClass
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![WellLicenseStatusClass](../_diagrams/reference-data/WellLicenseStatusClass.1.0.0.png)
 
@@ -128,13 +138,13 @@ Status often serves as a shortcut to summarize information derived from one or m
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellLicenseStatusClass.1.0.0
+# Reference Values for WellLicenseStatusClass
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellLicenseStatusClass](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseStatusClass.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellLicenseStatusClass.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLicenseStatusClass.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [WellLicenseStatusClass](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseStatusClass.1.json).
+* Link to the reference value workbook for &rarr; [WellLicenseStatusClass.1.xlsx](../../ReferenceValues/Authoring/WellLicenseStatusClass.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellLicenseStatusClass:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
@@ -149,12 +159,22 @@ Status often serves as a shortcut to summarize information derived from one or m
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [WellLicenseStatusType.1.0.0](WellLicenseStatusType.1.0.0.md) | StatusClassID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WellLicenseStatusClass.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -162,7 +182,6 @@ Status often serves as a shortcut to summarize information derived from one or m
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellLicenseStatusType.1.0.0](WellLicenseStatusType.1.0.0.md) | StatusClassID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

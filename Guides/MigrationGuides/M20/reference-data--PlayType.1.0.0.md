@@ -36,7 +36,7 @@ Changes between [osdu:wks:reference-data--PlayType:1.0.0](../../../E-R/reference
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record PlayType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PlayType.1.0.0.json)
+* [Manifest record PlayType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/PlayType.1.json)
 
 [Back to TOC](#TOC)
 

@@ -11,7 +11,7 @@ The data source location of the measured values acquired during a Formation Inte
 * First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FormationIntegrityPressureDataSource.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegrityPressureDataSource.1.0.0.xlsx)
+* Reference value workbook [FormationIntegrityPressureDataSource.1.xlsx](../../ReferenceValues/Published/FormationIntegrityPressureDataSource.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FormationIntegrityPressureDataSource.1.0.0.xlsx](../../Proposals/reference-data/schema-FormationIntegrityPressureDataSource.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FormationIntegrityPressureDataSource.1.0.0.json](../../Authoring/reference-data/FormationIntegrityPressureDataSource.1.0.0.json)
 * Link to &rarr; [Generated Schema FormationIntegrityPressureDataSource.1.0.0.json](../../Generated/reference-data/FormationIntegrityPressureDataSource.1.0.0.json)
@@ -25,6 +25,16 @@ The data source location of the measured values acquired during a Formation Inte
 
 
 ## Outgoing Relationships for FormationIntegrityPressureDataSource
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![FormationIntegrityPressureDataSource](../_diagrams/reference-data/FormationIntegrityPressureDataSource.1.0.0.png)
 
@@ -128,13 +138,13 @@ The data source location of the measured values acquired during a Formation Inte
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FormationIntegrityPressureDataSource.1.0.0
+# Reference Values for FormationIntegrityPressureDataSource
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FormationIntegrityPressureDataSource](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegrityPressureDataSource.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FormationIntegrityPressureDataSource.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegrityPressureDataSource.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FormationIntegrityPressureDataSource](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegrityPressureDataSource.1.json).
+* Link to the reference value workbook for &rarr; [FormationIntegrityPressureDataSource.1.xlsx](../../ReferenceValues/Published/FormationIntegrityPressureDataSource.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FormationIntegrityPressureDataSource:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -151,15 +161,24 @@ The data source location of the measured values acquired during a Formation Inte
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [FormationIntegrityTest.1.0.0](../work-product-component/FormationIntegrityTest.1.0.0.md) | VolumePressureResponses[].PressureDataSource | one |  |
+| Referred to by | [FormationIntegrityTest.1.1.0](../work-product-component/FormationIntegrityTest.1.1.0.md) | VolumePressureResponses[].PressureDataSource | one |  |
+| Referred to by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | VolumePressureResponses[].PressureDataSource | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# FormationIntegrityPressureDataSource.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
-| Referred to by | [FormationIntegrityTest.1.0.0](../work-product-component/FormationIntegrityTest.1.0.0.md) | VolumePressureResponses[].PressureDataSource | many (as array) |  |
-| Referred to by | [FormationIntegrityTest.1.1.0](../work-product-component/FormationIntegrityTest.1.1.0.md) | VolumePressureResponses[].PressureDataSource | many (as array) |  |
-| Referred to by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | VolumePressureResponses[].PressureDataSource | many (as array) |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

@@ -11,7 +11,7 @@ The status of a DataQualityRule in assessments controlling whether or not the ru
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [DataQualityRuleStatus.1.0.0.xlsx](../../ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx)
+* Reference value workbook [DataQualityRuleStatus.1.xlsx](../../ReferenceValues/Published/DataQualityRuleStatus.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DataQualityRuleStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-DataQualityRuleStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataQualityRuleStatus.1.0.0.json](../../Authoring/reference-data/DataQualityRuleStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema DataQualityRuleStatus.1.0.0.json](../../Generated/reference-data/DataQualityRuleStatus.1.0.0.json)
@@ -25,6 +25,16 @@ The status of a DataQualityRule in assessments controlling whether or not the ru
 
 
 ## Outgoing Relationships for DataQualityRuleStatus
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![DataQualityRuleStatus](../_diagrams/reference-data/DataQualityRuleStatus.1.0.0.png)
 
@@ -128,13 +138,13 @@ The status of a DataQualityRule in assessments controlling whether or not the ru
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DataQualityRuleStatus.1.0.0
+# Reference Values for DataQualityRuleStatus
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DataQualityRuleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/DataQualityRuleStatus.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DataQualityRuleStatus.1.0.0.xlsx](../../ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DataQualityRuleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/DataQualityRuleStatus.1.json).
+* Link to the reference value workbook for &rarr; [DataQualityRuleStatus.1.xlsx](../../ReferenceValues/Published/DataQualityRuleStatus.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DataQualityRuleStatus:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
@@ -150,13 +160,22 @@ The status of a DataQualityRule in assessments controlling whether or not the ru
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataRules[].DataQualityRuleStatusID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# DataQualityRuleStatus.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataRules[].DataQualityRuleStatusID | many (as array) |  |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

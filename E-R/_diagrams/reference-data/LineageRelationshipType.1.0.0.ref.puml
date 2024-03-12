@@ -4,130 +4,65 @@ skinparam groupInheritance 2
 skinparam class {
     ArrowColor Black
     BorderColor Black
-    BackgroundColor<<master-data>> LightSalmon
-    BackgroundColor<<work-product-component>> Gold
-    BackgroundColor<<abstract>> LightSteelBlue
-    BackgroundColor<<dataset>> Ivory
-    BackgroundColor<<reference-data>> Turquoise
-    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
     BackgroundColor<<error>> Red
-    BackgroundColor<<Activity>> LightSkyBlue
-    BackgroundColor<<ReferenceType>> LightSkyBlue
-    BackgroundColor<<WorkProductComponent>> LightSkyBlue
-    BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<File>> LightSkyBlue
-    BackgroundColor<<FileCollection>> LightSkyBlue
-    BackgroundColor<<MasterData>> LightSkyBlue
-    BackgroundColor<<nested array>> WhiteSmoke
-    BackgroundColor<<nested>> WhiteSmoke
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
 package "LineageRelationshipType Referenced-by View" <<rectangle>>
 {
-class "<size:16>LineageRelationshipType</size>" as LineageRelationshipType <<reference-data>>
+class "<size:24>LineageRelationshipType</size>" as LineageRelationshipType <<reference-data>>
 left to right direction
 class "LineageRelationshipType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
-abstract "AbstractWorkProductComponent" <<abstract>> {
-Activity  →  LineageAssertions[].LineageRelationshipType
-AquiferInterpretation  →  LineageAssertions[].LineageRelationshipType
-CementJob  →  LineageAssertions[].LineageRelationshipType
-CollaborationProjectCollection  →  LineageAssertions[].LineageRelationshipType
-ColumnBasedTable  →  LineageAssertions[].LineageRelationshipType
-DataQuality  →  LineageAssertions[].LineageRelationshipType
-Document  →  LineageAssertions[].LineageRelationshipType
-DowntimeEvent  →  LineageAssertions[].LineageRelationshipType
-EarthModelInterpretation  →  LineageAssertions[].LineageRelationshipType
-FaultInterpretation  →  LineageAssertions[].LineageRelationshipType
-FaultSystem  →  LineageAssertions[].LineageRelationshipType
-FlowTest  →  LineageAssertions[].LineageRelationshipType
-FluidBoundaryInterpretation  →  LineageAssertions[].LineageRelationshipType
-FormationIntegrityTest  →  LineageAssertions[].LineageRelationshipType
-GenericImage  →  LineageAssertions[].LineageRelationshipType
-GenericProperty  →  LineageAssertions[].LineageRelationshipType
-GenericRepresentation  →  LineageAssertions[].LineageRelationshipType
-GeoLabelSet  →  LineageAssertions[].LineageRelationshipType
-GeoReferencedImage  →  LineageAssertions[].LineageRelationshipType
-GeobodyBoundaryInterpretation  →  LineageAssertions[].LineageRelationshipType
-GeobodyInterpretation  →  LineageAssertions[].LineageRelationshipType
-GeologicUnitOccurrenceInterpretation  →  LineageAssertions[].LineageRelationshipType
-GpGridRepresentation  →  LineageAssertions[].LineageRelationshipType
-GridConnectionSetRepresentation  →  LineageAssertions[].LineageRelationshipType
-HorizonInterpretation  →  LineageAssertions[].LineageRelationshipType
-IjkGridNumericalAquiferRepresentation  →  LineageAssertions[].LineageRelationshipType
-IjkGridRepresentation  →  LineageAssertions[].LineageRelationshipType
-LocalBoundaryFeature  →  LineageAssertions[].LineageRelationshipType
-LocalModelCompoundCrs  →  LineageAssertions[].LineageRelationshipType
-LocalModelFeature  →  LineageAssertions[].LineageRelationshipType
-LocalRockVolumeFeature  →  LineageAssertions[].LineageRelationshipType
-NotionalSeismicLine  →  LineageAssertions[].LineageRelationshipType
-PPFGDataset  →  LineageAssertions[].LineageRelationshipType
-PersistedCollection  →  LineageAssertions[].LineageRelationshipType
-PlannedLithology  →  LineageAssertions[].LineageRelationshipType
-ProcessedInSAR  →  LineageAssertions[].LineageRelationshipType
-ProductionValues  →  LineageAssertions[].LineageRelationshipType
-ReservoirCompartmentInterpretation  →  LineageAssertions[].LineageRelationshipType
-ReservoirEstimatedVolumes  →  LineageAssertions[].LineageRelationshipType
-ReservoirModelScenario  →  LineageAssertions[].LineageRelationshipType
-RockFluidOrganizationInterpretation  →  LineageAssertions[].LineageRelationshipType
-RockFluidUnitInterpretation  →  LineageAssertions[].LineageRelationshipType
-RockImage  →  LineageAssertions[].LineageRelationshipType
-RockSampleAnalysis  →  LineageAssertions[].LineageRelationshipType
-SamplesAnalysesReport  →  LineageAssertions[].LineageRelationshipType
-SamplesAnalysis  →  LineageAssertions[].LineageRelationshipType
-SealedSurfaceFramework  →  LineageAssertions[].LineageRelationshipType
-SealedVolumeFramework  →  LineageAssertions[].LineageRelationshipType
-SeismicAcquisitionDocuments  →  LineageAssertions[].LineageRelationshipType
-SeismicBinGrid  →  LineageAssertions[].LineageRelationshipType
-SeismicFault  →  LineageAssertions[].LineageRelationshipType
-SeismicFieldTraceData  →  LineageAssertions[].LineageRelationshipType
-SeismicHorizon  →  LineageAssertions[].LineageRelationshipType
-SeismicLineGeometry  →  LineageAssertions[].LineageRelationshipType
-SeismicTraceData  →  LineageAssertions[].LineageRelationshipType
-SoilGasMonitoring  →  LineageAssertions[].LineageRelationshipType
-StratigraphicColumn  →  LineageAssertions[].LineageRelationshipType
-StratigraphicColumnRankInterpretation  →  LineageAssertions[].LineageRelationshipType
-StratigraphicUnitInterpretation  →  LineageAssertions[].LineageRelationshipType
-StructuralOrganizationInterpretation  →  LineageAssertions[].LineageRelationshipType
-SubRepresentation  →  LineageAssertions[].LineageRelationshipType
-TimeSeries  →  LineageAssertions[].LineageRelationshipType
-TubularAssembly  →  LineageAssertions[].LineageRelationshipType
-TubularComponent  →  LineageAssertions[].LineageRelationshipType
-TubularExternalComponent  →  LineageAssertions[].LineageRelationshipType
-TubularUmbilical  →  LineageAssertions[].LineageRelationshipType
-UnsealedSurfaceFramework  →  LineageAssertions[].LineageRelationshipType
-UnstructuredColumnLayerGridRepresentation  →  LineageAssertions[].LineageRelationshipType
-UnstructuredGridRepresentation  →  LineageAssertions[].LineageRelationshipType
-VelocityModeling  →  LineageAssertions[].LineageRelationshipType
-VoidageGroupInterpretation  →  LineageAssertions[].LineageRelationshipType
-WellFluidsReport  →  LineageAssertions[].LineageRelationshipType
-WellLog  →  LineageAssertions[].LineageRelationshipType
-WellMAASP  →  LineageAssertions[].LineageRelationshipType
-WellOperationsReport  →  LineageAssertions[].LineageRelationshipType
-WellboreIntervalSet  →  LineageAssertions[].LineageRelationshipType
-WellboreMarkerSet  →  LineageAssertions[].LineageRelationshipType
-WellboreTrajectory  →  LineageAssertions[].LineageRelationshipType
+abstract "AbstractWorkProductComponent" <<Abstraction>> {
+All Entities including AbstractWorkProductComponent  →  LineageAssertions[].LineageRelationshipType
 }
 }
 package "Manifest Entities" as Manifest <<frame>>
 {
 class "Manifest" <<Manifest>> {
-WorkProduct.LineageAssertions[].LineageRelationshipType
+Data.WorkProduct.data.LineageAssertions[].LineageRelationshipType
+Data.WorkProductComponents[].data.LineageAssertions[].LineageRelationshipType
 }
 }
 package "work-product Entities" as WorkProduct <<frame>>
 {
 class "GenericWorkProduct" <<work-product>> {
-LineageAssertions[].LineageRelationshipType
+data.LineageAssertions[].LineageRelationshipType
 }
 class "WorkProduct" <<work-product>> {
 LineageAssertions[].LineageRelationshipType
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "GenericWorkProductComponent" <<work-product-component>> {
+data.LineageAssertions[].LineageRelationshipType
+}
+}
 "Abstract" -->  "LineageRelationshipType"
 "Manifest" -->  "LineageRelationshipType"
 "WorkProduct" -->  "LineageRelationshipType"
+"WorkProductComponent" -->  "LineageRelationshipType"
+abstract "AbstractCommonResources" <<Abstraction>>
+"LineageRelationshipType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>
 "LineageRelationshipType" -right-|>  "AbstractReferenceType"
 }

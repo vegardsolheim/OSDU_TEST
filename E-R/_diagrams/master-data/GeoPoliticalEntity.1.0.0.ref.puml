@@ -4,22 +4,24 @@ skinparam groupInheritance 2
 skinparam class {
     ArrowColor Black
     BorderColor Black
-    BackgroundColor<<master-data>> LightSalmon
-    BackgroundColor<<work-product-component>> Gold
-    BackgroundColor<<abstract>> LightSteelBlue
-    BackgroundColor<<dataset>> Ivory
-    BackgroundColor<<reference-data>> Turquoise
-    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
     BackgroundColor<<error>> Red
-    BackgroundColor<<Activity>> LightSkyBlue
-    BackgroundColor<<ReferenceType>> LightSkyBlue
-    BackgroundColor<<WorkProductComponent>> LightSkyBlue
-    BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<File>> LightSkyBlue
-    BackgroundColor<<FileCollection>> LightSkyBlue
-    BackgroundColor<<MasterData>> LightSkyBlue
-    BackgroundColor<<nested array>> WhiteSmoke
-    BackgroundColor<<nested>> WhiteSmoke
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
 package "GeoPoliticalEntity Referenced-by View" <<rectangle>>
@@ -29,158 +31,24 @@ left to right direction
 class "GeoPoliticalEntity" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractGeoContext" <<abstract>> {
+GenericMasterData  →  data.GeoContexts[].GeoPoliticalEntityID
+GenericWorkProduct  →  data.GeoContexts[].GeoPoliticalEntityID
+GenericWorkProductComponent  →  data.GeoContexts[].GeoPoliticalEntityID
+Manifest  →  Data.WorkProduct.data.GeoContexts[].GeoPoliticalEntityID
+Manifest  →  Data.WorkProductComponents[].data.GeoContexts[].GeoPoliticalEntityID
+Manifest  →  MasterData[].data.GeoContexts[].GeoPoliticalEntityID
+}
 abstract "AbstractGeoPoliticalContext" <<abstract>> {
 BusinessAssociate  →  Addresses[].City.GeoPoliticalEntityID
 BusinessAssociate  →  Addresses[].Country.GeoPoliticalEntityID
 BusinessAssociate  →  Addresses[].ProvinceState.GeoPoliticalEntityID
 }
 abstract "AbstractMaster" <<Abstraction>> {
-ActivityPlan  →  GeoContexts[].GeoPoliticalEntityID
-ActivityTemplate  →  GeoContexts[].GeoPoliticalEntityID
-ActivityTemplateArc  →  GeoContexts[].GeoPoliticalEntityID
-Agreement  →  GeoContexts[].GeoPoliticalEntityID
-BHARun  →  GeoContexts[].GeoPoliticalEntityID
-Basin  →  GeoContexts[].GeoPoliticalEntityID
-BoundaryFeature  →  GeoContexts[].GeoPoliticalEntityID
-BusinessAssociate  →  GeoContexts[].GeoPoliticalEntityID
-BusinessDecision  →  GeoContexts[].GeoPoliticalEntityID
-CasingDesign  →  GeoContexts[].GeoPoliticalEntityID
-CollaborationProject  →  GeoContexts[].GeoPoliticalEntityID
-ConnectedSourceDataJob  →  GeoContexts[].GeoPoliticalEntityID
-ConnectedSourceRegistryEntry  →  GeoContexts[].GeoPoliticalEntityID
-Coring  →  GeoContexts[].GeoPoliticalEntityID
-EvaluationPlan  →  GeoContexts[].GeoPoliticalEntityID
-Field  →  GeoContexts[].GeoPoliticalEntityID
-FluidsProgram  →  GeoContexts[].GeoPoliticalEntityID
-GenericFacility  →  GeoContexts[].GeoPoliticalEntityID
-GenericSite  →  GeoContexts[].GeoPoliticalEntityID
-GeoPoliticalEntity  →  GeoContexts[].GeoPoliticalEntityID
-GeometricTargetSet  →  GeoContexts[].GeoPoliticalEntityID
-GravityMagneticAcquisitionSurvey  →  GeoContexts[].GeoPoliticalEntityID
-HoleSection  →  GeoContexts[].GeoPoliticalEntityID
-IsolatedInterval  →  GeoContexts[].GeoPoliticalEntityID
-ModelFeature  →  GeoContexts[].GeoPoliticalEntityID
-Organisation  →  GeoContexts[].GeoPoliticalEntityID
-PerforationInterval  →  GeoContexts[].GeoPoliticalEntityID
-PerforationJob  →  GeoContexts[].GeoPoliticalEntityID
-PlannedCementJob  →  GeoContexts[].GeoPoliticalEntityID
-Play  →  GeoContexts[].GeoPoliticalEntityID
-Prospect  →  GeoContexts[].GeoPoliticalEntityID
-ReferenceLevel  →  GeoContexts[].GeoPoliticalEntityID
-Reservoir  →  GeoContexts[].GeoPoliticalEntityID
-ReservoirSegment  →  GeoContexts[].GeoPoliticalEntityID
-Rig  →  GeoContexts[].GeoPoliticalEntityID
-RigUtilization  →  GeoContexts[].GeoPoliticalEntityID
-Risk  →  GeoContexts[].GeoPoliticalEntityID
-RockSample  →  GeoContexts[].GeoPoliticalEntityID
-RockVolumeFeature  →  GeoContexts[].GeoPoliticalEntityID
-Sample  →  GeoContexts[].GeoPoliticalEntityID
-SampleAcquisitionJob  →  GeoContexts[].GeoPoliticalEntityID
-SampleChainOfCustodyEvent  →  GeoContexts[].GeoPoliticalEntityID
-SampleContainer  →  GeoContexts[].GeoPoliticalEntityID
-Seismic2DInterpretationSet  →  GeoContexts[].GeoPoliticalEntityID
-Seismic3DInterpretationSet  →  GeoContexts[].GeoPoliticalEntityID
-SeismicAcquisitionSurvey  →  GeoContexts[].GeoPoliticalEntityID
-SeismicProcessingProject  →  GeoContexts[].GeoPoliticalEntityID
-StorageFacility  →  GeoContexts[].GeoPoliticalEntityID
-SurveyProgram  →  GeoContexts[].GeoPoliticalEntityID
-TubularAssembly  →  GeoContexts[].GeoPoliticalEntityID
-TubularComponent  →  GeoContexts[].GeoPoliticalEntityID
-TubularExternalComponent  →  GeoContexts[].GeoPoliticalEntityID
-TubularUmbilical  →  GeoContexts[].GeoPoliticalEntityID
-UserProfile  →  GeoContexts[].GeoPoliticalEntityID
-Well  →  GeoContexts[].GeoPoliticalEntityID
-WellActivity  →  GeoContexts[].GeoPoliticalEntityID
-WellActivityProgram  →  GeoContexts[].GeoPoliticalEntityID
-WellBarrierElementTest  →  GeoContexts[].GeoPoliticalEntityID
-WellFluidsReport  →  GeoContexts[].GeoPoliticalEntityID
-WellLicense  →  GeoContexts[].GeoPoliticalEntityID
-WellOperationsReport  →  GeoContexts[].GeoPoliticalEntityID
-WellPlanningWell  →  GeoContexts[].GeoPoliticalEntityID
-WellPlanningWellbore  →  GeoContexts[].GeoPoliticalEntityID
-Wellbore  →  GeoContexts[].GeoPoliticalEntityID
-WellboreArchitecture  →  GeoContexts[].GeoPoliticalEntityID
-WellboreOpening  →  GeoContexts[].GeoPoliticalEntityID
+All Entities including AbstractMaster  →  GeoContexts[].GeoPoliticalEntityID
 }
-abstract "AbstractWorkProductComponent" <<abstract>> {
-Activity  →  GeoContexts[].GeoPoliticalEntityID
-AquiferInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-CementJob  →  GeoContexts[].GeoPoliticalEntityID
-CollaborationProjectCollection  →  GeoContexts[].GeoPoliticalEntityID
-ColumnBasedTable  →  GeoContexts[].GeoPoliticalEntityID
-DataQuality  →  GeoContexts[].GeoPoliticalEntityID
-Document  →  GeoContexts[].GeoPoliticalEntityID
-DowntimeEvent  →  GeoContexts[].GeoPoliticalEntityID
-EarthModelInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-FaultInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-FaultSystem  →  GeoContexts[].GeoPoliticalEntityID
-FlowTest  →  GeoContexts[].GeoPoliticalEntityID
-FluidBoundaryInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-FormationIntegrityTest  →  GeoContexts[].GeoPoliticalEntityID
-GenericImage  →  GeoContexts[].GeoPoliticalEntityID
-GenericProperty  →  GeoContexts[].GeoPoliticalEntityID
-GenericRepresentation  →  GeoContexts[].GeoPoliticalEntityID
-GeoLabelSet  →  GeoContexts[].GeoPoliticalEntityID
-GeoReferencedImage  →  GeoContexts[].GeoPoliticalEntityID
-GeobodyBoundaryInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-GeobodyInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-GeologicUnitOccurrenceInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-GpGridRepresentation  →  GeoContexts[].GeoPoliticalEntityID
-GridConnectionSetRepresentation  →  GeoContexts[].GeoPoliticalEntityID
-HorizonInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-IjkGridNumericalAquiferRepresentation  →  GeoContexts[].GeoPoliticalEntityID
-IjkGridRepresentation  →  GeoContexts[].GeoPoliticalEntityID
-LocalBoundaryFeature  →  GeoContexts[].GeoPoliticalEntityID
-LocalModelCompoundCrs  →  GeoContexts[].GeoPoliticalEntityID
-LocalModelFeature  →  GeoContexts[].GeoPoliticalEntityID
-LocalRockVolumeFeature  →  GeoContexts[].GeoPoliticalEntityID
-NotionalSeismicLine  →  GeoContexts[].GeoPoliticalEntityID
-PPFGDataset  →  GeoContexts[].GeoPoliticalEntityID
-PersistedCollection  →  GeoContexts[].GeoPoliticalEntityID
-PlannedLithology  →  GeoContexts[].GeoPoliticalEntityID
-ProcessedInSAR  →  GeoContexts[].GeoPoliticalEntityID
-ProductionValues  →  GeoContexts[].GeoPoliticalEntityID
-ReservoirCompartmentInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-ReservoirEstimatedVolumes  →  GeoContexts[].GeoPoliticalEntityID
-ReservoirModelScenario  →  GeoContexts[].GeoPoliticalEntityID
-RockFluidOrganizationInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-RockFluidUnitInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-RockImage  →  GeoContexts[].GeoPoliticalEntityID
-RockSampleAnalysis  →  GeoContexts[].GeoPoliticalEntityID
-SamplesAnalysesReport  →  GeoContexts[].GeoPoliticalEntityID
-SamplesAnalysis  →  GeoContexts[].GeoPoliticalEntityID
-SealedSurfaceFramework  →  GeoContexts[].GeoPoliticalEntityID
-SealedVolumeFramework  →  GeoContexts[].GeoPoliticalEntityID
-SeismicAcquisitionDocuments  →  GeoContexts[].GeoPoliticalEntityID
-SeismicBinGrid  →  GeoContexts[].GeoPoliticalEntityID
-SeismicFault  →  GeoContexts[].GeoPoliticalEntityID
-SeismicFieldTraceData  →  GeoContexts[].GeoPoliticalEntityID
-SeismicHorizon  →  GeoContexts[].GeoPoliticalEntityID
-SeismicLineGeometry  →  GeoContexts[].GeoPoliticalEntityID
-SeismicTraceData  →  GeoContexts[].GeoPoliticalEntityID
-SoilGasMonitoring  →  GeoContexts[].GeoPoliticalEntityID
-StratigraphicColumn  →  GeoContexts[].GeoPoliticalEntityID
-StratigraphicColumnRankInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-StratigraphicUnitInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-StructuralOrganizationInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-SubRepresentation  →  GeoContexts[].GeoPoliticalEntityID
-TimeSeries  →  GeoContexts[].GeoPoliticalEntityID
-TubularAssembly  →  GeoContexts[].GeoPoliticalEntityID
-TubularComponent  →  GeoContexts[].GeoPoliticalEntityID
-TubularExternalComponent  →  GeoContexts[].GeoPoliticalEntityID
-TubularUmbilical  →  GeoContexts[].GeoPoliticalEntityID
-UnsealedSurfaceFramework  →  GeoContexts[].GeoPoliticalEntityID
-UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].GeoPoliticalEntityID
-UnstructuredGridRepresentation  →  GeoContexts[].GeoPoliticalEntityID
-VelocityModeling  →  GeoContexts[].GeoPoliticalEntityID
-VoidageGroupInterpretation  →  GeoContexts[].GeoPoliticalEntityID
-WellFluidsReport  →  GeoContexts[].GeoPoliticalEntityID
-WellLog  →  GeoContexts[].GeoPoliticalEntityID
-WellMAASP  →  GeoContexts[].GeoPoliticalEntityID
-WellOperationsReport  →  GeoContexts[].GeoPoliticalEntityID
-WellboreIntervalSet  →  GeoContexts[].GeoPoliticalEntityID
-WellboreMarkerSet  →  GeoContexts[].GeoPoliticalEntityID
-WellboreTrajectory  →  GeoContexts[].GeoPoliticalEntityID
+abstract "AbstractWorkProductComponent" <<Abstraction>> {
+All Entities including AbstractWorkProductComponent  →  GeoContexts[].GeoPoliticalEntityID
 }
 }
 package "master-data Entities" as MasterData <<frame>>
@@ -194,6 +62,8 @@ BlockID
 }
 "Abstract" -->  "GeoPoliticalEntity"
 "MasterData" -->  "GeoPoliticalEntity"
+abstract "AbstractCommonResources" <<Abstraction>>
+"GeoPoliticalEntity" -right-|>  "AbstractCommonResources"
 abstract "AbstractMaster" <<Abstraction>>
 "GeoPoliticalEntity" -right-|>  "AbstractMaster"
 }

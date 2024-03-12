@@ -37,6 +37,16 @@ The relationship between a well license and the geographic or geopolitical areas
 
 ## Outgoing Relationships for WellLicense
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+
+</details>
+
 ![WellLicense](../_diagrams/master-data/WellLicense.1.0.0.png)
 
 
@@ -311,7 +321,7 @@ The relationship between a well license and the geographic or geopolitical areas
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# WellLicense.1.0.0 Usage
+# WellLicense.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
