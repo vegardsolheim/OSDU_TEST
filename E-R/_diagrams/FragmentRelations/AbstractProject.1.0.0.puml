@@ -35,9 +35,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Personnel[].ProjectRoleID" → ProjectRole
 ==
-"data.ProjectNames[].AliasNameTypeID" → AliasNameType
-"data.ProjectNames[].DefinitionOrganisationID" → StandardsOrganisation
-==
 "data.ProjectSpecifications[].ParameterTypeID" → ParameterType
 "data.ProjectSpecifications[].UnitOfMeasureID" → UnitOfMeasure
 ==

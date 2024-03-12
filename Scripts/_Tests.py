@@ -160,7 +160,11 @@ class SchemaUtilityUnitTest(unittest.TestCase):
     def test_extract_shared_abstract_relationships(self):
         asf = AbstractSchemaFragments()
         self.assertTrue(asf.fragment_relations)
-        self.assertEqual(len(asf.fragment_relations), len(Constants.doc_abstractions()) + 1)
+        ts = []
+        for t in asf.fragment_relations.keys():
+            if t.split('.')[0] not in ts:
+                ts.append(t.split('.')[0])
+        self.assertEqual(len(ts), len(Constants.doc_abstractions()) + 1)
 
     def test_methods_in_er_diagram(self):
         PumlHelper.create_legend()
