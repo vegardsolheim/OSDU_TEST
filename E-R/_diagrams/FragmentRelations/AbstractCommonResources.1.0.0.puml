@@ -35,6 +35,5 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.ResourceHostRegionIDs[]" → OSDURegion
 "data.ResourceLifecycleStatus" → ResourceLifecycleStatus
 "data.ResourceSecurityClassification" → ResourceSecurityClassification
-"data.TechnicalAssuranceID" → TechnicalAssuranceType
 }
 @enduml

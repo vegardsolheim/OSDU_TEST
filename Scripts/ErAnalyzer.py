@@ -117,10 +117,15 @@ class ErAnalyzer(object):
     def __create_e_r_diagrams(self, entities: list):
         ErDefinition.reset()
         AbstractSchemaFragments.reset()
-        AbstractSchemaFragments()
+        asf = AbstractSchemaFragments()
         SimpleErDiagram.set_is_abstract_reference_data_relationship(
             AbstractSchemaFragments.is_abstract_reference_value_property  # dependency injection
         )
+        for key, value in asf.fragment_relations.items():
+            kind = Constants.kind_from_entity_version(key)
+            sed = SimpleErDiagram.schema_fragments(kind, value)
+            sed.save_puml()
+
         for entity in entities:
             print(f'Working on E-R for {entity}')
             self.abstract_type = entity.startswith('Abstract')
