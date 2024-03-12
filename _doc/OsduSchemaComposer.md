@@ -366,6 +366,8 @@ Back to the [TOC](#TOC)
 | Warning for {proposal-workbook, sheet}: Incomplete relationship, only one of "Related Object" and "RO Group Type" is populated for {PropertyName} | Warning - the property may have been intended as a relationship but at the moment it is just a string property because one of the relationship declarators are empty.                                                                  |
 | Error: record id ending with a dot {{entity-name}} id="{{record-id}}"                                                                             | A record id with a trailing dot or period ("`.`") is not supported by Azure and should be avoided (since M23).                                                                                                                         |
 | Inconsistent group-type in {{group-type}}\{{entity}}.1.0.0.xlsx and Group Type cell: {{cell-group-type}}                                          | The folder and the main sheet's group-type definition contradict each other.                                                                                                                                                           |
+| Error (critical): {{group_type}} {{entity_type}} in cell {{cell}}: {{cell.value}}.                                                                | The workbook formula to compute the cell value is broken. This is a critical error and must be fixed. Even if the row is marked as "Deferred" or "Rejected" - the errors must be fixed.                                                |
+
 Back to the [TOC](#TOC)
 
 # Schema Composition Sequence
