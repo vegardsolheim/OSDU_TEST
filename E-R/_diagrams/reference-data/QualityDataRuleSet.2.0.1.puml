@@ -27,16 +27,6 @@ skinparam class {
 package "QualityDataRuleSet Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>QualityDataRuleSet</size>" as QualityDataRuleSet <<reference-data>>
-class "Organisation" <<master-data>>
-abstract "NameAlias[]" <<nested array>>
-"QualityDataRuleSet" *-- "*" "NameAlias[]"
-"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
-
-class "Reference Data Relationships" <<reference-data>> {
-"data.DataRules[].DataRuleID" → QualityDataRule
-"data.DataRules[].DataRulePurposeClass" → DataRulePurposeType
-}
-"QualityDataRuleSet" .up.> "Reference Data Relationships"
 abstract "AbstractCommonResources" <<Abstraction>>
 "QualityDataRuleSet" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

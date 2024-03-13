@@ -36,9 +36,6 @@ class "Field" <<master-data>>
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
-abstract "FieldNameAliases[]" <<nested array>>
-"Field" *-- "*" "FieldNameAliases[]"
-"FieldNameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "NameAliases[]" <<nested array>>
 "Field" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
@@ -58,12 +55,6 @@ abstract "AcceptableUsage[]" <<nested array>>
 abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
-
-class "Reference Data Relationships" <<reference-data>> {
-"data.FieldNameAliases[].AliasNameTypeID" → AliasNameType
-"data.FieldNameAliases[].DefinitionOrganisationID" → StandardsOrganisation
-}
-"Field" .up.> "Reference Data Relationships"
 abstract "AbstractCommonResources" <<Abstraction>>
 "Field" -right-|>  "AbstractCommonResources"
 abstract "AbstractMaster" <<Abstraction>>

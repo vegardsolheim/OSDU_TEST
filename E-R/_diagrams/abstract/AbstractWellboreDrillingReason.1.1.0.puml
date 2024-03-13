@@ -29,7 +29,6 @@ package "AbstractWellboreDrillingReason Outgoing Relationships View" <<rectangle
 abstract "<size:16>AbstractWellboreDrillingReason</size>" as AbstractWellboreDrillingReason <<abstract>>
 
 class "Reference Data Relationships" <<reference-data>> {
-"DrillingReasonTypeID" → DrillingReasonType
 "LaheeClassID" → LaheeClass
 }
 "AbstractWellboreDrillingReason" .up.> "Reference Data Relationships"

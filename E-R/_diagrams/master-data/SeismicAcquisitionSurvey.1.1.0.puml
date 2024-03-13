@@ -64,7 +64,6 @@ class "Prospect" <<master-data>>
 
 class "Reference Data Relationships" <<reference-data>> {
 "data.AcquisitionTypeID" → SeismicAcquisitionType
-"data.EnergySourceTypeID" → SeismicEnergySourceType
 "data.OperatingEnvironmentID" → OperatingEnvironment
 ==
 "data.ReceiverConfigurations[].ReceiverTypeID" → SeismicReceiverType

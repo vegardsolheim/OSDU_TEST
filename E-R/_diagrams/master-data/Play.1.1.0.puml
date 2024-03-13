@@ -39,9 +39,6 @@ class "Organisation" <<master-data>>
 abstract "NameAliases[]" <<nested array>>
 "Play" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
-abstract "PlayNameAliases[]" <<nested array>>
-"Play" *-- "*" "PlayNameAliases[]"
-"PlayNameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "TechnicalAssurances[]" <<nested array>>
 "Play" *-- "*" "TechnicalAssurances[]"
 abstract "Reviewers[]" <<nested array>>
@@ -60,9 +57,6 @@ abstract "UnacceptableUsage[]" <<nested array>>
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
 
 class "Reference Data Relationships" <<reference-data>> {
-"data.PlayNameAliases[].AliasNameTypeID" → AliasNameType
-"data.PlayNameAliases[].DefinitionOrganisationID" → StandardsOrganisation
-==
 "data.PlayTypeID" → PlayType
 }
 "Play" .up.> "Reference Data Relationships"

@@ -74,7 +74,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "SpatialLocation.SpatialGeometryTypeID" → SpatialGeometryType
 "SpatialLocation.SpatialParameterTypeID" → SpatialParameterType
 ==
-"TechnicalAssuranceTypeID" → TechnicalAssuranceType
 "TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
 "TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
 "TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
