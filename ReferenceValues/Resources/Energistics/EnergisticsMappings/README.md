@@ -10,3 +10,8 @@ The mappings - where the state declared as `identical` - will be added as NameAl
 
 The script performing this operation is [EnergisticsPropertyConverter.py](../EnergisticsPropertyConverter.py) executed with option -u:
 From the terminal:
+
+```shell
+python EnergisticsPropertyConverter.py -uq
+python EnergisticsPropertyConverter.py -uom_symbols
+```
