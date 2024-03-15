@@ -499,7 +499,13 @@ WellLicenseViolationConsequenceType  →  NameAlias[].DefinitionOrganisationID
 WellLicenseViolationResolutionMethodClass  →  NameAlias[].DefinitionOrganisationID
 WellLicenseViolationResolutionMethodType  →  NameAlias[].DefinitionOrganisationID
 WellLicenseViolationType  →  NameAlias[].DefinitionOrganisationID
+WellLogClass  →  NameAlias[].DefinitionOrganisationID
+WellLogDirection  →  NameAlias[].DefinitionOrganisationID
+WellLogFlowingCondition  →  NameAlias[].DefinitionOrganisationID
+WellLogHoleType  →  NameAlias[].DefinitionOrganisationID
+WellLogPassType  →  NameAlias[].DefinitionOrganisationID
 WellLogSamplingDomainType  →  NameAlias[].DefinitionOrganisationID
+WellLogToolMnemonic  →  NameAlias[].DefinitionOrganisationID
 WellProductType  →  NameAlias[].DefinitionOrganisationID
 WellRole  →  NameAlias[].DefinitionOrganisationID
 WellSiteProductType  →  NameAlias[].DefinitionOrganisationID

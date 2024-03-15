@@ -521,7 +521,13 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellLicenseViolationResolutionMethodClass.1.0.0](../reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md) | allOf | one |  |
 | Included by | [WellLicenseViolationResolutionMethodType.1.0.0](../reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLicenseViolationType.1.0.0](../reference-data/WellLicenseViolationType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogClass.1.0.0](../reference-data/WellLogClass.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogDirection.1.0.0](../reference-data/WellLogDirection.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogFlowingCondition.1.0.0](../reference-data/WellLogFlowingCondition.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogHoleType.1.0.0](../reference-data/WellLogHoleType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogPassType.1.0.0](../reference-data/WellLogPassType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogSamplingDomainType.1.0.0](../reference-data/WellLogSamplingDomainType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogToolMnemonic.1.0.0](../reference-data/WellLogToolMnemonic.1.0.0.md) | allOf | one |  |
 | Included by | [WellProductType.1.0.0](../reference-data/WellProductType.1.0.0.md) | allOf | one |  |
 | Included by | [WellRole.1.0.0](../reference-data/WellRole.1.0.0.md) | allOf | one |  |
 | Included by | [WellSiteProductType.1.0.0](../reference-data/WellSiteProductType.1.0.0.md) | allOf | one |  |

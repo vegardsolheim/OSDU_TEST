@@ -108,11 +108,18 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.LastActivityState.ActivityStatusID" → ActivityStatus
 ==
+"data.LogClassIDs[]" → WellLogClass
+==
 "data.LogRuns[].ConveyanceMethodID" → ConveyanceMethod
 ==
+"data.LogRuns[].LogPasses[].FlowingConditionID" → WellLogFlowingCondition
+"data.LogRuns[].LogPasses[].HoleTypeIDs[]" → WellLogHoleType
 "data.LogRuns[].LogPasses[].IndexTypeID" → WellLogSamplingDomainType
+"data.LogRuns[].LogPasses[].LoggingDirectionID" → WellLogDirection
+"data.LogRuns[].LogPasses[].PassTypeID" → WellLogPassType
 "data.LogRuns[].LogPasses[].WellboreFluidTypeID" → WellboreFluidType
 ==
+"data.LogRuns[].ToolMnemonicIDs[]" → WellLogToolMnemonic
 "data.LogRuns[].WellboreFluidTypeID" → WellboreFluidType
 ==
 "data.NameAliases[].AliasNameTypeID" → AliasNameType
