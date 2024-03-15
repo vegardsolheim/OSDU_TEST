@@ -1,0 +1,40 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "WellLogDirection Referenced-by View" <<rectangle>>
+{
+class "<size:16>WellLogDirection</size>" as WellLogDirection <<reference-data>>
+left to right direction
+class "WellLogDirection" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "WellLogAcquisition" <<master-data>> {
+LogRuns[].LogPasses[].LoggingDirectionID
+}
+}
+"MasterData" -->  "WellLogDirection"
+abstract "AbstractReferenceType" <<Abstraction>>
+"WellLogDirection" -right-|>  "AbstractReferenceType"
+}
+@enduml
