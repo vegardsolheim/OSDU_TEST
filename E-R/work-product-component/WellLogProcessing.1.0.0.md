@@ -21,6 +21,18 @@ For example, neutron and density log inputs with the output of a porosity log.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for work-product-component--WellLogProcessing
+
+* Governing Domain: &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+* Consuming Domains:
+  * &rarr; [Well](../_SubDomains/Domain-Well.md)
+  * &rarr; [Well Wellbore](../_SubDomains/Domain-Well.Wellbore.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams WellLogProcessing
 
 
