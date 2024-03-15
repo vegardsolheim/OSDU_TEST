@@ -297,6 +297,7 @@ This provides information about the project / job responsible for managing one o
 |-----|-----|-----|-----|-----|
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionJobID | one |  |
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionJobID | one |  |
+| Referred to by | [WellLogAcquisition.1.0.0](WellLogAcquisition.1.0.0.md) | LogRuns[].LogPasses[].SampleAcquisitionJobIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

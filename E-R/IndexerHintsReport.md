@@ -1789,6 +1789,25 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--WellLicense:1.0.0](master-data/WellLicense.1.0.0.md)|data.LicenseServices[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellLicense:1.0.0](master-data/WellLicense.1.0.0.md)|data.LicenseStates[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellLicense:1.0.0](master-data/WellLicense.1.0.0.md)|data.LicenseViolations[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.ProjectNames[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.FundsAuthorizations[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.Contractors[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.Personnel[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.ProjectSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.ProjectStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.Parameters[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.LogRuns[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.LogRuns[].Remarks[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.LogRuns[].LogPasses[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellLogAcquisition:1.0.0](master-data/WellLogAcquisition.1.0.0.md)|data.LogRuns[].LogPasses[].Remarks[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--WellPlanningWell:1.1.0](master-data/WellPlanningWell.1.1.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellPlanningWell:1.1.0](master-data/WellPlanningWell.1.1.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellPlanningWell:1.1.0](master-data/WellPlanningWell.1.1.0.md)|data.TechnicalAssurances[]|nested|-|
@@ -2320,7 +2339,13 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--WellLicenseViolationResolutionMethodClass:1.0.0](reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellLicenseViolationResolutionMethodType:1.0.0](reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellLicenseViolationType:1.0.0](reference-data/WellLicenseViolationType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--WellLogClass:1.0.0](reference-data/WellLogClass.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--WellLogDirection:1.0.0](reference-data/WellLogDirection.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--WellLogFlowingCondition:1.0.0](reference-data/WellLogFlowingCondition.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--WellLogHoleType:1.0.0](reference-data/WellLogHoleType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--WellLogPassType:1.0.0](reference-data/WellLogPassType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--WellLogToolMnemonic:1.0.0](reference-data/WellLogToolMnemonic.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellProductType:1.0.0](reference-data/WellProductType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellRole:1.0.0](reference-data/WellRole.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellSiteProductType:1.0.0](reference-data/WellSiteProductType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -4413,6 +4438,27 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--WellLog:1.4.0](work-product-component/WellLog.1.4.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--WellLog:1.4.0](work-product-component/WellLog.1.4.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellLog:1.4.0](work-product-component/WellLog.1.4.0.md)|data.Curves[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellLog:1.5.0](work-product-component/WellLog.1.5.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellLog:1.5.0](work-product-component/WellLog.1.5.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellLog:1.5.0](work-product-component/WellLog.1.5.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellLog:1.5.0](work-product-component/WellLog.1.5.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellLog:1.5.0](work-product-component/WellLog.1.5.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellLog:1.5.0](work-product-component/WellLog.1.5.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellLog:1.5.0](work-product-component/WellLog.1.5.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellLog:1.5.0](work-product-component/WellLog.1.5.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellLog:1.5.0](work-product-component/WellLog.1.5.0.md)|data.Curves[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellLogProcessing:1.0.0](work-product-component/WellLogProcessing.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellLogProcessing:1.0.0](work-product-component/WellLogProcessing.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellLogProcessing:1.0.0](work-product-component/WellLogProcessing.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellLogProcessing:1.0.0](work-product-component/WellLogProcessing.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellLogProcessing:1.0.0](work-product-component/WellLogProcessing.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellLogProcessing:1.0.0](work-product-component/WellLogProcessing.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellLogProcessing:1.0.0](work-product-component/WellLogProcessing.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellLogProcessing:1.0.0](work-product-component/WellLogProcessing.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellLogProcessing:1.0.0](work-product-component/WellLogProcessing.1.0.0.md)|data.Parameters[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--WellLogProcessing:1.0.0](work-product-component/WellLogProcessing.1.0.0.md)|data.Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--WellLogProcessing:1.0.0](work-product-component/WellLogProcessing.1.0.0.md)|data.SoftwareSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--WellLogProcessing:1.0.0](work-product-component/WellLogProcessing.1.0.0.md)|data.ActivityStates[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellMAASP:1.0.0](work-product-component/WellMAASP.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--WellMAASP:1.0.0](work-product-component/WellMAASP.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--WellMAASP:1.0.0](work-product-component/WellMAASP.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|

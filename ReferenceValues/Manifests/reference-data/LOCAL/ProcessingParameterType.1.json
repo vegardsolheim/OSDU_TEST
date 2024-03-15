@@ -26,7 +26,7 @@
         "Description": "The dimensions (length x width) of a subdivision of a 3-D seismic dataset.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -62,7 +62,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -90,7 +90,7 @@
         "Description": "A calculation of the time required for a seismic pulse to travel from the source to the datum plane and from the datum plane to the geophone. This value is subtracted from observed reflection times to give the arrival time as if sources and geophones had been located on the datum surface without any low or irregular velocities below the datum. (derived from SEG.org)",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -118,7 +118,7 @@
         "Description": "The point in the gain window to which the gain is applied (mid point, one third from start etc.)",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -146,7 +146,7 @@
         "Description": "The method or value applied to the gain.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -174,7 +174,7 @@
         "Description": "The length of the gate to which gain is applied",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -203,7 +203,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -238,7 +238,7 @@
         "Description": "The maximum source-receiver offset distance.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -273,7 +273,7 @@
         "Description": "The maximum recording time (milliseconds)",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -308,7 +308,7 @@
         "Description": "The minimum source-receiver offset distance.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -344,7 +344,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -380,7 +380,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -416,7 +416,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -445,7 +445,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -473,7 +473,7 @@
         "Description": "The correction value applied to each specified trace",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -501,7 +501,7 @@
         "Description": "The method used to determine static corrections (residual, subsurface)",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -529,7 +529,7 @@
         "Description": "The correction value applied to each time interval on each trace",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -564,7 +564,7 @@
         "Description": "The velocity in the deeper surface of the earth, typically 1500 m/s or more.  Derived from SEG.org",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     },
     {
@@ -592,7 +592,7 @@
         "Description": "The velocity in the surface of the earth, usually where air rather than water filles the pore spaces of rocks or unconsolidated earth. Weathering velocities are typically 500 to 800 m/s (although weathering velocity may be 150 m/s for the first few cm).  Derived from SEG.org",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T02:33:49+00:00"
+        "CommitDate": "2023-10-19T08:33:49+00:00"
       }
     }
   ]

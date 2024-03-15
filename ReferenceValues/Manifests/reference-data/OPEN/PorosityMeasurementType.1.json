@@ -33,7 +33,7 @@
         "Description": "Brine fills the connected pore volume. Porosity is determined as brine volume divided by bulk volume.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:23:57+00:00"
+        "CommitDate": "2023-11-09T08:23:57+00:00"
       }
     },
     {
@@ -68,7 +68,7 @@
         "Description": "Helium fills the connected pore volume. Porosity is determined as helium volume divided by bulk volume.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:23:57+00:00"
+        "CommitDate": "2023-11-09T08:23:57+00:00"
       }
     },
     {
@@ -96,7 +96,7 @@
         "Description": "The pore volume is computed by measuring and summing oil, gas, and water volumes present in a freshly recovered core sample. Porosity is determined by dividing pore volume by bulk volume of the rock sample.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:23:57+00:00"
+        "CommitDate": "2023-11-09T08:23:57+00:00"
       }
     },
     {
@@ -124,7 +124,7 @@
         "Description": "Historical or unusual method; details should be captured in remarks",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:23:57+00:00"
+        "CommitDate": "2023-11-09T08:23:57+00:00"
       }
     }
   ]
