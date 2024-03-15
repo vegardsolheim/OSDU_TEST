@@ -366,7 +366,7 @@
                 "RemarkDate": "2020-02-13"
               }
             ],
-            "SampleAcquisitionJobID": [
+            "SampleAcquisitionJobIDs": [
               "namespace:master-data--SampleAcquisitionJob:SomeUniqueSampleAcquisitionJobID:"
             ]
           }

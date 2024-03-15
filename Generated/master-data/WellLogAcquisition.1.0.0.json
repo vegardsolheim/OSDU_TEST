@@ -354,10 +354,10 @@
                             "$ref": "../abstract/AbstractRemark.1.0.0.json"
                           }
                         },
-                        "SampleAcquisitionJobID": {
+                        "SampleAcquisitionJobIDs": {
                           "type": "array",
-                          "title": "Sample Acquisition Job ID",
-                          "description": "A reference to the Sample Acquisition Job for samples acquired in the same Wellbore.",
+                          "title": "Sample Acquisition Job IDs",
+                          "description": "A reference to the Sample Acquisition Job for samples acquired in the same logging pass. This can be one or more Sample Acquisition Jobs",
                           "items": {
                             "type": "string",
                             "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SampleAcquisitionJob:[\\w\\-\\.\\:\\%]+:[0-9]*$",

@@ -75,7 +75,7 @@ abstract "LogRuns[]" <<nested array>>
 "WellLogAcquisition" *-- "*" "LogRuns[]"
 abstract "LogPasses[]" <<nested array>>
 "LogRuns[]" *-- "*" "LogPasses[]"
-"LogPasses[]" --> "*" "SampleAcquisitionJob" : "SampleAcquisitionJobID[]"
+"LogPasses[]" --> "*" "SampleAcquisitionJob" : "SampleAcquisitionJobIDs[]"
 class "Well" <<master-data>>
 "VerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
 class "Wellbore" <<master-data>>

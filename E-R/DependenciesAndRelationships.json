@@ -17678,7 +17678,7 @@
       },
       {
         "cardinality": "*",
-        "name": "LogRuns[].LogPasses[].SampleAcquisitionJobID[]",
+        "name": "LogRuns[].LogPasses[].SampleAcquisitionJobIDs[]",
         "targetEntity": "SampleAcquisitionJob",
         "targetGroup": "master-data",
         "type": "relation"
