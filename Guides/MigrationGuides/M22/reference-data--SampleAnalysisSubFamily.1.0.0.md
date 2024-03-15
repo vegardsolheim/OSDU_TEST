@@ -81,8 +81,8 @@ Changes between [osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0](../../.
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SampleAnalysisSubFamily.1.0.0.xlsx](../../../ReferenceValues/Published/SampleAnalysisSubFamily.1.0.0.xlsx)
-* [Manifest record SampleAnalysisSubFamily.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.0.0.json)
+* [Reference value workbook SampleAnalysisSubFamily.1.0.0.xlsx](../../../ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx)
+* [Manifest record SampleAnalysisSubFamily.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.json)
 
 [Back to TOC](#TOC)
 

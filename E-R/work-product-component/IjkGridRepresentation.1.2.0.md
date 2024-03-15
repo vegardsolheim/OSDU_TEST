@@ -34,6 +34,17 @@ Definition of a collection of hexahedra which are organized and indexable by mea
 
 ## Outgoing Relationships for IjkGridRepresentation
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.2.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![IjkGridRepresentation](../_diagrams/work-product-component/IjkGridRepresentation.1.2.0.png)
 
 
@@ -195,7 +206,7 @@ Definition of a collection of hexahedra which are organized and indexable by mea
 |data.GeoContexts[].GeoTypeID<br> &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|[AbstractWorkProductComponent.1.1.0](../abstract/AbstractWorkProductComponent.1.1.0.md) [AbstractGeoContext.1.0.0](../abstract/AbstractGeoContext.1.0.0.md) oneOf[3] [AbstractGeoPlayContext.1.0.0](../abstract/AbstractGeoPlayContext.1.0.0.md)|string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|<code>^[\w\-\.]+:reference-data\-\-PlayType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "PlayID", "TargetPropertyName": "PlayTypeID"}|(No natural key)|(No example)|
 |_data.GeoContexts[]_|_[AbstractWorkProductComponent.1.1.0](../abstract/AbstractWorkProductComponent.1.1.0.md) [AbstractGeoContext.1.0.0](../abstract/AbstractGeoContext.1.0.0.md) oneOf[4] [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)_|_object_|_optional_|_AbstractGeoProspectContext_|_A single, typed Prospect entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.GeoContexts[].ProspectID<br> &rarr; [Prospect](../master-data/Prospect.1.1.0.md)|[AbstractWorkProductComponent.1.1.0](../abstract/AbstractWorkProductComponent.1.1.0.md) [AbstractGeoContext.1.0.0](../abstract/AbstractGeoContext.1.0.0.md) oneOf[4] [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Prospect Id|Reference to the prospect.|<code>^[\w\-\.]+:master-data\-\-Prospect:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Prospect](../master-data/Prospect.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.GeoContexts[].GeoTypeID<br> &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|[AbstractWorkProductComponent.1.1.0](../abstract/AbstractWorkProductComponent.1.1.0.md) [AbstractGeoContext.1.0.0](../abstract/AbstractGeoContext.1.0.0.md) oneOf[4] [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Geo Type Id|The ProspectType reference of the Prospect (via ProspectID) for application convenience.|<code>^[\w\-\.]+:reference-data\-\-ProspectType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "ProspectID", "TargetPropertyName": "ProspectTypeID"}|(No natural key)|(No example)|
+|data.GeoContexts[].GeoTypeID<br> &rarr; [ProspectType](../reference-data/ProspectType.1.1.0.md)|[AbstractWorkProductComponent.1.1.0](../abstract/AbstractWorkProductComponent.1.1.0.md) [AbstractGeoContext.1.0.0](../abstract/AbstractGeoContext.1.0.0.md) oneOf[4] [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Geo Type Id|The ProspectType reference of the Prospect (via ProspectID) for application convenience.|<code>^[\w\-\.]+:reference-data\-\-ProspectType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ProspectType](../reference-data/ProspectType.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "ProspectID", "TargetPropertyName": "ProspectTypeID"}|(No natural key)|(No example)|
 |data.SubmitterName|[AbstractWorkProductComponent.1.1.0](../abstract/AbstractWorkProductComponent.1.1.0.md)|string|optional|Submitter Name|Name of the person that first submitted the work product component to OSDU.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BusinessActivities[]|[AbstractWorkProductComponent.1.1.0](../abstract/AbstractWorkProductComponent.1.1.0.md)|string|optional|Business Activities|Array of business processes/workflows that the work product component has been through (ex. well planning, exploration).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AuthorIDs[]|[AbstractWorkProductComponent.1.1.0](../abstract/AbstractWorkProductComponent.1.1.0.md)|string|optional|Author IDs|Array of Authors' names of the work product component.  Could be a person or company entity.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -318,6 +329,23 @@ Definition of a collection of hexahedra which are organized and indexable by mea
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | ParentGridID | one |  |
 | Referred to by | [AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0](../abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.md) | GridID | one |  |
+| Referred to by | [GenericProperty.1.0.0](GenericProperty.1.0.0.md) | PropertyTopologyID | one |  |
+| Referred to by | [GenericProperty.1.1.0](GenericProperty.1.1.0.md) | PropertyTopologyID | one |  |
+| Referred to by | [GenericProperty.1.2.0](GenericProperty.1.2.0.md) | PropertyTopologyID | one |  |
+| Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | GridRepresentationIDs[] | many (as array) |  |
+| Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | GridRepresentationIDs[] | many (as array) |  |
+| Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | GridRepresentationIDs[] | many (as array) |  |
+| Referred to by | [IjkGridNumericalAquiferRepresentation.1.0.0](IjkGridNumericalAquiferRepresentation.1.0.0.md) | SingleCellAquiferSet[].SupportingGridID | one |  |
+| Referred to by | [IjkGridNumericalAquiferRepresentation.1.1.0](IjkGridNumericalAquiferRepresentation.1.1.0.md) | SingleCellAquiferSet[].SupportingGridID | one |  |
+| Referred to by | [IjkGridNumericalAquiferRepresentation.1.2.0](IjkGridNumericalAquiferRepresentation.1.2.0.md) | SingleCellAquiferSet[].SupportingGridID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# IjkGridRepresentation.1.2.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
@@ -332,16 +360,7 @@ Definition of a collection of hexahedra which are organized and indexable by mea
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericProperty.1.0.0](GenericProperty.1.0.0.md) | PropertyTopologyID | one |  |
-| Referred to by | [GenericProperty.1.1.0](GenericProperty.1.1.0.md) | PropertyTopologyID | one |  |
-| Referred to by | [GenericProperty.1.2.0](GenericProperty.1.2.0.md) | PropertyTopologyID | one |  |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | GridRepresentationIDs[] | many (as array) |  |
-| Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | GridRepresentationIDs[] | many (as array) |  |
-| Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | GridRepresentationIDs[] | many (as array) |  |
-| Referred to by | [IjkGridNumericalAquiferRepresentation.1.0.0](IjkGridNumericalAquiferRepresentation.1.0.0.md) | SingleCellAquiferSet[].SupportingGridID | many (as array) |  |
-| Referred to by | [IjkGridNumericalAquiferRepresentation.1.1.0](IjkGridNumericalAquiferRepresentation.1.1.0.md) | SingleCellAquiferSet[].SupportingGridID | many (as array) |  |
-| Referred to by | [IjkGridNumericalAquiferRepresentation.1.2.0](IjkGridNumericalAquiferRepresentation.1.2.0.md) | SingleCellAquiferSet[].SupportingGridID | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

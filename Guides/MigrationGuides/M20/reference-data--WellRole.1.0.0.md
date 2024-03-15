@@ -37,7 +37,7 @@ Changes between [osdu:wks:reference-data--WellRole:1.0.0](../../../E-R/reference
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record WellRole.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellRole.1.0.0.json)
+* [Manifest record WellRole.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellRole.1.json)
 
 [Back to TOC](#TOC)
 

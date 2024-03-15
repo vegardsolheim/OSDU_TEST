@@ -43,11 +43,12 @@
         "MinOccurs": 1,
         "DefaultValue": {
           "Title": "ConnectedSourceSchemaAuthority",
-          "Selection": "Selected by default",
+            "Selection": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.ConnectedSourceSchemaAuthority should be used/populated.",
           "StringParameter": "osdu",
           "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
           "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
-        }
+        },
+        "Constraint": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.ConnectedSourceSchemaAuthority should be used/populated."
       },
       {
         "Title": "FetchStartDateTime",
@@ -55,7 +56,8 @@
         "IsInput": false,
         "IsOutput": true,
         "MaxOccurs": 1,
-        "MinOccurs": 0
+        "MinOccurs": 0,
+        "Constraint": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.FetchStartDateTime should be used/populated."
       },
       {
         "Title": "FetchEndDateTime",
@@ -63,7 +65,8 @@
         "IsInput": false,
         "IsOutput": true,
         "MaxOccurs": 1,
-        "MinOccurs": 0
+        "MinOccurs": 0,
+        "Constraint": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.FetchEndDateTime should be used/populated."
       }
     ],
     "ExtensionProperties": {}

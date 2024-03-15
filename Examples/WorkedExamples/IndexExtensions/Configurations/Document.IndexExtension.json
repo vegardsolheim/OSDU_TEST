@@ -1,5 +1,5 @@
 {
-  "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--Document:1.",
+  "id": "opendes:reference-data--IndexPropertyPathConfiguration:work-product-component--Document:1",
   "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
   "acl": {
     "owners": [
@@ -37,7 +37,7 @@
               "RelatedConditionProperty": "data.LineageAssertions[].ID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.FacilityName"
+              "ValuePath": "FacilityName"
             }
           },
           {
@@ -50,7 +50,7 @@
               "RelatedConditionProperty": "data.LineageAssertions[].ID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.FacilityName"
+              "ValuePath": "FacilityName"
             }
           }
         ],

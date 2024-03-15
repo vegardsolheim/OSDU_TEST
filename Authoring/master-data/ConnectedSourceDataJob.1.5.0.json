@@ -1,0 +1,326 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.5.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ConnectedSourceDataJob",
+  "description": "Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProject.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProjectActivity.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "Descriptive label given to a scheduled job.",
+          "example": "TGS Gulf of Mexico Well Logs",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "ConnectedSourceRegistryEntryID": {
+          "type": "string",
+          "title": "Registry Data Source ID",
+          "description": "ID reference of the parent Connected Source Registry Entry",
+          "format": "regex",
+          "example": "namespace:master-data--ConnectedSourceRegistryEntry:UniqueEntry237342:",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ConnectedSourceRegistryEntry:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ActiveIndicator": {
+          "type": "boolean",
+          "title": "Job Active?",
+          "description": "Indicates if a scheduled job is active (will be executed) or not (won't be executed)",
+          "example": true,
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "FetchKind": {
+          "type": "string",
+          "title": "External Source schema",
+          "description": "The data type/schema/kind of data being retrieved form the external source. The returned value should validate against the corresponding registered schema in the OSDU schema service.",
+          "example": "osdu:wks:master--Wellbore:1.0.0",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "Filter": {
+          "type": "string",
+          "title": "Data filter",
+          "description": "Filter applied to the data fetch request, using data members in the FetchKind schema.",
+          "example": "Curves.CurveType='GR'",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "ConnectedSourceDataPartitionID": {
+          "type": "string",
+          "title": "Connected Source Data Partition ID",
+          "description": "ID of the external partition containing the desired data",
+          "example": "osdu",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "ScheduleUTC": {
+          "type": "string",
+          "title": "Job schedule (CRON)",
+          "description": "Schedule this job should run on, in CRON format",
+          "example": "0 13 * * 1",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "OnIngestionDataPartitionID": {
+          "type": "string",
+          "title": "Partition ID",
+          "description": "Consumer partition the incoming data will be placed in.",
+          "example": "osdu",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "Workflows": {
+          "type": "array",
+          "title": "List of workflows",
+          "description": "DEPRECATED: Superseded by the contents of appropriate parameters in an ActivityTemplate instance identified by data.ActivityTemplateID. In earlier versions: List of workflows and their configuration used in this scheduled job",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "object",
+            "title": "Workflow",
+            "description": "A workflow configuration in the context of a scheduled job.",
+            "properties": {
+              "Tag": {
+                "type": "string",
+                "title": "Tag",
+                "description": "Tag given to a workflow category, such as Fetch, Ingest, Delivery",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "Handler": {
+                "type": "string",
+                "title": "Handler",
+                "description": "Allows creation of a specific handler DAG for the source type",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "Parameters": {
+                "type": "array",
+                "title": "Parameters",
+                "description": "Name value or object Id",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen",
+                "items": {
+                  "type": "object",
+                  "title": "Workflow Parameter",
+                  "description": "Parameter name value pair.",
+                  "properties": {
+                    "Name": {
+                      "type": "string",
+                      "title": "Parameter name",
+                      "description": "Name of the parameter the handler expects",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "Evergreen"
+                    },
+                    "Value": {
+                      "type": "string",
+                      "title": "Parameter value",
+                      "description": "Value of the parameter the handler expects",
+                      "x-osdu-attribution-authority": "The Open Group",
+                      "x-osdu-attribution-publication": "The OSDU Data Platform",
+                      "x-osdu-attribution-revision": "Evergreen"
+                    }
+                  }
+                }
+              },
+              "Url": {
+                "type": "string",
+                "title": "Endpoint",
+                "description": "Data source endpoint used in workflow",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "SecuritySchemeName": {
+                "type": "string",
+                "title": "Security Scheme Name",
+                "description": "Reference name for the security scheme in the ConnectedSourceRegistryEntry document this scheduled job belongs to.",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              }
+            },
+            "required": [
+              "SecuritySchemeName"
+            ]
+          }
+        },
+        "OnIngestionLegalTags": {
+          "$ref": "../abstract/AbstractLegalTags.1.0.0.json",
+          "title": "List of legal tags used in ingestion",
+          "description": "List of legal tags to be injected into the manifests of external data before ingestion",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "OnIngestionAcl": {
+          "$ref": "../abstract/AbstractAccessControlList.1.0.0.json",
+          "title": "List of access control lists used in ingestion",
+          "description": "List of access control lists (ACLs) to be injected into the manifests of external data before ingestion",
+          "example": {
+            "owners": [
+              "osdudatamanagers@mycompany.com",
+              "osduadmins@mycompany.com"
+            ],
+            "viewers": [
+              "osdupublic@mmycompany.com"
+            ]
+          },
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "LastSuccessfulRunDateUTC": {
+          "type": "string",
+          "title": "Last successful run (UTC)",
+          "description": "The last successful run date of the job (UTC)",
+          "format": "date-time",
+          "example": "2020-02-01T09:28:56.321-10:00",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "LimitRecords": {
+          "type": "integer",
+          "title": "Limit Records",
+          "description": "The maximum number of records to be processed in this job.",
+          "example": 10000
+        },
+        "FailedRecords": {
+          "type": "array",
+          "title": "Failed Record List",
+          "description": "A temporary solution before these references are stored in a related, external record for scalability: The data type/schema/kind of data being retrieved form the external source. The failed records list which is retrieved from the external source.",
+          "example": [
+            "master-data--Well:AutoTest_999627606747",
+            "master-data--Well:AutoTest_999759740759"
+          ],
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "string"
+          }
+        },
+        "OnIngestionSchemaAuthority": {
+          "type": "string",
+          "title": "Target system schema authority",
+          "description": "Consumer schema authority for the incoming data will be placed in.",
+          "example": "osdu",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "CreateTimeMax": {
+          "type": "string",
+          "title": "Max Create/Update Time for Data Records",
+          "description": "The maximum create/update time for data records (UTC).",
+          "format": "date-time",
+          "example": "2020-02-01T09:28:56.321-10:00",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "ConnectedSourceSchemaAuthority": {
+          "type": "string",
+          "title": "Connected Source Schema Authority",
+          "description": "Source system schema authority.",
+          "example": "osdu"
+        },
+        "FetchStartDateTime": {
+          "type": "string",
+          "title": "Fetch Start Date Time",
+          "description": "Start time of the records to be fetched from the source system.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "FetchEndDateTime": {
+          "type": "string",
+          "title": "Fetch End Date Time",
+          "description": "End time of the records to be fetched from the source system.",
+          "format": "date-time",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "ParentDataMappingDummyMasterIDs": {
+          "type": "array",
+          "title": "Parent Data Mapping Dummy Master IDs",
+          "description": "A fixed dummy master ID is set in advance and will be used if the master record is unavailable in the consumer system. Multiple master ids can be defined as array members; ids are defined without data-partition example: 'master-data--Well:DummyWell'.",
+          "example": [
+            "master-data--Well:DummyWell",
+            "master-data--Wellbore:DummyWellbore"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "IsDummyParentMappingEnabled": {
+          "type": "boolean",
+          "title": "Is Dummy Parent Mapping Enabled",
+          "description": "Indicates if the dummy parent data mapping should be considered or not, by default it will be false (and false if absent), if true ParentDataMappingDummyMasterIDs should be set."
+        },
+        "EdsIngestWaitTime": {
+          "type": "number",
+          "title": "EDS Ingest Wait Time",
+          "description": "The wait time, in seconds, for the eds_Ingest DAG run upon completion of the Manifest Ingestion (osdu_ingest) DAG run, used to retrieve details from the XCom summary.",
+          "example": 60
+        }
+      },
+      "required": [
+        "Name",
+        "ConnectedSourceRegistryEntryID",
+        "ActiveIndicator",
+        "FetchKind",
+        "Filter",
+        "ConnectedSourceDataPartitionID",
+        "ScheduleUTC",
+        "OnIngestionDataPartitionID"
+      ]
+    }
+  ]
+}

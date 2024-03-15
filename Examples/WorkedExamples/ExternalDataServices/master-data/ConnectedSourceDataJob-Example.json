@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--ConnectedSourceDataJob:77f02eed-9c3a-5795-8eda-84d91cbb2614",
-  "kind": "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0",
+  "kind": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
   "version": 1628353249929332,
   "acl": {
     "owners": [
@@ -47,21 +47,21 @@
     "Parameters": [
       {
         "Title": "ConnectedSourceSchemaAuthority",
-        "Selection": "Selected by default",
+        "Selection": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.ConnectedSourceSchemaAuthority should be used/populated.",
         "StringParameter": "osdu",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "FetchStartDateTime",
-        "Selection": "Set by the Job",
+        "Selection": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.FetchStartDateTime should be used/populated.",
         "StringParameter": "2020-02-01T09:28:56.321-10:00",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
       },
       {
         "Title": "FetchEndDateTime",
-        "Selection": "Set by the Job",
+        "Selection": "Legacy parameter setting: from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 to the more convenient property data.FetchEndDateTime should be used/populated.",
         "StringParameter": "2020-02-01T09:28:56.321-10:00",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
@@ -141,6 +141,16 @@
       "partition-id:master-data--Well:999759740759:"
     ],
     "OnIngestionSchemaAuthority": "osdu",
+    "CreateTimeMax": "2021-08-07T16:20:15.215Z",
+    "ConnectedSourceSchemaAuthority": "osdu",
+    "FetchStartDateTime": "2021-08-07T16:02:33.985Z",
+    "FetchEndDateTime": "2021-08-07T16:20:13.895Z",
+    "ParentDataMappingDummyMasterIDs": [
+      "master-data--Well:DummyWell",
+      "master-data--Wellbore:DummyWellbore"
+    ],
+    "IsDummyParentMappingEnabled": true,
+    "EdsIngestWaitTime": 60.0,
     "ExtensionProperties": {}
   }
 }

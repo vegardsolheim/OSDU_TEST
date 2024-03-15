@@ -15,8 +15,10 @@ class ProposalSheet(object):
     IGNORE_PROPERTY = [NO_STATE, 'Rejected', 'Deferred', 'Move', 'Remove']
     REJECTED = IGNORE_PROPERTY[1]
     DEFERRED = IGNORE_PROPERTY[2]
+    ERRORS = ['#VALUE!', '#REF!', '#NUM', '#N/A', '#DIV/0!', '#NAME?']
 
     def __init__(self, sheet, sheet_name, group_type):
+        self.has_errors = False
         self.sheet = sheet
         self.approval_state = self.NO_STATE
         if Utility.assert_semantic_version_number(sheet_name):
@@ -94,8 +96,11 @@ class ProposalSheet(object):
 
     def __get_cell_value_cleaned(self, column, row_no):
         cell = self.sheet.cell(row_no, column)
-        # This only works for entire cell font settings: if cell.font.strike:
-        #     value = 'strike: {}'.format(value)  # nobody reacts on this either
+        if cell.value in self.ERRORS:
+            self.has_errors = True
+            msg = f'Error (critical): {self.group_type} {self.entity_type}, in cell {str(cell)}: {cell.value}.'
+            Logger.log_error_or_warning(msg, immediate=True)
+            Logger.log_error_or_warning(msg)
         return cell.value
 
     @staticmethod
@@ -161,7 +166,9 @@ class ProposalSheet(object):
             sheet_group_type = self.header_obj_values.get(
                 ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE], 'None')
             if not isinstance(sheet_group_type, str) or sheet_group_type.split('/')[0] != self.group_type:
-                message.append(f'Inconsistent group-type in file path and Group Type cell: {str(sheet_group_type)}')
+                f_path = os.path.join(self.group_type,
+                                      f'{self.entity_type}.{self.sem_version}{Constants.EXCEL_EXTENSION}')
+                message.append(f'Inconsistent group-type in {f_path} and Group Type cell: {str(sheet_group_type)}')
 
         elif self.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE],
                                         'None') not in Constants.NESTED_OPTIONS:

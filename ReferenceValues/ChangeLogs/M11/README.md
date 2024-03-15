@@ -21,7 +21,7 @@ expressed in the schema (no self-reference). This is per design and agreement wi
 
 The contributions from [ExxonMobil (Excel workbook)](../../Resources/OSDU/UnitOfMeasureConfiguration/ExxonMobil.xlsx)
 and [Shell (Excel workbook)](../../Resources/OSDU/UnitOfMeasureConfiguration/Shell.xlsx) are now converted into one
-example [manifest](../../Manifests/reference-data/LOCAL/UnitOfMeasureConfiguration.1.0.0.json). It doesn't have numeric
+example [manifest](../../Manifests/reference-data/LOCAL/UnitOfMeasureConfiguration.1.json). It doesn't have numeric
 display formats populated - this is expected for more scoped configurations created by applications or workflows.
 
 The donations contain a number of unit symbols, which are not directly mappable to OSDU's standard UnitOfMeasure
@@ -34,10 +34,10 @@ have been added:
 
 |Type|Governance Mode|Workbook|Manifest|
 |---|---|---|---|
-|CatalogMapStateType:1.0.0|FIXED|&rarr; [CatalogMapStateType.1.0.0.xlsx](../../Published/CatalogMapStateType.1.0.0.xlsx)|&rarr; [CatalogMapStateType.1.0.0.json](../../Manifests/reference-data/FIXED/CatalogMapStateType.1.0.0.json) |
-|ExternalCatalogNamespace:1.0.0|LOCAL|&rarr; [ExternalCatalogNamespace.1.0.0.xlsx](../../Published/ExternalCatalogNamespace.1.0.0.xlsx)|&rarr; [ExternalCatalogNamespace.1.0.0.json](../../Manifests/reference-data/LOCAL/ExternalCatalogNamespace.1.0.0.json) |
-|ExternalUnitOfMeasure:1.0.0|LOCAL|&rarr; [ExternalUnitOfMeasure.1.0.0.xlsx](../../Published/ExternalUnitOfMeasure.1.0.0.xlsx)|&rarr; [ExternalUnitOfMeasure.1.0.0.json](../../Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json) |
-|ExternalUnitQuantity:1.0.0|LOCAL|&rarr; [ExternalUnitQuantity.1.0.0.xlsx](../../Published/ExternalUnitQuantity.1.0.0.xlsx)|&rarr; [ExternalUnitQuantity.1.0.0.json](../../Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.0.0.json) |
+|CatalogMapStateType:1.0.0|FIXED|&rarr; [CatalogMapStateType.1.xlsx](../../Published/CatalogMapStateType.1.xlsx)|&rarr; [CatalogMapStateType.1.json](../../Manifests/reference-data/FIXED/CatalogMapStateType.1.json) |
+|ExternalCatalogNamespace:1.0.0|LOCAL|&rarr; [ExternalCatalogNamespace.1.xlsx](../../Published/ExternalCatalogNamespace.1.xlsx)|&rarr; [ExternalCatalogNamespace.1.0.0.json](../../Manifests/reference-data/LOCAL/ExternalCatalogNamespace.1.json) |
+|ExternalUnitOfMeasure:1.0.0|LOCAL|&rarr; [ExternalUnitOfMeasure.1.0.0.xlsx](../../Published/ExternalUnitOfMeasure.1.xlsx)|&rarr; [ExternalUnitOfMeasure.1.json](../../Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.json) |
+|ExternalUnitQuantity:1.0.0|LOCAL|&rarr; [ExternalUnitQuantity.1.0.0.xlsx](../../Published/ExternalUnitQuantity.1.xlsx)|&rarr; [ExternalUnitQuantity.1.0.0.json](../../Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.json) |
 
 [Back to TOC](#TOC)
 
@@ -69,11 +69,11 @@ from [LAS 3.0 File Structure Specifications](https://www.cwls.org/wp-content/upl
 
 |Type|Governance Mode|Workbook|Manifest|
 |---|---|---|---|
-|CurveSampleType:1.0.0|FIXED|&rarr; [CurveSampleType.1.0.0.xlsx](../../Published/CurveSampleType.1.0.0.xlsx)|&rarr; [CurveSampleType.1.0.0.json](../../Manifests/reference-data/FIXED/CurveSampleType.1.0.0.json) |
+|CurveSampleType:1.0.0|FIXED|&rarr; [CurveSampleType.1.0.0.xlsx](../../Published/CurveSampleType.1.xlsx)|&rarr; [CurveSampleType.1.0.0.json](../../Manifests/reference-data/FIXED/CurveSampleType.1.json) |
 
 ## SchemaFormatType
 
-The [reference value list](../../Manifests/reference-data/OPEN/SchemaFormatType.1.0.0.json) for SchemaFormatType has
+The [reference value list](../../Manifests/reference-data/OPEN/SchemaFormatType.1.json) for SchemaFormatType has
 been extended by 4 new values covering the different WITSML format versions, here with their codes:
 
 1. `Energistics.WITSML.v1.3` 

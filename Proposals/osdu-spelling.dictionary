@@ -78,6 +78,7 @@ abfd
 abfr
 abhc
 abnd
+abrasives
 absc
 absor
 absoravg
@@ -257,6 +258,7 @@ agc
 agcc
 agd
 agdt
+aggradational
 agit
 agma
 agmi
@@ -502,6 +504,7 @@ anisti
 anistropy
 ankerite
 anlcrsrc
+annuli
 annulus
 annums
 anor
@@ -1168,6 +1171,7 @@ becquerel
 bedform
 bedforms
 bedload
+bedset
 beggs
 benchmarking
 bermudian
@@ -2404,6 +2408,7 @@ constructandlinereservepits
 constructcellar
 constructenvironmentalberms
 constructional
+contam
 contbi
 contourite
 contourites
@@ -2596,6 +2601,7 @@ crdq
 crdr
 cref
 crer
+crestal
 crfi
 crfq
 crfrac
@@ -3106,6 +3112,7 @@ ddvolsrc
 ddx
 ddy
 deadtime
+debasis
 debias
 debonding
 debrites
@@ -3136,6 +3143,7 @@ decipascal
 decipoise
 decisecond
 decisiemens
+decisionprofessionals
 decitesla
 decivolt
 deciwatt
@@ -3176,6 +3184,7 @@ dekanewton
 delamination
 delectric
 delimited
+deliverability
 deliverables
 deltaic
 delz
@@ -4405,6 +4414,7 @@ epwa
 eqlz
 eqmw
 eqn
+eqp
 equalising
 equilibrated
 equilibration
@@ -5069,9 +5079,12 @@ flojet
 florate
 florateavg
 flosetpnt
+flowback
+flowbacks
 flowin
 flowindex
 flowline
+flowlines
 flowmeter
 flowmeters
 flowout
@@ -5281,6 +5294,7 @@ fpu
 fpv
 fpxx
 fq
+fqtd
 fr
 frac
 fractionated
@@ -5495,6 +5509,7 @@ fx
 fxod
 fxodgt
 fxodimg
+fytd
 fz
 fzc
 fzcdl
@@ -6553,6 +6568,7 @@ huga
 huhy
 huls
 humf
+humic
 hummocky
 huoi
 hupr
@@ -6957,7 +6973,9 @@ instantiated
 instantiations
 insulance
 int32
+integ
 integrals
+integrators
 inteq
 interbedded
 interbeds
@@ -6988,6 +7006,7 @@ intg
 intid
 intraclast
 intracratonic
+intrafacility
 intramontane
 intrasediment
 intraslope
@@ -7148,6 +7167,7 @@ itti
 ittt
 iuc
 iugs
+iup
 iupac
 iups
 iuqa
@@ -7489,6 +7509,7 @@ lagstrokes
 lagtime
 lahee
 lak
+laminae
 laminations
 lamode
 lamé
@@ -7979,6 +8000,10 @@ m
 maars
 maarten
 maasp
+maaspa
+maaspb
+maaspc
+maaspd
 maastrichtian
 maceral
 macerals
@@ -8212,6 +8237,7 @@ megapascal
 megapoise
 megaradian
 megarayl
+megascopic
 megasiemens
 megavolt
 megaweber
@@ -8300,6 +8326,7 @@ mgf
 mgff
 mgl
 mgmk
+mgmt
 mgn
 mgopt
 mgr
@@ -8510,6 +8537,7 @@ mmol
 mmrk
 mmrpm
 mms
+mmscf
 mmt
 mmth
 mmtt
@@ -8572,6 +8600,7 @@ moldova
 moldovan
 molm
 molodensky
+mols
 monatomic
 monazite
 monel
@@ -8612,6 +8641,7 @@ mpdbp
 mpdi
 mpdp
 mperm
+mpfm
 mph
 mphe
 mphea
@@ -8746,6 +8776,7 @@ mspf
 mspi
 mspp
 msps
+msr
 mss
 mssp
 mssv
@@ -8770,6 +8801,7 @@ mtbvmcx
 mtbwcx
 mtcbwcx
 mtcbwline
+mtd
 mtdistcx
 mtem
 mtep
@@ -8845,6 +8877,7 @@ multiplexed
 multiplexer
 multiplicative
 multiprobe
+multirate
 multishot
 multistrand
 mup
@@ -9144,6 +9177,7 @@ neumn
 neumx
 neut
 nevis
+newinstall
 newlocationacceptance
 newx
 newz
@@ -9626,6 +9660,7 @@ ooid
 ooilitic
 opb
 opc
+opec
 opendownholeisolationvalve
 opengroup
 openhole
@@ -9733,6 +9768,7 @@ overcut
 overdriving
 overlain
 overlie
+overpressured
 overpressuring
 overpull
 overpulls
@@ -9835,6 +9871,7 @@ paqsg
 paqsx
 paqt
 paraconformable
+paraffinic
 paralic
 parameterization
 parameterized
@@ -10070,6 +10107,7 @@ petcom
 petrography
 petrophysical
 petrophysicist
+petrophysicists
 petrophysics
 petrowiki
 pettijohn
@@ -10324,7 +10362,9 @@ plpr
 plql
 pls
 plsu
+plt
 plugback
+plung
 plurinational
 plusdensity
 plusn
@@ -10695,9 +10735,11 @@ pressuretestcasingpatch
 pressuretestchristmastree
 pressuretestsurfaceequipment
 prestack
+presv
 pretensioned
 pretest
 pretests
+prev
 preventions
 previsional
 prew
@@ -10854,6 +10896,7 @@ psum
 psup
 psur
 psus
+psv
 psw
 pswc
 psx
@@ -11888,6 +11931,7 @@ regex
 regr
 reigber
 reim
+reinjected
 relaxivity
 releasecrossflowtool
 releaselinerhangerrunningtool
@@ -11961,6 +12005,7 @@ retrievecasinghanger
 retrieveopenholewhipstockrunotheractivities
 retrievepackoffsealassembly
 retroarc
+retrogradational
 rett
 rettim
 reuss
@@ -12120,6 +12165,7 @@ ricx
 ricxc
 ricxr
 riel
+riely
 rigacceptance
 rigdown
 rigdownaftercasingrun
@@ -12642,6 +12688,7 @@ rsts
 rstt
 rsv
 rsvl
+rsvr
 rsw
 rswa
 rswb
@@ -12911,6 +12958,7 @@ sacv
 sadb
 sadc
 safetymeeting
+sagd
 sakmarian
 salb
 salc
@@ -12932,6 +12980,7 @@ sandbian
 sandface
 sandflat
 sandflats
+sandfree
 sandreg
 sandres
 sandsheet
@@ -12951,6 +13000,7 @@ sappflcor
 sappres
 saprddv
 sapropel
+sapropelic
 saprpres
 sapsmdpres
 sapsmpres
@@ -12970,6 +13020,7 @@ satb
 satc
 satdensity
 satdev
+satell
 satf
 satg
 satn
@@ -13194,6 +13245,7 @@ semver
 senonian
 senst
 separators
+sepm
 seq
 seqno
 sequencestratigraphic
@@ -13438,6 +13490,7 @@ shc
 shdr
 shdt
 shdw
+sheetlike
 sheinwoodian
 sheqel
 shff
@@ -13546,6 +13599,7 @@ siltstones
 silu
 silv
 silverjet
+simops
 sincl
 sinemurian
 singlestringcompletionrunotheractivities
@@ -13894,6 +13948,7 @@ spsb
 spsbdh
 spsc
 spscalar
+spscaled
 spsd
 spsi
 spsl
@@ -14092,6 +14147,7 @@ ssptim
 ssr
 ssrh
 ssrr
+ssscv
 sssp
 ssspm
 sssv
@@ -14150,6 +14206,7 @@ statherian
 statspnr
 stau
 staz
+stb
 stbp
 stbt
 stc
@@ -14256,6 +14313,7 @@ strl
 strn
 strr
 strs
+struct
 structureless
 strvd
 strvp
@@ -14326,6 +14384,7 @@ supereonothem
 superflow
 superflush
 supergroups
+superposed
 supersweep
 supertype
 supratidal
@@ -14360,6 +14419,7 @@ svlvpos
 svlvsta
 svno
 svol
+svp
 svy
 sw
 swaco
@@ -14458,6 +14518,7 @@ sylv
 sylvinite
 sylvite
 symmetrized
+syncline
 syndepositional
 synorogenic
 synthethic
@@ -15125,6 +15186,7 @@ trsp
 trst
 trt
 trti
+truncation
 truncations
 trx
 trxgn
@@ -15541,6 +15603,7 @@ undl
 undn
 undrilled
 undx
+unecon
 unevaluated
 unflagged
 unfr
@@ -15626,6 +15689,7 @@ uprpresvolt
 uprs
 upsd
 upsi
+upsize
 upsx
 upthrown
 upuf
@@ -16367,6 +16431,7 @@ wtbh
 wtbhhr
 wtcl
 wtcyc
+wtd
 wtemp
 wtep
 wtfl
@@ -16664,6 +16729,7 @@ ysbp
 ysh
 ysi
 ysl
+ytd
 ytem
 ytho
 yti

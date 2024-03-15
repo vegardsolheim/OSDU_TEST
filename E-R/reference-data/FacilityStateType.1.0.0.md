@@ -26,6 +26,16 @@ Life Cycle [Facility State Type] is a set of major phases that are significant t
 
 ## Outgoing Relationships for FacilityStateType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![FacilityStateType](../_diagrams/reference-data/FacilityStateType.1.0.0.png)
 
 
@@ -128,14 +138,13 @@ Life Cycle [Facility State Type] is a set of major phases that are significant t
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FacilityStateType.1.0.0
+# Reference Values for FacilityStateType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Life Cycle Phases**", PPDM List Name "**Life Cycle**", PPDM Table Name "**R_WELL_STATUS**"
-  * [PPDM Association "Life_Cycle" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life_Cycle)
 * The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FacilityStateType](../../ReferenceValues/Manifests/reference-data/OPEN/FacilityStateType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [FacilityStateType](../../ReferenceValues/Manifests/reference-data/OPEN/FacilityStateType.1.json).
 
 |`id` with prefix `namespace:reference-data--FacilityStateType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -155,12 +164,22 @@ Life Cycle [Facility State Type] is a set of major phases that are significant t
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityState.1.0.0](../abstract/AbstractFacilityState.1.0.0.md) | FacilityStateTypeID | one |  |
 | Referred to by | [AbstractFacilityState.1.1.0](../abstract/AbstractFacilityState.1.1.0.md) | FacilityStateTypeID | one |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | LifecyclePhaseID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# FacilityStateType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -168,7 +187,6 @@ Life Cycle [Facility State Type] is a set of major phases that are significant t
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | LifecyclePhaseID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

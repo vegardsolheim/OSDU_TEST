@@ -4,22 +4,24 @@ skinparam groupInheritance 2
 skinparam class {
     ArrowColor Black
     BorderColor Black
-    BackgroundColor<<master-data>> LightSalmon
-    BackgroundColor<<work-product-component>> Gold
-    BackgroundColor<<abstract>> LightSteelBlue
-    BackgroundColor<<dataset>> Ivory
-    BackgroundColor<<reference-data>> Turquoise
-    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
     BackgroundColor<<error>> Red
-    BackgroundColor<<Activity>> LightSkyBlue
-    BackgroundColor<<ReferenceType>> LightSkyBlue
-    BackgroundColor<<WorkProductComponent>> LightSkyBlue
-    BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<File>> LightSkyBlue
-    BackgroundColor<<FileCollection>> LightSkyBlue
-    BackgroundColor<<MasterData>> LightSkyBlue
-    BackgroundColor<<nested array>> WhiteSmoke
-    BackgroundColor<<nested>> WhiteSmoke
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
 package "FacetType Referenced-by View" <<rectangle>>
@@ -30,6 +32,8 @@ class "FacetType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractColumnBasedTable" <<abstract>> {
+ProductionValues  →  ProductionValuesObservationDescription.Columns[].FacetIDs[].FacetTypeID
+ProductionValues  →  ProductionValuesObservationDescription.KeyColumns[].FacetIDs[].FacetTypeID
 ReservoirEstimatedVolumes  →  Volumes.Columns[].FacetIDs[].FacetTypeID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].FacetIDs[].FacetTypeID
 WellboreIntervalSet  →  IntervalProperties.Columns[].FacetIDs[].FacetTypeID
@@ -41,6 +45,7 @@ ColumnBasedTable  →  KeyColumns[].FacetIDs[].FacetTypeID
 ColumnBasedTableType  →  Columns[].FacetIDs[].FacetTypeID
 ColumnBasedTableType  →  KeyColumns[].FacetIDs[].FacetTypeID
 GenericProperty  →  FacetIDs[].FacetTypeID
+GeoLabelType  →  FacetIDs[].FacetTypeID
 }
 }
 package "reference-data Entities" as ReferenceData <<frame>>
@@ -51,6 +56,8 @@ FacetTypeID
 }
 "Abstract" -->  "FacetType"
 "ReferenceData" -->  "FacetType"
+abstract "AbstractCommonResources" <<Abstraction>>
+"FacetType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>
 "FacetType" -right-|>  "AbstractReferenceType"
 }

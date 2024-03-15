@@ -11,7 +11,7 @@ FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Of
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Reference value workbook [FormationPressureTestType.1.0.0.xlsx](../../ReferenceValues/Published/FormationPressureTestType.1.0.0.xlsx)
+* Reference value workbook [FormationPressureTestType.1.xlsx](../../ReferenceValues/Published/FormationPressureTestType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FormationPressureTestType.1.0.0.xlsx](../../Proposals/reference-data/schema-FormationPressureTestType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FormationPressureTestType.1.0.0.json](../../Authoring/reference-data/FormationPressureTestType.1.0.0.json)
 * Link to &rarr; [Generated Schema FormationPressureTestType.1.0.0.json](../../Generated/reference-data/FormationPressureTestType.1.0.0.json)
@@ -25,6 +25,16 @@ FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Of
 
 
 ## Outgoing Relationships for FormationPressureTestType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![FormationPressureTestType](../_diagrams/reference-data/FormationPressureTestType.1.0.0.png)
 
@@ -128,13 +138,13 @@ FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Of
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FormationPressureTestType.1.0.0
+# Reference Values for FormationPressureTestType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FormationPressureTestType](../../ReferenceValues/Manifests/reference-data/OPEN/FormationPressureTestType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FormationPressureTestType.1.0.0.xlsx](../../ReferenceValues/Published/FormationPressureTestType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FormationPressureTestType](../../ReferenceValues/Manifests/reference-data/OPEN/FormationPressureTestType.1.json).
+* Link to the reference value workbook for &rarr; [FormationPressureTestType.1.xlsx](../../ReferenceValues/Published/FormationPressureTestType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FormationPressureTestType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
@@ -155,14 +165,23 @@ FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Of
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [EvaluationPlan.1.0.0](../master-data/EvaluationPlan.1.0.0.md) | FormationIntegrityEvaluations[].PressureTestType | one |  |
+| Referred to by | [EvaluationPlan.1.1.0](../master-data/EvaluationPlan.1.1.0.md) | FormationIntegrityEvaluations[].PressureTestType | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# FormationPressureTestType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [EvaluationPlan.1.0.0](../master-data/EvaluationPlan.1.0.0.md) | FormationIntegrityEvaluations[].PressureTestType | many (as array) |  |
-| Referred to by | [EvaluationPlan.1.1.0](../master-data/EvaluationPlan.1.1.0.md) | FormationIntegrityEvaluations[].PressureTestType | many (as array) |  |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

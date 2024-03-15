@@ -11,7 +11,7 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--WellProductType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--WellProductType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--WellProductType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--WellProductType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellProductType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--WellProductType.1.0.0.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--WellProductType:1.0.0`](../../Guides/MigrationGuides/M12/WellProductType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellProductType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellProductType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -27,6 +27,16 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 
 
 ## Outgoing Relationships for WellProductType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![WellProductType](../_diagrams/reference-data/WellProductType.1.0.0.png)
 
@@ -130,15 +140,13 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellProductType.1.0.0
+# Reference Values for WellProductType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Fluid Type**", PPDM Alias/Alternate Name "**Product Type**", PPDM List Name "**Well Product Type**", PPDM Table Name "**R_WELL_STATUS**"
-  * [PPDM Association "Well_Product_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Product_Type)
-  * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 50 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellProductType](../../ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [WellProductType](../../ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.json).
 
 |`id` with prefix `namespace:reference-data--WellProductType:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -201,22 +209,9 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
-| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ReservoirEstimatedVolumes.1.0.0](../work-product-component/ReservoirEstimatedVolumes.1.0.0.md) | HydrocarbonTypeIDs[] | many (as array) |  |
-| Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | GrossFluidKindID | one |  |
-| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | GrossFluidKindID | one |  |
+| Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.GrossFluidKindID | one |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.GrossFluidKindID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | PrimaryProductTypeID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | SecondaryProductTypeID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | TertiaryProductTypeID | one |  |
@@ -241,11 +236,37 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | SecondaryProductTypeID | one |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | TertiaryProductTypeID | one |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | ShowProductTypeID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | PrimaryProductTypeID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | SecondaryProductTypeID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | TertiaryProductTypeID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | ShowProductTypeID | one |  |
 | Referred to by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | ApprovedTargetObjectiveProductIDs[] | many (as array) |  |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | PrimaryProductTypeID | one |  |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | SecondaryProductTypeID | one |  |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | TertiaryProductTypeID | one |  |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | ShowProductTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WellProductType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

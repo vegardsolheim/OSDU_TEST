@@ -28,8 +28,8 @@ Changes between [osdu:wks:reference-data--ActivityCode:1.0.0](../../../E-R/refer
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook ActivityCode.1.0.1.xlsx](../../../ReferenceValues/Published/ActivityCode.1.0.1.xlsx)
-* [Manifest record ActivityCode.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/ActivityCode.1.0.1.json)
+* [Reference value workbook ActivityCode.1.0.1.xlsx](../../../ReferenceValues/Published/ActivityCode.1.xlsx)
+* [Manifest record ActivityCode.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/ActivityCode.1.json)
 
 [Back to TOC](#TOC)
 

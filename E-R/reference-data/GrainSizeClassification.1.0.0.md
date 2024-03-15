@@ -11,7 +11,7 @@ The textual label of a grain size classification interval. GrainSizeClassificati
 * First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [GrainSizeClassification.1.0.0.xlsx](../../ReferenceValues/Published/GrainSizeClassification.1.0.0.xlsx)
+* Reference value workbook [GrainSizeClassification.1.xlsx](../../ReferenceValues/Published/GrainSizeClassification.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-GrainSizeClassification.1.0.0.xlsx](../../Proposals/reference-data/schema-GrainSizeClassification.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GrainSizeClassification.1.0.0.json](../../Authoring/reference-data/GrainSizeClassification.1.0.0.json)
 * Link to &rarr; [Generated Schema GrainSizeClassification.1.0.0.json](../../Generated/reference-data/GrainSizeClassification.1.0.0.json)
@@ -25,6 +25,16 @@ The textual label of a grain size classification interval. GrainSizeClassificati
 
 
 ## Outgoing Relationships for GrainSizeClassification
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![GrainSizeClassification](../_diagrams/reference-data/GrainSizeClassification.1.0.0.png)
 
@@ -128,13 +138,13 @@ The textual label of a grain size classification interval. GrainSizeClassificati
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for GrainSizeClassification.1.0.0
+# Reference Values for GrainSizeClassification
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 32 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [GrainSizeClassification](../../ReferenceValues/Manifests/reference-data/OPEN/GrainSizeClassification.1.0.0.json).
-* Link to the reference value workbook for &rarr; [GrainSizeClassification.1.0.0.xlsx](../../ReferenceValues/Published/GrainSizeClassification.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [GrainSizeClassification](../../ReferenceValues/Manifests/reference-data/OPEN/GrainSizeClassification.1.json).
+* Link to the reference value workbook for &rarr; [GrainSizeClassification.1.xlsx](../../ReferenceValues/Published/GrainSizeClassification.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--GrainSizeClassification:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -179,23 +189,32 @@ The textual label of a grain size classification interval. GrainSizeClassificati
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [GrainSizeClassificationScheme.1.0.0](GrainSizeClassificationScheme.1.0.0.md) | GrainSizeClassificationIDs[] | many (as array) |  |
+| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | GrainSizeAnalysis.MeanGrainSizeClassificationID | one |  |
+| Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | GrainSizeAnalysis.MeanGrainSizeClassificationID | one |  |
+| Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | GrainSizeAnalysis.MeanGrainSizeClassificationID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# GrainSizeClassification.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GrainSizeClassificationScheme.1.0.0](GrainSizeClassificationScheme.1.0.0.md) | GrainSizeClassificationIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | MeanGrainSizeClassificationID | one |  |
-| Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | MeanGrainSizeClassificationID | one |  |
-| Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | MeanGrainSizeClassificationID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

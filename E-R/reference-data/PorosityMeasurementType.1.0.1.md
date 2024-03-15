@@ -8,7 +8,7 @@
 The method of porosity measurement used to determine basic rock properties by routine core analysis (RCA) and crushed rock analysis. Not for special core analysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PorosityMeasurementType:1.0.1`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.26.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; Proposal workbook [schema-PorosityMeasurementType.1.0.1.xlsx](../../Proposals/reference-data/schema-PorosityMeasurementType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -24,6 +24,16 @@ The method of porosity measurement used to determine basic rock properties by ro
 
 
 ## Outgoing Relationships for PorosityMeasurementType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![PorosityMeasurementType](../_diagrams/reference-data/PorosityMeasurementType.1.0.1.png)
 
@@ -127,22 +137,20 @@ The method of porosity measurement used to determine basic rock properties by ro
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PorosityMeasurementType.1.0.1
+# Reference Values for PorosityMeasurementType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Porosity Measurement Method**"
-  * [PPDM Association " Porosity_Measurement_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname= Porosity_Measurement_Method)
-  * [PPDM Association "Porosity_Measurement_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Porosity_Measurement_Method)
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PorosityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [PorosityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.json).
 
 |`id` with prefix `namespace:reference-data--PorosityMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BrineSaturation|BrineSaturation|Brine saturation|-|Brine fills the connected pore volume. Porosity is determined as brine volume divided by bulk volume.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Brine",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T01:23:57+00:00|
-|HeliumInjection|HeliumInjection|Helium injection|-|Helium fills the connected pore volume. Porosity is determined as helium volume divided by bulk volume.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Helium",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T01:23:57+00:00|
-|Other|Other|Other|-|Historical or unusual method; details should be captured in remarks|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T01:23:57+00:00|
-|SummationOfFluids|SummationOfFluids|Summation of fluids|-|The pore volume is computed by measuring and summing oil, gas, and water volumes present in a freshly recovered core sample. Porosity is determined by dividing pore volume by bulk volume of the rock sample.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T01:23:57+00:00|
+|BrineSaturation|BrineSaturation|Brine saturation|-|Brine fills the connected pore volume. Porosity is determined as brine volume divided by bulk volume.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Brine",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:23:57+00:00|
+|HeliumInjection|HeliumInjection|Helium injection|-|Helium fills the connected pore volume. Porosity is determined as helium volume divided by bulk volume.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Helium",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:23:57+00:00|
+|Other|Other|Other|-|Historical or unusual method; details should be captured in remarks|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:23:57+00:00|
+|SummationOfFluids|SummationOfFluids|Summation of fluids|-|The pore volume is computed by measuring and summing oil, gas, and water volumes present in a freshly recovered core sample. Porosity is determined by dividing pore volume by bulk volume of the rock sample.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:23:57+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -152,12 +160,25 @@ The method of porosity measurement used to determine basic rock properties by ro
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID | one |  |
+| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID | one |  |
+| Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID | one |  |
+| Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# PorosityMeasurementType.1.0.1 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -165,10 +186,6 @@ The method of porosity measurement used to determine basic rock properties by ro
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RCAMeasurements[].PorosityMeasurementTypeID | many (as array) |  |
-| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RCAMeasurements[].PorosityMeasurementTypeID | many (as array) |  |
-| Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RCAMeasurements[].PorosityMeasurementTypeID | many (as array) |  |
-| Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | RCAMeasurements[].PorosityMeasurementTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

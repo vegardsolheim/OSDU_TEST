@@ -12,7 +12,7 @@ DEPRECATED: (not used anywhere) Describes the physical dimension a curve index i
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [CurveIndexDimensionType.1.0.0.xlsx](../../ReferenceValues/Published/CurveIndexDimensionType.1.0.0.xlsx)
+* Reference value workbook [CurveIndexDimensionType.1.xlsx](../../ReferenceValues/Published/CurveIndexDimensionType.1.xlsx)
 * Link to &rarr; [Authoring Schema CurveIndexDimensionType.1.0.0.json](../../Authoring/reference-data/CurveIndexDimensionType.1.0.0.json)
 * Link to &rarr; [Generated Schema CurveIndexDimensionType.1.0.0.json](../../Generated/reference-data/CurveIndexDimensionType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource CurveIndexDimensionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/CurveIndexDimensionType.1.0.0.json)
@@ -25,6 +25,16 @@ DEPRECATED: (not used anywhere) Describes the physical dimension a curve index i
 
 
 ## Outgoing Relationships for CurveIndexDimensionType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![CurveIndexDimensionType](../_diagrams/reference-data/CurveIndexDimensionType.1.0.0.png)
 
@@ -119,13 +129,13 @@ DEPRECATED: (not used anywhere) Describes the physical dimension a curve index i
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CurveIndexDimensionType.1.0.0
+# Reference Values for CurveIndexDimensionType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CurveIndexDimensionType](../../ReferenceValues/Manifests/reference-data/LOCAL/CurveIndexDimensionType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CurveIndexDimensionType.1.0.0.xlsx](../../ReferenceValues/Published/CurveIndexDimensionType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CurveIndexDimensionType](../../ReferenceValues/Manifests/reference-data/LOCAL/CurveIndexDimensionType.1.json).
+* Link to the reference value workbook for &rarr; [CurveIndexDimensionType.1.xlsx](../../ReferenceValues/Published/CurveIndexDimensionType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CurveIndexDimensionType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
@@ -137,16 +147,17 @@ DEPRECATED: (not used anywhere) Describes the physical dimension a curve index i
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# CurveIndexDimensionType.1.0.0 Usage
+# CurveIndexDimensionType.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

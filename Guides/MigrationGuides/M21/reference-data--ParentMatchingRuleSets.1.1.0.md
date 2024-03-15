@@ -38,8 +38,8 @@ Changes between [osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0](../../..
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook ParentMatchingRuleSets.1.2.0.xlsx](../../../ReferenceValues/Authoring/ParentMatchingRuleSets.1.2.0.xlsx)
-* [Manifest record ParentMatchingRuleSets.1.2.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json)
+* [Reference value workbook ParentMatchingRuleSets.1.2.0.xlsx](../../../ReferenceValues/Authoring/ParentMatchingRuleSets.1.xlsx)
+* [Manifest record ParentMatchingRuleSets.1.2.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.json)
 
 [Back to TOC](#TOC)
 

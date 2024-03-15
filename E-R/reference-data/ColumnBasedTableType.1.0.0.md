@@ -11,8 +11,9 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [ColumnBasedTableType.1.xlsx](../../ReferenceValues/Published/ColumnBasedTableType.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](ColumnBasedTableType.1.1.0.md)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--ColumnBasedTableType:1.0.0` &rarr; `osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](../../Guides/MigrationGuides/M23/reference-data--ColumnBasedTableType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--ColumnBasedTableType:1.0.0` &rarr; `osdu:wks:reference-data--ColumnBasedTableType:1.1.0`](../../Guides/MigrationGuides/M23.0/reference-data--ColumnBasedTableType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ColumnBasedTableType.1.0.0.xlsx](../../Proposals/reference-data/schema-ColumnBasedTableType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnBasedTableType.1.0.0.json](../../Authoring/reference-data/ColumnBasedTableType.1.0.0.json)
 * Link to &rarr; [Generated Schema ColumnBasedTableType.1.0.0.json](../../Generated/reference-data/ColumnBasedTableType.1.0.0.json)
@@ -26,6 +27,16 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 
 
 ## Outgoing Relationships for ColumnBasedTableType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![ColumnBasedTableType](../_diagrams/reference-data/ColumnBasedTableType.1.0.0.png)
 
@@ -151,20 +162,19 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ColumnBasedTableType.1.1.0
+# Reference Values for ColumnBasedTableType
 
-* **Note:** The example records refer to a newer schema version ColumnBasedTableType.1.1.0.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ColumnBasedTableType:1.1.0`.
 * Status: Published
 * Governance: LOCAL
-* The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ColumnBasedTableType](../../ReferenceValues/Manifests/reference-data/LOCAL/ColumnBasedTableType.1.1.0.json).
-* Link to the reference value workbook for &rarr; [ColumnBasedTableType.1.1.0.xlsx](../../ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx).
+* The table below shows all 2 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ColumnBasedTableType](../../ReferenceValues/Manifests/reference-data/LOCAL/ColumnBasedTableType.1.json).
+* Link to the reference value workbook for &rarr; [ColumnBasedTableType.1.xlsx](../../ReferenceValues/Published/ColumnBasedTableType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ColumnBasedTableType:`|Code|Name|Alias|Description|AttributionAuthority|Columns|KeyColumns|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AdHoc|AdHoc|Ad Hoc|-|A column based table structure, which does not refer to a fixed set of column metadata. This is the reason why the KeyColumns and Columns are empty.|-|[]|[]|Workbook ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx; commit SHA 2f6330a5.|2024-01-22T16:32:12+00:00|-|
 |Facies|Facies|Facies|-|A table consisting of a lookup between an integer code and a facies|OSDU Data Definitions subcommittee|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyType":&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Name":&nbsp;"facies&nbsp;type",<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"PropertyTypeID":&nbsp;"PropertyType:838b1a9b-2fca-4e2e-aae3-323ef1bc59c7:"<br>&nbsp;&nbsp;&nbsp;&nbsp;},<br>&nbsp;&nbsp;&nbsp;&nbsp;"UnitQuantityID":&nbsp;"UnitQuantity:non-dimensional:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueCount":&nbsp;1,<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueType":&nbsp;"string"<br>&nbsp;&nbsp;}<br>]|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyType":&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Name":&nbsp;"ordinal&nbsp;number",<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"PropertyTypeID":&nbsp;"PropertyType:323df361-784e-4062-a346-ff4ba80a78f0:"<br>&nbsp;&nbsp;&nbsp;&nbsp;},<br>&nbsp;&nbsp;&nbsp;&nbsp;"UnitQuantityID":&nbsp;"UnitQuantity:non-dimensional:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueCount":&nbsp;1,<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueType":&nbsp;"integer"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx; commit SHA 2f6330a5.|2024-01-22T16:32:12+00:00|-|
-|Saturation-RelativePermeability|Saturation-RelativePermeability|Relative Permeability Capillary Pressure versus Saturation|-|Relative permeability and capillary pressure as a function of saturation. The table is defined with one key column &#x27;saturation&#x27; and three value columns, two &#x27;relative permeability&#x27; columns and one &#x27;capillary pressure&#x27; column. The fluid/gas types involved are not prescribed in the data.Columns[].FacetIDs; this definition is left to the individual table instantiations.|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyType":&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Name":&nbsp;"relative&nbsp;permeability",<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"PropertyTypeID":&nbsp;"PropertyType:8e3c5579-7efd-40d0-ab03-bc79452dd2db:"<br>&nbsp;&nbsp;&nbsp;&nbsp;},<br>&nbsp;&nbsp;&nbsp;&nbsp;"UnitQuantityID":&nbsp;"UnitQuantity:permeability%20rock:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueCount":&nbsp;1,<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueType":&nbsp;"number"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyType":&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Name":&nbsp;"relative&nbsp;permeability",<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"PropertyTypeID":&nbsp;"PropertyType:8e3c5579-7efd-40d0-ab03-bc79452dd2db:"<br>&nbsp;&nbsp;&nbsp;&nbsp;},<br>&nbsp;&nbsp;&nbsp;&nbsp;"UnitQuantityID":&nbsp;"UnitQuantity:permeability%20rock:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueCount":&nbsp;1,<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueType":&nbsp;"number"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyType":&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Name":&nbsp;"capillary&nbsp;pressure",<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"PropertyTypeID":&nbsp;"PropertyType:a816a113-1544-4f58-bc6d-7c030b65627b:"<br>&nbsp;&nbsp;&nbsp;&nbsp;},<br>&nbsp;&nbsp;&nbsp;&nbsp;"UnitQuantityID":&nbsp;"UnitQuantity:pressure:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueCount":&nbsp;1,<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueType":&nbsp;"number"<br>&nbsp;&nbsp;}<br>]|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyType":&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Name":&nbsp;"saturation",<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"PropertyTypeID":&nbsp;"PropertyType:cfe9293f-d5a9-486d-815a-a957cace90b6:"<br>&nbsp;&nbsp;&nbsp;&nbsp;},<br>&nbsp;&nbsp;&nbsp;&nbsp;"UnitQuantityID":&nbsp;"UnitQuantity:dimensionless:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueCount":&nbsp;1,<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueType":&nbsp;"number"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx; commit SHA 2f6330a5.|2024-01-22T16:32:12+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"KrPc"<br>&nbsp;&nbsp;}<br>]|
+|SaturationFunction|SaturationFunction|Saturation Function|-|Relative permeability and capillary pressure as a function of saturation. The table is defined with one key column &#x27;saturation&#x27; and three value columns, two &#x27;relative permeability&#x27; columns and one &#x27;capillary pressure&#x27; column. The fluid/gas types involved are not prescribed in the data.Columns[].FacetIDs; this definition is left to the individual table instantiations.|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyType":&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Name":&nbsp;"relative&nbsp;permeability",<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"PropertyTypeID":&nbsp;"PropertyType:8e3c5579-7efd-40d0-ab03-bc79452dd2db:"<br>&nbsp;&nbsp;&nbsp;&nbsp;},<br>&nbsp;&nbsp;&nbsp;&nbsp;"UnitQuantityID":&nbsp;"UnitQuantity:permeability%20rock:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueCount":&nbsp;1,<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueType":&nbsp;"number"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyType":&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Name":&nbsp;"relative&nbsp;permeability",<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"PropertyTypeID":&nbsp;"PropertyType:8e3c5579-7efd-40d0-ab03-bc79452dd2db:"<br>&nbsp;&nbsp;&nbsp;&nbsp;},<br>&nbsp;&nbsp;&nbsp;&nbsp;"UnitQuantityID":&nbsp;"UnitQuantity:permeability%20rock:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueCount":&nbsp;1,<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueType":&nbsp;"number"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyType":&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Name":&nbsp;"capillary&nbsp;pressure",<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"PropertyTypeID":&nbsp;"PropertyType:a816a113-1544-4f58-bc6d-7c030b65627b:"<br>&nbsp;&nbsp;&nbsp;&nbsp;},<br>&nbsp;&nbsp;&nbsp;&nbsp;"UnitQuantityID":&nbsp;"UnitQuantity:pressure:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueCount":&nbsp;1,<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueType":&nbsp;"number"<br>&nbsp;&nbsp;}<br>]|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"PropertyType":&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Name":&nbsp;"saturation",<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"PropertyTypeID":&nbsp;"PropertyType:cfe9293f-d5a9-486d-815a-a957cace90b6:"<br>&nbsp;&nbsp;&nbsp;&nbsp;},<br>&nbsp;&nbsp;&nbsp;&nbsp;"UnitQuantityID":&nbsp;"UnitQuantity:dimensionless:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueCount":&nbsp;1,<br>&nbsp;&nbsp;&nbsp;&nbsp;"ValueType":&nbsp;"number"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx; commit SHA bfcb68bb.|2024-01-24T12:21:56+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"KrPc"<br>&nbsp;&nbsp;}<br>]|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -176,15 +186,24 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractColumnBasedTable.1.0.0](../abstract/AbstractColumnBasedTable.1.0.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [AbstractColumnBasedTable.1.1.0](../abstract/AbstractColumnBasedTable.1.1.0.md) | ColumnBasedTableType | one |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [ColumnBasedTable.1.1.0](../work-product-component/ColumnBasedTable.1.1.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | ColumnBasedTableType | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# ColumnBasedTableType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

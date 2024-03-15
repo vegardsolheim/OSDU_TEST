@@ -11,7 +11,7 @@ The process of selecting the optimal wave speed (velocity) to stack or migrate s
 * First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--VelocityAnalysisMethod.1.0.1.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](../../Guides/MigrationGuides/M23.0/reference-data--VelocityAnalysisMethod.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--VelocityAnalysisMethod.1.0.1.md)
 * **Migration Guide (M16)** [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0` &rarr; `osdu:wks:reference-data--VelocityAnalysisMethod:1.0.1`](../../Guides/MigrationGuides/M16/VelocityAnalysisMethod.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityAnalysisMethod.1.0.1.json](../../Authoring/reference-data/VelocityAnalysisMethod.1.0.1.json)
@@ -26,6 +26,16 @@ The process of selecting the optimal wave speed (velocity) to stack or migrate s
 
 
 ## Outgoing Relationships for VelocityAnalysisMethod
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![VelocityAnalysisMethod](../_diagrams/reference-data/VelocityAnalysisMethod.1.0.1.png)
 
@@ -120,14 +130,13 @@ The process of selecting the optimal wave speed (velocity) to stack or migrate s
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for VelocityAnalysisMethod.1.0.1
+# Reference Values for VelocityAnalysisMethod
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Velocity Analysis Method**"
-  * [PPDM Association "Velocity_Analysis_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Velocity_Analysis_Method)
 * The table below shows all 9 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [VelocityAnalysisMethod](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityAnalysisMethod.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [VelocityAnalysisMethod](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityAnalysisMethod.1.json).
 
 |`id` with prefix `namespace:reference-data--VelocityAnalysisMethod:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -149,12 +158,25 @@ The process of selecting the optimal wave speed (velocity) to stack or migrate s
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | VelocityAnalysisMethodID | one |  |
+| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | VelocityAnalysisMethodID | one |  |
+| Referred to by | [VelocityModeling.1.2.0](../work-product-component/VelocityModeling.1.2.0.md) | VelocityAnalysisMethodID | one |  |
+| Referred to by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | VelocityAnalysisMethodID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# VelocityAnalysisMethod.1.0.1 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -162,10 +184,6 @@ The process of selecting the optimal wave speed (velocity) to stack or migrate s
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | VelocityAnalysisMethodID | one |  |
-| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | VelocityAnalysisMethodID | one |  |
-| Referred to by | [VelocityModeling.1.2.0](../work-product-component/VelocityModeling.1.2.0.md) | VelocityAnalysisMethodID | one |  |
-| Referred to by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | VelocityAnalysisMethodID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

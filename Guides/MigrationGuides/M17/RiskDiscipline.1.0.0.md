@@ -24,8 +24,8 @@ Changes between [osdu:wks:reference-data--RiskDiscipline:1.0.0](../../../E-R/ref
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook RiskDiscipline.1.0.1.xlsx](../../../ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx)
-* [Manifest record RiskDiscipline.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/RiskDiscipline.1.0.1.json)
+* [Reference value workbook RiskDiscipline.1.0.1.xlsx](../../../ReferenceValues/Published/RiskDiscipline.1.xlsx)
+* [Manifest record RiskDiscipline.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/RiskDiscipline.1.json)
 
 [Back to TOC](#TOC)
 

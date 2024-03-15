@@ -4,256 +4,64 @@ skinparam groupInheritance 2
 skinparam class {
     ArrowColor Black
     BorderColor Black
-    BackgroundColor<<master-data>> LightSalmon
-    BackgroundColor<<work-product-component>> Gold
-    BackgroundColor<<abstract>> LightSteelBlue
-    BackgroundColor<<dataset>> Ivory
-    BackgroundColor<<reference-data>> Turquoise
-    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
     BackgroundColor<<error>> Red
-    BackgroundColor<<Activity>> LightSkyBlue
-    BackgroundColor<<ReferenceType>> LightSkyBlue
-    BackgroundColor<<WorkProductComponent>> LightSkyBlue
-    BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<File>> LightSkyBlue
-    BackgroundColor<<FileCollection>> LightSkyBlue
-    BackgroundColor<<MasterData>> LightSkyBlue
-    BackgroundColor<<nested array>> WhiteSmoke
-    BackgroundColor<<nested>> WhiteSmoke
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
 package "TechnicalAssuranceType Referenced-by View" <<rectangle>>
 {
-class "<size:16>TechnicalAssuranceType</size>" as TechnicalAssuranceType <<reference-data>>
+class "<size:24>TechnicalAssuranceType</size>" as TechnicalAssuranceType <<reference-data>>
 left to right direction
 class "TechnicalAssuranceType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
-abstract "AbstractCommonResources" <<abstract>> {
-GenericDataset  →  TechnicalAssuranceID
-GenericMasterData  →  TechnicalAssuranceID
-GenericReferenceData  →  TechnicalAssuranceID
-GenericWorkProduct  →  TechnicalAssuranceID
-GenericWorkProductComponent  →  TechnicalAssuranceID
-Manifest  →  Datasets[].TechnicalAssuranceID
-Manifest  →  MasterData[].TechnicalAssuranceID
-Manifest  →  ReferenceData[].TechnicalAssuranceID
-Manifest  →  WorkProduct.TechnicalAssuranceID
-Manifest  →  WorkProductComponents[].TechnicalAssuranceID
-}
 abstract "AbstractMaster" <<Abstraction>> {
-ActivityPlan  →  TechnicalAssuranceTypeID
-ActivityPlan  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-ActivityTemplate  →  TechnicalAssuranceTypeID
-ActivityTemplate  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-ActivityTemplateArc  →  TechnicalAssuranceTypeID
-ActivityTemplateArc  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Agreement  →  TechnicalAssuranceTypeID
-Agreement  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-BHARun  →  TechnicalAssuranceTypeID
-BHARun  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Basin  →  TechnicalAssuranceTypeID
-Basin  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-BoundaryFeature  →  TechnicalAssuranceTypeID
-BoundaryFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-BusinessAssociate  →  TechnicalAssuranceTypeID
-BusinessAssociate  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-CasingDesign  →  TechnicalAssuranceTypeID
-CasingDesign  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-ConnectedSourceDataJob  →  TechnicalAssuranceTypeID
-ConnectedSourceDataJob  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-ConnectedSourceRegistryEntry  →  TechnicalAssuranceTypeID
-ConnectedSourceRegistryEntry  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Coring  →  TechnicalAssuranceTypeID
-Coring  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-EvaluationPlan  →  TechnicalAssuranceTypeID
-EvaluationPlan  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Field  →  TechnicalAssuranceTypeID
-Field  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-FluidsProgram  →  TechnicalAssuranceTypeID
-FluidsProgram  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GenericFacility  →  TechnicalAssuranceTypeID
-GenericFacility  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GenericSite  →  TechnicalAssuranceTypeID
-GenericSite  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GeoPoliticalEntity  →  TechnicalAssuranceTypeID
-GeoPoliticalEntity  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GeometricTargetSet  →  TechnicalAssuranceTypeID
-GeometricTargetSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GravityMagneticAcquisitionSurvey  →  TechnicalAssuranceTypeID
-GravityMagneticAcquisitionSurvey  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-HoleSection  →  TechnicalAssuranceTypeID
-HoleSection  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-IsolatedInterval  →  TechnicalAssuranceTypeID
-IsolatedInterval  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-ModelFeature  →  TechnicalAssuranceTypeID
-ModelFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Organisation  →  TechnicalAssuranceTypeID
-Organisation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-PerforationInterval  →  TechnicalAssuranceTypeID
-PerforationInterval  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-PerforationJob  →  TechnicalAssuranceTypeID
-PerforationJob  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-PlannedCementJob  →  TechnicalAssuranceTypeID
-PlannedCementJob  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Play  →  TechnicalAssuranceTypeID
-Play  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Prospect  →  TechnicalAssuranceTypeID
-Prospect  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-ReferenceLevel  →  TechnicalAssuranceTypeID
-ReferenceLevel  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Reservoir  →  TechnicalAssuranceTypeID
-Reservoir  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-ReservoirSegment  →  TechnicalAssuranceTypeID
-ReservoirSegment  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Rig  →  TechnicalAssuranceTypeID
-Rig  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-RigUtilization  →  TechnicalAssuranceTypeID
-RigUtilization  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Risk  →  TechnicalAssuranceTypeID
-Risk  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-RockSample  →  TechnicalAssuranceTypeID
-RockSample  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-RockVolumeFeature  →  TechnicalAssuranceTypeID
-RockVolumeFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Sample  →  TechnicalAssuranceTypeID
-Sample  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SampleAcquisitionJob  →  TechnicalAssuranceTypeID
-SampleAcquisitionJob  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SampleChainOfCustodyEvent  →  TechnicalAssuranceTypeID
-SampleChainOfCustodyEvent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SampleContainer  →  TechnicalAssuranceTypeID
-SampleContainer  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Seismic2DInterpretationSet  →  TechnicalAssuranceTypeID
-Seismic2DInterpretationSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Seismic3DInterpretationSet  →  TechnicalAssuranceTypeID
-Seismic3DInterpretationSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SeismicAcquisitionSurvey  →  TechnicalAssuranceTypeID
-SeismicAcquisitionSurvey  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SeismicProcessingProject  →  TechnicalAssuranceTypeID
-SeismicProcessingProject  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-StorageFacility  →  TechnicalAssuranceTypeID
-StorageFacility  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SurveyProgram  →  TechnicalAssuranceTypeID
-SurveyProgram  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-TubularAssembly  →  TechnicalAssuranceTypeID
-TubularAssembly  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-TubularComponent  →  TechnicalAssuranceTypeID
-TubularComponent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-TubularExternalComponent  →  TechnicalAssuranceTypeID
-TubularExternalComponent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-TubularUmbilical  →  TechnicalAssuranceTypeID
-TubularUmbilical  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-UserProfile  →  TechnicalAssuranceTypeID
-UserProfile  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Well  →  TechnicalAssuranceTypeID
-Well  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellActivity  →  TechnicalAssuranceTypeID
-WellActivity  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellActivityProgram  →  TechnicalAssuranceTypeID
-WellActivityProgram  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellBarrierElementTest  →  TechnicalAssuranceTypeID
-WellBarrierElementTest  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellFluidsReport  →  TechnicalAssuranceTypeID
-WellFluidsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellLicense  →  TechnicalAssuranceTypeID
-WellLicense  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellLogAcquisition  →  TechnicalAssuranceTypeID
-WellLogAcquisition  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellOperationsReport  →  TechnicalAssuranceTypeID
-WellOperationsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellPlanningWell  →  TechnicalAssuranceTypeID
-WellPlanningWell  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellPlanningWellbore  →  TechnicalAssuranceTypeID
-WellPlanningWellbore  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Wellbore  →  TechnicalAssuranceTypeID
-Wellbore  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellboreArchitecture  →  TechnicalAssuranceTypeID
-WellboreArchitecture  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellboreOpening  →  TechnicalAssuranceTypeID
-WellboreOpening  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+All Entities including AbstractMaster  →  TechnicalAssuranceTypeID
+All Entities including AbstractMaster  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 }
 abstract "AbstractTechnicalAssurance" <<abstract>> {
-GenericWorkProductComponent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Manifest  →  WorkProductComponents[].TechnicalAssurances[].TechnicalAssuranceTypeID
+GenericWorkProduct  →  data.TechnicalAssurances[].TechnicalAssuranceTypeID
+GenericWorkProductComponent  →  data.TechnicalAssurances[].TechnicalAssuranceTypeID
+Manifest  →  Data.WorkProduct.data.TechnicalAssurances[].TechnicalAssuranceTypeID
+Manifest  →  Data.WorkProductComponents[].data.TechnicalAssurances[].TechnicalAssuranceTypeID
 }
 abstract "AbstractWPCGroupType" <<Abstraction>> {
-Activity  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-AquiferInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-CementJob  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-ColumnBasedTable  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-DataQuality  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Document  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-EarthModelInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-FaultInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-FaultSystem  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-FluidBoundaryInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-FormationIntegrityTest  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GenericImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GenericProperty  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GenericRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GeoReferencedImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GeobodyBoundaryInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GeobodyInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GeologicUnitOccurrenceInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GpGridRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GridConnectionSetRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-HorizonInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-IjkGridRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-LocalBoundaryFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-LocalModelCompoundCrs  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-LocalModelFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-LocalRockVolumeFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-NotionalSeismicLine  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-PPFGDataset  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-PersistedCollection  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-PlannedLithology  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-ProcessedInSAR  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-ReservoirCompartmentInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-ReservoirEstimatedVolumes  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-ReservoirModelScenario  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-RockFluidOrganizationInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-RockFluidUnitInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-RockImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-RockSampleAnalysis  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SamplesAnalysesReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SamplesAnalysis  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SealedSurfaceFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SealedVolumeFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SeismicAcquisitionDocuments  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SeismicBinGrid  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SeismicFault  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SeismicFieldTraceData  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SeismicHorizon  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SeismicLineGeometry  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SeismicTraceData  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SoilGasMonitoring  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-StratigraphicColumn  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-StratigraphicUnitInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-StructuralOrganizationInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-SubRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-TimeSeries  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-TubularAssembly  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-TubularComponent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-TubularExternalComponent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-TubularUmbilical  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-UnsealedSurfaceFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-UnstructuredGridRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-VelocityModeling  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-VoidageGroupInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellFluidsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellLog  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellLogProcessing  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellOperationsReport  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellboreIntervalSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellboreMarkerSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-WellboreTrajectory  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+All Entities including AbstractWPCGroupType  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+}
+}
+package "Manifest Entities" as Manifest <<frame>>
+{
+class "Manifest" <<Manifest>> {
+MasterData[].data.TechnicalAssuranceTypeID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "GenericMasterData" <<master-data>> {
+data.TechnicalAssuranceTypeID
 }
 }
 "Abstract" -->  "TechnicalAssuranceType"
+"Manifest" -->  "TechnicalAssuranceType"
+"MasterData" -->  "TechnicalAssuranceType"
+abstract "AbstractCommonResources" <<Abstraction>>
+"TechnicalAssuranceType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>
 "TechnicalAssuranceType" -right-|>  "AbstractReferenceType"
 }

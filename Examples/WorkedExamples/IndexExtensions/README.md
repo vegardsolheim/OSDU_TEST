@@ -72,7 +72,7 @@ The configuration adds three new queryable properties to the index for master-da
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:reference-data--FacilityEventType:Spud:$"
               ],
-              "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
+              "RelatedConditionProperty": "data.FacilityEvents[].FacilityEventTypeID",
               "ValuePath": "FacilityEvents[].EffectiveDateTime"
             }
           }
@@ -110,7 +110,7 @@ The configuration adds three new queryable properties to the index for master-da
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:CommonName:$",
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:ShortName:$"
               ],
-              "RelatedConditionProperty": "NameAliases[].AliasNameTypeID",
+              "RelatedConditionProperty": "data.NameAliases[].AliasNameTypeID",
               "ValuePath": "NameAliases[].AliasName"
             }
           }
@@ -142,12 +142,12 @@ The configuration adds three new queryable properties to the index for master-da
           {
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
-              "RelatedObjectID": "GeoContexts[].GeoPoliticalEntityID",
+              "RelatedObjectID": "data.GeoContexts[].GeoPoliticalEntityID",
               "RelatedObjectKind": "osdu:wks:master-data--GeoPoliticalEntity:1.",
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:reference-data--GeoPoliticalEntityType:Country:$"
               ],
-              "RelatedConditionProperty": "GeoContexts[].GeoTypeID"
+              "RelatedConditionProperty": "data.GeoContexts[].GeoTypeID"
             },
             "ValueExtraction": {
               "ValuePath": "GeoPoliticalEntityName"
@@ -198,7 +198,7 @@ The configuration adds three new queryable properties to the index for master-da
           {
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ChildToParent",
-              "RelatedObjectID": "WellID",
+              "RelatedObjectID": "data.WellID",
               "RelatedObjectKind": "osdu:wks:master-data--Well:1."
             },
             "ValueExtraction": {
@@ -235,7 +235,7 @@ The configuration adds three new queryable properties to the index for master-da
               "RelatedConditionMatches": [
                 "^[\\w\\-\\.]+:reference-data--FacilityEventType:Spud:$"
               ],
-              "RelatedConditionProperty": "FacilityEvents[].FacilityEventTypeID",
+              "RelatedConditionProperty": "data.FacilityEvents[].FacilityEventTypeID",
               "ValuePath": "FacilityEvents[].EffectiveDateTime"
             }
           }
@@ -267,7 +267,7 @@ The configuration adds three new queryable properties to the index for master-da
           {
             "RelatedObjectsSpec": {
               "RelationshipDirection": "ParentToChildren",
-              "RelatedObjectID": "WellboreID",
+              "RelatedObjectID": "data.WellboreID",
               "RelatedObjectKind": "osdu:wks:work-product-component--WellLog:1."
             },
             "ValueExtraction": {
@@ -326,7 +326,7 @@ WellLog index extensions for three properties:
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:RegulatoryName:$",
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:ShortName:$"
               ],
-              "RelatedConditionProperty": "NameAliases[].AliasNameTypeID",
+              "RelatedConditionProperty": "data.NameAliases[].AliasNameTypeID",
               "ValuePath": "NameAliases[].AliasName"
             }
           },
@@ -337,7 +337,7 @@ WellLog index extensions for three properties:
               "RelatedObjectID": "data.WellboreID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.VirtualProperties.DefaultName"
+              "ValuePath": "VirtualProperties.DefaultName"
             }
           },
           {
@@ -376,7 +376,7 @@ WellLog index extensions for three properties:
         "Paths": [
           {
             "ValueExtraction": {
-              "ValuePath": "data.TechnicalAssurances[].Reviewers[].Name"
+              "ValuePath": "TechnicalAssurances[].Reviewers[].Name"
             }
           }
         ],
@@ -410,7 +410,7 @@ WellLog index extensions for three properties:
               "RelatedObjectID": "data.TechnicalAssurances[].Reviewers[].OrganisationID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.OrganisationName"
+              "ValuePath": "OrganisationName"
             }
           }
         ],
@@ -455,7 +455,7 @@ document.".
               "RelatedConditionProperty": "data.LineageAssertions[].ID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.FacilityName"
+              "ValuePath": "FacilityName"
             }
           },
           {
@@ -468,7 +468,7 @@ document.".
               "RelatedConditionProperty": "data.LineageAssertions[].ID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.FacilityName"
+              "ValuePath": "FacilityName"
             }
           }
         ],

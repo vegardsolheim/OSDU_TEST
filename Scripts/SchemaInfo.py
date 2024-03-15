@@ -110,6 +110,8 @@ class SchemaInfo(object):
     @staticmethod
     def load_remote_schema_status(remote_path: str):
         SchemaInfo.__COMMUNITY_SCHEMA_STATUS = {}
+        if not remote_path:
+            return
         path = os.path.join(remote_path, *Constants.GENERATED_FOLDER,
                             Constants.SCHEMA_STATUS_SETTINGS)
         if os.path.isfile(path):

@@ -77,7 +77,8 @@ Describes a record's overall suitability for general business consumption based 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractWPCGroupType.1.0.0](AbstractWPCGroupType.1.0.0.md) | TechnicalAssurances[] | many (as array) |  |
-| Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | TechnicalAssurances[] | many (as array) |  |
+| Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | data.TechnicalAssurances[] | many (as array) |  |
+| Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | data.TechnicalAssurances[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

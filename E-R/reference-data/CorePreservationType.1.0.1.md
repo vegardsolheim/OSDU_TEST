@@ -11,7 +11,7 @@ The technique to preserve or stabilize the core sample on removal from the core 
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--CorePreservationType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--CorePreservationType.1.0.1.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--CorePreservationType:1.0.1`](../../Guides/MigrationGuides/M23.0/reference-data--CorePreservationType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--CorePreservationType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--CorePreservationType.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--CorePreservationType:1.0.0` &rarr; `osdu:wks:reference-data--CorePreservationType:1.0.1`](../../Guides/MigrationGuides/M17/CorePreservationType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-CorePreservationType.1.0.1.xlsx](../../Proposals/reference-data/schema-CorePreservationType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -27,6 +27,16 @@ The technique to preserve or stabilize the core sample on removal from the core 
 
 
 ## Outgoing Relationships for CorePreservationType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![CorePreservationType](../_diagrams/reference-data/CorePreservationType.1.0.1.png)
 
@@ -130,14 +140,13 @@ The technique to preserve or stabilize the core sample on removal from the core 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CorePreservationType.1.0.1
+# Reference Values for CorePreservationType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Core Preservation Method**", PPDM Table Name "**R_CORE_HANDLING**"
-  * [PPDM Association "Core_Preservation_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Core_Preservation_Method)
 * The table below shows all 19 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CorePreservationType](../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [CorePreservationType](../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.json).
 
 |`id` with prefix `namespace:reference-data--CorePreservationType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -169,14 +178,27 @@ The technique to preserve or stabilize the core sample on removal from the core 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | PreservationTypeID | one |  |
 | Referred to by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | PreservationTypeID | one |  |
+| Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | PreservationTypeID | one |  |
+| Referred to by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | PreservationTypeID | one |  |
+| Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.PreservationTypeID | one |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.PreservationTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# CorePreservationType.1.0.1 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -184,10 +206,6 @@ The technique to preserve or stabilize the core sample on removal from the core 
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | PreservationTypeID | one |  |
-| Referred to by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | PreservationTypeID | one |  |
-| Referred to by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | PreservationTypeID | one |  |
-| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | PreservationTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

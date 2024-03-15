@@ -11,7 +11,7 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--WellboreTrajectoryType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--WellboreTrajectoryType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--WellboreTrajectoryType.1.0.0.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../../Guides/MigrationGuides/M12/WellboreTrajectoryType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellboreTrajectoryType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellboreTrajectoryType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -27,6 +27,16 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 
 
 ## Outgoing Relationships for WellboreTrajectoryType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![WellboreTrajectoryType](../_diagrams/reference-data/WellboreTrajectoryType.1.0.0.png)
 
@@ -130,15 +140,13 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellboreTrajectoryType.1.0.0
+# Reference Values for WellboreTrajectoryType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Profile Type**", PPDM Alias/Alternate Name "**Wellbore Trajectory Type**", PPDM List Name "**Well Profile Type**", PPDM Table Name "**R_WELL_PROFILE_TYPE**", PPDM Table Name "**R_WELL_STATUS**"
-  * [PPDM Association "Well_Profile_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Profile_Type)
-  * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 11 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellboreTrajectoryType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreTrajectoryType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [WellboreTrajectoryType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreTrajectoryType.1.json).
 
 |`id` with prefix `namespace:reference-data--WellboreTrajectoryType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -162,12 +170,36 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | WellboreTrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | WellboreTrajectoryTypeID | one | Deprecated |
+| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | WellboreTrajectoryTypeID | one | Deprecated |
+| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | WellboreTrajectoryTypeID | one | Deprecated |
+| Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | WellboreTrajectoryTypeID | one | Deprecated |
+| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | WellboreTrajectoryTypeID | one | Deprecated |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | WellboreTrajectoryTypeID | one | Deprecated |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WellboreTrajectoryType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -175,19 +207,6 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | TrajectoryTypeID | one |  |
-| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | TrajectoryTypeID | one |  |
-| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | WellboreTrajectoryTypeID | one |  |
-| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | TrajectoryTypeID | one |  |
-| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | WellboreTrajectoryTypeID | one |  |
-| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | TrajectoryTypeID | one |  |
-| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | WellboreTrajectoryTypeID | one |  |
-| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | TrajectoryTypeID | one |  |
-| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | WellboreTrajectoryTypeID | one |  |
-| Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | TrajectoryTypeID | one |  |
-| Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | WellboreTrajectoryTypeID | one |  |
-| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | TrajectoryTypeID | one |  |
-| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | WellboreTrajectoryTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -402,6 +402,15 @@
     "osdu:wks:master-data--Wellbore:1.3.0",
     "osdu:wks:master-data--Wellbore:1.4.0"
   ],
+  "osdu:wks:master-data--Wellbore:1.5.1": [
+    "osdu:wks:master-data--Wellbore:1.0.0",
+    "osdu:wks:master-data--Wellbore:1.1.0",
+    "osdu:wks:master-data--Wellbore:1.1.1",
+    "osdu:wks:master-data--Wellbore:1.2.0",
+    "osdu:wks:master-data--Wellbore:1.3.0",
+    "osdu:wks:master-data--Wellbore:1.4.0",
+    "osdu:wks:master-data--Wellbore:1.5.0"
+  ],
   "osdu:wks:master-data--WellboreArchitecture:1.1.0": [
     "osdu:wks:master-data--WellboreArchitecture:1.0.0"
   ],
@@ -509,6 +518,9 @@
   "osdu:wks:reference-data--PorosityMeasurementType:1.0.1": [
     "osdu:wks:reference-data--PorosityMeasurementType:1.0.0"
   ],
+  "osdu:wks:reference-data--ProspectType:1.1.0": [
+    "osdu:wks:reference-data--ProspectType:1.0.0"
+  ],
   "osdu:wks:reference-data--QualityDataRule:1.1.0": [
     "osdu:wks:reference-data--QualityDataRule:1.0.0"
   ],
@@ -605,6 +617,9 @@
   "osdu:wks:reference-data--VerticalMeasurementType:1.0.2": [
     "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
     "osdu:wks:reference-data--VerticalMeasurementType:1.0.1"
+  ],
+  "osdu:wks:reference-data--WellboreOpeningType:1.0.1": [
+    "osdu:wks:reference-data--WellboreOpeningType:1.0.0"
   ],
   "osdu:wks:reference-data--WellboreReason:1.0.1": [
     "osdu:wks:reference-data--WellboreReason:1.0.0"

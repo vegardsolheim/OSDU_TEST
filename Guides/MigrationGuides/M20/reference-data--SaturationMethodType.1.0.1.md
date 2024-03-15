@@ -25,7 +25,7 @@ Changes between [osdu:wks:reference-data--SaturationMethodType:1.0.1](../../../E
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record SaturationMethodType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SaturationMethodType.1.0.1.json)
+* [Manifest record SaturationMethodType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SaturationMethodType.1.json)
 
 [Back to TOC](#TOC)
 

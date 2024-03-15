@@ -2,7 +2,7 @@
 
 # List of PPDM Governed Reference Value Lists
 
-Total number of PPDM governed reference value lists: 54.
+Total number of PPDM governed reference value lists: 55.
 
 * [AdditiveRole.1.0.0](reference-data/AdditiveRole.1.0.0.md) &mdash; _The chief purpose or reason for adding a substance to a fluid used in a downhole operation._
 * [AdditiveType.1.0.1](reference-data/AdditiveType.1.0.1.md) &mdash; _A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid._
@@ -30,7 +30,7 @@ Total number of PPDM governed reference value lists: 54.
 * [PlayType.1.0.0](reference-data/PlayType.1.0.0.md) &mdash; _Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir._
 * [PorosityMeasurementType.1.0.1](reference-data/PorosityMeasurementType.1.0.1.md) &mdash; _The method of porosity measurement used to determine basic rock properties by routine core analysis (RCA) and crushed rock analysis. Not for special core analysis._
 * [ProcessingParameterType.1.0.0](reference-data/ProcessingParameterType.1.0.0.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_
-* [ProspectType.1.0.0](reference-data/ProspectType.1.0.0.md) &mdash; _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._
+* [ProspectType.1.1.0](reference-data/ProspectType.1.1.0.md) &mdash; _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._
 * [QualitativeSpatialAccuracyType.1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md) &mdash; _The level of confidence that the spatial feature is correctly located._
 * [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value._
 * [SampleOrientationType.1.0.1](reference-data/SampleOrientationType.1.0.1.md) &mdash; _The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path._
@@ -49,6 +49,7 @@ Total number of PPDM governed reference value lists: 54.
 * [VelocityType.1.0.1](reference-data/VelocityType.1.0.1.md) &mdash; _A descriptive term applied to a seismic velocity to indicate the type of calculation applied to the seismic data._
 * [VerticalMeasurementPath.1.0.1](reference-data/VerticalMeasurementPath.1.0.1.md) &mdash; _The type of distance of a point relative to a defined reference point._
 * [VerticalMeasurementType.1.0.2](reference-data/VerticalMeasurementType.1.0.2.md) &mdash; _A horizontal plane of reference for well depth and elevation measurements._
+* [WellboreOpeningType.1.0.1](reference-data/WellboreOpeningType.1.0.1.md) &mdash; _The type of opening to enable flow between the wellbore and the reservoir._
 * [WellboreReason.1.0.1](reference-data/WellboreReason.1.0.1.md) &mdash; _A general description of the technical or operational reason for drilling a wellbore._
 * [WellboreTrajectoryType.1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md) &mdash; _Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted._
 * [WellBusinessIntention.1.0.0](reference-data/WellBusinessIntention.1.0.0.md) &mdash; _Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s)._

@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 36 reference-value lists provide migration configurations:
+In total 40 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -13,6 +13,8 @@ In total 36 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--ConventionalCoreType](Configurations/ConventionalCoreType.json) | 2 |
 | [osdu:wks:reference-data--CorePreservationType](Configurations/CorePreservationType.json) | 7 |
 | [osdu:wks:reference-data--DrillingReasonType](Configurations/DrillingReasonType.json) | 8 |
+| [osdu:wks:reference-data--FacetRole](Configurations/FacetRole.json) | 16 |
+| [osdu:wks:reference-data--FluidContactType](Configurations/FluidContactType.json) | 1 |
 | [osdu:wks:reference-data--FluidRole](Configurations/FluidRole.json) | 11 |
 | [osdu:wks:reference-data--FluidType](Configurations/FluidType.json) | 27 |
 | [osdu:wks:reference-data--GeoPoliticalEntityType](Configurations/GeoPoliticalEntityType.json) | 1 |
@@ -34,9 +36,11 @@ In total 36 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--SeismicPickingType](Configurations/SeismicPickingType.json) | 3 |
 | [osdu:wks:reference-data--SeismicWaveType](Configurations/SeismicWaveType.json) | 5 |
 | [osdu:wks:reference-data--SidewallCoreType](Configurations/SidewallCoreType.json) | 2 |
+| [osdu:wks:reference-data--StratigraphicColumnRankUnitType](Configurations/StratigraphicColumnRankUnitType.json) | 4 |
 | [osdu:wks:reference-data--VelocityAnalysisMethod](Configurations/VelocityAnalysisMethod.json) | 1 |
 | [osdu:wks:reference-data--VelocityType](Configurations/VelocityType.json) | 2 |
 | [osdu:wks:reference-data--VerticalMeasurementPath](Configurations/VerticalMeasurementPath.json) | 3 |
 | [osdu:wks:reference-data--VerticalMeasurementType](Configurations/VerticalMeasurementType.json) | 25 |
+| [osdu:wks:reference-data--WellboreOpeningType](Configurations/WellboreOpeningType.json) | 3 |
 | [osdu:wks:reference-data--WellboreTrajectoryType](Configurations/WellboreTrajectoryType.json) | 1 |
 | [osdu:wks:reference-data--WellProductType](Configurations/WellProductType.json) | 7 |

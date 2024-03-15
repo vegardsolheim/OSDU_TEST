@@ -11,7 +11,7 @@ An external unit quantity definition to map to a platform standard UnitQuantity 
 * First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [ExternalUnitQuantity.1.0.0.xlsx](../../ReferenceValues/Published/ExternalUnitQuantity.1.0.0.xlsx)
+* Reference value workbook [ExternalUnitQuantity.1.xlsx](../../ReferenceValues/Published/ExternalUnitQuantity.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ExternalUnitQuantity.1.0.0.xlsx](../../Proposals/reference-data/schema-ExternalUnitQuantity.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ExternalUnitQuantity.1.0.0.json](../../Authoring/reference-data/ExternalUnitQuantity.1.0.0.json)
 * Link to &rarr; [Generated Schema ExternalUnitQuantity.1.0.0.json](../../Generated/reference-data/ExternalUnitQuantity.1.0.0.json)
@@ -25,6 +25,16 @@ An external unit quantity definition to map to a platform standard UnitQuantity 
 
 
 ## Outgoing Relationships for ExternalUnitQuantity
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![ExternalUnitQuantity](../_diagrams/reference-data/ExternalUnitQuantity.1.0.0.png)
 
@@ -136,13 +146,13 @@ An external unit quantity definition to map to a platform standard UnitQuantity 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ExternalUnitQuantity.1.0.0
+# Reference Values for ExternalUnitQuantity
 
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 164 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ExternalUnitQuantity](../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ExternalUnitQuantity.1.0.0.xlsx](../../ReferenceValues/Published/ExternalUnitQuantity.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ExternalUnitQuantity](../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.json).
+* Link to the reference value workbook for &rarr; [ExternalUnitQuantity.1.xlsx](../../ReferenceValues/Published/ExternalUnitQuantity.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ExternalUnitQuantity:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionRevision|MapStateID|NamespaceID|PersistableReference|UnitQuantityID|UnitDimension|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -258,13 +268,22 @@ An external unit quantity definition to map to a platform standard UnitQuantity 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ExternalUnitOfMeasure.1.0.0](ExternalUnitOfMeasure.1.0.0.md) | ExternalUnitQuantityID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# ExternalUnitQuantity.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
-| Referred to by | [ExternalUnitOfMeasure.1.0.0](ExternalUnitOfMeasure.1.0.0.md) | ExternalUnitQuantityID | one |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

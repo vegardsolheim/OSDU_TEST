@@ -11,6 +11,7 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* Reference value workbook [RiskCategory.1.xlsx](../../ReferenceValues/Published/RiskCategory.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--RiskCategory:1.0.1`](RiskCategory.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--RiskCategory:1.0.0` &rarr; `osdu:wks:reference-data--RiskCategory:1.0.1`](../../Guides/MigrationGuides/M17/RiskCategory.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-RiskCategory.1.0.0.xlsx](../../Proposals/reference-data/schema-RiskCategory.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -26,6 +27,16 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 
 
 ## Outgoing Relationships for RiskCategory
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![RiskCategory](../_diagrams/reference-data/RiskCategory.1.0.0.png)
 
@@ -129,14 +140,14 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for RiskCategory.1.0.1
+# Reference Values for RiskCategory
 
-* **Note:** The example records refer to a newer schema version RiskCategory.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--RiskCategory:1.0.1`.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 11 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [RiskCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskCategory.1.0.1.json).
-* Link to the reference value workbook for &rarr; [RiskCategory.1.0.1.xlsx](../../ReferenceValues/Published/RiskCategory.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [RiskCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskCategory.1.json).
+* Link to the reference value workbook for &rarr; [RiskCategory.1.xlsx](../../ReferenceValues/Published/RiskCategory.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--RiskCategory:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -160,12 +171,26 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RiskCategoryID | one |  |
+| Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | RiskCategoryID | one |  |
+| Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | RiskCategoryID | one |  |
+| Referred to by | [RiskSubCategory.1.0.0](RiskSubCategory.1.0.0.md) | RiskCategoryID | one |  |
+| Referred to by | [RiskSubCategory.1.0.1](RiskSubCategory.1.0.1.md) | RiskCategoryID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# RiskCategory.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -173,11 +198,6 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RiskCategoryID | one |  |
-| Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | RiskCategoryID | one |  |
-| Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | RiskCategoryID | one |  |
-| Referred to by | [RiskSubCategory.1.0.0](RiskSubCategory.1.0.0.md) | RiskCategoryID | one |  |
-| Referred to by | [RiskSubCategory.1.0.1](RiskSubCategory.1.0.1.md) | RiskCategoryID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

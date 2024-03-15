@@ -27,6 +27,16 @@ The reason why a Wellbore has been drilled.
 
 ## Outgoing Relationships for WellboreReason
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![WellboreReason](../_diagrams/reference-data/WellboreReason.1.0.0.png)
 
 
@@ -130,15 +140,14 @@ The reason why a Wellbore has been drilled.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellboreReason.1.0.1
+# Reference Values for WellboreReason
 
-* **Note:** The example records refer to a newer schema version WellboreReason.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--WellboreReason:1.0.1`.
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Wellbore Reason**"
-  * [PPDM Association "Wellbore_Reason" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Reason)
 * The table below shows all 14 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellboreReason](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreReason.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [WellboreReason](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreReason.1.json).
 
 |`id` with prefix `namespace:reference-data--WellboreReason:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -165,12 +174,25 @@ The reason why a Wellbore has been drilled.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | WellboreReasonID | one |  |
+| Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | WellboreReasonID | one |  |
+| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | WellboreReasonID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | WellboreReasonID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WellboreReason.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -178,9 +200,6 @@ The reason why a Wellbore has been drilled.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | WellboreReasonID | one |  |
-| Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | WellboreReasonID | one |  |
-| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | WellboreReasonID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -24,8 +24,8 @@ Changes between [osdu:wks:reference-data--FluidRheologicalModelType:1.0.0](../..
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook FluidRheologicalModelType.1.0.1.xlsx](../../../ReferenceValues/Published/FluidRheologicalModelType.1.0.1.xlsx)
-* [Manifest record FluidRheologicalModelType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/FluidRheologicalModelType.1.0.1.json)
+* [Reference value workbook FluidRheologicalModelType.1.0.1.xlsx](../../../ReferenceValues/Published/FluidRheologicalModelType.1.xlsx)
+* [Manifest record FluidRheologicalModelType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/FluidRheologicalModelType.1.json)
 
 [Back to TOC](#TOC)
 

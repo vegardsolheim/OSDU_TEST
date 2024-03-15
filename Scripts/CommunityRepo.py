@@ -2,7 +2,7 @@ import contextlib
 import json
 import os
 import re
-from git import Repo, IndexFile, Remote, GitCommandError
+from git import Repo, IndexFile, Remote, Commit, GitCommandError
 from typing import Tuple, Union
 
 from Scripts.Logger import Logger
@@ -12,11 +12,12 @@ from Scripts.Utility import Utility
 
 
 class TagInfo(object):
-    __TAG_PATTERN_RE = re.compile('^v([0-9]+)\\.([0-9]+)\\.([0-9]+)$')
+    __TAG_PATTERN_RE = re.compile('^v([0-9]+)\\.([0-9]+)\\.([0-9]+\\.?[0-9]?)$')
     __TAG_NAME = 'TagName'
     __KEY = 'Key'
     __SHORT_KEY = 'ShortKey'
     __DATE = 'Date'
+    __DATE_TIME = 'DateTime'
     __COMMIT_SHA = 'CommitSHA'
     __MAJOR = 'Major'
     __MINOR = 'Minor'
@@ -25,20 +26,31 @@ class TagInfo(object):
     __SEQUENCE_FILE_NAME = 'SequenceFileName'
     __FILE_SUFFIX = '_load_sequence.json'
 
-    def __init__(self, tag_name: str, commit_sha: str, date: str):
+    def __init__(self, tag_name: str, commit: Commit):
         sem_vers = self.__TAG_PATTERN_RE.findall(tag_name)
         if sem_vers and len(sem_vers[0]) == 3:
+            commit_user = commit.author.name
+            commit_sha = commit.hexsha
+            self.date = commit.committed_datetime.date().isoformat()
+            self.commit_date_time = commit.committed_datetime.isoformat()
             major, minor, patch = sem_vers[0]
-            self.key = f'{major}.{minor}.{patch}'
-            self.short_key = f'{major}.{minor}'
-            self.tag_name = tag_name
-            self.commit_sha = commit_sha
+            self.patch = float(patch)
+            self.key = f'{major}.{minor}.{self.patch}'
             self.major = int(major)
             self.minor = int(minor)
-            self.patch = int(patch)
-            self.milestone = f'M{self.minor - 3}'
-            self.date = date
-            self.sequence_file_name = f'{tag_name}{TagInfo.__FILE_SUFFIX}'
+            self.tag_no = f'{major}.{minor}.{int(self.patch)}'
+            self.tag_name = f'v{self.tag_no}'
+            self.commit_user = commit_user
+            self.commit_sha = commit_sha
+            m_prefix = '' if self.major == 0 else f'{self.major}.'
+            if self.minor < 26:  # starting with incremental M23.0/v0.26.0
+                self.short_key = f'{major}.{minor}'
+                self.milestone = f'M{m_prefix}{self.minor - 3}'
+                self.sequence_file_name = f'{tag_name}{TagInfo.__FILE_SUFFIX}'
+            else:
+                self.short_key = self.tag_no
+                self.milestone = f'M{m_prefix}{self.minor - 3}.{int(self.patch)}'
+                self.sequence_file_name = f'{self.tag_name}{TagInfo.__FILE_SUFFIX}'
             self.ok = True
         else:
             self.ok = False
@@ -79,23 +91,23 @@ class CommunityRepo(object):
     __COMMUNITY_LOAD_SEQUENCE_PATH = 'SchemaRegistrationResources/shared-schemas/osdu/load_sequence.1.0.0.json'
     __INCREMENTAL_LOAD_SEQUENCES = 'SchemaRegistrationResources/shared-schemas/osdu/_IncrementalLoadSequences'
     __KIND_TO_MILESTONE = {}
-    __NEXT_MILESTONE = ''
-    __NEXT_MILESTONE_TAG = ''
 
     def __init__(self, path=None):
         self.__m_tags = {}
+        self.__latest_m_tag = None
         self.ok = False
         self.url = 'No remote URL'
-        if path is None:
-            path = os.getenv('COMMUNITY_SCHEMA_REPO')
-        if path is not None:
-            Logger.stage_info_push('Pulling Community GitLab Repo')
-            self.community_repo = Repo(path)
+        self.path = path
+        if self.path is None:
+            self.path = os.getenv('COMMUNITY_SCHEMA_REPO')
+        if self.path is not None:
+            Logger.stage_info_push('Fetching Community GitLab Repo - this can take a long time, please be patient!')
+            self.community_repo = Repo(self.path)
             self.master = self.community_repo.heads.master
             self.index = IndexFile(self.community_repo)
             self.master.checkout(force=True)
             self.remote = Remote(self.community_repo, 'origin')
-            print('Pull from community schema repo')
+            print('Fetching Community GitLab Repo - this can take a long time, please be patient!')
             try:
                 self.remote.pull()
             except GitCommandError as err:
@@ -139,6 +151,10 @@ class CommunityRepo(object):
         local = f'Data Definitions : {repo.branch_name}</br>url: {link.format(dd_url, dd_url)}'
 
         update_time, update_author, update_sha = self.__local_repo_info()
+        ti = self.last_milestone_tag()
+        commit_user = ti.commit_user if ti else ''
+        commit_sha = ti.commit_sha if ti else ''
+        commit_time = ti.commit_date_time
         return [
             '\n',
             *(
@@ -149,13 +165,13 @@ class CommunityRepo(object):
                 fmt.format('Repository', community, local),
                 fmt.format(
                     'Last updated',
-                    str(self.commit.committed_datetime),
+                    commit_time,
                     update_time,
                 ),
                 fmt.format(
-                    'Last changed by', self.commit.author.name, update_author
+                    'Last changed by', commit_user, update_author
                 ),
-                fmt.format('Commit SHA', self.commit.hexsha, update_sha),
+                fmt.format('Commit SHA', commit_sha, update_sha),
                 '\n',
             ),
         ]
@@ -164,32 +180,35 @@ class CommunityRepo(object):
     def __local_repo_info() -> Tuple[str, str, str]:
         repo = LocalRepo()
         if repo.branch_name == 'master':
-            return str(repo.repo.active_branch.commit.committed_datetime), \
+            return repo.repo.active_branch.commit.committed_datetime.isoformat(), \
                 repo.repo.active_branch.commit.committer.name, \
                 repo.repo.active_branch.commit.hexsha
         upd = '_To be updated manually when publishing to the community repository._'
         return upd, upd, upd
 
     def last_update_date(self) -> str:
-        if not self.ok:
-            return ''
-        last_upd = self.commit.committed_datetime
-        return last_upd.date().isoformat()
+        self.last_milestone_tag()
+        return Constants.MILESTONE_LAST_DATE
 
     def last_milestone_tag(self) -> Union[TagInfo, None]:
-        tags = self.__milestone_tags()
-        latest = None
-        major = -1
-        minor = -1
-        for tag in tags.values():
-            if tag.major > major:
-                major = tag.major
-                minor = tag.minor
-                latest = tag
-            elif tag.major == major and tag.minor > minor:
-                minor = tag.minor
-                latest = tag
-        return latest
+        if self.__milestone_tags():
+            return self.__latest_m_tag
+        return None
+
+    def next_milestone_default(self, milestone_type: Union[str, None]) -> Tuple[str, str]:
+        milestone_type = milestone_type if milestone_type else Constants.MILESTONE_TYPES[0]
+        if not self.ok:
+            return '', ''
+        if latest := self.last_milestone_tag():
+            incremental = milestone_type == Constants.MILESTONE_TYPES[0]
+            major = latest.major
+            minor = latest.minor if incremental else latest.minor + 1
+            patch =int (latest.patch) + 1 if incremental else 0
+            prefix = 'M' if major == 0 else f'M{major}.'
+            name = f'{prefix}{minor-3}.{patch}'
+            tag = f'v{major}.{minor}.{patch}'
+            return name, tag
+        return '', ''
 
     def next_milestone_tag(self, what: str) -> str:
         latest = self.last_milestone_tag()
@@ -200,23 +219,33 @@ class CommunityRepo(object):
                 prefix = 'M' if major == 0 else f'M{major}.'
                 offset = -2 if major == 0 else 1
                 return f'{prefix}{minor + offset}'
-            return f'v{major}.{minor}.0'
+            return f'v{major}.{minor+1}.0'
         return ''
 
     def __milestone_tags(self) -> dict[str, TagInfo]:
         if not self.__m_tags:
             prepare = {}
             for tag in self.community_repo.tags:
-                dt = str(tag.commit.committed_datetime.date())
-                ti = TagInfo(tag.name, tag.commit.hexsha, dt)
+                ti = TagInfo(tag.name, tag.commit)
                 if ti.ok:
                     prepare[ti.key] = ti
+            last_key = ''
             keys = sorted(prepare.keys(), key=TagComparator)
             result = {}
             for key in keys:
                 tag_info = prepare[key]
+                if tag_info.short_key in result:
+                    first_date = result[tag_info.short_key].date
+                else:
+                    first_date = ''
                 result[tag_info.short_key] = tag_info
+                if first_date:
+                    result[tag_info.short_key].date = first_date
+                last_key = tag_info.short_key
             self.__m_tags = result
+            if keys:
+                self.__latest_m_tag = result.get(last_key)
+                Constants.MILESTONE_LAST_DATE = self.__latest_m_tag.date
         return self.__m_tags
 
     def __get_tag_info(self, tag: str) -> Union[TagInfo, None]:
@@ -247,8 +276,6 @@ class CommunityRepo(object):
     @staticmethod
     def reset():
         CommunityRepo.__KIND_TO_MILESTONE = {}
-        CommunityRepo.__NEXT_MILESTONE = ''
-        CommunityRepo.__NEXT_MILESTONE_TAG = ''
 
     @classmethod
     def milestone_for_kind(cls, kind: str) -> Tuple[str, str]:
@@ -257,15 +284,12 @@ class CommunityRepo(object):
             if not me.ok:
                 return '', ''
             CommunityRepo.__KIND_TO_MILESTONE = me.__kind_to_milestone_lup()
-            CommunityRepo.__NEXT_MILESTONE = me.next_milestone_tag('Milestone')
-            CommunityRepo.__NEXT_MILESTONE_TAG = me.next_milestone_tag('')
-
         if CommunityRepo.__KIND_TO_MILESTONE:
             if kind in CommunityRepo.__KIND_TO_MILESTONE:
                 ms = CommunityRepo.__KIND_TO_MILESTONE[kind]
                 return ms.get('Milestone', ''), ms.get('Tag', '')
             else:
-                return CommunityRepo.__NEXT_MILESTONE, CommunityRepo.__NEXT_MILESTONE_TAG
+                return Constants.MILESTONE_NEXT_NAME, Constants.MILESTONE_NEXT_TAG
         return '', ''
 
     def __kind_to_milestone_lup(self) -> dict[str: dict[str,str]]:
@@ -302,7 +326,7 @@ class CommunityRepo(object):
     def new_in_current_milestone(kind: str) -> bool:
         ms, _ = CommunityRepo.milestone_for_kind(kind)
         if ms:
-            return CommunityRepo.__NEXT_MILESTONE == ms
+            return Constants.MILESTONE_NEXT_NAME == ms
         return True
 
 

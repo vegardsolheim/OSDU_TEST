@@ -11,7 +11,7 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 * First deployed with milestone M8, tag v0.11.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [UnitOfMeasureConfiguration.1.0.0.xlsx](../../ReferenceValues/Published/UnitOfMeasureConfiguration.1.0.0.xlsx)
+* Reference value workbook [UnitOfMeasureConfiguration.1.xlsx](../../ReferenceValues/Published/UnitOfMeasureConfiguration.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-UnitOfMeasureConfiguration.1.0.0.xlsx](../../Proposals/reference-data/schema-UnitOfMeasureConfiguration.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema UnitOfMeasureConfiguration.1.0.0.json](../../Authoring/reference-data/UnitOfMeasureConfiguration.1.0.0.json)
 * Link to &rarr; [Generated Schema UnitOfMeasureConfiguration.1.0.0.json](../../Generated/reference-data/UnitOfMeasureConfiguration.1.0.0.json)
@@ -54,6 +54,16 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 
 
 ## Outgoing Relationships for UnitOfMeasureConfiguration
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![UnitOfMeasureConfiguration](../_diagrams/reference-data/UnitOfMeasureConfiguration.1.0.0.png)
 
@@ -169,13 +179,13 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for UnitOfMeasureConfiguration.1.0.0
+# Reference Values for UnitOfMeasureConfiguration
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows _flattened_ configuration elements of the first few configurations of in total 5 configurations.
-* Link to the full reference value manifest for &rarr; [UnitOfMeasureConfiguration](../../ReferenceValues/Manifests/reference-data/LOCAL/UnitOfMeasureConfiguration.1.0.0.json).
-* Link to the reference value workbook for &rarr; [UnitOfMeasureConfiguration.1.0.0.xlsx](../../ReferenceValues/Published/UnitOfMeasureConfiguration.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [UnitOfMeasureConfiguration](../../ReferenceValues/Manifests/reference-data/LOCAL/UnitOfMeasureConfiguration.1.json).
+* Link to the reference value workbook for &rarr; [UnitOfMeasureConfiguration.1.xlsx](../../ReferenceValues/Published/UnitOfMeasureConfiguration.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--UnitOfMeasureConfiguration:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|Configurations|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -287,16 +297,17 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# UnitOfMeasureConfiguration.1.0.0 Usage
+# UnitOfMeasureConfiguration.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

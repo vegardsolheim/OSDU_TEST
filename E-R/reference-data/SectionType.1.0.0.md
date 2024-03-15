@@ -11,6 +11,7 @@ Used to describe the type of sections.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* Reference value workbook [SectionType.1.xlsx](../../ReferenceValues/Published/SectionType.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--SectionType:1.0.1`](SectionType.1.0.1.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--SectionType:1.0.0` &rarr; `osdu:wks:reference-data--SectionType:1.0.1`](../../Guides/MigrationGuides/M19/reference-data--SectionType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SectionType.1.0.0.json](../../Authoring/reference-data/SectionType.1.0.0.json)
@@ -25,6 +26,16 @@ Used to describe the type of sections.
 
 
 ## Outgoing Relationships for SectionType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![SectionType](../_diagrams/reference-data/SectionType.1.0.0.png)
 
@@ -119,14 +130,14 @@ Used to describe the type of sections.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SectionType.1.0.1
+# Reference Values for SectionType
 
-* **Note:** The example records refer to a newer schema version SectionType.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--SectionType:1.0.1`.
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SectionType](../../ReferenceValues/Manifests/reference-data/LOCAL/SectionType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [SectionType.1.0.1.xlsx](../../ReferenceValues/Published/SectionType.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [SectionType](../../ReferenceValues/Manifests/reference-data/LOCAL/SectionType.1.json).
+* Link to the reference value workbook for &rarr; [SectionType.1.xlsx](../../ReferenceValues/Published/SectionType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SectionType:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
@@ -147,12 +158,25 @@ Used to describe the type of sections.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | SectionTypeID | one |  |
+| Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | SectionTypeID | one |  |
+| Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | SectionTypeID | one |  |
+| Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | SectionTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# SectionType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -160,10 +184,6 @@ Used to describe the type of sections.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | SectionTypeID | one |  |
-| Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | SectionTypeID | one |  |
-| Referred to by | [TubularComponent.1.2.0](../work-product-component/TubularComponent.1.2.0.md) | SectionTypeID | one |  |
-| Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | SectionTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -64,8 +64,8 @@ Changes between [osdu:wks:reference-data--TubularMaterialType:1.0.0](../../../E-
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook TubularMaterialType.1.0.0.xlsx](../../../ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx)
-* [Manifest record TubularMaterialType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/TubularMaterialType.1.0.0.json)
+* [Reference value workbook TubularMaterialType.1.0.0.xlsx](../../../ReferenceValues/Published/TubularMaterialType.1.xlsx)
+* [Manifest record TubularMaterialType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/TubularMaterialType.1.json)
 
 [Back to TOC](#TOC)
 

@@ -1,0 +1,44 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractDecisionQualityElement.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractDecisionQualityElement",
+  "description": "The context for a decision quality element according to https://www.decisionprofessionals.com, i.e., one of AppropriateFrame, DoableAlternatives, InformationReliability, TradeOffAnalysis, ReasoningCorrectness, CommitmentToAction.",
+  "type": "object",
+  "properties": {
+    "EvidenceAsText": {
+      "type": "string",
+      "title": "Evidence as Text",
+      "description": "A simple text providing the necessary evidence for this aspect of decision quality."
+    },
+    "EvidenceDocumentID": {
+      "type": "string",
+      "title": "Evidence Document ID",
+      "description": "The related Document holding the evidence for this aspect of decision quality.",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "EvidenceDataCollectionID": {
+      "type": "string",
+      "title": "Evidence Data Collection ID",
+      "description": "The related PersistedCollection, which keeps the data context for this aspect of decision quality.",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-PersistedCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "Remarks": {
+      "type": "array",
+      "title": "Remarks",
+      "description": "The array of remarks.",
+      "x-osdu-indexing": {
+        "type": "flattened"
+      },
+      "items": {
+        "$ref": "../abstract/AbstractRemark.1.0.0.json"
+      }
+    },
+    "AssessmentID": {
+      "type": "string",
+      "title": "Assessment ID",
+      "description": "The assessed decision quality (Sufficient, within acceptable range and residual risk, insufficient)",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AssessedDecisionQuality:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    }
+  }
+}

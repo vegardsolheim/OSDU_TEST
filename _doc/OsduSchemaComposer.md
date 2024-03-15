@@ -38,6 +38,21 @@ Back to the [TOC](#TOC)
 
 # Launching OsduSchemaComposer -app
 
+The script depends on having a local clone of the 
+[Community GitLab repository 'data-definitions'](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master) 
+available. This is required for proper change computation, where the published last milestone state is used as 
+reference. 
+
+The simplest clone command (without embedded authorization) for the community repo (see also [README](./README.md#connections-to-other-repositories)) is:
+
+```shell
+git clone https://community.opengroup.org/osdu/data/data-definitions.git community_mirror
+cd community_mirror
+git fetch
+```
+
+This command takes quite a while to complete because many files need to be downloaded the first time.
+
 The launch command is:
 
 ```shell
@@ -299,7 +314,7 @@ The CRS Catalog manifest generation consists of
 
 Back to the [TOC](#TOC)
 
-# Environment Variables (only for standalone usage)
+# Environment Variables (only when scripts standalone)
 
 | Environment Variable Name | Description                                                                                                                                      |
 |---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -320,7 +335,8 @@ Back to the [TOC](#TOC)
 | Invalid entity type schema in {path}.                                                                                                             | Abort: The `$id` is missing or the schema is not a JSON dictionary. The path is given.                                                                                                                                                 |
 | Error: entities must not exist in multiple folders.                                                                                               | Abort: An entity with same name is found in different group-type folders.                                                                                                                                                              |
 | Error: workbook with unevaluated formulas: open in Excel and save the file.                                                                       | Abort: the proposal workbook contains unevaluated formulas. To fix, open the workbook in Excel and save it in place. This evaluates the formulas and makes the data parsable.                                                          |
-| Error: empty property name.                                                                                                                       | Abort: a property name is empty, which is not allowed.                                                                                                                                                                                 |
+| Error: empty property name.                                                                                                                       | Abort: a property name is empty or not a string, which is not allowed.                                                                                                                                                                 |
+| Error: {name} is a reserved name and cannot be used as property name.                                                                             | Abort: the property name is matching one of the reserved names, e.g., 'VirtualProperties', 'AssociatedIdentities' (defined as `Constants.RESERVED_PROPERTY_NAMES`).                                                                    |
 | Error: Unable to derive the value type for the array property "{PropertyName}"                                                                    | In the Proposal workbook row defining the property {PropertyName}, the cell containing the array value type is empty. Most likely the formula copying the value from the original proposal cells is corrupted or missing.              | 
 | **Non Fatal Errors or Warnings**                                                                                                                  |                                                                                                                                                                                                                                        |
 | Warning: the workbook {path} does not contain the (hidden) {validation} sheet.                                                                    | The workbook does not contain the required 'Validation' sheet containing the values to validate against.                                                                                                                               |
@@ -348,10 +364,16 @@ Back to the [TOC](#TOC)
 | Warning: Mismatch in name {proposal-workbook}.xlsx versus {schema-name}.json                                                                      | Warning that the proposal workbook name produces schemas with a different name, which makes it difficult to trace the schemas back to the workbook. Recommended: EntityName.1.2.3 where 1 is major, 2 is minor and 3 is patch version. |
 | Warning: Mismatch in group-type/folder {folder} ({proposal-workbook}.xlsx) versus {folder} ({schema-name}.json)                                   | Warning that the proposal is assigned to one group-type/folder while the produced schema is generated in another group-type/folder. Recommended: The workbook is located in the same folder name as the generated schema.              |
 | Warning for {proposal-workbook, sheet}: Incomplete relationship, only one of "Related Object" and "RO Group Type" is populated for {PropertyName} | Warning - the property may have been intended as a relationship but at the moment it is just a string property because one of the relationship declarators are empty.                                                                  |
+| Error: record id ending with a dot {{entity-name}} id="{{record-id}}"                                                                             | A record id with a trailing dot or period ("`.`") is not supported by Azure and should be avoided (since M23).                                                                                                                         |
+| Inconsistent group-type in {{group-type}}\{{entity}}.1.0.0.xlsx and Group Type cell: {{cell-group-type}}                                          | The folder and the main sheet's group-type definition contradict each other.                                                                                                                                                           |
+| Error (critical): {{group_type}} {{entity_type}} in cell {{cell}}: {{cell.value}}.                                                                | The workbook formula to compute the cell value is broken. This is a critical error and must be fixed. Even if the row is marked as "Deferred" or "Rejected" - the errors must be fixed.                                                |
 
 Back to the [TOC](#TOC)
 
 # Schema Composition Sequence
+
+This sequence diagram is describing just the initial step of the schema generation.
+
 ![Successful sequence diagram for the script](_illustrations/OsduSchemaComposer.png) 
  
 Back to the [TOC](#TOC)

@@ -62,27 +62,29 @@ A remark object, pairing a remark text with a source, e.g. an author, and a date
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [AbstractDecisionQualityElement.1.0.0](AbstractDecisionQualityElement.1.0.0.md) | Remarks[] | many (as array) |  |
+| Included by | [AbstractTrigger.1.0.0](AbstractTrigger.1.0.0.md) | Remarks[] | many (as array) |  |
+| Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [GenericSite.1.0.0](../master-data/GenericSite.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | EquipmentDetails[].Remarks[] | many (as array) |  |
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [Reservoir.1.2.0](../master-data/Reservoir.1.2.0.md) | Remarks[] | many (as array) |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | CorrectionRemarks | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.CorrectionRemarks | one |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SampleAcquisition.Remarks[] | many (as array) |  |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | Remarks[] | many (as array) |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | Remarks[] | many (as array) |  |
-| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | Remarks[] | many (as array) |  |
+| Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | RecombinationSpecification.Remarks[] | many (as array) |  |
 | Included by | [Sample.2.0.0](../master-data/Sample.2.0.0.md) | SamplePreparation[].Remarks[] | many (as array) |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | CorrectionRemarks | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.CorrectionRemarks | one |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleAcquisition.Remarks[] | many (as array) |  |
 | Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | Remarks[] | many (as array) |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | Remarks[] | many (as array) |  |
-| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | Remarks[] | many (as array) |  |
+| Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | RecombinationSpecification.Remarks[] | many (as array) |  |
 | Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SamplePreparation[].Remarks[] | many (as array) |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | Remarks | one |  |
 | Included by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | LicenseRemarks[] | many (as array) |  |
-| Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].Remarks[] | many (as array) |  |
-| Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].LogPasses[].Remarks[] | many (as array) |  |
+| Included by | [WellMAASP.1.0.0](../work-product-component/WellMAASP.1.0.0.md) | Remarks[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

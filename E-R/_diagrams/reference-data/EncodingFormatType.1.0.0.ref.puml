@@ -4,22 +4,24 @@ skinparam groupInheritance 2
 skinparam class {
     ArrowColor Black
     BorderColor Black
-    BackgroundColor<<master-data>> LightSalmon
-    BackgroundColor<<work-product-component>> Gold
-    BackgroundColor<<abstract>> LightSteelBlue
-    BackgroundColor<<dataset>> Ivory
-    BackgroundColor<<reference-data>> Turquoise
-    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
     BackgroundColor<<error>> Red
-    BackgroundColor<<Activity>> LightSkyBlue
-    BackgroundColor<<ReferenceType>> LightSkyBlue
-    BackgroundColor<<WorkProductComponent>> LightSkyBlue
-    BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<File>> LightSkyBlue
-    BackgroundColor<<FileCollection>> LightSkyBlue
-    BackgroundColor<<MasterData>> LightSkyBlue
-    BackgroundColor<<nested array>> WhiteSmoke
-    BackgroundColor<<nested>> WhiteSmoke
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
 package "EncodingFormatType Referenced-by View" <<rectangle>>
@@ -30,79 +32,36 @@ class "EncodingFormatType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractDataset" <<Abstraction>> {
-ConnectedSource.Generic  →  EncodingFormatTypeID
-ETPDataspace  →  EncodingFormatTypeID
-File.CompressedVectorHeaders  →  EncodingFormatTypeID
-File.EML  →  EncodingFormatTypeID
-File.Generic  →  EncodingFormatTypeID
-File.GeoJSON  →  EncodingFormatTypeID
-File.HDF5  →  EncodingFormatTypeID
-File.Image.JPEG  →  EncodingFormatTypeID
-File.Image.PNG  →  EncodingFormatTypeID
-File.Image.TIFF  →  EncodingFormatTypeID
-File.Image.WorldFile  →  EncodingFormatTypeID
-File.OGC.GeoTIFF  →  EncodingFormatTypeID
-File.PRODML  →  EncodingFormatTypeID
-File.SeismicHistogram  →  EncodingFormatTypeID
-File.SeismicLineGeometry  →  EncodingFormatTypeID
-File.WITSML  →  EncodingFormatTypeID
-FileCollection.Bluware.OpenVDS  →  EncodingFormatTypeID
-FileCollection.EPC  →  EncodingFormatTypeID
-FileCollection.Esri.Shape  →  EncodingFormatTypeID
-FileCollection.Generic  →  EncodingFormatTypeID
-FileCollection.SEGA  →  EncodingFormatTypeID
-FileCollection.SEGB  →  EncodingFormatTypeID
-FileCollection.SEGD  →  EncodingFormatTypeID
-FileCollection.SEGY  →  EncodingFormatTypeID
-FileCollection.Slb.OpenZGY  →  EncodingFormatTypeID
-PhysicalMedia  →  EncodingFormatTypeID
+All Entities including AbstractDataset  →  EncodingFormatTypeID
 }
 abstract "AbstractFile" <<Abstraction>> {
-File.CompressedVectorHeaders  →  FileSourceInfo.EncodingFormatTypeID
-File.EML  →  FileSourceInfo.EncodingFormatTypeID
-File.Generic  →  FileSourceInfo.EncodingFormatTypeID
-File.GeoJSON  →  FileSourceInfo.EncodingFormatTypeID
-File.HDF5  →  FileSourceInfo.EncodingFormatTypeID
-File.Image.JPEG  →  FileSourceInfo.EncodingFormatTypeID
-File.Image.PNG  →  FileSourceInfo.EncodingFormatTypeID
-File.Image.TIFF  →  FileSourceInfo.EncodingFormatTypeID
-File.Image.WorldFile  →  FileSourceInfo.EncodingFormatTypeID
-File.OGC.GeoTIFF  →  FileSourceInfo.EncodingFormatTypeID
-File.PRODML  →  FileSourceInfo.EncodingFormatTypeID
-File.SeismicHistogram  →  FileSourceInfo.EncodingFormatTypeID
-File.SeismicLineGeometry  →  FileSourceInfo.EncodingFormatTypeID
-File.WITSML  →  FileSourceInfo.EncodingFormatTypeID
+All Entities including AbstractFile  →  DatasetProperties.FileSourceInfo.EncodingFormatTypeID
 }
 abstract "AbstractFileCollection" <<Abstraction>> {
-FileCollection.Bluware.OpenVDS  →  FileSourceInfos[].EncodingFormatTypeID
-FileCollection.Esri.Shape  →  FileSourceInfos[].EncodingFormatTypeID
-FileCollection.Generic  →  FileSourceInfos[].EncodingFormatTypeID
-FileCollection.SEGA  →  FileSourceInfos[].EncodingFormatTypeID
-FileCollection.SEGB  →  FileSourceInfos[].EncodingFormatTypeID
-FileCollection.SEGD  →  FileSourceInfos[].EncodingFormatTypeID
-FileCollection.SEGY  →  FileSourceInfos[].EncodingFormatTypeID
-FileCollection.Slb.OpenZGY  →  FileSourceInfos[].EncodingFormatTypeID
+All Entities including AbstractFileCollection  →  DatasetProperties.FileSourceInfos[].EncodingFormatTypeID
 }
 abstract "AbstractFileSourceInfo" <<abstract>> {
-FileCollection.EPC  →  EPCExternalParts[].EncodingFormatTypeID
-FileCollection.EPC  →  EPCFile.EncodingFormatTypeID
+FileCollection.EPC  →  DatasetProperties.EPCExternalParts[].EncodingFormatTypeID
+FileCollection.EPC  →  DatasetProperties.EPCFile.EncodingFormatTypeID
 }
 }
 package "Manifest Entities" as Manifest <<frame>>
 {
 class "Manifest" <<Manifest>> {
-Datasets[].EncodingFormatTypeID
+Data.Datasets[].data.EncodingFormatTypeID
 }
 }
 package "dataset Entities" as Dataset <<frame>>
 {
 class "GenericDataset" <<dataset>> {
-EncodingFormatTypeID
+data.EncodingFormatTypeID
 }
 }
 "Abstract" -->  "EncodingFormatType"
 "Manifest" -->  "EncodingFormatType"
 "Dataset" -->  "EncodingFormatType"
+abstract "AbstractCommonResources" <<Abstraction>>
+"EncodingFormatType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>
 "EncodingFormatType" -right-|>  "AbstractReferenceType"
 }

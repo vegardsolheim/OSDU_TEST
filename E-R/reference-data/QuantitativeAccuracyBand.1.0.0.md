@@ -11,7 +11,7 @@ A number to express the proximity of a measurement to the true value.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--QuantitativeAccuracyBand.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--QuantitativeAccuracyBand.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--QuantitativeAccuracyBand.1.0.0.md)
 * **Migration Guide (M18)** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../../Guides/MigrationGuides/M18/QuantitativeAccuracyBand.1.0.0.md)
 * Link to &rarr; [Authoring Schema QuantitativeAccuracyBand.1.0.0.json](../../Authoring/reference-data/QuantitativeAccuracyBand.1.0.0.json)
@@ -26,6 +26,16 @@ A number to express the proximity of a measurement to the true value.
 
 
 ## Outgoing Relationships for QuantitativeAccuracyBand
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![QuantitativeAccuracyBand](../_diagrams/reference-data/QuantitativeAccuracyBand.1.0.0.png)
 
@@ -120,14 +130,13 @@ A number to express the proximity of a measurement to the true value.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for QuantitativeAccuracyBand.1.0.0
+# Reference Values for QuantitativeAccuracyBand
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Quantitative Accuracy Band**", PPDM Table Name "**R_PPDM_QC_QUALITY**"
-  * [PPDM Association "Quantitative_Accuracy_Band" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative_Accuracy_Band)
 * The table below shows all 37 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [QuantitativeAccuracyBand](../../ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [QuantitativeAccuracyBand](../../ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.json).
 
 |`id` with prefix `namespace:reference-data--QuantitativeAccuracyBand:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -177,14 +186,23 @@ A number to express the proximity of a measurement to the true value.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md) | QuantitativeAccuracyBandID | one |  |
 | Referred to by | [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md) | QuantitativeAccuracyBandID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# QuantitativeAccuracyBand.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

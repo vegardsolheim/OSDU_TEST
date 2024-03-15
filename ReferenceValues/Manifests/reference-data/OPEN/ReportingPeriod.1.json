@@ -1,0 +1,330 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReportingPeriod:Hour",
+      "kind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hour",
+        "NameAlias": [
+          {
+            "AliasName": "HR",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "A period not more than 60 minutes. May include total values for a closed hour, or hour to date (HTD) for the current hour in progress.",
+        "Code": "Hour",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU data platform",
+        "AttributionRevision": "Evergreen",
+        "Source": "Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReportingPeriod:Day",
+      "kind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Day",
+        "NameAlias": [
+          {
+            "AliasName": "DY",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "A period not more than 24 hours. May include total values for a closed day, or day to date (DTD) for the current day in progress.",
+        "Code": "Day",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML",
+        "AttributionRevision": "2.2",
+        "Source": "Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReportingPeriod:Week",
+      "kind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Week",
+        "NameAlias": [
+          {
+            "AliasName": "WK",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "A period not more than 7 days. May include total values for a closed week, or week to date (WTD) for the current week in progress.",
+        "Code": "Week",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML",
+        "AttributionRevision": "2.2",
+        "Source": "Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReportingPeriod:Month",
+      "kind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Month",
+        "NameAlias": [
+          {
+            "AliasName": "MO",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "A full, or partial calendar month aligned to the Gregorian Calendar as the internationally accepted civil calendar. May include total values for a closed month, or month to date (MTD) for the current month in progress.",
+        "Code": "Month",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML",
+        "AttributionRevision": "2.2",
+        "Source": "Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReportingPeriod:Quarter",
+      "kind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Quarter",
+        "NameAlias": [
+          {
+            "AliasName": "QT",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "A full, or partial period of 3 month increments from the start of the (Gregorian) calendar year. May include total values for a closed quarter, or quarter to date (QTD) for the current quarter in progress.",
+        "Code": "Quarter",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU data platform",
+        "AttributionRevision": "Evergreen",
+        "Source": "Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReportingPeriod:Year",
+      "kind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Year",
+        "NameAlias": [
+          {
+            "AliasName": "YR",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "A period not more than 12 months from the start of the (Gregorian) calendar year. May include total values for a closed year, or year to date (YTD) for the current year in progress.",
+        "Code": "Year",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "PRODML",
+        "AttributionRevision": "2.2",
+        "Source": "Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReportingPeriod:Cumulative",
+      "kind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cumulative",
+        "NameAlias": [
+          {
+            "AliasName": "CU",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "To be used where a production value represents the total to date from the beginning of the reporting context (life to date (LTD)), or absolute total for a reporting context that has end-dated. This could be the life of the associated reporting entity, or for a planned, or unplanned downtime event",
+        "Code": "Cumulative",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU data platform",
+        "AttributionRevision": "Evergreen",
+        "Source": "Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReportingPeriod:FiscalYear",
+      "kind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fiscal Year",
+        "NameAlias": [
+          {
+            "AliasName": "FY",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "A period not more than 12 months from the designated start of the year for financial reporting purposes. May include total values for a closed fiscal year, or fiscal year to date (FYTD) for the current fiscal year in progress.",
+        "Code": "FiscalYear",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU data platform",
+        "AttributionRevision": "Evergreen",
+        "(COMPANY: insert comment)": "Proposed add by Debasis",
+        "Source": "Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReportingPeriod:FiscalQuarter",
+      "kind": "osdu:wks:reference-data--ReportingPeriod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fiscal Quarter",
+        "NameAlias": [
+          {
+            "AliasName": "FQ",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "A period of 3 month increments from the designated start of the fiscal year. May include total values for a closed fiscal quarter, or fiscal quarter to date (FQTD) for the current fiscal quarter in progress.",
+        "Code": "FiscalQuarter",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU data platform",
+        "AttributionRevision": "Evergreen",
+        "Source": "Workbook ReferenceValues/Authoring/ReportingPeriod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
+        "CommitDate": "2024-01-31T14:11:19+00:00"
+      }
+    }
+  ]
+}

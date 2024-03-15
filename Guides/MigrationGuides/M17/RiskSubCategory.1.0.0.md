@@ -24,8 +24,8 @@ Changes between [osdu:wks:reference-data--RiskSubCategory:1.0.0](../../../E-R/re
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook RiskSubCategory.1.0.1.xlsx](../../../ReferenceValues/Published/RiskSubCategory.1.0.1.xlsx)
-* [Manifest record RiskSubCategory.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/RiskSubCategory.1.0.1.json)
+* [Reference value workbook RiskSubCategory.1.0.1.xlsx](../../../ReferenceValues/Published/RiskSubCategory.1.xlsx)
+* [Manifest record RiskSubCategory.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/RiskSubCategory.1.json)
 
 [Back to TOC](#TOC)
 
