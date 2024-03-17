@@ -5,7 +5,7 @@ from openpyxl.styles import NamedStyle, Font, Border, Side
 import warnings
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
-from Scripts.ExtractPropertyList import RelationshipCompositionChaser
+from Scripts.RelationshipCompositionChaser import RelationshipCompositionChaser
 from Scripts.TypeCatalog import TypeCatalog
 
 

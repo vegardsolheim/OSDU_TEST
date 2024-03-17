@@ -8,7 +8,7 @@ from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkboo
 from Scripts.SchemaUpgradeConfiguration import (CreateReferenceValueUpgradeResources, ReferenceValueUsage,
                                                 SchemaUpgradeConfiguration)
 from Scripts.IndexerHintsReport import IndexerHintsReport
-from Scripts.ExtractPropertyList import RelationshipCompositionChaser, AbstractSchemaFragments
+from Scripts.RelationshipCompositionChaser import RelationshipCompositionChaser, AbstractSchemaFragments
 from Scripts.ErDiagram import SimpleErDiagram, PumlHelper
 from Scripts.Report import Report
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
