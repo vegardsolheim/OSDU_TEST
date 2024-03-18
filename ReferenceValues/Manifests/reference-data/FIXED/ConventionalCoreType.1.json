@@ -39,7 +39,7 @@
         "AttributionPublication": "wiki.aapg.org/Conventional_coring",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:10:44+00:00"
+        "CommitDate": "2023-11-09T01:10:44+00:00"
       }
     },
     {
@@ -74,7 +74,7 @@
         "Description": "This coring system for unconsolidated sediments has a special device to close the barrel before the assembly is lifted off the bottom of the hole.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:10:44+00:00"
+        "CommitDate": "2023-11-09T01:10:44+00:00"
       }
     },
     {
@@ -114,7 +114,7 @@
         "Description": "A heavily weighted core tube is dropped into the seabed; a piston inside the tube creates a vacuum that draws the unconsolidated sediment upward into the tube.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:10:44+00:00"
+        "CommitDate": "2023-11-09T01:10:44+00:00"
       }
     },
     {
@@ -149,7 +149,7 @@
         "Description": "The coring system holds the core at the reservoir pressure, thus retaining all fluids in the core.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:10:44+00:00"
+        "CommitDate": "2023-11-09T01:10:44+00:00"
       }
     },
     {
@@ -184,7 +184,7 @@
         "Description": "The core barrel has an inner rubber sleeve to aid in recovering unconsolidated or highly fractured rock.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:10:44+00:00"
+        "CommitDate": "2023-11-09T01:10:44+00:00"
       }
     },
     {
@@ -219,7 +219,7 @@
         "Description": "The core barrel has a sponge liner that traps the reservoir oil while allowing gas and water to escape.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:10:44+00:00"
+        "CommitDate": "2023-11-09T01:10:44+00:00"
       }
     },
     {
@@ -246,7 +246,7 @@
         "Code": "Unspecified",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:10:44+00:00"
+        "CommitDate": "2023-11-09T01:10:44+00:00"
       }
     },
     {
@@ -275,7 +275,7 @@
         "Description": "DEPRECATED: Please use Code=\"Conventional\" with Name=\"Conventional core\" instead. Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:10:44+00:00"
+        "CommitDate": "2023-11-09T01:10:44+00:00"
       }
     },
     {
@@ -316,7 +316,7 @@
         "Description": "DEPRECATED: Please use Code=\"Piston\" with Name=\"Piston core\" instead. Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:10:44+00:00"
+        "CommitDate": "2023-11-09T01:10:44+00:00"
       }
     }
   ]

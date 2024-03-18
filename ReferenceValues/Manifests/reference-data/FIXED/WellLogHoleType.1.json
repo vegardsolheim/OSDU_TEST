@@ -1,0 +1,89 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLogHoleType:Openhole",
+      "kind": "osdu:wks:reference-data--WellLogHoleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Openhole",
+        "Description": "The un-cased section of a borehole, exposed to the surrounding rock formation ",
+        "Code": "Openhole",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA cce6c89c.",
+        "CommitDate": "2024-03-18T10:36:29+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLogHoleType:Casedhole",
+      "kind": "osdu:wks:reference-data--WellLogHoleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Casedhole",
+        "Description": "The section of the borehole that was been lined with casing and cemented",
+        "Code": "Casedhole",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA cce6c89c.",
+        "CommitDate": "2024-03-18T10:36:29+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLogHoleType:CementedHole",
+      "kind": "osdu:wks:reference-data--WellLogHoleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CementedHole",
+        "Description": "A previously drilled section that has been filled with cement slurry",
+        "Code": "CementedHole",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA cce6c89c.",
+        "CommitDate": "2024-03-18T10:36:29+00:00"
+      }
+    }
+  ]
+}

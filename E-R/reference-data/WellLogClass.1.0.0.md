@@ -11,6 +11,7 @@ Enter a meaningful description for WellLogClass.
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellLogClass.1.xlsx](../../ReferenceValues/Authoring/WellLogClass.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLogClass.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLogClass.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogClass.1.0.0.json](../../Authoring/reference-data/WellLogClass.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogClass.1.0.0.json](../../Generated/reference-data/WellLogClass.1.0.0.json)

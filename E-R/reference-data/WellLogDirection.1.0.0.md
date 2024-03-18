@@ -11,6 +11,7 @@ Enter a meaningful description for WellLogDirection.
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [WellLogDirection.1.xlsx](../../ReferenceValues/Authoring/WellLogDirection.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLogDirection.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLogDirection.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogDirection.1.0.0.json](../../Authoring/reference-data/WellLogDirection.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogDirection.1.0.0.json](../../Generated/reference-data/WellLogDirection.1.0.0.json)
@@ -133,6 +134,24 @@ Enter a meaningful description for WellLogDirection.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for WellLogDirection
+
+* Status: Authoring
+* Governance: FIXED
+* The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellLogDirection](../../ReferenceValues/Manifests/reference-data/FIXED/WellLogDirection.1.json).
+* Link to the reference value workbook for &rarr; [WellLogDirection.1.xlsx](../../ReferenceValues/Authoring/WellLogDirection.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--WellLogDirection:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Downward|Downward|Downward|-|Downward logging direction|OSDU|Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|Stationary|Stationary|Stationary|-|Stationary logging|OSDU|Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|Upward|Upward|Upward|-|Upward logging direction|OSDU|Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

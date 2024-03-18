@@ -33,7 +33,7 @@
         "Description": "Samples cut at an angle other than horizontal or perpendicular usually for purposes of geomechanical testing. Commonly applies to 'Angle to bedding.'",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-15T22:25:43+00:00"
+        "CommitDate": "2023-12-15T15:25:43+00:00"
       }
     },
     {
@@ -61,7 +61,7 @@
         "Description": "Samples including plugs that are cut parallel to the bedding planes evident in the core.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-15T22:25:43+00:00"
+        "CommitDate": "2023-12-15T15:25:43+00:00"
       }
     },
     {
@@ -96,7 +96,7 @@
         "Description": "Samples including plugs cut horizontally to the long axis of a conventional core and all rotary sidewall cores which are collected horizontal to borehole.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-15T22:25:43+00:00"
+        "CommitDate": "2023-12-15T15:25:43+00:00"
       }
     },
     {
@@ -124,7 +124,7 @@
         "Description": "Samples including plugs that are cut perpendicular to the bedding planes evident in the core.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-15T22:25:43+00:00"
+        "CommitDate": "2023-12-15T15:25:43+00:00"
       }
     },
     {
@@ -159,7 +159,7 @@
         "Description": "Samples including plugs that are cut parallel to the long axis of a conventional core or mini plugs that are cut from horizontal rotary sidewall core plugs.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-15T22:25:43+00:00"
+        "CommitDate": "2023-12-15T15:25:43+00:00"
       }
     },
     {
@@ -188,7 +188,7 @@
         "Description": "DEPRECATED: Please use Code=\"VerticalToBorehole\" with Name=\"Vertical to borehole\" instead. The rock sample is oriented along the drilling direction, not aligned with the bedding plane as in Horizontal and Vertical.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-15T22:25:43+00:00"
+        "CommitDate": "2023-12-15T15:25:43+00:00"
       }
     },
     {
@@ -217,7 +217,7 @@
         "Description": "The rock sample is oriented perpendicular to the drilling direction, not aligned with the bedding plane as in Horizontal and Vertical.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-15T22:25:43+00:00"
+        "CommitDate": "2023-12-15T15:25:43+00:00"
       }
     },
     {
@@ -245,7 +245,7 @@
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-15T22:25:43+00:00"
+        "CommitDate": "2023-12-15T15:25:43+00:00"
       }
     },
     {
@@ -273,7 +273,7 @@
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-12-15T22:25:43+00:00"
+        "CommitDate": "2023-12-15T15:25:43+00:00"
       }
     }
   ]

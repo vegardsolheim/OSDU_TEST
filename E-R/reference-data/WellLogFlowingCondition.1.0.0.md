@@ -11,6 +11,7 @@ Enter a meaningful description for WellLogFlowingCondition.
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [WellLogFlowingCondition.1.xlsx](../../ReferenceValues/Authoring/WellLogFlowingCondition.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLogFlowingCondition.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLogFlowingCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogFlowingCondition.1.0.0.json](../../Authoring/reference-data/WellLogFlowingCondition.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogFlowingCondition.1.0.0.json](../../Generated/reference-data/WellLogFlowingCondition.1.0.0.json)
@@ -133,6 +134,28 @@ Enter a meaningful description for WellLogFlowingCondition.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for WellLogFlowingCondition
+
+* Status: Authoring
+* Governance: FIXED
+* The table below shows all 7 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellLogFlowingCondition](../../ReferenceValues/Manifests/reference-data/FIXED/WellLogFlowingCondition.1.json).
+* Link to the reference value workbook for &rarr; [WellLogFlowingCondition.1.xlsx](../../ReferenceValues/Authoring/WellLogFlowingCondition.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--WellLogFlowingCondition:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|GasInflux|GasInflux|GasInflux|-|Gas influx into the wellbore due to gas-bearing formations. The rate of flow depends on the formation&#x27;s permeability and the pressure difference between the formation and the wellbore.|OSDU|Workbook ReferenceValues/Authoring/WellLogFlowingCondition.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|InjectionFlow|InjectionFlow|InjectionFlow|-|Fluids injected into the wellbore to enhance production or for other purposes e.g., waste disposal, etc.|OSDU|Workbook ReferenceValues/Authoring/WellLogFlowingCondition.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|LostCirculation|LostCirculation|LostCirculation|-|No wellbore flow due to drilling mud lost in the surrounding formation|OSDU|Workbook ReferenceValues/Authoring/WellLogFlowingCondition.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|NoFLow|NoFLow|NoFLow|-|No wellbore flow due to impermeable formations or hydrostatic drilling mud pressure that balances formation pressure.|OSDU|Workbook ReferenceValues/Authoring/WellLogFlowingCondition.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|ProductionFlow|ProductionFlow|ProductionFlow|-|Fluids (oil, gas, water) flow from the formation into the wellbore due to the pressure differential created by the pump or natural reservoir pressure. The flow rate depends on the formation&#x27;s characteristics and the production strategy.|OSDU|Workbook ReferenceValues/Authoring/WellLogFlowingCondition.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|StagnantFlow|StagnantFlow|StagnantFlow|-|No active production or injection, however some natural movement due to pressure differences within the formation.|OSDU|Workbook ReferenceValues/Authoring/WellLogFlowingCondition.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|WaterInflux|WaterInflux|WaterInflux|-|Water influx into the wellbore due to water-bearing formations. The rate of flow depends on the formation&#x27;s permeability and the pressure difference between the formation and the wellbore.|OSDU|Workbook ReferenceValues/Authoring/WellLogFlowingCondition.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

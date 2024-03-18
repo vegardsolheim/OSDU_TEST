@@ -26,7 +26,7 @@
         "Description": "Original content modified for a new purpose.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -54,7 +54,7 @@
         "Description": "A full representation of the original content",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -82,7 +82,7 @@
         "Description": "Information about the content, e.g. format, date, storage location.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -117,7 +117,7 @@
         "Description": "Used for preview of a map, core photograph, satellite image, etc.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -145,7 +145,7 @@
         "Description": "Original content reduced to its essentials.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -173,7 +173,7 @@
         "Description": "A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -201,7 +201,7 @@
         "Description": "Original analog record converted to a digital record, e.g. well log",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -229,7 +229,7 @@
         "Description": "A description added to a document to explain some content, e.g. chart or photograph.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -257,7 +257,7 @@
         "Description": "Image from another source placed in a document",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -285,7 +285,7 @@
         "Description": "Text content from another source placed in a document",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -313,7 +313,7 @@
         "Description": "A portion of the original content, e.g. trace header from a large SEG Y file",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -341,7 +341,7 @@
         "Description": "Index created for or extracted from a document",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -369,7 +369,7 @@
         "Description": "Original image displayed in a different projection.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -397,7 +397,7 @@
         "Description": "Original map content displayed in a different projection.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -425,7 +425,7 @@
         "Description": "Original image displayed at a different scale.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     },
     {
@@ -453,7 +453,7 @@
         "Description": "Original map content displayed at a different scale.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-19T07:27:55+00:00"
+        "CommitDate": "2023-10-19T01:27:55+00:00"
       }
     }
   ]

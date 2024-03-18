@@ -1,0 +1,89 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLogDirection:Upward",
+      "kind": "osdu:wks:reference-data--WellLogDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Upward",
+        "Description": "Upward logging direction",
+        "Code": "Upward",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA cce6c89c.",
+        "CommitDate": "2024-03-18T10:36:29+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLogDirection:Downward",
+      "kind": "osdu:wks:reference-data--WellLogDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Downward",
+        "Description": "Downward logging direction",
+        "Code": "Downward",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA cce6c89c.",
+        "CommitDate": "2024-03-18T10:36:29+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLogDirection:Stationary",
+      "kind": "osdu:wks:reference-data--WellLogDirection:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stationary",
+        "Description": "Stationary logging ",
+        "Code": "Stationary",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA cce6c89c.",
+        "CommitDate": "2024-03-18T10:36:29+00:00"
+      }
+    }
+  ]
+}

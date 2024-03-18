@@ -11,6 +11,7 @@ Enter a meaningful description for WellLogHoleType.
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [WellLogHoleType.1.xlsx](../../ReferenceValues/Authoring/WellLogHoleType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLogHoleType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLogHoleType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogHoleType.1.0.0.json](../../Authoring/reference-data/WellLogHoleType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogHoleType.1.0.0.json](../../Generated/reference-data/WellLogHoleType.1.0.0.json)
@@ -133,6 +134,24 @@ Enter a meaningful description for WellLogHoleType.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for WellLogHoleType
+
+* Status: Authoring
+* Governance: FIXED
+* The table below shows all 3 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellLogHoleType](../../ReferenceValues/Manifests/reference-data/FIXED/WellLogHoleType.1.json).
+* Link to the reference value workbook for &rarr; [WellLogHoleType.1.xlsx](../../ReferenceValues/Authoring/WellLogHoleType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--WellLogHoleType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Casedhole|Casedhole|Casedhole|-|The section of the borehole that was been lined with casing and cemented|OSDU|Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|CementedHole|CementedHole|CementedHole|-|A previously drilled section that has been filled with cement slurry|OSDU|Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|Openhole|Openhole|Openhole|-|The un-cased section of a borehole, exposed to the surrounding rock formation|OSDU|Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -11,6 +11,7 @@ Enter a meaningful description for WellLogPassType.
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
+* Reference value workbook [WellLogPassType.1.xlsx](../../ReferenceValues/Authoring/WellLogPassType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLogPassType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLogPassType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogPassType.1.0.0.json](../../Authoring/reference-data/WellLogPassType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogPassType.1.0.0.json](../../Generated/reference-data/WellLogPassType.1.0.0.json)
@@ -133,6 +134,26 @@ Enter a meaningful description for WellLogPassType.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for WellLogPassType
+
+* Status: Authoring
+* Governance: FIXED
+* The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellLogPassType](../../ReferenceValues/Manifests/reference-data/FIXED/WellLogPassType.1.json).
+* Link to the reference value workbook for &rarr; [WellLogPassType.1.xlsx](../../ReferenceValues/Authoring/WellLogPassType.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--WellLogPassType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Back|Back|Back|-|A contingency pass run in the case that there are issues with the data acquired during the main pass. It might involve re-running some or all of the logging tools to ensure data redundancy. Back passes can also support data quality control.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BackUp"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/WellLogPassType.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|Calibration|Calibration|Calibration|-|The calibration of logging tools before the main pass or after maintenance. The data from this pass helps ensure the accuracy of the measurements during the main logging run.|-|OSDU|Workbook ReferenceValues/Authoring/WellLogPassType.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|Main|Main|Main|-|The primary or main data collected from the suite of planned logging tools, forming the basis for geological interpretation and analysis.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Primary"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/WellLogPassType.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|Overlay|Overlay|Overlay|-|Primarily used with a casing collar locator (CCL) tool.​ The CCL detects the location of casing joints within the borehole.​ Overlay passes are often run after the main pass to accurately depth-correlate the logging data with the physical wellbore depth.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CasingCollarLocator"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/WellLogPassType.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|Repeat|Repeat|Repeat|-|Re-running specific logging tools down the hole, usually after some time has elapsed from the main pass. Typically used to verify or calibrate the data from the main pass. Can also be used to monitor changes in the formation properties and acquiring data with different tool configurations that might not have been used in the main pass.|-|OSDU|Workbook ReferenceValues/Authoring/WellLogPassType.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

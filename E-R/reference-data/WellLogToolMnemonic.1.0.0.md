@@ -11,6 +11,7 @@ Enter a meaningful description for WellLogToolMnemonic.
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* Reference value workbook [WellLogToolMnemonic.1.xlsx](../../ReferenceValues/Authoring/WellLogToolMnemonic.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLogToolMnemonic.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLogToolMnemonic.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogToolMnemonic.1.0.0.json](../../Authoring/reference-data/WellLogToolMnemonic.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogToolMnemonic.1.0.0.json](../../Generated/reference-data/WellLogToolMnemonic.1.0.0.json)

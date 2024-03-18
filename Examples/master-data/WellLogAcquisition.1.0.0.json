@@ -346,17 +346,17 @@
         "LogPasses": [
           {
             "LogPassID": "Example LogPassID",
-            "PassTypeID": "namespace:reference-data--WellLogPassType:SomeUniqueWellLogPassTypeID:",
-            "LoggingDirectionID": "namespace:reference-data--WellLogDirection:SomeUniqueWellLogDirectionID:",
+            "PassTypeID": "namespace:reference-data--WellLogPassType:Main:",
+            "LoggingDirectionID": "namespace:reference-data--WellLogDirection:Upward:",
             "IndexTypeID": "namespace:reference-data--WellLogSamplingDomainType:Depth:",
-            "FlowingConditionID": "namespace:reference-data--WellLogFlowingCondition:SomeUniqueWellLogFlowingConditionID:",
+            "FlowingConditionID": "namespace:reference-data--WellLogFlowingCondition:NoFLow:",
             "MinimumDepth": 12345.6,
             "MaximumDepth": 12345.6,
             "StartTime": 12345.6,
             "EndTime": 12345.6,
             "WellboreFluidTypeID": "namespace:reference-data--WellboreFluidType:Oil:",
             "HoleTypeIDs": [
-              "namespace:reference-data--WellLogHoleType:SomeUniqueWellLogHoleTypeID:"
+              "namespace:reference-data--WellLogHoleType:Openhole:"
             ],
             "Remarks": [
               {

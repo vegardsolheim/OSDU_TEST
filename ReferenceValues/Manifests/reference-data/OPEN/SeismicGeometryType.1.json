@@ -26,7 +26,7 @@
         "Description": "Receivers and/or energy sources in wellbore(s).",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:22:36+00:00"
+        "CommitDate": "2023-11-09T01:22:36+00:00"
       }
     },
     {
@@ -54,7 +54,7 @@
         "Description": "Receivers and energy sources roughly colinear in single line near Earth's surface.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:22:36+00:00"
+        "CommitDate": "2023-11-09T01:22:36+00:00"
       }
     },
     {
@@ -82,7 +82,7 @@
         "Description": "In three-dimensional (3D) reflection seismic surveying the sound detectors (numbering up to a thousand or more) are spread out over an area and the sound source is moved from location to location through the area. 3D seismic programs are generally a uniform and evenly spaced grid of lines.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:22:36+00:00"
+        "CommitDate": "2023-11-09T01:22:36+00:00"
       }
     },
     {
@@ -111,7 +111,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/Acquisition",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:22:36+00:00"
+        "CommitDate": "2023-11-09T01:22:36+00:00"
       }
     },
     {
@@ -140,7 +140,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/Acquisition",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:22:36+00:00"
+        "CommitDate": "2023-11-09T01:22:36+00:00"
       }
     },
     {
@@ -169,7 +169,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/Acquisition",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:22:36+00:00"
+        "CommitDate": "2023-11-09T01:22:36+00:00"
       }
     },
     {
@@ -198,7 +198,7 @@
         "AttributionPublication": "https://wiki.seg.org/wiki/Acquisition",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:22:36+00:00"
+        "CommitDate": "2023-11-09T01:22:36+00:00"
       }
     },
     {
@@ -227,7 +227,7 @@
         "Description": "Recorded intentionally with time lapse.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T08:22:36+00:00"
+        "CommitDate": "2023-11-09T01:22:36+00:00"
       }
     }
   ]
