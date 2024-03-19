@@ -6,3 +6,4 @@ pyproj==3.6
 pandas
 Pyarrow
 colorlog
+python-dotenv
