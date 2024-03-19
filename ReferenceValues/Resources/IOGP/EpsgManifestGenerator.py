@@ -3,7 +3,9 @@ import json
 import os
 import urllib
 import requests
+from requests.exceptions import ProxyError, RequestException
 import argparse
+import sys
 import copy
 import warnings
 from typing import Union, Tuple, List
@@ -16,6 +18,9 @@ from EPSG import PersistableReference
 from EPSG import EsriWkt
 from EsriWktDynamicGenerator import EsriWktDynamicGenerator
 from SphericalBox import SphericalBox2, Point2
+import logging
+import colorlog
+from georepository_auth import cred
 
 
 class Constants(object):
@@ -148,26 +153,24 @@ class Constants(object):
             json.dump(records, text_file, sort_keys=sort_keys, indent=2)
 
 
-class Logger(object):
-    ERRORS = list()
 
-    def __init__(self):
-        """Static class, no init required"""
-        pass
+class Logger(object):
+    
+    ERRORS = list()
 
     @staticmethod
     def log_error_or_warning(text: str):
-        print(text)
+        logger.warning(text)
         Logger.ERRORS.append(text)
 
     @staticmethod
     def report():
-        print('\n')
         if len(Logger.ERRORS) > 0:
-            print('\nErrors and warnings (summary):')
-            print('\n'.join(Logger.ERRORS))
+            logger.info('\nErrors and warnings (summary):')
+            for error in Logger.ERRORS:
+                logger.error(error)
         else:
-            print('Success: No Errors or Warnings.')
+            logger.info('Success: No Errors or Warnings.')
 
     @staticmethod
     def error_abort(error_message: str):
@@ -244,7 +247,7 @@ class WorkbookReaderWriter(object):
                 self.__create_columns_look_up(row)
                 self.is_ok = True
         else:
-            print(f'Please copy an Excel workbook to {self.xls_path}')
+            logger.info(f'Please copy an Excel workbook to {self.xls_path}')
 
     def __create_columns_look_up(self, row: tuple):
         for cell in row:
@@ -268,7 +271,7 @@ class WorkbookReaderWriter(object):
         if self.wb is not None:
             try:
                 self.wb.save(self.xls_path)
-                print(f'Saved to {self.xls_path}')
+                logger.info(f'Saved to {self.xls_path}')
             except PermissionError:
                 Logger.log_error_or_warning(f'Error: no permission to write {self.xls_path} - file opened in Excel?')
 
@@ -287,13 +290,13 @@ class DesiredCatalog(object):
         self.total_count = 0
         self.wkt_look_up = wkt_look_up
         if self.ok:
-            print(f'...Reading desired catalog {path}')
+            logger.info(f'...Reading desired catalog {path}')
             warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
             self.wb = openpyxl.load_workbook(filename=path, data_only=True)
             DesiredCatalog.LAST_MODIFIED = self.wb.properties.modified.astimezone(pytz.UTC)
             self.__parse()
             self.__augment_with_wkt()
-            print('Finished reading the desired catalog.')
+            logger.info('Finished reading the desired catalog.')
 
     def __parse(self):
         relevant = ['CRS', 'CT', 'BoundCRS']
@@ -431,6 +434,20 @@ class DesiredCatalogItem(object):
         return self.__properties.get(EsriWkt.EsriWkt.WKT) if self.ok else None
 
 
+
+class ProxyErrorException(Exception):
+    """
+    Exception raised for errors related to proxy connectivity.
+    This exception will be raised if there is a failure to establish a connection
+    through the configured proxy, typically due to a timeout or misconfiguration.
+    It logs the error message as a critical error and raises an exception.
+    """
+    def __init__(self, message):
+        logger.critical(message)
+        super().__init__(message)
+
+
+
 class GeoRepository(object):
     GEO_REPOSITORY_URL_ROOT = 'https://apps.epsg.org/api/v1/'
     QUERY_FMT = '?{}includeDeprecated=true&includeWorld=true&page=0&pageSize=20000'
@@ -515,11 +532,31 @@ class GeoRepository(object):
                     GeoRepository.GEO_REPOSITORY_INFO[inventory + suffix[i]] = rep_info
 
     @staticmethod
+    def __make_get_request(url: str):
+        try:
+            response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=30)
+            response.raise_for_status()  # Raises HTTPError for bad HTTP response status codes
+            logger.debug(f"GET request to URL: '{url}' completed with Status Code: {response.status_code}")
+            return response
+        except ProxyError as e:
+            proxy_host = e.args[0].pool.proxy.host
+            error_msg = (
+                f"Sorry, we experienced a timeout due to a ProxyError - maybe it is your http(s)_proxy environment variables? "
+                f"ProxyError: Failed to establish a connection through the proxy at '{proxy_host}'. "
+                f"Please check your proxy settings or try again later."
+                )
+            raise ProxyErrorException(error_msg)
+        except RequestException as e:
+            logger.error(f"RequestException: An error occurred while making the request to '{url}': {e}")
+            raise
+
+
+    @staticmethod
     def __execute_query(inventory: str, path: str, url: str):
-        print(f'Info: caching {inventory}')
+        logger.info(f'Info: caching {inventory}')
         if not GeoRepository.TOKEN is None:
-            GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN 
-        response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=30)
+            GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN
+        response = GeoRepository.__make_get_request(url)
         if response.status_code in range(200, 300):
             GeoRepository.__extract_all_items(inventory, path, response)
             GeoRepository.__save_query(path, url)
@@ -611,10 +648,10 @@ class GeoRepository(object):
     def __make_request(url: str, cache_path: Union[str, None]) -> Union[dict, list, None]:
         try:
             if not GeoRepository.TOKEN is None:
-                GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN            
+                GeoRepository.HEADERS['Authorization'] = 'Bearer ' + GeoRepository.TOKEN
             response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=20)
             if response.status_code in range(200, 300):
-                print(f'...Caching {url.replace(GeoRepository.GEO_REPOSITORY_URL_ROOT, "")}')
+                logger.info(f'...Caching {url.replace(GeoRepository.GEO_REPOSITORY_URL_ROOT, "")}')
                 return GeoRepository.__extract_one_item(cache_path, response)
             Logger.log_error_or_warning(GeoRepository.ERROR_MSG.format(url, str(response.text)))
             return None
@@ -866,6 +903,120 @@ class Wgs84Coordinates(object):
         }
 
 
+
+
+
+class ManifestSortAndMerge(object):
+    """
+    This class is designed to handle the merging and sorting of Coordinate Reference System (CRS) and
+    Coordinate Transformation (CT) manifest files into a single, organized manifest. It ensures that
+    records are sorted in such way that the referential integrity is preserved.
+
+    The class provides functionality to read CRS and CT manifest files, merge their contents, and then sort the combined data according to the "Kind" attribute of each record.
+
+    The sorting order is roughly as follows:
+        1. Base CRSs
+        2. Coordinate transformations
+        3. Bound CRSs
+
+    The result is a ordered JSON file that can be ingested directly into the OSDU.
+
+    Attributes:
+    -----------
+    kind_order : dict. A dictionary mapping the "Kind" attribute to its corresponding sort order.
+
+    Methods:
+    --------
+     - sort_by_kind(record): Determines the sort order of a record based on its "Kind" attribute.
+
+     - merge_and_sort_osdu_crs_ct_manifest(crs_manifest, ct_manifest, merged_manifest):
+        Merges two manifest files (CRS and CT), sorts the resulting records, and writes the output to a new JSON file.
+    """
+    def __init__(self):
+
+        self.kind_order = {
+            "vertical": 1,
+            "dynamic vertical": 2,
+            "geocentric": 3,
+            'dynamic geocentric': 4,
+            "geographic 3D": 5,
+            "dynamic geographic 3D": 6,
+            "geographic 2D": 7,
+            "dynamic geographic 2D": 8,
+            "projected": 9,
+            "dynamic projected": 10,
+            "Transformation": 11,
+            "ConcatenatedOperation": 12,
+            "BoundGeographic2D": 13,
+            "BoundProjected": 14
+        }
+
+    def sort_by_kind(self, record):
+        """
+        Sort key to sort a list of CRS and CT entities (dictionaries)
+        by their "Kind" attribute. The order is defined by "kind_order" dict.
+        In case of a "Kind" not defined, it will be placed in the end.
+        """
+        default_order = max(self.kind_order.values()) + 1 # default value for undefined kinds
+        return self.kind_order.get(record["data"]["Kind"], default_order)
+
+    def read_manifest(self, manifest_path):
+        """
+        Read a manifest file if it exists, otherwise return an empty list.
+        """
+        try:
+            with open(manifest_path, 'r', encoding=Constants.UTF8) as json_file:
+                data = json.load(json_file)
+            return data["ReferenceData"]
+        except FileNotFoundError:
+            file_name = os.path.basename(manifest_path)
+            logger.warning(f'Warning: "{file_name}" not found. Proceeding with an empty list.')
+            return []
+
+    def merge_and_sort_osdu_crs_ct_manifest(self, crs_manifest, ct_manifest, merged_manifest):
+        """
+        Merge the CRS and CT manifests into a single record and
+        run a merging and sorting process, such that the base CRSs come first,
+        followed by the transformations, and finally the bound CRSs.
+        The output is an ordered catalog that is ready to be ingested into OSDU.
+
+        Input:
+        -----
+        crs_manifest: str. Path to "CoordinateReferenceSystem.1.1.0.json"
+        ct_manifest: str. Path to "CoordinateTransformation.1.1.0.json"
+        merged_manifest: str. Desired path for the "CRS_CT.json" file
+
+        Output:
+        -------
+        CRS_CT.json
+        """
+        # Read manifest files, handling the case where one might be missing
+        crs_data = self.read_manifest(crs_manifest)
+        ct_data = self.read_manifest(ct_manifest)
+
+        # Merge the records from the two files
+        crs_ct_records = crs_data + ct_data
+
+        # Sort the merged records if the list is not empty
+        crs_data_sorted = sorted(crs_ct_records, key=self.sort_by_kind) if crs_ct_records else []
+
+        # Prepare the final JSON structure
+        crs_ct_json = {
+            "kind": EpsgManifestGenerator.MANIFEST_KIND,
+            "ReferenceData": crs_data_sorted
+        }
+
+        # Write the sorted and merged data to the output file
+        with open(merged_manifest, "w", encoding=Constants.UTF8) as f:
+            json.dump(crs_ct_json, f, indent=2)
+
+
+
+
+
+
+
+
 class EpsgManifestGenerator(object):
     #  Avoid conflict with the workbook-generated manifests - for the moment
     ROOT = os.path.dirname(__file__)
@@ -877,6 +1028,7 @@ class EpsgManifestGenerator(object):
     CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.1.0.json']
     TRF_WB = [REF_ROOT, 'Authoring', 'CoordinateTransformation.1.1.0.xlsx']
     TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.1.0.json']
+    CRS_CT_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CRS_CT.json']
     EPSG = 'EPSG'
     WKT_LOOKUP = [ROOT, EPSG, 'WKT_LookUp']
     OVERRIDE_CODE_SPACE = 'OSDU'  # default as in commandline default
@@ -912,8 +1064,13 @@ class EpsgManifestGenerator(object):
         parser.add_argument('-url', help='The url to the GeoRepository API (including a trailing "/").',
                             default='https://apps.epsg.org/api/v1/')
         parser.add_argument('-token', type=str,
-                            help="Authentication token generated for the GeoRepository API using a client ID and client secret.",
+                            help="Pre-generated authentication token for the GeoRepository API, obtained using a client ID and client secret.",
                             default=None)
+        parser.add_argument('-doRequestToken', action='store_true',
+                            help='If enabled, EpsgManifestGenerator will request an access token from the GeoRepository using an authentication class. '
+                                'Requires "GEOREPOSITORY_URL", "GEOREPOSITORY_CLIENT_ID", and "GEOREPOSITORY_CLIENT_SECRET" '
+                                'to be set as environment variables.',
+                            default=False)
         parser.add_argument('-doAnyCRSs', type=str,
                             help='Create any CRSs as defined in the GeoRepository - '
                                  'requires a value "*" for all or a keyword search query value. '
@@ -941,6 +1098,23 @@ class EpsgManifestGenerator(object):
                             help='By default the EpsgManifestGenerator will use lookup tables to extract ESRI WKT for both CRS and CTs'
                                  'By adding the argument "-doDynamicWKT", Esri WKT gets generated dynamically for every CRS and CT. No use of lookup tables.',
                             default=None)
+        parser.add_argument('-noMerge','--noMerge',
+                            action='store_true',
+                            help='By default, the EpsgManifestGenerator will merge the CRS and CT manifests into a single file, sorting'
+                                'it in such a way that the base CRSs are ingested first, followed by the transformations, and finally the bound CRSs. By including the -noMerge argument, merging will not happen.',
+                            default=None)
+        parser.add_argument('-lfn', type=str,
+                            help='Set the path/file name of a logging file. If defined, a log file will be created.',
+                            default=None)
+
+        parser.add_argument('-lfl', type=str, choices=['DEBUG', 'INFO', 'WARNING', 'ERROR', 'CRITICAL'],
+                            help='Set the logging level of the logfile. Default is "DEBUG."',
+                            default='DEBUG')
+
+        parser.add_argument('-lsl', type=str, choices=['DEBUG', 'INFO', 'WARNING', 'ERROR', 'CRITICAL'],
+                            help='Set the logging level of the screen. Default is "INFO."',
+                            default='INFO')
+
         parser.add_argument('-crs', type=str,
                             help='Single CRS catalog augmentation; the EPSG code of the CRS',
                             default=None)
@@ -977,6 +1151,36 @@ class EpsgManifestGenerator(object):
         self.desired_catalog = None
         arguments = parser.parse_args()
         self.doDynamicWKT = arguments.doDynamicWKT
+        self.noMerge = arguments.noMerge
+        self.lfn = arguments.lfn # log file name
+        self.lfl = arguments.lfl # file logging level
+        self.lsl = arguments.lsl # screen logging level
+
+        # Get the log level for the file
+        log_level_file = getattr(logging, self.lfl.upper(), None) # get the numeric value of the logging level defined by text
+        if log_level_file is None:
+            raise ValueError(f'Invalid log level for file: {self.lfl}. Supported levels: [DEBUG, INFO, WARNING, ERROR, CRITICAL]')
+
+        # Get the log level for the screen
+        log_level_screen = getattr(logging, self.lsl.upper(), None) # get the numeric value of the logging level defined by text
+        if log_level_screen is None:
+            raise ValueError(f'Invalid log level for screen: {self.lsl}. Supported levels: [DEBUG, INFO, WARNING, ERROR, CRITICAL]')
+
+        global logger
+        logger = logging.getLogger('EpsgManifestGenerator')
+        logger.setLevel(logging.DEBUG)
+        sh = logging.StreamHandler(sys.stdout)
+        sh.setLevel(log_level_screen)
+        sh.setFormatter(colorlog.ColoredFormatter('%(log_color)s %(asctime)s - %(levelname)-4s: %(message)s',
+                                              datefmt='%Y-%m-%d %H:%M:%S'))
+        logger.addHandler(sh)
+        if self.lfn:
+            fh = logging.FileHandler(self.lfn, mode='a') # File handler
+            fh.setLevel(log_level_file)
+            formatter = logging.Formatter('%(asctime)s - %(levelname)-8s: [%(funcName)-32s] %(message)s', datefmt='%Y-%m-%d %H:%M:%S')
+            fh.setFormatter(formatter)
+            logger.addHandler(fh)
+
         self.eb_crs_name = arguments.ebcrsname
         self.esri = EsriWkt.EsriWkt()
         if arguments.check:
@@ -1017,7 +1221,9 @@ class EpsgManifestGenerator(object):
             self.__transfer_to_crs_workbook()
             self.__transfer_to_trf_workbook()
         self.__report_last_change()
-        # print(json.dumps(self.USAGE_REPORT, indent=2))
+        # Merge and sort CRS and CT manifest into CRS_CT.json
+        if not self.noMerge:
+            self.__merge_crs_and_ct_manifests()
 
     @staticmethod
     def __set_url_and_keyword_query(arguments: argparse.Namespace):
@@ -1040,6 +1246,8 @@ class EpsgManifestGenerator(object):
                 else GeoRepository.WILD_CARD_QUERIES[GeoRepository.BOUND_CRS]
         if not arguments.token is None:
             GeoRepository.set_token(arguments.token)
+        elif arguments.doRequestToken:
+            GeoRepository.set_token(cred.get_token())
         GeoRepository.set_url(arguments.url)
 
     @staticmethod
@@ -1057,7 +1265,7 @@ class EpsgManifestGenerator(object):
             if code not in epsg_wkts:
                 epsg_wkts[code] = item
             else:
-                print('ooops')
+                logger.warning('ooops')
         internal_manifest_path = [EpsgManifestGenerator.ROOT, Constants.MANIFESTS,
                                   Constants.REF_DATA]
         path = os.path.join(*internal_manifest_path, 'CoordinateReferenceSystem.1.1.0.json')
@@ -1101,7 +1309,7 @@ class EpsgManifestGenerator(object):
         longitude = 0.5 * (extent['BoundingBoxEastBoundLongitude'] + extent['BoundingBoxWestBoundLongitude'])
         latitude = 0.5 * (extent['BoundingBoxNorthBoundLatitude'] + extent['BoundingBoxSouthBoundLatitude'])
         if extent['BoundingBoxEastBoundLongitude'] < extent['BoundingBoxWestBoundLongitude']:
-            print(f"Anti-meridian box found for {extent.get('Name', '?')}")
+            logger.info(f"Anti-meridian box found for {extent.get('Name', '?')}")
             longitude = 0.5 * (extent['BoundingBoxEastBoundLongitude'] + 360 + extent['BoundingBoxWestBoundLongitude'])
             if longitude >= 360:
                 longitude -= 360
@@ -1184,16 +1392,16 @@ class EpsgManifestGenerator(object):
         if self.crs is not None:
             lb_crs = self.__create_lb_crs(self.crs)
             self.count += 1
-            print(f'Created CRS {self.count} of {self.total}: "{self.__get_catalog_item_name(lb_crs)}"')
+            logger.info(f'Created CRS {self.count} of {self.total}: "{self.__get_catalog_item_name(lb_crs)}"')
         if self.trf is not None and not self.__is_crs_based_on_wgs_84():
             self.count += 1
             trf = self.__create_trf(self.trf)
-            print(f'Created TRF {self.count} of {self.total}: "{self.__get_catalog_item_name(trf)}"')
+            logger.info(f'Created TRF {self.count} of {self.total}: "{self.__get_catalog_item_name(trf)}"')
 
         if self.crs is not None and self.trf is not None:
             self.count += 1
             eb = self.__create_bound_crs(override_name)
-            print(f'Created BoundCRS {self.count} of {self.total}: "{self.__get_catalog_item_name(eb)}')
+            logger.info(f'Created BoundCRS {self.count} of {self.total}: "{self.__get_catalog_item_name(eb)}"')
 
         if self.crs is not None or self.trf is not None:
             self.chunk_count += 1
@@ -1315,6 +1523,14 @@ class EpsgManifestGenerator(object):
         path = os.path.join(*EpsgManifestGenerator.TRF_MANIFEST)
         self.__clean_and_save_manifest(trf_list, path)
 
+    def __merge_crs_and_ct_manifests(self):
+        crs_manifest_path = os.path.join(*EpsgManifestGenerator.CRS_MANIFEST)
+        ct_manifest_path = os.path.join(*EpsgManifestGenerator.TRF_MANIFEST)
+        crs_ct_manifest_path = os.path.join(*EpsgManifestGenerator.CRS_CT_MANIFEST)
+        ManifestSortAndMerge().merge_and_sort_osdu_crs_ct_manifest(crs_manifest_path,
+                                                                   ct_manifest_path,
+                                                                   crs_ct_manifest_path)
+
     def __look_up_crs(self, code: str) -> Tuple[Union[CoordinateReferenceSystem.CoordinateReferenceSystem, None],
                                                 Union[str, None]]:
         for key in self.crs_catalog.keys():
@@ -1387,10 +1603,10 @@ class EpsgManifestGenerator(object):
         trf_code_s = str(trf_code)
         c_id = self.__create_lb_crs(crs_code_s)
         self.count += 1
-        print(f'Created CRS {self.count} of {self.total}: "{self.__get_catalog_item_name(c_id)}"')
+        logger.info(f'Created CRS {self.count} of {self.total}: "{self.__get_catalog_item_name(c_id)}"')
         t_id = self.__create_trf(trf_code_s)
         self.count += 1
-        print(f'Created TRF {self.count} of {self.total}: "{self.__get_catalog_item_name(t_id)}"')
+        logger.info(f'Created TRF {self.count} of {self.total}: "{self.__get_catalog_item_name(t_id)}"')
         crs, crs_id = self.__look_up_crs(crs_code_s)
         trf, trf_id = self.__look_up_trf(trf_code_s)
         if crs is None or trf is None:
@@ -1409,7 +1625,7 @@ class EpsgManifestGenerator(object):
         # self.__extract_aliases(geo_repository_b_crs, data)  # not desired at the moment
         self.crs_catalog[data.id] = record
         self.count += 1
-        print(f'Created BoundCRS {self.count} of {self.total}: '
+        logger.info(f'Created BoundCRS {self.count} of {self.total}: '
               f'"{self.__get_catalog_item_name(record.get(Constants.SYS_ID))}')
         return record.get('id')
 
@@ -1861,7 +2077,6 @@ class EpsgManifestGenerator(object):
             usages.append(usage)
         if usages:
             if len(usages) > 1:
-                print(f'Multi-Usage {family} {len(usages)}')
                 preferred = self.__merge_multi_usage(family, usages)
             target_object.usages = usages
             target_object.preferred_usage = family.PreferredUsage.from_dict(preferred.to_dict())
@@ -2029,6 +2244,17 @@ class EpsgManifestGenerator(object):
                     pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
         return pr
 
+
+    def __get_trf_accuracy(self, trf: Union[CoordinateTransformation.CoordinateTransformation]) -> str:
+        accuracy = trf.accuracy
+        if accuracy is not None:
+            if accuracy.is_integer():
+                accuracy = str(int(accuracy))  # Remove the decimal part if it's .0
+            else:
+                accuracy = str(accuracy)  # Keep the decimal part otherwise
+        return accuracy
+
+
     def __create_s_trf_pr(self, authority: str, code: str,
                           trf: Union[CoordinateTransformation.CoordinateTransformation]) -> Union[str, None]:
         pr = None
@@ -2050,7 +2276,7 @@ class EpsgManifestGenerator(object):
             pr.auth_code = ac
             pr.ver = self.PR_VERSION
         else:
-            info = self.esri.LOOKUP_TRF.get(code) 
+            info = self.esri.LOOKUP_TRF.get(code)
             if self.doDynamicWKT is None and info is not None:
                 wkt = info.get('wkt')
                 name = info.get('name')
@@ -2059,11 +2285,12 @@ class EpsgManifestGenerator(object):
                     pr = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
                                                        auth_code, self.PR_VERSION)
             else:
+                auth_code = PersistableReference.AuthorityCode(authority, code)
+                trf_accuracy = self.__get_trf_accuracy(trf)
                 wkt = EsriWktDynamicGenerator.get_esri_for_ct(GeoRepository.HEADERS, EpsgManifestGenerator.CT,
-                                                     GeoRepository.GEO_REPOSITORY_URL_ROOT, code)
+                                                     GeoRepository.GEO_REPOSITORY_URL_ROOT, auth_code, trf_accuracy)
                 if wkt is not None:
                     name = wkt.split(',')[0].split('"')[1].strip('\\')
-                    auth_code = PersistableReference.AuthorityCode(authority, code)
                     pr = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
                                                            auth_code, self.PR_VERSION)
         if pr:
@@ -2099,9 +2326,9 @@ class EpsgManifestGenerator(object):
             d = Cleaner.clean_nones(eb_pr.to_dict())
             pr = json.dumps(d, sort_keys=True, separators=(',', ':'))
         except EpsgManifestGeneratorException as e:
-            print(e)
+            logger.warning(e)
         except json.JSONDecodeError as e:
-            print(f'Warning: No persistableReference string created: {str(e)}')
+            logger.warning(f'Warning: No persistableReference string created: {str(e)}')
         return pr
 
     @staticmethod
@@ -2128,7 +2355,7 @@ class EpsgManifestGenerator(object):
     @staticmethod
     def __set_desired_catalog_path(source: str) -> Union[str, None]:
         if os.path.isfile(source) and os.path.exists(source):
-            print(os.path.abspath(source))
+            logger.info(os.path.abspath(source))
             return os.path.abspath(source)
         else:
             path = os.path.join(os.path.dirname(__file__), 'OSDU', source)
@@ -2169,9 +2396,9 @@ class EpsgManifestGenerator(object):
     @staticmethod
     def __report_last_change():
         change = GeoRepository.get_last_change()
-        print('\nIOGP Revision status as per last VersionHistory record:')
+        logger.info('IOGP Revision status as per last VersionHistory record:')
         for key, value in change.items():
-            print(f'  {key}: {value}')
+            logger.info(f'  {key}: {value}')
 
     @staticmethod
     def __compare_ids(expected: str, actual: str) -> bool:
@@ -2204,11 +2431,11 @@ class EpsgManifestGenerator(object):
         for item in crs_items:
             lb_crs = self.__create_lb_crs(item)
             self.count += 1
-            print(f'Created CRS {self.count} of {self.total}: "{self.__get_catalog_item_name(lb_crs)}"')
+            logger.info(f'Created CRS {self.count} of {self.total}: "{self.__get_catalog_item_name(lb_crs)}"')
         for item in trf_items:
             trf = self.__create_trf(item)
             self.count += 1
-            print(f'Created TRF {self.count} of {self.total}: "{self.__get_catalog_item_name(trf)}"')
+            logger.info(f'Created TRF {self.count} of {self.total}: "{self.__get_catalog_item_name(trf)}"')
         for item in eb_items:
             self.__create_bound_crs_from_geo_repository(item)
         self.__save_crs_manifest()  # save any cached changes'
