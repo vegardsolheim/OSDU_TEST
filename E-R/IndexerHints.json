@@ -3877,6 +3877,27 @@
     "data.LogEvaluation[]": "object",
     "data.LogEvaluation[].LogEvaluationDepths[]": "object"
   },
+  "osdu:wks:work-product-component--CementJob:1.2.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.CementPlugStates[]": "object",
+    "data.CementStages[]": "object",
+    "data.CementStages[].CementingFluid[]": "object",
+    "data.CementStages[].CementingFluid[].Rheometer[]": "object",
+    "data.CementStages[].CementingFluid[].CompressiveStrengthTest[]": "object",
+    "data.CementStages[].CementingFluid[].ThickeningTimeTest[]": "object",
+    "data.CementStages[].CementingFluid[].CementAdditives[]": "object",
+    "data.CementStages[].CementingFluid[].CementPumpSchedules[]": "object",
+    "data.CementStages[].HesitationSqueeze[]": "object",
+    "data.LogEvaluation[]": "object",
+    "data.LogEvaluation[].LogEvaluationDepths[]": "object"
+  },
   "osdu:wks:work-product-component--ColumnBasedTable:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",

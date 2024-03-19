@@ -19,6 +19,9 @@ Content changes (schema unchanged) [osdu:wks:reference-data--SchemaUpgradeSpecif
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 | osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 | Schema upgrade instructions for Storage records from kind osdu:wks:master-data--ConnectedSourceDataJob:1.4.0 to osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 | Value added. |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0 | osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0 | Schema upgrade instructions for Storage records from kind osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0 to osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0 | Value added. |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0 | osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0 to osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--WellboreOpeningType:1.0.1 | osdu:wks:reference-data--WellboreOpeningType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--WellboreOpeningType:1.0.0 to osdu:wks:reference-data--WellboreOpeningType:1.0.1 | Value added. |
 
 # Value Spreadsheet and Manifest
