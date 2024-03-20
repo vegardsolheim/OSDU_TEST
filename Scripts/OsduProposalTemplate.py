@@ -287,10 +287,11 @@ class OsduProposalTemplate(object):
             'Type': {'options': ['array', 'boolean', 'integer', 'number', 'object', 'string', 'None',
                                  'object/patternProperties', 'object/additionalProperties'], 'column': 8},
             'TypeFormat': {'options': ['array', 'na', 'na', 'na', 'na', 'string', 'na'], 'column': 8, 'num_column': 2},
-            'Format': {'options': ['n/a', 'object', 'items', 'string', 'number', 'integer', 'boolean', 'date-time',
-                                   'date', 'time', 'email', 'idn-email', 'hostname', 'idn-hostname', 'ipv4', 'ipv6',
-                                   'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
-                                   'relative-json-pointer', 'regex'], 'column': 11},
+            'Format': {
+                'options': ['n/a', 'object', 'items', 'string', 'number', 'int64', 'integer', 'boolean', 'date-time',
+                            'date', 'time', 'email', 'idn-email', 'hostname', 'idn-hostname', 'ipv4', 'ipv6', 'uri',
+                            'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
+                            'relative-json-pointer', 'regex'], 'column': 11},
             'ROGroupType': {'options': ['nested', 'abstract', 'master-data', 'reference-data', 'work-product-component',
                                         'dataset', Constants.MIXED_GROUP_TYPES, '*', 'nested-allOf'], 'column': 13},
             'FoR': {'options': ['UOM', 'UOM:<UnitQuantity>', 'UOM_via_property:<PropertyName>', 'CRS', 'DateTime',
@@ -782,4 +783,3 @@ class OsduProposalTemplate(object):
             for c_key, v in value.items():
                 if col := col_lut.get(c_key):
                     ws.write(row, col, v, self.r_row_std)
-

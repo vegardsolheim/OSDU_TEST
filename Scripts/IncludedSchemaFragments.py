@@ -84,7 +84,7 @@ class IncludedSchemaFragments(object):
                 if fragment := self.fragments.get(etv):
                     fragment[Constants.VERSION] = item[Constants.VERSION]
 
-    def set_fragment_version_path(self, entity_type:str) -> str:
+    def set_fragment_version_path(self, entity_type: str) -> str:
         if fragment := self.fragments.get(f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}{entity_type}'):
             version = fragment[Constants.VERSION]
             group = fragment[Constants.GROUP]
@@ -115,10 +115,10 @@ class IncludedSchemaFragments(object):
                 if key.startswith(f'{fragment}.'):
                     er_dep = dep
                     if Constants.SUPERSEDED_BY_LATEST in dep:
-                        er_dep = self.er.get(dep[Constants.SUPERSEDED_BY_LATEST])
+                        er_dep = self.er.get(dep[Constants.SUPERSEDED_BY_LATEST], dep)
                     self.__set_one_fragment_version(er_dep, fragment, fragments)
                     break
-        assert(len(fragments) == len(legacy))
+        assert (len(fragments) == len(legacy))
         return fragments, legacy
 
     def __set_one_fragment_version(self, er_dep, fragment_name, fragments):
@@ -140,7 +140,7 @@ class IncludedSchemaFragments(object):
                 if group == Constants.ABSTRACT and name not in fragments:
                     er_dep = dep
                     if Constants.SUPERSEDED_BY_LATEST in dep:
-                        er_dep = self.er.get(dep[Constants.SUPERSEDED_BY_LATEST])
+                        er_dep = self.er.get(dep[Constants.SUPERSEDED_BY_LATEST], dep)
                     kind = er_dep.get(Constants.SYS_KIND)
                     version = kind.split(':')[-1] if kind else self.LEGACY_VERSION
                     fragments[name] = version
