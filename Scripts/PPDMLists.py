@@ -81,9 +81,9 @@ class PPDMLists(object):
     PPDM_CACHE_PATH = str(os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
                                        __PPDM, __CACHE))  # relative path
     PPDM_CACHE_PATH_POSIX = pathlib.Path(PPDM_CACHE_PATH).as_posix()
-    PPDM_LIST_JSON_PATH = str(os.path.join(Constants.REFERENCE_VALUES,  # absolute path
+    PPDM_LIST_JSON_PATH = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,  # absolute path
                                            Constants.REFERENCE_VALUES_RESOURCES, __PPDM, __URLS, __PPDM_LISTS))
-    PPDM_TIME_JSON_PATH = str(os.path.join(Constants.REFERENCE_VALUES,  # absolute path
+    PPDM_TIME_JSON_PATH = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,  # absolute path
                                            Constants.REFERENCE_VALUES_RESOURCES, __PPDM, __INVENTORY_XLS,
                                            __PPDM_TIME_STAMP))
 

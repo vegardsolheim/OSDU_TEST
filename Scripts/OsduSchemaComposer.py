@@ -24,7 +24,7 @@ from Scripts.Progress import Progress
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.TypeCatalog import TypeCatalog
-from Scripts.ExtractPropertyList import RelationshipCompositionChaser
+from Scripts.RelationshipCompositionChaser import RelationshipCompositionChaser
 
 
 class OsduSchemaComposer(object):

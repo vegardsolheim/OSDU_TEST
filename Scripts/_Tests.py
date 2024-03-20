@@ -8,23 +8,13 @@ from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkboo
 from Scripts.SchemaUpgradeConfiguration import (CreateReferenceValueUpgradeResources, ReferenceValueUsage,
                                                 SchemaUpgradeConfiguration)
 from Scripts.IndexerHintsReport import IndexerHintsReport
-from Scripts.ExtractPropertyList import ExtractPropertyList, RelationshipCompositionChaser, AbstractSchemaFragments
+from Scripts.RelationshipCompositionChaser import RelationshipCompositionChaser, AbstractSchemaFragments
 from Scripts.ErDiagram import SimpleErDiagram, PumlHelper
 from Scripts.Report import Report
+from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 
 
 class SchemaUtilityUnitTest(unittest.TestCase):
-    # def __init__(self):
-    #     self.__methods_in_constants()
-    #     self.__methods_in_type_catalog()
-    #     self.__methods_in_manifest_generator_reference_catalogs()
-    #     self.__methods_in_utility()
-    #     self.__methods_in_er_diagram()
-    #     self.__extract_property_list()
-    #     self.__ref_value_proposal_wb()
-    #     self.__indexer_hints()
-    #     self.__test_ref_value_upgrade()
-    #     print('Tests passed')
 
     @staticmethod
     def __path(path: str) -> str:
@@ -102,8 +92,15 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         self.assertEqual('{{NAMESPACE}}:reference-data--FlowTestMeasurementType:AnnulusPressure:', value)
 
     def test_ref_value_proposal_wb(self):
-        properties = ReferenceValueProposalWorkbook.get_record_codes('reference-data--ChronoStratigraphy.1.1.0')
-        self.assertGreater(len(properties), 0)
+        codes = ReferenceValueProposalWorkbook.get_record_codes('reference-data--ChronoStratigraphy.1.1.0')
+        self.assertGreater(len(codes), 0)
+        et = 'ChronoStratigraphy.1'
+        rcc = RelationshipCompositionChaser.from_entity_name(et)
+        self.assertIsNotNone(rcc.schema_properties)
+        rvp = ReferenceValueProposalWorkbook(et)
+        path = rvp.save_wb()
+        self.assertNotEqual(path, '')
+        os.remove(path)
 
     def test_methods_in_utility(self):
         path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
@@ -148,14 +145,6 @@ class SchemaUtilityUnitTest(unittest.TestCase):
             rc2 = RelationshipCompositionChaser(Utility.load_json(path))
             rc2_r = rc2.direct_relationships
             self.assertListEqual(rc_r, rc2_r)
-        path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, Constants.ABSTRACT,
-                                'AbstractBinGrid.1.1.0.json'))
-        pl = ExtractPropertyList(path)
-        self.assertIsNotNone(pl.property_list())
-        pl = ExtractPropertyList.from_entity_name('CoordinateReferenceSystem.1.1.0')
-        self.assertIsNotNone(pl.property_data_list())
-        pl = ExtractPropertyList('')
-        self.assertEqual(pl.property_data_list(), [])
 
     def test_extract_shared_abstract_relationships(self):
         asf = AbstractSchemaFragments()
@@ -207,4 +196,6 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         sed = SimpleErDiagram.related_entities('fail')
         self.assertFalse(sed.is_ok())
 
-
+    def test_generate_reference_value_workbooks(self):
+        gpr = GenerateProposedReferenceValueWorkbooks()
+        self.assertIsNotNone(gpr)

@@ -18,7 +18,7 @@ from Scripts.MigrationGuideInventory import MigrationGuideInventory
 from Scripts.WorkedExamples import WorkedExamples
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.ErDiagram import SimpleErDiagram, ErDefinition
-from Scripts.ExtractPropertyList import AbstractSchemaFragments
+from Scripts.RelationshipCompositionChaser import AbstractSchemaFragments
 from Scripts.EntityInfo import EntityInfo
 from Scripts.LocalRepo import LocalRepo
 from Scripts.ChangeReport import ChangeReport, MigrationGuide
