@@ -138,11 +138,11 @@ The level of confidence that the spatial feature is correctly located.
 
 |`id` with prefix `namespace:reference-data--QualitativeSpatialAccuracyType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Assumed|Assumed|Assumed|-|The location is probably correct but has not been validated by independent data.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T02:38:01+00:00|
-|Confirmed|Confirmed|Confirmed|-|The location is validated directly by a trusted survey.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T02:38:01+00:00|
-|Doubtful|Doubtful|Doubtful|-|The location is probably incorrect but the evidence is incomplete.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T02:38:01+00:00|
-|Questioned|Questioned|Questioned|-|The location is challenged by other information or interpretation.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T02:38:01+00:00|
-|Wrong|Wrong|Wrong|-|The location is known to be incorrect but the record has not been updated.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T02:38:01+00:00|
+|Assumed|Assumed|Assumed|-|The location is probably correct but has not been validated by independent data.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:38:01+00:00|
+|Confirmed|Confirmed|Confirmed|-|The location is validated directly by a trusted survey.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:38:01+00:00|
+|Doubtful|Doubtful|Doubtful|-|The location is probably incorrect but the evidence is incomplete.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:38:01+00:00|
+|Questioned|Questioned|Questioned|-|The location is challenged by other information or interpretation.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:38:01+00:00|
+|Wrong|Wrong|Wrong|-|The location is known to be incorrect but the record has not been updated.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:38:01+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

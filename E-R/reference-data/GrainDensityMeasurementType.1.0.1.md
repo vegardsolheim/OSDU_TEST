@@ -149,8 +149,8 @@ The type of measurement used to calculate the mass of solid material within a sa
 
 |`id` with prefix `namespace:reference-data--GrainDensityMeasurementType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BoylesLaw|BoylesLaw|Boyles law|-|Grain density is calculated by using the expansion of gas and Boyle&#x27;s law to determine the grain volume and a scale for mass.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T01:20:22+00:00|
-|Buoyancy|Buoyancy|Buoyancy|-|A technique for measuring the bulk volume of a core sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T01:20:22+00:00|
+|BoylesLaw|BoylesLaw|Boyles law|-|Grain density is calculated by using the expansion of gas and Boyle&#x27;s law to determine the grain volume and a scale for mass.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:20:22+00:00|
+|Buoyancy|Buoyancy|Buoyancy|-|A technique for measuring the bulk volume of a core sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:20:22+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

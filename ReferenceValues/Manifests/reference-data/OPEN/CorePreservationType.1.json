@@ -33,7 +33,7 @@
         "Description": "Core wrapped in plastic or cling wrap",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -61,7 +61,7 @@
         "Description": "Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -89,7 +89,7 @@
         "Description": "The core is wrapped in glass-reinforced plastic.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -117,7 +117,7 @@
         "Description": "Core injected with foam",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -145,7 +145,7 @@
         "Description": "Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -173,7 +173,7 @@
         "Description": "Core injected with Gypsum.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -201,7 +201,7 @@
         "Description": "Preserved in mineral oil typically for shale samples reserved for rock mechanics",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -229,7 +229,7 @@
         "Description": "Non-preserved, standard core.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -257,7 +257,7 @@
         "Description": "Core coated in resin",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -285,7 +285,7 @@
         "Description": "Sample is wrapped in a teflon sleeve with a screen on one or both ends.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -313,7 +313,7 @@
         "Description": "Core sealed in wax, either with or without inner barrel.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -342,7 +342,7 @@
         "Description": "DEPRECATED: Please use Code=\"ClingWrapAndWaxSeal\" with Name=\"Cling wrap and wax seal\" instead. Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -371,7 +371,7 @@
         "Description": "Core is maintained at a freezing condition typically for saturated fluids.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -400,7 +400,7 @@
         "Description": "DEPRECATED: Please use Code=\"FoamInjection\" with Name=\"Foam injection\" instead. Core injected with foam",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -429,7 +429,7 @@
         "Description": "DEPRECATED: Please use Code=\"FoilWrapAndWaxSeal\" with Name=\"Foil wrap and wax seal\" instead. Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -458,7 +458,7 @@
         "Description": "DEPRECATED: Please use Code=\"MineralOilCoat\" with Name=\"Mineral oil coat\" instead. Preserved in mineral oil typically for shale samples reserved for rock mechanics",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -487,7 +487,7 @@
         "Description": "DEPRECATED: Please use Code=\"ResinCoat\" with Name=\"Resin coat\" instead. Core coated in resin",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -516,7 +516,7 @@
         "Description": "DEPRECATED: Please use Code=\"NoPreservation\" with Name=\"No preservation\" instead. Non-preserved, standard core.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     },
     {
@@ -545,7 +545,7 @@
         "Description": "DEPRECATED: Please use Code=\"WaxSeal\" with Name=\"Wax seal\" instead. Core sealed in wax, either with or without inner barrel.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:17:50+00:00"
+        "CommitDate": "2023-11-09T16:17:50+00:00"
       }
     }
   ]

@@ -33,7 +33,7 @@
         "Description": "The sample is weighed before and after distillation extraction of the water.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:22:08+00:00"
+        "CommitDate": "2023-11-09T16:22:08+00:00"
       }
     },
     {
@@ -68,7 +68,7 @@
         "Description": "The sample is heated and the volume of evaporated water is measured.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:22:08+00:00"
+        "CommitDate": "2023-11-09T16:22:08+00:00"
       }
     },
     {
@@ -103,7 +103,7 @@
         "Description": "Water saturation is determined by titration using solvents.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-11-09T01:22:08+00:00"
+        "CommitDate": "2023-11-09T16:22:08+00:00"
       }
     }
   ]

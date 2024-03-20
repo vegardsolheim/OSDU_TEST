@@ -26,7 +26,7 @@
         "Description": "Picked on peak of energy envelope.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T07:55:42+00:00"
+        "CommitDate": "2023-10-24T21:55:42+00:00"
       }
     },
     {
@@ -54,7 +54,7 @@
         "Description": "Picked on local maximum.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T07:55:42+00:00"
+        "CommitDate": "2023-10-24T21:55:42+00:00"
       }
     },
     {
@@ -82,7 +82,7 @@
         "Description": "Picked on local minimum.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T07:55:42+00:00"
+        "CommitDate": "2023-10-24T21:55:42+00:00"
       }
     },
     {
@@ -117,7 +117,7 @@
         "Description": "Picked on zero crossing, low to high.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T07:55:42+00:00"
+        "CommitDate": "2023-10-24T21:55:42+00:00"
       }
     },
     {
@@ -152,7 +152,7 @@
         "Description": "Picked on zero crossing, high to low.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T07:55:42+00:00"
+        "CommitDate": "2023-10-24T21:55:42+00:00"
       }
     },
     {
@@ -181,7 +181,7 @@
         "Description": "DEPRECATED: Please use Code=\"Envelope\" with Name=\"Envelope\" instead. Picked on peak of energy envelope.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T07:55:42+00:00"
+        "CommitDate": "2023-10-24T21:55:42+00:00"
       }
     }
   ]
