@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 338 configurations defined.
+There are 339 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -193,6 +193,7 @@ There are 338 configurations defined.
 |[osdu:wks:work-product-component--AquiferInterpretation:1.1.0](work-product-component/AquiferInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--AquiferInterpretation:1.2.0](work-product-component/AquiferInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--CementJob:1.2.0](work-product-component/CementJob.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--ColumnBasedTable:1.1.0](work-product-component/ColumnBasedTable.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--ColumnBasedTable:1.2.0](work-product-component/ColumnBasedTable.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--DataQuality:1.1.0](work-product-component/DataQuality.1.1.0.json)|_Default_|

@@ -674,6 +674,10 @@
   "osdu:wks:work-product-component--CementJob:1.1.0": [
     "osdu:wks:work-product-component--CementJob:1.0.0"
   ],
+  "osdu:wks:work-product-component--CementJob:1.2.0": [
+    "osdu:wks:work-product-component--CementJob:1.0.0",
+    "osdu:wks:work-product-component--CementJob:1.1.0"
+  ],
   "osdu:wks:work-product-component--ColumnBasedTable:1.1.0": [
     "osdu:wks:work-product-component--ColumnBasedTable:1.0.0"
   ],
