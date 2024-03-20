@@ -524,7 +524,8 @@
           "const": "ft/min not std/min",
           "title": "Pipe Pulled Rate",
           "description": "DEPRECATED: Use the new PipePulledRateAvg instead as this constant string property is malformed for the purpose.  Rate pulled from cementing operation depth to surface",
-          "x-osdu-existing-standard": "N"
+          "x-osdu-existing-standard": "N",
+          "type": "string"
         },
         "IsViscousPillUsed": {
           "type": "boolean",
@@ -544,7 +545,8 @@
           "const": "?? In SLB PlannedCementJob?",
           "title": "Packer Stinger Measured Depth",
           "description": "DEPRECATED: Please use PackerStingerMeasureDepth instead as this string constant string property is malformed for the purpose. Packer or Stinger Measured Depth.",
-          "x-osdu-existing-standard": "N"
+          "x-osdu-existing-standard": "N",
+          "type": "string"
         },
         "CementToolTypeID": {
           "type": "string",

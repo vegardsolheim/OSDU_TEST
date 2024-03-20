@@ -38942,7 +38942,7 @@
       }
     ],
     "superseded_by": "work-product-component--CementJob.1.1.0",
-    "superseded_by_latest": "work-product-component--CementJob.1.1.0"
+    "superseded_by_latest": "work-product-component--CementJob.1.2.0"
   },
   "work-product-component--CementJob.1.1.0": {
     "dependencies": [
@@ -39381,7 +39381,9 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "work-product-component--CementJob.1.2.0",
+    "superseded_by_latest": "work-product-component--CementJob.1.2.0"
   },
   "work-product-component--CementJob.1.2.0": {
     "dependencies": [
