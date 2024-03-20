@@ -35,6 +35,17 @@ A numerical aquifer representation defines the geometry of the aquifer as IJK gr
 
 ## Outgoing Relationships for IjkGridNumericalAquiferRepresentation
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.0.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.0.0.png) |
+
+</details>
+
 ![IjkGridNumericalAquiferRepresentation](../_diagrams/work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.png)
 
 
@@ -245,7 +256,7 @@ A numerical aquifer representation defines the geometry of the aquifer as IJK gr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# IjkGridNumericalAquiferRepresentation.1.0.0 Usage
+# IjkGridNumericalAquiferRepresentation.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

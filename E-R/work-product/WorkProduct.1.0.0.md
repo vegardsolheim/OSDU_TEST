@@ -28,6 +28,14 @@ A collection of work product components such as might be produced by a business 
 
 ## Outgoing Relationships for WorkProduct
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+
+</details>
+
 ![WorkProduct](../_diagrams/work-product/WorkProduct.1.0.0.png)
 
 
@@ -144,7 +152,7 @@ A collection of work product components such as might be produced by a business 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# WorkProduct.1.0.0 Usage
+# WorkProduct.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

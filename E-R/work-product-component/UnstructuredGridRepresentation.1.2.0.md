@@ -34,6 +34,17 @@ Definition of a collection of polyhedra which are not organized in any dimension
 
 ## Outgoing Relationships for UnstructuredGridRepresentation
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.2.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![UnstructuredGridRepresentation](../_diagrams/work-product-component/UnstructuredGridRepresentation.1.2.0.png)
 
 
@@ -288,6 +299,20 @@ Definition of a collection of polyhedra which are not organized in any dimension
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | ParentGridID | one |  |
+| Referred to by | [GenericProperty.1.0.0](GenericProperty.1.0.0.md) | PropertyTopologyID | one |  |
+| Referred to by | [GenericProperty.1.1.0](GenericProperty.1.1.0.md) | PropertyTopologyID | one |  |
+| Referred to by | [GenericProperty.1.2.0](GenericProperty.1.2.0.md) | PropertyTopologyID | one |  |
+| Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | GridRepresentationIDs[] | many (as array) |  |
+| Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | GridRepresentationIDs[] | many (as array) |  |
+| Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | GridRepresentationIDs[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# UnstructuredGridRepresentation.1.2.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
@@ -302,13 +327,7 @@ Definition of a collection of polyhedra which are not organized in any dimension
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericProperty.1.0.0](GenericProperty.1.0.0.md) | PropertyTopologyID | one |  |
-| Referred to by | [GenericProperty.1.1.0](GenericProperty.1.1.0.md) | PropertyTopologyID | one |  |
-| Referred to by | [GenericProperty.1.2.0](GenericProperty.1.2.0.md) | PropertyTopologyID | one |  |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | GridRepresentationIDs[] | many (as array) |  |
-| Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | GridRepresentationIDs[] | many (as array) |  |
-| Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | GridRepresentationIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

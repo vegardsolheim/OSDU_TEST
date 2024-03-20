@@ -11,7 +11,7 @@ Used to describe the type of drilling reasons.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DrillingReasonType.1.0.0.xlsx](../../ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx)
+* Reference value workbook [DrillingReasonType.1.xlsx](../../ReferenceValues/Published/DrillingReasonType.1.xlsx)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--DrillingReasonType.1.0.0.md)
 * **Migration Guide (M15)** [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](../../Guides/MigrationGuides/M15/DrillingReasonType.1.0.0.md)
 * Link to &rarr; [Authoring Schema DrillingReasonType.1.0.0.json](../../Authoring/reference-data/DrillingReasonType.1.0.0.json)
@@ -26,6 +26,16 @@ Used to describe the type of drilling reasons.
 
 
 ## Outgoing Relationships for DrillingReasonType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![DrillingReasonType](../_diagrams/reference-data/DrillingReasonType.1.0.0.png)
 
@@ -120,15 +130,14 @@ Used to describe the type of drilling reasons.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DrillingReasonType.1.0.0
+# Reference Values for DrillingReasonType
 
 * Status: Published
 * Governance: OPEN
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Drilling Reason Type**"
-  * [PPDM Association "" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=)
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DrillingReasonType](../../ReferenceValues/Manifests/reference-data/OPEN/DrillingReasonType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DrillingReasonType.1.0.0.xlsx](../../ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DrillingReasonType](../../ReferenceValues/Manifests/reference-data/OPEN/DrillingReasonType.1.json).
+* Link to the reference value workbook for &rarr; [DrillingReasonType.1.xlsx](../../ReferenceValues/Published/DrillingReasonType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DrillingReasonType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -149,15 +158,24 @@ Used to describe the type of drilling reasons.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractWellboreDrillingReason.1.0.0](../abstract/AbstractWellboreDrillingReason.1.0.0.md) | DrillingReasonTypeID | one |  |
-| Referred to by | [AbstractWellboreDrillingReason.1.1.0](../abstract/AbstractWellboreDrillingReason.1.1.0.md) | DrillingReasonTypeID | one |  |
+| Referred to by | [AbstractWellboreDrillingReason.1.1.0](../abstract/AbstractWellboreDrillingReason.1.1.0.md) | DrillingReasonTypeID | one | Deprecated |
 | Referred to by | [AbstractWellboreDrillingReason.1.1.1](../abstract/AbstractWellboreDrillingReason.1.1.1.md) | DrillingReasonTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# DrillingReasonType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

@@ -25,6 +25,16 @@ The method of porosity measurement used to determine basic rock properties by ro
 
 ## Outgoing Relationships for PorosityMeasurementType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![PorosityMeasurementType](../_diagrams/reference-data/PorosityMeasurementType.1.0.1.png)
 
 
@@ -127,15 +137,13 @@ The method of porosity measurement used to determine basic rock properties by ro
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PorosityMeasurementType.1.0.1
+# Reference Values for PorosityMeasurementType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Porosity Measurement Method**"
-  * [PPDM Association " Porosity_Measurement_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname= Porosity_Measurement_Method)
-  * [PPDM Association "Porosity_Measurement_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Porosity_Measurement_Method)
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PorosityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [PorosityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.json).
 
 |`id` with prefix `namespace:reference-data--PorosityMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -152,12 +160,25 @@ The method of porosity measurement used to determine basic rock properties by ro
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID | one |  |
+| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID | one |  |
+| Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID | one |  |
+| Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# PorosityMeasurementType.1.0.1 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -165,10 +186,6 @@ The method of porosity measurement used to determine basic rock properties by ro
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RCAMeasurements[].PorosityMeasurementTypeID | many (as array) |  |
-| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RCAMeasurements[].PorosityMeasurementTypeID | many (as array) |  |
-| Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RCAMeasurements[].PorosityMeasurementTypeID | many (as array) |  |
-| Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | RCAMeasurements[].PorosityMeasurementTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

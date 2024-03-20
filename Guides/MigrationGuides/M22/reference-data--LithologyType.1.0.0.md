@@ -357,8 +357,8 @@ Changes between [osdu:wks:reference-data--LithologyType:1.0.0](../../../E-R/refe
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook LithologyType.1.1.0.xlsx](../../../ReferenceValues/Published/LithologyType.1.1.0.xlsx)
-* [Manifest record LithologyType.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/LithologyType.1.1.0.json)
+* [Reference value workbook LithologyType.1.1.0.xlsx](../../../ReferenceValues/Published/LithologyType.1.xlsx)
+* [Manifest record LithologyType.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/LithologyType.1.json)
 
 [Back to TOC](#TOC)
 

@@ -26,6 +26,16 @@ A kind of document, record or other publication containing the terms of an agree
 
 ## Outgoing Relationships for AgreementType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![AgreementType](../_diagrams/reference-data/AgreementType.1.0.0.png)
 
 
@@ -119,14 +129,13 @@ A kind of document, record or other publication containing the terms of an agree
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for AgreementType.1.0.0
+# Reference Values for AgreementType
 
 * Status: Published by PPDM
 * Governance: LOCAL, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Agreement Type**", PPDM List Name "**Contract Type**", PPDM Table Name "**R_CONT_TYPE**"
-  * [PPDM Association "Contract_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Type)
 * The table below shows all 80 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [AgreementType](../../ReferenceValues/Manifests/reference-data/LOCAL/AgreementType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [AgreementType](../../ReferenceValues/Manifests/reference-data/LOCAL/AgreementType.1.json).
 
 |`id` with prefix `namespace:reference-data--AgreementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -219,14 +228,23 @@ A kind of document, record or other publication containing the terms of an agree
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | AgreementTypeID | one |  |
 | Referred to by | [Agreement.1.1.0](../master-data/Agreement.1.1.0.md) | AgreementTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# AgreementType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

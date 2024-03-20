@@ -23,8 +23,8 @@ Changes between [osdu:wks:reference-data--AliasNameType:1.0.0](../../../E-R/refe
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook AliasNameType.1.0.0.xlsx](../../../ReferenceValues/Published/AliasNameType.1.0.0.xlsx)
-* [Manifest record AliasNameType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/AliasNameType.1.0.0.json)
+* [Reference value workbook AliasNameType.1.0.0.xlsx](../../../ReferenceValues/Published/AliasNameType.1.xlsx)
+* [Manifest record AliasNameType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/AliasNameType.1.json)
 
 [Back to TOC](#TOC)
 

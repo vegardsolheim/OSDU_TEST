@@ -32,8 +32,8 @@ No upgrade resources are provided.
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [Reference value workbook LogCurveType.1.1.0.xlsx](../../../ReferenceValues/Published/LogCurveType.1.1.0.xlsx)
-* &rarr; [Manifest record LogCurveType.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveType.1.1.0.json)
+* &rarr; [Reference value workbook LogCurveType.1.1.0.xlsx](../../../ReferenceValues/Published/LogCurveType.1.xlsx)
+* &rarr; [Manifest record LogCurveType.1.1.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveType.1.json)
 
 [Back to TOC](#TOC)
 

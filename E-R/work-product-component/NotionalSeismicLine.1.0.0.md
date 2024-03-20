@@ -35,6 +35,17 @@ The set of geometries comprising a full seismic transect (referenced through par
 
 ## Outgoing Relationships for NotionalSeismicLine
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.0.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.0.0.png) |
+
+</details>
+
 ![NotionalSeismicLine](../_diagrams/work-product-component/NotionalSeismicLine.1.0.0.png)
 
 
@@ -209,6 +220,17 @@ The set of geometries comprising a full seismic transect (referenced through par
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [SeismicLineGeometry.1.0.0](SeismicLineGeometry.1.0.0.md) | NotionalSeismicLineID | one |  |
+| Referred to by | [SeismicLineGeometry.1.1.0](SeismicLineGeometry.1.1.0.md) | NotionalSeismicLineID | one |  |
+| Referred to by | [SeismicLineGeometry.1.2.0](SeismicLineGeometry.1.2.0.md) | NotionalSeismicLineID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# NotionalSeismicLine.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
@@ -230,9 +252,6 @@ The set of geometries comprising a full seismic transect (referenced through par
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
-| Referred to by | [SeismicLineGeometry.1.0.0](SeismicLineGeometry.1.0.0.md) | NotionalSeismicLineID | one |  |
-| Referred to by | [SeismicLineGeometry.1.1.0](SeismicLineGeometry.1.1.0.md) | NotionalSeismicLineID | one |  |
-| Referred to by | [SeismicLineGeometry.1.2.0](SeismicLineGeometry.1.2.0.md) | NotionalSeismicLineID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |

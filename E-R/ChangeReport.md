@@ -1466,7 +1466,7 @@ Detailed report of changes _after_ [2023-05-05](./_ChangeReports/ChangeReport-20
        will default the list with the first and latest major schema versions. The code for the records is defined via
        the kind, stripped by the minor and patch version numbers, e.g. `osdu:wks:master-data--Wellbore:1.`. The current
        OSDU defaults are provided
-       in [this manifest](../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json).
+       in [this manifest](../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json).
        See also the Schema Usage Guide [Appendix D.5 Schema Version Management/Configuration](../Guides/Chapters/93-OSDU-Schemas.md#appendix-d5-schema-version-managementconfiguration)
     6. **Reservoir Management** related new reference value lists:
        1. [`osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0`](./reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md) _The list of estimated in-place or technical recoverable volume property types. Used by ReservoirEstimatedVolume._
@@ -1559,7 +1559,7 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
 6. **Reference Data**
     1. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../Guides/MigrationGuides/M20/reference-data--ParentMatchingRuleSets.1.0.0.md)
        is extended with definitions how attribute values are to be replaced during successful matches.
-       The [example reference values](../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.2.0.json)
+       The [example reference values](../ReferenceValues/Manifests/reference-data/LOCAL/ParentMatchingRuleSets.1.json)
        are updated.
     2. [AliasNameType](../Guides/MigrationGuides/M20/reference-data--AliasNameType.1.0.0.md) was extended by an External
        Data Services specific value `EDSConnectedSourceIdentifier`.
@@ -1590,7 +1590,7 @@ Detailed report of changes _after_ [2023-08-18](./_ChangeReports/ChangeReport-20
     3. [`osdu:wks:reference-data--FacetRole:1.1.0`](./reference-data/FacetRole.1.1.0.md) got extended with a
        relationship to FacetType to clearly express the business rule, which FacetType the FacetRole is
        qualifying, and which values to be paired in [AbstractFacet](./abstract/AbstractFacet.1.0.0.md). The
-       [reference values](../ReferenceValues/Published/FacetRole.1.1.0.xlsx) are updated with populated
+       [reference values](../ReferenceValues/Published/FacetRole.1.xlsx) are updated with populated
        `FacetTypeID` relationships.
     4. [`osdu:wks:AbstractContactUserProfile:1.0.0`](./abstract/AbstractContactUserProfile.1.0.0.md), a convenience
        schema fragment combining 'by value' AbstractContact with a 'by reference' relationship to UserProfile.

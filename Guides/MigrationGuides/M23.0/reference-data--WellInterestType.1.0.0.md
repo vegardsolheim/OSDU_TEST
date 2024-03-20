@@ -28,7 +28,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--WellInterestType:1.
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Business_Interest)
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
-* &rarr; [Manifest record WellInterestType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellInterestType.1.0.0.json)
+* &rarr; [Manifest record WellInterestType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellInterestType.1.json)
 
 [Back to TOC](#TOC)
 

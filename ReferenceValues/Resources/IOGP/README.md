@@ -260,8 +260,8 @@ By default, EpsgManifestGenerator will use lookup tables to extract Esri Well Kn
 ## Output
 
 The resulting items are added to the manifest files:
-* [`CoordinateReferenceSystem.1.1.0.json`](Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json)
-* [`CoordinateTransformation.1.1.0.json`](Manifests/reference-data/CoordinateTransformation.1.1.0.json)
+* [`CoordinateReferenceSystem.1.json`](Manifests/reference-data/CoordinateReferenceSystem.1.json)
+* [`CoordinateTransformation.1.json`](Manifests/reference-data/CoordinateTransformation.1.json)
 
 Note that there are interdependencies between the manifests above. The OSDU reference-value `ManifestGenerator.py` on the
 root level of this repository runs a merging and sorting process such that the base CRSs are created/ingested first,

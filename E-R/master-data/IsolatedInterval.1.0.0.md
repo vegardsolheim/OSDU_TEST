@@ -42,6 +42,16 @@ A hydraulic/pressure isolated interval in one or more Wellbores that functions t
 
 ## Outgoing Relationships for IsolatedInterval
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.1.0.png) |
+
+</details>
+
 ![IsolatedInterval](../_diagrams/master-data/IsolatedInterval.1.0.0.png)
 
 
@@ -237,6 +247,22 @@ A hydraulic/pressure isolated interval in one or more Wellbores that functions t
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | ReportingEntityID | one |  |
+| Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | ReportingEntityID | one |  |
+| Referred to by | [IsolatedInterval.1.1.0](IsolatedInterval.1.1.0.md) | IsolatedIntervalID | one |  |
+| Referred to by | [IsolatedInterval.1.2.0](IsolatedInterval.1.2.0.md) | IsolatedIntervalID | one |  |
+| Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | ReportingEntityID | one |  |
+| Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
+| Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
+| Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# IsolatedInterval.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
@@ -247,21 +273,13 @@ A hydraulic/pressure isolated interval in one or more Wellbores that functions t
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | ReportingEntityID | one |  |
-| Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [IsolatedInterval.1.1.0](IsolatedInterval.1.1.0.md) | IsolatedIntervalID | one |  |
-| Referred to by | [IsolatedInterval.1.2.0](IsolatedInterval.1.2.0.md) | IsolatedIntervalID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | ReportingEntityID | one |  |
-| Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
-| Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
-| Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

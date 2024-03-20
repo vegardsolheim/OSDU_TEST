@@ -37,7 +37,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ObligationType:1.0.
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract_Provision_Condition)
-* &rarr; [Manifest record ObligationType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ObligationType.1.0.0.json)
+* &rarr; [Manifest record ObligationType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ObligationType.1.json)
 
 [Back to TOC](#TOC)
 

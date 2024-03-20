@@ -37,6 +37,17 @@ System-level object containing business and technical metadata for an external O
 
 ## Outgoing Relationships for ConnectedSourceRegistryEntry
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.1.0.png) |
+| ![AbstractProjectActivity](../_diagrams/FragmentRelations/AbstractProjectActivity.1.1.0.png) |
+
+</details>
+
 ![ConnectedSourceRegistryEntry](../_diagrams/master-data/ConnectedSourceRegistryEntry.1.2.0.png)
 
 
@@ -243,18 +254,26 @@ System-level object containing business and technical metadata for an external O
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | ConnectedSourceRegistryEntryID | one |  |
+| Referred to by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | DatasetProperties.ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.0.0](ConnectedSourceDataJob.1.0.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.1.0](ConnectedSourceDataJob.1.1.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.2.0](ConnectedSourceDataJob.1.2.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.3.0](ConnectedSourceDataJob.1.3.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.4.0](ConnectedSourceDataJob.1.4.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.5.0](ConnectedSourceDataJob.1.5.0.md) | ConnectedSourceRegistryEntryID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# ConnectedSourceRegistryEntry.1.2.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |

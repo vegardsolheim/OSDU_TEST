@@ -28,7 +28,7 @@ Changes between [osdu:wks:reference-data--VerticalMeasurementPath:1.0.1](../../.
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record VerticalMeasurementPath.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementPath.1.0.1.json)
+* [Manifest record VerticalMeasurementPath.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementPath.1.json)
 
 [Back to TOC](#TOC)
 

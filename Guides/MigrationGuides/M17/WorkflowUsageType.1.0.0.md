@@ -64,8 +64,8 @@ Changes between [osdu:wks:reference-data--WorkflowUsageType:1.0.0](../../../E-R/
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook WorkflowUsageType.1.0.1.xlsx](../../../ReferenceValues/Published/WorkflowUsageType.1.0.1.xlsx)
-* [Manifest record WorkflowUsageType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WorkflowUsageType.1.0.1.json)
+* [Reference value workbook WorkflowUsageType.1.0.1.xlsx](../../../ReferenceValues/Published/WorkflowUsageType.1.xlsx)
+* [Manifest record WorkflowUsageType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WorkflowUsageType.1.json)
 
 [Back to TOC](#TOC)
 

@@ -27,6 +27,17 @@ An External Component aka Jewellery is any equipment attached to the outside of 
 
 ## Outgoing Relationships for TubularExternalComponent
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.2.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![TubularExternalComponent](../_diagrams/work-product-component/TubularExternalComponent.1.1.0.png)
 
 
@@ -231,7 +242,7 @@ An External Component aka Jewellery is any equipment attached to the outside of 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# TubularExternalComponent.1.1.0 Usage
+# TubularExternalComponent.1.1.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

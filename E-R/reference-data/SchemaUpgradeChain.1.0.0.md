@@ -11,7 +11,7 @@ Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to whic
 * First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [SchemaUpgradeChain.1.0.0.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx)
+* Reference value workbook [SchemaUpgradeChain.1.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx)
 * **Migration Guide (M23.1)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--SchemaUpgradeChain.1.0.0.md)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--SchemaUpgradeChain.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--SchemaUpgradeChain.1.0.0.md)
@@ -32,6 +32,16 @@ Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to whic
 
 
 ## Outgoing Relationships for SchemaUpgradeChain
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![SchemaUpgradeChain](../_diagrams/reference-data/SchemaUpgradeChain.1.0.0.png)
 
@@ -137,13 +147,13 @@ Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to whic
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SchemaUpgradeChain.1.0.0
+# Reference Values for SchemaUpgradeChain
 
 * Status: Authoring
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 515 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SchemaUpgradeChain](../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SchemaUpgradeChain.1.0.0.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SchemaUpgradeChain](../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json).
+* Link to the reference value workbook for &rarr; [SchemaUpgradeChain.1.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SchemaUpgradeChain:`|Code|Name|Alias|Description|SchemaUpgradeSpecificationIDs|SourceKinds[]|Source|CommitDate|SchemaUpgradeSpecificationIDs[]|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -255,16 +265,17 @@ Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to whic
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# SchemaUpgradeChain.1.0.0 Usage
+# SchemaUpgradeChain.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

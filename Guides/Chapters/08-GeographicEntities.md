@@ -37,7 +37,7 @@ these objects to have a geographic polygon for mapping.
 ## 8.2 Geographic Reference Data
 
 Many of the geographic entities have a property type to categorize them.
-The [`reference-data--GeoPoliticalEntityType`](../../E-R/reference-data/GeoPoliticalEntityType.1.0.0.md#reference-values-for-geopoliticalentitytype100)
+The [`reference-data--GeoPoliticalEntityType`](../../E-R/reference-data/GeoPoliticalEntityType.1.0.0.md#reference-values-for-geopoliticalentitytype)
 offers a number of codes. The governance is OPEN, meaning that operators can extend the list.
 
 ## 8.3 GeoContexts

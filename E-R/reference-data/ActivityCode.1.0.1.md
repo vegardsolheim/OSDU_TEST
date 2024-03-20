@@ -11,7 +11,7 @@ A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition del
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [ActivityCode.1.0.1.xlsx](../../ReferenceValues/Published/ActivityCode.1.0.1.xlsx)
+* Reference value workbook [ActivityCode.1.xlsx](../../ReferenceValues/Published/ActivityCode.1.xlsx)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--ActivityCode:1.0.0` &rarr; `osdu:wks:reference-data--ActivityCode:1.0.1`](../../Guides/MigrationGuides/M17/ActivityCode.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ActivityCode.1.0.1.xlsx](../../Proposals/reference-data/schema-ActivityCode.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ActivityCode.1.0.1.json](../../Authoring/reference-data/ActivityCode.1.0.1.json)
@@ -26,6 +26,16 @@ A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition del
 
 
 ## Outgoing Relationships for ActivityCode
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![ActivityCode](../_diagrams/reference-data/ActivityCode.1.0.1.png)
 
@@ -130,13 +140,13 @@ A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition del
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ActivityCode.1.0.1
+# Reference Values for ActivityCode
 
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 7394 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ActivityCode](../../ReferenceValues/Manifests/reference-data/OPEN/ActivityCode.1.0.1.json).
-* Link to the reference value workbook for &rarr; [ActivityCode.1.0.1.xlsx](../../ReferenceValues/Published/ActivityCode.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [ActivityCode](../../ReferenceValues/Manifests/reference-data/OPEN/ActivityCode.1.json).
+* Link to the reference value workbook for &rarr; [ActivityCode.1.xlsx](../../ReferenceValues/Published/ActivityCode.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ActivityCode:`|Code|Name|Alias|Description|ActivityLevelID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -252,32 +262,41 @@ A list of hierarchical Well Operations Reporting Codes. OSDU Data Definition del
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [ActivityPlan.1.0.0](../master-data/ActivityPlan.1.0.0.md) | WellPlanningActivities[].ActivityCodeID | many (as array) |  |
-| Referred to by | [ActivityPlan.1.1.0](../master-data/ActivityPlan.1.1.0.md) | WellPlanningActivities[].ActivityCodeID | many (as array) |  |
-| Referred to by | [ActivityPlan.1.2.0](../master-data/ActivityPlan.1.2.0.md) | WellPlanningActivities[].ActivityCodeID | many (as array) |  |
+| Referred to by | [ActivityPlan.1.0.0](../master-data/ActivityPlan.1.0.0.md) | WellPlanningActivities[].ActivityCodeID | one |  |
+| Referred to by | [ActivityPlan.1.1.0](../master-data/ActivityPlan.1.1.0.md) | WellPlanningActivities[].ActivityCodeID | one |  |
+| Referred to by | [ActivityPlan.1.2.0](../master-data/ActivityPlan.1.2.0.md) | WellPlanningActivities[].ActivityCodeID | one |  |
+| Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | DrillActivity[].ActivityCodeID | one |  |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | DrillActivity[].ActivityCodeID | one | Deprecated |
+| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | OperationsActivity[].ActivityCodeID | one |  |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | DrillActivity[].ActivityCodeID | one | Deprecated |
+| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | OperationsActivity[].ActivityCodeID | one |  |
+| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | DrillActivity[].ActivityCodeID | one | Deprecated |
+| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | OperationsActivity[].ActivityCodeID | one |  |
+| Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | DrillActivity[].ActivityCodeID | one | Deprecated |
+| Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | OperationsActivity[].ActivityCodeID | one |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].ActivityCodeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# ActivityCode.1.0.1 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | DrillActivity[].ActivityCodeID | many (as array) |  |
-| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | DrillActivity[].ActivityCodeID | many (as array) |  |
-| Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | OperationsActivity[].ActivityCodeID | many (as array) |  |
-| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | DrillActivity[].ActivityCodeID | many (as array) |  |
-| Referred to by | [OperationsReport.1.2.0](../master-data/OperationsReport.1.2.0.md) | OperationsActivity[].ActivityCodeID | many (as array) |  |
-| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | DrillActivity[].ActivityCodeID | many (as array) |  |
-| Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | OperationsActivity[].ActivityCodeID | many (as array) |  |
-| Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | DrillActivity[].ActivityCodeID | many (as array) |  |
-| Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | OperationsActivity[].ActivityCodeID | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].ActivityCodeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

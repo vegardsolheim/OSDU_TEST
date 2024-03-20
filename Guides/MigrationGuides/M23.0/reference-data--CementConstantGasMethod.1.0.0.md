@@ -24,8 +24,8 @@ Content changes (schema unchanged) [osdu:wks:reference-data--CementConstantGasMe
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [Reference value workbook CementConstantGasMethod.1.0.0.xlsx](../../../ReferenceValues/Published/CementConstantGasMethod.1.0.0.xlsx)
-* &rarr; [Manifest record CementConstantGasMethod.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/CementConstantGasMethod.1.0.0.json)
+* &rarr; [Reference value workbook CementConstantGasMethod.1.0.0.xlsx](../../../ReferenceValues/Published/CementConstantGasMethod.1.xlsx)
+* &rarr; [Manifest record CementConstantGasMethod.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/CementConstantGasMethod.1.json)
 
 [Back to TOC](#TOC)
 

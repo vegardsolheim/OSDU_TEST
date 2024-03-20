@@ -11,7 +11,7 @@ The technology used to support the base of the Plug slurry.
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementPlugBaseSupportType.1.0.0.xlsx](../../ReferenceValues/Published/CementPlugBaseSupportType.1.0.0.xlsx)
+* Reference value workbook [CementPlugBaseSupportType.1.xlsx](../../ReferenceValues/Published/CementPlugBaseSupportType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementPlugBaseSupportType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementPlugBaseSupportType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementPlugBaseSupportType.1.0.0.json](../../Authoring/reference-data/CementPlugBaseSupportType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementPlugBaseSupportType.1.0.0.json](../../Generated/reference-data/CementPlugBaseSupportType.1.0.0.json)
@@ -25,6 +25,16 @@ The technology used to support the base of the Plug slurry.
 
 
 ## Outgoing Relationships for CementPlugBaseSupportType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![CementPlugBaseSupportType](../_diagrams/reference-data/CementPlugBaseSupportType.1.0.0.png)
 
@@ -128,13 +138,13 @@ The technology used to support the base of the Plug slurry.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementPlugBaseSupportType.1.0.0
+# Reference Values for CementPlugBaseSupportType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementPlugBaseSupportType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPlugBaseSupportType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementPlugBaseSupportType.1.0.0.xlsx](../../ReferenceValues/Published/CementPlugBaseSupportType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementPlugBaseSupportType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPlugBaseSupportType.1.json).
+* Link to the reference value workbook for &rarr; [CementPlugBaseSupportType.1.xlsx](../../ReferenceValues/Published/CementPlugBaseSupportType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementPlugBaseSupportType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -154,14 +164,23 @@ The technology used to support the base of the Plug slurry.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | PlugBaseSupportTypeID | one |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | PlugBaseSupportTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# CementPlugBaseSupportType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

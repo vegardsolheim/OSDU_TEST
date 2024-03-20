@@ -34,6 +34,16 @@ An interface between two geological objects, such as horizons and faults. It is 
 
 ## Outgoing Relationships for BoundaryFeature
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+
+</details>
+
 ![BoundaryFeature](../_diagrams/master-data/BoundaryFeature.1.1.0.png)
 
 
@@ -194,6 +204,20 @@ An interface between two geological objects, such as horizons and faults. It is 
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md) | FeatureID | one |  |
 | Referred to by | [AbstractInterpretation.1.1.0](../abstract/AbstractInterpretation.1.1.0.md) | FeatureID | one |  |
+| Referred to by | [FluidBoundaryInterpretation.1.0.0](../work-product-component/FluidBoundaryInterpretation.1.0.0.md) | FeatureID | one |  |
+| Referred to by | [FluidBoundaryInterpretation.1.1.0](../work-product-component/FluidBoundaryInterpretation.1.1.0.md) | FeatureID | one |  |
+| Referred to by | [FluidBoundaryInterpretation.1.2.0](../work-product-component/FluidBoundaryInterpretation.1.2.0.md) | FeatureID | one |  |
+| Referred to by | [LocalBoundaryFeature.1.0.0](../work-product-component/LocalBoundaryFeature.1.0.0.md) | BoundaryFeatureID | one |  |
+| Referred to by | [LocalBoundaryFeature.1.1.0](../work-product-component/LocalBoundaryFeature.1.1.0.md) | BoundaryFeatureID | one |  |
+| Referred to by | [LocalBoundaryFeature.1.2.0](../work-product-component/LocalBoundaryFeature.1.2.0.md) | BoundaryFeatureID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# BoundaryFeature.1.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
@@ -204,16 +228,10 @@ An interface between two geological objects, such as horizons and faults. It is 
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [FluidBoundaryInterpretation.1.0.0](../work-product-component/FluidBoundaryInterpretation.1.0.0.md) | FeatureID | one |  |
-| Referred to by | [FluidBoundaryInterpretation.1.1.0](../work-product-component/FluidBoundaryInterpretation.1.1.0.md) | FeatureID | one |  |
-| Referred to by | [FluidBoundaryInterpretation.1.2.0](../work-product-component/FluidBoundaryInterpretation.1.2.0.md) | FeatureID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [LocalBoundaryFeature.1.0.0](../work-product-component/LocalBoundaryFeature.1.0.0.md) | BoundaryFeatureID | one |  |
-| Referred to by | [LocalBoundaryFeature.1.1.0](../work-product-component/LocalBoundaryFeature.1.1.0.md) | BoundaryFeatureID | one |  |
-| Referred to by | [LocalBoundaryFeature.1.2.0](../work-product-component/LocalBoundaryFeature.1.2.0.md) | BoundaryFeatureID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

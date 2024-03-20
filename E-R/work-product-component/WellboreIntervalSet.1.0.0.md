@@ -39,6 +39,17 @@ Define the geologic unit (including stratigraphic units) or fluid intervals alon
 
 ## Outgoing Relationships for WellboreIntervalSet
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.0.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.0.0.png) |
+
+</details>
+
 ![WellboreIntervalSet](../_diagrams/work-product-component/WellboreIntervalSet.1.0.0.png)
 
 
@@ -270,7 +281,7 @@ Define the geologic unit (including stratigraphic units) or fluid intervals alon
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# WellboreIntervalSet.1.0.0 Usage
+# WellboreIntervalSet.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

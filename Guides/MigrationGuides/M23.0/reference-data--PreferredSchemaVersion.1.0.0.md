@@ -1187,8 +1187,8 @@ no upgrade resources can be provided.
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [Reference value workbook PreferredSchemaVersion.1.0.0.xlsx](../../../ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx)
-* &rarr; [Manifest record PreferredSchemaVersion.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json)
+* &rarr; [Reference value workbook PreferredSchemaVersion.1.0.0.xlsx](../../../ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx)
+* &rarr; [Manifest record PreferredSchemaVersion.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json)
 
 [Back to TOC](#TOC)
 

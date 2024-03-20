@@ -8,17 +8,20 @@ from Scripts.Logger import Logger
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.ManifestGenerator import ManifestGenerator, ReferenceCatalogs, RvConstants
 
+
 class PreferredSchemaVersion(object):
-    PREFERRED_SCHEMA_VERSION = 'PreferredSchemaVersion.1.0.0'
-    PREFERRED_SCHEMA_VERSION_MANIFEST = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                                     *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE,
-                                                     'LOCAL', f'{PREFERRED_SCHEMA_VERSION}.json')
-    PREFERRED_SCHEMA_VERSION_WORKBOOK = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                                     RvConstants.AUTHORING, f'{PREFERRED_SCHEMA_VERSION}.xlsx')
+    PREFERRED_SCHEMA_VERSION = 'PreferredSchemaVersion.1'
+    PREFERRED_SCHEMA_VERSION_MANIFEST = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                                         *Constants.MANIFESTS_FOLDER,
+                                                         Constants.REFERENCE_DATA_GROUP_TYPE,
+                                                         'LOCAL', f'{PREFERRED_SCHEMA_VERSION}.json'))
+    PREFERRED_SCHEMA_VERSION_WORKBOOK = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                                         RvConstants.AUTHORING, f'{PREFERRED_SCHEMA_VERSION}.xlsx'))
 
     COLUMNS = ['Name', 'Description', 'Code',
                EntityDependencies.MIN_KIND_VER, EntityDependencies.MAX_KIND_VER, EntityDependencies.PRF_KIND_VER,
                EntityDependencies.PREFERRED_MAJOR]
+
     def __init__(self):
         self.__header_row = -1
         self.__header_lut = {}
@@ -29,7 +32,8 @@ class PreferredSchemaVersion(object):
 
         EntityDependencies.reset()
         defaults = EntityDependencies.preferred_schema_version_defaults()
-        previous_records = ReferenceCatalogs.load_manifest_records(PreferredSchemaVersion.PREFERRED_SCHEMA_VERSION_MANIFEST)
+        previous_records = (
+            ReferenceCatalogs.load_manifest_records(PreferredSchemaVersion.PREFERRED_SCHEMA_VERSION_MANIFEST))
         lut = {}
         for i, record in enumerate(previous_records):
             code = record.get(Constants.SYS_DATA, {}).get('Code')
@@ -110,6 +114,6 @@ class PreferredSchemaVersion(object):
             try:
                 self.__wb.save(self.__wb_path)
                 Logger.log_error_or_warning(f'Updated {self.__wb_path}\n'
-                                            f'Please run "Reference Values" manifest regeneration.' )
+                                            f'Please run "Reference Values" manifest regeneration.')
             except PermissionError:
                 Logger.log_error_or_warning(f'Error: no permission to write {self.__wb_path} - file opened in Excel?')

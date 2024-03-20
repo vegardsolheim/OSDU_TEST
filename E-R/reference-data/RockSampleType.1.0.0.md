@@ -11,7 +11,7 @@ The classification of rock samples.
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [RockSampleType.1.0.0.xlsx](../../ReferenceValues/Published/RockSampleType.1.0.0.xlsx)
+* Reference value workbook [RockSampleType.1.xlsx](../../ReferenceValues/Published/RockSampleType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-RockSampleType.1.0.0.xlsx](../../Proposals/reference-data/schema-RockSampleType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockSampleType.1.0.0.json](../../Authoring/reference-data/RockSampleType.1.0.0.json)
 * Link to &rarr; [Generated Schema RockSampleType.1.0.0.json](../../Generated/reference-data/RockSampleType.1.0.0.json)
@@ -25,6 +25,16 @@ The classification of rock samples.
 
 
 ## Outgoing Relationships for RockSampleType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![RockSampleType](../_diagrams/reference-data/RockSampleType.1.0.0.png)
 
@@ -128,13 +138,13 @@ The classification of rock samples.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for RockSampleType.1.0.0
+# Reference Values for RockSampleType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 25 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [RockSampleType](../../ReferenceValues/Manifests/reference-data/OPEN/RockSampleType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [RockSampleType.1.0.0.xlsx](../../ReferenceValues/Published/RockSampleType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [RockSampleType](../../ReferenceValues/Manifests/reference-data/OPEN/RockSampleType.1.json).
+* Link to the reference value workbook for &rarr; [RockSampleType.1.xlsx](../../ReferenceValues/Published/RockSampleType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--RockSampleType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -172,12 +182,24 @@ The classification of rock samples.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleTypeID | one |  |
+| Referred to by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | SampleTypeID | one |  |
+| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# RockSampleType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -185,9 +207,6 @@ The classification of rock samples.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleTypeID | one |  |
-| Referred to by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | SampleTypeID | one |  |
-| Referred to by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SampleTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

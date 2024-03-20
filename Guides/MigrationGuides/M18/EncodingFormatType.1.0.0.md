@@ -24,8 +24,8 @@ Changes between [osdu:wks:reference-data--EncodingFormatType:1.0.0](../../../E-R
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook EncodingFormatType.1.0.0.xlsx](../../../ReferenceValues/Published/EncodingFormatType.1.0.0.xlsx)
-* [Manifest record EncodingFormatType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/EncodingFormatType.1.0.0.json)
+* [Reference value workbook EncodingFormatType.1.0.0.xlsx](../../../ReferenceValues/Published/EncodingFormatType.1.xlsx)
+* [Manifest record EncodingFormatType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/EncodingFormatType.1.json)
 
 [Back to TOC](#TOC)
 

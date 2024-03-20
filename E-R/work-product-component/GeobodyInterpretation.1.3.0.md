@@ -36,6 +36,17 @@ One of potentially many geobody interpretations as a single consistent descripti
 
 ## Outgoing Relationships for GeobodyInterpretation
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.2.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![GeobodyInterpretation](../_diagrams/work-product-component/GeobodyInterpretation.1.3.0.png)
 
 
@@ -262,6 +273,23 @@ One of potentially many geobody interpretations as a single consistent descripti
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md) | InterpretationID | one |  |
+| Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |  |
+| Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | InterpretationIDs[] | many (as array) |  |
+| Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | InterpretationIDs[] | many (as array) |  |
+| Referred to by | [ReservoirCompartmentInterpretation.1.0.0](ReservoirCompartmentInterpretation.1.0.0.md) | ReservoirCompartmentUnits[].GeologicUnitID | one |  |
+| Referred to by | [ReservoirCompartmentInterpretation.1.1.0](ReservoirCompartmentInterpretation.1.1.0.md) | ReservoirCompartmentUnits[].GeologicUnitID | one |  |
+| Referred to by | [ReservoirCompartmentInterpretation.1.2.0](ReservoirCompartmentInterpretation.1.2.0.md) | ReservoirCompartmentUnits[].GeologicUnitID | one |  |
+| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
+| Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
+| Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# GeobodyInterpretation.1.3.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
@@ -277,24 +305,15 @@ One of potentially many geobody interpretations as a single consistent descripti
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |  |
-| Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | InterpretationIDs[] | many (as array) |  |
-| Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | InterpretationIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
-| Referred to by | [ReservoirCompartmentInterpretation.1.0.0](ReservoirCompartmentInterpretation.1.0.0.md) | ReservoirCompartmentUnits[].GeologicUnitID | many (as array) |  |
-| Referred to by | [ReservoirCompartmentInterpretation.1.1.0](ReservoirCompartmentInterpretation.1.1.0.md) | ReservoirCompartmentUnits[].GeologicUnitID | many (as array) |  |
-| Referred to by | [ReservoirCompartmentInterpretation.1.2.0](ReservoirCompartmentInterpretation.1.2.0.md) | ReservoirCompartmentUnits[].GeologicUnitID | many (as array) |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
-| Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
-| Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

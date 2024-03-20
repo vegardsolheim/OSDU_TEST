@@ -38,6 +38,17 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
 
 ## Outgoing Relationships for StratigraphicColumnRankInterpretation
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.1.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![StratigraphicColumnRankInterpretation](../_diagrams/work-product-component/StratigraphicColumnRankInterpretation.1.2.0.png)
 
 
@@ -243,7 +254,31 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | StratigraphicColumnRankInterpretationID | one |  |
+| Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | StratigraphicUnits.StratigraphicColumnRankInterpretationID | one |  |
+| Referred to by | [GeologicUnitOccurrenceInterpretation.1.0.0](GeologicUnitOccurrenceInterpretation.1.0.0.md) | StratigraphicColumnRankInterpretationID | one |  |
+| Referred to by | [GeologicUnitOccurrenceInterpretation.1.1.0](GeologicUnitOccurrenceInterpretation.1.1.0.md) | StratigraphicColumnRankInterpretationID | one |  |
+| Referred to by | [GeologicUnitOccurrenceInterpretation.1.2.0](GeologicUnitOccurrenceInterpretation.1.2.0.md) | StratigraphicColumnRankInterpretationID | one |  |
+| Referred to by | [StratigraphicColumn.1.0.0](StratigraphicColumn.1.0.0.md) | StratigraphicColumnRankInterpretationSet[] | many (as array) |  |
+| Referred to by | [StratigraphicColumn.1.1.0](StratigraphicColumn.1.1.0.md) | StratigraphicColumnRankInterpretationSet[] | many (as array) |  |
+| Referred to by | [StratigraphicColumn.1.2.0](StratigraphicColumn.1.2.0.md) | StratigraphicColumnRankInterpretationSet[] | many (as array) |  |
+| Referred to by | [VoidageGroupInterpretation.1.0.0](VoidageGroupInterpretation.1.0.0.md) | GeologicUnitOrganizationInterpretationIDs[] | many (as array) |  |
+| Referred to by | [VoidageGroupInterpretation.1.1.0](VoidageGroupInterpretation.1.1.0.md) | GeologicUnitOrganizationInterpretationIDs[] | many (as array) |  |
+| Referred to by | [VoidageGroupInterpretation.1.2.0](VoidageGroupInterpretation.1.2.0.md) | GeologicUnitOrganizationInterpretationIDs[] | many (as array) |  |
+| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | StratigraphicColumnRankInterpretationID | one |  |
+| Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | StratigraphicColumnRankInterpretationID | one |  |
+| Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | StratigraphicColumnRankInterpretationID | one |  |
+| Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | StratigraphicColumnRankInterpretationID | one |  |
+| Referred to by | [WellboreMarkerSet.1.2.1](WellboreMarkerSet.1.2.1.md) | StratigraphicColumnRankInterpretationID | one |  |
+| Referred to by | [WellboreMarkerSet.1.3.0](WellboreMarkerSet.1.3.0.md) | StratigraphicColumnRankInterpretationID | one |  |
+| Referred to by | [WellboreMarkerSet.1.4.0](WellboreMarkerSet.1.4.0.md) | StratigraphicColumnRankInterpretationID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# StratigraphicColumnRankInterpretation.1.2.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
@@ -258,9 +293,6 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GeologicUnitOccurrenceInterpretation.1.0.0](GeologicUnitOccurrenceInterpretation.1.0.0.md) | StratigraphicColumnRankInterpretationID | one |  |
-| Referred to by | [GeologicUnitOccurrenceInterpretation.1.1.0](GeologicUnitOccurrenceInterpretation.1.1.0.md) | StratigraphicColumnRankInterpretationID | one |  |
-| Referred to by | [GeologicUnitOccurrenceInterpretation.1.2.0](GeologicUnitOccurrenceInterpretation.1.2.0.md) | StratigraphicColumnRankInterpretationID | one |  |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -268,22 +300,9 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
-| Referred to by | [StratigraphicColumn.1.0.0](StratigraphicColumn.1.0.0.md) | StratigraphicColumnRankInterpretationSet[] | many (as array) |  |
-| Referred to by | [StratigraphicColumn.1.1.0](StratigraphicColumn.1.1.0.md) | StratigraphicColumnRankInterpretationSet[] | many (as array) |  |
-| Referred to by | [StratigraphicColumn.1.2.0](StratigraphicColumn.1.2.0.md) | StratigraphicColumnRankInterpretationSet[] | many (as array) |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [VoidageGroupInterpretation.1.0.0](VoidageGroupInterpretation.1.0.0.md) | GeologicUnitOrganizationInterpretationIDs[] | many (as array) |  |
-| Referred to by | [VoidageGroupInterpretation.1.1.0](VoidageGroupInterpretation.1.1.0.md) | GeologicUnitOrganizationInterpretationIDs[] | many (as array) |  |
-| Referred to by | [VoidageGroupInterpretation.1.2.0](VoidageGroupInterpretation.1.2.0.md) | GeologicUnitOrganizationInterpretationIDs[] | many (as array) |  |
-| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | StratigraphicColumnRankInterpretationID | one |  |
-| Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | StratigraphicColumnRankInterpretationID | one |  |
-| Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | StratigraphicColumnRankInterpretationID | one |  |
-| Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | StratigraphicColumnRankInterpretationID | one |  |
-| Referred to by | [WellboreMarkerSet.1.2.1](WellboreMarkerSet.1.2.1.md) | StratigraphicColumnRankInterpretationID | one |  |
-| Referred to by | [WellboreMarkerSet.1.3.0](WellboreMarkerSet.1.3.0.md) | StratigraphicColumnRankInterpretationID | one |  |
-| Referred to by | [WellboreMarkerSet.1.4.0](WellboreMarkerSet.1.4.0.md) | StratigraphicColumnRankInterpretationID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

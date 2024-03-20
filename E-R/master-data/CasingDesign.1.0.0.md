@@ -35,6 +35,16 @@ The design of the Casing in a wellbore
 
 ## Outgoing Relationships for CasingDesign
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.0.0.png) |
+
+</details>
+
 ![CasingDesign](../_diagrams/master-data/CasingDesign.1.0.0.png)
 
 
@@ -163,7 +173,7 @@ The design of the Casing in a wellbore
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# CasingDesign.1.0.0 Usage
+# CasingDesign.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

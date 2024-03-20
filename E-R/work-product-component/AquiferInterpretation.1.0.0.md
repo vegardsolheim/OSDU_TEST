@@ -35,6 +35,17 @@ An interpretation of a RockVolumeFeature as water-bearing rocks
 
 ## Outgoing Relationships for AquiferInterpretation
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.0.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.0.0.png) |
+
+</details>
+
 ![AquiferInterpretation](../_diagrams/work-product-component/AquiferInterpretation.1.0.0.png)
 
 
@@ -224,6 +235,17 @@ An interpretation of a RockVolumeFeature as water-bearing rocks
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md) | InterpretationID | one |  |
+| Referred to by | [IjkGridNumericalAquiferRepresentation.1.0.0](IjkGridNumericalAquiferRepresentation.1.0.0.md) | InterpretationID | one |  |
+| Referred to by | [IjkGridNumericalAquiferRepresentation.1.1.0](IjkGridNumericalAquiferRepresentation.1.1.0.md) | InterpretationID | one |  |
+| Referred to by | [IjkGridNumericalAquiferRepresentation.1.2.0](IjkGridNumericalAquiferRepresentation.1.2.0.md) | InterpretationID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# AquiferInterpretation.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
@@ -239,9 +261,6 @@ An interpretation of a RockVolumeFeature as water-bearing rocks
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [IjkGridNumericalAquiferRepresentation.1.0.0](IjkGridNumericalAquiferRepresentation.1.0.0.md) | InterpretationID | one |  |
-| Referred to by | [IjkGridNumericalAquiferRepresentation.1.1.0](IjkGridNumericalAquiferRepresentation.1.1.0.md) | InterpretationID | one |  |
-| Referred to by | [IjkGridNumericalAquiferRepresentation.1.2.0](IjkGridNumericalAquiferRepresentation.1.2.0.md) | InterpretationID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

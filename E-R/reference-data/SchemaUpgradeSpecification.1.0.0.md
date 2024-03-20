@@ -11,7 +11,7 @@ A reference list containing schema upgrade specifications feeding the OSDU schem
 * First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [SchemaUpgradeSpecification.1.0.0.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx)
+* Reference value workbook [SchemaUpgradeSpecification.1.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx)
 * **Migration Guide (M23.1)** [`osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--SchemaUpgradeSpecification.1.0.0.md)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--SchemaUpgradeSpecification.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--SchemaUpgradeSpecification.1.0.0.md)
@@ -32,6 +32,16 @@ A reference list containing schema upgrade specifications feeding the OSDU schem
 
 
 ## Outgoing Relationships for SchemaUpgradeSpecification
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![SchemaUpgradeSpecification](../_diagrams/reference-data/SchemaUpgradeSpecification.1.0.0.png)
 
@@ -141,13 +151,13 @@ A reference list containing schema upgrade specifications feeding the OSDU schem
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SchemaUpgradeSpecification.1.0.0
+# Reference Values for SchemaUpgradeSpecification
 
 * Status: Authoring
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 335 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SchemaUpgradeSpecification](../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SchemaUpgradeSpecification.1.0.0.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SchemaUpgradeSpecification](../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json).
+* Link to the reference value workbook for &rarr; [SchemaUpgradeSpecification.1.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SchemaUpgradeSpecification:`|Code|Name|Alias|Description|ExpectedResults|JoltConfigurations|SourceKind|TargetKind|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -263,12 +273,22 @@ A reference list containing schema upgrade specifications feeding the OSDU schem
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [SchemaUpgradeChain.1.0.0](SchemaUpgradeChain.1.0.0.md) | SchemaUpgradeSpecificationIDs[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# SchemaUpgradeSpecification.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -276,7 +296,6 @@ A reference list containing schema upgrade specifications feeding the OSDU schem
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [SchemaUpgradeChain.1.0.0](SchemaUpgradeChain.1.0.0.md) | SchemaUpgradeSpecificationIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

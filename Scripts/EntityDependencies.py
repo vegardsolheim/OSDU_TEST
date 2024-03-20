@@ -19,6 +19,7 @@ class EntityDependencies(object):
     RELATIONS = 'relations'
     COMPOSITION = 'composition'
     RELATION = 'relation'
+    INHERITED_FROM = 'inherited_from'
     TARGET_GROUP = 'targetGroup'
     TARGET_ENTITY = 'targetEntity'
     NAME = 'name'
@@ -484,6 +485,10 @@ class EntityDependencies(object):
                 else:
                     print(f'{entity} does not have a json schema')
         return new_ed
+
+    @staticmethod
+    def kind_by_entity_key(entity_key: str) -> str:
+        return EntityDependencies.ENTITY_DEPENDENCIES.get(entity_key, {}).get(Constants.SYS_KIND, '')
 
     @staticmethod
     def save_dependencies(dependencies: dict[str, dict]):

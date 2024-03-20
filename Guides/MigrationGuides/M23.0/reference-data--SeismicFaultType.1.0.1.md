@@ -24,7 +24,7 @@ Changes between [osdu:wks:reference-data--SeismicFaultType:1.0.1](../../../E-R/r
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Fault_Type)
-* &rarr; [Manifest record SeismicFaultType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.0.1.json)
+* &rarr; [Manifest record SeismicFaultType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.json)
 
 [Back to TOC](#TOC)
 

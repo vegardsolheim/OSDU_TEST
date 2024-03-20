@@ -41,6 +41,17 @@ Work Product Component describing an individual instance of a wellbore trajector
 
 ## Outgoing Relationships for WellboreTrajectory
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.1.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![WellboreTrajectory](../_diagrams/work-product-component/WellboreTrajectory.1.2.0.png)
 
 
@@ -274,15 +285,39 @@ Work Product Component describing an individual instance of a wellbore trajector
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | WellboreTVDTrajectoryID | one |  |
 | Referred to by | [AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md) | WellboreTVDTrajectoryID | one |  |
+| Referred to by | [CasingDesign.1.0.0](../master-data/CasingDesign.1.0.0.md) | TrajectoryID | one |  |
+| Referred to by | [CasingDesign.1.1.0](../master-data/CasingDesign.1.1.0.md) | TrajectoryID | one |  |
+| Referred to by | [CasingDesign.1.2.0](../master-data/CasingDesign.1.2.0.md) | TrajectoryID | one |  |
+| Referred to by | [PlannedLithology.1.0.0](PlannedLithology.1.0.0.md) | GeologyIntervals[].ReferenceWellboreTrajectoryID | one |  |
+| Referred to by | [PlannedLithology.1.1.0](PlannedLithology.1.1.0.md) | GeologyIntervals[].ReferenceWellboreTrajectoryID | one |  |
+| Referred to by | [PlannedLithology.1.2.0](PlannedLithology.1.2.0.md) | GeologyIntervals[].ReferenceWellboreTrajectoryID | one |  |
+| Referred to by | [PPFGDataset.1.0.0](PPFGDataset.1.0.0.md) | ReferenceWellTrajectoryID | one |  |
+| Referred to by | [PPFGDataset.1.1.0](PPFGDataset.1.1.0.md) | ReferenceWellTrajectoryID | one |  |
+| Referred to by | [PPFGDataset.1.2.0](PPFGDataset.1.2.0.md) | ReferenceWellTrajectoryID | one |  |
+| Referred to by | [SurveyProgram.1.1.0](../master-data/SurveyProgram.1.1.0.md) | SurveySections[].WellboreTrajectoryID | one |  |
+| Referred to by | [SurveyProgram.1.2.0](../master-data/SurveyProgram.1.2.0.md) | SurveySections[].WellboreTrajectoryID | one |  |
+| Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | DefinitiveTrajectoryID | one |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | DefinitiveTrajectoryID | one |  |
+| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | DefinitiveTrajectoryID | one |  |
+| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | DefinitiveTrajectoryID | one |  |
+| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | DefinitiveTrajectoryID | one |  |
+| Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | DefinitiveTrajectoryID | one |  |
+| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | DefinitiveTrajectoryID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | DefinitiveTrajectoryID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WellboreTrajectory.1.2.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [CasingDesign.1.0.0](../master-data/CasingDesign.1.0.0.md) | TrajectoryID | one |  |
-| Referred to by | [CasingDesign.1.1.0](../master-data/CasingDesign.1.1.0.md) | TrajectoryID | one |  |
-| Referred to by | [CasingDesign.1.2.0](../master-data/CasingDesign.1.2.0.md) | TrajectoryID | one |  |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
@@ -295,28 +330,12 @@ Work Product Component describing an individual instance of a wellbore trajector
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PlannedLithology.1.0.0](PlannedLithology.1.0.0.md) | GeologyIntervals[].ReferenceWellboreTrajectoryID | many (as array) |  |
-| Referred to by | [PlannedLithology.1.1.0](PlannedLithology.1.1.0.md) | GeologyIntervals[].ReferenceWellboreTrajectoryID | many (as array) |  |
-| Referred to by | [PlannedLithology.1.2.0](PlannedLithology.1.2.0.md) | GeologyIntervals[].ReferenceWellboreTrajectoryID | many (as array) |  |
-| Referred to by | [PPFGDataset.1.0.0](PPFGDataset.1.0.0.md) | ReferenceWellTrajectoryID | one |  |
-| Referred to by | [PPFGDataset.1.1.0](PPFGDataset.1.1.0.md) | ReferenceWellTrajectoryID | one |  |
-| Referred to by | [PPFGDataset.1.2.0](PPFGDataset.1.2.0.md) | ReferenceWellTrajectoryID | one |  |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [SurveyProgram.1.1.0](../master-data/SurveyProgram.1.1.0.md) | SurveySections[].WellboreTrajectoryID | many (as array) |  |
-| Referred to by | [SurveyProgram.1.2.0](../master-data/SurveyProgram.1.2.0.md) | SurveySections[].WellboreTrajectoryID | many (as array) |  |
-| Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | DefinitiveTrajectoryID | one |  |
-| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | DefinitiveTrajectoryID | one |  |
-| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | DefinitiveTrajectoryID | one |  |
-| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | DefinitiveTrajectoryID | one |  |
-| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | DefinitiveTrajectoryID | one |  |
-| Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | DefinitiveTrajectoryID | one |  |
-| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | DefinitiveTrajectoryID | one |  |
-| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | DefinitiveTrajectoryID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

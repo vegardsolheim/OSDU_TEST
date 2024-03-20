@@ -27,7 +27,7 @@ Changes between [osdu:wks:reference-data--WellBusinessIntention:1.0.0](../../../
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record WellBusinessIntention.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellBusinessIntention.1.0.0.json)
+* [Manifest record WellBusinessIntention.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellBusinessIntention.1.json)
 
 [Back to TOC](#TOC)
 

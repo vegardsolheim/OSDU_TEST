@@ -11,7 +11,7 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [KDirectionType.1.0.0.xlsx](../../ReferenceValues/Published/KDirectionType.1.0.0.xlsx)
+* Reference value workbook [KDirectionType.1.xlsx](../../ReferenceValues/Published/KDirectionType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-KDirectionType.1.0.0.xlsx](../../Proposals/reference-data/schema-KDirectionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema KDirectionType.1.0.0.json](../../Authoring/reference-data/KDirectionType.1.0.0.json)
 * Link to &rarr; [Generated Schema KDirectionType.1.0.0.json](../../Generated/reference-data/KDirectionType.1.0.0.json)
@@ -25,6 +25,16 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 
 
 ## Outgoing Relationships for KDirectionType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![KDirectionType](../_diagrams/reference-data/KDirectionType.1.0.0.png)
 
@@ -128,13 +138,13 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for KDirectionType.1.0.0
+# Reference Values for KDirectionType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [KDirectionType](../../ReferenceValues/Manifests/reference-data/FIXED/KDirectionType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [KDirectionType.1.0.0.xlsx](../../ReferenceValues/Published/KDirectionType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [KDirectionType](../../ReferenceValues/Manifests/reference-data/FIXED/KDirectionType.1.json).
+* Link to the reference value workbook for &rarr; [KDirectionType.1.xlsx](../../ReferenceValues/Published/KDirectionType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--KDirectionType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -151,12 +161,21 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractColumnLayerGridPatch.1.0.0](../abstract/AbstractColumnLayerGridPatch.1.0.0.md) | KDirectionID | one |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# KDirectionType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

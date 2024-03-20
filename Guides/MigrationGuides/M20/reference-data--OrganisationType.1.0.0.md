@@ -35,7 +35,7 @@ Changes between [osdu:wks:reference-data--OrganisationType:1.0.0](../../../E-R/r
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record OrganisationType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/OrganisationType.1.0.0.json)
+* [Manifest record OrganisationType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/OrganisationType.1.json)
 
 [Back to TOC](#TOC)
 

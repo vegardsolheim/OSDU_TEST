@@ -50,8 +50,8 @@ Changes between [osdu:wks:reference-data--QualityDataRule:1.1.0](../../../E-R/re
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook QualityDataRule.1.1.1.xlsx](../../../ReferenceValues/Published/QualityDataRule.1.1.1.xlsx)
-* [Manifest record QualityDataRule.1.1.1.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.1.1.json)
+* [Reference value workbook QualityDataRule.1.1.1.xlsx](../../../ReferenceValues/Published/QualityDataRule.1.xlsx)
+* [Manifest record QualityDataRule.1.1.1.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.json)
 
 [Back to TOC](#TOC)
 

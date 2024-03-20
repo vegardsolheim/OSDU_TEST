@@ -25,8 +25,8 @@ Changes between [osdu:wks:reference-data--DataQualityRuleSet:1.0.0](../../../E-R
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [Reference value workbook DataQualityRuleSet.1.0.1.xlsx](../../../ReferenceValues/Published/DataQualityRuleSet.1.0.1.xlsx)
-* &rarr; [Manifest record DataQualityRuleSet.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/DataQualityRuleSet.1.0.1.json)
+* &rarr; [Reference value workbook DataQualityRuleSet.1.0.1.xlsx](../../../ReferenceValues/Published/DataQualityRuleSet.1.xlsx)
+* &rarr; [Manifest record DataQualityRuleSet.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/DataQualityRuleSet.1.json)
 
 [Back to TOC](#TOC)
 

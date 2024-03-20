@@ -59,11 +59,11 @@ class UoM(object):
     def __init__(self):
         self.mappings = AllEnergisticsMaps()
         directory = os.path.join(Constants.SCHEMA_ROOT, 'ReferenceValues', 'Manifests', 'reference-data', 'OPEN')
-        records = Utility.load_json(os.path.join(directory, 'UnitQuantity.1.0.0.json')).get('ReferenceData', [])
+        records = Utility.load_json(os.path.join(directory, 'UnitQuantity.1.json')).get('ReferenceData', [])
         self.unit_quantity = self.__create_dictionary(records)
-        records = Utility.load_json(os.path.join(directory, 'UnitOfMeasure.1.0.0.json')).get('ReferenceData', [])
+        records = Utility.load_json(os.path.join(directory, 'UnitOfMeasure.1.json')).get('ReferenceData', [])
         self.unit_of_measure = self.__create_dictionary(records)
-        records = Utility.load_json(os.path.join(directory, 'PropertyType.1.0.0.json')).get('ReferenceData', [])
+        records = Utility.load_json(os.path.join(directory, 'PropertyType.1.json')).get('ReferenceData', [])
         self.property_type = self.__create_dictionary(records)
 
     @staticmethod
@@ -525,7 +525,7 @@ class ExxonMobilConfiguration(RootConfiguration):
 
 
 class UoMConfigurations(object):
-    PATH = ['ReferenceValues', 'Manifests', 'reference-data', 'LOCAL', 'UnitOfMeasureConfiguration.1.0.0.json']
+    MANIFEST_PATH = ['ReferenceValues', 'Manifests', 'reference-data', 'LOCAL', 'UnitOfMeasureConfiguration.1.json']
 
     def __init__(self):
         uom = UoM()
@@ -535,12 +535,12 @@ class UoMConfigurations(object):
         records.extend(Utility.load_json(xom_cfg.get_path()).get(Constants.MANIFEST_REF_DATA, []))
         manifest = copy.deepcopy(RootConfiguration.MANIFEST)
         manifest[Constants.MANIFEST_REF_DATA] = records
-        path = os.path.join(Constants.SCHEMA_ROOT, *self.PATH)
+        path = os.path.join(Constants.SCHEMA_ROOT, *self.MANIFEST_PATH)
         Utility.save_json(manifest, path,)
 
     @staticmethod
     def get_commit_date() -> datetime:
-        path = os.path.join(Constants.SCHEMA_ROOT, *UoMConfigurations.PATH)
+        path = os.path.join(Constants.SCHEMA_ROOT, *UoMConfigurations.MANIFEST_PATH)
         min_dt = datetime.datetime.min.replace(tzinfo=pytz.UTC)
         ref_dt = min_dt
         for record in Utility.load_json(path).get(Constants.MANIFEST_REF_DATA, []):

@@ -11,7 +11,7 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [DataRulePurposeType.1.0.0.xlsx](../../ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx)
+* Reference value workbook [DataRulePurposeType.1.xlsx](../../ReferenceValues/Published/DataRulePurposeType.1.xlsx)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--DataRulePurposeType:1.0.0`](../../Guides/MigrationGuides/M19/reference-data--DataRulePurposeType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DataRulePurposeType.1.0.0.xlsx](../../Proposals/reference-data/schema-DataRulePurposeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataRulePurposeType.1.0.0.json](../../Authoring/reference-data/DataRulePurposeType.1.0.0.json)
@@ -26,6 +26,16 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 
 
 ## Outgoing Relationships for DataRulePurposeType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![DataRulePurposeType](../_diagrams/reference-data/DataRulePurposeType.1.0.0.png)
 
@@ -129,13 +139,13 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DataRulePurposeType.1.0.0
+# Reference Values for DataRulePurposeType
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DataRulePurposeType](../../ReferenceValues/Manifests/reference-data/FIXED/DataRulePurposeType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DataRulePurposeType.1.0.0.xlsx](../../ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DataRulePurposeType](../../ReferenceValues/Manifests/reference-data/FIXED/DataRulePurposeType.1.json).
+* Link to the reference value workbook for &rarr; [DataRulePurposeType.1.xlsx](../../ReferenceValues/Published/DataRulePurposeType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DataRulePurposeType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
@@ -152,15 +162,27 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataRules[].DataRulePurposeTypeID | one |  |
+| Referred to by | [DataQualityRuleSet.1.0.0](DataQualityRuleSet.1.0.0.md) | DataRules[].DataRulePurposeTypeID | one |  |
+| Referred to by | [DataQualityRuleSet.1.0.1](DataQualityRuleSet.1.0.1.md) | DataRules[].DataRulePurposeTypeID | one |  |
+| Referred to by | [QualityDataRuleSet.1.0.0](QualityDataRuleSet.1.0.0.md) | DataRules[].DataRulePurposeClass | one |  |
+| Referred to by | [QualityDataRuleSet.2.0.0](QualityDataRuleSet.2.0.0.md) | DataRules[].DataRulePurposeClass | one |  |
+| Referred to by | [QualityDataRuleSet.2.0.1](QualityDataRuleSet.2.0.1.md) | DataRules[].DataRulePurposeClass | one | Deprecated |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# DataRulePurposeType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataRules[].DataRulePurposeTypeID | many (as array) |  |
-| Referred to by | [DataQualityRuleSet.1.0.0](DataQualityRuleSet.1.0.0.md) | DataRules[].DataRulePurposeTypeID | many (as array) |  |
-| Referred to by | [DataQualityRuleSet.1.0.1](DataQualityRuleSet.1.0.1.md) | DataRules[].DataRulePurposeTypeID | many (as array) |  |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -168,9 +190,6 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [QualityDataRuleSet.1.0.0](QualityDataRuleSet.1.0.0.md) | DataRules[].DataRulePurposeClass | many (as array) |  |
-| Referred to by | [QualityDataRuleSet.2.0.0](QualityDataRuleSet.2.0.0.md) | DataRules[].DataRulePurposeClass | many (as array) |  |
-| Referred to by | [QualityDataRuleSet.2.0.1](QualityDataRuleSet.2.0.1.md) | DataRules[].DataRulePurposeClass | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

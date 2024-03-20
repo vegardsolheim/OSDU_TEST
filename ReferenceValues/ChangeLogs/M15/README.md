@@ -120,9 +120,9 @@ defined in a new reference value list `AdditiveRole`. Further context is provide
 A non-trivial upgrade is required; details in the following list:
 
 PPDM revised the description, which requires a patch version increment to
-[`osdu:wks:reference-data--AdditiveType:1.0.1`](../../Manifests/reference-data/OPEN/AdditiveType.1.0.1.json). In addition,
+[`osdu:wks:reference-data--AdditiveType:1.0.1`](../../Manifests/reference-data/OPEN/AdditiveType.1.json). In addition,
 AdditiveType has been split into AdditiveType (a smaller list of non-deprecated codes) and 
-[AdditiveRole](../../Manifests/reference-data/OPEN/AdditiveRole.1.0.0.json) capturing the
+[AdditiveRole](../../Manifests/reference-data/OPEN/AdditiveRole.1.json) capturing the
 role for the additive rather than the type. This causes a more complex upgrade.
 
 Deprecations are listed below:

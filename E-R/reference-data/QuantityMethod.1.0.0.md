@@ -11,7 +11,7 @@ The context as to how a production metric value was captured or created and the 
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [QuantityMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx)
+* Reference value workbook [QuantityMethod.1.xlsx](../../ReferenceValues/Authoring/QuantityMethod.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-QuantityMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-QuantityMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema QuantityMethod.1.0.0.json](../../Authoring/reference-data/QuantityMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema QuantityMethod.1.0.0.json](../../Generated/reference-data/QuantityMethod.1.0.0.json)
@@ -25,6 +25,16 @@ The context as to how a production metric value was captured or created and the 
 
 
 ## Outgoing Relationships for QuantityMethod
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![QuantityMethod](../_diagrams/reference-data/QuantityMethod.1.0.0.png)
 
@@ -128,13 +138,13 @@ The context as to how a production metric value was captured or created and the 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for QuantityMethod.1.0.0
+# Reference Values for QuantityMethod
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [QuantityMethod](../../ReferenceValues/Manifests/reference-data/OPEN/QuantityMethod.1.0.0.json).
-* Link to the reference value workbook for &rarr; [QuantityMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [QuantityMethod](../../ReferenceValues/Manifests/reference-data/OPEN/QuantityMethod.1.json).
+* Link to the reference value workbook for &rarr; [QuantityMethod.1.xlsx](../../ReferenceValues/Authoring/QuantityMethod.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--QuantityMethod:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -155,12 +165,22 @@ The context as to how a production metric value was captured or created and the 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | QuantityMethodIDs[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# QuantityMethod.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -168,7 +188,6 @@ The context as to how a production metric value was captured or created and the 
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | QuantityMethodIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

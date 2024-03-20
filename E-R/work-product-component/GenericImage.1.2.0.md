@@ -34,6 +34,17 @@ A generic image work-product-component, which associates an image dataset, typic
 
 ## Outgoing Relationships for GenericImage
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.2.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![GenericImage](../_diagrams/work-product-component/GenericImage.1.2.0.png)
 
 
@@ -225,7 +236,7 @@ A generic image work-product-component, which associates an image dataset, typic
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# GenericImage.1.2.0 Usage
+# GenericImage.1.2.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

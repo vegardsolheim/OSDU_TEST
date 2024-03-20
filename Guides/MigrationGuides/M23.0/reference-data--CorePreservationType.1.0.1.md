@@ -30,7 +30,7 @@ Changes between [osdu:wks:reference-data--CorePreservationType:1.0.1](../../../E
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Core_Preservation_Method)
-* &rarr; [Manifest record CorePreservationType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.0.1.json)
+* &rarr; [Manifest record CorePreservationType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.json)
 
 [Back to TOC](#TOC)
 

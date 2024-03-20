@@ -35,6 +35,16 @@ An 'arc' establishing a link between ActivityTemplate output and input parameter
 
 ## Outgoing Relationships for ActivityTemplateArc
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.0.0.png) |
+
+</details>
+
 ![ActivityTemplateArc](../_diagrams/master-data/ActivityTemplateArc.1.0.0.png)
 
 
@@ -167,7 +177,7 @@ An 'arc' establishing a link between ActivityTemplate output and input parameter
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# ActivityTemplateArc.1.0.0 Usage
+# ActivityTemplateArc.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

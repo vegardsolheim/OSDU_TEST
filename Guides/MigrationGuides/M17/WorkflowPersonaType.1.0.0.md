@@ -65,8 +65,8 @@ Changes between [osdu:wks:reference-data--WorkflowPersonaType:1.0.0](../../../E-
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook WorkflowPersonaType.1.0.1.xlsx](../../../ReferenceValues/Published/WorkflowPersonaType.1.0.1.xlsx)
-* [Manifest record WorkflowPersonaType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WorkflowPersonaType.1.0.1.json)
+* [Reference value workbook WorkflowPersonaType.1.0.1.xlsx](../../../ReferenceValues/Published/WorkflowPersonaType.1.xlsx)
+* [Manifest record WorkflowPersonaType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WorkflowPersonaType.1.json)
 
 [Back to TOC](#TOC)
 

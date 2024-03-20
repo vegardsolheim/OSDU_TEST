@@ -97,11 +97,12 @@ class CommunityRepo(object):
         self.__latest_m_tag = None
         self.ok = False
         self.url = 'No remote URL'
-        if path is None:
-            path = os.getenv('COMMUNITY_SCHEMA_REPO')
-        if path is not None:
+        self.path = path
+        if self.path is None:
+            self.path = os.getenv('COMMUNITY_SCHEMA_REPO')
+        if self.path is not None:
             Logger.stage_info_push('Fetching Community GitLab Repo - this can take a long time, please be patient!')
-            self.community_repo = Repo(path)
+            self.community_repo = Repo(self.path)
             self.master = self.community_repo.heads.master
             self.index = IndexFile(self.community_repo)
             self.master.checkout(force=True)

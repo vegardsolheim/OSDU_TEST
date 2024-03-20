@@ -11,7 +11,7 @@ Analytical method used by laboratory to complete soil gas analysis testing
 * First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [SoilGasAnalysisType.1.0.0.xlsx](../../ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx)
+* Reference value workbook [SoilGasAnalysisType.1.xlsx](../../ReferenceValues/Published/SoilGasAnalysisType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SoilGasAnalysisType.1.0.0.xlsx](../../Proposals/reference-data/schema-SoilGasAnalysisType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SoilGasAnalysisType.1.0.0.json](../../Authoring/reference-data/SoilGasAnalysisType.1.0.0.json)
 * Link to &rarr; [Generated Schema SoilGasAnalysisType.1.0.0.json](../../Generated/reference-data/SoilGasAnalysisType.1.0.0.json)
@@ -25,6 +25,16 @@ Analytical method used by laboratory to complete soil gas analysis testing
 
 
 ## Outgoing Relationships for SoilGasAnalysisType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![SoilGasAnalysisType](../_diagrams/reference-data/SoilGasAnalysisType.1.0.0.png)
 
@@ -128,13 +138,13 @@ Analytical method used by laboratory to complete soil gas analysis testing
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SoilGasAnalysisType.1.0.0
+# Reference Values for SoilGasAnalysisType
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 28 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SoilGasAnalysisType](../../ReferenceValues/Manifests/reference-data/LOCAL/SoilGasAnalysisType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SoilGasAnalysisType.1.0.0.xlsx](../../ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SoilGasAnalysisType](../../ReferenceValues/Manifests/reference-data/LOCAL/SoilGasAnalysisType.1.json).
+* Link to the reference value workbook for &rarr; [SoilGasAnalysisType.1.xlsx](../../ReferenceValues/Published/SoilGasAnalysisType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SoilGasAnalysisType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -175,12 +185,23 @@ Analytical method used by laboratory to complete soil gas analysis testing
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [SoilGasMonitoring.1.0.0](../work-product-component/SoilGasMonitoring.1.0.0.md) | AnalysisMethodID | one |  |
+| Referred to by | [SoilGasMonitoring.1.1.0](../work-product-component/SoilGasMonitoring.1.1.0.md) | AnalysisMethodID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# SoilGasAnalysisType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -188,8 +209,6 @@ Analytical method used by laboratory to complete soil gas analysis testing
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [SoilGasMonitoring.1.0.0](../work-product-component/SoilGasMonitoring.1.0.0.md) | AnalysisMethodID | one |  |
-| Referred to by | [SoilGasMonitoring.1.1.0](../work-product-component/SoilGasMonitoring.1.1.0.md) | AnalysisMethodID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

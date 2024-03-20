@@ -27,7 +27,7 @@ Changes between [osdu:wks:reference-data--SidewallCoreType:1.0.1](../../../E-R/r
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record SidewallCoreType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.0.1.json)
+* [Manifest record SidewallCoreType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.json)
 
 [Back to TOC](#TOC)
 

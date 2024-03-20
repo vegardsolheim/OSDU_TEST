@@ -63,13 +63,13 @@ A nested object holding the relationship to a PropertyType by id (uuid) and a de
 | Included by | [AbstractReferencePropertyType.1.0.0](AbstractReferencePropertyType.1.0.0.md) | PropertyType | one |  |
 | Included by | [AbstractReferencePropertyType.1.1.0](AbstractReferencePropertyType.1.1.0.md) | PropertyType | one |  |
 | Included by | [AbstractReferencePropertyType.1.2.0](AbstractReferencePropertyType.1.2.0.md) | PropertyType | one |  |
-| Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].PropertyType | many (as array) |  |
-| Included by | [ActivityTemplate.1.1.0](../master-data/ActivityTemplate.1.1.0.md) | Parameters[].PropertyType | many (as array) |  |
+| Included by | [ActivityTemplate.1.0.0](../master-data/ActivityTemplate.1.0.0.md) | Parameters[].PropertyType | one |  |
+| Included by | [ActivityTemplate.1.1.0](../master-data/ActivityTemplate.1.1.0.md) | Parameters[].PropertyType | one |  |
 | Included by | [FlowTestMeasurementType.1.0.0](../reference-data/FlowTestMeasurementType.1.0.0.md) | PropertyType | one |  |
 | Included by | [LogCurveFamily.1.1.0](../reference-data/LogCurveFamily.1.1.0.md) | PropertyType | one |  |
 | Included by | [LogCurveType.1.1.0](../reference-data/LogCurveType.1.1.0.md) | PropertyType | one |  |
 | Included by | [ProductionPropertyType.1.0.0](../reference-data/ProductionPropertyType.1.0.0.md) | PropertyType | one |  |
-| Included by | [UnitOfMeasureConfiguration.1.0.0](../reference-data/UnitOfMeasureConfiguration.1.0.0.md) | Configurations[].PropertyType | many (as array) |  |
+| Included by | [UnitOfMeasureConfiguration.1.0.0](../reference-data/UnitOfMeasureConfiguration.1.0.0.md) | Configurations[].PropertyType | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

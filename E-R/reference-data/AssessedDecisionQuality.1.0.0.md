@@ -11,7 +11,7 @@ It is a measure of how well a decision is made, taking into account factors such
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [AssessedDecisionQuality.1.0.0.xlsx](../../ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx)
+* Reference value workbook [AssessedDecisionQuality.1.xlsx](../../ReferenceValues/Authoring/AssessedDecisionQuality.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-AssessedDecisionQuality.1.0.0.xlsx](../../Proposals/reference-data/schema-AssessedDecisionQuality.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AssessedDecisionQuality.1.0.0.json](../../Authoring/reference-data/AssessedDecisionQuality.1.0.0.json)
 * Link to &rarr; [Generated Schema AssessedDecisionQuality.1.0.0.json](../../Generated/reference-data/AssessedDecisionQuality.1.0.0.json)
@@ -25,6 +25,16 @@ It is a measure of how well a decision is made, taking into account factors such
 
 
 ## Outgoing Relationships for AssessedDecisionQuality
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![AssessedDecisionQuality](../_diagrams/reference-data/AssessedDecisionQuality.1.0.0.png)
 
@@ -128,13 +138,13 @@ It is a measure of how well a decision is made, taking into account factors such
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for AssessedDecisionQuality.1.0.0
+# Reference Values for AssessedDecisionQuality
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [AssessedDecisionQuality](../../ReferenceValues/Manifests/reference-data/OPEN/AssessedDecisionQuality.1.0.0.json).
-* Link to the reference value workbook for &rarr; [AssessedDecisionQuality.1.0.0.xlsx](../../ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [AssessedDecisionQuality](../../ReferenceValues/Manifests/reference-data/OPEN/AssessedDecisionQuality.1.json).
+* Link to the reference value workbook for &rarr; [AssessedDecisionQuality.1.xlsx](../../ReferenceValues/Authoring/AssessedDecisionQuality.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--AssessedDecisionQuality:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
@@ -151,12 +161,21 @@ It is a measure of how well a decision is made, taking into account factors such
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractDecisionQualityElement.1.0.0](../abstract/AbstractDecisionQualityElement.1.0.0.md) | AssessmentID | one |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# AssessedDecisionQuality.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

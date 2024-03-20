@@ -35,6 +35,17 @@ A group of several reservoir compartments which can be associated to RockFluidOr
 
 ## Outgoing Relationships for VoidageGroupInterpretation
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.2.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![VoidageGroupInterpretation](../_diagrams/work-product-component/VoidageGroupInterpretation.1.2.0.png)
 
 
@@ -244,7 +255,7 @@ A group of several reservoir compartments which can be associated to RockFluidOr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# VoidageGroupInterpretation.1.2.0 Usage
+# VoidageGroupInterpretation.1.2.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

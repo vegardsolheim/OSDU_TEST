@@ -11,7 +11,7 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Reference value workbook [ReasonTripType.1.0.0.xlsx](../../ReferenceValues/Published/ReasonTripType.1.0.0.xlsx)
+* Reference value workbook [ReasonTripType.1.xlsx](../../ReferenceValues/Published/ReasonTripType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ReasonTripType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReasonTripType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReasonTripType.1.0.0.json](../../Authoring/reference-data/ReasonTripType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReasonTripType.1.0.0.json](../../Generated/reference-data/ReasonTripType.1.0.0.json)
@@ -25,6 +25,16 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 
 
 ## Outgoing Relationships for ReasonTripType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![ReasonTripType](../_diagrams/reference-data/ReasonTripType.1.0.0.png)
 
@@ -128,13 +138,13 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ReasonTripType.1.0.0
+# Reference Values for ReasonTripType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 20 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ReasonTripType](../../ReferenceValues/Manifests/reference-data/OPEN/ReasonTripType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ReasonTripType.1.0.0.xlsx](../../ReferenceValues/Published/ReasonTripType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ReasonTripType](../../ReferenceValues/Manifests/reference-data/OPEN/ReasonTripType.1.json).
+* Link to the reference value workbook for &rarr; [ReasonTripType.1.xlsx](../../ReferenceValues/Published/ReasonTripType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ReasonTripType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -167,15 +177,24 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | TripReasonID | one |  |
 | Referred to by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | TripReasonID | one |  |
 | Referred to by | [BHARun.1.2.0](../master-data/BHARun.1.2.0.md) | TripReasonID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# ReasonTripType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

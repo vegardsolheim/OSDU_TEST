@@ -12,7 +12,7 @@ DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [QualityDataRule.1.1.1.xlsx](../../ReferenceValues/Published/QualityDataRule.1.1.1.xlsx)
+* Reference value workbook [QualityDataRule.1.xlsx](../../ReferenceValues/Published/QualityDataRule.1.xlsx)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--QualityDataRule:1.1.1`](../../Guides/MigrationGuides/M23.0/reference-data--QualityDataRule.1.1.1.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--QualityDataRule:1.1.0` &rarr; `osdu:wks:reference-data--QualityDataRule:1.1.1`](../../Guides/MigrationGuides/M19/reference-data--QualityDataRule.1.1.0.md)
 * Link to &rarr; Proposal workbook [schema-QualityDataRule.1.1.1.xlsx](../../Proposals/reference-data/schema-QualityDataRule.1.1.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -29,6 +29,16 @@ DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule
 
 
 ## Outgoing Relationships for QualityDataRule
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![QualityDataRule](../_diagrams/reference-data/QualityDataRule.1.1.1.png)
 
@@ -141,13 +151,13 @@ DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for QualityDataRule.1.1.1
+# Reference Values for QualityDataRule
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 24 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [QualityDataRule](../../ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.1.1.json).
-* Link to the reference value workbook for &rarr; [QualityDataRule.1.1.1.xlsx](../../ReferenceValues/Published/QualityDataRule.1.1.1.xlsx).
+* Link to the full reference value manifest for &rarr; [QualityDataRule](../../ReferenceValues/Manifests/reference-data/LOCAL/QualityDataRule.1.json).
+* Link to the reference value workbook for &rarr; [QualityDataRule.1.xlsx](../../ReferenceValues/Published/QualityDataRule.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--QualityDataRule:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|AttributionPublication|DataRuleCreatedBy|DataRuleStatement|DataRuleStatus|ExternalRuleID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -184,13 +194,25 @@ DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md) | DataRules[].DataRuleID | many (as array) |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractBusinessRule.1.0.0](../abstract/AbstractBusinessRule.1.0.0.md) | DataRules[].DataRuleID | one |  |
+| Referred to by | [QualityDataRuleSet.1.0.0](QualityDataRuleSet.1.0.0.md) | DataRules[].DataRuleID | one |  |
+| Referred to by | [QualityDataRuleSet.2.0.0](QualityDataRuleSet.2.0.0.md) | DataRules[].DataRuleID | one |  |
+| Referred to by | [QualityDataRuleSet.2.0.1](QualityDataRuleSet.2.0.1.md) | DataRules[].DataRuleID | one | Deprecated |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# QualityDataRule.1.1.1 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -198,9 +220,6 @@ DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [QualityDataRuleSet.1.0.0](QualityDataRuleSet.1.0.0.md) | DataRules[].DataRuleID | many (as array) |  |
-| Referred to by | [QualityDataRuleSet.2.0.0](QualityDataRuleSet.2.0.0.md) | DataRules[].DataRuleID | many (as array) |  |
-| Referred to by | [QualityDataRuleSet.2.0.1](QualityDataRuleSet.2.0.1.md) | DataRules[].DataRuleID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

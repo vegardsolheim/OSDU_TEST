@@ -31,7 +31,7 @@ Changes between [osdu:wks:reference-data--WellInterestType:1.0.0](../../../E-R/r
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record WellInterestType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellInterestType.1.0.0.json)
+* [Manifest record WellInterestType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellInterestType.1.json)
 
 [Back to TOC](#TOC)
 

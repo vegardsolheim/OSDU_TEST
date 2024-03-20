@@ -11,7 +11,8 @@ A configuration record to identify a minimum, maximum and a preferred schema ver
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [PreferredSchemaVersion.1.0.0.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx)
+* Reference value workbook [PreferredSchemaVersion.1.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--PreferredSchemaVersion.1.0.0.md)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--PreferredSchemaVersion.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--PreferredSchemaVersion.1.0.0.md)
 * **Migration Guide (M21)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M21/reference-data--PreferredSchemaVersion.1.0.0.md)
@@ -29,6 +30,16 @@ A configuration record to identify a minimum, maximum and a preferred schema ver
 
 
 ## Outgoing Relationships for PreferredSchemaVersion
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![PreferredSchemaVersion](../_diagrams/reference-data/PreferredSchemaVersion.1.0.0.png)
 
@@ -136,13 +147,13 @@ A configuration record to identify a minimum, maximum and a preferred schema ver
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PreferredSchemaVersion.1.0.0
+# Reference Values for PreferredSchemaVersion
 
 * Status: Authoring
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 597 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PreferredSchemaVersion](../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json).
-* Link to the reference value workbook for &rarr; [PreferredSchemaVersion.1.0.0.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [PreferredSchemaVersion](../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json).
+* Link to the reference value workbook for &rarr; [PreferredSchemaVersion.1.xlsx](../../ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--PreferredSchemaVersion:`|Code|Name|Alias|Description|MinimumKindVersion|PreferredKindVersion|MaximumKindVersion|IsPreferredMajorVersion|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -184,8 +195,8 @@ A configuration record to identify a minimum, maximum and a preferred schema ver
 |osdu:wks:master-data--BusinessAssociate:1|osdu:wks:master-data--BusinessAssociate:1|master-data--BusinessAssociate major version 1|-|Minimum, maximum and preferred schema version (also known as kind) for &quot;osdu:wks:master-data--BusinessAssociate:1&quot;.|osdu:wks:master-data--BusinessAssociate:1.0.0|osdu:wks:master-data--BusinessAssociate:1.0.0|osdu:wks:master-data--BusinessAssociate:1.0.0|True|Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA bf8ec23b.|2024-01-25T15:20:00+00:00|
 |osdu:wks:master-data--BusinessDecision:1|osdu:wks:master-data--BusinessDecision:1|master-data--BusinessDecision major version 1|-|Minimum, maximum and preferred schema version (also known as kind) for &quot;osdu:wks:master-data--BusinessDecision:1&quot;.|osdu:wks:master-data--BusinessDecision:1.0.0|osdu:wks:master-data--BusinessDecision:1.0.0|osdu:wks:master-data--BusinessDecision:1.0.0|True|Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA f7ae09cb.|2024-02-02T13:40:20+00:00|
 |osdu:wks:master-data--CasingDesign:1|osdu:wks:master-data--CasingDesign:1|master-data--CasingDesign major version 1|-|Minimum, maximum and preferred schema version (also known as kind) for &quot;osdu:wks:master-data--CasingDesign:1&quot;.|osdu:wks:master-data--CasingDesign:1.0.0|osdu:wks:master-data--CasingDesign:1.2.0|osdu:wks:master-data--CasingDesign:1.2.0|True|Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA bf8ec23b.|2024-01-25T15:20:00+00:00|
-|osdu:wks:master-data--ConnectedSourceDataJob:1|osdu:wks:master-data--ConnectedSourceDataJob:1|master-data--ConnectedSourceDataJob major version 1|-|Minimum, maximum and preferred schema version (also known as kind) for &quot;osdu:wks:master-data--ConnectedSourceDataJob:1&quot;.|osdu:wks:master-data--ConnectedSourceDataJob:1.0.0|osdu:wks:master-data--ConnectedSourceDataJob:1.4.0|osdu:wks:master-data--ConnectedSourceDataJob:1.4.0|True|Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA bf8ec23b.|2024-01-25T15:20:00+00:00|
-|osdu:wks:master-data--ConnectedSourceRegistryEntry:1|osdu:wks:master-data--ConnectedSourceRegistryEntry:1|master-data--ConnectedSourceRegistryEntry major version 1|-|Minimum, maximum and preferred schema version (also known as kind) for &quot;osdu:wks:master-data--ConnectedSourceRegistryEntry:1&quot;.|osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0|osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0|osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0|True|Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA bf8ec23b.|2024-01-25T15:20:00+00:00|
+|osdu:wks:master-data--ConnectedSourceDataJob:1|osdu:wks:master-data--ConnectedSourceDataJob:1|master-data--ConnectedSourceDataJob major version 1|-|Minimum, maximum and preferred schema version (also known as kind) for &quot;osdu:wks:master-data--ConnectedSourceDataJob:1&quot;.|osdu:wks:master-data--ConnectedSourceDataJob:1.0.0|osdu:wks:master-data--ConnectedSourceDataJob:1.5.0|osdu:wks:master-data--ConnectedSourceDataJob:1.5.0|True|Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet.|-|
+|osdu:wks:master-data--ConnectedSourceRegistryEntry:1|osdu:wks:master-data--ConnectedSourceRegistryEntry:1|master-data--ConnectedSourceRegistryEntry major version 1|-|Minimum, maximum and preferred schema version (also known as kind) for &quot;osdu:wks:master-data--ConnectedSourceRegistryEntry:1&quot;.|osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0|osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0|osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0|True|Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA No SHA yet.|-|
 |osdu:wks:master-data--Coring:1|osdu:wks:master-data--Coring:1|master-data--Coring major version 1|-|Minimum, maximum and preferred schema version (also known as kind) for &quot;osdu:wks:master-data--Coring:1&quot;.|osdu:wks:master-data--Coring:1.0.0|osdu:wks:master-data--Coring:1.1.0|osdu:wks:master-data--Coring:1.1.0|True|Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA bf8ec23b.|2024-01-25T15:20:00+00:00|
 |osdu:wks:master-data--EvaluationPlan:1|osdu:wks:master-data--EvaluationPlan:1|master-data--EvaluationPlan major version 1|-|Minimum, maximum and preferred schema version (also known as kind) for &quot;osdu:wks:master-data--EvaluationPlan:1&quot;.|osdu:wks:master-data--EvaluationPlan:1.0.0|osdu:wks:master-data--EvaluationPlan:1.1.0|osdu:wks:master-data--EvaluationPlan:1.1.0|True|Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA bf8ec23b.|2024-01-25T15:20:00+00:00|
 |osdu:wks:master-data--Field:1|osdu:wks:master-data--Field:1|master-data--Field major version 1|-|Minimum, maximum and preferred schema version (also known as kind) for &quot;osdu:wks:master-data--Field:1&quot;.|osdu:wks:master-data--Field:1.0.0|osdu:wks:master-data--Field:1.1.0|osdu:wks:master-data--Field:1.1.0|True|Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA bf8ec23b.|2024-01-25T15:20:00+00:00|
@@ -254,16 +265,17 @@ A configuration record to identify a minimum, maximum and a preferred schema ver
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# PreferredSchemaVersion.1.0.0 Usage
+# PreferredSchemaVersion.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

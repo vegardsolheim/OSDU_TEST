@@ -35,6 +35,17 @@ An image representation which contains a coordinate reference system or relates 
 
 ## Outgoing Relationships for GeoReferencedImage
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.2.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![GeoReferencedImage](../_diagrams/work-product-component/GeoReferencedImage.1.3.0.png)
 
 
@@ -275,7 +286,7 @@ An image representation which contains a coordinate reference system or relates 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# GeoReferencedImage.1.3.0 Usage
+# GeoReferencedImage.1.3.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

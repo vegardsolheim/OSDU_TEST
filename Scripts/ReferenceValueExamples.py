@@ -7,6 +7,7 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.EntityDependencies import EntityDependencies
+from Scripts.TypeCatalog import TypeCatalog
 
 
 class ReferenceValueExamples(object):
@@ -46,10 +47,10 @@ class ReferenceValueExamples(object):
     @staticmethod
     def __get_merged_lists():
         if not ReferenceValueExamples.MERGED_LISTS:
-            if dependencies := Utility.load_json(os.path.join(Constants.REFERENCE_VALUES_REPO,
-                                                              *Constants.MANIFESTS_FOLDER,
-                                                              Constants.REFERENCE_DATA_GROUP_TYPE,
-                                                              Constants.REF_VALUE_INGESTION_SEQUENCE)):
+            if dependencies := Utility.load_json(str(os.path.join(Constants.REFERENCE_VALUES_REPO,
+                                                                  *Constants.MANIFESTS_FOLDER,
+                                                                  Constants.REFERENCE_DATA_GROUP_TYPE,
+                                                                  Constants.REF_VALUE_INGESTION_SEQUENCE))):
                 merged = dependencies.get(Constants.MERGED_MANIFESTS, {})
                 for item in merged.values():
                     ml = item.get(Constants.MERGED_MANIFEST)
@@ -62,8 +63,8 @@ class ReferenceValueExamples(object):
             EntityDependencies()
         ReferenceValueExamples.__get_merged_lists()
         all_records = []
-        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                            *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE)
+        path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE))
         files = ReferenceValueExamples.__find_manifest_files(path)
         for file in files:
             list_name = os.path.splitext(os.path.basename(file))[0]
@@ -104,8 +105,8 @@ class ReferenceValueExamples(object):
 
     @staticmethod
     def __save_workbook(records: list[list[str]]):
-        xls_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
-                                Constants.ALL_REFERENCE_VALUES_WB)
+        xls_path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
+                                    Constants.ALL_REFERENCE_VALUES_WB))
         wb = Workbook()
         active = wb.sheetnames[0]
         ws = wb.create_sheet('OSDU_ReferenceValues', 0)
@@ -135,8 +136,8 @@ class ReferenceValueExamples(object):
     @staticmethod
     def initialize():
         if not ReferenceValueExamples.INITIALIZED and Constants.REFERENCE_VALUES_REPO:
-            path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE)
+            path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                    *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE))
             files = ReferenceValueExamples.__find_manifest_files(path)
             for file in files:
                 ReferenceValueExamples.__parse_one_file(file)
@@ -154,18 +155,20 @@ class ReferenceValueExamples(object):
         others = []
         for file in all_files:
             base_name = os.path.basename(file)
-            if 'UnitQuantity' in base_name:
-                if base_name.count('.') == 4:  # e.g. UnitQuantity.1.2.3.json
+            entity_major = TypeCatalog.entity_major(file)
+            name = TypeCatalog.extract_name(file)
+            if name == 'UnitQuantity':
+                if f'{entity_major}{Constants.JSON_EXTENSION}' == base_name:  # e.g. UnitQuantity.1.json
                     uqs[0] = file
                 else:
                     uqs.append(file)
-            elif 'UnitOfMeasure' in base_name:
-                if base_name.count('.') == 4 and base_name.split('.')[0] == 'UnitOfMeasure':
-                    ums[0] = file  # e.g. UnitOfMeasure.3.4.12.json must be first in the list
-                elif base_name.count('.') == 4:
-                    others.append(file)
-                else:
+            elif name == 'UnitOfMeasure':
+                if f'{entity_major}{Constants.JSON_EXTENSION}' == base_name:
+                    ums[0] = file  # e.g. UnitOfMeasure.3.json must be first in the list
+                elif base_name.startswith(entity_major):
                     ums.append(file)
+                else:
+                    others.append(file)
             else:
                 others.append(file)
         files = uqs  # first UnitQuantity

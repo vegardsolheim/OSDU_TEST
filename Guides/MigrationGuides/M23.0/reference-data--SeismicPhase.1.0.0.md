@@ -26,8 +26,8 @@ Changes between [osdu:wks:reference-data--SeismicPhase:1.0.0](../../../E-R/refer
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [Reference value workbook SeismicPhase.1.0.0.xlsx](../../../ReferenceValues/Published/SeismicPhase.1.0.0.xlsx)
-* &rarr; [Manifest record SeismicPhase.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPhase.1.0.0.json)
+* &rarr; [Reference value workbook SeismicPhase.1.0.0.xlsx](../../../ReferenceValues/Published/SeismicPhase.1.xlsx)
+* &rarr; [Manifest record SeismicPhase.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPhase.1.json)
 
 [Back to TOC](#TOC)
 

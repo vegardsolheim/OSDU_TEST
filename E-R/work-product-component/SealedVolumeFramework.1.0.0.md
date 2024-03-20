@@ -35,6 +35,17 @@ Sealed volume model representations associated to geometric elements such as fau
 
 ## Outgoing Relationships for SealedVolumeFramework
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.0.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![SealedVolumeFramework](../_diagrams/work-product-component/SealedVolumeFramework.1.0.0.png)
 
 
@@ -225,7 +236,7 @@ Sealed volume model representations associated to geometric elements such as fau
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# SealedVolumeFramework.1.0.0 Usage
+# SealedVolumeFramework.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

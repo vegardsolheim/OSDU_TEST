@@ -40,6 +40,17 @@ A well log is a data type that correlates a particular measurement or multiple m
 
 ## Outgoing Relationships for WellLog
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractWPCGroupType](../_diagrams/FragmentRelations/AbstractWPCGroupType.1.1.0.png) |
+| ![AbstractWorkProductComponent](../_diagrams/FragmentRelations/AbstractWorkProductComponent.1.1.0.png) |
+
+</details>
+
 ![WellLog](../_diagrams/work-product-component/WellLog.1.3.0.png)
 
 
@@ -307,16 +318,35 @@ A well log is a data type that correlates a particular measurement or multiple m
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [CementJob.1.0.0](CementJob.1.0.0.md) | LogEvaluation[].LogID | one |  |
+| Referred to by | [CementJob.1.1.0](CementJob.1.1.0.md) | LogEvaluation[].LogID | one |  |
+| Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | PreferredDepthShiftsID | one |  |
+| Referred to by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | PreferredDepthShiftsID | one |  |
+| Referred to by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | ReferenceLogID | one |  |
+| Referred to by | [PerforationJob.1.1.0](../master-data/PerforationJob.1.1.0.md) | ReferenceLogID | one |  |
+| Referred to by | [PerforationJob.1.2.0](../master-data/PerforationJob.1.2.0.md) | ReferenceLogID | one |  |
+| Referred to by | [RockImage.1.0.0](RockImage.1.0.0.md) | DepthShiftID | one |  |
+| Referred to by | [RockImage.1.1.0](RockImage.1.1.0.md) | DepthShiftID | one |  |
+| Referred to by | [RockImage.1.2.0](RockImage.1.2.0.md) | DepthShiftID | one |  |
+| Referred to by | [RockImage.1.3.0](RockImage.1.3.0.md) | DepthShiftID | one |  |
+| Referred to by | [RockSampleAnalysis.1.0.0](RockSampleAnalysis.1.0.0.md) | DepthShiftsID | one |  |
+| Referred to by | [RockSampleAnalysis.1.1.0](RockSampleAnalysis.1.1.0.md) | DepthShiftsID | one |  |
+| Referred to by | [RockSampleAnalysis.1.2.0](RockSampleAnalysis.1.2.0.md) | DepthShiftsID | one |  |
+| Referred to by | [RockSampleAnalysis.1.3.0](RockSampleAnalysis.1.3.0.md) | DepthShiftsID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WellLog.1.3.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentActivityID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [CementJob.1.0.0](CementJob.1.0.0.md) | LogEvaluation[].LogID | many (as array) |  |
-| Referred to by | [CementJob.1.1.0](CementJob.1.1.0.md) | LogEvaluation[].LogID | many (as array) |  |
-| Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | PreferredDepthShiftsID | one |  |
-| Referred to by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | PreferredDepthShiftsID | one |  |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
@@ -326,23 +356,12 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [GenericImage.1.1.0](GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | ReferenceLogID | one |  |
-| Referred to by | [PerforationJob.1.1.0](../master-data/PerforationJob.1.1.0.md) | ReferenceLogID | one |  |
-| Referred to by | [PerforationJob.1.2.0](../master-data/PerforationJob.1.2.0.md) | ReferenceLogID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.1.0](ProcessedInSAR.1.1.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.2.0](ProcessedInSAR.1.2.0.md) | RawInSARID | one | Untyped relationship |
-| Referred to by | [RockImage.1.0.0](RockImage.1.0.0.md) | DepthShiftID | one |  |
-| Referred to by | [RockImage.1.1.0](RockImage.1.1.0.md) | DepthShiftID | one |  |
-| Referred to by | [RockImage.1.2.0](RockImage.1.2.0.md) | DepthShiftID | one |  |
-| Referred to by | [RockImage.1.3.0](RockImage.1.3.0.md) | DepthShiftID | one |  |
-| Referred to by | [RockSampleAnalysis.1.0.0](RockSampleAnalysis.1.0.0.md) | DepthShiftsID | one |  |
-| Referred to by | [RockSampleAnalysis.1.1.0](RockSampleAnalysis.1.1.0.md) | DepthShiftsID | one |  |
-| Referred to by | [RockSampleAnalysis.1.2.0](RockSampleAnalysis.1.2.0.md) | DepthShiftsID | one |  |
-| Referred to by | [RockSampleAnalysis.1.3.0](RockSampleAnalysis.1.3.0.md) | DepthShiftsID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.1.0](SubRepresentation.1.1.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.2.0](SubRepresentation.1.2.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |

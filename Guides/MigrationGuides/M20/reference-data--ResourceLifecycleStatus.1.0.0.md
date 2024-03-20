@@ -32,8 +32,8 @@ Changes between [osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0](../../.
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook ResourceLifecycleStatus.1.0.0.xlsx](../../../ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx)
-* [Manifest record ResourceLifecycleStatus.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/ResourceLifecycleStatus.1.0.0.json)
+* [Reference value workbook ResourceLifecycleStatus.1.0.0.xlsx](../../../ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx)
+* [Manifest record ResourceLifecycleStatus.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/ResourceLifecycleStatus.1.json)
 
 [Back to TOC](#TOC)
 

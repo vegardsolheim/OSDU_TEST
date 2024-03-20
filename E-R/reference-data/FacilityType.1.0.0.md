@@ -11,7 +11,7 @@ Used to identify and describe the type of facility. A facility is a grouping of 
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FacilityType.1.0.0.xlsx](../../ReferenceValues/Published/FacilityType.1.0.0.xlsx)
+* Reference value workbook [FacilityType.1.xlsx](../../ReferenceValues/Published/FacilityType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FacilityType.1.0.0.xlsx](../../Proposals/reference-data/schema-FacilityType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FacilityType.1.0.0.json](../../Authoring/reference-data/FacilityType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacilityType.1.0.0.json](../../Generated/reference-data/FacilityType.1.0.0.json)
@@ -25,6 +25,16 @@ Used to identify and describe the type of facility. A facility is a grouping of 
 
 
 ## Outgoing Relationships for FacilityType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![FacilityType](../_diagrams/reference-data/FacilityType.1.0.0.png)
 
@@ -128,13 +138,13 @@ Used to identify and describe the type of facility. A facility is a grouping of 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FacilityType.1.0.0
+# Reference Values for FacilityType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FacilityType](../../ReferenceValues/Manifests/reference-data/OPEN/FacilityType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FacilityType.1.0.0.xlsx](../../ReferenceValues/Published/FacilityType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FacilityType](../../ReferenceValues/Manifests/reference-data/OPEN/FacilityType.1.json).
+* Link to the reference value workbook for &rarr; [FacilityType.1.xlsx](../../ReferenceValues/Published/FacilityType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FacilityType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -155,12 +165,21 @@ Used to identify and describe the type of facility. A facility is a grouping of 
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | FacilityTypeID | one |  |
 | Referred to by | [AbstractFacility.1.1.0](../abstract/AbstractFacility.1.1.0.md) | FacilityTypeID | one |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# FacilityType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
