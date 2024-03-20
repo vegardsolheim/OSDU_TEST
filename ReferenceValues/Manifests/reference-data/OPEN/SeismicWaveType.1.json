@@ -33,7 +33,7 @@
         "Description": "An S-wave in only the horizontal plane or the horizontal component of any S-wave.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:56:22+00:00"
+        "CommitDate": "2023-10-24T21:56:22+00:00"
       }
     },
     {
@@ -73,7 +73,7 @@
         "Description": "The particle motion is in the direction of propagation.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:56:22+00:00"
+        "CommitDate": "2023-10-24T21:56:22+00:00"
       }
     },
     {
@@ -108,7 +108,7 @@
         "Description": "A mix of P-waves and horizontal S-waves",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:56:22+00:00"
+        "CommitDate": "2023-10-24T21:56:22+00:00"
       }
     },
     {
@@ -143,7 +143,7 @@
         "Description": "A mix of P-waves and vertical S-waves",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:56:22+00:00"
+        "CommitDate": "2023-10-24T21:56:22+00:00"
       }
     },
     {
@@ -183,7 +183,7 @@
         "Description": "The particle motion is perpendicular to the direction of propagation.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:56:22+00:00"
+        "CommitDate": "2023-10-24T21:56:22+00:00"
       }
     },
     {
@@ -218,7 +218,7 @@
         "Description": "An S-wave in only the vertical plane or the vertical component of any S-wave.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:56:22+00:00"
+        "CommitDate": "2023-10-24T21:56:22+00:00"
       }
     },
     {
@@ -247,7 +247,7 @@
         "Description": "DEPRECATED: Please use Code=\"PressureWave\" with Name=\"Pressure wave\" instead. Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:56:22+00:00"
+        "CommitDate": "2023-10-24T21:56:22+00:00"
       }
     },
     {
@@ -276,7 +276,7 @@
         "Description": "DEPRECATED: Please use Code=\"PressureHorizontalShearWave\" with Name=\"Pressure/horizontal shear wave\" instead. Indicates that the seismic waves correspond to Horizontal Shear waves",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:56:22+00:00"
+        "CommitDate": "2023-10-24T21:56:22+00:00"
       }
     },
     {
@@ -305,7 +305,7 @@
         "Description": "DEPRECATED: Please use Code=\"PressureVerticalShearWave\" with Name=\"Pressure/vertical shear wave\" instead. Indicates that the seismic waves correspond to Vertical Shear waves",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:56:22+00:00"
+        "CommitDate": "2023-10-24T21:56:22+00:00"
       }
     },
     {
@@ -334,7 +334,7 @@
         "Description": "DEPRECATED: Please use Code=\"HorizontalShearWave\" with Name=\"Horizontal shear wave\" instead. Indicates that the seismic waves correspond to Pressure or Primary waves",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:56:22+00:00"
+        "CommitDate": "2023-10-24T21:56:22+00:00"
       }
     },
     {
@@ -363,7 +363,7 @@
         "Description": "DEPRECATED: Please use Code=\"VerticalShearWave\" with Name=\"Vertical shear wave\" instead. Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:56:22+00:00"
+        "CommitDate": "2023-10-24T21:56:22+00:00"
       }
     }
   ]
