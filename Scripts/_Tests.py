@@ -10,7 +10,7 @@ from Scripts.SchemaUpgradeConfiguration import (CreateReferenceValueUpgradeResou
 from Scripts.IndexerHintsReport import IndexerHintsReport
 from Scripts.RelationshipCompositionChaser import RelationshipCompositionChaser, AbstractSchemaFragments
 from Scripts.ErDiagram import SimpleErDiagram, PumlHelper
-from Scripts.Report import Report
+from Scripts.PPDMLists import PPDMLists
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 
 
@@ -199,3 +199,7 @@ class SchemaUtilityUnitTest(unittest.TestCase):
     def test_generate_reference_value_workbooks(self):
         gpr = GenerateProposedReferenceValueWorkbooks()
         self.assertIsNotNone(gpr)
+
+    def test_ppdm_list(self):
+        pls = PPDMLists(False)
+        self.assertIsNotNone(pls)

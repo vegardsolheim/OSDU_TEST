@@ -301,7 +301,3 @@ class PPDMLists(object):
     def __save_time_stamp(self, latest_update: datetime):
         js = {PPDMLists.__LUP: latest_update.isoformat()}
         Utility.save_json(js, self.PPDM_TIME_JSON_PATH)
-
-
-if __name__ == '__main__':
-    PPDMLists(True)
