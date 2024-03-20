@@ -15,6 +15,8 @@ import pathlib
 
 
 class PPDMList(object):
+    __PPDM_TZ = pytz.timezone('America/Edmonton')  # picking arbitrarily Alberta as PPDM time zone
+
     def __init__(self, workbook='', path='', last_update='', url=''):
         self.__workbook = workbook
         self.__path = path
@@ -35,8 +37,8 @@ class PPDMList(object):
 
     @property
     def last_update_datetime(self) -> datetime:
-        lup = self.last_update if self.last_update else PPDMLists.VERY_OLD
-        return datetime.fromisoformat(lup).astimezone(pytz.utc)
+        lup = self.last_update if self.last_update else PPDMLists.VERY_OLD  # local PPDM time
+        return PPDMList.ppdm_time_as_utc(lup)
 
     @property
     def ppdm_url(self):
@@ -44,6 +46,14 @@ class PPDMList(object):
 
     def __str__(self):
         return f'{self.workbook}: {self.last_update}'
+
+    @staticmethod
+    def ppdm_time_as_utc(ppdm_time: str) -> datetime:
+        """Take an incoming ISO date string in Alberta time and convert it to UTC"""
+        dt = datetime.fromisoformat(ppdm_time)
+        if not dt.tzinfo:
+            dt = PPDMList.__PPDM_TZ.localize(dt)  # from string to PPDM time
+        return dt.astimezone(pytz.utc)
 
     @classmethod
     def from_dict(cls, item: dict[str, str]):
@@ -155,7 +165,7 @@ class PPDMLists(object):
                 path = os.path.join(self.__cache_path, workbook)
                 row_dict[PPDMLists.__WORKBOOK] = workbook
                 row_dict[PPDMLists.__PATH] = path
-                ppdm_dt = datetime.fromisoformat(lup).astimezone(pytz.utc)
+                ppdm_dt = PPDMList.ppdm_time_as_utc(lup)
                 if not os.path.isfile(path) or ppdm_dt > self.__last_update:
                     print(f'PPDM Downloading {entity_version}')
                     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -174,7 +184,7 @@ class PPDMLists(object):
         self.__wb = openpyxl.load_workbook(filename=file_path, data_only=True)
         header_complete = False
         look_up = {}
-        latest_update = datetime.fromisoformat(PPDMLists.VERY_OLD).astimezone(pytz.utc)
+        latest_update = PPDMList.ppdm_time_as_utc(PPDMLists.VERY_OLD)
         for i, row in enumerate(self.__wb.active):
             if i == 0 or not header_complete:
                 header_complete = self.__create_columns_look_up(look_up, row)
@@ -184,7 +194,7 @@ class PPDMLists(object):
                 if key and row_dict and url:
                     self.__inventory[key] = row_dict
                     if lup := row_dict.get(PPDMLists.__LUP):
-                        dt = datetime.fromisoformat(lup).astimezone(pytz.utc)
+                        dt = PPDMList.ppdm_time_as_utc(lup)
                         if dt > latest_update:
                             latest_update = dt
         return latest_update
@@ -251,7 +261,7 @@ class PPDMLists(object):
         for item in inventory.values():
             info = PPDMList.from_dict(item)
             if info.workbook == xlsx_workbook:
-                return datetime.fromisoformat(info.last_update).astimezone(pytz.utc).isoformat()
+                return PPDMList.ppdm_time_as_utc(info.last_update).isoformat()
         return PPDMLists.VERY_OLD
 
     @staticmethod
@@ -286,7 +296,7 @@ class PPDMLists(object):
             time_stamp = Utility.load_json(self.PPDM_TIME_JSON_PATH)
             if time_stamp and time_stamp.get(PPDMLists.__LUP):
                 lup = time_stamp.get(PPDMLists.__LUP)
-        return datetime.fromisoformat(lup).astimezone(pytz.utc)
+        return PPDMList.ppdm_time_as_utc(lup)
 
     def __save_time_stamp(self, latest_update: datetime):
         js = {PPDMLists.__LUP: latest_update.isoformat()}
@@ -294,4 +304,4 @@ class PPDMLists(object):
 
 
 if __name__ == '__main__':
-    PPDMLists(False)
+    PPDMLists(True)
