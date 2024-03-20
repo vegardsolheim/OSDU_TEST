@@ -1467,7 +1467,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2024-02-02T13:40:20+00:00"
+    "LastCommitDate": "2024-03-11T15:07:06+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.0",
@@ -2368,6 +2368,30 @@
     "Key": "WellLicenseViolationType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLicenseViolationType.1.json",
     "LastCommitDate": "2023-10-22T14:10:59+00:00"
+  },
+  {
+    "kind": "reference-data--WellLogDirection:1.0.0",
+    "Key": "WellLogDirection.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogDirection.1.json",
+    "LastCommitDate": "2024-03-18T10:36:29+00:00"
+  },
+  {
+    "kind": "reference-data--WellLogFlowingCondition:1.0.0",
+    "Key": "WellLogFlowingCondition.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogFlowingCondition.1.json",
+    "LastCommitDate": "2024-03-18T10:36:29+00:00"
+  },
+  {
+    "kind": "reference-data--WellLogHoleType:1.0.0",
+    "Key": "WellLogHoleType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogHoleType.1.json",
+    "LastCommitDate": "2024-03-18T10:36:29+00:00"
+  },
+  {
+    "kind": "reference-data--WellLogPassType:1.0.0",
+    "Key": "WellLogPassType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogPassType.1.json",
+    "LastCommitDate": "2024-03-18T10:36:29+00:00"
   },
   {
     "kind": "reference-data--WellLogSamplingDomainType:1.0.0",
