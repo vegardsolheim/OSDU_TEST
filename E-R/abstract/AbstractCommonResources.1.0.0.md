@@ -154,6 +154,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [CementGasFoamType.1.0.0](../reference-data/CementGasFoamType.1.0.0.md) | allOf | one |  |
 | Included by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | allOf | one |  |
 | Included by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | allOf | one |  |
+| Included by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | allOf | one |  |
 | Included by | [CementJobQuality.1.0.0](../reference-data/CementJobQuality.1.0.0.md) | allOf | one |  |
 | Included by | [CementJobType.1.0.0](../reference-data/CementJobType.1.0.0.md) | allOf | one |  |
 | Included by | [CementMassUnitType.1.0.0](../reference-data/CementMassUnitType.1.0.0.md) | allOf | one |  |

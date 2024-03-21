@@ -85,8 +85,9 @@
         ]
       },
       "data": {
-        "Code": "AdditiveType",
+        "Name": "AdditiveType",
         "Description": "Reference value upgrade look-up table and usage references for AdditiveType.",
+        "Code": "AdditiveType",
         "IsComplexUpgrade": true,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--AdditiveType:Accelerator:": {
@@ -258,7 +259,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:WeightingAgent:"
           }
         },
-        "Name": "AdditiveType",
         "UsingKinds": {
           "osdu:wks:master-data--PlannedCementJob:1.0.0": [
             {
@@ -301,10 +301,16 @@
               "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
+          ],
+          "osdu:wks:work-product-component--CementJob:1.2.0": [
+            {
+              "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0c55e8a8.",
-        "CommitDate": "2023-11-20T12:54:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0d5c31ce.",
+        "CommitDate": "2024-03-19T07:19:19+00:00"
       }
     },
     {
@@ -1210,8 +1216,9 @@
         ]
       },
       "data": {
-        "Code": "FluidType",
+        "Name": "FluidType",
         "Description": "Reference value upgrade look-up table and usage references for FluidType.",
+        "Code": "FluidType",
         "IsComplexUpgrade": true,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--FluidType:BopFluid:": {
@@ -1323,7 +1330,6 @@
             "SupersededBy": "{{NAMESPACE}}:reference-data--WellFluidType:WBM-Silicate:"
           }
         },
-        "Name": "FluidType",
         "UsingKinds": {
           "osdu:wks:master-data--FluidsProgram:1.0.0": [
             {
@@ -1391,6 +1397,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.2.0": [
+            {
+              "Path": "data.CementStages[].CementingFluid[].BaseFluidTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
           "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
             {
               "Path": "data.Fluid[].Type",
@@ -1398,8 +1410,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 0c55e8a8.",
-        "CommitDate": "2023-11-20T12:54:17+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0d5c31ce.",
+        "CommitDate": "2024-03-19T07:19:19+00:00"
       }
     },
     {
@@ -2503,6 +2515,12 @@
             }
           ],
           "osdu:wks:work-product-component--CementJob:1.1.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--CementJob:1.2.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -3853,8 +3871,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0c9deac1.",
-        "CommitDate": "2024-03-03T16:27:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0d5c31ce.",
+        "CommitDate": "2024-03-19T07:19:19+00:00"
       }
     },
     {
@@ -5167,6 +5185,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--ColumnBasedTable:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -6512,8 +6536,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0c9deac1.",
-        "CommitDate": "2024-03-03T16:27:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0d5c31ce.",
+        "CommitDate": "2024-03-19T07:19:19+00:00"
       }
     },
     {
@@ -7613,6 +7637,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--ColumnBasedTable:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -8958,8 +8988,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0c9deac1.",
-        "CommitDate": "2024-03-03T16:27:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0d5c31ce.",
+        "CommitDate": "2024-03-19T07:19:19+00:00"
       }
     },
     {
@@ -10383,6 +10413,16 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.2.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--ColumnBasedTable:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -12716,8 +12756,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0c9deac1.",
-        "CommitDate": "2024-03-03T16:27:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0d5c31ce.",
+        "CommitDate": "2024-03-19T07:19:19+00:00"
       }
     },
     {
@@ -16914,6 +16954,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.2.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--ColumnBasedTable:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -18259,8 +18305,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA b6cbdb37.",
-        "CommitDate": "2024-03-05T10:46:41+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0d5c31ce.",
+        "CommitDate": "2024-03-19T07:19:19+00:00"
       }
     },
     {
@@ -22463,6 +22509,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.2.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--ColumnBasedTable:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -23808,8 +23860,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA b6cbdb37.",
-        "CommitDate": "2024-03-05T10:46:41+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0d5c31ce.",
+        "CommitDate": "2024-03-19T07:19:19+00:00"
       }
     },
     {
@@ -28003,6 +28055,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.2.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--ColumnBasedTable:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -29348,8 +29406,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA b6cbdb37.",
-        "CommitDate": "2024-03-05T10:46:41+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0d5c31ce.",
+        "CommitDate": "2024-03-19T07:19:19+00:00"
       }
     },
     {
@@ -30592,6 +30650,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.2.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--FormationIntegrityTest:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -30825,8 +30889,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0c9deac1.",
-        "CommitDate": "2024-03-03T16:27:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0d5c31ce.",
+        "CommitDate": "2024-03-19T07:19:19+00:00"
       }
     },
     {
@@ -31202,6 +31266,12 @@
             }
           ],
           "osdu:wks:work-product-component--CementJob:1.1.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--CementJob:1.2.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -31596,8 +31666,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0c9deac1.",
-        "CommitDate": "2024-03-03T16:27:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0d5c31ce.",
+        "CommitDate": "2024-03-19T07:19:19+00:00"
       }
     },
     {
@@ -32009,17 +32079,6 @@
         "Description": "Reference value upgrade look-up table and usage references for AdditiveRole.",
         "Code": "AdditiveRole",
         "IsComplexUpgrade": false,
-        "LookUp": {
-          "{{NAMESPACE}}:reference-data--WellboreOpeningType:Perforated:": {
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreOpeningType:Perforation:"
-          },
-          "{{NAMESPACE}}:reference-data--WellboreOpeningType:Slotted:": {
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreOpeningType:Preperforated:"
-          },
-          "{{NAMESPACE}}:reference-data--WellboreOpeningType:TubingPunch:": {
-            "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreOpeningType:Punch:"
-          }
-        },
         "UsingKinds": {
           "osdu:wks:master-data--PlannedCementJob:1.1.0": [
             {
@@ -32056,10 +32115,16 @@
               "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
+          ],
+          "osdu:wks:work-product-component--CementJob:1.2.0": [
+            {
+              "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0c9deac1.",
-        "CommitDate": "2024-03-03T16:27:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 0d5c31ce.",
+        "CommitDate": "2024-03-19T07:19:19+00:00"
       }
     },
     {

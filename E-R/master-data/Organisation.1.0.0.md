@@ -212,6 +212,9 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | ContractorID | one |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].CementingFluid[].FluidSupplier | one |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].PlugManufacturer | one |  |
+| Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | ContractorID | one |  |
+| Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | CementStages[].CementingFluid[].FluidSupplier | one |  |
+| Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | CementStages[].PlugManufacturer | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.0.0](ConnectedSourceRegistryEntry.1.0.0.md) | SourceOrganisationID | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.1.0](ConnectedSourceRegistryEntry.1.1.0.md) | SourceOrganisationID | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.2.0](ConnectedSourceRegistryEntry.1.2.0.md) | SourceOrganisationID | one |  |
