@@ -60,8 +60,13 @@ class TagInfo(object):
     def __repr__(self):
         return f'TagInfo: {str(self)}'
 
-    def next_version_tag_name(self) -> str:
-        return f'v{self.major}.{self.minor+1}.0{TagInfo.__FILE_SUFFIX}'
+    @staticmethod
+    def next_load_sequence_tag_file_name() -> str:
+        """Create the next incremental load_sequence file name for the next milestone tag using the configuration in
+        Constants.MILESTONE_STATE_FILE, like v0.26.1_load_sequence.json."""
+        if Utility.milestone_status():
+            return f'{Constants.MILESTONE_NEXT_TAG}{TagInfo.__FILE_SUFFIX}'
+        return ''
 
     def to_dict(self) -> dict:
         result = {}
