@@ -26,7 +26,7 @@ where `dataset--File.GeoJSON` offers the solution:
 The use of GeoJSON in Storage records is limited due to the size limitation of Storage records. The embedded GeoJSON is
 intended as a low-resolution geometry approximation 'good enough' for the spatial search capabilities on Storage records
 via Elastic. Large, arbitrary sizes of GeoJSON geometries must be handled
-via [`dataset--File.GeoJSON`](../../../E-R/dataset/File.GeoJSON.1.0.0.md) with SchemaFormatTypeID
+via [`dataset--File.GeoJSON`](../../../E-R/dataset/File.GeoJSON.1.0.1.md) with SchemaFormatTypeID
 `partition-id:reference-data--SchemaFormatType:GeoJSON.FeatureCollection:`. GIS applications should prefer the full
 resolution `dataset--File.GeoJSON` over the embedded, approximated GeoJSON.
 

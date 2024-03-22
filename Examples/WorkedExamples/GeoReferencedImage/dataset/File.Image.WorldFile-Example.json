@@ -1,6 +1,6 @@
 {
   "id": "partition-id:dataset--File.Image.WorldFile:c4323916-d7bc-4777-9243-98654aba6d78",
-  "kind": "osdu:wks:dataset--File.Image.WorldFile:1.0.0",
+  "kind": "osdu:wks:dataset--File.Image.WorldFile:1.0.1",
   "version": 1562066009929332,
   "acl": {
     "owners": [

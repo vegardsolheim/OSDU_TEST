@@ -57,7 +57,7 @@
     "Artefacts": [
       {
         "RoleID": "partition-id:reference-data--ArtefactRole:ThumbnailImage:",
-        "ResourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
+        "ResourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.1",
         "ResourceID": "partition-id:dataset--File.Image.PNG:Wavelet-Thumbnail-f2721c59-7b69-4ef0-8ded-6e5fa5ee74cb:"
       }
     ],

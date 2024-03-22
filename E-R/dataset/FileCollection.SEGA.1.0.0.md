@@ -11,6 +11,8 @@ A representation for a SEG Format A dataset represented as a set of files or tap
 * First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: SEG
 * Supported formats: `SEGA`
+* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.SEGA:1.1.0`](FileCollection.SEGA.1.1.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.SEGA:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.SEGA:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.SEGA.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.SEGA.1.0.0.xlsx](../../Proposals/dataset/FileCollection.SEGA.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.SEGA.1.0.0.json](../../Authoring/dataset/FileCollection.SEGA.1.0.0.json)
 * Link to &rarr; [Generated Schema FileCollection.SEGA.1.0.0.json](../../Generated/dataset/FileCollection.SEGA.1.0.0.json)

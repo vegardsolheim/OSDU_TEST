@@ -1,6 +1,6 @@
 {
   "id": "partition-id:dataset--FileCollection.SEGY:eba9adc4-f274-4cea-9df8-abc9916bb4fd",
-  "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.0",
+  "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.1",
   "version": 1605860768554777,
   "acl": {
     "owners": [

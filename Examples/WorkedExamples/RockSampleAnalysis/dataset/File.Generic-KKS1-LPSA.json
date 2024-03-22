@@ -1,6 +1,6 @@
 {
   "id": "partition-id:dataset--File.Generic:WellCompletionReport-KentishKnockSouth1-Terratek-LPSA-904833",
-  "kind": "osdu:wks:dataset--File.Generic:1.0.0",
+  "kind": "osdu:wks:dataset--File.Generic:1.0.1",
   "data": {
     "Name": "Kentish Knock South 1, LPSA",
     "Description": "Terratek LPSA report, project 904833.",

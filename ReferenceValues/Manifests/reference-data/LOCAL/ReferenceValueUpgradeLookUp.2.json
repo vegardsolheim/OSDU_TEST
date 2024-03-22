@@ -625,7 +625,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0": [
+            {
+              "Path": "data.CompressionMethodTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0": [
+            {
+              "Path": "data.Compression.CompressionMethodTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1": [
             {
               "Path": "data.Compression.CompressionMethodTypeID",
               "SearchModeIDs": [
@@ -640,10 +656,18 @@
                 "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
               ]
             }
+          ],
+          "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1": [
+            {
+              "Path": "data.Compression.CompressionMethodTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA ad607e1b.",
-        "CommitDate": "2024-02-29T11:36:34+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 66879040.",
+        "CommitDate": "2024-03-22T17:49:35+00:00"
       }
     },
     {
@@ -16846,7 +16870,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--ConnectedSource.Generic:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--ETPDataspace:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--ETPDataspace:1.0.1": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -16862,7 +16902,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.EML:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.EML:1.0.1": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -16878,6 +16934,14 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.Generic:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.GeoJSON:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -16886,7 +16950,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.GeoJSON:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.HDF5:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.HDF5:1.0.1": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -16910,7 +16990,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.Image.PNG:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.Image.TIFF:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.Image.TIFF:1.0.1": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -16926,7 +17022,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.Image.WorldFile:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -16942,7 +17054,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.PRODML:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.SeismicHistogram:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.SeismicHistogram:1.0.1": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -16958,7 +17086,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.WITSML:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.WITSML:1.0.1": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -16982,7 +17126,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--FileCollection.EPC:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.EPC:1.0.1": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -16998,7 +17158,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--FileCollection.Generic:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.Generic:1.0.1": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -17014,7 +17190,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.SEGA:1.1.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--FileCollection.SEGB:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.SEGB:1.1.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -17031,6 +17223,14 @@
             }
           ],
           "osdu:wks:dataset--FileCollection.SEGD:1.1.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.SEGD:1.2.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -17062,6 +17262,14 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.SEGY:1.2.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -17078,7 +17286,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--PhysicalMedia:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--PhysicalMedia:1.0.1": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -24183,8 +24407,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 0d5c31ce.",
-        "CommitDate": "2024-03-19T07:19:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 66879040.",
+        "CommitDate": "2024-03-22T17:49:35+00:00"
       }
     },
     {
@@ -24237,7 +24461,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--ConnectedSource.Generic:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--ETPDataspace:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--ETPDataspace:1.0.1": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -24253,7 +24493,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.EML:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.EML:1.0.1": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -24269,6 +24525,14 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.Generic:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.GeoJSON:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -24277,7 +24541,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.GeoJSON:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.HDF5:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.HDF5:1.0.1": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -24301,7 +24581,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.Image.PNG:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.Image.TIFF:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.Image.TIFF:1.0.1": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -24317,7 +24613,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.Image.WorldFile:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -24333,7 +24645,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.PRODML:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.SeismicHistogram:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.SeismicHistogram:1.0.1": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -24349,7 +24677,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.WITSML:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.WITSML:1.0.1": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -24373,7 +24717,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--FileCollection.EPC:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.EPC:1.0.1": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -24389,7 +24749,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--FileCollection.Generic:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.Generic:1.0.1": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -24405,7 +24781,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.SEGA:1.1.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--FileCollection.SEGB:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.SEGB:1.1.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -24422,6 +24814,14 @@
             }
           ],
           "osdu:wks:dataset--FileCollection.SEGD:1.1.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.SEGD:1.2.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -24453,6 +24853,14 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.SEGY:1.2.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -24469,7 +24877,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--PhysicalMedia:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--PhysicalMedia:1.0.1": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -31574,8 +31998,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 0d5c31ce.",
-        "CommitDate": "2024-03-19T07:19:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 66879040.",
+        "CommitDate": "2024-03-22T17:49:35+00:00"
       }
     },
     {
@@ -31619,7 +32043,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--ConnectedSource.Generic:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--ETPDataspace:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--ETPDataspace:1.0.1": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -31635,7 +32075,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.EML:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.EML:1.0.1": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -31651,6 +32107,14 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.Generic:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.GeoJSON:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -31659,7 +32123,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.GeoJSON:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.HDF5:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.HDF5:1.0.1": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -31683,7 +32163,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.Image.PNG:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.Image.TIFF:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.Image.TIFF:1.0.1": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -31699,7 +32195,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.Image.WorldFile:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -31715,7 +32227,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.PRODML:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.SeismicHistogram:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.SeismicHistogram:1.0.1": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -31731,7 +32259,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--File.WITSML:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--File.WITSML:1.0.1": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -31755,7 +32299,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--FileCollection.EPC:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.EPC:1.0.1": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -31771,7 +32331,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--FileCollection.Generic:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.Generic:1.0.1": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -31787,7 +32363,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.SEGA:1.1.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--FileCollection.SEGB:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.SEGB:1.1.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -31804,6 +32396,14 @@
             }
           ],
           "osdu:wks:dataset--FileCollection.SEGD:1.1.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.SEGD:1.2.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -31835,6 +32435,14 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.SEGY:1.2.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -31851,7 +32459,23 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--PhysicalMedia:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--PhysicalMedia:1.0.1": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -38956,8 +39580,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 0d5c31ce.",
-        "CommitDate": "2024-03-19T07:19:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 66879040.",
+        "CommitDate": "2024-03-22T17:49:35+00:00"
       }
     },
     {
