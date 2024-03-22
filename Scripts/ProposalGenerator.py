@@ -164,6 +164,7 @@ class ProposalGenerator(object):
 
     def __generate(self, source: str):
         wb_path = self.__create_workbook_path_and_check(source)
+        self.workbook_path = wb_path
         self.workbook = OsduProposalTemplate(wb_path, status=self.status)
         self.entity_prp = self.__extract_entity_properties()
         self.__setup_main_sheet()

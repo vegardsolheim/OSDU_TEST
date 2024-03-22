@@ -8,7 +8,7 @@ import git
 import datetime
 from tzlocal import get_localzone
 from git import GitCommandError
-from typing import Tuple, Union
+from typing import Union
 
 from Scripts.ProposalGenerator import ProposalGenerator, Arguments
 from Scripts.Constants import Constants
@@ -28,7 +28,7 @@ from Scripts.PreferredSchemaVersion import PreferredSchemaVersion
 from Scripts.ReferenceDataOrphanCheck import ReferenceDataOrphanCheck
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, SchemaUpgradeReferenceCatalog
 from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
-from Scripts.ManifestGenerator import ManifestGenerator, WorkbookReader
+from Scripts.ManifestGenerator import ManifestGenerator
 from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.DomainManagement import EntityDomainAssignments, DomainDescriptions
@@ -83,7 +83,6 @@ class HintsDialog(wx.Dialog):
                ItemsRequiringUpdates.DOCUMENTATION_MDS: True}
 
     def __init__(self, parent):
-        # items_requiring_updates = ItemsRequiringUpdates
         title = 'Schema Generation Status'
         size = wx.Size(550, 180)
         super().__init__(parent=parent, title=title,
@@ -133,7 +132,7 @@ class HintsDialog(wx.Dialog):
                      (label_dc, 1, wx.RIGHT), (self.text_dc, 1, wx.EXPAND)])
         # fgs.AddGrowableRow(2, 1)
         fgs.AddGrowableCol(1, 1)
-        panel_sizer.Add(fgs, border=5, flag = wx.ALL|wx.EXPAND)
+        panel_sizer.Add(fgs, border=5, flag=wx.ALL | wx.EXPAND)
         # complete
         self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
         self.panel.SetSizer(panel_sizer)
@@ -190,7 +189,7 @@ class NewMilestone(wx.Dialog):
         label_last = wx.StaticText(self.panel, label="Last Milestone:", style=wx.ALIGN_RIGHT, size=l_size)
         bs1.Add(label_last, 1, wx.EXPAND | wx.ALL, 5)
         self.last_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=last_milestone, pos=wx.DefaultPosition,
-                                        style=wx.SUNKEN_BORDER | wx.TE_READONLY)
+                                         style=wx.SUNKEN_BORDER | wx.TE_READONLY)
         bs1.Add(self.last_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
         panel_sizer.Add(bs1, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
 
@@ -374,6 +373,7 @@ class ProposalSelector(wx.Dialog):
 class OsduApp(wx.Frame):
     ARGUMENTS = None
     __ENABLE_BRANCH_REPORT = False
+
     def __init__(self):
         self.__start_date = datetime.datetime.now(datetime.timezone.utc)
         self.action_to_checkbox = {}
@@ -624,7 +624,6 @@ class OsduApp(wx.Frame):
 
     def __setup_manifest_generator_options(self, menu_bar) -> dict:
         options = wx.Menu()
-        result = {}
         label = 'Compare against Community Repo'
         c_hlp = 'Check manifests against Community Repository and ' \
                 'compute changed, added and dropped records (the latter are clearly undesirable).'
@@ -847,7 +846,7 @@ class OsduApp(wx.Frame):
                     repo = LocalRepo(path=pathname)
                     os.environ['COMMUNITY_SCHEMA_REPO'] = pathname
                     readme = os.path.join('E-R', Constants.README_MD)
-                    sha, time = repo.last_commit(readme)
+                    sha, _ = repo.last_commit(readme)
                     if sha is None:
                         msg = "The repository doesn't seem to be correct."
                     else:
@@ -868,7 +867,7 @@ class OsduApp(wx.Frame):
         OsduSpellChecker.reset()  # clear the word list
         Progress.reset()
         Logger.reset()
-        status = Utility.milestone_status()
+        Utility.milestone_status()
         self.__update_branch_name()
         self.__start_and_finish_logging(start=True)
         if isinstance(Logger.WIDGET, wx.TextCtrl):
@@ -894,23 +893,31 @@ class OsduApp(wx.Frame):
         ItemsRequiringUpdates.set_speculative_parsing_mode(self.speculative.GetValue())
         if self.composer_to_run.GetValue():
             Logger.stage_info_push('Schema Generation')
+            if self.__schema_generator_arguments().force:
+                ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.SCHEMAS)
             OsduSchemaComposer(arguments=self.__schema_generator_arguments())
             Progress.increment_schemas(finish=True)
             Logger.stage_info_pop()
         if self.reference_values_to_run.GetValue():
             Logger.stage_info_push('Reference Value Manifests')
             arguments = self.__manifest_generator_arguments()
+            if self.__schema_generator_arguments().force:
+                ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS)
             ManifestGenerator(arguments)
             Logger.stage_info_pop()
         if self.example_to_run.GetValue():
             Logger.stage_info_push('Examples')
             example_args = self.__example_arguments()
+            if example_args.validate_worked_examples and example_args.auto_generate_examples:
+                ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.GENERATED_EXAMPLES)
             MainExampleGenerator(example_args)
             Progress.increment_examples(finish=True)
             Logger.stage_info_pop()
         if self.documentation_to_run.GetValue():
             Logger.stage_info_push('Documentation')
             er_arguments = self.__er_analyzer_arguments()
+            if not er_arguments.drop_diagrams and not er_arguments.only_milestone:
+                ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.DOCUMENTATION_MDS)
             ErAnalyzer(er_arguments)
             Progress.increment_documentations(finish=True)
             Logger.stage_info_pop()
@@ -998,7 +1005,7 @@ class OsduApp(wx.Frame):
     def __rework_worked_examples_referring_to_superseded_types(mid):
         EntityDependencies.reset()
         EntityDependencies()
-        lns =['', 'Reworking Worked example JSON files if necessary...', '']
+        lns = ['', 'Reworking Worked example JSON files if necessary...', '']
         kinds = EntityDependencies.list_superseded_kinds()
         files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT)
         md_refs = {}
@@ -1007,9 +1014,8 @@ class OsduApp(wx.Frame):
                 continue
             text = json.dumps(Utility.load_json(path))
             for kind in kinds:
-                dep = EntityDependencies.dependency_by_kind(kind)
                 superseded = EntityDependencies.latest_superseded_minor_version_kind(kind)
-                if superseded == kind:  #no action required
+                if superseded == kind:  # no action required
                     continue
                 superseded_key = EntityDependencies.entity_key_by_kind(superseded)
                 kind_key = EntityDependencies.entity_key_by_kind(kind)
@@ -1114,7 +1120,8 @@ class OsduApp(wx.Frame):
             ManifestGenerator(args)
             Logger.stage_info_pop()
         else:
-            result = 'No comparison possible. No path to the "Local OSDU Community Mirror Repository" selected.'
+            Logger.log_error_or_warning('No comparison possible. '
+                                        'No path to the "Local OSDU Community Mirror Repository" selected.')
         return ''
 
     def __schema_generator_arguments(self) -> argparse.Namespace:
@@ -1137,6 +1144,8 @@ class OsduApp(wx.Frame):
                 args.g = dlg.group_type
                 args.e = dlg.entity_name_version
                 pg = ProposalGenerator(args)
+                kind = Constants.path_to_kind(pg.workbook_path)
+                Logger.WIDGET.AppendText(f'Created proposal for kind {kind}')
                 fn = os.path.basename(pg.workbook.path)
                 gt = os.path.basename(os.path.dirname(pg.workbook_path))
                 info = f'Please open the workbook {fn}\nin folder {gt}\n' \
@@ -1156,6 +1165,10 @@ class OsduApp(wx.Frame):
                 pg = ProposalGenerator(args)
                 fn = os.path.basename(pg.workbook.path)
                 gt = os.path.basename(os.path.dirname(pg.workbook_path))
+                kind = Constants.path_to_kind(pg.workbook_path)
+                Logger.WIDGET.AppendText(f'Created proposal for kind {kind}')
+                if gt == Constants.ABSTRACT:
+                    self.__dependent_proposals_create_commands(args)
                 print(f'Ok selected: group-type: {dlg.group_type}--{dlg.entity_name_version} '
                       f'new version {dlg.version}')
                 info = f'Please open the workbook {fn}\nin folder {gt}\n' \
@@ -1164,6 +1177,25 @@ class OsduApp(wx.Frame):
                     message.ShowModal()
             else:
                 print('Gave up incrementing a schema version')
+
+    @staticmethod
+    def __dependent_proposals_create_commands(in_args: Arguments):
+        new_v = in_args.v.split('.')
+        old_v = in_args.e.split('.')[-3:]
+        if new_v[0] != old_v[0]:
+            increment = 'major'
+        elif new_v[1] != old_v[1]:
+            increment = 'minor'
+        else:
+            increment = 'patch'
+        if commands := EntityDependencies.update_proposal_commands_for_fragment(in_args.e,
+                                                                                increment=increment, status='Accepted'):
+            lines = ['-', 'The updated schema fragment is included by other fragments/entities.',
+                     'To update the consuming fragments/entities, run the following command(s) at the repository root:',
+                     '-', *commands, '-']
+        else:
+            lines = [f'{in_args.e} was not used']
+        Logger.WIDGET.AppendText('\n'.join(lines))
 
     @staticmethod
     def launch_app(arguments=None):
