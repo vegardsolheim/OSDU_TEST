@@ -1,6 +1,6 @@
 {
   "id": "partition-id:dataset--File.Generic:Falcon_SurveyAcquisitionReport_NT-P66",
-  "kind": "osdu:wks:dataset--File.Generic:1.0.0",
+  "kind": "osdu:wks:dataset--File.Generic:1.0.1",
   "data": {
     "Name": "Falcon Airborne Gravity Gradiometer and Magnetic Geophysical Survey",
     "Description": "Acquisition and Processing Report; NT/P66; Survey Flown June 2004; FAS Job# 1663.",

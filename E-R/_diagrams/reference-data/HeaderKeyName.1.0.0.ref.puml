@@ -32,9 +32,29 @@ class "HeaderKeyName" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractVectorHeaderMapping" <<abstract>> {
+File.CompressedVectorHeaders  →  BinaryHeaderOverrides[].KeyName
+File.CompressedVectorHeaders  →  TraceHeaderOverrides[].KeyName
+File.CompressedVectorHeaders  →  TraceHeaderOverrides[].OverrideByExpressions[].Input
+File.CompressedVectorHeaders  →  TraceHeaderOverrides[].OverrideByExpressions[].Operand1Variable
+File.CompressedVectorHeaders  →  TraceHeaderOverrides[].OverrideByExpressions[].Operand2Variable
 File.CompressedVectorHeaders  →  VectorHeaderMapping[].KeyName
+FileCollection.SEGA  →  BinaryHeaderOverrides[].KeyName
+FileCollection.SEGA  →  TraceHeaderOverrides[].KeyName
+FileCollection.SEGA  →  TraceHeaderOverrides[].OverrideByExpressions[].Input
+FileCollection.SEGA  →  TraceHeaderOverrides[].OverrideByExpressions[].Operand1Variable
+FileCollection.SEGA  →  TraceHeaderOverrides[].OverrideByExpressions[].Operand2Variable
 FileCollection.SEGA  →  VectorHeaderMapping[].KeyName
+FileCollection.SEGB  →  BinaryHeaderOverrides[].KeyName
+FileCollection.SEGB  →  TraceHeaderOverrides[].KeyName
+FileCollection.SEGB  →  TraceHeaderOverrides[].OverrideByExpressions[].Input
+FileCollection.SEGB  →  TraceHeaderOverrides[].OverrideByExpressions[].Operand1Variable
+FileCollection.SEGB  →  TraceHeaderOverrides[].OverrideByExpressions[].Operand2Variable
 FileCollection.SEGB  →  VectorHeaderMapping[].KeyName
+FileCollection.SEGD  →  BinaryHeaderOverrides[].KeyName
+FileCollection.SEGD  →  TraceHeaderOverrides[].KeyName
+FileCollection.SEGD  →  TraceHeaderOverrides[].OverrideByExpressions[].Input
+FileCollection.SEGD  →  TraceHeaderOverrides[].OverrideByExpressions[].Operand1Variable
+FileCollection.SEGD  →  TraceHeaderOverrides[].OverrideByExpressions[].Operand2Variable
 FileCollection.SEGD  →  VectorHeaderMapping[].KeyName
 FileCollection.SEGY  →  BinaryHeaderOverrides[].KeyName
 FileCollection.SEGY  →  TraceHeaderOverrides[].KeyName

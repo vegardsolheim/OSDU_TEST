@@ -19,7 +19,7 @@
     "Artefacts": [
       {
         "RoleID": "partition-id:reference-data--ArtefactRole:ConvertedContent:",
-        "ResourceKind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.0",
+        "ResourceKind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1",
         "ResourceID": "partition-id:dataset--File.SeismicLineGeometry:NavOnly-b08e2a77-cc1c-44c3-9fa6-c48f0d33e394:"
       }
     ],

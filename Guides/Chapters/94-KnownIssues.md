@@ -82,10 +82,10 @@ If the two declared properties are not populated schema validators will report t
 more than one of the fragments allowed in the `oneOf`
 in [AbstractGeoContext](../../E-R/abstract/AbstractGeoContext.1.0.0.md).
 
-`GeoContexts[]` was designed to support geographical search use cases, for which searches by the kind od `GeoTypeID` 
-and/or the specific relationship to, e.g. a given country, are desired. For successful searches it is therefore a 
-**_good idea_** to treat `GeoTypeID` and the master-data relationships to either `GeoPoliticalEntityID`, `BasinID`, 
-`FieldID`, `PlayID` or `ProspectID`. 
+`GeoContexts[]` was designed to support geographical search use cases, for which searches by the kind od `GeoTypeID`
+and/or the specific relationship to, e.g. a given country, are desired. For successful searches it is therefore a
+**_good idea_** to treat `GeoTypeID` and the master-data relationships to either `GeoPoliticalEntityID`, `BasinID`,
+`FieldID`, `PlayID` or `ProspectID`.
 
 ---
 
@@ -139,7 +139,7 @@ This section lists known issues or limitations impacting the use of OSDU datastr
 
 ### Appendix E.3.1 Record id Constraints
 
-OSDU record `id`s must follow a particular pattern, see the section about 
+OSDU record `id`s must follow a particular pattern, see the section about
 [6.1.1 Record `id`](06-LifecycleProperties.md#611-record-id). In addition, it has been found in
 [Storage issue #213](https://community.opengroup.org/osdu/platform/system/storage/-/issues/213) that trailing `.` in
 record `id`s can cause data corruption under certain conditions.
@@ -149,16 +149,16 @@ record `id`s can cause data corruption under certain conditions.
 > * It is therefore stringly recommended to avoid creating record `id`s with a trailing `.` (dot or period). For
     example, avoid `"id": "partition-id:master-data--Well:FullStop."`.
 
-From M23 on OSDU Data Definition do no longer distribute reference value record manifests with record `id`s containing 
+From M23 on OSDU Data Definition do no longer distribute reference value record manifests with record `id`s containing
 trailing `.`.
 
 ### Appendix E.3.2 Normalization
 
 1. **Coordinates**<br>
-   The Storage service performs normalization of data records, e.g., while indexing. Details are described in 
+   The Storage service performs normalization of data records, e.g., while indexing. Details are described in
    [4.3.2 FoR in Records](04-FrameOfReference.md#432-for-in-records).
    <br>
-   <br>AsIngestedCoordinates carry both 
+   <br>AsIngestedCoordinates carry both
    <br>
    1. `CoordinateReferenceSystemID` (historically optional, but intended to be prioritized/preferred over 2.)
    2. `persistableReferenceCrs` (historically mandatory)
@@ -168,7 +168,7 @@ trailing `.`.
 2. **Numerical Values**<br>
    Multi-level, nested arrays of objects,
    e.g., `CementStages[].CementingFluid[].ThickeningTimeTest[].ThickeningTestElapsedTime`
-   in [CementJob](../../E-R/work-product-component/CementJob.1.1.0.md) are **_not_** normalized.
+   in [CementJob](../../E-R/work-product-component/CementJob.1.2.0.md) are **_not_** normalized.
 
 ---
 

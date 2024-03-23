@@ -11,6 +11,8 @@ An actual single cement job post-job report/description/summary.
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--CementJob:1.2.0`](CementJob.1.2.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:work-product-component--CementJob:1.1.0` &rarr; `osdu:wks:work-product-component--CementJob:1.2.0`](../../Guides/MigrationGuides/M23.1/work-product-component--CementJob.1.1.0.md)
 * **Migration Guide (M22)** [`osdu:wks:work-product-component--CementJob:1.0.0` &rarr; `osdu:wks:work-product-component--CementJob:1.1.0`](../../Guides/MigrationGuides/M22/work-product-component--CementJob.1.0.0.md)
 * Link to &rarr; Proposal workbook [CementJob.1.1.0.xlsx](../../Proposals/work-product-component/CementJob.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementJob.1.1.0.json](../../Authoring/work-product-component/CementJob.1.1.0.json)

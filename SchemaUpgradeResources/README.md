@@ -3,15 +3,40 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 335 configurations defined.
+There are 364 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
+|[osdu:wks:dataset--ConnectedSource.Generic:1.0.1](dataset/ConnectedSource.Generic.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--ETPDataspace:1.0.1](dataset/ETPDataspace.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0](dataset/File.CompressedVectorHeaders.1.1.0.json)|_Default_|
+|[osdu:wks:dataset--File.EML:1.0.1](dataset/File.EML.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--File.Generic:1.0.1](dataset/File.Generic.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--File.GeoJSON:1.0.1](dataset/File.GeoJSON.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--File.HDF5:1.0.1](dataset/File.HDF5.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--File.Image.PNG:1.0.1](dataset/File.Image.PNG.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--File.Image.TIFF:1.0.1](dataset/File.Image.TIFF.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--File.Image.WorldFile:1.0.1](dataset/File.Image.WorldFile.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1](dataset/File.OGC.GeoTIFF.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--File.PRODML:1.0.1](dataset/File.PRODML.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--File.SeismicHistogram:1.0.1](dataset/File.SeismicHistogram.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--File.SeismicLineGeometry:1.0.1](dataset/File.SeismicLineGeometry.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--File.WITSML:1.0.1](dataset/File.WITSML.1.0.1.json)|_Default_|
 |[osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0](dataset/FileCollection.Bluware.OpenVDS.1.1.0.json)|_Default_|
+|[osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1](dataset/FileCollection.Bluware.OpenVDS.1.1.1.json)|_Default_|
+|[osdu:wks:dataset--FileCollection.EPC:1.0.1](dataset/FileCollection.EPC.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1](dataset/FileCollection.Esri.Shape.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--FileCollection.Generic:1.0.1](dataset/FileCollection.Generic.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--FileCollection.SEGA:1.1.0](dataset/FileCollection.SEGA.1.1.0.json)|_Default_|
+|[osdu:wks:dataset--FileCollection.SEGB:1.1.0](dataset/FileCollection.SEGB.1.1.0.json)|_Default_|
 |[osdu:wks:dataset--FileCollection.SEGD:1.1.0](dataset/FileCollection.SEGD.1.1.0.json)|_Default_|
+|[osdu:wks:dataset--FileCollection.SEGD:1.2.0](dataset/FileCollection.SEGD.1.2.0.json)|_Default_|
 |[osdu:wks:dataset--FileCollection.SEGY:1.1.0](dataset/FileCollection.SEGY.1.1.0.json)|_Default_|
 |[osdu:wks:dataset--FileCollection.SEGY:1.2.0](dataset/FileCollection.SEGY.1.2.0.json)|_Default_|
+|[osdu:wks:dataset--FileCollection.SEGY:1.2.1](dataset/FileCollection.SEGY.1.2.1.json)|_Default_|
 |[osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0](dataset/FileCollection.Slb.OpenZGY.1.1.0.json)|_Default_|
+|[osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1](dataset/FileCollection.Slb.OpenZGY.1.1.1.json)|_Default_|
+|[osdu:wks:dataset--PhysicalMedia:1.0.1](dataset/PhysicalMedia.1.0.1.json)|_Default_|
 |[osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ActivityPlan:1.2.0](master-data/ActivityPlan.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--ActivityTemplate:1.1.0](master-data/ActivityTemplate.1.1.0.json)|_Default_|
@@ -28,9 +53,11 @@ There are 335 configurations defined.
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.2.0](master-data/ConnectedSourceDataJob.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.3.0](master-data/ConnectedSourceDataJob.1.3.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.4.0](master-data/ConnectedSourceDataJob.1.4.0.json)|_Default_|
+|[osdu:wks:master-data--ConnectedSourceDataJob:1.5.0](master-data/ConnectedSourceDataJob.1.5.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0](master-data/ConnectedSourceRegistryEntry.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0](master-data/ConnectedSourceRegistryEntry.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0](master-data/ConnectedSourceRegistryEntry.1.3.0.json)|_Default_|
+|[osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.json)|_Default_|
 |[osdu:wks:master-data--Coring:1.1.0](master-data/Coring.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--EvaluationPlan:1.1.0](master-data/EvaluationPlan.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Field:1.1.0](master-data/Field.1.1.0.json)|_Default_|
@@ -152,6 +179,7 @@ There are 335 configurations defined.
 |[osdu:wks:reference-data--QualityDataRule:1.1.1](reference-data/QualityDataRule.1.1.1.json)|_Default_|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.0](reference-data/QualityDataRuleSet.2.0.0.json)|**Customized**|
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.1](reference-data/QualityDataRuleSet.2.0.1.json)|_Default_|
+|[osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data/ReferenceValueUpgradeLookUp.2.0.0.json)|_Default_|
 |[osdu:wks:reference-data--ResourceSecurityClassification:1.0.1](reference-data/ResourceSecurityClassification.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskCategory:1.0.1](reference-data/RiskCategory.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskDiscipline:1.0.1](reference-data/RiskDiscipline.1.0.1.json)|_Default_|
@@ -190,6 +218,7 @@ There are 335 configurations defined.
 |[osdu:wks:work-product-component--AquiferInterpretation:1.1.0](work-product-component/AquiferInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--AquiferInterpretation:1.2.0](work-product-component/AquiferInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--CementJob:1.2.0](work-product-component/CementJob.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--ColumnBasedTable:1.1.0](work-product-component/ColumnBasedTable.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--ColumnBasedTable:1.2.0](work-product-component/ColumnBasedTable.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--DataQuality:1.1.0](work-product-component/DataQuality.1.1.0.json)|_Default_|

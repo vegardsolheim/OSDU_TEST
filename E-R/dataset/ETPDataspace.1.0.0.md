@@ -10,6 +10,8 @@ Describes the location and attributes of a Dataspace accessible through ETP (Ene
 * Schema status: PUBLISHED
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:dataset--ETPDataspace:1.0.1`](ETPDataspace.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--ETPDataspace:1.0.0` &rarr; `osdu:wks:dataset--ETPDataspace:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--ETPDataspace.1.0.0.md)
 * Link to &rarr; Proposal workbook [ETPDataspace.1.0.0.xlsx](../../Proposals/dataset/ETPDataspace.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ETPDataspace.1.0.0.json](../../Authoring/dataset/ETPDataspace.1.0.0.json)
 * Link to &rarr; [Generated Schema ETPDataspace.1.0.0.json](../../Generated/dataset/ETPDataspace.1.0.0.json)

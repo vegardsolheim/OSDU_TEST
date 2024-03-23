@@ -255,6 +255,7 @@ System-level object containing business and technical metadata for an external O
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | DatasetProperties.ConnectedSourceRegistryEntryID | one |  |
+| Referred to by | [ConnectedSource.Generic.1.0.1](../dataset/ConnectedSource.Generic.1.0.1.md) | DatasetProperties.ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.0.0](ConnectedSourceDataJob.1.0.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.1.0](ConnectedSourceDataJob.1.1.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.2.0](ConnectedSourceDataJob.1.2.0.md) | ConnectedSourceRegistryEntryID | one |  |
