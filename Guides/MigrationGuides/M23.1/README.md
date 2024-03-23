@@ -25,6 +25,7 @@
 * [Migration from osdu:wks:dataset--File.Generic:1.0.0 &rarr; osdu:wks:dataset--File.Generic:1.0.1](dataset--File.Generic.1.0.0.md)
 * [Migration from osdu:wks:dataset--File.GeoJSON:1.0.0 &rarr; osdu:wks:dataset--File.GeoJSON:1.0.1](dataset--File.GeoJSON.1.0.0.md)
 * [Migration from osdu:wks:dataset--File.HDF5:1.0.0 &rarr; osdu:wks:dataset--File.HDF5:1.0.1](dataset--File.HDF5.1.0.0.md)
+* [Migration from osdu:wks:dataset--File.Image.JPEG:1.0.0 &rarr; osdu:wks:dataset--File.Image.JPEG:1.0.1](dataset--File.Image.JPEG.1.0.0.md)
 * [Migration from osdu:wks:dataset--File.Image.PNG:1.0.0 &rarr; osdu:wks:dataset--File.Image.PNG:1.0.1](dataset--File.Image.PNG.1.0.0.md)
 * [Migration from osdu:wks:dataset--File.Image.TIFF:1.0.0 &rarr; osdu:wks:dataset--File.Image.TIFF:1.0.1](dataset--File.Image.TIFF.1.0.0.md)
 * [Migration from osdu:wks:dataset--File.Image.WorldFile:1.0.0 &rarr; osdu:wks:dataset--File.Image.WorldFile:1.0.1](dataset--File.Image.WorldFile.1.0.0.md)

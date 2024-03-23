@@ -165,6 +165,7 @@
 |&rarr; [`osdu:wks:dataset--File.HDF5:1.0.0`](../dataset/File.HDF5.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.HDF5:1.0.1`](../dataset/File.HDF5.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.Image.JPEG:1.0.0`](../dataset/File.Image.JPEG.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.Image.JPEG:1.0.1`](../dataset/File.Image.JPEG.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.Image.PNG:1.0.0`](../dataset/File.Image.PNG.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.Image.PNG:1.0.1`](../dataset/File.Image.PNG.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.Image.TIFF:1.0.0`](../dataset/File.Image.TIFF.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1136,7 +1137,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 35**
+**Number of new Schemas: 36**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -1152,6 +1153,7 @@
 |&rarr; [`osdu:wks:dataset--File.Generic:1.0.1`](../dataset/File.Generic.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.GeoJSON:1.0.1`](../dataset/File.GeoJSON.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.HDF5:1.0.1`](../dataset/File.HDF5.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:dataset--File.Image.JPEG:1.0.1`](../dataset/File.Image.JPEG.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.Image.PNG:1.0.1`](../dataset/File.Image.PNG.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.Image.TIFF:1.0.1`](../dataset/File.Image.TIFF.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--File.Image.WorldFile:1.0.1`](../dataset/File.Image.WorldFile.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

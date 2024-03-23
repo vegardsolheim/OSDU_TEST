@@ -78,6 +78,7 @@ The schema fragment representing single files
 | Included by | [File.Generic.1.0.1](../dataset/File.Generic.1.0.1.md) | allOf | one |  |
 | Included by | [File.GeoJSON.1.0.1](../dataset/File.GeoJSON.1.0.1.md) | allOf | one |  |
 | Included by | [File.HDF5.1.0.1](../dataset/File.HDF5.1.0.1.md) | allOf | one |  |
+| Included by | [File.Image.JPEG.1.0.1](../dataset/File.Image.JPEG.1.0.1.md) | allOf | one |  |
 | Included by | [File.Image.PNG.1.0.1](../dataset/File.Image.PNG.1.0.1.md) | allOf | one |  |
 | Included by | [File.Image.TIFF.1.0.1](../dataset/File.Image.TIFF.1.0.1.md) | allOf | one |  |
 | Included by | [File.Image.WorldFile.1.0.1](../dataset/File.Image.WorldFile.1.0.1.md) | allOf | one |  |

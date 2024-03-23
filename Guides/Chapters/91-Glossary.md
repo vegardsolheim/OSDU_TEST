@@ -991,7 +991,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="File-Image-JPEG"></a>
 * **File Image JPEG**<br>
   (OSDU entity type **File.Image.JPEG** in group-type dataset) Description: _An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.Image.JPEG](../../E-R/dataset/File.Image.JPEG.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.Image.JPEG](../../E-R/dataset/File.Image.JPEG.1.0.1.md)
 <a name="File-Image-PNG"></a>
 * **File Image PNG**<br>
   (OSDU entity type **File.Image.PNG** in group-type dataset) Description: _An image file in Portable Network Graphics (PNG) format, https://en.wikipedia.org/wiki/Portable_Network_Graphics._<br>

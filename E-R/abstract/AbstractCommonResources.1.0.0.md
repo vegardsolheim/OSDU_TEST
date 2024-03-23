@@ -295,6 +295,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [File.HDF5.1.0.0](../dataset/File.HDF5.1.0.0.md) | allOf | one |  |
 | Included by | [File.HDF5.1.0.1](../dataset/File.HDF5.1.0.1.md) | allOf | one |  |
 | Included by | [File.Image.JPEG.1.0.0](../dataset/File.Image.JPEG.1.0.0.md) | allOf | one |  |
+| Included by | [File.Image.JPEG.1.0.1](../dataset/File.Image.JPEG.1.0.1.md) | allOf | one |  |
 | Included by | [File.Image.PNG.1.0.0](../dataset/File.Image.PNG.1.0.0.md) | allOf | one |  |
 | Included by | [File.Image.PNG.1.0.1](../dataset/File.Image.PNG.1.0.1.md) | allOf | one |  |
 | Included by | [File.Image.TIFF.1.0.0](../dataset/File.Image.TIFF.1.0.0.md) | allOf | one |  |

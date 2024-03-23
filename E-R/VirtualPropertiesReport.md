@@ -28,6 +28,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:dataset--File.HDF5:1.0.0](dataset/File.HDF5.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.HDF5:1.0.1](dataset/File.HDF5.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Image.JPEG:1.0.0](dataset/File.Image.JPEG.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.Image.JPEG:1.0.1](dataset/File.Image.JPEG.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Image.PNG:1.0.0](dataset/File.Image.PNG.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Image.PNG:1.0.1](dataset/File.Image.PNG.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Image.TIFF:1.0.0](dataset/File.Image.TIFF.1.0.0.md) |  - | data.Name | No location defined in schema|

@@ -56,7 +56,7 @@ analysis types continues to grow.
 ### 12.1.3 RockImage
 
 [work-product-component--RockImage](../../E-R/work-product-component/RockImage.1.3.0.md) can represent
-multiple types of rock images. Each image can be associated to a rock sample (preferred), wellbore or coring event. Associated datasets include [JPEG](../../E-R/dataset/File.Image.JPEG.1.0.0.md) and [TIFF](../../E-R/dataset/File.Image.TIFF.1.0.1.md) and the coverage of
+multiple types of rock images. Each image can be associated to a rock sample (preferred), wellbore or coring event. Associated datasets include [JPEG](../../E-R/dataset/File.Image.JPEG.1.0.1.md) and [TIFF](../../E-R/dataset/File.Image.TIFF.1.0.1.md) and the coverage of
 image types and associated datasets continues to grow.
 
 

@@ -136,6 +136,7 @@
   "osdu:wks:dataset--File.HDF5:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--File.HDF5:1.0.1": "PUBLISHED",
   "osdu:wks:dataset--File.Image.JPEG:1.0.0": "PUBLISHED",
+  "osdu:wks:dataset--File.Image.JPEG:1.0.1": "PUBLISHED",
   "osdu:wks:dataset--File.Image.PNG:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--File.Image.PNG:1.0.1": "PUBLISHED",
   "osdu:wks:dataset--File.Image.TIFF:1.0.0": "PUBLISHED",
