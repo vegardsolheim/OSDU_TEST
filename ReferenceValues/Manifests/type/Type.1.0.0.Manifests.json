@@ -42103,7 +42103,7 @@
       },
       "data": {
         "Name": "StimulationJob",
-        "Description": "Parent object for all the information for one Frac / Stimulation Job. A Stimulation Job can be associated to one or more Stimulation Stages with each Stage having one or more Job Steps.",
+        "Description": "Parent object for all the information for one Frac / Stimulation Job within a Well/Wellbore. A Stimulation Job can be associated to one or more Stimulation Stages with each Stage having one or more Job Steps.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/StimulationJob.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--StimulationJob:1.0.0",
@@ -42135,7 +42135,7 @@
       },
       "data": {
         "Name": "StimulationJob.1",
-        "Description": "Parent object for all the information for one Frac / Stimulation Job. A Stimulation Job can be associated to one or more Stimulation Stages with each Stage having one or more Job Steps.",
+        "Description": "Parent object for all the information for one Frac / Stimulation Job within a Well/Wellbore. A Stimulation Job can be associated to one or more Stimulation Stages with each Stage having one or more Job Steps.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/StimulationJob.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--StimulationJob:1.0.0",
