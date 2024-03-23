@@ -56360,20 +56360,6 @@
       },
       {
         "cardinality": "1",
-        "name": "Diversion.DiversionMethodID",
-        "targetEntity": "StimJobDiversionMethod",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "FlowPath.FlowPathTypeID",
-        "targetEntity": "StimFlowPathType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "HoleSectionID",
         "targetEntity": "HoleSection",
         "targetGroup": "master-data",
@@ -56423,7 +56409,7 @@
       },
       {
         "cardinality": "*",
-        "name": "JobStep[].MaterialUsedRateAvg[]",
+        "name": "JobStep[].MaterialUsedRateStart[]",
         "targetEntity": "AbstractStimMaterialQuantity.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -56437,14 +56423,14 @@
       },
       {
         "cardinality": "*",
-        "name": "JobStep[].BHMaterialUsedRateAvg[]",
+        "name": "JobStep[].MaterialUsedRateMax[]",
         "targetEntity": "AbstractStimMaterialQuantity.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "*",
-        "name": "JobStep[].BHMaterialUsedRateEnd[]",
+        "name": "JobStep[].MaterialUsedRateAvg[]",
         "targetEntity": "AbstractStimMaterialQuantity.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
@@ -56458,17 +56444,31 @@
       },
       {
         "cardinality": "*",
-        "name": "JobStep[].MaterialUsedRateMax[]",
+        "name": "JobStep[].BHMaterialUsedRateEnd[]",
         "targetEntity": "AbstractStimMaterialQuantity.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "*",
-        "name": "JobStep[].MaterialUsedRateStart[]",
+        "name": "JobStep[].BHMaterialUsedRateAvg[]",
         "targetEntity": "AbstractStimMaterialQuantity.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Diversion.DiversionMethodID",
+        "targetEntity": "StimJobDiversionMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FlowPath.FlowPathTypeID",
+        "targetEntity": "StimFlowPathType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       },
       {
         "cardinality": "1",

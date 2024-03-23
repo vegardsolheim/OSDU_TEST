@@ -65,10 +65,7 @@
       "propertyNames": [
         "MaterialCatalog[].ProppantAgents[].UnconfinedCompressiveStrength",
         "MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[].CrushTestData[].Stress",
-        "MaterialCatalog[].ProppantAgents[].ISO13503_5Point[].StressApplied",
-        "FlowBackPressure",
-        "JobPressureMax",
-        "JobPressureAvg"
+        "MaterialCatalog[].ProppantAgents[].ISO13503_5Point[].StressApplied"
       ]
     },
     {
@@ -79,8 +76,7 @@
       "propertyNames": [
         "MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[].AbsoluteDensity",
         "MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[].ApparentDensity",
-        "MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[].BulkDensity",
-        "MaterialUsed[].Density"
+        "MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[].BulkDensity"
       ]
     },
     {
@@ -101,8 +97,7 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[].MeanParticleDiameter",
-        "MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[].MedianParticleDiameter",
-        "OpenHoleLength"
+        "MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[].MedianParticleDiameter"
       ]
     },
     {
@@ -129,20 +124,37 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
       "propertyNames": [
-        "MaterialCatalog[].ProppantAgents[].ISO13503_5Point[].Temperature",
+        "MaterialCatalog[].ProppantAgents[].ISO13503_5Point[].Temperature"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "degF",
+      "persistableReference": "{\"abcd\":{\"a\":2298.35,\"b\":5.0,\"c\":9.0,\"d\":0.0},\"symbol\":\"degF\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:degF:",
+      "propertyNames": [
         "BHStaticTemperature",
         "BHTreatingTemperature"
       ]
     },
     {
       "kind": "Unit",
-      "name": "m3/s",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/s\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+      "name": "psi",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":4.4482216152605,\"c\":0.00064516,\"d\":0.0},\"symbol\":\"psi\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:psi:",
       "propertyNames": [
-        "FlowBackRate",
-        "FluidPumpingRateMax",
-        "MaterialUsed[].VolumetricFlowRate"
+        "FlowBackPressure",
+        "JobPressureMax",
+        "JobPressureAvg"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "ft3/d",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.028316846592,\"c\":86400.0,\"d\":0.0},\"symbol\":\"ft3/d\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ft3%2Fd:",
+      "propertyNames": [
+        "FlowBackRate"
       ]
     },
     {
@@ -152,10 +164,8 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
       "propertyNames": [
         "FlowBackVolume",
-        "JobTotalVolume",
         "MaterialUsed[].StdVolume",
-        "MaterialUsed[].Volume",
-        "CleanTotalVolume"
+        "MaterialUsed[].Volume"
       ]
     },
     {
@@ -170,9 +180,18 @@
     },
     {
       "kind": "Unit",
-      "name": "W",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"W\",\"baseMeasurement\":{\"ancestry\":\"L2M/T3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:W:",
+      "name": "bbl/min",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.158987294928,\"c\":60.0,\"d\":0.0},\"symbol\":\"bbl/min\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:bbl%2Fmin:",
+      "propertyNames": [
+        "FluidPumpingRateMax"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "hp",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":745.6998715822702,\"c\":1.0,\"d\":0.0},\"symbol\":\"hp\",\"baseMeasurement\":{\"ancestry\":\"L2M/T3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:hp:",
       "propertyNames": [
         "HhpOrdered",
         "HhpUsed"
@@ -180,9 +199,19 @@
     },
     {
       "kind": "Unit",
-      "name": "kg",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg:",
+      "name": "gal[US]",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.003785411784,\"c\":1.0,\"d\":0.0},\"symbol\":\"gal[US]\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:gal%5BUS%5D:",
+      "propertyNames": [
+        "JobTotalVolume",
+        "CleanTotalVolume"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "lbm",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.45359237,\"c\":1.0,\"d\":0.0},\"symbol\":\"lbm\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:lbm:",
       "propertyNames": [
         "ProppantInFormationTotal",
         "ProppantUsedTotal",
@@ -200,11 +229,38 @@
     },
     {
       "kind": "Unit",
-      "name": "kg/s",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/s\",\"baseMeasurement\":{\"ancestry\":\"M/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fs:",
+      "name": "lbm/gal[US]",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.45359237,\"c\":0.003785411784,\"d\":0.0},\"symbol\":\"lbm/gal[US]\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:lbm%2Fgal%5BUS%5D:",
+      "propertyNames": [
+        "MaterialUsed[].Density"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "lbm/min",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.45359237,\"c\":60.0,\"d\":0.0},\"symbol\":\"lbm/min\",\"baseMeasurement\":{\"ancestry\":\"M/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:lbm%2Fmin:",
       "propertyNames": [
         "MaterialUsed[].MassFlowRate"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m3/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/s\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+      "propertyNames": [
+        "MaterialUsed[].VolumetricFlowRate"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "ft",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ft:",
+      "propertyNames": [
+        "OpenHoleLength"
       ]
     }
   ],
@@ -498,36 +554,36 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "JobTypeID": "Example Job Type ID",
-    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "WellActivityID": "namespace:master-data--WellActivity:SomeUniqueWellActivityID:",
-    "JobStartDateTime": "2020-02-13T09:13:15.55Z",
-    "JobEndDateTime": "2020-02-13T09:13:15.55Z",
-    "ArrivalDateTime": "2020-02-13T09:13:15.55Z",
+    "JobTypeID": "Plug & Perf Chemical Frac",
+    "WellboreID": "namespace:master-data--Wellbore:11000091175501:",
+    "WellActivityID": "namespace:master-data--WellActivity:110000911755.COM:",
+    "JobStartDateTime": "2020-05-01T07:00:00+0000",
+    "JobEndDateTime": "2020-05-04T21:00:00+0000",
+    "ArrivalDateTime": "2020-04-29T12:00:00+0000",
     "MaterialCatalog": [
       {
         "Additives": [
           {
-            "AdditiveName": "Example Additive Name",
+            "AdditiveName": "UNIFLAC",
             "MaterialTypeID": "namespace:reference-data--StimMaterialType:Additive:",
-            "AdditiveKindID": "namespace:reference-data--StimAdditiveType:Acid:",
-            "AdditiveType": "Example Additive Type",
-            "SupplierName": "Example Supplier Name",
-            "SupplierCode": "Example Supplier Code",
-            "AdditiveCode": "Example Additive Code",
-            "ChemicalAbstractServiceNumber": "Example Chemical Abstract Service Number",
-            "Remarks": "Example Remarks"
+            "AdditiveKindID": "namespace:reference-data--StimAdditiveType:FluidLoss:",
+            "AdditiveType": "Universal fluid-loss additive",
+            "SupplierName": "SLB",
+            "SupplierCode": "UNIFLAC* L D168",
+            "AdditiveCode": "D168",
+            "ChemicalAbstractServiceNumber": "7647-14-5",
+            "Remarks": "Dry-blend in cement using solid\nUNIFLAC additives D167 and\nD167A"
           }
         ],
         "ProppantAgents": [
           {
-            "ProppantName": "Example Proppant Name",
+            "ProppantName": "70 Ottawa Sand",
             "FrictionCoefficientLaminar": 12345.6,
             "FrictionCoefficientTurbulent": 12345.6,
             "MassAbsorptionCoefficient": 12345.6,
-            "MeshSizeHigh": 2,
-            "MeshSizeLow": 2,
-            "ProppantTypeID": "namespace:reference-data--StimProppantAgentType:Ceramic:",
+            "MeshSizeHigh": 70,
+            "MeshSizeLow": 70,
+            "ProppantTypeID": "namespace:reference-data--StimProppantAgentType:Sand:",
             "UnconfinedCompressiveStrength": 12345.6,
             "ISO13503_2Properties": [
               {
@@ -567,58 +623,58 @@
                 "Temperature": 12345.6
               }
             ],
-            "SupplierName": "Example Supplier Name",
+            "SupplierName": "ASTM Sands",
             "SupplierID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-            "SupplierProductCode": "Example Supplier Product Code",
+            "SupplierProductCode": "70OTTSAND",
             "Remarks": "Example Remarks"
           }
         ]
       }
     ],
-    "BHStaticTemperature": 12345.6,
-    "BHTreatingTemperature": 12345.6,
-    "ContractorID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "FlowBackPressure": 12345.6,
-    "FlowBackRate": 12345.6,
+    "BHStaticTemperature": 178.0,
+    "BHTreatingTemperature": 155.0,
+    "ContractorID": "namespace:master-data--Organisation:SLB:",
+    "FlowBackPressure": 2358.0,
+    "FlowBackRate": 3637.0,
     "FlowBackVolume": 12345.6,
-    "FluidEfficiency": 12345.6,
-    "FluidPumpingRateMax": 12345.6,
-    "HhpOrdered": 12345.6,
-    "HhpUsed": 12345.6,
-    "JobPressureMax": 12345.6,
-    "JobPressureAvg": 12345.6,
-    "JobTotalVolume": 12345.6,
-    "OperatorRepresentative": "Example Operator Representative",
-    "OperatorRepresentativeRemarks": "Example Operator Representative Remarks",
+    "FluidEfficiency": 0.98,
+    "FluidPumpingRateMax": 53.0,
+    "HhpOrdered": 200000.0,
+    "HhpUsed": 157535.0,
+    "JobPressureMax": 9421.65,
+    "JobPressureAvg": 7505.76,
+    "JobTotalVolume": 4228069.0,
+    "OperatorRepresentative": "Joe Bloggs",
+    "OperatorRepresentativeRemarks": "Well is ready for CT ops once Frac ops completed and stimulation services are R/O",
     "PIDXCommodityCodeID": "namespace:reference-data--StimPIDXCommodityCode:71131000:",
-    "ProppantInFormationTotal": 12345.6,
-    "ProppantUsedTotal": 12345.6,
+    "ProppantInFormationTotal": 6394508.0,
+    "ProppantUsedTotal": 6394508.0,
     "PumpTimeTotal": 12345.6,
-    "StageCount": 2,
-    "Supervisor": "Example Supervisor",
+    "StageCount": 27,
+    "Supervisor": "Marcel Schlumberger",
     "MaterialUsed": [
       {
-        "MaterialReferenceID": "Example Material Reference ID",
-        "MaterialKindID": "namespace:reference-data--StimMaterialType:Additive:",
-        "Density": 12345.6,
-        "Mass": 12345.6,
-        "MassFlowRate": 12345.6,
+        "MaterialReferenceID": "70 Ottawa Sand",
+        "MaterialKindID": "namespace:reference-data--StimMaterialType:ProppantAgent:",
+        "Density": 22.15,
+        "Mass": 200000.0,
+        "MassFlowRate": 2000.0,
         "StdVolume": 12345.6,
         "Volume": 12345.6,
         "VolumeConcentration": 12345.6,
-        "VolumetricFlowRate": 12345.6
+        "VolumetricFlowRate": 1500.0
       }
     ],
-    "WaterSource": "Example Water Source",
-    "WaterManagementPlanIdentifier": "Example Water Management Plan Identifier",
-    "OpenHoleLength": 12345.6,
-    "PadPercent": 12345.6,
-    "IsCoiledTubingConveyed": true,
-    "CleanTotalVolume": 12345.6,
+    "WaterSource": "Sunshine Municipal",
+    "WaterManagementPlanIdentifier": "WMP-AA-BB-CC",
+    "OpenHoleLength": 7000.0,
+    "PadPercent": 1.0,
+    "IsCoiledTubingConveyed": false,
+    "CleanTotalVolume": 4100000.0,
     "WellLog": [
       "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
     ],
-    "Remarks": "Example Remarks",
+    "Remarks": "27 Stage Perf & Frac Ops",
     "ExtensionProperties": {}
   }
 }

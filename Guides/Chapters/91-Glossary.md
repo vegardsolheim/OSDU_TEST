@@ -2798,11 +2798,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--StimProppantAgentType](../../E-R/reference-data/StimProppantAgentType.1.0.0.md)
 <a name="Stimulation-Job"></a>
 * **Stimulation Job**<br>
-  (OSDU entity type **StimulationJob** in group-type work-product-component) Description: _Parent object for all the information for one Frac / Stimulation Job. A Stimulation Job can be associated to one or more Stimulation Stages with each Stage having one or more Job Steps._<br>
+  (OSDU entity type **StimulationJob** in group-type work-product-component) Description: _Parent object for all the information for one Frac / Stimulation Job within a Well/Wellbore. A Stimulation Job can be associated to one or more Stimulation Stages with each Stage having one or more Job Steps._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--StimulationJob](../../E-R/work-product-component/StimulationJob.1.0.0.md)
 <a name="Stimulation-Stage"></a>
 * **Stimulation Stage**<br>
-  (OSDU entity type **StimulationStage** in group-type work-product-component) Description: _A stage treated during a Stimulation Job._<br>
+  (OSDU entity type **StimulationStage** in group-type work-product-component) Description: _A Stage treated during a Stimulation Job._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--StimulationStage](../../E-R/work-product-component/StimulationStage.1.0.0.md)
 <a name="Storage-Facility"></a>
 * **Storage Facility**<br>

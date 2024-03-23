@@ -10,6 +10,7 @@
       "type": "string",
       "title": "Proppant Name",
       "description": "The name of the proppant.",
+      "example": "70 Ottawa Sand",
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "WITSML StimProppantAgent.Name",
       "x-osdu-attribution-revision": "v2.0"
@@ -45,6 +46,7 @@
       "type": "integer",
       "title": "Mesh Size High",
       "description": "Integer high value of sieve mesh size: for 4070 sand, this value is 70. For a 70 sand this would be 70.",
+      "example": 70,
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "WITSML StimProppantAgent.MeshSizeHigh",
       "x-osdu-attribution-revision": "v2.0"
@@ -53,6 +55,7 @@
       "type": "integer",
       "title": "Mesh Size Low",
       "description": "Integer low value of sieve mesh size: for 4070 sand, this value is 40.",
+      "example": 70,
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "WITSML StimProppantAgent.MeshSizeLow",
       "x-osdu-attribution-revision": "v2.0"
@@ -61,6 +64,7 @@
       "type": "string",
       "title": "Proppant Type ID",
       "description": "Proppant type or function.",
+      "example": "namespace:reference-data--StimProppantAgentType:Sand:",
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "WITSML StimProppantAgent.ProppantAgentKind",
       "x-osdu-attribution-revision": "v2.0",
@@ -77,7 +81,7 @@
     },
     "ISO13503_2Properties": {
       "type": "array",
-      "title": "Iso13503_2 Properties",
+      "title": "ISO 13503_2 Properties",
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "WITSML  StimProppantAgent.ISO13503_2Properties",
       "x-osdu-attribution-revision": "v2.0",
@@ -280,7 +284,7 @@
     },
     "ISO13503_5Point": {
       "type": "array",
-      "title": "Iso13503_5 Point",
+      "title": "ISO 13503_5 Point",
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "WITSML  StimProppantAgent.ISO13503_5Point",
       "x-osdu-attribution-revision": "v2.0",
@@ -332,6 +336,7 @@
       "type": "string",
       "title": "Supplier Name",
       "description": "The name of the proppant supplier.",
+      "example": "ASTM Sands",
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "WITSML StimProppantAgent.Supplier",
       "x-osdu-attribution-revision": "v2.0"
@@ -346,7 +351,8 @@
     "SupplierProductCode": {
       "type": "string",
       "title": "Supplier Product Code",
-      "description": "Supplier's product number/code."
+      "description": "Supplier's product number/code.",
+      "example": "70OTTSAND"
     },
     "Remarks": {
       "type": "string",

@@ -12,6 +12,7 @@
       "type": "string",
       "title": "Additive Name",
       "description": "The name of the additive.",
+      "example": "UNIFLAC",
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "WITSML StimJobAdditive.Name",
       "x-osdu-attribution-revision": "v2.0"
@@ -20,6 +21,7 @@
       "type": "string",
       "title": "Material Type ID",
       "description": "The additive material type.",
+      "example": "namespace:reference-data--StimMaterialType:Additive:",
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "WITSML StimJobAdditive.KindID",
       "x-osdu-attribution-revision": "v2.0",
@@ -35,6 +37,7 @@
       "type": "string",
       "title": "Additive Kind ID",
       "description": "Additive type or function",
+      "example": "namespace:reference-data--StimAdditiveType:FluidLoss:",
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "WITSML StimJobAdditive.AdditiveKind",
       "x-osdu-attribution-revision": "v2.0",
@@ -50,6 +53,7 @@
       "type": "string",
       "title": "Additive Type",
       "description": "The type of additive that is used, which can represent a suppliers description or type of AdditiveKind. For example, 5% HCl could be the type when AdditiveKind=acid.",
+      "example": "Universal fluid-loss additive",
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "WITSML StimJobAdditive.Type",
       "x-osdu-attribution-revision": "v2.0"
@@ -58,6 +62,7 @@
       "type": "string",
       "title": "Supplier Name",
       "description": "The name of the additive supplier.",
+      "example": "SLB",
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "WITSML StimJobAdditive.Supplier",
       "x-osdu-attribution-revision": "v2.0"
@@ -66,6 +71,7 @@
       "type": "string",
       "title": "Supplier Code",
       "description": "A code used to identify the supplier of the additive.",
+      "example": "UNIFLAC* L D168",
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "WITSML StimJobAdditive.SupplierCode",
       "x-osdu-attribution-revision": "v2.0"
@@ -73,17 +79,20 @@
     "AdditiveCode": {
       "type": "string",
       "title": "Additive Code",
-      "description": "Code to identify additive by supplier's product number/code."
+      "description": "Code to identify additive by supplier's product number/code.",
+      "example": "D168"
     },
     "ChemicalAbstractServiceNumber": {
       "type": "string",
       "title": "Chemical Abstract Service Number",
-      "description": "The chemical abstract service number for this additive (CAS registry number)."
+      "description": "The chemical abstract service number for this additive (CAS registry number).",
+      "example": "7647-14-5"
     },
     "Remarks": {
       "type": "string",
       "title": "Remarks",
-      "description": "General remarks about this fluid additive."
+      "description": "General remarks about this fluid additive.",
+      "example": "Dry-blend in cement using solid\nUNIFLAC additives D167 and\nD167A"
     }
   },
   "required": [

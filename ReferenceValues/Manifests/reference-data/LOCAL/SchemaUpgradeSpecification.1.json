@@ -331,6 +331,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.Image.JPEG:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:dataset--File.Image.JPEG:1.0.1",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.Image.JPEG:1.0.0 to osdu:wks:dataset--File.Image.JPEG:1.0.1",
+        "Code": "osdu:wks:dataset--File.Image.JPEG:1.0.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:dataset--File.Image.JPEG:1.0.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:dataset--File\\.Image\\.JPEG:1\\.0\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:dataset--File.Image.JPEG:1.0.0",
+        "TargetKind": "osdu:wks:dataset--File.Image.JPEG:1.0.1",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA b36620da.",
+        "CommitDate": "2024-03-23T11:03:46+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.Image.PNG:1.0.1",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
