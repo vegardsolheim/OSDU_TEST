@@ -308,7 +308,7 @@
     "Datasets": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.0",
+        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.1",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"

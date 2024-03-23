@@ -1,6 +1,6 @@
 {
   "id": "partition-id:dataset--ConnectedSource.Generic:72e981d6-aa5f-51ea-a76b-f3f2f01eb53a",
-  "kind": "osdu:wks:dataset--ConnectedSource.Generic:1.0.0",
+  "kind": "osdu:wks:dataset--ConnectedSource.Generic:1.0.1",
   "version": 1562066009929332,
   "acl": {
     "owners": [

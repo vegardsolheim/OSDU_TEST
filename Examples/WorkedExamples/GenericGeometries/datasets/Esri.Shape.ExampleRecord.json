@@ -1,6 +1,6 @@
 {
   "id": "namespace:dataset--FileCollection.Esri.Shape:a47838f2-3373-542b-8a73-426a09fc0017",
-  "kind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0",
+  "kind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1",
   "version": 1562066009929332,
   "acl": {
     "owners": [

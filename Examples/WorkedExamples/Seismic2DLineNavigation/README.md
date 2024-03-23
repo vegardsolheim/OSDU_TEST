@@ -7,26 +7,26 @@
 This user story is based on original Volve data. The data in the published manifests for test data loading show
 interesting, real-life data management challenges - read inconsistencies - which need to be resolved before the data can
 be consumed by applications. The data have been copied into this example area because the original open test data
-manifests contain artefacts confusing in this user story context and may get corrected. 
+manifests contain artefacts confusing in this user story context and may get corrected.
 
 ## OpenTestData
 
 Taking the Open Test Data for Volve as example case with a SEG-Y file and a separate navigation file:
 
-### 1. SEG-Y `ST0299-05005+MIG_FIN.segy` 
+### 1. SEG-Y `ST0299-05005+MIG_FIN.segy`
 
    ([OpenTestData location](https://community.opengroup.org/osdu/platform/data-flow/data-loading/open-test-data/-/blob/master/rc--3.0.0/4-instances/Volve/work-products/seismics_1_2_0/load_ST0299-05005%2BMIG_FIN-segy.json#L136-142))
-   claims to have 1034 traces, in reality there are only 984 when downloading the SEG-Y from s3. First shot point (1001) 
-   and first CMP (2100) are correct. The CRS seems correct, Norwegian sector, South of 62 degrees North 
+   claims to have 1034 traces, in reality there are only 984 when downloading the SEG-Y from s3. First shot point (1001)
+   and first CMP (2100) are correct. The CRS seems correct, Norwegian sector, South of 62 degrees North
    (BoundProjected:EPSG::23031_EPSG::1613).
 
-### 2. The matching seismic navigation file is `ST0299-CMP-05005.p190` 
+### 2. The matching seismic navigation file is `ST0299-CMP-05005.p190`
 
    ([OpenTestData location](https://community.opengroup.org/osdu/platform/data-flow/data-loading/open-test-data/-/blob/master/rc--3.0.0/4-instances/Volve/work-products/seismics_1_2_0/load_ST0299-05005%2BMIG_FIN_segp1.json#L246-251)).
-   The advertised FirstCMP is in fact the first shot point (1001) 
+   The advertised FirstCMP is in fact the first shot point (1001)
    ([OpenTestData](https://community.opengroup.org/osdu/platform/data-flow/data-loading/open-test-data/-/blob/master/rc--3.0.0/4-instances/Volve/work-products/seismics_1_2_0/load_ST0299-05005%2BMIG_FIN_segp1.json#L136-137))
-   The coordinate reference system is the one for the UK sector (BoundProjected:EPSG::23031_EPSG::1133) and different 
-   from the SEG-Y file's CRS. The navigation file confirms `H1400 GEODETIC DATUM SURVEYED   ED50(NOR)S62` with the 
+   The coordinate reference system is the one for the UK sector (BoundProjected:EPSG::23031_EPSG::1133) and different
+   from the SEG-Y file's CRS. The navigation file confirms `H1400 GEODETIC DATUM SURVEYED   ED50(NOR)S62` with the
    7-parameter values for EPSG::1613.
 
 ## Initial Ingestion
@@ -52,7 +52,7 @@ This concludes the initial ingestion as per (1) in the diagram below:
 ## Parsing/Matching
 
 Generally, the navigation provided by the surveyors is the trusted position information and needs to be aligned with the
-SeismicTraceData trace numbering and trace locations. Parsing the original files, SEG-Y traces and navigation in step 
+SeismicTraceData trace numbering and trace locations. Parsing the original files, SEG-Y traces and navigation in step
 (2) achieves this. But first, some conflicts have to be resolved:
 
 ### 5. SeismicLineGeometry CRS
@@ -213,7 +213,7 @@ SST0299-05005        1001582613.93N  15046.97E 432642.36478112.9   0.0
 
 7. Complete the metadata for the line:
    1. Content `SchemaKind`
-   2. Relationship to the `OriginalSeismicLineGeometryID` 
+   2. Relationship to the `OriginalSeismicLineGeometryID`
    3. `LineSegment` metadata - commonly only one element; note the captured state of extrapolation/interpolation and the
       shotpoint range summary.
 
@@ -244,7 +244,7 @@ SST0299-05005        1001582613.93N  15046.97E 432642.36478112.9   0.0
 </details>
 
 8. Upload the content--TraceNavigation ([content record](content/ST0299-CMP-05005.p190.json)) to the File or dataset Service.
-9. Associate the content to [dataset--File.SeismicLineGeometry](dataset/File.SeismicLineGeometry-NavOnly.json).  
+9. Associate the content to [dataset--File.SeismicLineGeometry](dataset/File.SeismicLineGeometry-NavOnly.json).
 
 <details>
 
@@ -279,7 +279,7 @@ SST0299-05005        1001582613.93N  15046.97E 432642.36478112.9   0.0
 </details>
 
 
-10. As a result, a GIS/consumer friendly version of the parsed navigation can be recorded as artefact in the 
+10. As a result, a GIS/consumer friendly version of the parsed navigation can be recorded as artefact in the
    [work-product-component--SeismicLineGeometry record](work-product-component/SeismicLineGeometry-3.json), referring to a
       dataset--File.SeismicLineGeometry.
 
@@ -295,7 +295,7 @@ SST0299-05005        1001582613.93N  15046.97E 432642.36478112.9   0.0
     "Artefacts": [
       {
         "RoleID": "partition-id:reference-data--ArtefactRole:ConvertedContent:",
-        "ResourceKind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.0",
+        "ResourceKind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1",
         "ResourceID": "partition-id:dataset--File.SeismicLineGeometry:NavOnly-b08e2a77-cc1c-44c3-9fa6-c48f0d33e394:"
       }
     ]
@@ -474,7 +474,7 @@ Consumers wish to deal with an easy to consume navigation matching the seismic t
 
 ### 10. Persist and link the TraceNavigation Content
 
-1. Upload the content--TraceNavigation to the File or dataset Service 
+1. Upload the content--TraceNavigation to the File or dataset Service
    ([content record](content/TraceNav.ST0299-05005_MIG_FIN.json)).
 2. Associate the content to dataset--File.SeismicLineGeometry.
 
@@ -486,7 +486,7 @@ Consumers wish to deal with an easy to consume navigation matching the seismic t
 
 ```json
 {
-  "kind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.0",
+  "kind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1",
   "id": "namespace:dataset--File.SeismicLineGeometry:TraceNav-00ffa8a0-e867-4c6b-adde-cef94a9d80b0",
   "data": {
     "Source": "Equinor",
@@ -565,7 +565,7 @@ closest trace.
 
 1. A user expresses interest in a SeismicTraceData object and wants to see its location on the map.
 2. The SeismicTraceData data.Datasets[] contains a member of type dataset--SeismicLineGeometry.
-3. The dataset--SeismicLineGeometry identifies 
+3. The dataset--SeismicLineGeometry identifies
    1. the content schema ContentSchemaKind, and
    2. leads to the cloud location of the content
 4. Load the content content--TraceNavigation

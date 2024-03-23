@@ -721,6 +721,31 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
+    ],
+    "superseded_by": "abstract--AbstractDataset.1.0.1",
+    "superseded_by_latest": "abstract--AbstractDataset.1.0.1"
+  },
+  "abstract--AbstractDataset.1.0.1": {
+    "dependencies": [],
+    "entity_name": "AbstractDataset",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractDataset:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "EncodingFormatTypeID",
+        "targetEntity": "EncodingFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SchemaFormatTypeID",
+        "targetEntity": "SchemaFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
     ]
   },
   "abstract--AbstractDecisionQualityElement.1.0.0": {
@@ -1196,6 +1221,26 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "abstract--AbstractFile.1.0.1",
+    "superseded_by_latest": "abstract--AbstractFile.1.0.1"
+  },
+  "abstract--AbstractFile.1.0.1": {
+    "dependencies": [
+      "AbstractFileSourceInfo.1.0.1"
+    ],
+    "entity_name": "AbstractFile",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractFile:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "DatasetProperties.FileSourceInfo",
+        "targetEntity": "AbstractFileSourceInfo.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "abstract--AbstractFileCollection.1.0.0": {
@@ -1214,6 +1259,26 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "abstract--AbstractFileCollection.1.0.1",
+    "superseded_by_latest": "abstract--AbstractFileCollection.1.0.1"
+  },
+  "abstract--AbstractFileCollection.1.0.1": {
+    "dependencies": [
+      "AbstractFileSourceInfo.1.0.1"
+    ],
+    "entity_name": "AbstractFileCollection",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractFileCollection:1.0.1",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "DatasetProperties.FileSourceInfos[]",
+        "targetEntity": "AbstractFileSourceInfo.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "abstract--AbstractFileSourceInfo.1.0.0": {
@@ -1222,6 +1287,24 @@
     "group": "abstract",
     "inherited_from": [],
     "kind": "osdu:wks:AbstractFileSourceInfo:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "EncodingFormatTypeID",
+        "targetEntity": "EncodingFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "abstract--AbstractFileSourceInfo.1.0.1",
+    "superseded_by_latest": "abstract--AbstractFileSourceInfo.1.0.1"
+  },
+  "abstract--AbstractFileSourceInfo.1.0.1": {
+    "dependencies": [],
+    "entity_name": "AbstractFileSourceInfo",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractFileSourceInfo:1.0.1",
     "relations": [
       {
         "cardinality": "1",
@@ -4231,6 +4314,53 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
+    ],
+    "superseded_by": "dataset--ConnectedSource.Generic.1.0.1",
+    "superseded_by_latest": "dataset--ConnectedSource.Generic.1.0.1"
+  },
+  "dataset--ConnectedSource.Generic.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1"
+    ],
+    "entity_name": "ConnectedSource.Generic",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      }
+    ],
+    "kind": "osdu:wks:dataset--ConnectedSource.Generic:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DatasetProperties.ConnectedSourceRegistryEntryID",
+        "targetEntity": "ConnectedSourceRegistryEntry",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DatasetProperties.ConnectedSourceDataJobID",
+        "targetEntity": "ConnectedSourceDataJob",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
     ]
   },
   "dataset--ETPDataspace.1.0.0": {
@@ -4259,6 +4389,39 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "dataset--ETPDataspace.1.0.1",
+    "superseded_by_latest": "dataset--ETPDataspace.1.0.1"
+  },
+  "dataset--ETPDataspace.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1"
+    ],
+    "entity_name": "ETPDataspace",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      }
+    ],
+    "kind": "osdu:wks:dataset--ETPDataspace:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4321,6 +4484,67 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "dataset--File.CompressedVectorHeaders.1.1.0",
+    "superseded_by_latest": "dataset--File.CompressedVectorHeaders.1.1.0"
+  },
+  "dataset--File.CompressedVectorHeaders.1.1.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1",
+      "AbstractCompressionInfo.1.1.0",
+      "AbstractVectorHeaderMapping.1.1.0"
+    ],
+    "entity_name": "File.CompressedVectorHeaders",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCompressionInfo.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractVectorHeaderMapping.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "dataset--File.EML.1.0.0": {
@@ -4361,6 +4585,51 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "dataset--File.EML.1.0.1",
+    "superseded_by_latest": "dataset--File.EML.1.0.1"
+  },
+  "dataset--File.EML.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1"
+    ],
+    "entity_name": "File.EML",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.EML:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4407,6 +4676,51 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "dataset--File.Generic.1.0.1",
+    "superseded_by_latest": "dataset--File.Generic.1.0.1"
+  },
+  "dataset--File.Generic.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1"
+    ],
+    "entity_name": "File.Generic",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.Generic:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "dataset--File.GeoJSON.1.0.0": {
@@ -4447,6 +4761,51 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "dataset--File.GeoJSON.1.0.1",
+    "superseded_by_latest": "dataset--File.GeoJSON.1.0.1"
+  },
+  "dataset--File.GeoJSON.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1"
+    ],
+    "entity_name": "File.GeoJSON",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.GeoJSON:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4493,6 +4852,51 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "dataset--File.HDF5.1.0.1",
+    "superseded_by_latest": "dataset--File.HDF5.1.0.1"
+  },
+  "dataset--File.HDF5.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1"
+    ],
+    "entity_name": "File.HDF5",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.HDF5:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "dataset--File.Image.JPEG.1.0.0": {
@@ -4533,6 +4937,51 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "dataset--File.Image.JPEG.1.0.1",
+    "superseded_by_latest": "dataset--File.Image.JPEG.1.0.1"
+  },
+  "dataset--File.Image.JPEG.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1"
+    ],
+    "entity_name": "File.Image.JPEG",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.Image.JPEG:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4579,6 +5028,51 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "dataset--File.Image.PNG.1.0.1",
+    "superseded_by_latest": "dataset--File.Image.PNG.1.0.1"
+  },
+  "dataset--File.Image.PNG.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1"
+    ],
+    "entity_name": "File.Image.PNG",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.Image.PNG:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "dataset--File.Image.TIFF.1.0.0": {
@@ -4619,6 +5113,51 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "dataset--File.Image.TIFF.1.0.1",
+    "superseded_by_latest": "dataset--File.Image.TIFF.1.0.1"
+  },
+  "dataset--File.Image.TIFF.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1"
+    ],
+    "entity_name": "File.Image.TIFF",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.Image.TIFF:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4663,6 +5202,59 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SpatialReference",
+        "targetEntity": "AbstractSpatialReference.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "dataset--File.Image.WorldFile.1.0.1",
+    "superseded_by_latest": "dataset--File.Image.WorldFile.1.0.1"
+  },
+  "dataset--File.Image.WorldFile.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1",
+      "AbstractSpatialReference.1.0.0"
+    ],
+    "entity_name": "File.Image.WorldFile",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.Image.WorldFile:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -4730,6 +5322,65 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
+    ],
+    "superseded_by": "dataset--File.OGC.GeoTIFF.1.0.1",
+    "superseded_by_latest": "dataset--File.OGC.GeoTIFF.1.0.1"
+  },
+  "dataset--File.OGC.GeoTIFF.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1"
+    ],
+    "entity_name": "File.OGC.GeoTIFF",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "CoordinateReferenceSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalCoordinateReferenceSystemID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
     ]
   },
   "dataset--File.PRODML.1.0.0": {
@@ -4770,6 +5421,51 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "dataset--File.PRODML.1.0.1",
+    "superseded_by_latest": "dataset--File.PRODML.1.0.1"
+  },
+  "dataset--File.PRODML.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1"
+    ],
+    "entity_name": "File.PRODML",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.PRODML:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4816,6 +5512,51 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "dataset--File.SeismicHistogram.1.0.1",
+    "superseded_by_latest": "dataset--File.SeismicHistogram.1.0.1"
+  },
+  "dataset--File.SeismicHistogram.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1"
+    ],
+    "entity_name": "File.SeismicHistogram",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.SeismicHistogram:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "dataset--File.SeismicLineGeometry.1.0.0": {
@@ -4859,6 +5600,51 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "dataset--File.SeismicLineGeometry.1.0.1",
+    "superseded_by_latest": "dataset--File.SeismicLineGeometry.1.0.1"
+  },
+  "dataset--File.SeismicLineGeometry.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1"
+    ],
+    "entity_name": "File.SeismicLineGeometry",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "dataset--File.WITSML.1.0.0": {
@@ -4899,6 +5685,51 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFile.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "dataset--File.WITSML.1.0.1",
+    "superseded_by_latest": "dataset--File.WITSML.1.0.1"
+  },
+  "dataset--File.WITSML.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFile.1.0.1"
+    ],
+    "entity_name": "File.WITSML",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFile:1.0.1",
+        "name": "File"
+      }
+    ],
+    "kind": "osdu:wks:dataset--File.WITSML:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFile.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4947,7 +5778,7 @@
       }
     ],
     "superseded_by": "dataset--FileCollection.Bluware.OpenVDS.1.1.0",
-    "superseded_by_latest": "dataset--FileCollection.Bluware.OpenVDS.1.1.0"
+    "superseded_by_latest": "dataset--FileCollection.Bluware.OpenVDS.1.1.1"
   },
   "dataset--FileCollection.Bluware.OpenVDS.1.1.0": {
     "dependencies": [
@@ -4989,6 +5820,67 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Compression",
+        "targetEntity": "AbstractCompressionInfo.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Precision",
+        "targetEntity": "AbstractSeismicPrecision.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "dataset--FileCollection.Bluware.OpenVDS.1.1.1",
+    "superseded_by_latest": "dataset--FileCollection.Bluware.OpenVDS.1.1.1"
+  },
+  "dataset--FileCollection.Bluware.OpenVDS.1.1.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFileCollection.1.0.1",
+      "AbstractCompressionInfo.1.1.0",
+      "AbstractSeismicPrecision.1.0.0"
+    ],
+    "entity_name": "FileCollection.Bluware.OpenVDS",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.1",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -5052,6 +5944,54 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "dataset--FileCollection.EPC.1.0.1",
+    "superseded_by_latest": "dataset--FileCollection.EPC.1.0.1"
+  },
+  "dataset--FileCollection.EPC.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFileSourceInfo.1.0.1"
+    ],
+    "entity_name": "FileCollection.EPC",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.EPC:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DatasetProperties.EPCFile",
+        "targetEntity": "AbstractFileSourceInfo.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DatasetProperties.EPCExternalParts[]",
+        "targetEntity": "AbstractFileSourceInfo.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "dataset--FileCollection.Esri.Shape.1.0.0": {
@@ -5103,6 +6043,59 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "dataset--FileCollection.Esri.Shape.1.0.1",
+    "superseded_by_latest": "dataset--FileCollection.Esri.Shape.1.0.1"
+  },
+  "dataset--FileCollection.Esri.Shape.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFileCollection.1.0.1",
+      "AbstractSpatialReference.1.0.0"
+    ],
+    "entity_name": "FileCollection.Esri.Shape",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.1",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SpatialReference",
+        "targetEntity": "AbstractSpatialReference.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "dataset--FileCollection.Generic.1.0.0": {
@@ -5143,6 +6136,51 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "dataset--FileCollection.Generic.1.0.1",
+    "superseded_by_latest": "dataset--FileCollection.Generic.1.0.1"
+  },
+  "dataset--FileCollection.Generic.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFileCollection.1.0.1"
+    ],
+    "entity_name": "FileCollection.Generic",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.1",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.Generic:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -5204,6 +6242,66 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
+    ],
+    "superseded_by": "dataset--FileCollection.SEGA.1.1.0",
+    "superseded_by_latest": "dataset--FileCollection.SEGA.1.1.0"
+  },
+  "dataset--FileCollection.SEGA.1.1.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFileCollection.1.0.1",
+      "AbstractVectorHeaderMapping.1.1.0"
+    ],
+    "entity_name": "FileCollection.SEGA",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.1",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.SEGA:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractVectorHeaderMapping.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StorageFacilityID",
+        "targetEntity": "StorageFacility",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
     ]
   },
   "dataset--FileCollection.SEGB.1.0.0": {
@@ -5252,6 +6350,66 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractVectorHeaderMapping.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StorageFacilityID",
+        "targetEntity": "StorageFacility",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "dataset--FileCollection.SEGB.1.1.0",
+    "superseded_by_latest": "dataset--FileCollection.SEGB.1.1.0"
+  },
+  "dataset--FileCollection.SEGB.1.1.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFileCollection.1.0.1",
+      "AbstractVectorHeaderMapping.1.1.0"
+    ],
+    "entity_name": "FileCollection.SEGB",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.1",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.SEGB:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractVectorHeaderMapping.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -5322,7 +6480,7 @@
       }
     ],
     "superseded_by": "dataset--FileCollection.SEGD.1.1.0",
-    "superseded_by_latest": "dataset--FileCollection.SEGD.1.1.0"
+    "superseded_by_latest": "dataset--FileCollection.SEGD.1.2.0"
   },
   "dataset--FileCollection.SEGD.1.1.0": {
     "dependencies": [
@@ -5371,6 +6529,74 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractVectorHeaderMapping.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StorageFacilityID",
+        "targetEntity": "StorageFacility",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Precision",
+        "targetEntity": "AbstractSeismicPrecision.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "dataset--FileCollection.SEGD.1.2.0",
+    "superseded_by_latest": "dataset--FileCollection.SEGD.1.2.0"
+  },
+  "dataset--FileCollection.SEGD.1.2.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFileCollection.1.0.1",
+      "AbstractVectorHeaderMapping.1.1.0",
+      "AbstractSeismicPrecision.1.0.0"
+    ],
+    "entity_name": "FileCollection.SEGD",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.1",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.SEGD:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractVectorHeaderMapping.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -5441,7 +6667,7 @@
       }
     ],
     "superseded_by": "dataset--FileCollection.SEGY.1.1.0",
-    "superseded_by_latest": "dataset--FileCollection.SEGY.1.2.0"
+    "superseded_by_latest": "dataset--FileCollection.SEGY.1.2.1"
   },
   "dataset--FileCollection.SEGY.1.1.0": {
     "dependencies": [
@@ -5502,7 +6728,7 @@
       }
     ],
     "superseded_by": "dataset--FileCollection.SEGY.1.2.0",
-    "superseded_by_latest": "dataset--FileCollection.SEGY.1.2.0"
+    "superseded_by_latest": "dataset--FileCollection.SEGY.1.2.1"
   },
   "dataset--FileCollection.SEGY.1.2.0": {
     "dependencies": [
@@ -5544,6 +6770,74 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFileCollection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractVectorHeaderMapping.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Precision",
+        "targetEntity": "AbstractSeismicPrecision.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StorageFacilityID",
+        "targetEntity": "StorageFacility",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "dataset--FileCollection.SEGY.1.2.1",
+    "superseded_by_latest": "dataset--FileCollection.SEGY.1.2.1"
+  },
+  "dataset--FileCollection.SEGY.1.2.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFileCollection.1.0.1",
+      "AbstractVectorHeaderMapping.1.1.0",
+      "AbstractSeismicPrecision.1.0.0"
+    ],
+    "entity_name": "FileCollection.SEGY",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.1",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -5613,7 +6907,7 @@
       }
     ],
     "superseded_by": "dataset--FileCollection.Slb.OpenZGY.1.1.0",
-    "superseded_by_latest": "dataset--FileCollection.Slb.OpenZGY.1.1.0"
+    "superseded_by_latest": "dataset--FileCollection.Slb.OpenZGY.1.1.1"
   },
   "dataset--FileCollection.Slb.OpenZGY.1.1.0": {
     "dependencies": [
@@ -5672,6 +6966,67 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "dataset--FileCollection.Slb.OpenZGY.1.1.1",
+    "superseded_by_latest": "dataset--FileCollection.Slb.OpenZGY.1.1.1"
+  },
+  "dataset--FileCollection.Slb.OpenZGY.1.1.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFileCollection.1.0.1",
+      "AbstractCompressionInfo.1.1.0",
+      "AbstractSeismicPrecision.1.0.0"
+    ],
+    "entity_name": "FileCollection.Slb.OpenZGY",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.1",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Compression",
+        "targetEntity": "AbstractCompressionInfo.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Precision",
+        "targetEntity": "AbstractSeismicPrecision.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
     ]
   },
   "dataset--PhysicalMedia.1.0.0": {
@@ -5702,6 +7057,90 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractDataset.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DatasetProperties.CurrentStorageLocation",
+        "targetEntity": "AbstractStorageLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DatasetProperties.PreviousStorageLocations[]",
+        "targetEntity": "AbstractStorageLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DatasetProperties.NextPhysicalMediaID",
+        "targetEntity": "PhysicalMedia",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DatasetProperties.Previews[]",
+        "targetEntity": "File.Image.JPEG",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DatasetProperties.Previews[]",
+        "targetEntity": "File.Image.PNG",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DatasetProperties.Previews[]",
+        "targetEntity": "File.Image.TIFF",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DatasetProperties.NameAliases[]",
+        "targetEntity": "AbstractAliasNames.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "dataset--PhysicalMedia.1.0.1",
+    "superseded_by_latest": "dataset--PhysicalMedia.1.0.1"
+  },
+  "dataset--PhysicalMedia.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractStorageLocation.1.0.0",
+      "AbstractAliasNames.1.0.0"
+    ],
+    "entity_name": "PhysicalMedia",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      }
+    ],
+    "kind": "osdu:wks:dataset--PhysicalMedia:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },

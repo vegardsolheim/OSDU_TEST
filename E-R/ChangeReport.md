@@ -1860,12 +1860,34 @@ Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-20
 Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-2024-02-02.md).
 
 1. **Reference Value Lists**
-    1. [WellboreOpeningType:1.0.1](./reference-data/WellboreOpeningType.1.0.1.md) is now moved under PPDM Governance
+    1. Reference Value workbooks are renamed; only the major schema version is kept in the file name, minor and patch
+       version are dropped. This is more convenient for minor or patch schema changes. OSDU always ships the latest
+       schema version. Changing the record `kind` back to the base version does not make the record invalid as the
+       schema is defined as extensible.
+    2. [WellboreOpeningType:1.0.1](./reference-data/WellboreOpeningType.1.0.1.md) is now moved under PPDM Governance
        using the PPDM description and PPDM curated reference values,
        [migration instructions](../Guides/MigrationGuides/M23.1/reference-data--WellboreOpeningType.1.0.0.md).
-    2. [FluidContactType:1.0.0](./reference-data/FluidContactType.1.0.0.md) migration from
+    3. [FluidContactType:1.0.0](./reference-data/FluidContactType.1.0.0.md) migration from
        [WaterOilContact to OilWaterContact](../Guides/MigrationGuides/M23.1/reference-data--FluidContactType.1.0.0.md)
        for consistency.
-    3. [HeaderKeyName:1.0.0](./reference-data/HeaderKeyName.1.0.0.md) extensions for SEG-Y rev 1 extensions for
+    4. [HeaderKeyName:1.0.0](./reference-data/HeaderKeyName.1.0.0.md) extensions for SEG-Y rev 1 extensions for
        fractional shot point number codes, e.g., SPSCALED. No deprecations, only augmentations and one additional value
        SPSCALED, see [migration information](../Guides/MigrationGuides/M23.1/reference-data--HeaderKeyName.1.0.0.md).
+2. **Enabling successful Indexing**
+    1. work-product-component--CementJob records were not indexed at all due to the deprecated, erroneous `const`
+       properties. Schemas with M23.1 and later will automatically accompany `const` with a `type` corresponding to the
+       constant value. [osdu:wks:work-product-component--CementJob:1.2.0](./work-product-component/CementJob.1.2.0.md)
+       was created for this purpose. The schema is identical except for the addition `type` declarations. Record updates
+       can be done with the
+       [Storage PATCH API](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md?ref_type=heads#records-patch-api).
+    2. Dataset size values failed to index if they exceeded the capacity of 32-bit integers. This is recorded as
+       [Indexer issue #153](https://community.opengroup.org/osdu/platform/system/indexer-service/-/issues/153). The
+       problem is addressed by changing the format from integer to int64 (not JSON schema standard but accepted by the
+       OSDU Indexer service). The definitions are located in AbstractDataset, AbstractFileSourceInfo, AbstractFile,
+       AbstractFileCollection, which are patch version incremented.
+    3. As a consequence **all 26 schemas in the dataset group type are updated**. A few dataset types were incremented
+       in the minor version due to the inclusion of newer fragments with higher minor versions. With M23.1 all highest
+       version dataset entities include the latest version of fragments. All changes are summarized in the migration
+       guides:
+       1. Changes for [dataset related schema fragments](../Guides/MigrationGuides/M23.1/README.md#abstract-group-type).
+       2. Changes for [dataset group-type schemas](../Guides/MigrationGuides/M23.1/README.md#dataset-group-type).

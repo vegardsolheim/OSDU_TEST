@@ -66,12 +66,12 @@
     "Artefacts": [
       {
         "RoleID": "partition-id:reference-data--ArtefactRole:OpenVDSDataSet:",
-        "ResourceKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0",
+        "ResourceKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1",
         "ResourceID": "partition-id:dataset--FileCollection.Bluware.OpenVDS:c7b49f00-e6de-4992-9614-326a06876034:"
       },
       {
         "RoleID": "partition-id:reference-data--ArtefactRole:ContentMetadata:",
-        "ResourceKind": "osdu:wks:dataset--File.SeismicHistogram:1.0.0",
+        "ResourceKind": "osdu:wks:dataset--File.SeismicHistogram:1.0.1",
         "ResourceID": "partition-id:dataset--File.SeismicHistogram:486b349b-0455-5a45-a3ca-17581bddaa0f:"
       }
     ],
