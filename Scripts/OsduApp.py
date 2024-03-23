@@ -893,23 +893,31 @@ class OsduApp(wx.Frame):
         ItemsRequiringUpdates.set_speculative_parsing_mode(self.speculative.GetValue())
         if self.composer_to_run.GetValue():
             Logger.stage_info_push('Schema Generation')
+            if self.__schema_generator_arguments().force:
+                ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.SCHEMAS)
             OsduSchemaComposer(arguments=self.__schema_generator_arguments())
             Progress.increment_schemas(finish=True)
             Logger.stage_info_pop()
         if self.reference_values_to_run.GetValue():
             Logger.stage_info_push('Reference Value Manifests')
             arguments = self.__manifest_generator_arguments()
+            if self.__schema_generator_arguments().force:
+                ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS)
             ManifestGenerator(arguments)
             Logger.stage_info_pop()
         if self.example_to_run.GetValue():
             Logger.stage_info_push('Examples')
             example_args = self.__example_arguments()
+            if example_args.validate_worked_examples and example_args.auto_generate_examples:
+                ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.GENERATED_EXAMPLES)
             MainExampleGenerator(example_args)
             Progress.increment_examples(finish=True)
             Logger.stage_info_pop()
         if self.documentation_to_run.GetValue():
             Logger.stage_info_push('Documentation')
             er_arguments = self.__er_analyzer_arguments()
+            if not er_arguments.drop_diagrams and not er_arguments.only_milestone:
+                ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.DOCUMENTATION_MDS)
             ErAnalyzer(er_arguments)
             Progress.increment_documentations(finish=True)
             Logger.stage_info_pop()

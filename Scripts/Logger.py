@@ -46,15 +46,14 @@ class Logger(object):
     @staticmethod
     def report(report_spelling=True):
         print('\n')
+        content = ''  # clear the SPELLING_ERROR_REPORT content
         if len(Logger.SPELLING) > 0:
             if Logger.WIDGET is not None:
                 Logger.WIDGET.AppendText('\nSpelling mistakes?:\n')
                 Logger.WIDGET.AppendText('\n'.join(Logger.SPELLING))
             print('\nSpelling mistakes?')
             print('\n'.join(Logger.SPELLING))
-            path = os.path.join(Constants.SCHEMA_ROOT, Constants.SPELLING_ERROR_REPORT)
-            with open(path, "w", encoding=Constants.UTF8) as text_file:
-                text_file.write('\n'.join(Logger.SPELLING))
+            content = '\n'.join(Logger.SPELLING)
         elif report_spelling:
             print('No spelling errors found.')
         if len(Logger.ERRORS) > 0:
@@ -72,6 +71,10 @@ class Logger(object):
         # Reset
         Logger.ERRORS = []
         Logger.SPELLING = []
+        if report_spelling:
+            path = os.path.join(Constants.SCHEMA_ROOT, Constants.SPELLING_ERROR_REPORT)
+            with open(path, "w", encoding=Constants.UTF8) as text_file:
+                text_file.write(content)
 
     @staticmethod
     def error_abort(error_message: str):
