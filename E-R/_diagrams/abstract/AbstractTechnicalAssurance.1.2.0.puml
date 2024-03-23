@@ -41,11 +41,8 @@ abstract "UnacceptableUsage[]" <<nested array>>
 
 class "Reference Data Relationships" <<reference-data>> {
 "AcceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
-"AcceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
 "AcceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
-"AcceptableUsage[].WorkflowPersona" → WorkflowPersonaType
 "AcceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
-"AcceptableUsage[].WorkflowUsage" → WorkflowUsageType
 "AcceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
 ==
 "Reviewers[].DataGovernanceRoleTypeID" → DataGovernanceRoleType
@@ -54,11 +51,8 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "TechnicalAssuranceTypeID" → TechnicalAssuranceType
 "UnacceptableUsage[].DataQualityRuleSetID" → DataQualityRuleSet
-"UnacceptableUsage[].QualityDataRuleSetID" → QualityDataRuleSet
 "UnacceptableUsage[].ValueChainStatusTypeID" → ValueChainStatusType
-"UnacceptableUsage[].WorkflowPersona" → WorkflowPersonaType
 "UnacceptableUsage[].WorkflowPersonaTypeID" → WorkflowPersonaType
-"UnacceptableUsage[].WorkflowUsage" → WorkflowUsageType
 "UnacceptableUsage[].WorkflowUsageTypeID" → WorkflowUsageType
 }
 "AbstractTechnicalAssurance" .up.> "Reference Data Relationships"

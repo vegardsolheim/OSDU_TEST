@@ -1,6 +1,6 @@
 {
   "id": "partition-id:dataset--File.GeoJSON:ed47e511-0150-441d-b21a-c7c3fdab33bc",
-  "kind": "osdu:wks:dataset--File.GeoJSON:1.0.0",
+  "kind": "osdu:wks:dataset--File.GeoJSON:1.0.1",
   "version": 1562066009929332,
   "acl": {
     "owners": [

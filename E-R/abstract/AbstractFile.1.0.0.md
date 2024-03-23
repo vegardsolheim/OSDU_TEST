@@ -9,6 +9,8 @@ The schema fragment representing single files
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFile:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone Initial R3, tag v0.5.0
+* **Superseded by** &rarr; [`osdu:wks:AbstractFile:1.0.1`](AbstractFile.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:AbstractFile:1.0.0` &rarr; `osdu:wks:AbstractFile:1.0.1`](../../Guides/MigrationGuides/M23.1/abstract--AbstractFile.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractFile.1.0.0.xlsx](../../Proposals/abstract/AbstractFile.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFile.1.0.0.json](../../Authoring/abstract/AbstractFile.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFile.1.0.0.json](../../Generated/abstract/AbstractFile.1.0.0.json)

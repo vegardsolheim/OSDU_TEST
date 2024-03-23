@@ -113,7 +113,7 @@
     "Datasets": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:dataset--File.Generic:1.0.0",
+        "kind": "osdu:wks:dataset--File.Generic:1.0.1",
         "data": {
           "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:ASCII:",
           "DatasetProperties": {

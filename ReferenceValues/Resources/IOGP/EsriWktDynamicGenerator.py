@@ -15,33 +15,12 @@ import json
 from pyproj import CRS
 import pandas as pd
 import os
+from itertools import chain
+import logging
 
 
-class Logger(object):
-    ERRORS = list()
-
-    def __init__(self):
-        pass
-
-    @staticmethod
-    def log_error_or_warning(text: str):
-        print(text)
-        Logger.ERRORS.append(text)
-
-    @staticmethod
-    def report():
-        print('\n')
-        if len(Logger.ERRORS) > 0:
-            print('\nErrors and warnings (summary):')
-            print('\n'.join(Logger.ERRORS))
-        else:
-            print('Success: No Errors or Warnings.')
-
-    @staticmethod
-    def error_abort(error_message: str):
-        Logger.log_error_or_warning(error_message)
-        Logger.report()
-        exit(-1)
+# Create a logger instance
+logger = logging.getLogger("EpsgManifestGenerator")
 
 
 class EsriWktDynamicGenerator(object):
@@ -53,7 +32,10 @@ class EsriWktDynamicGenerator(object):
     AUTHORITY       = 'AUTHORITY'
     WKT1_ESRI       = 'WKT1_ESRI'
     PROJ_DIR        = os.path.abspath(os.path.dirname(__file__))
-    UNITS_MAPPER_FILE_PATH            = os.path.join(PROJ_DIR,"Mapping_units_name_ogc_to_esri.csv")
+    UNITS_MAPPER_FILE_PATH            = os.path.join(PROJ_DIR, "Mapping_units_name_ogc_to_esri.csv")
+    GRID_CT_PARAM_MAPPER_FILE_PATH    = os.path.join(PROJ_DIR, "Mapping_grid_trans_parameter_ogc_to_esri.json")
+    ESRI_PE_GEOGTRAN_FILE_PATH        = os.path.join(PROJ_DIR, "pe_list_geogtran.json")
+    ESRI_PE_GEOGCS_FILE_PATH          = os.path.join(PROJ_DIR, "pe_list_geogcs.json")
     LAMBERT_CONIC_CONFORMAL_1SP       = 'Lambert Conic Conformal (1SP)'
     TRANSVERSE_MERCATOR               = 'Transverse Mercator'
     MERCATOR_VARIANT_A                = 'Mercator (variant A)'
@@ -62,44 +44,36 @@ class EsriWktDynamicGenerator(object):
     ALBERS_EQUAL_AREA                 = 'Albers Equal Area'
     LAMBERT_CYLINDRICAL_EQUAL_AREA    = 'Lambert Cylindrical Equal Area'
     ANGLE_FROM_RECTIFIED_TO_SKEW_GRID = 'Angle from Rectified to Skew Grid'
-    Polar_STEREOGRAPHIC_VARIANT_A     = 'Polar Stereographic (variant A)'
-    Polar_STEREOGRAPHIC_VARIANT_B     = 'Polar Stereographic (variant B)'
+    POLAR_STEREOGRAPHIC_VARIANT_A     = 'Polar Stereographic (variant A)'
+    POLAR_STEREOGRAPHIC_VARIANT_B     = 'Polar Stereographic (variant B)'
     MERCATOR_VARIANT_C                = 'Mercator (variant C)'
     LAMBERT_AZIMUTHAL_EQUAL_AREA      = 'Lambert Azimuthal Equal Area'
-    American_Polyconic                = 'American Polyconic'
+    AMERICAN_POLYCONIC                = 'American Polyconic'
 
     # The method is used to get the ogc wkt output for the crs or ct code from the passed base url.
     @staticmethod
     def get_wkt_from_url(headers: dict, key: str, url: str, code_value: str):
-        crs_url = url + "CoordRefSystem/{}/export/?format=wkt&formatVersion=1".format(code_value)
-        ct_url = url + "Transformation/{}/export/?format=wkt&formatVersion=1".format(code_value)
-        request_url = ''
+        headers = headers or {'Accept': 'application/json'} # in case header is None
+        endpoint = "CoordRefSystem" if key == EsriWktDynamicGenerator.CRS else "Transformation"
+        request_url = f"{url}{endpoint}/{code_value}/export/?format=wkt&formatVersion=1"
         try:
-            if key == EsriWktDynamicGenerator.CRS:
-                if headers is not None:
-                    response = requests.request("GET", crs_url, headers=headers, timeout=30)
-                else:
-                    response = requests.request("GET", crs_url, headers={'Accept': 'application/json'}, timeout=None)
-                request_url = crs_url
-            else:
-                if headers is not None:
-                    response = requests.request("GET", ct_url, headers=headers, timeout=30)
-                else:
-                    response = requests.request("GET", ct_url, headers={'Accept': 'application/json'}, timeout=None)
-                request_url = ct_url
+            response = requests.request("GET", request_url, headers=headers, timeout=30)
+            logger.debug(f"GET request to URL: '{request_url}' completed with Status Code: {response.status_code}")
             if response.status_code in range(200, 300):
                 return response.text
-
             return None
         except requests.exceptions.RequestException as err:
-            Logger.error_abort('Error on request {}: {}.'.format(request_url, str(err)))
+            logger.error('Error on request {}: {}.'.format(request_url, str(err)))
         except json.decoder.JSONDecodeError as err:
-            Logger.error_abort('Error decoding JSON {}: {}.'.format(request_url, str(err)))
+            logger.error('Error decoding JSON {}: {}.'.format(request_url, str(err)))
 
-    #  The method is used for checking the accepted projection methods and doing the wkt string conversion from
-    # ogc to esri format for crs code.
+
     @staticmethod
     def generate_esri_wkt_formatted_output_crs(ogc_wkt_output: str, auth_code: str, token:str, url:str):
+        """
+        The method is used for checking the accepted projection methods and doing the wkt string conversion from
+        ogc to esri format for crs code.
+        """
         # getting the root name for the ogc wkt output
         root_name = ogc_wkt_output.split(',')[0].split('[')[0]
         if root_name == EsriWktDynamicGenerator.ROOT_PROJ_CRS:
@@ -129,13 +103,13 @@ class EsriWktDynamicGenerator(object):
                         esri_wkt_output.insert(-3, '["XY_Plane_Rotation",{}], '.format(xy_plain_rotation_parameter))
                         esri_wkt_output = EsriWktDynamicGenerator.PARAMETER.join(esri_wkt_output)
                 if check_xy_rotation_param == 1:
-                    Logger.log_error_or_warning('Successfull change method '
-                                                'Hotine_Oblique_Mercator_Azimuth_Center to '
-                                                'Rectified_Skew_Orthomorphic_Center')
+                    logger.debug('Successfull change method '
+                                'Hotine_Oblique_Mercator_Azimuth_Center to '
+                                'Rectified_Skew_Orthomorphic_Center')
                 else:
-                    Logger.log_error_or_warning('Something went wrong changing method '
-                                                'Hotine_Oblique_Mercator_Azimuth_Center to '
-                                                'Rectified_Skew_Orthomorphic_Center for CODE ' + auth_code.code)
+                    logger.error('Something went wrong changing method '
+                                'Hotine_Oblique_Mercator_Azimuth_Center to '
+                                'Rectified_Skew_Orthomorphic_Center for CODE ' + auth_code.code)
 
             # EPSG method 'Lambert_Conformal_Conic (1SP)' has 5 parameters.
             # It gets translated by pyproj to 'Lambert_Conformal_Conic' which has 6 (or 7 overloaded) parameters in
@@ -172,7 +146,7 @@ class EsriWktDynamicGenerator(object):
             # In addition, pyproj fails to convert the parameters to ESRI naming.
             # Ex "Latitude of 1st standard parallel" shall be "Standard_Parallel_1"
             if method_name == EsriWktDynamicGenerator.MERCATOR_VARIANT_C:
-                replacements = {"Mercator_\(variant_C\)": "Mercator",
+                replacements = {r"Mercator_\(variant_C\)": "Mercator",
                                 "Latitude of 1st standard parallel": "Standard_Parallel_1",
                                 "Latitude of false origin": "Latitude_Of_Origin",
                                 "Longitude of false origin": "Central_Meridian",
@@ -184,16 +158,15 @@ class EsriWktDynamicGenerator(object):
                     esri_wkt_output = re.sub(ogc_name,esri_name,esri_wkt_output, flags=re.IGNORECASE)
 
 
-            # EPSG method 'Polar Stereographic (variant A)' is called 'Stereographic_North_Pole' in ESRI PE (pyproj calls it "Polar_Stereographic")
-            if method_name == EsriWktDynamicGenerator.Polar_STEREOGRAPHIC_VARIANT_A:
-                replacements = {"Polar_Stereographic": "Stereographic_North_Pole",
-                                "latitude_of_origin": "Standard_Parallel_1",
+            # EPSG method 'Polar Stereographic (variant A)' is called 'Stereographic_North_Pole' in ESRI PE (pyproj calls it "Polar_Stereographic" in v.3.4 and "Sterepgraphic" in 3.6)
+            if method_name == EsriWktDynamicGenerator.POLAR_STEREOGRAPHIC_VARIANT_A:
+                replacements = {"latitude_of_origin": "Standard_Parallel_1",
                                 "central_meridian": "Central_Meridian",
                                 "false_easting": "False_Easting",
                                 "false_northing": "False_Northing"}
 
                 esri_wkt_output = EsriWktDynamicGenerator.remove_parameter_from_esri_wkt(esri_wkt_output, 'scale_factor')
-
+                esri_wkt_output = re.sub(r'PROJECTION\["([^"]+)"','PROJECTION["Stereographic_North_Pole"', esri_wkt_output)
 
                 # Create the regular expression pattern
                 for ogc_name, esri_name in replacements.items():
@@ -214,14 +187,13 @@ class EsriWktDynamicGenerator(object):
         elif ((root_name == 'GEOGCS') or
              (root_name == 'COMPD_CS') or
              (root_name == 'VERT_CS') or
-             (root_name == 'WKT is not supported for vertical CRS derived in multiple steps.') or
              (root_name == 'ENGCRS')):
 
             esri_wkt_output = EsriWktDynamicGenerator.initialize_crs_and_convert_to_esri(ogc_wkt_output, token, url, auth_code)
             return esri_wkt_output
 
         else:
-            print('No WKT generated for:'+auth_code.code)
+            logger.warning(f'No WKT generated for {auth_code.auth}:{auth_code.code}')
             return
 
 
@@ -237,15 +209,51 @@ class EsriWktDynamicGenerator(object):
             esri_wkt_output = converted_crs.to_wkt(version=EsriWktDynamicGenerator.WKT1_ESRI)
         except:
             crs_url2 = url + f"CoordRefSystem/{auth_code.code}/export/?format=wkt&formatVersion=2"
-            crs_wkt2 = requests.request("GET", crs_url2, headers=token, verify=True, timeout=30).text
+            response = requests.request("GET", crs_url2, headers=token, verify=True, timeout=30)
+            crs_wkt2 = response.text
+            logger.debug(f"GET request to URL: '{crs_url2}' completed with Status Code: {response.status_code}")
             converted_crs = CRS.from_wkt(crs_wkt2)
             esri_wkt_output = converted_crs.to_wkt(version=EsriWktDynamicGenerator.WKT1_ESRI)
 
         esri_wkt_output = EsriWktDynamicGenerator.add_authority_to_CRS_wkt(esri_wkt_output,ogc_wkt_output)
         esri_wkt_output = EsriWktDynamicGenerator.replace_ogc_naming_on_units_in_crs(esri_wkt_output)
-        if 'EPSG' not in EsriWktDynamicGenerator.get_authority_from_ogc_wkt(ogc_wkt_output).upper(): # add "original" name (not modified by pyproj) if custom CRS
-            esri_wkt_output = EsriWktDynamicGenerator.substitute_names_extracted_from_ogc_wkt(ogc_wkt_output, esri_wkt_output)
+        # PROJ adds GCS_ as prefix on every geographic CRS consistenty, even if the ESRI PE dont have this prefix. To comply with
+        # the ESRI PE, a renaming is therefore necessary. If a custom definition add original name of CT extracted from the OGC WKT
+        if 'EPSG' in EsriWktDynamicGenerator.get_authority_from_ogc_wkt(ogc_wkt_output).upper():
+            esri_wkt_output = EsriWktDynamicGenerator.replace_geogcs_name_with_PE_name(esri_wkt_output, ogc_wkt_output)
+        else:
+            esri_wkt_output = EsriWktDynamicGenerator.substitute_names_extracted_from_ogc_wkt(ogc_wkt_output, esri_wkt_output) # add "original" name (not modified by pyproj) if custom CRS
+
         return esri_wkt_output
+
+
+
+
+    @staticmethod
+    def replace_geogcs_name_with_PE_name(esri_wkt_output:str, ogc_wkt_output:str, trans_wkt:bool=False) -> str:
+        """
+        Pyproj/PROJ adds "GCS_" in front of all geographic CRS, even if they dont have this prefix in
+        the ESRI projection engine. This method is replacing the PROJ name with the name given in ESRI PE.
+        """
+        try:
+            with open(EsriWktDynamicGenerator.ESRI_PE_GEOGCS_FILE_PATH) as fid:
+                esri_pe_dict = json.load(fid)['GeographicCoordinateSystems']
+            idx_start, idx_end = EsriWktDynamicGenerator.find_indices_of_attribute(ogc_wkt_output,attribute_name="GEOGCS")[0]
+            entity_auth, enity_code = EsriWktDynamicGenerator.extract_authority_and_code_from_esri_wkt(esri_wkt_output)
+            crs_code = str(CRS.from_wkt(ogc_wkt_output[idx_start:idx_end]).to_epsg())
+            esri_pe_dict_names = {str(esri_pe_dict[i]['wkid']): esri_pe_dict[i]['name'] for i in range(len(esri_pe_dict))}
+            esri_name = esri_pe_dict_names[crs_code]
+            name_match = re.search(r'GEOGCS\["([^"]+)"', esri_wkt_output)
+            if name_match:
+                proj_name = name_match.group(1)
+                esri_wkt_output = esri_wkt_output.replace(proj_name, esri_name)
+                if not trans_wkt and proj_name!=esri_name:
+                    logger.info("The PROJ name of EPSG:%s is replaced with name from ESRI PE (%s -> %s) for crs %s:%s ",crs_code, proj_name, esri_name, entity_auth, enity_code)
+                elif trans_wkt and proj_name!=esri_name:
+                    logger.info("The PROJ name of EPSG:%s is replaced with name from ESRI PE (%s -> %s) for transformation %s:%s ",crs_code, proj_name, esri_name, entity_auth, enity_code)
+                return esri_wkt_output
+        except:
+            return esri_wkt_output
 
 
     @staticmethod
@@ -321,7 +329,7 @@ class EsriWktDynamicGenerator(object):
         wkt_string =  wkt_string[idx_start:idx_stop]
         n_authority = wkt_string.count('AUTHORITY')
         authority_str = ""
-        pattern = re.compile("AUTHORITY.*?\]")
+        pattern = re.compile(r"AUTHORITY.*?\]")
         matches = re.findall(pattern, wkt_string)
         authority_str = matches[n_authority-1]
 
@@ -381,6 +389,17 @@ class EsriWktDynamicGenerator(object):
         wkt_string = re.sub(pattern, "", wkt_string, flags=re.IGNORECASE)
         return wkt_string
 
+    @staticmethod
+    def extract_value_of_param_from_wkt(wkt_string, param):
+        """
+        Method that extracts the value of the
+        specified paramater from WKT. Ex: "Latitude_Of_Origin"
+        """
+        match = re.search(rf'PARAMETER\["{param}",([^]]+)', wkt_string)
+        param_value = None
+        if match:
+            param_value = match.group(1)
+        return param_value
 
     @staticmethod
     def replace_ogc_naming_on_units_in_crs(esri_wkt_output):
@@ -391,16 +410,84 @@ class EsriWktDynamicGenerator(object):
         """
         df_mapper = pd.read_csv(EsriWktDynamicGenerator.UNITS_MAPPER_FILE_PATH)
         for _, name in df_mapper.iterrows():
-            pattern = r'\b' + re.escape(name[1]) + r'\b'
-            esri_wkt_output = re.sub(pattern, name[2], esri_wkt_output, flags=re.IGNORECASE)
+            pattern = r'\b' + re.escape(name.iloc[1]) + r'\b'
+            esri_wkt_output = re.sub(pattern, name.iloc[2], esri_wkt_output, flags=re.IGNORECASE)
         return esri_wkt_output
 
+
     @staticmethod
-    def generate_esri_wkt_formatted_output_ct(ogc_wkt_output: str,code_value: str, token:str, url:str):
+    def extract_geogtran_method(ogc_wkt_output):
+        """Extract CT method from OGC WKT"""
+        ct_method = ogc_wkt_output.split('METHOD')[1].split(',')[0].replace('[', '').replace('"', '').replace(']','')
+        return ct_method
+
+
+    @staticmethod
+    def extract_datum_from_ogc_wkt(ogc_wkt_output):
+        """Extract datum from OGC WKT"""
+        datum = ogc_wkt_output.split('DATUM')[1].split(',')[0].replace('[', '').replace('"', '').replace(']','')
+        return datum
+
+
+    @staticmethod
+    def map_grid_trans_parameter_ogc_to_esri(esri_wkt_output, ct_code):
+        """
+        Mapping the OGC naming of transformation parameters to ESRI naming.
+        Ex transformation 15851:
+        OGC naming: PARAMETERFILE[\"Latitude_Difference_file\",\"conus.las\"],PARAMETERFILE[\"Longitude_Difference_file\",\"conus.los\"]
+        ESRI naming: PARAMETER[\"Dataset_conus\",0.0]
+        """
+        try:
+            with open(EsriWktDynamicGenerator.GRID_CT_PARAM_MAPPER_FILE_PATH) as s_dict:
+                substitution_dict = json.load(s_dict)
+            wkt_temp = EsriWktDynamicGenerator.strip_WKT_GDAL_to_ESRI_wkt(esri_wkt_output, ["PARAMETERFILE"])
+            indices = EsriWktDynamicGenerator.find_indices_of_attribute(wkt_temp,"METHOD")
+            esri_wkt_output = wkt_temp.replace(esri_wkt_output[indices[0][0]+6:indices[0][1]], substitution_dict[str(ct_code)])
+            return esri_wkt_output
+        except:
+            logger.warning(
+                f"Transformation {ct_code} is not included in the "
+                f"{EsriWktDynamicGenerator.GRID_CT_PARAM_MAPPER_FILE_PATH} file. Hence, the ESRI WKT for this "
+                "transformation will not completely comply with the ESRI standard."
+            )
+            return esri_wkt_output
+
+    @staticmethod
+    def replace_ct_ogc_name_with_PE_name(esri_wkt_output, ct_code):
+        """
+        Replace CT name with name form ESRI Projection engine file
+        "pe_geogtran.json"
+        """
+        try:
+            with open(EsriWktDynamicGenerator.ESRI_PE_GEOGTRAN_FILE_PATH) as fid:
+                esri_pe_dict = json.load(fid)['GeographicTransformations']
+            esri_pe_dict_names = {str(esri_pe_dict[i]['wkid']): esri_pe_dict[i]['name'] for i in range(len(esri_pe_dict))}
+            esri_name = esri_pe_dict_names[ct_code]
+            name_match = re.search(r'GEOGTRAN\["([^"]+)"', esri_wkt_output)
+            if name_match:
+                ogc_name = name_match.group(1)
+                esri_wkt_output = esri_wkt_output.replace(ogc_name, esri_name)
+                return esri_wkt_output
+        except:
+            warning_msg = (f'No ESRI alias was found for transformation {ct_code} in the "pe_geogtran.json" '
+                           f'from ESRI. EPSG name will be used for this transformation.')
+            logger.warning(warning_msg)
+            return esri_wkt_output
+
+    @staticmethod
+    def extract_authority_and_code_from_esri_wkt(esri_wkt_output):
+        """Extract the authority and code from the end of a ESRI WKT"""
+        auth = esri_wkt_output.split('AUTHORITY')[1].split(',')[0].replace('[', '').replace('"', '').replace(']','')
+        code = esri_wkt_output.split('AUTHORITY')[1].split(',')[1].replace('[', '').replace('"', '').replace(']','')
+        return auth, code
+
+    @staticmethod
+    def generate_esri_wkt_formatted_output_ct(ogc_wkt_output: str, code_value: str, token:str, url:str, accuracy:str) -> str:
         """
         The main method for converting the transformation WKT from OGC to ESRI format.
         """
-        esri_wkt_output = EsriWktDynamicGenerator.OGC_WKT_to_ESRI_WKT_trans(ogc_wkt_output,['AXIS','AUTHORITY'], token, url,code_value)
+        transform_method = EsriWktDynamicGenerator.extract_geogtran_method(ogc_wkt_output)
+        esri_wkt_output = EsriWktDynamicGenerator.OGC_WKT_to_ESRI_WKT_trans(ogc_wkt_output,['AXIS','AUTHORITY'], token, url, code_value, accuracy)
         esri_wkt_output = esri_wkt_output.replace(' ', '_')
         esri_wkt_output = esri_wkt_output.replace('/', '')
         esri_wkt_output = esri_wkt_output.replace('(', '')
@@ -420,9 +507,17 @@ class EsriWktDynamicGenerator(object):
         esri_wkt_output = re.sub('Ordinate_1_of_evaluation_point', 'X_Coordinate_of_Rotation_Origin', esri_wkt_output, flags=re.IGNORECASE)
         esri_wkt_output = re.sub('Ordinate_2_of_evaluation_point', 'Y_Coordinate_of_Rotation_Origin', esri_wkt_output, flags=re.IGNORECASE)
         esri_wkt_output = re.sub('Ordinate_3_of_evaluation_point', 'Z_Coordinate_of_Rotation_Origin', esri_wkt_output, flags=re.IGNORECASE)
-        ## -- If custom definition add original name of CT extracted from the OGC WKT
-        if 'EPSG' not in EsriWktDynamicGenerator.get_authority_from_ogc_wkt(ogc_wkt_output).upper(): # add "original" name (not modified by pyproj) if custom CRS
+
+        if any(ele in transform_method.upper() for ele in ["NADCON","HARN","NTV2"]):
+            esri_wkt_output = EsriWktDynamicGenerator.map_grid_trans_parameter_ogc_to_esri(esri_wkt_output, code_value)
+
+        # PROJ adds GCS_ as prefix on every geographic CRS consistenty, even if the ESRI PE dont have this prefix. To comply with
+        # the ESRI PE, a renaming is therefore necceccry. If a custom definition add original name of CT extracted from the OGC WKT
+        if 'EPSG' in EsriWktDynamicGenerator.get_authority_from_ogc_wkt(ogc_wkt_output).upper():
+            esri_wkt_output = EsriWktDynamicGenerator.replace_geogcs_name_with_PE_name(esri_wkt_output, ogc_wkt_output, trans_wkt=True)
+        else: # add "original" name (not modified by pyproj) if custom CRS
             esri_wkt_output = EsriWktDynamicGenerator.substitute_names_extracted_from_ogc_wkt(ogc_wkt_output, esri_wkt_output)
+
         return esri_wkt_output
 
 
@@ -446,9 +541,9 @@ class EsriWktDynamicGenerator(object):
         n_authority = wkt_string.count('AUTHORITY')
         for word in attributes_to_remove:
             while word in wkt_string:
-                pattern = re.compile(f"{word}.*?\]")
+                pattern = re.compile(rf"{word}.*?\]")
                 match = re.search(pattern, wkt_string)
-                ## -- If a match is found, get the start and end index of the match
+                # If a match is found, get the start and end index of the match
                 if match:
                     start_index = match.start() - 1
                     end_index = match.end()
@@ -545,7 +640,19 @@ class EsriWktDynamicGenerator(object):
         return re.sub(r'(AUTHORITY\[.*?\])', r'{},\1'.format(accuracy), esri_wkt_str)
 
     @staticmethod
-    def OGC_WKT_to_ESRI_WKT_trans(trans_WKT_ogc, words_to_remove,token, url,code_value):
+    def replace_ogc_naming_on_units_in_ct(esri_wkt_str:str) -> str:
+        """Takes in a transformation WKT string and replace OGC units name by ESRI"""
+        indices = sorted([tuple(chain.from_iterable(EsriWktDynamicGenerator.find_indices_of_attribute(esri_wkt_str, s))) for s in ['GEOGCS','ENGCRS','PROJCS']], reverse=False)
+        for index in indices:
+            try:
+                wkt_part = EsriWktDynamicGenerator.replace_ogc_naming_on_units_in_crs(esri_wkt_str[index[0]:index[1]])
+                esri_wkt_str = esri_wkt_str[:index[0]] + wkt_part + esri_wkt_str[index[1]:]
+            except:
+                pass
+        return esri_wkt_str
+
+    @staticmethod
+    def OGC_WKT_to_ESRI_WKT_trans(trans_WKT_ogc, words_to_remove, token, url, code_value, accuracy):
         """
         Method that through others methods is converting a OGC WKT string to ESRI WKT (transformation WKT)
 
@@ -558,37 +665,40 @@ class EsriWktDynamicGenerator(object):
         -------
         ESRI_WKT_trans : A stripped down WKT string that contains only the attribute that the ESRI dialect shall contain
         """
-        ## -- Extract EPSG codes for the CRS_from and CRS_to
+        # Extract EPSG codes for the CRS_from and CRS_to
         epsg_code_first, epsg_code_second = EsriWktDynamicGenerator.extract_crscode_from_transWKT(trans_WKT_ogc)
-        ## -- Remove attributes that don't exists in ESRI_WKT
+        # Remove attributes that don't exists in ESRI_WKT
         modified_ogc_wkt = EsriWktDynamicGenerator.strip_WKT_GDAL_to_ESRI_wkt(trans_WKT_ogc, words_to_remove)
-        ## -- Create ESRI_WKT by substituting OGC names with ESRI aliases
-        try: ## add try/except for CRS that does not exist in PROJ (eg. ST_TAREF11_T3000023)
-            indices = EsriWktDynamicGenerator.find_indices_of_attribute(modified_ogc_wkt, 'GEOGCS')
+        # Create ESRI_WKT by substituting OGC names with ESRI aliases
+        ESRI_WKT_trans = modified_ogc_wkt
+        indices = EsriWktDynamicGenerator.find_indices_of_attribute(modified_ogc_wkt, 'GEOGCS')
+        try: ## add try/except for CRS that does not exist in PROJ
             first_GEOGCS_wkt  = CRS.from_epsg(epsg_code_first).to_wkt(version='WKT1_ESRI')  # create CRS object and extract WKT
-            second_GEOGCS_wkt = CRS.from_epsg(epsg_code_second).to_wkt(version='WKT1_ESRI') # create CRS object and extract WKT
-            ESRI_WKT_trans = modified_ogc_wkt.replace(modified_ogc_wkt[indices[0][0]:indices[0][1]],first_GEOGCS_wkt)\
-                                            .replace(modified_ogc_wkt[indices[1][0]:indices[1][1]],second_GEOGCS_wkt)
+            ESRI_WKT_trans = ESRI_WKT_trans.replace(modified_ogc_wkt[indices[0][0]:indices[0][1]], first_GEOGCS_wkt)
         except:
-            ESRI_WKT_trans = modified_ogc_wkt
-        ## -- Extract OPERATIONACCURACY from the transformation WKT Version 2 and add to ESRI_WKT
-        ct_url2 = url + "Transformation/{}/export/?format=wkt&formatVersion=2".format(code_value)
-        response2 = requests.request("GET", ct_url2,headers=token, verify=True, timeout=30)
-        operationAccuracy = EsriWktDynamicGenerator.extract_operation_accuracy(response2.text)
+            pass
+        try:
+            second_GEOGCS_wkt = CRS.from_epsg(epsg_code_second).to_wkt(version='WKT1_ESRI') # create CRS object and extract WKT
+            ESRI_WKT_trans = ESRI_WKT_trans.replace(modified_ogc_wkt[indices[1][0]:indices[1][1]],second_GEOGCS_wkt)
+        except:
+            pass
+
+        # Replace OGC naming in crs_from and crs_to if exists
+        ESRI_WKT_trans = EsriWktDynamicGenerator.replace_ogc_naming_on_units_in_ct(ESRI_WKT_trans)
+
+        # Add "OPERATIONACCURACY" to ESRI_WKT
+        operationAccuracy = f"OPERATIONACCURACY[{accuracy}]"
         ESRI_WKT_trans = EsriWktDynamicGenerator.add_operation_accuracy(ESRI_WKT_trans, operationAccuracy)
 
         ## -- Extract ESRI alias for the transformation and substitute OGC name with ESRI name
-        try:
-            ct_url_alias = url + "Transformation/{}/alias/".format(code_value)
-            response_alias = requests.request("GET", ct_url_alias, headers=token, verify=True, timeout=30)
-            esri_alias = [dict for dict in json.loads(response_alias.text) if dict['NamingSystem']['Name'] == 'ESRI'][0]['Alias']
-            start = ESRI_WKT_trans.find("GEOGTRAN[") + len('GEOGTRAN[')
-            end = ESRI_WKT_trans.find(",", start)
-            org_name = ESRI_WKT_trans[start:end]
-            ESRI_WKT_trans = ESRI_WKT_trans.replace(org_name,f'"{esri_alias}"')
-        except:
-            print("ESRI alias for this transformation does not exist, or extraction from repository failed. The name given in the original WKT is used.")
-            pass
+        auth_tran = EsriWktDynamicGenerator.get_last_authority(ESRI_WKT_trans, 'GEOGTRAN')
+        if 'EPSG' in auth_tran.upper():
+            ESRI_WKT_trans = EsriWktDynamicGenerator.replace_ct_ogc_name_with_PE_name(ESRI_WKT_trans, code_value)
+
+
+
+
+
 
 
         return ESRI_WKT_trans
@@ -608,18 +718,29 @@ class EsriWktDynamicGenerator(object):
     def get_esri_for_crs(token:str, key: str, url: str, auth_code):
         ogc_wkt_crs_output = EsriWktDynamicGenerator.get_wkt_from_url(token, key, url, auth_code.code)
         if ogc_wkt_crs_output is not None:
-            return EsriWktDynamicGenerator.generate_esri_wkt_formatted_output_crs(ogc_wkt_crs_output,auth_code,token, url)
+            try:
+                wkt = EsriWktDynamicGenerator.generate_esri_wkt_formatted_output_crs(ogc_wkt_crs_output, auth_code, token, url)
+                return wkt
+            except:
+                logger.error(f"Failed to generate ESRI WKT for {auth_code.auth}:{auth_code.code}. The OGC WKT for the current CRS: \"{ogc_wkt_crs_output}\"\n")
+                return None
         else:
-            Logger.log_error_or_warning("No Coordinate Reference System can be found for code:" + auth_code.code)
+            logger.warning("No Coordinate Reference System can be found for code:%s", auth_code.code)
             return None
 
     @staticmethod
-    def get_esri_for_ct(token:str, key: str, url: str, code_value: str):
-        ogc_wkt_ct_output = EsriWktDynamicGenerator.get_wkt_from_url(token, key, url, code_value)
+    def get_esri_for_ct(token:str, key: str, url: str, auth_code, accuracy):
+        ogc_wkt_ct_output = EsriWktDynamicGenerator.get_wkt_from_url(token, key, url, auth_code.code)
         if ogc_wkt_ct_output is not None:
-            return EsriWktDynamicGenerator.generate_esri_wkt_formatted_output_ct(ogc_wkt_ct_output,code_value,token,url)
+            try:
+                wkt = EsriWktDynamicGenerator.generate_esri_wkt_formatted_output_ct(ogc_wkt_ct_output, auth_code.code, token, url, accuracy)
+                return wkt
+            except:
+                logger.error(f"Failed to generate ESRI WKT for {auth_code.auth}:{auth_code.code}. The OGC WKT for the current transformation: \"{ogc_wkt_ct_output}\"\n")
+
+            return
         else:
-            Logger.log_error_or_warning("No Coordinate Transformation can be found for code:" + code_value)
+            logger.warning("No Coordinate Transformation can be found for code:%s", auth_code.code)
             return None
 
 

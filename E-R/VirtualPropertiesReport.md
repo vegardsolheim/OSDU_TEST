@@ -14,36 +14,62 @@ The tables below list entity types with spatial location information and/or name
 |Kind|`data.VirtualProperties.DefaultLocation`<br>(Priority List)|`data.VirtualProperties.DefaultName`<br>(Priority List)|Comment|
 |----|----|----|----|
 |&rarr; [osdu:wks:dataset--ConnectedSource.Generic:1.0.0](dataset/ConnectedSource.Generic.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--ConnectedSource.Generic:1.0.1](dataset/ConnectedSource.Generic.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--ETPDataspace:1.0.0](dataset/ETPDataspace.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--ETPDataspace:1.0.1](dataset/ETPDataspace.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0](dataset/File.CompressedVectorHeaders.1.1.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.EML:1.0.0](dataset/File.EML.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.EML:1.0.1](dataset/File.EML.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Generic:1.0.0](dataset/File.Generic.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.Generic:1.0.1](dataset/File.Generic.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.GeoJSON:1.0.0](dataset/File.GeoJSON.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.GeoJSON:1.0.1](dataset/File.GeoJSON.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.HDF5:1.0.0](dataset/File.HDF5.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.HDF5:1.0.1](dataset/File.HDF5.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Image.JPEG:1.0.0](dataset/File.Image.JPEG.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.Image.JPEG:1.0.1](dataset/File.Image.JPEG.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Image.PNG:1.0.0](dataset/File.Image.PNG.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.Image.PNG:1.0.1](dataset/File.Image.PNG.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Image.TIFF:1.0.0](dataset/File.Image.TIFF.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.Image.TIFF:1.0.1](dataset/File.Image.TIFF.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Image.WorldFile:1.0.0](dataset/File.Image.WorldFile.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.Image.WorldFile:1.0.1](dataset/File.Image.WorldFile.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0](dataset/File.OGC.GeoTIFF.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1](dataset/File.OGC.GeoTIFF.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.PRODML:1.0.0](dataset/File.PRODML.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.PRODML:1.0.1](dataset/File.PRODML.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.SeismicHistogram:1.0.0](dataset/File.SeismicHistogram.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.SeismicHistogram:1.0.1](dataset/File.SeismicHistogram.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.SeismicLineGeometry:1.0.0](dataset/File.SeismicLineGeometry.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.SeismicLineGeometry:1.0.1](dataset/File.SeismicLineGeometry.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.WITSML:1.0.0](dataset/File.WITSML.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.WITSML:1.0.1](dataset/File.WITSML.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0](dataset/FileCollection.Bluware.OpenVDS.1.1.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1](dataset/FileCollection.Bluware.OpenVDS.1.1.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.EPC:1.0.0](dataset/FileCollection.EPC.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--FileCollection.EPC:1.0.1](dataset/FileCollection.EPC.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1](dataset/FileCollection.Esri.Shape.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Generic:1.0.0](dataset/FileCollection.Generic.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--FileCollection.Generic:1.0.1](dataset/FileCollection.Generic.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGA:1.0.0](dataset/FileCollection.SEGA.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGA:1.1.0](dataset/FileCollection.SEGA.1.1.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGB:1.0.0](dataset/FileCollection.SEGB.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGB:1.1.0](dataset/FileCollection.SEGB.1.1.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGD:1.0.0](dataset/FileCollection.SEGD.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGD:1.1.0](dataset/FileCollection.SEGD.1.1.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGD:1.2.0](dataset/FileCollection.SEGD.1.2.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.0.0](dataset/FileCollection.SEGY.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.1.0](dataset/FileCollection.SEGY.1.1.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.0](dataset/FileCollection.SEGY.1.2.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.1](dataset/FileCollection.SEGY.1.2.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0](dataset/FileCollection.Slb.OpenZGY.1.1.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1](dataset/FileCollection.Slb.OpenZGY.1.1.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--PhysicalMedia:1.0.0](dataset/PhysicalMedia.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--PhysicalMedia:1.0.1](dataset/PhysicalMedia.1.0.1.md) |  - | data.Name | No location defined in schema|
 
 [Back to TOC](#TOC)
 
@@ -744,6 +770,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.2.0](work-product-component/AquiferInterpretation.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.0.0](work-product-component/CementJob.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
+|&rarr; [osdu:wks:work-product-component--CementJob:1.2.0](work-product-component/CementJob.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](work-product-component/ColumnBasedTable.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.1.0](work-product-component/ColumnBasedTable.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.2.0](work-product-component/ColumnBasedTable.1.2.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|

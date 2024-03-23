@@ -120,12 +120,12 @@ Key characteristics about datasets are:
 - They are typically immutable; the underlying binary file is not updated or replaced, and only new dataset objects are
   created
 - There are generic entities defined in this group type, which are meant to cover all kinds of files,
-  [dataset--File.Generic](../../E-R/dataset/File.Generic.1.0.0.md) and
-  [dataset--FileCollection.Generic](../../E-R/dataset/FileCollection.Generic.1.0.0.md).
+  [dataset--File.Generic](../../E-R/dataset/File.Generic.1.0.1.md) and
+  [dataset--FileCollection.Generic](../../E-R/dataset/FileCollection.Generic.1.0.1.md).
 - And there are a growing number of specialized schemas for specific file types. For example:
-    - [dataset--File.GeoJSON](../../E-R/dataset/File.GeoJSON.1.0.0.md): a dataset schema representing a geographic shape
+    - [dataset--File.GeoJSON](../../E-R/dataset/File.GeoJSON.1.0.1.md): a dataset schema representing a geographic shape
       on earth.
-    - [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md): a dataset schema for seismic files
+    - [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.1.md): a dataset schema for seismic files
       in the SEGY Format
       (see [Appendix A.1 External Document References](../Chapters/90-References.md#appendix-a1-external-document-references))
       will be useful to include the specialized properties needed for reading non-standard variants - without re-writing
@@ -136,7 +136,7 @@ Key characteristics about datasets are:
 The objectives of the External Data Service (EDS) functionality are to retrieve metadata from a registered External Data
 Source and ingest it into the administrator’s OSDU Platform so that the data can be discoverable and accessible to
 consuming OSDU applications through the OSDU Search API. EDS uses its own dataset variant,
-[dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md).
+[dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md).
 
 For more details, please refer to the
 [EDS worked examples](../../Examples/WorkedExamples/ExternalDataServices/README.md) and the
@@ -147,7 +147,7 @@ For more details, please refer to the
 Legacy data may often be stored as physical media in warehouses. OSDU aims to make even those data discoverable,
 provided they have been registered with minimal metadata on the platform.
 
-The [dataset--PhysicalMedia](../../E-R/dataset/PhysicalMedia.1.0.0.md) provides the stand-in for the not yet
+The [dataset--PhysicalMedia](../../E-R/dataset/PhysicalMedia.1.0.1.md) provides the stand-in for the not yet
 online-available physical media, like tape reels, tape cassettes, maps, drawings, printed reports, etc. The business
 object metadata may be very incomplete, should however provide enough hints to let prospective consumers decide whether
 to request a digitization or loading of the tape data.
@@ -324,7 +324,7 @@ marked relationships (1), (2), (3).
     "Artefacts": [
       {
         "RoleID": "partition-id:reference-data--ArtefactRole:ThumbnailImage:",
-        "ResourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
+        "ResourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.1",
         "ResourceID": "partition-id:dataset--File.Image.PNG:Wavelet-Thumbnail-f2721c59-7b69-4ef0-8ded-6e5fa5ee74cb:"
       }
     ]
@@ -384,7 +384,7 @@ marked relationships (1), (2), (3).
     "Artefacts": [
       {
         "RoleID": "partition-id:reference-data--ArtefactRole:ThumbnailImage:",
-        "ResourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
+        "ResourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.1",
         "ResourceID": "partition-id:dataset--File.Image.PNG:Wavelet-Thumbnail-f2721c59-7b69-4ef0-8ded-6e5fa5ee74cb:"
       }
     ],

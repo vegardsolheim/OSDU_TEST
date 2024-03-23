@@ -83,6 +83,17 @@ class ItemsRequiringUpdates(object):
         branch_states[ItemsRequiringUpdates.CURRENT_BRANCH] = ItemsRequiringUpdates.__REQUIRING_UPDATES
         Utility.save_json(branch_states, ItemsRequiringUpdates.__REQUIRING_UPDATES_PATH, True)
 
+
+    @staticmethod
+    def reset_state(key: str):
+        if key not in ItemsRequiringUpdates.__KEYS:
+            return
+        ItemsRequiringUpdates.__REQUIRING_UPDATES[key] = []
+        if key == ItemsRequiringUpdates.SCHEMAS:
+            ItemsRequiringUpdates.__REQUIRING_UPDATES[ItemsRequiringUpdates.SCHEMA_SPELLING] = []
+        elif key == ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS:
+            ItemsRequiringUpdates.__REQUIRING_UPDATES[ItemsRequiringUpdates.REFERENCE_VALUES_SPELLING] = []
+
     @staticmethod
     def get_state(key: str) -> str:
         if key not in ItemsRequiringUpdates.__KEYS:

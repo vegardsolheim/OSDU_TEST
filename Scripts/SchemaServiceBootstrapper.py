@@ -36,6 +36,8 @@ class SchemaServiceBootstrapper(object):
         SchemaInfo.reset()
         SchemaInfo.set_schema_authority(arguments.a)
         self.community_repo = CommunityRepo()
+        if not self.community_repo.ok:
+            Logger.error_abort(f'Fatal error: {self.community_repo.url}')
         self.custom_wks = f'{arguments.a}:wks:'
         self.load_seq_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH,
                                           f'load_sequence.{arguments.l}.json')
@@ -115,10 +117,10 @@ class SchemaServiceBootstrapper(object):
                 if previous:
                     self.__save_incremental_sequence(previous.sequence_file_name, tag_info.sequence_file_name)
                 previous = tag_info
-            if previous:
+            if previous and Utility.milestone_status():
                 current_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH, Constants.LOAD_SEQUENCE))
                 self.__save_incremental_sequence(previous.sequence_file_name, current_path,
-                                                 next_milestone=previous.next_version_tag_name())
+                                                 next_milestone=previous.next_load_sequence_tag_file_name())
         else:
             Logger.log_error_or_warning('Error: No access to local Community Mirror clone.')
 

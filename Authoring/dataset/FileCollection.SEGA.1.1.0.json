@@ -1,0 +1,67 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-supported-file-formats": [
+    "SEGA"
+  ],
+  "x-osdu-governance-authorities": [
+    "SEG"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.SEGA.1.1.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FileCollection.SEGA",
+  "description": "A representation for a SEG Format A dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractDataset.1.0.1.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFileCollection.1.0.1.json"
+    },
+    {
+      "$ref": "../abstract/AbstractVectorHeaderMapping.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "IsOnline": {
+          "type": "boolean",
+          "title": "Is Online?",
+          "description": "The dataset is accessible online if true, else offline."
+        },
+        "StorageFacilityID": {
+          "type": "string",
+          "title": "Offline Storage Facility",
+          "description": "Name of facility.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-StorageFacility:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TapeLabels": {
+          "type": "array",
+          "title": "Tape Labels",
+          "description": "Tape numbers, or other tape identifiers.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "BoxLabels": {
+          "type": "array",
+          "title": "Box Labels",
+          "description": "Box numbers containing tapes if the tapes are in containers, else the list is empty or absent.",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}

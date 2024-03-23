@@ -80,7 +80,7 @@ class UnitQuantity(object):
 
 class Currencies(object):
     def __init__(self):
-        self.__currencies = Utility.load_manifest('Currency.1.0.0.json')
+        self.__currencies = Utility.load_manifest('Currency.1.json')
         self.__codes = ['ARS', 'AUD', 'BRL', 'CAD', 'DKK', 'EUR', 'GBP', 'NOK', 'RUB', 'USD']
         self.__names = [self.__currencies.get(code, {}).get('Name', 'Error') for code in self.__codes]
 
@@ -200,8 +200,8 @@ class UnitQuantityGenerator(object):
 
 
 class CostUnitSpreadsheet(object):
-    COST_UNITS = 'UnitOfMeasure.1.0.0.CostUnits'
-    COST_QTY_S = 'UnitQuantity.1.0.0.CostUnits'
+    COST_UNITS = 'UnitOfMeasure.1.CostUnits'
+    COST_QTY_S = 'UnitQuantity.1.CostUnits'
     ENERGISTICS = 'InverseEnergistics'
     NAMESPACE = '{{NAMESPACE}}'
     STRING = 'string'
@@ -236,7 +236,7 @@ class CostUnitSpreadsheet(object):
         self.__must_write = False
         self.__dims = {}
         self.__currencies = Currencies()
-        self.__uom = Utility.load_manifest('UnitOfMeasure.1.0.0.json')
+        self.__uom = Utility.load_manifest('UnitOfMeasure.1.json')
         file_path = 'CostUnitsOfMeasure.xlsx'
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         wb = openpyxl.load_workbook(filename=file_path, data_only=True)

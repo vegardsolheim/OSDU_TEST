@@ -26,7 +26,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 36
+Total number of schemas in this group-type: 40
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
@@ -34,10 +34,14 @@ Total number of schemas in this group-type: 36
 * [AbstractCommonResources.1.0.0](abstract/AbstractCommonResources.1.0.0.md) &mdash; _Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._
 * [AbstractCompressionInfo.1.0.0](abstract/AbstractCompressionInfo.1.0.0.md) &mdash; _A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type._
 * [AbstractContact.1.0.0](abstract/AbstractContact.1.0.0.md) &mdash; _An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios._
+* [AbstractDataset.1.0.0](abstract/AbstractDataset.1.0.0.md) &mdash; _Schema fragment holding properties common for all datasets._
 * [AbstractFacility.1.0.0](abstract/AbstractFacility.1.0.0.md) &mdash; _The schema fragment included by facilities. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one. This schema fragment is included by Well, Wellbore, Rig, as well as Tank Batteries, Compression Stations, Storage Facilities, Wind Farms, Wind Turbines, Mining Facilities, etc., once these types are included in to the OSDU._
 * [AbstractFacilityEvent.1.0.0](abstract/AbstractFacilityEvent.1.0.0.md) &mdash; _A significant occurrence in the life of a facility, which often changes its state, or the state of one of its components. It can describe a point-in-time (event) or a time interval of a specific type (FacilityEventType)._
 * [AbstractFacilityOperator.1.0.0](abstract/AbstractFacilityOperator.1.0.0.md) &mdash; _The organisation that was responsible for a facility at some point in time._
 * [AbstractFacilityState.1.0.0](abstract/AbstractFacilityState.1.0.0.md) &mdash; _The life cycle status of a facility at some point in time._
+* [AbstractFile.1.0.0](abstract/AbstractFile.1.0.0.md) &mdash; _The schema fragment representing single files_
+* [AbstractFileCollection.1.0.0](abstract/AbstractFileCollection.1.0.0.md) &mdash; _The schema fragment representing file collections._
+* [AbstractFileSourceInfo.1.0.0](abstract/AbstractFileSourceInfo.1.0.0.md) &mdash; _A schema fragment to describe file source information._
 * [AbstractGenericReservoirUnit.1.0.0](abstract/AbstractGenericReservoirUnit.1.0.0.md) &mdash; _This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,….)_
 * [AbstractGeologicUnitInterpretation.1.0.0](abstract/AbstractGeologicUnitInterpretation.1.0.0.md) &mdash; _Common properties for entities describing an opinion of a volume-based geologic feature or unit._
 * [AbstractInterpretation.1.0.0](abstract/AbstractInterpretation.1.0.0.md) &mdash; _The group of properties shared by different kinds of interpretations_
@@ -70,15 +74,41 @@ Total number of schemas in this group-type: 36
 
 ## "dataset" Group-Type Schemas
 
-Total number of schemas in this group-type: 5
+Total number of schemas in this group-type: 31
 
 &rarr; [Usage Guide documentation for group type `dataset`, Chapter 2.3 Dataset](../Guides/Chapters/02-GroupType.md#23-dataset)
 
+* [ConnectedSource.Generic.1.0.0](dataset/ConnectedSource.Generic.1.0.0.md) &mdash; _The dataset linked to a connected source._
+* [ETPDataspace.1.0.0](dataset/ETPDataspace.1.0.0.md) &mdash; _Describes the location and attributes of a Dataspace accessible through ETP (Energistics Transfer Protocol) APIs, for ETP 1.2 and above_
+* [File.CompressedVectorHeaders.1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md) &mdash; _A File type carrying compression and vector header mapping information._
+* [File.EML.1.0.0](dataset/File.EML.1.0.0.md) &mdash; _An EML file is the XML expression of an EML Entity : EnergyML Common Technical Architecture (CTA) Entity like Activity Template, Activity, Graphical Attributes (Energistics industry-specific standard)._
+* [File.Generic.1.0.0](dataset/File.Generic.1.0.0.md) &mdash; _The Generic File template._
+* [File.GeoJSON.1.0.0](dataset/File.GeoJSON.1.0.0.md) &mdash; _GeoJSON is an open standard format designed for representing simple geographical features, optionally along with their non-spatial attributes. It is based on the JSON format; the schema is available via https://geojson.org/schema/FeatureCollection.json. The features include points, line strings, polygons, and multi-part collections of these types. Coordinates are exclusively expressed in EPSG::4326._
+* [File.HDF5.1.0.0](dataset/File.HDF5.1.0.0.md) &mdash; _The Hierarchical Data Format version 5 (HDF5), is an open source file format that supports large, complex, heterogeneous data. HDF5 uses a "file directory" like structure that allows you to organize data within the file in many different structured ways, as you might do with files on your computer. The HDF5 format also allows for embedding of metadata making it self-describing. If this File.HDF5 file is part of an EPC+HDF5 combo, this dataset should **not** be used but the FileCollection.EPC must be used instead._
+* [File.Image.JPEG.1.0.0](dataset/File.Image.JPEG.1.0.0.md) &mdash; _An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG._
+* [File.Image.PNG.1.0.0](dataset/File.Image.PNG.1.0.0.md) &mdash; _An image file in Portable Network Graphics (PNG) format, https://en.wikipedia.org/wiki/Portable_Network_Graphics._
+* [File.Image.TIFF.1.0.0](dataset/File.Image.TIFF.1.0.0.md) &mdash; _An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/TIFF._
+* [File.Image.WorldFile.1.0.0](dataset/File.Image.WorldFile.1.0.0.md) &mdash; _A file accompanying a File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context._
+* [File.OGC.GeoTIFF.1.0.0](dataset/File.OGC.GeoTIFF.1.0.0.md) &mdash; _File.OGC.GeoTIFF represents a standard, tagged image file format defined by the Open Geospatial Consortium. The geospatial metadata are included or 'inlined' in the file. The geospatial information includes map projection, coordinate systems, ellipsoids, datums, and everything else necessary to establish the exact spatial reference for the file._
+* [File.PRODML.1.0.0](dataset/File.PRODML.1.0.0.md) &mdash; _A PRODML file is the expression of a PRODML Entity (Energistics industry-specific standard). PRODML is a set of standards for optimizing producing oil and gas wells, with a focus on data from the reservoir-wellbore boundary to the custody transfer point. PRODML files follow xml conventions._
+* [File.SeismicHistogram.1.0.0](dataset/File.SeismicHistogram.1.0.0.md) &mdash; _Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._
+* [File.SeismicLineGeometry.1.0.0](dataset/File.SeismicLineGeometry.1.0.0.md) &mdash; _A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation._
+* [File.WITSML.1.0.0](dataset/File.WITSML.1.0.0.md) &mdash; _Schema describing a WITSML file resource._
 * [FileCollection.Bluware.OpenVDS.1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) &mdash; _The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework._
+* [FileCollection.Bluware.OpenVDS.1.1.0](dataset/FileCollection.Bluware.OpenVDS.1.1.0.md) &mdash; _The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework._
+* [FileCollection.EPC.1.0.0](dataset/FileCollection.EPC.1.0.0.md) &mdash; _Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together._
+* [FileCollection.Esri.Shape.1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md) &mdash; _A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc._
+* [FileCollection.Generic.1.0.0](dataset/FileCollection.Generic.1.0.0.md) &mdash; _The generic file collection template._
+* [FileCollection.SEGA.1.0.0](dataset/FileCollection.SEGA.1.0.0.md) &mdash; _A representation for a SEG Format A dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf._
+* [FileCollection.SEGB.1.0.0](dataset/FileCollection.SEGB.1.0.0.md) &mdash; _A representation for a SEG Format B dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf._
 * [FileCollection.SEGD.1.0.0](dataset/FileCollection.SEGD.1.0.0.md) &mdash; _A generic representation for  SEGD dataset represented as set of files, e.g. representing original tape reels._
+* [FileCollection.SEGD.1.1.0](dataset/FileCollection.SEGD.1.1.0.md) &mdash; _A generic representation for  SEGD dataset represented as set of files, e.g. representing original tape reels._
 * [FileCollection.SEGY.1.0.0](dataset/FileCollection.SEGY.1.0.0.md) &mdash; _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._
 * [FileCollection.SEGY.1.1.0](dataset/FileCollection.SEGY.1.1.0.md) &mdash; _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._
+* [FileCollection.SEGY.1.2.0](dataset/FileCollection.SEGY.1.2.0.md) &mdash; _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._
 * [FileCollection.Slb.OpenZGY.1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md) &mdash; _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._
+* [FileCollection.Slb.OpenZGY.1.1.0](dataset/FileCollection.Slb.OpenZGY.1.1.0.md) &mdash; _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._
+* [PhysicalMedia.1.0.0](dataset/PhysicalMedia.1.0.0.md) &mdash; _A dataset record representing physical (non-digital) media, for example tape reels, tape cassettes, paper hard copies, prints, which are located in some warehouse represented by a StorageFacility._
 
 ---
 
@@ -280,7 +310,7 @@ Total number of schemas in this group-type: 67
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 161
+Total number of schemas in this group-type: 162
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -291,6 +321,7 @@ Total number of schemas in this group-type: 161
 * [AquiferInterpretation.1.0.0](work-product-component/AquiferInterpretation.1.0.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
 * [AquiferInterpretation.1.1.0](work-product-component/AquiferInterpretation.1.1.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
 * [CementJob.1.0.0](work-product-component/CementJob.1.0.0.md) &mdash; _An actual single cement job post-job report/description/summary._
+* [CementJob.1.1.0](work-product-component/CementJob.1.1.0.md) &mdash; _An actual single cement job post-job report/description/summary._
 * [ColumnBasedTable.1.0.0](work-product-component/ColumnBasedTable.1.0.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [ColumnBasedTable.1.1.0](work-product-component/ColumnBasedTable.1.1.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._

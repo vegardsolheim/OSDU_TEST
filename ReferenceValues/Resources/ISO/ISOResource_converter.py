@@ -79,7 +79,7 @@ class ISOResourceConverter(object):
     def __save_to_workbook(self, currency_catalog: dict):
         file_path = os.path.abspath(__file__)
         root = os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
-        target = os.path.join(root, 'Authoring', 'Currency.1.0.0.xlsx')
+        target = os.path.join(root, 'Published', 'Currency.1.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['Currency']

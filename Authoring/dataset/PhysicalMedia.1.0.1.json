@@ -1,0 +1,77 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/dataset/PhysicalMedia.1.0.1.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PhysicalMedia",
+  "description": "A dataset record representing physical (non-digital) media, for example tape reels, tape cassettes, paper hard copies, prints, which are located in some warehouse represented by a StorageFacility.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractDataset.1.0.1.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "DatasetProperties": {
+          "type": "object",
+          "title": "Dataset Properties",
+          "description": "Properties specific to physical tapes, prints, etc.",
+          "properties": {
+            "CurrentStorageLocation": {
+              "$ref": "../abstract/AbstractStorageLocation.1.0.0.json",
+              "title": "Current Storage Location",
+              "description": "The current or last known storage location."
+            },
+            "PreviousStorageLocations": {
+              "type": "array",
+              "title": "Previous Storage Locations",
+              "description": "The record of previous storage locations.",
+              "items": {
+                "$ref": "../abstract/AbstractStorageLocation.1.0.0.json"
+              }
+            },
+            "NextPhysicalMediaID": {
+              "type": "string",
+              "title": "Next Physical Media ID",
+              "description": "In case the object (e.g., file) did not fit into a single storage medium, this relationship to another PhysicalMedia record identifies the continuation PhysicalMedia record.",
+              "pattern": "^[\\w\\-\\.]+:dataset\\-\\-PhysicalMedia:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            },
+            "Previews": {
+              "type": "array",
+              "title": "Previews",
+              "description": "Typically one or more pictures of, e.g., tape labels, title pages of prints/hard copies containing information, which aid the creation of minimal metadata for 'business objects'  (work-product-component records like WellLog, SeismicTraceData, Document).",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:(dataset\\-\\-File.Image.JPEG|dataset\\-\\-File.Image.PNG|dataset\\-\\-File.Image.TIFF):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              }
+            },
+            "NameAliases": {
+              "type": "array",
+              "title": "Name Aliases",
+              "description": "Optional identifiers or names for this PhysicalMedia as used in the platform.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
+              "items": {
+                "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "DatasetProperties"
+      ]
+    }
+  ]
+}

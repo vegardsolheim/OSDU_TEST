@@ -91,7 +91,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.InterestTypeID" → WellInterestType
 "data.OperatingEnvironmentID" → OperatingEnvironment
 "data.OutcomeID" → WellBusinessIntentionOutcome
-"data.PrimaryMaterialID" → MaterialType
 "data.PrimaryProductTypeID" → WellProductType
 ==
 "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem

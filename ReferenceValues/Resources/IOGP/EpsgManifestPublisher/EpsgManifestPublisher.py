@@ -7,13 +7,19 @@ import joblib
 import argparse
 import pandas as pd
 import sys
+import warnings
+import time
+import colorlog
+from OSDU_auth import cred
+from urllib3.exceptions import InsecureRequestWarning
+warnings.simplefilter('ignore', InsecureRequestWarning)
 
 # This program must run in the Publisher folder, one up from the Generator.
 # For publishing it requires a file with CRS and/or CT manifests (intially output by EpsgManifestGenerator, then combined with OsduSchemaComposer).
 # For delete first use -check. This will create file records.csv in a folder 'Records'.
 # Next, running it without -check will perform the delete of specified records in that file.
 
-# Don't know why path needs to be appended like this but it works (it seems to import Constants file):
+# Append the path to the Constants module 
 sys.path.append('../')
 
 from EpsgManifestGenerator import EpsgManifestGenerator, Constants
@@ -26,6 +32,26 @@ class CrsObject:
         self.name = name
         self.revision_date = revision_date
 
+
+class ArgumentError(Exception):
+    """
+    Exception raised for errors in the input arguments.
+    To be raised when input arguments do not meet the expected criteria. 
+    It logs the error message as a critical error and raise an exception.
+    """
+    def __init__(self, message):
+        logger.critical(message)
+        super().__init__(message)
+
+class PayloadTooLargeError(Exception):
+    """
+    Exception raised for errors when the request payload is too large.
+    Corresponds to the HTTP 413 Payload Too Large error.
+    Logs the error message as a critical error and raises an exception.
+    """
+    def __init__(self, message):
+        logger.critical(message)
+        super().__init__(message)
 
 class EpsgManifestPublisher(object):
     CSV_FOLDER = './Records'
@@ -60,9 +86,13 @@ class EpsgManifestPublisher(object):
         parser.add_argument('-url', type=str, required=True,
                             help='base url for the OSDU instance, for example https://prod.osdu.operator.com',
                             default=None)
-        parser.add_argument('-token', type=str, required=True,
-                            help="authentication token for the OSDU service using a client ID and client secret.",
+        parser.add_argument('-token', type=str, #required=True,
+                            help="Pre-generated authentication token for the the OSDU service, obtained using a client ID and client secret.",
                             default=None)
+        parser.add_argument('-doRequestToken', action='store_true',
+                            help='If enabled, EpsgManifestPublisher will request an access token for the the OSDU service using an authentication class. '
+                                'Requires "TOKEN_FETCH_URL", "OSDU_CLIENT_ID", "OSDU_CLIENT_SECRET" and OSDU_SCOPE to be set as environment variables.',
+                            default=False)
         parser.add_argument('-operation', type=str, choices=['publish', 'force_publish', 'delete'], required=True,
                             help="if 'publish' then read input_manifests_file and publish new or updated manifests using airflow. "
                                  "if 'force_publish', then no check will be done whether Manifest is updated. "
@@ -78,7 +108,7 @@ class EpsgManifestPublisher(object):
                                  "By default the file path is set to the CRS_CT.json default output location from OsduSchemaComposer, "
                                  "relative to the Publisher folder this script is normally run in. "
                                  "(default: %(default)s).",
-                            default='..\..\..\Manifests\\reference-data\LOCAL\CRS_CT.json')
+                            default=r'../Manifests/reference-data/CRS_CT.json')
         parser.add_argument('-publish_invalid', action='store_true',
                             help="for operation 'publish' or 'force_publish'. "
                                  "By default invalid (deprecated) entities in the input Manifests will not be published to OSDU, "
@@ -120,11 +150,26 @@ class EpsgManifestPublisher(object):
                                  "Defaults to 'US' unless environment variable ISO_3166_ALPHA_2_CODE is defined. "
                                  "(default: %(default)s).",
                             default='US' if (q := os.getenv('ISO_3166_ALPHA_2_CODE')) is None else q)
+        parser.add_argument('-chunkSize', type=int,
+                            help='Divides the payload into chunks to prevent a "Payload Too Large" error. '
+                                'For example, when loading 1200 objects, a chunk size of 100 would result in the Publisher ingesting '
+                                'the data in 12 chunks. Defaults to None, meaning no chunking will be performed.',
+                            default=1000)
+        parser.add_argument('-lfn', type=str,
+                            help='Set the path/file name of a logging file. If defined, a log file will be created.',
+                            default=None)
+
+        parser.add_argument('-lfl', type=str, choices=['DEBUG', 'INFO', 'WARNING', 'ERROR', 'CRITICAL'],
+                            help='Set the logging level of the logfile. Default is "DEBUG."',
+                            default='DEBUG')
+
+        parser.add_argument('-lsl', type=str, choices=['DEBUG', 'INFO', 'WARNING', 'ERROR', 'CRITICAL'],
+                            help='Set the logging level of the screen. Default is "INFO."',
+                            default='INFO')
 
         # Check input
         arguments = parser.parse_args()
         self.url = arguments.url
-        self.token = arguments.token
         self.operation = arguments.operation
         self.publish_invalid = arguments.publish_invalid
         self.check = arguments.check
@@ -133,14 +178,79 @@ class EpsgManifestPublisher(object):
         self.data_viewer_group = arguments.DATA_VIEWERS_GROUP
         self.legal_tag = arguments.LEGAL_TAG
         self.iso_code = arguments.ISO_3166_ALPHA_2_CODE
+        self.chunk_size = arguments.chunkSize
         self.input_manifest_file = arguments.input_manifest_file
+        self.lfn = arguments.lfn # log file name
+        self.lfl = arguments.lfl # file logging level
+        self.lsl = arguments.lsl # screen logging level
+        # Define the desired order of ingestion by "Kind"
+        self.desired_order_kind = [
+            'geocentric', 'dynamic geocentric',
+            'geographic 3D', 'dynamic geographic 3D',
+            'geographic 2D', 'dynamic geographic 2D',
+            'Transformation', 'ConcatenatedOperation',
+            'projected', 'dynamic projected',
+            'vertical', 'dynamic vertical',
+            'BoundGeographic2D', 'BoundProjected']
+
+        # Defined the length of the pause between each kind (ingestion)
+        self.desired_sleep_kind = {
+                "geocentric": 0,
+                'dynamic geocentric': 5,
+                "geographic 3D": 0,
+                "dynamic geographic 3D": 5,
+                "geographic 2D": 0,
+                "dynamic geographic 2D": 5,
+                "Transformation": 15,
+                "ConcatenatedOperation": 5,
+                "projected": 0,
+                "dynamic projected": 5,
+                "vertical": 10,
+                "dynamic vertical": 10,
+                "BoundGeographic2D": 0,
+                "BoundProjected": 0
+            }
+
         SRN_NAMESPACE_PREFIX_VALUE = self.srn_namespace
         DATA_OWNERS_GROUP_VALUE = self.data_owner_group
         DATA_VIEWERS_GROUP_VALUE = self.data_viewer_group
-        ISO_3166_ALPHA_2_CODE_VALUE = self.ISO_3166_ALPHA_2_CODE
+        ISO_3166_ALPHA_2_CODE_VALUE = self.iso_code
         LEGAL_TAG_VALUE = self.legal_tag
         self.VALUES_FOR_TAGS = [SRN_NAMESPACE_PREFIX_VALUE, DATA_OWNERS_GROUP_VALUE,
                                 DATA_VIEWERS_GROUP_VALUE, ISO_3166_ALPHA_2_CODE_VALUE, LEGAL_TAG_VALUE]
+
+        # Get the log level for the file
+        log_level_file = getattr(logging, self.lfl.upper(), None) # get the numeric value of the logging level defined by text
+        if log_level_file is None:
+            raise ValueError(f'Invalid log level for file: {self.lfl}. Supported levels: [DEBUG, INFO, WARNING, ERROR, CRITICAL]')
+
+        # Get the log level for the screen
+        log_level_screen = getattr(logging, self.lsl.upper(), None) # get the numeric value of the logging level defined by text
+        if log_level_screen is None:
+            raise ValueError(f'Invalid log level for screen: {self.lsl}. Supported levels: [DEBUG, INFO, WARNING, ERROR, CRITICAL]')
+
+        global logger
+        logger = logging.getLogger('EpsgManifestPublisher')
+        logger.setLevel(logging.DEBUG)
+        sh = logging.StreamHandler(sys.stdout)
+        sh.setLevel(log_level_screen)
+        sh.setFormatter(colorlog.ColoredFormatter('%(log_color)s %(asctime)s - %(levelname)-4s: %(message)s',
+                                              datefmt='%Y-%m-%d %H:%M:%S'))
+        logger.addHandler(sh)
+        if self.lfn:
+            fh = logging.FileHandler(self.lfn, mode='a') # File handler
+            fh.setLevel(log_level_file)
+            formatter = logging.Formatter('%(asctime)s - %(levelname)-8s: [%(funcName)-32s] %(message)s', datefmt='%Y-%m-%d %H:%M:%S')
+            fh.setFormatter(formatter)
+            logger.addHandler(fh)
+
+        # Get token
+        if not arguments.token and not arguments.doRequestToken:
+            raise ArgumentError("One of the arguments '-token' or '-doRequestToken' must be provided.")
+        if arguments.token:
+            self.token = arguments.token
+        else:
+            self.token = cred.get_access_token()
 
         # Following would need updating if schema version is upped (but no point in making it an input argument):
         self.crs_ct_publish = ["osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
@@ -149,24 +259,23 @@ class EpsgManifestPublisher(object):
                               "osdu:wks:reference-data--CoordinateTransformation:*"]
 
         # Start of main program
-        logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
-        logging.info('Start EpsgManifestPublisher.')
-        logging.info('OSDU URL:        ' + self.url)
-        logging.info('Operation:       ' + self.operation)
-        logging.info('Check option:    ' + str(self.check))
+        logger.info('Start EpsgManifestPublisher.')
+        logger.info('OSDU URL:        ' + self.url)
+        logger.info('Operation:       ' + self.operation)
+        logger.info('Check option:    ' + str(self.check))
 
         # Publish or delete
         if self.operation == 'publish' or self.operation == 'force_publish':
-            logging.info('Publish_invalid: ' + str(self.publish_invalid))
-            logging.info('Input file:      ' + self.input_manifest_file)
+            logger.info('Publish_invalid: ' + str(self.publish_invalid))
+            logger.info('Input file:      ' + self.input_manifest_file)
             self.read_manifest(self)
         elif self.operation == 'delete':
-            logging.info('Input file (not used for delete): ' + self.input_manifest_file)
+            logger.info('Input file (not used for delete): ' + self.input_manifest_file)
             self.delete_manifest_in_parallel(self)
         else:
-            logging.error('Exiting. Invalid option for -operation.')
+            logger.error('Exiting. Invalid option for -operation.')
             exit()
-        logging.info('End EpsgManifestPublisher.')
+        logger.info('End EpsgManifestPublisher.')
 
     @staticmethod
     def get_kind_value(self):
@@ -177,11 +286,33 @@ class EpsgManifestPublisher(object):
             self.kind = self.crs_ct_publish
             self.print_msg = 'Total number of records with schema version 1.1.0: '
 
+
+    def get_number_of_crs_cts_in_osdu(self):
+        url = self.url + '{}'.format('/api/search/v2/query')
+        headers = {
+            'Content-Type': 'application/json',
+            'data-partition-id': self.srn_namespace,
+            'Authorization': '{} {}'.format('Bearer', self.token)
+            }
+        payload = json.dumps({"kind": [
+                                "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
+                                "osdu:wks:reference-data--CoordinateTransformation:1.1.0"
+                            ],
+                            "limit": 9999
+                            })
+
+        response = requests.request("POST", url, headers=headers, data=payload, verify=False)
+        if response.status_code == 200:
+            response_obj =response.json()
+            return response_obj['totalCount']
+        else:
+            logger.info("Extration from OSDU not possible.")
+
     @staticmethod
     def get_ct_crs_from_osdu(self):
-        logging.info('\n')
-        logging.info('Making call to OSDU Search Service to get all CRS and CT records.')
-        logging.info('RevisionDate is used to compare. Expected format: 2016-12-15T00:00:00+00:00')
+        logger.info('\n')
+        logger.info('Making call to OSDU Search Service to get all CRS and CT records.')
+        logger.info('RevisionDate is used to compare. Expected format: 2016-12-15T00:00:00+00:00')
         # Use query with cursor to get all records without duplicates (bug in query with offset).
         url = self.url + '{}'.format('/api/search/v2/query_with_cursor')
         self.get_kind_value(self)
@@ -201,7 +332,7 @@ class EpsgManifestPublisher(object):
         try:
             response = requests.request("POST", url, headers=headers, data=payload, verify=False)
             if response.status_code == 401:
-                logging.error('Invalid token/token expired')
+                logger.error('Invalid token/token expired')
                 exit()
             elif response.status_code == 200:
                 response_obj = json.loads(response.text)
@@ -209,7 +340,7 @@ class EpsgManifestPublisher(object):
                 cursor_value = response_obj['cursor']
                 result_count = len(crs_ct_dict)
                 total_count = response_obj['totalCount']
-                logging.info(self.print_msg + ' ' + str(total_count))
+                logger.info(self.print_msg + ' ' + str(total_count))
                 # OSDU Search service only returns 1000 records max. Hence iterate until all records are retrieved.
                 # Note that the while loop is potentially error prone if the totalCount is not aligned with the query
                 # e.g., if the total includes invalid hidden records never returned.
@@ -230,23 +361,23 @@ class EpsgManifestPublisher(object):
                     if response.status_code == 200:
                         response_obj = json.loads(response.text)
                         cursor_value2 = response_obj['cursor']
-                        logging.info(cursor_value + ' ' + cursor_value2)
+                        logger.info(cursor_value + ' ' + cursor_value2)
                         if cursor_value != cursor_value2:
-                            logging.error("Cursor Value not matched")
+                            logger.error("Cursor Value not matched")
                             exit()
                         crs_ct_dict2 = response_obj['results']
                         crs_ct_dict.extend(crs_ct_dict2)
                         result_count = len(crs_ct_dict)
                     elif response.status_code == 429:
-                        logging.error('Error on request {}: {}.'.format(url, str(response.text)))
+                        logger.error('Error on request {}: {}.'.format(url, str(response.text)))
                         sys.exit()
                     else:
-                        logging.error('Error on request {}: {}.'.format(url, str(response.text)))
+                        logger.error('Error on request {}: {}.'.format(url, str(response.text)))
             return crs_ct_dict
         except requests.exceptions.RequestException as err:
-            logging.error('Error on request {}: {}.'.format(url, str(err)))
+            logger.error('Error on request {}: {}.'.format(url, str(err)))
         except json.decoder.JSONDecodeError as err:
-            logging.error('Error decoding JSON {}: {}.'.format(url, str(err)))
+            logger.error('Error decoding JSON {}: {}.'.format(url, str(err)))
 
     @staticmethod
     def read_manifest(self):
@@ -254,26 +385,26 @@ class EpsgManifestPublisher(object):
             list_from_ManifestInputFile = []
             osdu_crs_ct_obj = self.get_ct_crs_from_osdu(self)
             if os.path.exists(self.input_manifest_file):
-                logging.info('Reading input manifests: ' + self.input_manifest_file)
+                logger.info('Reading input manifests: ' + self.input_manifest_file)
                 with open(os.path.join(self.input_manifest_file), "r", encoding='UTF8') as text_file:
                     object_from_ManifestInputFile = json.load(text_file)
                     list_from_ManifestInputFile = object_from_ManifestInputFile['ReferenceData']
                     list_from_ManifestInputFile = EpsgManifestPublisher.__swap_placeholders(self,
                                                                                             list_from_ManifestInputFile)
             else:
-                logging.error("Exiting. Input_manifests not found: " + self.input_manifest_file)
+                logger.error("Exiting. Input_manifests not found: " + self.input_manifest_file)
                 exit()
         except Exception as e:
-            logging.error(e)
+            logger.error(e)
             exit()
 
         deltas = []
         array_dict = [{}]
         if self.operation == 'force_publish':
-            self.publish_crs_ct_data_osdu(self, list_from_ManifestInputFile)
-            logging.info('End EpsgManifestPublisher.')
+            self.publish_crs_ct_data_osdu(list_from_ManifestInputFile, chunk_size=self.chunk_size) #PH
+            logger.info('End EpsgManifestPublisher.')
             exit()
-        logging.info('Comparing Input Manifest record_id and Revision Date with the data in OSDU.')
+        logger.info('Comparing Input Manifest record_id and Revision Date with the data in OSDU.')
         id_list = []
         for id_dict in osdu_crs_ct_obj:
             id_list.append(id_dict['id'])
@@ -287,7 +418,7 @@ class EpsgManifestPublisher(object):
                                                                      array_dict,
                                                                      deltas)
             elif 'InactiveIndicator' in manifest_from_EpsgManifestGenerator['data'] and self.publish_invalid == "True":
-                logging.info('InactiveIndicator present for ' + str(manifest_from_EpsgManifestGenerator['id']))
+                logger.info('InactiveIndicator present for ' + str(manifest_from_EpsgManifestGenerator['id']))
                 array_dict, deltas = self.compare_and_prepare_deltas(manifest_from_EpsgManifestGenerator, id_list,
                                                                      osdu_crs_ct_obj,
                                                                      array_dict,
@@ -296,18 +427,17 @@ class EpsgManifestPublisher(object):
         if self.check:
             self.write_deltas_to_csv_file(self, final_array_dict)
         else:
-            self.publish_crs_ct_data_osdu(self, deltas)
+            self.publish_crs_ct_data_osdu(deltas, chunk_size=self.chunk_size) #PH
 
     ### Substitute variables in input file
     @staticmethod
     def __swap_placeholders(self, records: list) -> list:
-        logging.info('Replacing variables in the input file with values.')
+        logger.info('Replacing variables in the input file with values.')
         serialized = json.dumps(records, indent=0)
         for idx, tag in enumerate(EpsgManifestPublisher.TAGS_TO_SWAP):
             swap = self.VALUES_FOR_TAGS[idx]
             if tag != swap:
                 serialized = serialized.replace(tag, swap)
-        # print("printing serialized", str(serialized)) #debug
         return json.loads(serialized)
 
     @staticmethod
@@ -406,28 +536,32 @@ class EpsgManifestPublisher(object):
     @staticmethod
     def write_deltas_to_csv_file(self, array_dict):
         if len(array_dict) == 0:
-            logging.info('These are no deltas between the input Manifests and those in OSDU (same RevisionDate).')
+            logger.info('These are no deltas between the input Manifests and those in OSDU (same RevisionDate).')
         else:
             try:
                 if os.path.exists(EpsgManifestPublisher.CSV_FILE) and os.path.isfile(EpsgManifestPublisher.CSV_FILE):
                     os.remove(EpsgManifestPublisher.CSV_FILE)
-                logging.info('Start writing data to csv file: %s', EpsgManifestPublisher.CSV_FILE)
+                logger.info('Start writing data to csv file: %s', EpsgManifestPublisher.CSV_FILE)
                 # Handle 'force_publish'
                 if self.operation == 'publish' or self.operation == 'delete':
                     del array_dict[0]
                 df = pd.DataFrame(array_dict)
                 os.makedirs(EpsgManifestPublisher.CSV_FOLDER, exist_ok=True)
                 df.to_csv(EpsgManifestPublisher.CSV_FILE, index=False, mode='w')
-                logging.info('Finished writing data to csv file.')
+                logger.info('Finished writing data to csv file.')
             except PermissionError:
-                logging.error('Error: no permission to write - file opened in Excel?')
+                logger.error('Error: no permission to write - file opened in Excel?')
         return
 
-    @staticmethod
-    def publish_crs_ct_data_osdu(self, manifest):
-        url = self.url + '{}'.format('/api/workflow/v1/workflow/Osdu_ingest/workflowRun')
+
+    def publish_crs_ct_data_osdu_one_chunk(self, headers, url, manifest):
+        """
+        Ingest the manifest without using a chunk size.
+        """
+        timestamp = datetime.now().strftime('%Y%m%d%H%M%S')
+        run_id = f"CRSCT_{timestamp}"
         payload = json.dumps({
-            "runId": "SST_CRS_CT_INGEST" + str(datetime.now()),
+            "runId": run_id,
             "executionContext": {
                 "acl": {
                     "owners": [
@@ -455,17 +589,156 @@ class EpsgManifestPublisher(object):
                              }
             }
         })
+
+        logger.info("Run id to check the publish job status in airflow: %s", json.loads(payload)['runId'])
+        response = requests.request("POST", url, headers=headers, data=payload)
+        if response.status_code == 200:
+            logger.info("Manifest successfully submitted to ingest workflow.")
+        elif response.status_code == 413:
+            error_message = (
+                "Manifest failed to be submitted to the ingest workflow. "
+                "Response code 413: 'Payload too large'. "
+                "Please set a chunk size. "
+                "See documentation for more info."
+            )
+            raise PayloadTooLargeError(error_message)
+        else:
+            logger.critical("Manifest failed to be submitted to the ingest workflow")
+
+
+    def extract_by_kind(self, manifest, search_term, exact_match=False):
+        """
+        Extracts items from manifest where 'Kind' contains or exactly matches the search term.
+
+        Parameters:
+        ----------
+        manifest (list): A list of dictionaries, each containing a 'data' dictionary with a 'Kind' key.
+        search_term (str): The term to search for in the 'Kind' attribute.
+        exact_match (bool): If True, search for an exact match of the 'Kind' attribute. Otherwise, search for a substring match. Default is False.
+
+        Returns:
+        --------
+        list: A list of dictionaries from the manifest that match the search criteria.
+        """
+        extracted_items = []
+        for item in manifest:
+            # Check if 'data' key exists and 'Kind' attribute is present
+            if 'data' in item and 'Kind' in item['data']:
+                kind_value = item['data']['Kind']
+                # Check for exact match or substring match based on the exact_match flag
+                if (exact_match and kind_value.lower() == search_term.lower()) or \
+                (not exact_match and search_term.lower() in kind_value.lower()):
+                    # If condition is met, add the item to the extracted items list
+                    extracted_items.append(item)
+        return extracted_items
+
+
+    def sort_kinds(self, kinds, order):
+        """
+        Create a dictionary that maps kind values to their desired order index
+        """
+        order_index = {kind: order.index(kind) for kind in order if kind in kinds}
+        return sorted(kinds, key=lambda k: order_index.get(k, len(order)))
+
+
+    def publish_crs_ct_data_osdu_chunk_by_chunk(self, headers, url, manifest, chunk_size):
+        """
+        Ingest the manifest chunk by chunk to prevent "Payload to large" error.
+        """
+        # Extract all the different "Kinds" from manifest and sort the list to get desired order
+        kind_lst = list(dict.fromkeys([crs["data"]["Kind"] for crs in manifest]))
+        sorted_kind_lst = self.sort_kinds(kind_lst, self.desired_order_kind)
+        for kind in sorted_kind_lst:
+            filtered_manifest = self.extract_by_kind(manifest, kind, exact_match=True)
+            manifest_chunks = [filtered_manifest[i:i+chunk_size] for i in range(0, len(filtered_manifest), chunk_size)]
+            timestamp = datetime.now().strftime('%Y%m%d%H%M%S')
+            logger.info('Submitting all entities of kind: "%s" to the ingest workflow', kind)
+            for i, chunk in enumerate(manifest_chunks):
+                run_id = f"CRSCT_{timestamp}_{i}"
+                payload = json.dumps({
+                    "runId": run_id,
+                    "executionContext": {
+                        "acl": {
+                            "owners": [
+                                self.data_owner_group
+
+                            ],
+                            "viewers": [
+                                self.data_viewer_group
+                            ]
+                        },
+                        "legal": {
+                            "legaltags": [
+                                self.legal_tag
+                            ],
+                            "otherRelevantDataCountries": [
+                                self.iso_code
+                            ]
+                        },
+                        "Payload": {
+                            "AppKey": "test-app",
+                            "data-partition-id": self.srn_namespace
+                        },
+                        "manifest": {"kind": Constants.MANIFEST_KIND,
+                                    "ReferenceData": chunk
+                                    }
+                    }
+                })
+
+                logger.info("Run id to check the publish job status in airflow: %s", json.loads(payload)['runId'])
+                response = requests.request("POST", url, headers=headers, data=payload)
+
+                if response.status_code == 200:
+                    logger.info("Chunk of manifest successfully submitted to ingest workflow.")
+                elif response.status_code == 413:
+                    error_message = (
+                        "Manifest failed to be submitted to the ingest workflow. "
+                        "Response code 413: 'Payload too large'. "
+                        "Please reduce the chunk size. "
+                    )
+                    raise PayloadTooLargeError(error_message)
+                else:
+                    logger.critical("Chunk of the manifest failed to be submitted to the ingest workflow")
+                time.sleep(5)
+
+            # Take a pause between each "Kind".
+            pause_dur = self.desired_sleep_kind.get(kind, 15)
+            time.sleep(pause_dur)
+
+
+    def read_local_manifest_file(self):
+        """Read the local manifest file"""
+        if os.path.exists(self.input_manifest_file):
+            logger.info('Reading input manifests: ' + self.input_manifest_file)
+            with open(os.path.join(self.input_manifest_file), "r", encoding='UTF8') as text_file:
+                data = json.load(text_file)
+                return data['ReferenceData']
+        else:
+            logger.error('Manifest file not found.')
+            exit()
+
+
+    def publish_crs_ct_data_osdu(self, manifest, chunk_size: int=None):
+        """
+        Metohod for publishing a manifest into OSDU
+        """
+        url = self.url + '{}'.format('/api/workflow/v1/workflow/Osdu_ingest/workflowRun')
         headers = {
             'Content-Type': 'application/json',
             'data-partition-id': self.srn_namespace,
             'Authorization': '{} {}'.format('Bearer', self.token)
         }
-        logging.info("Run id to check the publish job status in airflow: %s", json.loads(payload)['runId'])
-        response = requests.request("POST", url, headers=headers, data=payload)
-        if response.status_code == 200:
-            logging.info("Manifest published successfully.")
+        if chunk_size:
+            self.publish_crs_ct_data_osdu_chunk_by_chunk(headers, url, manifest, chunk_size)
         else:
-            logging.info("Manifest failed to publish.")
+            self.publish_crs_ct_data_osdu_one_chunk(headers, url, manifest)
+
+        logger.info('Submission of the manifest to the ingest workflow is finished')
+        time.sleep(10) # sleep for 10 sec before checking number of objects.
+        n_obj_in_osdu = self.get_number_of_crs_cts_in_osdu()
+        logger.info(f'Total number of CRS and CTs in OSDU: {n_obj_in_osdu}')
+
+
 
     @staticmethod
     def delete_manifest_data_from_osdu(self, manifest_id: str):
@@ -478,9 +751,9 @@ class EpsgManifestPublisher(object):
         payload = {}
         response = requests.request("POST", url, headers=headers, data=payload)
         if response.status_code == 204:
-            print("... INFO: Record deleted successfully: id = " + manifest_id)
+            logger.info("... INFO: Record deleted successfully: id = " + manifest_id)
         else:
-            print('... ERROR: Deletion failed :' + json.loads(response.text)['message'])
+             logger.error('... ERROR: Deletion failed :' + json.loads(response.text)['message'])
 
     @staticmethod
     def delete_manifest_in_parallel(self):
@@ -505,7 +778,7 @@ class EpsgManifestPublisher(object):
             if len(array_dict) > 0:
                 self.write_deltas_to_csv_file(self, array_dict)
         else:
-            logging.info('reading values from the record.csv file')
+            logger.info('reading values from the record.csv file')
             df = pd.read_csv(EpsgManifestPublisher.CSV_FILE)
             if 'Action' in df:
                 filtered_df = df[df['Action'].str.casefold() == 'delete']

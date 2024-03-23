@@ -5,6 +5,7 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
 from Scripts.EntityDependencies import EntityDependencies
+from Scripts.SemanticVersionComparison import SemanticVersionComparison
 
 
 class SchemaPropertyDef(object):
@@ -29,6 +30,13 @@ class SchemaPropertyDef(object):
     @property
     def related_types(self) -> set[str]:
         return self.__related_types
+
+    @property
+    def related_reference_data_type(self) -> str:
+        for related in self.related_types:
+            if related.startswith(Constants.REFERENCE_DATA_GROUP_TYPE):
+                return related.split(Constants.SEPARATOR_UNESCAPED)[-1]
+        return ''
 
     @property
     def deprecated(self) -> bool:
@@ -61,104 +69,6 @@ class SchemaPropertyList(object):
 
     def __str__(self):
         return f'{self.__kind}: ({len(self.__property_list)}) {" ".join(sorted(self.__property_list.keys()))}'
-
-
-class ExtractPropertyList(object):
-    """Given a reference entity type name/version like XyzType.1.0.0 extract the list of properties
-    as defined by the schema. Main deliverable property_data_list."""
-
-    def __init__(self, path: str):
-        """Given a path to a (generated) schema, prepare the extraction of the properties,
-        direct dependencies and direct relationships"""
-        self.property_set = set()
-        self.path = path
-        self.schema = {}
-        self.__entity_name = ''
-        self.__current_entity_name = ''
-        if os.path.isfile(self.path):
-            self.schema = Utility.load_json(self.path)
-            self.__entity_name = os.path.splitext(os.path.basename(path))[0]
-            self.__current_entity_name = self.__entity_name
-        cumulative_name = ' '
-        self.__process_schema(self.schema, cumulative_name, ' ', False)
-
-    @classmethod
-    def from_entity_name(cls, entity_name: str):
-        """Given an entity name (for wildcard search) prepare the extraction of the properties,
-        direct dependencies and direct relationships"""
-        folders = [*Constants.GENERATED_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE]
-        paths = Utility.find_files(folders, Constants.SCHEMA_ROOT, search_expression=f'{entity_name}*')
-        path = paths[0] if paths else ''
-        return cls(path)
-
-    def __process_schema(self, schema: dict, cumulative_name: str,
-                         parent_type: str, deprecated: bool):
-        if isinstance(schema, dict):
-            if Constants.PROPERTIES in schema:
-                self.__process_schema_properties(cumulative_name, parent_type, schema, deprecated)
-            elif Constants.TYPE in schema or Constants.CONST in schema:
-                self.__process_schema_type(cumulative_name, parent_type, schema, deprecated)
-            elif Constants.ALL_OF in schema or Constants.ONE_OF in schema or Constants.ANY_OF in schema:
-                self.__process_schema_of(cumulative_name, parent_type, schema, deprecated)
-            elif Constants.D_REF in schema:
-                self.__process_schema_d_ref(cumulative_name, schema, deprecated)
-
-    def __process_schema_d_ref(self, cumulative_name, schema, deprecated: bool):
-        current_schema = self.__current_entity_name
-        self.__current_entity_name, ref_schema = Utility.get_referenced_schema(schema[Constants.D_REF], self.schema)
-        if len(ref_schema) > 0:
-            parent_type = self.__get_referenced_entity(schema[Constants.D_REF])
-            self.__process_schema(ref_schema, cumulative_name, parent_type, deprecated)
-        self.__current_entity_name = current_schema  # reset
-
-    def __process_schema_of(self, cumulative_name: str, parent_type: str, schema: dict, deprecated):
-        for what_of in [Constants.ALL_OF, Constants.ANY_OF, Constants.ONE_OF]:
-            if what_of in schema:
-                for item in schema[what_of]:
-                    self.__process_schema(item, cumulative_name, parent_type, deprecated)
-
-    def __process_schema_type(self, cumulative_name: str, parent_type: str, schema: dict, deprecated: bool):
-        typ = schema.get(Constants.TYPE)
-        if typ in Constants.BASE_TYPES or 'const' in schema:
-            rel = schema.get(Constants.OSDU_RELATIONSHIP)[0].get(Constants.ENTITY_TYPE_LABEL, "") if \
-                schema.get(Constants.OSDU_RELATIONSHIP) else ''
-            to_add = f'{cumulative_name}|{typ}|{rel}'
-            self.property_set.add(to_add)
-        elif typ == Constants.ARRAY:
-            items = schema[Constants.ITEMS]
-            self.__process_schema(items, f'{cumulative_name}[]', parent_type, deprecated)
-        elif Constants.ONE_OF in schema or Constants.ANY_OF in schema or Constants.ALL_OF in schema:
-            self.__process_schema_of(cumulative_name, parent_type, schema, deprecated)
-        elif typ == Constants.OBJECT and \
-                cumulative_name.startswith(Constants.SYS_DATA) and \
-                cumulative_name != f'{Constants.SYS_DATA}.{Constants.EXTENSION_PROPERTIES}':
-            self.property_set.add(f'{cumulative_name}||')
-
-    def __process_schema_properties(self, cumulative_name: str, parent_type: str, schema: dict, deprecated: bool):
-        for key, value in schema[Constants.PROPERTIES].items():
-            deprecated = deprecated or (isinstance(value, dict) and
-                                        value.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED))
-            p_name = self.__make_cumulative_name(cumulative_name, key)
-            self.__process_schema(value, p_name, parent_type, deprecated)
-
-    @staticmethod
-    def __get_referenced_entity(ref: str) -> str:
-        parts = ref.split('/')
-        if ref.startswith(Constants.HASH_DEFINITIONS):
-            return parts[-1]
-        else:
-            return parts[-1].replace(Constants.JSON_EXTENSION, '')
-
-    @staticmethod
-    def __make_cumulative_name(prefix: str, name: str) -> str:
-        return name if prefix == ' ' else '.'.join([prefix, name])
-
-    def property_list(self) -> list:
-        return sorted(list(self.property_set))
-
-    def property_data_list(self) -> list:
-        data_only = [x for x in self.property_set if x.startswith(Constants.SYS_DATA)]
-        return sorted(data_only)
 
 
 class RelationshipCompositionChaser(object):
@@ -200,6 +110,18 @@ class RelationshipCompositionChaser(object):
         cumulative_path = ''
         deprecated = self.schema.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED)
         self.__process_schema_dict(self.schema, cumulative_path, deprecated)
+
+    @classmethod
+    def from_entity_name(cls, entity_name: str):
+        """Given an entity name (for wildcard search) prepare the extraction of the properties,
+        direct dependencies and direct relationships"""
+        folders = [*Constants.GENERATED_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE]
+        paths = Utility.find_files(folders, Constants.SCHEMA_ROOT, search_expression=f'{entity_name}*')
+        found = ''
+        for path in paths:
+            if not found or (found and SemanticVersionComparison.compare(path, found) > 0):
+                found = path
+        return cls(found)
 
     @property
     def schema_properties(self) -> SchemaPropertyList:

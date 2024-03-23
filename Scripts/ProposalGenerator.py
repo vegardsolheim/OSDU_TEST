@@ -109,7 +109,7 @@ class ProposalGenerator(object):
                 wb = f'{arguments.e}{Constants.EXCEL_EXTENSION}'
                 wb = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{wb}' \
                     if arguments.g == Constants.REFERENCE_DATA_GROUP_TYPE else wb
-                wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, arguments.g, wb)
+                wb_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, arguments.g, wb))
                 self.__create_new(wb_path, arguments.g)
             else:
                 gt = arguments.g
@@ -164,6 +164,7 @@ class ProposalGenerator(object):
 
     def __generate(self, source: str):
         wb_path = self.__create_workbook_path_and_check(source)
+        self.workbook_path = wb_path
         self.workbook = OsduProposalTemplate(wb_path, status=self.status)
         self.entity_prp = self.__extract_entity_properties()
         self.__setup_main_sheet()
@@ -413,8 +414,17 @@ class ProposalGenerator(object):
                 ent.append('*')
             if not grp:  # for totally open relationships
                 grp.append('*')
+
             result[Pgc.REC_RFO] = '|'.join(ent)
-            result[Pgc.REC_RGT] = ProposalGenerator.__set_group_type_relationship(grp)
+            gts = ProposalGenerator.__set_group_type_relationship(grp)
+            if gts == Constants.MIXED_GROUP_TYPES:
+                ets = []
+                for et in ent:
+                    if et not in ets:
+                        ets.append(et)
+                ent = ets
+            result[Pgc.REC_RFO] = '|'.join(ent)
+            result[Pgc.REC_RGT] = gts
 
     @staticmethod
     def __set_group_type_relationship(grp: list) -> str:
@@ -496,7 +506,7 @@ class ProposalGenerator(object):
         self.folder = os.path.basename(os.path.dirname(source))
         fn = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{entity}' \
             if self.folder == Constants.REFERENCE_DATA_GROUP_TYPE else entity
-        wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, self.folder, fn)
+        wb_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, self.folder, fn))
         if os.path.isfile(wb_path):
             if self.overwrite:
                 print(f'Warning: overwrite existing {wb_path}')

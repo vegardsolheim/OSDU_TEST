@@ -10,7 +10,7 @@ A generic representation for  SEGD dataset represented as set of files, e.g. rep
 * Schema status: PUBLISHED
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.SEGD:1.1.0`](FileCollection.SEGD.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.SEGD:1.1.0`](FileCollection.SEGD.1.1.0.md); **latest version**  &rarr; [`osdu:wks:dataset--FileCollection.SEGD:1.2.0`](FileCollection.SEGD.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:dataset--FileCollection.SEGD:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.SEGD:1.1.0`](../../Guides/MigrationGuides/M19/dataset--FileCollection.SEGD.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.SEGD.1.0.0.xlsx](../../Proposals/dataset/FileCollection.SEGD.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.SEGD.1.0.0.json](../../Authoring/dataset/FileCollection.SEGD.1.0.0.json)

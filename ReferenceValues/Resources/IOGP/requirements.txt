@@ -2,5 +2,8 @@ openpyxl
 python-dateutil
 requests
 pytz
-pyproj
+pyproj==3.6
 pandas
+Pyarrow
+colorlog
+python-dotenv

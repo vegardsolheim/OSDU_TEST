@@ -27,10 +27,6 @@ skinparam class {
 package "CurveIndexDimensionType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>CurveIndexDimensionType</size>" as CurveIndexDimensionType <<reference-data>>
-class "Organisation" <<master-data>>
-abstract "NameAlias[]" <<nested array>>
-"CurveIndexDimensionType" *-- "*" "NameAlias[]"
-"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "AbstractCommonResources" <<Abstraction>>
 "CurveIndexDimensionType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

@@ -47,12 +47,12 @@
     "Artefacts": [
       {
         "RoleID": "partition-id:reference-data--ArtefactRole:ConvertedContent:",
-        "ResourceKind": "osdu:wks:dataset--File.GeoJSON:1.0.0",
+        "ResourceKind": "osdu:wks:dataset--File.GeoJSON:1.0.1",
         "ResourceID": "partition-id:dataset--File.GeoJSON:ed47e511-0150-441d-b21a-c7c3fdab33bc:"
       },
       {
         "RoleID": "partition-id:reference-data--ArtefactRole:ConvertedContent:",
-        "ResourceKind": "osdu:wks:dataset--File.GeoJSON:1.0.0",
+        "ResourceKind": "osdu:wks:dataset--File.GeoJSON:1.0.1",
         "ResourceID": "partition-id:dataset--File.GeoJSON:6023513a-c5e0-498d-bafa-b77f476c2503:"
       }
     ],

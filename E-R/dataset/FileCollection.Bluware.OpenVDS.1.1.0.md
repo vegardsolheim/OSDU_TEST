@@ -11,13 +11,14 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: Bluware
 * Supported formats: `OVDS`
+* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1`](FileCollection.Bluware.OpenVDS.1.1.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0` &rarr; `osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.Bluware.OpenVDS.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`](../../Guides/MigrationGuides/M19/dataset--FileCollection.Bluware.OpenVDS.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.Bluware.OpenVDS.1.1.0.xlsx](../../Proposals/dataset/FileCollection.Bluware.OpenVDS.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.Bluware.OpenVDS.1.1.0.json](../../Authoring/dataset/FileCollection.Bluware.OpenVDS.1.1.0.json)
 * Link to &rarr; [Generated Schema FileCollection.Bluware.OpenVDS.1.1.0.json](../../Generated/dataset/FileCollection.Bluware.OpenVDS.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource FileCollection.Bluware.OpenVDS.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.Bluware.OpenVDS.1.1.0.json)
 * Link to &rarr; [Example Record FileCollection.Bluware.OpenVDS.1.1.0.json](../../Examples/dataset/FileCollection.Bluware.OpenVDS.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -221,10 +221,14 @@ A generic storage facility for e.g., core and rock or fluid samples, seismic tap
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md) | StorageFacilityID | one |  |
 | Referred to by | [FileCollection.SEGA.1.0.0](../dataset/FileCollection.SEGA.1.0.0.md) | StorageFacilityID | one |  |
+| Referred to by | [FileCollection.SEGA.1.1.0](../dataset/FileCollection.SEGA.1.1.0.md) | StorageFacilityID | one |  |
 | Referred to by | [FileCollection.SEGB.1.0.0](../dataset/FileCollection.SEGB.1.0.0.md) | StorageFacilityID | one |  |
+| Referred to by | [FileCollection.SEGB.1.1.0](../dataset/FileCollection.SEGB.1.1.0.md) | StorageFacilityID | one |  |
 | Referred to by | [FileCollection.SEGD.1.0.0](../dataset/FileCollection.SEGD.1.0.0.md) | StorageFacilityID | one |  |
 | Referred to by | [FileCollection.SEGD.1.1.0](../dataset/FileCollection.SEGD.1.1.0.md) | StorageFacilityID | one |  |
+| Referred to by | [FileCollection.SEGD.1.2.0](../dataset/FileCollection.SEGD.1.2.0.md) | StorageFacilityID | one |  |
 | Referred to by | [FileCollection.SEGY.1.2.0](../dataset/FileCollection.SEGY.1.2.0.md) | StorageFacilityID | one |  |
+| Referred to by | [FileCollection.SEGY.1.2.1](../dataset/FileCollection.SEGY.1.2.1.md) | StorageFacilityID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

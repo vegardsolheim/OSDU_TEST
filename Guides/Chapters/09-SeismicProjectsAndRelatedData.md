@@ -178,20 +178,20 @@ bends”), while precise bin-by-bin coordinate information should be in the work
 It is important to understand the relationships between
 [SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.5.1.md) and the content representations. Original
 seismic SEG-Y files are represented by a
-dataset, [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md).
+dataset, [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.1.md).
 
 
 #### 9.7.1.1 Recommended FileSource Specifications
 
 The dataset candidates for SeismicTraceData content are
-* [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md)
-* [dataset--FileCollection.Bluware.OpenVDS](../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)
-* [dataset--FileCollection.Slb.OpenZGY](../../E-R/dataset/FileCollection.Slb.OpenZGY.1.1.0.md)
+* [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.1.md)
+* [dataset--FileCollection.Bluware.OpenVDS](../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.1.1.md)
+* [dataset--FileCollection.Slb.OpenZGY](../../E-R/dataset/FileCollection.Slb.OpenZGY.1.1.1.md)
 
 and
-* [dataset--FileCollection.SEGD](../../E-R/dataset/FileCollection.SEGD.1.1.0.md)
-* [dataset--FileCollection.SEGA](../../E-R/dataset/FileCollection.SEGA.1.0.0.md)
-* [dataset--FileCollection.SEGB](../../E-R/dataset/FileCollection.SEGB.1.0.0.md)
+* [dataset--FileCollection.SEGD](../../E-R/dataset/FileCollection.SEGD.1.2.0.md)
+* [dataset--FileCollection.SEGA](../../E-R/dataset/FileCollection.SEGA.1.1.0.md)
+* [dataset--FileCollection.SEGB](../../E-R/dataset/FileCollection.SEGB.1.1.0.md)
 
 All include the [AbstractFileCollection](../../E-R/abstract/AbstractFileCollection.1.0.0.md) schema fragment with
 `data.DatasetProperties.FileSourceInfos[]` - although most of the time there will only be one, single 'file'. The file
@@ -225,7 +225,7 @@ stanzas **shall be concatenated into a single string**. Formatting of the string
 OSDU's goal is to keep content in their original state, if possible. For SEG-Y data, especially when using revision 0, a
 number of challenges arise. Sometimes the trace header values required for correct consumption of the SeismicTraceData
 do not appear at the recommended location. For this OSDU offers header mappings, which are defined with
-the [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.0.md). This type
+the [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.1.md). This type
 includes [AbstractVectorHeaderMapping](../../E-R/abstract/AbstractVectorHeaderMapping.1.1.0.md).
 
 The following on-the-fly correction mechanisms are available:
@@ -248,8 +248,8 @@ more details.
 ### 9.7.2 Optimized Content
 
 Optimized content representations
-like [dataset--FileCollection.Bluware.OpenVDS](../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)
-and [dataset--FileCollection.Slb.OpenZGY](../../E-R/dataset/FileCollection.Slb.OpenZGY.1.1.0.md) can become content
+like [dataset--FileCollection.Bluware.OpenVDS](../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.1.1.md)
+and [dataset--FileCollection.Slb.OpenZGY](../../E-R/dataset/FileCollection.Slb.OpenZGY.1.1.1.md) can become content
 providers or artefacts, depending on the workflow sequence. The management of optimized content representations is
 deferred to
 the [Seismic DMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/seismic/seismic-dms-suite/seismic-store-service).

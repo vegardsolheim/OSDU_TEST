@@ -1,6 +1,6 @@
 {
   "id": "partition-id:dataset--File.Image.TIFF:b856aa77-b4fc-4e76-b482-e056eb765b4e",
-  "kind": "osdu:wks:dataset--File.Image.TIFF:1.0.0",
+  "kind": "osdu:wks:dataset--File.Image.TIFF:1.0.1",
   "version": 1628848344926332,
   "acl": {
     "owners": [

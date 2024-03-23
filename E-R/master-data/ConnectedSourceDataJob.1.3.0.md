@@ -242,6 +242,7 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | DatasetProperties.ConnectedSourceDataJobID | one |  |
+| Referred to by | [ConnectedSource.Generic.1.0.1](../dataset/ConnectedSource.Generic.1.0.1.md) | DatasetProperties.ConnectedSourceDataJobID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
