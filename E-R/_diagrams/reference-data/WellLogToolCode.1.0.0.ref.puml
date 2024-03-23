@@ -24,16 +24,21 @@ skinparam class {
     BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
-package "WellLogToolMnemonic Outgoing Relationships View" <<rectangle>>
+package "WellLogToolCode Referenced-by View" <<rectangle>>
 {
-class "<size:16>WellLogToolMnemonic</size>" as WellLogToolMnemonic <<reference-data>>
-class "Organisation" <<master-data>>
-abstract "NameAlias[]" <<nested array>>
-"WellLogToolMnemonic" *-- "*" "NameAlias[]"
-"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+class "<size:16>WellLogToolCode</size>" as WellLogToolCode <<reference-data>>
+left to right direction
+class "WellLogToolCode" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "WellLogAcquisition" <<master-data>> {
+LogRuns[].ToolCodeIDs[]
+}
+}
+"MasterData" -->  "WellLogToolCode"
 abstract "AbstractCommonResources" <<Abstraction>>
-"WellLogToolMnemonic" -right-|>  "AbstractCommonResources"
+"WellLogToolCode" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>
-"WellLogToolMnemonic" -right-|>  "AbstractReferenceType"
+"WellLogToolCode" -right-|>  "AbstractReferenceType"
 }
 @enduml

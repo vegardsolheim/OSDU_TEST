@@ -39,7 +39,7 @@
         "WellboreID": {
           "type": "string",
           "title": "Wellbore ID",
-          "description": "The Wellbore where the well log acquisition was recorded",
+          "description": "The Wellbore where the well log acquisition was recorded.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "VerticalMeasurement": {
@@ -67,40 +67,40 @@
             "properties": {
               "LogRunID": {
                 "type": "string",
-                "description": "A unique identifier for a specific log run. This can be a number or alphanumeric"
+                "description": "A unique identifier for a specific log run. This can be a number or alphanumeric."
               },
-              "ToolMnemonicIDs": {
+              "ToolCodeIDs": {
                 "type": "array",
-                "title": "Tool Mnemonic IDs",
-                "description": "An array of reference values containing the tool type + the tool code or tool model from PWLS. For example, DEN.UltraHighPressureDensity or NEU.PulsedNeutronDensityTool",
+                "title": "Tool Code  IDs",
+                "description": "An array of reference values containing the tool type + the tool code or tool model from PWLS. For example, DEN.UltraHighPressureDensity or NEU.PulsedNeutronDensityTool.",
                 "items": {
                   "type": "string",
-                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogToolMnemonic:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogToolCode:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                 }
               },
               "MinimumDepth": {
                 "type": "number",
                 "title": "Minimum Depth",
-                "description": "The minimum depth of the log run",
+                "description": "The minimum depth of the log run.",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "MaximumDepth": {
                 "type": "number",
                 "title": "Maximum Depth",
-                "description": "The maximum depth of the log run",
+                "description": "The maximum depth of the log run.",
                 "x-osdu-frame-of-reference": "UOM:length"
               },
               "StartTime": {
                 "type": "string",
                 "title": "Start Time",
-                "description": "The start time of the log run",
+                "description": "The start time of the log run.",
                 "format": "date-time",
                 "x-osdu-frame-of-reference": "DateTime"
               },
               "EndTime": {
                 "type": "string",
                 "title": "End Time",
-                "description": "The end time of the log run",
+                "description": "The end time of the log run.",
                 "format": "date-time",
                 "x-osdu-frame-of-reference": "DateTime"
               },
@@ -113,19 +113,19 @@
               "ConveyanceMethodID": {
                 "type": "string",
                 "title": "Conveyance Method ID",
-                "description": "The conveyance method used to acquire the log data e.g. wireline, LWD, pipe conveyed",
+                "description": "The conveyance method used to acquire the log data e.g. wireline, LWD, pipe conveyed.",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ConveyanceMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "SensorOffsetDocumentID": {
                 "type": "string",
                 "title": "Sensor Offset Document ID",
-                "description": "A relationship to the document record within the OSDU Platform containing the tool sensor offsets, for example a tool string diagram or report",
+                "description": "A relationship to the document record within the OSDU Platform containing the tool sensor offsets, for example a tool string diagram or report.",
                 "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "Remarks": {
                 "type": "array",
                 "title": "Remarks",
-                "description": "Remarks specific to this log run",
+                "description": "Remarks specific to this log run.",
                 "items": {
                   "$ref": "../abstract/AbstractRemark.1.0.0.json"
                 }
@@ -133,7 +133,7 @@
               "LogPasses": {
                 "type": "array",
                 "title": "LogPasses",
-                "description": "The logging passes within this single logging run",
+                "description": "The logging passes within this single logging run.",
                 "items": {
                   "type": "object",
                   "title": "LogPasses",
@@ -208,7 +208,7 @@
                     "Remarks": {
                       "type": "array",
                       "title": "Remarks",
-                      "description": "Remarks specific to this log pass",
+                      "description": "Remarks specific to this log pass.",
                       "items": {
                         "$ref": "../abstract/AbstractRemark.1.0.0.json"
                       }
@@ -216,7 +216,7 @@
                     "SampleAcquisitionJobIDs": {
                       "type": "array",
                       "title": "Sample Acquisition Job IDs",
-                      "description": "A reference to the Sample Acquisition Job for samples acquired in the same logging pass. This can be one or more Sample Acquisition Jobs",
+                      "description": "A reference to the Sample Acquisition Job for samples acquired in the same logging pass. This can be one or more Sample Acquisition Jobs.",
                       "items": {
                         "type": "string",
                         "pattern": "^[\\w\\-\\.]+:master-data\\-\\-SampleAcquisitionJob:[\\w\\-\\.\\:\\%]+:[0-9]*$"

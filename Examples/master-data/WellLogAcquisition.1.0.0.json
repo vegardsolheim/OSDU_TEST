@@ -325,8 +325,8 @@
     "LogRuns": [
       {
         "LogRunID": "Example LogRunID",
-        "ToolMnemonicIDs": [
-          "namespace:reference-data--WellLogToolMnemonic:SomeUniqueWellLogToolMnemonicID:"
+        "ToolCodeIDs": [
+          "namespace:reference-data--WellLogToolCode:SomeUniqueWellLogToolCodeID:"
         ],
         "MinimumDepth": 12345.6,
         "MaximumDepth": 12345.6,

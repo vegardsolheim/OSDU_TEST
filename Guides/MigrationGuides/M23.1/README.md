@@ -75,13 +75,6 @@
 ## work-product-component Group Type
 
 * [Migration from osdu:wks:work-product-component--CementJob:1.1.0 &rarr; osdu:wks:work-product-component--CementJob:1.2.0](work-product-component--CementJob.1.1.0.md)
-
----
-
-[Back to TOC](#TOC)
-
-## work-product-component Group Type
-
 * [Migration from osdu:wks:work-product-component--WellLog:1.4.0 &rarr; osdu:wks:work-product-component--WellLog:1.5.0](work-product-component--WellLog.1.4.0.md)
 
 ---

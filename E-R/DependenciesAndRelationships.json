@@ -21101,8 +21101,8 @@
       },
       {
         "cardinality": "*",
-        "name": "LogRuns[].ToolMnemonicIDs[]",
-        "targetEntity": "WellLogToolMnemonic",
+        "name": "LogRuns[].ToolCodeIDs[]",
+        "targetEntity": "WellLogToolCode",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -39143,12 +39143,12 @@
       }
     ]
   },
-  "reference-data--WellLogToolMnemonic.1.0.0": {
+  "reference-data--WellLogToolCode.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractReferenceType.1.0.0"
     ],
-    "entity_name": "WellLogToolMnemonic",
+    "entity_name": "WellLogToolCode",
     "group": "reference-data",
     "inherited_from": [
       {
@@ -39156,7 +39156,7 @@
         "name": "ReferenceType"
       }
     ],
-    "kind": "osdu:wks:reference-data--WellLogToolMnemonic:1.0.0",
+    "kind": "osdu:wks:reference-data--WellLogToolCode:1.0.0",
     "relations": [
       {
         "cardinality": "1",

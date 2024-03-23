@@ -4,27 +4,27 @@
 
 [[_TOC_]]
 
-# WellLogToolMnemonic [Status: Pending]
+# WellLogToolCode [Status: Pending]
 Enter a meaningful description for WellLogToolMnemonic.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogToolMnemonic:1.0.0`
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogToolCode:1.0.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellLogToolMnemonic.1.xlsx](../../ReferenceValues/Authoring/WellLogToolMnemonic.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-WellLogToolMnemonic.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLogToolMnemonic.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema WellLogToolMnemonic.1.0.0.json](../../Authoring/reference-data/WellLogToolMnemonic.1.0.0.json)
-* Link to &rarr; [Generated Schema WellLogToolMnemonic.1.0.0.json](../../Generated/reference-data/WellLogToolMnemonic.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellLogToolMnemonic.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellLogToolMnemonic.1.0.0.json)
-* Link to &rarr; [Example Record WellLogToolMnemonic.1.0.0.json](../../Examples/reference-data/WellLogToolMnemonic.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Reference value workbook [WellLogToolCode.1.xlsx](../../ReferenceValues/Authoring/WellLogToolCode.1.xlsx)
+* Link to &rarr; Proposal workbook [schema-WellLogToolCode.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLogToolCode.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema WellLogToolCode.1.0.0.json](../../Authoring/reference-data/WellLogToolCode.1.0.0.json)
+* Link to &rarr; [Generated Schema WellLogToolCode.1.0.0.json](../../Generated/reference-data/WellLogToolCode.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellLogToolCode.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellLogToolCode.1.0.0.json)
+* Link to &rarr; [Example Record WellLogToolCode.1.0.0.json](../../Examples/reference-data/WellLogToolCode.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams WellLogToolMnemonic
+# E-R Diagrams WellLogToolCode
 
 
-## Outgoing Relationships for WellLogToolMnemonic
+## Outgoing Relationships for WellLogToolCode
 
 <details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
 
@@ -36,15 +36,15 @@ Enter a meaningful description for WellLogToolMnemonic.
 
 </details>
 
-![WellLogToolMnemonic](../_diagrams/reference-data/WellLogToolMnemonic.1.0.0.png)
+![WellLogToolCode](../_diagrams/reference-data/WellLogToolCode.1.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## WellLogToolMnemonic Referenced by other Entities
+## WellLogToolCode Referenced by other Entities
 
-![WellLogToolMnemonic](../_diagrams/reference-data/WellLogToolMnemonic.1.0.0.ref.png)
+![WellLogToolCode](../_diagrams/reference-data/WellLogToolCode.1.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -58,14 +58,14 @@ Enter a meaningful description for WellLogToolMnemonic.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# WellLogToolMnemonic Properties
+# WellLogToolCode Properties
 
-## 1. Table of WellLogToolMnemonic System Properties (Version 1.0.0)
+## 1. Table of WellLogToolCode System Properties (Version 1.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-WellLogToolMnemonic:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--WellLogToolMnemonic:4c246138-c290-5ce3-8cc0-7dcf1c7dd09a|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--WellLogToolMnemonic:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-WellLogToolCode:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--WellLogToolCode:dbefce6a-f7c0-5b56-b287-83fa95fe2f8b|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--WellLogToolCode:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -87,7 +87,7 @@ Enter a meaningful description for WellLogToolMnemonic.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of WellLogToolMnemonic Data Properties, Section AbstractCommonResources
+## 2. Table of WellLogToolCode Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -96,7 +96,7 @@ Enter a meaningful description for WellLogToolMnemonic.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of WellLogToolMnemonic Data Properties, Section AbstractReferenceType
+## 3. Table of WellLogToolCode Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -120,7 +120,7 @@ Enter a meaningful description for WellLogToolMnemonic.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of WellLogToolMnemonic Data Properties, Section IndividualProperties
+## 4. Table of WellLogToolCode Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -129,7 +129,7 @@ Enter a meaningful description for WellLogToolMnemonic.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of WellLogToolMnemonic Data Properties, Section ExtensionProperties
+## 5. Table of WellLogToolCode Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -138,16 +138,16 @@ Enter a meaningful description for WellLogToolMnemonic.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# WellLogToolMnemonic.1.0.0 Usage
+# WellLogToolCode.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].ToolMnemonicIDs[] | many (as array) |  |
+| Referred to by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].ToolCodeIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# WellLogToolMnemonic.1.0.0 Usage (Untyped References)
+# WellLogToolCode.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

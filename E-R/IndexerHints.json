@@ -3774,7 +3774,7 @@
   "osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
-  "osdu:wks:reference-data--WellLogToolMnemonic:1.0.0": {
+  "osdu:wks:reference-data--WellLogToolCode:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellProductType:1.0.0": {

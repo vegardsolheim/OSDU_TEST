@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data--WellLogToolMnemonic:4c246138-c290-5ce3-8cc0-7dcf1c7dd09a",
-  "kind": "osdu:wks:reference-data--WellLogToolMnemonic:1.0.0",
+  "id": "namespace:reference-data--WellLogToolCode:dbefce6a-f7c0-5b56-b287-83fa95fe2f8b",
+  "kind": "osdu:wks:reference-data--WellLogToolCode:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

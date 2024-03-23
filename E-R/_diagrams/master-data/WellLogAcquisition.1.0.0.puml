@@ -107,7 +107,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.LogRuns[].LogPasses[].PassTypeID" → WellLogPassType
 "data.LogRuns[].LogPasses[].WellboreFluidTypeID" → WellboreFluidType
 ==
-"data.LogRuns[].ToolMnemonicIDs[]" → WellLogToolMnemonic
+"data.LogRuns[].ToolCodeIDs[]" → WellLogToolCode
 "data.LogRuns[].WellboreFluidTypeID" → WellboreFluidType
 ==
 "data.VerticalMeasurement.VerticalCRSID" → CoordinateReferenceSystem

@@ -682,7 +682,7 @@ Total number of schemas in this group-type: 426
 * [WellLogHoleType.1.0.0](reference-data/WellLogHoleType.1.0.0.md) &mdash; _Enter a meaningful description for WellLogHoleType._
 * [WellLogPassType.1.0.0](reference-data/WellLogPassType.1.0.0.md) &mdash; _Enter a meaningful description for WellLogPassType._
 * [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md) &mdash; _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._
-* [WellLogToolMnemonic.1.0.0](reference-data/WellLogToolMnemonic.1.0.0.md) &mdash; _Enter a meaningful description for WellLogToolMnemonic._
+* [WellLogToolCode.1.0.0](reference-data/WellLogToolCode.1.0.0.md) &mdash; _Enter a meaningful description for WellLogToolMnemonic._
 * [WellProductType.1.0.0](reference-data/WellProductType.1.0.0.md) &mdash; _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._ **(PPDM governed)**
 * [WellRole.1.0.0](reference-data/WellRole.1.0.0.md) &mdash; _Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well’s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle._ **(PPDM governed)**
 * [WellSiteProductType.1.0.0](reference-data/WellSiteProductType.1.0.0.md) &mdash; _Type of product produced in context of the well site._
