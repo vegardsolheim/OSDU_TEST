@@ -36975,6 +36975,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:WellLogMethod",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellLogMethod",
+        "Description": "A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogMethod.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellLogMethod:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "Energistics"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellLogMethod.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellLogMethod.1",
+        "Description": "A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogMethod.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellLogMethod:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "Energistics"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:WellLogPassType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -37123,6 +37197,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:WellLogToolClass",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellLogToolClass",
+        "Description": "A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogToolClass.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellLogToolClass:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "Energistics"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellLogToolClass.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellLogToolClass.1",
+        "Description": "A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogToolClass.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellLogToolClass:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "Energistics"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:WellLogToolCode",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -37143,20 +37291,20 @@
       },
       "data": {
         "Name": "WellLogToolCode",
-        "Description": "Enter a meaningful description for WellLogToolMnemonic.",
+        "Description": "A reference value list of well log tool codes and associated information, including LogCurveType references typically expected to be present.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogToolCode.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellLogToolCode:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "Energistics"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "OPEN"
+        "GovernanceModel": "LOCAL"
       }
     },
     {
@@ -37180,20 +37328,20 @@
       },
       "data": {
         "Name": "WellLogToolCode.1",
-        "Description": "Enter a meaningful description for WellLogToolMnemonic.",
+        "Description": "A reference value list of well log tool codes and associated information, including LogCurveType references typically expected to be present.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogToolCode.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellLogToolCode:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "Energistics"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "OPEN"
+        "GovernanceModel": "LOCAL"
       }
     },
     {

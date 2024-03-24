@@ -1858126,12 +1858126,17 @@
         "Name": "Schlumberger:OneWayTime",
         "NameAlias": [
           {
-            "AliasName": "OWT",
+            "AliasName": "OneWayTime",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:"
+          },
+          {
+            "AliasName": "OWT",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:LIS:"
           }
         ],
-        "Description": "One Way Time from checkshot",
+        "Description": "One Way Time from checkshot; Company: Schlumberger (440); PropertyTypeName: one way time; UnitQuantity: time",
         "Code": "Schlumberger:OneWayTime",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "2021-11-21T12:00:00Z",
@@ -1858140,9 +1858145,9 @@
           "Name": "one way time",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8c8262c9-79fb-43e2-9b94-9098236ccb9e:"
         },
-        "Source": "Workbook Published/LogCurveType.1.1.0.xlsx; commit SHA a4743f15.",
+        "Source": "Workbook ReferenceValues/Published/LogCurveType.1.xlsx; commit SHA c67aa420.",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:",
-        "CommitDate": "2021-11-22T16:45:54+01:00"
+        "CommitDate": "2024-03-24T15:11:07+00:00"
       }
     },
     {
@@ -1858166,7 +1858171,14 @@
       },
       "data": {
         "Name": "Schlumberger:SeismicTimeSmoothed",
-        "Description": "Smoothed seismic time curve.",
+        "NameAlias": [
+          {
+            "AliasName": "SeismicTimeSmoothed",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:"
+          }
+        ],
+        "Description": "Smoothed seismic time curve.; Company: Schlumberger (440); PropertyTypeName: one way time; UnitQuantity: time",
         "Code": "Schlumberger:SeismicTimeSmoothed",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "2021-11-21T12:00:00Z",
@@ -1858175,9 +1858187,9 @@
           "Name": "one way time",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8c8262c9-79fb-43e2-9b94-9098236ccb9e:"
         },
-        "Source": "Workbook Published/LogCurveType.1.1.0.xlsx; commit SHA 4be4abe9.",
+        "Source": "Workbook ReferenceValues/Published/LogCurveType.1.xlsx; commit SHA c67aa420.",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:",
-        "CommitDate": "2021-11-22T11:40:59+01:00"
+        "CommitDate": "2024-03-24T15:11:07+00:00"
       }
     },
     {
@@ -1858203,12 +1858215,17 @@
         "Name": "Schlumberger:TwoWayTime",
         "NameAlias": [
           {
-            "AliasName": "TWT",
+            "AliasName": "TwoWayTime",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:"
+          },
+          {
+            "AliasName": "TWT",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:LIS:"
           }
         ],
-        "Description": "Two Way Time from checkshot",
+        "Description": "Two Way Time from checkshot; Company: Schlumberger (440); PropertyTypeName: two way time; UnitQuantity: time",
         "Code": "Schlumberger:TwoWayTime",
         "AttributionAuthority": "OSDU",
         "AttributionRevision": "2021-11-21T12:00:00Z",
@@ -1858217,9 +1858234,9 @@
           "Name": "two way time",
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4e6ed722-eb26-4175-b743-c15b80e92b46:"
         },
-        "Source": "Workbook Published/LogCurveType.1.1.0.xlsx; commit SHA a4743f15.",
+        "Source": "Workbook ReferenceValues/Published/LogCurveType.1.xlsx; commit SHA c67aa420.",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:",
-        "CommitDate": "2021-11-22T16:45:54+01:00"
+        "CommitDate": "2024-03-24T15:11:07+00:00"
       }
     }
   ]
