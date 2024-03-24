@@ -683,7 +683,7 @@ class ReferenceDataWorkBook(object):
             value = '{}:reference-data--UnitQuantity:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX,
                                                                  value)
         else:
-            value = raw_value
+            value = str(raw_value)  # make it a string
         return value
 
     @staticmethod
