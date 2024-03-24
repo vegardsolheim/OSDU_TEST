@@ -31,6 +31,13 @@ class "Organisation" <<master-data>>
 abstract "NameAlias[]" <<nested array>>
 "WellLogToolCode" *-- "*" "NameAlias[]"
 "NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+
+class "Reference Data Relationships" <<reference-data>> {
+"data.LogCurveTypeIDs[]" → LogCurveType
+"data.MethodID" → WellLogMethod
+"data.ToolClassID" → WellLogToolClass
+}
+"WellLogToolCode" .up.> "Reference Data Relationships"
 abstract "AbstractCommonResources" <<Abstraction>>
 "WellLogToolCode" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

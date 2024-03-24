@@ -2375,8 +2375,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--WellLogDirection:1.0.0](reference-data/WellLogDirection.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellLogFlowingCondition:1.0.0](reference-data/WellLogFlowingCondition.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellLogHoleType:1.0.0](reference-data/WellLogHoleType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--WellLogMethod:1.0.0](reference-data/WellLogMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellLogPassType:1.0.0](reference-data/WellLogPassType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--WellLogToolClass:1.0.0](reference-data/WellLogToolClass.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellLogToolCode:1.0.0](reference-data/WellLogToolCode.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellProductType:1.0.0](reference-data/WellProductType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellRole:1.0.0](reference-data/WellRole.1.0.0.md)|data.NameAlias[]|nested|-|

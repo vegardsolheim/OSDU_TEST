@@ -3268,6 +3268,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Log Hole Type**<br>
   (OSDU entity type **WellLogHoleType** in group-type reference-data) Description: _Enter a meaningful description for WellLogHoleType._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogHoleType](../../E-R/reference-data/WellLogHoleType.1.0.0.md)
+<a name="Well-Log-Method"></a>
+* **Well Log Method**<br>
+  (OSDU entity type **WellLogMethod** in group-type reference-data) Description: _A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogMethod](../../E-R/reference-data/WellLogMethod.1.0.0.md)
 <a name="Well-Log-Pass-Type"></a>
 * **Well Log Pass Type**<br>
   (OSDU entity type **WellLogPassType** in group-type reference-data) Description: _Enter a meaningful description for WellLogPassType._<br>
@@ -3282,10 +3286,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Log Sampling Domain Type**<br>
   (OSDU entity type **WellLogSamplingDomainType** in group-type reference-data) Description: _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogSamplingDomainType](../../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md)
-<a name="Well-Log-Tool-Mnemonic"></a>
-* **Well Log Tool Mnemonic**<br>
-  (OSDU entity type **WellLogToolMnemonic** in group-type reference-data) Description: _Enter a meaningful description for WellLogToolMnemonic._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--WellLogToolMnemonic](../../E-R/reference-data/WellLogToolMnemonic.1.0.0.md)
+<a name="Well-Log-Tool-Class"></a>
+* **Well Log Tool Class**<br>
+  (OSDU entity type **WellLogToolClass** in group-type reference-data) Description: _A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogToolClass](../../E-R/reference-data/WellLogToolClass.1.0.0.md)
+<a name="Well-Log-Tool-Code"></a>
+* **Well Log Tool Code**<br>
+  (OSDU entity type **WellLogToolCode** in group-type reference-data) Description: _A reference value list of well log tool codes and associated information, including LogCurveType references typically expected to be present._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogToolCode](../../E-R/reference-data/WellLogToolCode.1.0.0.md)
 <a name="Well-MAASP"></a>
 * **Well MAASP**<br>
   (OSDU entity type **WellMAASP** in group-type work-product-component) Description: _Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._<br>

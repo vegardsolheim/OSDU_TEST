@@ -326,7 +326,7 @@
       {
         "LogRunID": "Example LogRunID",
         "ToolCodeIDs": [
-          "namespace:reference-data--WellLogToolCode:SomeUniqueWellLogToolCodeID:"
+          "namespace:reference-data--WellLogToolCode:BakerHughesInteq:3DEX:"
         ],
         "MinimumDepth": 12345.6,
         "MaximumDepth": 12345.6,

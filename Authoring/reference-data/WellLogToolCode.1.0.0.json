@@ -1,13 +1,13 @@
 {
-  "x-osdu-review-status": "Pending",
-  "x-osdu-governance-model": "OPEN",
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "LOCAL",
   "x-osdu-governance-authorities": [
-    "OSDU"
+    "Energistics"
   ],
-  "$id": "https://schema.osdu.opengroup.org/json/reference-data/WellLogToolMnemonic.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/WellLogToolCode.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "WellLogToolMnemonic",
-  "description": "Enter a meaningful description for WellLogToolMnemonic.",
+  "title": "WellLogToolCode",
+  "description": "A reference value list of well log tool codes and associated information, including LogCurveType references typically expected to be present.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
@@ -25,7 +25,39 @@
     },
     {
       "type": "object",
-      "properties": {}
+      "properties": {
+        "ToolClassID": {
+          "type": "string",
+          "title": "Tool Class ID",
+          "description": "The PWLS tool classification via WellLoggingToolClass relationship.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogToolClass:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ToolGroupName": {
+          "type": "string",
+          "title": "Tool Group Name",
+          "description": "The name of the tool group or tool series."
+        },
+        "MarketingName": {
+          "type": "string",
+          "title": "Marketing Name",
+          "description": "An optional tool name used in marketing."
+        },
+        "MethodID": {
+          "type": "string",
+          "title": "Method ID",
+          "description": "The relationship to the WellLoggingMethod reference value list.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "LogCurveTypeIDs": {
+          "type": "array",
+          "title": "Log Curve Type Ids",
+          "description": "The log curves typically acquired with this tool type.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LogCurveType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        }
+      }
     }
   ]
 }

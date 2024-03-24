@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--WellLogToolCode:1.0.0",
   "title": "WellLogToolCode",
-  "description": "Enter a meaningful description for WellLogToolMnemonic.",
+  "description": "A reference value list of well log tool codes and associated information, including LogCurveType references typically expected to be present.",
   "type": "object",
   "properties": {
     "id": {
@@ -98,7 +98,57 @@
         },
         {
           "type": "object",
-          "properties": {},
+          "properties": {
+            "ToolClassID": {
+              "type": "string",
+              "title": "Tool Class ID",
+              "description": "The PWLS tool classification via WellLoggingToolClass relationship.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogToolClass:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "WellLogToolClass"
+                }
+              ]
+            },
+            "ToolGroupName": {
+              "type": "string",
+              "title": "Tool Group Name",
+              "description": "The name of the tool group or tool series."
+            },
+            "MarketingName": {
+              "type": "string",
+              "title": "Marketing Name",
+              "description": "An optional tool name used in marketing."
+            },
+            "MethodID": {
+              "type": "string",
+              "title": "Method ID",
+              "description": "The relationship to the WellLoggingMethod reference value list.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "WellLogMethod"
+                }
+              ]
+            },
+            "LogCurveTypeIDs": {
+              "type": "array",
+              "title": "Log Curve Type Ids",
+              "description": "The log curves typically acquired with this tool type.",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LogCurveType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "reference-data",
+                    "EntityType": "LogCurveType"
+                  }
+                ]
+              }
+            }
+          },
           "title": "IndividualProperties"
         },
         {
@@ -119,10 +169,10 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
-  "x-osdu-governance-model": "OPEN",
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "LOCAL",
   "x-osdu-governance-authorities": [
-    "OSDU"
+    "Energistics"
   ],
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
