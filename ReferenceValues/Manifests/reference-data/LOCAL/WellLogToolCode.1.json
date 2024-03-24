@@ -10778,9 +10778,9 @@
         ],
         "MarketingName": "Compensated Z-Densilog",
         "MethodID": "{{NAMESPACE}}:reference-data--WellLogMethod:Wireline:",
-        "ToolGroupName": 2200,
-        "Source": "Workbook ReferenceValues/Published/WellLogToolCode.1.xlsx; commit SHA c67aa420.",
-        "CommitDate": "2024-03-24T15:11:07+00:00"
+        "ToolGroupName": "2200",
+        "Source": "Workbook ReferenceValues/Published/WellLogToolCode.1.xlsx; commit SHA 671f6efe.",
+        "CommitDate": "2024-03-24T16:12:57+00:00"
       }
     },
     {

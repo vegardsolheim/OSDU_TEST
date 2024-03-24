@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2024-03-24T15:11:07+00:00 UTC**
+**Youngest commit date for all manifests: 2024-03-24T16:12:57+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -424,7 +424,7 @@ There are some interdependencies between different reference value types, which 
 |WellLogPassType:1.0.0|FIXED|Authoring|5|`cce6c89c`|Committed|&rarr; [WellLogPassType.1.xlsx](../Authoring/WellLogPassType.1.xlsx)|&rarr; [WellLogPassType.1.json](reference-data/FIXED/WellLogPassType.1.json) [399]|<tt>2024&#8209;03&#8209;18T10:36:29</tt>|
 |WellLogSamplingDomainType:1.0.0|OPEN|Published|6|`56f7c736`|Committed|&rarr; [WellLogSamplingDomainType.1.xlsx](../Published/WellLogSamplingDomainType.1.xlsx)|&rarr; [WellLogSamplingDomainType.1.json](reference-data/OPEN/WellLogSamplingDomainType.1.json) [400]|<tt>2021&#8209;05&#8209;14T06:41:10</tt>|
 |WellLogToolClass:1.0.0|OPEN|Published|27|`c67aa420`|Committed|&rarr; [WellLogToolClass.1.xlsx](../Published/WellLogToolClass.1.xlsx)|&rarr; [WellLogToolClass.1.json](reference-data/OPEN/WellLogToolClass.1.json) [401]|<tt>2024&#8209;03&#8209;24T15:11:07</tt>|
-|WellLogToolCode:1.0.0|LOCAL|Published|1923|`c67aa420`|Committed|&rarr; [WellLogToolCode.1.xlsx](../Published/WellLogToolCode.1.xlsx)|&rarr; [WellLogToolCode.1.json](reference-data/LOCAL/WellLogToolCode.1.json) [402]|<tt>2024&#8209;03&#8209;24T15:11:07</tt>|
+|WellLogToolCode:1.0.0|LOCAL|Published|1923|`671f6efe`|Committed|&rarr; [WellLogToolCode.1.xlsx](../Published/WellLogToolCode.1.xlsx)|&rarr; [WellLogToolCode.1.json](reference-data/LOCAL/WellLogToolCode.1.json) [402]|<tt>2024&#8209;03&#8209;24T16:12:57</tt>|
 |WellProductType:1.0.0|OPEN|-|50|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Product_Type)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)|&rarr; [WellProductType.1.json](reference-data/OPEN/WellProductType.1.json) [403]|<tt>2023&#8209;12&#8209;16T06:25:43</tt>|
 |WellRole:1.0.0|OPEN|-|15|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Role)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)|&rarr; [WellRole.1.json](reference-data/OPEN/WellRole.1.json) [404]|<tt>2023&#8209;10&#8209;19T17:12:44</tt>|
 |WellSiteProductType:1.0.0|OPEN|Published|6|`56f7c736`|Committed|&rarr; [WellSiteProductType.1.xlsx](../Published/WellSiteProductType.1.xlsx)|&rarr; [WellSiteProductType.1.json](reference-data/OPEN/WellSiteProductType.1.json) [405]|<tt>2022&#8209;01&#8209;10T16:09:15</tt>|
