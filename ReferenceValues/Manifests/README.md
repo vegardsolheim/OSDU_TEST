@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2024-03-23T07:45:17+00:00 UTC**
+**Youngest commit date for all manifests: 2024-03-25T09:17:30+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -317,9 +317,9 @@ There are some interdependencies between different reference value types, which 
 |SatelliteGeometry:1.0.0|OPEN|Published|3|`56f7c736`|Committed|&rarr; [SatelliteGeometry.1.xlsx](../Published/SatelliteGeometry.1.xlsx)|&rarr; [SatelliteGeometry.1.json](reference-data/OPEN/SatelliteGeometry.1.json) [300]|<tt>2022&#8209;05&#8209;17T07:02:28</tt>|
 |SatelliteMission:1.0.0|LOCAL|Published|11|`56f7c736`|Committed|&rarr; [SatelliteMission.1.xlsx](../Published/SatelliteMission.1.xlsx)|&rarr; [SatelliteMission.1.json](reference-data/LOCAL/SatelliteMission.1.json) [301]|<tt>2022&#8209;05&#8209;17T07:02:28</tt>|
 |SaturationMethodType:1.0.1|OPEN|-|3|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Saturation_Method)|&rarr; [SaturationMethodType.1.json](reference-data/OPEN/SaturationMethodType.1.json) [302]|<tt>2023&#8209;11&#8209;09T16:22:08</tt>|
-|SchemaFormatType:1.0.0|OPEN|Published|19|`56f7c736`|Committed|&rarr; [SchemaFormatType.1.xlsx](../Published/SchemaFormatType.1.xlsx)|&rarr; [SchemaFormatType.1.json](reference-data/OPEN/SchemaFormatType.1.json) [303]|<tt>2022&#8209;06&#8209;15T18:21:07</tt>|
-|SchemaUpgradeChain:1.0.0|LOCAL|Authoring|566|`66879040`|Committed|&rarr; [SchemaUpgradeChain.1.xlsx](../Authoring/SchemaUpgradeChain.1.xlsx)|&rarr; [SchemaUpgradeChain.1.json](reference-data/LOCAL/SchemaUpgradeChain.1.json) [305]|<tt>2024&#8209;03&#8209;22T17:49:35</tt>|
-|SchemaUpgradeSpecification:1.0.0|LOCAL|Authoring|364|`66879040`|Committed|&rarr; [SchemaUpgradeSpecification.1.xlsx](../Authoring/SchemaUpgradeSpecification.1.xlsx)|&rarr; [SchemaUpgradeSpecification.1.json](reference-data/LOCAL/SchemaUpgradeSpecification.1.json) [304]|<tt>2024&#8209;03&#8209;22T17:49:35</tt>|
+|SchemaFormatType:1.0.0|OPEN|Published|22|`960cd764`|Committed|&rarr; [SchemaFormatType.1.xlsx](../Published/SchemaFormatType.1.xlsx)|&rarr; [SchemaFormatType.1.json](reference-data/OPEN/SchemaFormatType.1.json) [303]|<tt>2024&#8209;03&#8209;25T09:13:40</tt>|
+|SchemaUpgradeChain:1.0.0|LOCAL|Authoring|568|`ee0364d2`|Committed|&rarr; [SchemaUpgradeChain.1.xlsx](../Authoring/SchemaUpgradeChain.1.xlsx)|&rarr; [SchemaUpgradeChain.1.json](reference-data/LOCAL/SchemaUpgradeChain.1.json) [305]|<tt>2024&#8209;03&#8209;25T09:17:30</tt>|
+|SchemaUpgradeSpecification:1.0.0|LOCAL|Authoring|365|`ee0364d2`|Committed|&rarr; [SchemaUpgradeSpecification.1.xlsx](../Authoring/SchemaUpgradeSpecification.1.xlsx)|&rarr; [SchemaUpgradeSpecification.1.json](reference-data/LOCAL/SchemaUpgradeSpecification.1.json) [304]|<tt>2024&#8209;03&#8209;25T09:17:30</tt>|
 |~~SectionType:1.0.1~~|~~LOCAL (DEPRECATED)~~|~~Published~~|8|`56f7c736`|Committed|&rarr; [SectionType.1.xlsx](../Published/SectionType.1.xlsx)|&rarr; [SectionType.1.json](reference-data/LOCAL/SectionType.1.json) [306]|<tt>2023&#8209;06&#8209;13T10:55:49</tt>|
 |SecuritySchemeType:1.0.0|OPEN|Published|2|`56f7c736`|Committed|&rarr; [SecuritySchemeType.1.xlsx](../Published/SecuritySchemeType.1.xlsx)|&rarr; [SecuritySchemeType.1.json](reference-data/OPEN/SecuritySchemeType.1.json) [307]|<tt>2022&#8209;07&#8209;01T16:30:40</tt>|
 |SeismicAcquisitionType:1.0.0|OPEN|Published|15|`56f7c736`|Committed|&rarr; [SeismicAcquisitionType.1.xlsx](../Published/SeismicAcquisitionType.1.xlsx)|&rarr; [SeismicAcquisitionType.1.json](reference-data/OPEN/SeismicAcquisitionType.1.json) [308]|<tt>2021&#8209;12&#8209;08T18:13:29</tt>|
