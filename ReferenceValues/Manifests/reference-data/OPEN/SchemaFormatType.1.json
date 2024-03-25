@@ -30,9 +30,9 @@
         "Description": "Seismic line navigation format P1/84.",
         "Code": "UKOOA P1/84",
         "AttributionAuthority": "UKOOA",
-        "AttributionPublication": "https://32zn56499nov99m251h4e9t8-wpengine.netdna-ssl.com/wp-content/uploads/2016/12/UKOOA_P184.pdf",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "AttributionPublication": "http://www.iogp.org/wp-content/uploads/2016/12/UKOOA_P184.pdf",
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -306,10 +306,10 @@
         ],
         "Description": "The format of a tagged image file (TIFF).",
         "Code": "Image.TIFF",
-        "AttributionPublication": "https://www.adobe.io/content/dam/udp/en/open/standards/tiff/TIFF6.pdf",
+        "AttributionPublication": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000022.shtml",
         "AttributionRevision": "TIFF Revision 6.0, 1992-06-03",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
-        "CommitDate": "2021-08-16T07:46:09+02:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -504,10 +504,10 @@
         "Description": "Energistics WITSML Standard version 1.3.x for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging",
         "Code": "Energistics.WITSML.v1.3",
         "AttributionAuthority": "Energistics",
-        "AttributionPublication": "http://w3.energistics.org/schema/witsml_v1.3.1.1_data/doc/WITSML_Schema_docu.htm http://w3.energistics.org/schema/witsml_v1.3.1_data/doc/WITSML_Schema_docu.htm",
+        "AttributionPublication": "Version 1.3.1 is deprecated and no longer published.",
         "AttributionRevision": "v1.3 2007",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.",
-        "CommitDate": "2022-03-17T15:49:08+01:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -548,10 +548,10 @@
         "Description": "Energistics WITSML Standard version 1.4.x for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging",
         "Code": "Energistics.WITSML.v1.4",
         "AttributionAuthority": "Energistics",
-        "AttributionPublication": "http://w3.energistics.org/schema/witsml_v1.4.1_data/doc/witsml_schema_overview.html http://w3.energistics.org/schema/witsml_v1.4.0_data/index_witsml_schema.html",
+        "AttributionPublication": "https://energistics.org/sites/default/files/witsml_data_schema_overview.html https://publications.opengroup.org/standards/energistics-standards/v230b",
         "AttributionRevision": "v1.4 2014",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.",
-        "CommitDate": "2022-03-17T15:49:08+01:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -586,10 +586,10 @@
         "Description": "Energistics WITSML Standard version 2.0 for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging",
         "Code": "Energistics.WITSML.v2.0",
         "AttributionAuthority": "Energistics",
-        "AttributionPublication": "http://w3.energistics.org/energyML/data/witsml/v2.0/doc/witsml_schema_overview.html",
+        "AttributionPublication": "https://publications.opengroup.org/standards/energistics-standards/v230a",
         "AttributionRevision": "v2.0 2016",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.",
-        "CommitDate": "2022-03-17T15:49:08+01:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -624,10 +624,10 @@
         "Description": "Energistics WITSML Standard version 2.1 for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging",
         "Code": "Energistics.WITSML.v2.1",
         "AttributionAuthority": "Energistics",
-        "AttributionPublication": "https://www.energistics.org/release-candidate/",
+        "AttributionPublication": "https://publications.opengroup.org/standards/energistics-standards/v230",
         "AttributionRevision": "Not published yet.",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.",
-        "CommitDate": "2022-03-17T15:49:08+01:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -698,6 +698,111 @@
         "AttributionRevision": "1975-",
         "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 5f5763b9.",
         "CommitDate": "2022-06-15T20:21:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:SEG-A",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SEG-A",
+        "NameAlias": [
+          {
+            "AliasName": "SEGA"
+          }
+        ],
+        "Description": "A historical field tape format developed by the Society of Exploration Geophysicists (SEG). It is an open standard.",
+        "Code": "SEG-A",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "https://library.seg.org/pb-assets/technical-standards/seg_a_b_ex-1686080980667.pdf",
+        "AttributionRevision": "1967-",
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:SEG-B",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SEG-B",
+        "NameAlias": [
+          {
+            "AliasName": "SEGB"
+          }
+        ],
+        "Description": "A historical field tape format developed by the Society of Exploration Geophysicists (SEG). It is an open standard.",
+        "Code": "SEG-B",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "https://library.seg.org/pb-assets/technical-standards/seg_a_b_ex-1686080980667.pdf",
+        "AttributionRevision": "1967-",
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:SEG-C",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SEG-C",
+        "NameAlias": [
+          {
+            "AliasName": "SEGC"
+          }
+        ],
+        "Description": "A historical field tape format developed by the Society of Exploration Geophysicists (SEG). It is an open standard.",
+        "Code": "SEG-C",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "https://library.seg.org/pb-assets/technical-standards/seg_c-1686080980790.pdf",
+        "AttributionRevision": "1972-",
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     }
   ]

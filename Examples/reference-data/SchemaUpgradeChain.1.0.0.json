@@ -62,7 +62,7 @@
       "namespace:source_name:group_type--IndividualType:0.0.0"
     ],
     "SchemaUpgradeSpecificationIDs": [
-      "namespace:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0:"
+      "namespace:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--ConnectedSource.Generic:1.0.1:"
     ],
     "ExtensionProperties": {}
   }
