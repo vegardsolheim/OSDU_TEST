@@ -75,6 +75,46 @@ The smoothed curve is constrained to a misfit of 4 ms.
 - The resampled and smoothed curve manifest has the IsRegular flag set true, and has the SamplingIncrement set to 20.
   - [load_log.1.1.0_NPD-2105_resamp.json](manifests/load_log.1.1.0_NPD-2105_resamp.json)
 
+Please note the **_two_** vertical references for time and depth defining the zero depth and zero time:
+
+<details>
+
+<summary markdown="span"><code>SeismicReferenceElevation</code> (zero time) and <code>VerticalMeasurement</code> (zero depth)</summary>
+
+<OsduImportJSON>[load_log.1.1.0_NPD-2105.json, Full](manifests/load_log.1.1.0_NPD-2105.json#only.Data.WorkProductComponents[0].data.SeismicReferenceElevation|VerticalMeasurement)</OsduImportJSON>
+
+```json
+{
+  "Data": {
+    "WorkProductComponents": {
+      "data": {
+        "SeismicReferenceElevation": {
+          "VerticalMeasurement": 0.0,
+          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SeismicReferenceDatum:",
+          "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
+          "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+          "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5715:",
+          "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
+          "VerticalMeasurementDescription": "Zero time reference: Mean sea level"
+        },
+        "VerticalMeasurement": {
+          "VerticalMeasurement": 22.0,
+          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KellyBushing:",
+          "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
+          "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+          "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5715:",
+          "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
+          "VerticalMeasurementDescription": "Zero depth point for TVD."
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+
 ## Vertical Seismic Profiles (VSP)
 
 Vertical Seismic Profiles, or VSPs, initially referred to seismic recordings in which the source was on the surface, and
