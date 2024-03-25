@@ -373,8 +373,8 @@
         ],
         "SourceKind": "osdu:wks:dataset--File.Image.JPEG:1.0.0",
         "TargetKind": "osdu:wks:dataset--File.Image.JPEG:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA b36620da.",
-        "CommitDate": "2024-03-23T11:03:46+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA ee0364d2.",
+        "CommitDate": "2024-03-25T09:17:30+00:00"
       }
     },
     {
