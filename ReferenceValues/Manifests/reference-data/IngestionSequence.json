@@ -2022,6 +2022,66 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--StimAdditiveType:1.0.0",
+    "Key": "StimAdditiveType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimAdditiveType.1.json",
+    "LastCommitDate": "2024-03-05T18:01:26+00:00"
+  },
+  {
+    "kind": "reference-data--StimFETestAnalysisMethod:1.0.0",
+    "Key": "StimFETestAnalysisMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimFETestAnalysisMethod.1.json",
+    "LastCommitDate": "2024-03-05T18:01:26+00:00"
+  },
+  {
+    "kind": "reference-data--StimFlowPathType:1.0.0",
+    "Key": "StimFlowPathType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimFlowPathType.1.json",
+    "LastCommitDate": "2024-03-05T18:01:26+00:00"
+  },
+  {
+    "kind": "reference-data--StimJobDiversionMethod:1.0.0",
+    "Key": "StimJobDiversionMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimJobDiversionMethod.1.json",
+    "LastCommitDate": "2024-03-05T18:01:26+00:00"
+  },
+  {
+    "kind": "reference-data--StimJobFluidType:1.0.0",
+    "Key": "StimJobFluidType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimJobFluidType.1.json",
+    "LastCommitDate": "2024-03-05T18:01:26+00:00"
+  },
+  {
+    "kind": "reference-data--StimJobStepType:1.0.0",
+    "Key": "StimJobStepType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimJobStepType.1.json",
+    "LastCommitDate": "2024-03-05T18:01:26+00:00"
+  },
+  {
+    "kind": "reference-data--StimJobType:1.0.0",
+    "Key": "StimJobType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimJobType.1.json",
+    "LastCommitDate": "2024-03-11T06:37:58+00:00"
+  },
+  {
+    "kind": "reference-data--StimMaterialType:1.0.0",
+    "Key": "StimMaterialType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimMaterialType.1.json",
+    "LastCommitDate": "2024-03-06T09:33:22+00:00"
+  },
+  {
+    "kind": "reference-data--StimPIDXCommodityCode:1.0.0",
+    "Key": "StimPIDXCommodityCode.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimPIDXCommodityCode.1.json",
+    "LastCommitDate": "2024-03-06T09:18:25+00:00"
+  },
+  {
+    "kind": "reference-data--StimProppantAgentType:1.0.0",
+    "Key": "StimProppantAgentType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimProppantAgentType.1.json",
+    "LastCommitDate": "2024-03-06T09:33:22+00:00"
+  },
+  {
     "kind": "reference-data--StratigraphicColumnValidityAreaType:1.0.0",
     "Key": "StratigraphicColumnValidityAreaType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/StratigraphicColumnValidityAreaType.1.json",
@@ -2463,12 +2523,12 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json",
-    "LastCommitDate": "2024-03-23T07:45:17+00:00"
+    "LastCommitDate": "2024-03-23T11:03:46+00:00"
   },
   {
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-03-23T07:45:17+00:00"
+    "LastCommitDate": "2024-03-23T11:03:46+00:00"
   }
 ]
