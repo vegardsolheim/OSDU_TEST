@@ -2049,7 +2049,7 @@
     "kind": "reference-data--StimJobFluidType:1.0.0",
     "Key": "StimJobFluidType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimJobFluidType.1.json",
-    "LastCommitDate": "2024-03-05T18:01:26+00:00"
+    "LastCommitDate": "2024-03-13T18:58:29+00:00"
   },
   {
     "kind": "reference-data--StimJobStepType:1.0.0",

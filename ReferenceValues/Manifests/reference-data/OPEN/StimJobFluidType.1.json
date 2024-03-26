@@ -21,13 +21,42 @@
         ]
       },
       "data": {
-        "Name": "Acid-Based",
+        "Name": "Acid-based",
         "Description": "Stimulation fluid containing a reactive acid to treat the reservoir",
         "Code": "Acid",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
         "(COMPANY: insert comment)": "Shell",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "CommitDate": "2024-03-13T18:58:29+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Foam",
+      "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Foam-based",
+        "Description": "Foam stimulation fluid in which gas is dispersed in a liquid phase",
+        "Code": "Foam",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -50,13 +79,71 @@
         ]
       },
       "data": {
-        "Name": "Gas",
-        "Description": "Gas",
+        "Name": "Gas-based",
+        "Description": "Stimulation fluid with Gas as the Base",
         "Code": "Gas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
         "(COMPANY: insert comment)": "Shell",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "CommitDate": "2024-03-13T18:58:29+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Gel",
+      "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gel-based",
+        "Description": "Stimulation fluid with Gel(s) as the Base",
+        "Code": "Gel",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Hybrid",
+      "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hybrid-based",
+        "Description": "Hybrid blend of fluid types",
+        "Code": "Hybrid",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -80,12 +167,41 @@
       },
       "data": {
         "Name": "Oil-Based",
-        "Description": "Oil-Based",
+        "Description": "Stimulation fluid with Oil as the Base",
         "Code": "Oil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
         "(COMPANY: insert comment)": "Shell",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "CommitDate": "2024-03-13T18:58:29+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Other",
+      "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Other Base",
+        "Description": "Stimulation fluid with some other fluid type as the Base",
+        "Code": "Other",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -109,41 +225,12 @@
       },
       "data": {
         "Name": "Water-Based",
-        "Description": "Water-Based",
+        "Description": "Stimulation fluid with Water as the Base",
         "Code": "Water",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
         "(COMPANY: insert comment)": "Shell",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Other",
-      "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Other",
-        "Description": "Other",
-        "Code": "Other",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "(COMPANY: insert comment)": "Shell",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -176,7 +263,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Base",
+      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Foam.Binary",
       "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -195,13 +282,13 @@
         ]
       },
       "data": {
-        "Name": "Base",
-        "Description": "Base",
+        "Name": "Binary Foam",
+        "Description": "Binary Foam produced using two gases as the gaseous phase and a liquid",
+        "Code": "Foam.Binary",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
         "(COMPANY: insert comment)": "Shell",
-        "Code": "Base",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -297,6 +384,35 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Foam.CO2",
+      "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CO2 Foam",
+        "Description": "Foam fluid using CO2 as the gaseous phase and liquid as the external phase",
+        "Code": "Foam.CO2",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Condensate",
       "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
       "acl": {
@@ -348,14 +464,15 @@
         "Name": "Cross-Linked Gel",
         "NameAlias": [
           {
-            "AliasName": "X-Linked"
+            "AliasName": "X-Linked Gel"
           }
         ],
         "Description": "Cross-linked Gel",
         "Code": "Gel.Xlinked",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -382,8 +499,9 @@
         "Description": "Crude Oil",
         "Code": "Oil.Crude",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -410,120 +528,9 @@
         "Description": "Diesel",
         "Code": "Oil.Diesel",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Foam",
-      "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Foam",
-        "Description": "Foam fluid in which gas is dispersed in a liquid phase",
-        "Code": "Foam",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Foam.CO2",
-      "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CO2 Foam",
-        "Description": "Foam fluid using CO2 as the gaseous phase and liquid as the external phase",
-        "Code": "Foam.CO2",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Foam.N2",
-      "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "N2 Foam",
-        "Description": "Foam fluid using N2 as the gaseous phase and liquid as the external phase",
-        "Code": "Foam.N2",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Foam.Binary",
-      "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Binary Foam",
-        "Description": "Binary Foam produced using two gases as the gaseous phase and a liquid",
-        "Code": "Foam.Binary",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -550,8 +557,9 @@
         "Description": "Fracturing Oil",
         "Code": "Oil.Fracturing",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -578,8 +586,9 @@
         "Description": "Fresh Water",
         "Code": "Water.Fresh",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -606,8 +615,9 @@
         "Description": "Gelled Acid",
         "Code": "Gel.Acid",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -634,8 +644,9 @@
         "Description": "Gelled Condensate",
         "Code": "Gel.Condensate",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -662,8 +673,9 @@
         "Description": "Gelled Crude",
         "Code": "Gel.Crude",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -690,8 +702,9 @@
         "Description": "Gelled Diesel",
         "Code": "Gel.Diesel",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -718,8 +731,9 @@
         "Description": "Gelled Oil",
         "Code": "Gel.Oil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -746,8 +760,9 @@
         "Description": "Gelled Salt Water",
         "Code": "Gel.SaltWater",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -774,8 +789,9 @@
         "Description": "Hot Condensate",
         "Code": "Oil.HotCondensate",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -802,8 +818,9 @@
         "Description": "Hot Fresh Water",
         "Code": "Water.HotFresh",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -830,8 +847,9 @@
         "Description": "Hot Oil",
         "Code": "Oil.HotOil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -858,36 +876,9 @@
         "Description": "Hot Salt Water",
         "Code": "Water.HotSaltWater",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Hybrid",
-      "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Hybrid",
-        "Description": "Hybrid blend of fluid types",
-        "Code": "Hybrid",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -914,8 +905,9 @@
         "Description": "Linear Gel",
         "Code": "Gel.Linear",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -947,8 +939,38 @@
         "Description": "Liquefied Petroleum Gas",
         "Code": "Gas.LPG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StimJobFluidType:Foam.N2",
+      "kind": "osdu:wks:reference-data--StimJobFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "N2 Foam",
+        "Description": "Foam fluid using N2 as the gaseous phase and liquid as the external phase",
+        "Code": "Foam.N2",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -980,8 +1002,9 @@
         "Description": "Nitrogen",
         "Code": "Gas.N2",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -1008,8 +1031,9 @@
         "Description": "Oil",
         "Code": "Oil.Oil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -1036,8 +1060,9 @@
         "Description": "Produced Water",
         "Code": "Water.Produced",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -1064,8 +1089,9 @@
         "Description": "Salt Water",
         "Code": "Water.Salt",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "(COMPANY: insert comment)": "Shell",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
