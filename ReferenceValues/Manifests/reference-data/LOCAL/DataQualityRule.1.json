@@ -1056,6 +1056,66 @@
         "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
         "CommitDate": "2023-06-15T08:05:50+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataQualityRule:OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginI",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "P6BinGridOriginI",
+        "Description": "P6BinGridOriginI must be populated and  must not be absent or null.",
+        "Code": "OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginI",
+        "AttributionAuthority": "XOM",
+        "AttributionPublication": "Example via Slack Proposal",
+        "DataRuleDimensionTypeID": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Completeness:",
+        "DataRuleStatement": "P6BinGridOriginI != null",
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--DataQualityRule:OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginJ",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "P6BinGridOriginJ",
+        "Description": "P6BinGridOriginJ must be populated and  must not be absent or null.",
+        "Code": "OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginJ",
+        "AttributionAuthority": "XOM",
+        "AttributionPublication": "Example via Slack Proposal",
+        "DataRuleDimensionTypeID": "{{NAMESPACE}}:reference-data--DataRuleDimensionType:Completeness:",
+        "DataRuleStatement": "P6BinGridOriginJ != null",
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA No SHA yet."
+      }
     }
   ]
 }
