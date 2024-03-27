@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2024-03-25T09:17:30+00:00 UTC**
+**Youngest commit date for all manifests: 2024-03-27T07:01:43+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -127,8 +127,8 @@ There are some interdependencies between different reference value types, which 
 |ExistenceKind:1.0.0|OPEN|Published|8|`56f7c736`|Committed|&rarr; [ExistenceKind.1.xlsx](../Published/ExistenceKind.1.xlsx)|&rarr; [ExistenceKind.1.json](reference-data/OPEN/ExistenceKind.1.json)<br>merged into<br>&rarr; [ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json](reference-data/OPEN/ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json) [0]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |ExternalCatalogNamespace:1.0.0|LOCAL|Published|3|`56f7c736`|Committed|&rarr; [ExternalCatalogNamespace.1.xlsx](../Published/ExternalCatalogNamespace.1.xlsx)|&rarr; [ExternalCatalogNamespace.1.json](reference-data/LOCAL/ExternalCatalogNamespace.1.json) [120]|<tt>2022&#8209;11&#8209;04T16:50:56</tt>|
 |ExternalReferenceValueMapping:1.0.0|LOCAL|Published|17|`56f7c736`|Committed|&rarr; [ExternalReferenceValueMapping.1.xlsx](../Published/ExternalReferenceValueMapping.1.xlsx)|&rarr; [ExternalReferenceValueMapping.1.json](reference-data/LOCAL/ExternalReferenceValueMapping.1.json) [419]|<tt>2022&#8209;11&#8209;30T13:34:44</tt>|
-|ExternalUnitOfMeasure:1.0.0|LOCAL|Published|588|`56f7c736`|Committed|&rarr; [ExternalUnitOfMeasure.1.xlsx](../Published/ExternalUnitOfMeasure.1.xlsx)|&rarr; [ExternalUnitOfMeasure.1.json](reference-data/LOCAL/ExternalUnitOfMeasure.1.json) [122]|<tt>2024&#8209;01&#8209;25T15:19:35</tt>|
-|ExternalUnitQuantity:1.0.0|LOCAL|Published|164|`56f7c736`|Committed|&rarr; [ExternalUnitQuantity.1.xlsx](../Published/ExternalUnitQuantity.1.xlsx)|&rarr; [ExternalUnitQuantity.1.json](reference-data/LOCAL/ExternalUnitQuantity.1.json) [121]|<tt>2022&#8209;02&#8209;05T14:50:17</tt>|
+|ExternalUnitOfMeasure:1.0.0|LOCAL|Published|588|`bc856609`|Committed|&rarr; [ExternalUnitOfMeasure.1.xlsx](../Published/ExternalUnitOfMeasure.1.xlsx)|&rarr; [ExternalUnitOfMeasure.1.json](reference-data/LOCAL/ExternalUnitOfMeasure.1.json) [122]|<tt>2024&#8209;03&#8209;27T07:01:43</tt>|
+|ExternalUnitQuantity:1.0.0|LOCAL|Published|164|`bc856609`|Committed|&rarr; [ExternalUnitQuantity.1.xlsx](../Published/ExternalUnitQuantity.1.xlsx)|&rarr; [ExternalUnitQuantity.1.json](reference-data/LOCAL/ExternalUnitQuantity.1.json) [121]|<tt>2022&#8209;02&#8209;05T14:50:17</tt>|
 |FacetRole:1.1.0|OPEN|Published|88|`56f7c736`|Committed|&rarr; [FacetRole.1.xlsx](../Published/FacetRole.1.xlsx)|&rarr; [FacetRole.1.json](reference-data/OPEN/FacetRole.1.json) [74]|<tt>2024&#8209;01&#8209;12T18:25:27</tt>|
 |FacetType:1.0.0|FIXED|Published|6|`56f7c736`|Committed|&rarr; [FacetType.1.xlsx](../Published/FacetType.1.xlsx)|&rarr; [FacetType.1.json](reference-data/FIXED/FacetType.1.json) [73]|<tt>2022&#8209;01&#8209;14T07:01:38</tt>|
 |FacilityEventType:1.0.0|OPEN|Published|27|`56f7c736`|Committed|&rarr; [FacilityEventType.1.xlsx](../Published/FacilityEventType.1.xlsx)|&rarr; [FacilityEventType.1.json](reference-data/OPEN/FacilityEventType.1.json) [123]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
