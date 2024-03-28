@@ -24644,14 +24644,14 @@
       },
       "data": {
         "Name": "PressureMeasurementType",
-        "Description": "The enumeration for PressureMeasurement types like Ambient or Overburden.",
+        "Description": "The actual or theoretical pressure conditions applied to a rock or fluid sample during an experiment.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PressureMeasurementType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--PressureMeasurementType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PressureMeasurementType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--PressureMeasurementType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -24681,14 +24681,14 @@
       },
       "data": {
         "Name": "PressureMeasurementType.1",
-        "Description": "The enumeration for PressureMeasurement types like Ambient or Overburden.",
+        "Description": "The actual or theoretical pressure conditions applied to a rock or fluid sample during an experiment.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PressureMeasurementType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--PressureMeasurementType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PressureMeasurementType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--PressureMeasurementType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",

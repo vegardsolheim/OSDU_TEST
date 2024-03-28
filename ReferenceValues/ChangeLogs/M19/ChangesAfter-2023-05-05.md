@@ -170,3 +170,23 @@
 |TubingPunch|2024-01-19|Use superseded value|Punch|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--PressureMeasurementType:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|NetConfiningStress|2024-03-22|New value|
+|Saturation|2024-03-22|New value|
+|Reservoir|2024-03-22|New value|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--PressureMeasurementType:1.0.1`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|NetConfiningStress|2024-03-22|New value|
+|Saturation|2024-03-22|New value|
+|Reservoir|2024-03-22|New value|
+
+[Back to TOC](#TOC)

@@ -1470,10 +1470,16 @@
     "LastCommitDate": "2024-03-11T15:07:06+00:00"
   },
   {
-    "kind": "reference-data--PressureMeasurementType:1.0.0",
+    "kind": "reference-data--PressureMeasurementType:1.0.1",
     "Key": "PressureMeasurementType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PressureMeasurementType.1.json",
-    "LastCommitDate": "2022-05-19T15:16:22+02:00"
+    "LastCommitDate": "2024-03-26T22:40:01+00:00"
+  },
+  {
+    "kind": "reference-data--PressureMeasurementType:1.0.1",
+    "Key": "PressureMeasurementType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PressureMeasurementType.1.json",
+    "LastCommitDate": "2024-03-26T22:40:01+00:00"
   },
   {
     "kind": "reference-data--ProcessingParameterType:1.0.0",
