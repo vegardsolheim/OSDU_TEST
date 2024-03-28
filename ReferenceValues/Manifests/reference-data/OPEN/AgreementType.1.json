@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:AgencyTrust",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -38,7 +38,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:AmendingWorkingInterestClarification",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -73,7 +73,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:AssetSaleAndPurchase",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -114,7 +114,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:AssignmentNovation",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -155,7 +155,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:AssignmentNovationAmending",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -190,7 +190,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:CommonStreamOperating",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -226,7 +226,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:Concession",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -262,7 +262,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:ConfidentialDisclosure",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -303,7 +303,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:Confidentiality",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -339,7 +339,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:ConstructionOwnershipOperating",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -380,7 +380,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:ConsultantBusinessDevelopment",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -416,7 +416,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:ContractWellOperating",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -451,7 +451,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:CrossConveyedPooling",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -486,7 +486,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:DataExchange",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -522,7 +522,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:DataPurchase",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -557,7 +557,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:DataRoom",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -592,7 +592,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:DataSubscription",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -627,7 +627,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:DataTrade",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -662,7 +662,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:DataTransfer",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -702,7 +702,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:DataUse",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -742,7 +742,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:EmulsionWaterHandling",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -777,7 +777,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:ExplorationLicense",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -812,7 +812,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:ExplorationPermit",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -847,7 +847,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:Farmin",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -888,7 +888,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:Farmout",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -929,7 +929,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:GasHandling",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -964,7 +964,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:GasProcessing",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -999,7 +999,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:GasSales",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1039,7 +1039,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:GasStorage",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1074,7 +1074,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:GasTransportation",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1114,7 +1114,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:HorizontalWellPooling",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1149,7 +1149,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:InternationalDisputeResolution",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1185,7 +1185,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:InternationalUnitizationAndUnitOperating",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1226,7 +1226,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:JointOperating",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1267,7 +1267,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:JointVentureBusiness",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1303,7 +1303,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:LandLease",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1338,7 +1338,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:LeaseSharing",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1373,7 +1373,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:Lifting",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1409,7 +1409,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:LNGMasterSales",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1450,7 +1450,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:MasterDataLicense",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1491,7 +1491,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:MasterRoadUse",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1526,7 +1526,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:MasterRoadUse-Canada",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1567,7 +1567,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:MasterService",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1608,7 +1608,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:MemorandumOfUnderstanding",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1649,7 +1649,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:MineralLease",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1685,7 +1685,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:NaturalGasLease",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1720,7 +1720,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:NonCrossConveyedPooling",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1756,7 +1756,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:NonDisclosure",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1797,7 +1797,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:NoticeOfAssignment",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1838,7 +1838,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:Option",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1874,7 +1874,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:PadSiteSharing",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1909,7 +1909,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:PetroleumNaturalGasLease",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1944,7 +1944,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:Pooling",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1979,7 +1979,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:ProductionAdministration",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2014,7 +2014,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:ProductionSharing",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2054,7 +2054,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:ProprietaryInformation",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2095,7 +2095,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:PurchaseAndSale",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2136,7 +2136,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:RoyaltyAllocationLeaseAmending",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2171,7 +2171,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:SalesPurchase",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2212,7 +2212,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:Secondment",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2248,7 +2248,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:SeismicOption",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2283,7 +2283,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:Service",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2318,7 +2318,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:SharedRightWay",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2353,7 +2353,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:SiteSurfaceLease",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2388,7 +2388,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:StandAloneRoadUse",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2423,7 +2423,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:StudyAndBidGroup",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2459,7 +2459,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:TieIn",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2495,7 +2495,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:TrustAgreement",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2531,7 +2531,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:UnconventionalResourcesOperating",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2567,7 +2567,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:UnitAccountingProcedure",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2603,7 +2603,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:UnitOperating",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2644,7 +2644,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:UnitizationAndOperating",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2685,7 +2685,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:WellboreLiability",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2721,7 +2721,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:AssetSalePurchase",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2763,7 +2763,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:CrossconveyedPooling",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2799,7 +2799,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:DataLicence",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2841,7 +2841,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:InternationalUnitizationUnitOperating",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2883,7 +2883,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:NonCrossconveyedPoolingAgreement",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2920,7 +2920,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:StudyBidGroup",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -2957,7 +2957,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--AgreementType:UnitizationUnitOperating",
-      "kind": "osdu:wks:reference-data--AgreementType:1.0.0",
+      "kind": "osdu:wks:reference-data--AgreementType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

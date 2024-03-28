@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:BinSize",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -31,7 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:CMPInterval",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -67,7 +67,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:DatumTime",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -95,7 +95,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:GainAppliedPoint",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -123,7 +123,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:GainCorrection",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -151,7 +151,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:GainDerivationGateLength",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -179,7 +179,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:GroupInterval",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -208,7 +208,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:MaxOffset",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -243,7 +243,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:MaxTime",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -278,7 +278,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:MinOffset",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -313,7 +313,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:NMOVelocity",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -349,7 +349,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:NumCMP",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -385,7 +385,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:Fold",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -421,7 +421,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:SamplingInterval",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -450,7 +450,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:StaticBulkTraceCorrection",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -478,7 +478,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:StaticMethod",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -506,7 +506,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:StaticTimeVariantTraceCorrection",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -534,7 +534,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:SubWeatheringVelocity",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -569,7 +569,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ProcessingParameterType:WeatheringVelocity",
-      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
+      "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

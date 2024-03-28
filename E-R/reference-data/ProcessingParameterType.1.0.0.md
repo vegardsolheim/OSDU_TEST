@@ -11,6 +11,8 @@ A variable that can be changed independently and often arbitrarily between calcu
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ProcessingParameterType:1.0.1`](ProcessingParameterType.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--ProcessingParameterType:1.0.0` &rarr; `osdu:wks:reference-data--ProcessingParameterType:1.0.1`](../../Guides/MigrationGuides/M23.1/reference-data--ProcessingParameterType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ProcessingParameterType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ProcessingParameterType.1.0.0.md)
 * Link to &rarr; [Authoring Schema ProcessingParameterType.1.0.0.json](../../Authoring/reference-data/ProcessingParameterType.1.0.0.json)
 * Link to &rarr; [Generated Schema ProcessingParameterType.1.0.0.json](../../Generated/reference-data/ProcessingParameterType.1.0.0.json)
@@ -130,11 +132,12 @@ A variable that can be changed independently and often arbitrarily between calcu
 
 # Reference Values for ProcessingParameterType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ProcessingParameterType:1.0.1`.
 * Status: Published by PPDM
-* Governance: LOCAL, governed by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Seismic Processing Parameter Type**", PPDM List Name "**Processing Parameter Type**", PPDM Table Name "**R_SEIS_PROC_PARM**"
 * The table below shows all 19 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ProcessingParameterType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProcessingParameterType.1.json).
+* Link to the full reference value manifest for &rarr; [ProcessingParameterType](../../ReferenceValues/Manifests/reference-data/OPEN/ProcessingParameterType.1.json).
 
 |`id` with prefix `namespace:reference-data--ProcessingParameterType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

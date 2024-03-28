@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:DataConfidentiality",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -31,7 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:DataSecurity",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -59,7 +59,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:DataSharing",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -87,7 +87,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:DeleteData",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -115,7 +115,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:Drilling",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -143,7 +143,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:ExportRestriction",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -172,7 +172,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:Financial",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -200,7 +200,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:IntendedUseOfData",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -228,7 +228,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:LeaseTermination",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -256,7 +256,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:LimitationOnDerivatives",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -284,7 +284,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:Offset",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -313,7 +313,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:OperationsNotice",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -342,7 +342,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:Rental",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -371,7 +371,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:Reporting",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -399,7 +399,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:ReportingData",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -427,7 +427,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:ReturningData",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -455,7 +455,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:Royalty",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -483,7 +483,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:SurrenderNotice",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -511,7 +511,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:SuspensionNotice",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -539,7 +539,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ObligationType:WorkCommitment",
-      "kind": "osdu:wks:reference-data--ObligationType:1.0.0",
+      "kind": "osdu:wks:reference-data--ObligationType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

@@ -70,7 +70,7 @@ Changes between [osdu:wks:reference-data--CompressionMethodType:1.0.0](../../../
 # Value Spreadsheet and Manifest
 
 * &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Compression_Method)
-* &rarr; [Manifest record CompressionMethodType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/CompressionMethodType.1.json)
+* &rarr; [Manifest record CompressionMethodType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/CompressionMethodType.1.json)
 
 [Back to TOC](#TOC)
 

@@ -530,6 +530,12 @@
   "osdu:wks:reference-data--AdditiveType:1.0.1": [
     "osdu:wks:reference-data--AdditiveType:1.0.0"
   ],
+  "osdu:wks:reference-data--AgreementType:1.0.1": [
+    "osdu:wks:reference-data--AgreementType:1.0.0"
+  ],
+  "osdu:wks:reference-data--ArtefactRole:1.0.1": [
+    "osdu:wks:reference-data--ArtefactRole:1.0.0"
+  ],
   "osdu:wks:reference-data--BitType:1.0.1": [
     "osdu:wks:reference-data--BitType:1.0.0"
   ],
@@ -542,6 +548,9 @@
   ],
   "osdu:wks:reference-data--ColumnBasedTableType:1.1.0": [
     "osdu:wks:reference-data--ColumnBasedTableType:1.0.0"
+  ],
+  "osdu:wks:reference-data--CompressionMethodType:1.0.1": [
+    "osdu:wks:reference-data--CompressionMethodType:1.0.0"
   ],
   "osdu:wks:reference-data--ConventionalCoreType:1.0.1": [
     "osdu:wks:reference-data--ConventionalCoreType:1.0.0"
@@ -557,6 +566,9 @@
   ],
   "osdu:wks:reference-data--DataQualityRuleSet:1.0.1": [
     "osdu:wks:reference-data--DataQualityRuleSet:1.0.0"
+  ],
+  "osdu:wks:reference-data--DocumentType:1.0.1": [
+    "osdu:wks:reference-data--DocumentType:1.0.0"
   ],
   "osdu:wks:reference-data--FacetRole:1.1.0": [
     "osdu:wks:reference-data--FacetRole:1.0.0"
@@ -595,6 +607,9 @@
   "osdu:wks:reference-data--MudTracerType:1.0.1": [
     "osdu:wks:reference-data--MudTracerType:1.0.0"
   ],
+  "osdu:wks:reference-data--ObligationType:1.0.1": [
+    "osdu:wks:reference-data--ObligationType:1.0.0"
+  ],
   "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0": [
     "osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0"
   ],
@@ -614,8 +629,17 @@
   "osdu:wks:reference-data--PorosityMeasurementType:1.0.1": [
     "osdu:wks:reference-data--PorosityMeasurementType:1.0.0"
   ],
+  "osdu:wks:reference-data--PressureMeasurementType:1.0.1": [
+    "osdu:wks:reference-data--PressureMeasurementType:1.0.0"
+  ],
+  "osdu:wks:reference-data--ProcessingParameterType:1.0.1": [
+    "osdu:wks:reference-data--ProcessingParameterType:1.0.0"
+  ],
   "osdu:wks:reference-data--ProspectType:1.1.0": [
     "osdu:wks:reference-data--ProspectType:1.0.0"
+  ],
+  "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.1": [
+    "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0"
   ],
   "osdu:wks:reference-data--QualityDataRule:1.1.0": [
     "osdu:wks:reference-data--QualityDataRule:1.0.0"

@@ -2342,6 +2342,9 @@
   "osdu:wks:reference-data--AgreementType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--AgreementType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--AirborneClearanceMethod:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2367,6 +2370,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ArtefactRole:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ArtefactRole:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ArtificialLiftType:1.0.0": {
@@ -2554,6 +2560,9 @@
   "osdu:wks:reference-data--CompressionMethodType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--CompressionMethodType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--ContactRoleType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2659,6 +2668,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--DocumentType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--DocumentType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--DomainType:1.0.0": {
@@ -3002,6 +3014,9 @@
   "osdu:wks:reference-data--ObligationType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ObligationType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--OfficeType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3154,7 +3169,13 @@
   "osdu:wks:reference-data--PressureMeasurementType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--PressureMeasurementType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--ProcessingParameterType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ProcessingParameterType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ProductKind:1.0.0": {
@@ -3188,6 +3209,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--QualityAssessmentMethod:1.0.0": {
