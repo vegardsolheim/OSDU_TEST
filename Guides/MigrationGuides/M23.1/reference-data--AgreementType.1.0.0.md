@@ -15,14 +15,7 @@ Changes between [osdu:wks:reference-data--AgreementType:1.0.0](../../../E-R/refe
   * Old Governance: _LOCAL_
   * New Governance: **_OPEN_**
 
-|Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
-|-----|-----|-----|-----|-----|
-|_data_|_object_|_IndividualProperties_|_(No description)_|Changes in: Included Schema Fragment Version, Title, Description|
-
-[Back to TOC](#TOC)
-
----
-
+**_No Schema Changes._**
 
 [//]: # "End of section Schema Changes"
 
