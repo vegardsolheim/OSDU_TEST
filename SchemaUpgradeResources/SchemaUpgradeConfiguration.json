@@ -614,6 +614,9 @@
   "osdu:wks:reference-data--PorosityMeasurementType:1.0.1": [
     "osdu:wks:reference-data--PorosityMeasurementType:1.0.0"
   ],
+  "osdu:wks:reference-data--PressureMeasurementType:1.0.1": [
+    "osdu:wks:reference-data--PressureMeasurementType:1.0.0"
+  ],
   "osdu:wks:reference-data--ProspectType:1.1.0": [
     "osdu:wks:reference-data--ProspectType:1.0.0"
   ],
