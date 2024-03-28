@@ -627,6 +627,7 @@
   "osdu:wks:reference-data--PorosityMeasurementType:1.0.1": "PUBLISHED",
   "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--PressureMeasurementType:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--PressureMeasurementType:1.0.1": "PUBLISHED",
   "osdu:wks:reference-data--ProcessingParameterType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ProductKind:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ProductionPropertyType:1.0.0": "PUBLISHED",

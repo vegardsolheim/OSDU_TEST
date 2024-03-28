@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 677-stimulation-job</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 683-ppdm-update</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2024-02-04T08:01:23+01:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|gehrmann|_To be updated manually when publishing to the community repository._|
 |Commit SHA|1c0a6c8ead04befd2b7c846d3e99993ece67d0cf|_To be updated manually when publishing to the community repository._|
@@ -674,6 +674,7 @@
 |&rarr; [`osdu:wks:reference-data--PorosityMeasurementType:1.0.1`](../reference-data/PorosityMeasurementType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../reference-data/PreferredSchemaVersion.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](../reference-data/PressureMeasurementType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--PressureMeasurementType:1.0.1`](../reference-data/PressureMeasurementType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ProcessingParameterType:1.0.0`](../reference-data/ProcessingParameterType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ProductKind:1.0.0`](../reference-data/ProductKind.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ProductionPropertyType:1.0.0`](../reference-data/ProductionPropertyType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1152,7 +1153,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 51**
+**Number of new Schemas: 52**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -1192,6 +1193,7 @@
 |&rarr; [`osdu:wks:dataset--PhysicalMedia:1.0.1`](../dataset/PhysicalMedia.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.5.0`](../master-data/ConnectedSourceDataJob.1.5.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0`](../master-data/ConnectedSourceRegistryEntry.1.4.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--PressureMeasurementType:1.0.1`](../reference-data/PressureMeasurementType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0`](../reference-data/ReferenceValueUpgradeLookUp.2.0.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--StimAdditiveType:1.0.0`](../reference-data/StimAdditiveType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--StimFETestAnalysisMethod:1.0.0`](../reference-data/StimFETestAnalysisMethod.1.0.0.md)|**New schema**|PUBLISHED|-|

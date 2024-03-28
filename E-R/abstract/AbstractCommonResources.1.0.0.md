@@ -590,6 +590,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [PPFGDataset.1.2.0](../work-product-component/PPFGDataset.1.2.0.md) | allOf | one |  |
 | Included by | [PreferredSchemaVersion.1.0.0](../reference-data/PreferredSchemaVersion.1.0.0.md) | allOf | one |  |
 | Included by | [PressureMeasurementType.1.0.0](../reference-data/PressureMeasurementType.1.0.0.md) | allOf | one |  |
+| Included by | [PressureMeasurementType.1.0.1](../reference-data/PressureMeasurementType.1.0.1.md) | allOf | one |  |
 | Included by | [ProcessedInSAR.1.0.0](../work-product-component/ProcessedInSAR.1.0.0.md) | allOf | one |  |
 | Included by | [ProcessedInSAR.1.1.0](../work-product-component/ProcessedInSAR.1.1.0.md) | allOf | one |  |
 | Included by | [ProcessedInSAR.1.2.0](../work-product-component/ProcessedInSAR.1.2.0.md) | allOf | one |  |

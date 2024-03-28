@@ -2012,8 +2012,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--PreferredSchemaVersion](../../E-R/reference-data/PreferredSchemaVersion.1.0.0.md)
 <a name="Pressure-Measurement-Type"></a>
 * **Pressure Measurement Type**<br>
-  (OSDU entity type **PressureMeasurementType** in group-type reference-data) Description: _The enumeration for PressureMeasurement types like Ambient or Overburden._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--PressureMeasurementType](../../E-R/reference-data/PressureMeasurementType.1.0.0.md)
+  (OSDU entity type **PressureMeasurementType** in group-type reference-data) Description: _The actual or theoretical pressure conditions applied to a rock or fluid sample during an experiment._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PressureMeasurementType](../../E-R/reference-data/PressureMeasurementType.1.0.1.md)
 <a name="Principality"></a>
 * **Principality**<br>
   (GeoPoliticalEntityType) Area governed by a Principality-like related system. Principality is represented as GeoPoliticalEntityType in OSDU.<br>

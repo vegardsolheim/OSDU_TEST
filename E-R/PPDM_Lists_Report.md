@@ -2,7 +2,7 @@
 
 # List of PPDM Governed Reference Value Lists
 
-Total number of PPDM governed reference value lists: 55.
+Total number of PPDM governed reference value lists: 57.
 
 * [AdditiveRole.1.0.0](reference-data/AdditiveRole.1.0.0.md) &mdash; _The chief purpose or reason for adding a substance to a fluid used in a downhole operation._
 * [AdditiveType.1.0.1](reference-data/AdditiveType.1.0.1.md) &mdash; _A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid._
@@ -29,6 +29,8 @@ Total number of PPDM governed reference value lists: 55.
 * [PermeabilityMeasurementType.1.0.1](reference-data/PermeabilityMeasurementType.1.0.1.md) &mdash; _The method used in routine core analysis to measure the ability of gas or fluid to flow through a sample._
 * [PlayType.1.0.0](reference-data/PlayType.1.0.0.md) &mdash; _Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir._
 * [PorosityMeasurementType.1.0.1](reference-data/PorosityMeasurementType.1.0.1.md) &mdash; _The method of porosity measurement used to determine basic rock properties by routine core analysis (RCA) and crushed rock analysis. Not for special core analysis._
+* [PressureMeasurementType.1.0.0](reference-data/PressureMeasurementType.1.0.0.md) &mdash; _The enumeration for PressureMeasurement types like Ambient or Overburden._
+* [PressureMeasurementType.1.0.1](reference-data/PressureMeasurementType.1.0.1.md) &mdash; _The actual or theoretical pressure conditions applied to a rock or fluid sample during an experiment._
 * [ProcessingParameterType.1.0.0](reference-data/ProcessingParameterType.1.0.0.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_
 * [ProspectType.1.1.0](reference-data/ProspectType.1.1.0.md) &mdash; _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._
 * [QualitativeSpatialAccuracyType.1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md) &mdash; _The level of confidence that the spatial feature is correctly located._

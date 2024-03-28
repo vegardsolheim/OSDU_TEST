@@ -263,7 +263,7 @@ Total number of schemas in this group-type: 63
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 430
+Total number of schemas in this group-type: 431
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -511,7 +511,8 @@ Total number of schemas in this group-type: 430
 * [PPFGCurveProcessingType.1.0.0](reference-data/PPFGCurveProcessingType.1.0.0.md) &mdash; _Describes the level of processing each PPFG curve went through_
 * [PPFGCurveTransformModelType.1.0.0](reference-data/PPFGCurveTransformModelType.1.0.0.md) &mdash; _Name of the empirical calibrated model used for pressure calculation from a petrophysical curve (sonic or resistivity logs) - such as "Eaton" and  "Bowers",... _
 * [PreferredSchemaVersion.1.0.0](reference-data/PreferredSchemaVersion.1.0.0.md) &mdash; _A configuration record to identify a minimum, maximum and a preferred schema version for a given schema kind fragment defined by major version number, e.g., `osdu:wks:group-type--EntityType:2.`. This kind fragment is the `data.Code` and part of the `id`  of the reference-data--PreferredSchemaVersion record._
-* [PressureMeasurementType.1.0.0](reference-data/PressureMeasurementType.1.0.0.md) &mdash; _The enumeration for PressureMeasurement types like Ambient or Overburden._
+* [PressureMeasurementType.1.0.0](reference-data/PressureMeasurementType.1.0.0.md) &mdash; _The enumeration for PressureMeasurement types like Ambient or Overburden._ **(PPDM governed)**
+* [PressureMeasurementType.1.0.1](reference-data/PressureMeasurementType.1.0.1.md) &mdash; _The actual or theoretical pressure conditions applied to a rock or fluid sample during an experiment._ **(PPDM governed)**
 * [ProcessingParameterType.1.0.0](reference-data/ProcessingParameterType.1.0.0.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_ **(PPDM governed)**
 * [ProductionPropertyType.1.0.0](reference-data/ProductionPropertyType.1.0.0.md) &mdash; _The kind of quantity being recorded for a product._
 * [ProductKind.1.0.0](reference-data/ProductKind.1.0.0.md) &mdash; _The kind of fluid or substance values are recorded for._

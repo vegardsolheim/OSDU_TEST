@@ -11,7 +11,7 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [PressureMeasurementType.1.xlsx](../../ReferenceValues/Published/PressureMeasurementType.1.xlsx)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--PressureMeasurementType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-PressureMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/schema-PressureMeasurementType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PressureMeasurementType.1.0.0.json](../../Authoring/reference-data/PressureMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema PressureMeasurementType.1.0.0.json](../../Generated/reference-data/PressureMeasurementType.1.0.0.json)
@@ -140,16 +140,20 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
 
 # Reference Values for PressureMeasurementType
 
-* Status: Published
-* Governance: OPEN
-* The table below shows all 2 values in the reference-values repository's manifest.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--PressureMeasurementType:1.0.1`.
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Sample Pressure Measurement Type**"
+* The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PressureMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PressureMeasurementType.1.json).
-* Link to the reference value workbook for &rarr; [PressureMeasurementType.1.xlsx](../../ReferenceValues/Published/PressureMeasurementType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PressureMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Ambient|Ambient|Ambient|-|Ambient Conditions at standard temperature and pressure|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"AMB"<br>&nbsp;&nbsp;}<br>]|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PressureMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
-|Overburden|Overburden|Overburden|-|Overburden or net confining stress conditions (Reservoir temperature/pressure)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OBD"<br>&nbsp;&nbsp;}<br>]|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PressureMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|`id` with prefix `namespace:reference-data--PressureMeasurementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Ambient|Ambient|Ambient|-|Ambient Conditions at standard temperature and pressure|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"AMB",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-03-26T22:40:01+00:00|
+|NetConfiningStress|NetConfiningStress|Net confining stress|-|Assumed stress conditions that represent overburden effects minus the effects of assumed pore pressures|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"NCS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-03-26T22:40:01+00:00|
+|Overburden|Overburden|Overburden|-|Calculated overburden conditions that represent assumed reservoir temperature/pressure|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OBD",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-03-26T22:40:01+00:00|
+|Reservoir|Reservoir|Reservoir|-|The pressure that represents assumed or measured reservoir temperature/pressure conditions.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RES",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-03-26T22:40:01+00:00|
+|Saturation|Saturation|Saturation|-|The pressure at which the first bubble of gas appears at a specific temperature (assume reservoir temp if not specified.)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SAT",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Bubble&nbsp;Point",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-03-26T22:40:01+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
