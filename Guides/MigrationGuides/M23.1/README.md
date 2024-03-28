@@ -69,7 +69,7 @@
 * [Content change in osdu:wks:reference-data--HeaderKeyName:1.0.0](reference-data--HeaderKeyName.1.0.0.md)
 * [Migration from osdu:wks:reference-data--ObligationType:1.0.0 &rarr; osdu:wks:reference-data--ObligationType:1.0.1](reference-data--ObligationType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data--PreferredSchemaVersion.1.0.0.md)
-* [Content change in osdu:wks:reference-data--PressureMeasurementType:1.0.0](reference-data--PressureMeasurementType.1.0.0.md)
+* [Migration from osdu:wks:reference-data--PressureMeasurementType:1.0.0 &rarr; osdu:wks:reference-data--PressureMeasurementType:1.0.1](reference-data--PressureMeasurementType.1.0.0.md)
 * [Migration from osdu:wks:reference-data--ProcessingParameterType:1.0.0 &rarr; osdu:wks:reference-data--ProcessingParameterType:1.0.1](reference-data--ProcessingParameterType.1.0.0.md)
 * [Migration from osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0 &rarr; osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.1](reference-data--QualitativeSpatialAccuracyType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)

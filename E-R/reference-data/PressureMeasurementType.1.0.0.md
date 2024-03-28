@@ -12,7 +12,7 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--PressureMeasurementType:1.0.1`](PressureMeasurementType.1.0.1.md)
-* **Migration Guide (M23.1)** [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--PressureMeasurementType.1.0.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--PressureMeasurementType:1.0.0` &rarr; `osdu:wks:reference-data--PressureMeasurementType:1.0.1`](../../Guides/MigrationGuides/M23.1/reference-data--PressureMeasurementType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-PressureMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/schema-PressureMeasurementType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PressureMeasurementType.1.0.0.json](../../Authoring/reference-data/PressureMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema PressureMeasurementType.1.0.0.json](../../Generated/reference-data/PressureMeasurementType.1.0.0.json)

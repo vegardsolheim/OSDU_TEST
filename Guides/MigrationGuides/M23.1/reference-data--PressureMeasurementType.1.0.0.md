@@ -2,9 +2,9 @@
 
 [[_TOC_]]
 
-# Migration to `osdu:wks:reference-data--PressureMeasurementType:1.0.0`
+# Migration to `osdu:wks:reference-data--PressureMeasurementType:1.0.1`
 
-Content changes (schema unchanged) [osdu:wks:reference-data--PressureMeasurementType:1.0.0](../../../E-R/reference-data/PressureMeasurementType.1.0.0.md) are listed below.
+Changes between [osdu:wks:reference-data--PressureMeasurementType:1.0.0](../../../E-R/reference-data/PressureMeasurementType.1.0.0.md) and [osdu:wks:reference-data--PressureMeasurementType:1.0.1](../../../E-R/reference-data/PressureMeasurementType.1.0.1.md) are listed below.
 
 [//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): No"
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
