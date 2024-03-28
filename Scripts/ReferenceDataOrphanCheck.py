@@ -4,6 +4,7 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.PPDMLists import PPDMLists
 from Scripts.EntityDependencies import EntityDependencies
+from Scripts.TypeCatalog import TypeCatalog
 
 
 class ReferenceDataOrphanCheck(object):
@@ -28,12 +29,12 @@ class ReferenceDataOrphanCheck(object):
         for list in PPDMLists.ppdm_list_info_dict().values():
             workbooks.append(list.path)
         self.workbooks = workbooks
-        self.reference_schemas = self.__get_reference_schemas()
+        self.reference_schema_kinds = self.__get_reference_schema_kinds()
         self.merged_manifests = self.__get_merged_manifests()
 
     def reset(self):
         self.workbooks = None
-        self.reference_schemas = None
+        self.reference_schema_kinds = []
         self.manifests = None
         self.merged_manifests = None
 
@@ -42,10 +43,11 @@ class ReferenceDataOrphanCheck(object):
         _, duplicate_manifests = self.__get_duplicates(self.manifests)
         _, duplicate_workbooks = self.__get_duplicates(self.workbooks)
         all_entities = {}
-        for entity in self.reference_schemas:
-            findings = all_entities.get(entity, {})
+        for kind in self.reference_schema_kinds:
+            et = TypeCatalog.manifest_major_for_kind(kind)
+            findings = all_entities.get(et, {})
             findings['schema'] = 'schema defined'
-            all_entities[entity] = findings
+            all_entities[et] = findings
         for workbook in self.workbooks:
             et = os.path.splitext(os.path.basename(workbook))[0]
             findings = all_entities.get(et, {})
@@ -118,18 +120,23 @@ class ReferenceDataOrphanCheck(object):
         return uniques, duplicates
 
     @staticmethod
-    def __get_reference_schemas() -> list:
+    def __get_reference_schema_kinds() -> list[str]:
         entities = []
         EntityDependencies.reset()
         EntityDependencies()
         for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
+            if Constants.SEPARATOR_UNESCAPED not in entity:
+                continue
             reference_data = dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
                              ReferenceDataOrphanCheck.__is_reference_type(dep)
-            is_active = dep.get(Constants.SUPERSEDED_BY) is None or dep.get(Constants.SUPERSEDED_BY) == entity
+            superseded = dep.get(Constants.SUPERSEDED_BY, entity)
+            superseded_major = superseded.split('.')[-3]
+            current_major = entity.split('.')[-3]
+            is_active = superseded == entity or current_major != superseded_major
             if dep.get(EntityDependencies.ENTITY_NAME, '') in Constants.REFERENCE_DATA_WITHOUT_VALUES:
                 continue
             if reference_data and is_active:
-                entities.append(entity.split(Constants.SEPARATOR_UNESCAPED)[-1])
+                entities.append(dep.get(Constants.SYS_KIND, 'NoKind'))
         return entities
 
     @staticmethod

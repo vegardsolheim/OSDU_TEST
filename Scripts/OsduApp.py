@@ -535,8 +535,7 @@ class OsduApp(wx.Frame):
     def __setup_function_menu(self, menu_bar: wx.MenuBar):
         functions_menu = wx.Menu()
         label = 'Report Orphan Types'
-        c_hlp = 'Report types, which are not referred to by any other type. ' \
-                'Unused reference-data types are considered real orphans.'
+        c_hlp = 'Report types, which are not explicitly referred to by any other type.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__on_report_orphans,
                                                f'Function "{label}"\n{c_hlp}')
