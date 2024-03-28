@@ -251,6 +251,7 @@ A section of a wellbore drilled with a constant bit and/or under-reamer diameter
 | Referred to by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | HoleSectionID | one |  |
 | Referred to by | [RigUtilization.1.0.0](RigUtilization.1.0.0.md) | HoleSectionId | one |  |
 | Referred to by | [RigUtilization.1.1.0](RigUtilization.1.1.0.md) | HoleSectionId | one |  |
+| Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | HoleSectionIDs[] | many (as array) |  |
 | Referred to by | [WellboreArchitecture.1.1.0](WellboreArchitecture.1.1.0.md) | HoleSectionIDs[] | many (as array) |  |
 | Referred to by | [WellboreArchitecture.1.2.0](WellboreArchitecture.1.2.0.md) | HoleSectionIDs[] | many (as array) |  |

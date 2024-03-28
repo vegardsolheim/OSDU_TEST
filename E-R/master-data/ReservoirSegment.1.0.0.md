@@ -252,6 +252,7 @@ A comprehensive set of Segments can be built with a PersistedCollection.
 | Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [ReservoirEstimatedVolumes.1.0.0](../work-product-component/ReservoirEstimatedVolumes.1.0.0.md) | ParentObjectID | one |  |
 | Referred to by | [ReservoirSegment.1.1.0](ReservoirSegment.1.1.0.md) | ParentReservoirEntityID | one |  |
+| Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | ReservoirSegmentID | one |  |
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | ReservoirSegmentIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | ReservoirSegmentIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | ReservoirSegmentIDs[] | many (as array) |  |

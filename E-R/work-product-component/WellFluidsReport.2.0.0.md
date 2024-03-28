@@ -337,6 +337,7 @@ Used to capture an analysis of the drilling mud, completion fluid or other fluid
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [StimulationStage.1.0.0](StimulationStage.1.0.0.md) | JobStep[].FluidReportID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | FluidsIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -26,7 +26,7 @@ skinparam class {
 }
 package "Reservoir Referenced-by View" <<rectangle>>
 {
-class "<size:24>Reservoir</size>" as Reservoir <<master-data>>
+class "<size:36>Reservoir</size>" as Reservoir <<master-data>>
 left to right direction
 class "Reservoir" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -64,6 +64,9 @@ class "ReservoirEstimatedVolumes" <<work-product-component>> {
 ParentObjectID
 }
 class "ReservoirModelScenario" <<work-product-component>> {
+ReservoirID
+}
+class "StimulationStage" <<work-product-component>> {
 ReservoirID
 }
 }

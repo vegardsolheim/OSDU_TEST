@@ -165,6 +165,7 @@ Name of lithostratigraphy, regionally dependent
 | Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | GeologyIntervals[].LithostratigraphicIDs[] | many (as array) |  |
 | Referred to by | [PlannedLithology.1.1.0](../work-product-component/PlannedLithology.1.1.0.md) | GeologyIntervals[].LithostratigraphicIDs[] | many (as array) |  |
 | Referred to by | [PlannedLithology.1.2.0](../work-product-component/PlannedLithology.1.2.0.md) | GeologyIntervals[].LithostratigraphicIDs[] | many (as array) |  |
+| Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | LithostratigraphicID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

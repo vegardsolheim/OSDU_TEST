@@ -470,6 +470,16 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SpatialGeometryType.1.0.0](../reference-data/SpatialGeometryType.1.0.0.md) | allOf | one |  |
 | Included by | [SpatialParameterType.1.0.0](../reference-data/SpatialParameterType.1.0.0.md) | allOf | one |  |
 | Included by | [StandardsOrganisation.1.0.0](../reference-data/StandardsOrganisation.1.0.0.md) | allOf | one |  |
+| Included by | [StimAdditiveType.1.0.0](../reference-data/StimAdditiveType.1.0.0.md) | allOf | one |  |
+| Included by | [StimFETestAnalysisMethod.1.0.0](../reference-data/StimFETestAnalysisMethod.1.0.0.md) | allOf | one |  |
+| Included by | [StimFlowPathType.1.0.0](../reference-data/StimFlowPathType.1.0.0.md) | allOf | one |  |
+| Included by | [StimJobDiversionMethod.1.0.0](../reference-data/StimJobDiversionMethod.1.0.0.md) | allOf | one |  |
+| Included by | [StimJobFluidType.1.0.0](../reference-data/StimJobFluidType.1.0.0.md) | allOf | one |  |
+| Included by | [StimJobStepType.1.0.0](../reference-data/StimJobStepType.1.0.0.md) | allOf | one |  |
+| Included by | [StimJobType.1.0.0](../reference-data/StimJobType.1.0.0.md) | allOf | one |  |
+| Included by | [StimMaterialType.1.0.0](../reference-data/StimMaterialType.1.0.0.md) | allOf | one |  |
+| Included by | [StimPIDXCommodityCode.1.0.0](../reference-data/StimPIDXCommodityCode.1.0.0.md) | allOf | one |  |
+| Included by | [StimProppantAgentType.1.0.0](../reference-data/StimProppantAgentType.1.0.0.md) | allOf | one |  |
 | Included by | [StratigraphicColumnRankUnitType.1.0.0](../reference-data/StratigraphicColumnRankUnitType.1.0.0.md) | allOf | one |  |
 | Included by | [StratigraphicColumnRankUnitType.1.1.0](../reference-data/StratigraphicColumnRankUnitType.1.1.0.md) | allOf | one |  |
 | Included by | [StratigraphicColumnValidityAreaType.1.0.0](../reference-data/StratigraphicColumnValidityAreaType.1.0.0.md) | allOf | one |  |

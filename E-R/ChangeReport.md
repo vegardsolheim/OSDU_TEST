@@ -1891,3 +1891,33 @@ Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-20
        guides:
        1. Changes for [dataset related schema fragments](../Guides/MigrationGuides/M23.1/README.md#abstract-group-type).
        2. Changes for [dataset group-type schemas](../Guides/MigrationGuides/M23.1/README.md#dataset-group-type).
+3. **Well Delivery**<br>
+   Initial creation of StimulationJob and StimulationStage based on
+   [WITSML StimJob](https://publications.opengroup.org/standards/energistics-standards/v230). StimJob is split into two
+   separate entities with individual schemas, which are linked.
+    1. [StimulationJob:1.0.0](./work-product-component/StimulationJob.1.0.0.md) &mdash; _Parent object for all the information
+       for one Frac / Stimulation Job within a Well/Wellbore. A Stimulation Job can be associated to one or more
+       Stimulation Stages with each Stage having one or more Job Steps._
+    2. [StimulationStage:1.0.0](./work-product-component/StimulationStage.1.0.0.md) &mdash; _A Stage treated during a
+       Stimulation Job._ Instances will refer to a StimulationJob.
+    3. Reference value lists added specifically for Stimulation:
+        1. [StimAdditiveType:1.0.0](reference-data/StimAdditiveType.1.0.0.md)&mdash;_The types of fluid additives that
+           may be added to a Stimulation Fluid._
+        2. [StimFETestAnalysisMethod:1.0.0](reference-data/StimFETestAnalysisMethod.1.0.0.md) &mdash; _The analysis
+           methods used in a Fluid Efficiency Test for a Stimulation Job Pumping Diagnostic Session._
+        3. [StimFlowPathType:1.0.0](reference-data/StimFlowPathType.1.0.0.md) &mdash; _The fluid flow path type used
+           during a Stimulation Job which describes how where fluid is pumped from surface to the stimulated interval._
+        4. [StimJobDiversionMethod:1.0.0](reference-data/StimJobDiversionMethod.1.0.0.md) &mdash; _The Diversion Method
+           used within a Stimulation Stage._
+        5. [StimJobFluidType:1.0.0](reference-data/StimJobFluidType.1.0.0.md) &mdash; _The Fluid Types and associated
+           Sub-types which may be pumped during a Stimulation Job/Stage._
+        6. [StimJobStepType:1.0.0](reference-data/StimJobStepType.1.0.0.md) &mdash; _The pumping schedule Step Type that
+           may be performed within a Simulation Stage._
+        7. [StimJobType:1.0.0](reference-data/StimJobType.1.0.0.md) &mdash; _Stimulation Job Types and associated
+           Sub-types._
+        8. [StimMaterialType:1.0.0](reference-data/StimMaterialType.1.0.0.md) &mdash; _The types of materials that may be
+           pumped during a Stimulation Job/Stage._
+        9. [StimPIDXCommodityCode:1.0.0](reference-data/StimPIDXCommodityCode.1.0.0.md) &mdash; _PIDX Commodity Codes
+           associated to a Stimulation Job._
+        10. [StimProppantAgentType:1.0.0](reference-data/StimProppantAgentType.1.0.0.md) &mdash; _The types of proppant
+            used within a Stimulation Job/Stage._
