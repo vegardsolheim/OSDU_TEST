@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.2DimensionalPatternMatching",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -39,7 +39,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossless.7z",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -68,7 +68,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.AdvancedVideoCoding",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -109,7 +109,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.AnalogousTimeDomain",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -138,7 +138,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossless.ARC",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -174,7 +174,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:BitResolutionCompression",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -203,7 +203,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:BitResolutionCompression.BitResolutionCompression16Bit",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -232,7 +232,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:BitResolutionCompression.BitResolutionCompression32BitFloatingPoint",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -260,7 +260,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:BitResolutionCompression.BitResolutionCompression32BitInteger",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -288,7 +288,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:BitResolutionCompression.BitResolutionCompression8Bit",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -316,7 +316,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:BitResolutionCompression.BitResolutionCompression8BitFloatingPoint",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -344,7 +344,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossless.BurrowsWheelerTransform",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -385,7 +385,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossless.BytePairEncoding",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -420,7 +420,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossless.DataDifferencing",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -456,7 +456,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:DeepNeuralNetworks",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -492,7 +492,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossless.DictionaryLearning",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -521,7 +521,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.DiscreteCosineTransform",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -557,7 +557,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossless.GZip",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -593,7 +593,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossless.Jar",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -622,7 +622,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossless.LempelZiv",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -658,7 +658,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.LinearPredictiveCoding",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -699,7 +699,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossless",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -727,7 +727,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -755,7 +755,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossless.LZ77",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -796,7 +796,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossless.LZ78",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -837,7 +837,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.SubBandCoding",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -873,7 +873,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.WalshTransform",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -909,7 +909,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.WaveletPacket",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -950,7 +950,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossless.Zip",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -986,7 +986,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:DimensionalPatternMatching",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1023,7 +1023,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:7z",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1053,7 +1053,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Analogous%20Time-domain",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1083,7 +1083,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Bit%20Resolution%20Compression",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1113,7 +1113,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:BitResolutionCompression.16bit",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1143,7 +1143,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:BitResolutionCompression.32bitFloatingPoint",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1172,7 +1172,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:BitResolutionCompression.32bitInteger",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1201,7 +1201,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:BitResolutionCompression.8bit",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1230,7 +1230,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:BitResolutionCompression.8bitFloatingPoint",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1259,7 +1259,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Burrows%E2%80%93WheelerTransform",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1289,7 +1289,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:DiscreteCosineTransform",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1326,7 +1326,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:GZip",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1363,7 +1363,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Jar",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1393,7 +1393,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lempel-Ziv",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1430,7 +1430,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:SubbandCoding",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1467,7 +1467,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Walsh%20Transform",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1504,7 +1504,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.DimensionalPatternMatching",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1541,7 +1541,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--CompressionMethodType:Lossy.SubbandCoding",
-      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.0",
+      "kind": "osdu:wks:reference-data--CompressionMethodType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

@@ -11,6 +11,8 @@ A representation of some or all of an original product adapted to a purpose.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ArtefactRole:1.0.1`](ArtefactRole.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--ArtefactRole:1.0.0` &rarr; `osdu:wks:reference-data--ArtefactRole:1.0.1`](../../Guides/MigrationGuides/M23.1/reference-data--ArtefactRole.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ArtefactRole:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ArtefactRole.1.0.0.md)
 * Link to &rarr; [Authoring Schema ArtefactRole.1.0.0.json](../../Authoring/reference-data/ArtefactRole.1.0.0.json)
 * Link to &rarr; [Generated Schema ArtefactRole.1.0.0.json](../../Generated/reference-data/ArtefactRole.1.0.0.json)
@@ -130,11 +132,12 @@ A representation of some or all of an original product adapted to a purpose.
 
 # Reference Values for ArtefactRole
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ArtefactRole:1.0.1`.
 * Status: Published by PPDM
-* Governance: LOCAL, governed by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Artefact Type. Artifact is the alternate spelling esp. N. America**", PPDM List Name "**Artefact Role**"
 * The table below shows all 16 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ArtefactRole](../../ReferenceValues/Manifests/reference-data/LOCAL/ArtefactRole.1.json).
+* Link to the full reference value manifest for &rarr; [ArtefactRole](../../ReferenceValues/Manifests/reference-data/OPEN/ArtefactRole.1.json).
 
 |`id` with prefix `namespace:reference-data--ArtefactRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

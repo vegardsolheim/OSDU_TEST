@@ -190,3 +190,12 @@
 |Reservoir|2024-03-22|New value|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--CompressionMethodType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Lossy.DimensionalPatternMatching|2023-12-12|Another variant earlier in use by OSDU|Lossy.2DimensionalPatternMatching|
+|Lossy.SubbandCoding|2023-12-12|Another variant earlier in use by OSDU|Lossy.SubBandCoding|
+
+[Back to TOC](#TOC)

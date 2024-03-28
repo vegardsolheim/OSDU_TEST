@@ -11,6 +11,10 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PressureMeasurement
 
 # Schema Changes
 
+* Changed Description
+  * Old Description: _The enumeration for PressureMeasurement types like Ambient or Overburden._
+  * New Description: **_The actual or theoretical pressure conditions applied to a rock or fluid sample during an experiment._**
+
 **_No Schema Changes._**
 
 [//]: # "End of section Schema Changes"

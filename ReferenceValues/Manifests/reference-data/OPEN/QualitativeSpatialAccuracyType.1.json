@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--QualitativeSpatialAccuracyType:Assumed",
-      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0",
+      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -31,7 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualitativeSpatialAccuracyType:Confirmed",
-      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0",
+      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -59,7 +59,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualitativeSpatialAccuracyType:Doubtful",
-      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0",
+      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -87,7 +87,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualitativeSpatialAccuracyType:Questioned",
-      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0",
+      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -115,7 +115,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--QualitativeSpatialAccuracyType:Wrong",
-      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0",
+      "kind": "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

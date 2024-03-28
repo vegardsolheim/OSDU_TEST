@@ -1868,13 +1868,26 @@ Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-20
     2. [WellboreOpeningType:1.0.1](./reference-data/WellboreOpeningType.1.0.1.md) is now moved under PPDM Governance
        using the PPDM description and PPDM curated reference values,
        [migration instructions](../Guides/MigrationGuides/M23.1/reference-data--WellboreOpeningType.1.0.0.md).
-    3. [FluidContactType:1.0.0](./reference-data/FluidContactType.1.0.0.md) migration from
+    3. [PressureMeasurementType:1.0.1](./reference-data/PressureMeasurementType.1.0.1.md) is now moved under PPDM
+       Governance
+       using the PPDM description and PPDM curated reference values,
+       [migration instructions](../Guides/MigrationGuides/M23.1/reference-data--PressureMeasurementType.1.0.0.md).
+    4. PPDM governed lists are now all under OPEN or FIXED governance. The following PPDM governed lists are changed to
+       OPEN governance:
+        1. [AgreementType:1.0.1](./reference-data/AgreementType.1.0.1.md)
+        2. [ArtefactRole:1.0.1](./reference-data/ArtefactRole.1.0.1.md)
+        3. [CompressionMethodType:1.0.1](./reference-data/CompressionMethodType.1.0.1.md)
+        4. [DocumentType:1.0.1](./reference-data/DocumentType.1.0.1.md)
+        5. [ObligationType:1.0.1](./reference-data/ObligationType.1.0.1.md)
+        6. [ProcessingParameterType:1.0.1](./reference-data/ProcessingParameterType.1.0.1.md)
+        7. [QualitativeSpatialAccuracyType:1.0.1](./reference-data/QualitativeSpatialAccuracyType.1.0.1.md)
+    5. [FluidContactType:1.0.0](./reference-data/FluidContactType.1.0.0.md) migration from
        [WaterOilContact to OilWaterContact](../Guides/MigrationGuides/M23.1/reference-data--FluidContactType.1.0.0.md)
        for consistency.
-    4. [HeaderKeyName:1.0.0](./reference-data/HeaderKeyName.1.0.0.md) extensions for SEG-Y rev 1 extensions for
+    6. [HeaderKeyName:1.0.0](./reference-data/HeaderKeyName.1.0.0.md) extensions for SEG-Y rev 1 extensions for
        fractional shot point number codes, e.g., SPSCALED. No deprecations, only augmentations and one additional value
        SPSCALED, see [migration information](../Guides/MigrationGuides/M23.1/reference-data--HeaderKeyName.1.0.0.md).
-    5. [ExternalUnitOfMeasure](./reference-data/ExternalUnitOfMeasure.1.0.0.md) contained a number of incorrect
+    7. [ExternalUnitOfMeasure](./reference-data/ExternalUnitOfMeasure.1.0.0.md) contained a number of incorrect
        Energistics mappings, which have been corrected. `pH`, which was declared dimensionless, is not supported by
        Energistics.
 2. **Enabling successful Indexing**
@@ -1893,13 +1906,14 @@ Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-20
        in the minor version due to the inclusion of newer fragments with higher minor versions. With M23.1 all highest
        version dataset entities include the latest version of fragments. All changes are summarized in the migration
        guides:
-       1. Changes for [dataset related schema fragments](../Guides/MigrationGuides/M23.1/README.md#abstract-group-type).
-       2. Changes for [dataset group-type schemas](../Guides/MigrationGuides/M23.1/README.md#dataset-group-type).
+        1. Changes for [dataset related schema fragments](../Guides/MigrationGuides/M23.1/README.md#abstract-group-type).
+        2. Changes for [dataset group-type schemas](../Guides/MigrationGuides/M23.1/README.md#dataset-group-type).
 3. **Well Delivery**<br>
    Initial creation of StimulationJob and StimulationStage based on
    [WITSML StimJob](https://publications.opengroup.org/standards/energistics-standards/v230). StimJob is split into two
    separate entities with individual schemas, which are linked.
-    1. [StimulationJob:1.0.0](./work-product-component/StimulationJob.1.0.0.md) &mdash; _Parent object for all the information
+    1. [StimulationJob:1.0.0](./work-product-component/StimulationJob.1.0.0.md) &mdash; _Parent object for all the
+       information
        for one Frac / Stimulation Job within a Well/Wellbore. A Stimulation Job can be associated to one or more
        Stimulation Stages with each Stage having one or more Job Steps._
     2. [StimulationStage:1.0.0](./work-product-component/StimulationStage.1.0.0.md) &mdash; _A Stage treated during a
@@ -1919,8 +1933,8 @@ Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-20
            may be performed within a Simulation Stage._
         7. [StimJobType:1.0.0](reference-data/StimJobType.1.0.0.md) &mdash; _Stimulation Job Types and associated
            Sub-types._
-        8. [StimMaterialType:1.0.0](reference-data/StimMaterialType.1.0.0.md) &mdash; _The types of materials that may be
-           pumped during a Stimulation Job/Stage._
+        8. [StimMaterialType:1.0.0](reference-data/StimMaterialType.1.0.0.md) &mdash; _The types of materials that may
+           be pumped during a Stimulation Job/Stage._
         9. [StimPIDXCommodityCode:1.0.0](reference-data/StimPIDXCommodityCode.1.0.0.md) &mdash; _PIDX Commodity Codes
            associated to a Stimulation Job._
         10. [StimProppantAgentType:1.0.0](reference-data/StimProppantAgentType.1.0.0.md) &mdash; _The types of proppant

@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:Affidavit",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -32,7 +32,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:Assignment",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -61,7 +61,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:AuthorityForExpenditure",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -97,7 +97,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:CompletionReport",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -132,7 +132,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:Contract",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -160,7 +160,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:CorePhotograph",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -188,7 +188,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:Correspondence",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -216,7 +216,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:DataDump",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -244,7 +244,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:DrillingReport",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -284,7 +284,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:EmergencyResponsePlan",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -319,7 +319,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:EquipmentSpecifications",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -347,7 +347,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:FieldNotes",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -375,7 +375,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:FinancialReport",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -403,7 +403,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:Instrument",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -432,7 +432,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:Invoice",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -460,7 +460,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:Legislation",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -488,7 +488,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:ObserverLog",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -523,7 +523,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:ProductCatalog",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -551,7 +551,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:QuitClaim",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -580,7 +580,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:Regulations",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -608,7 +608,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:RegulatoryGuide",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -636,7 +636,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:Report",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -664,7 +664,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:SafetyMeetingReport",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -692,7 +692,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:SampleAnalysisReport",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -720,7 +720,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:ServiceCatalog",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -748,7 +748,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:ShippingRecord",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -776,7 +776,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DocumentType:Workflow",
-      "kind": "osdu:wks:reference-data--DocumentType:1.0.0",
+      "kind": "osdu:wks:reference-data--DocumentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

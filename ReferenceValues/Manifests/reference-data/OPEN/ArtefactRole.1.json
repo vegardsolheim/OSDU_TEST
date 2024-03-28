@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:AdaptedContent",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -31,7 +31,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:AlternateFormat",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -59,7 +59,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ContentMetadata",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -87,7 +87,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ContentOverview",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -122,7 +122,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ContentSummary",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -150,7 +150,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ConvertedContent",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -178,7 +178,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:DigitizedContent",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -206,7 +206,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:EmbeddedCaption",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -234,7 +234,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:EmbeddedImage",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -262,7 +262,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:EmbeddedText",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -290,7 +290,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ExtractedContent",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -318,7 +318,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:FullIndex",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -346,7 +346,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ProjectedImage",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -374,7 +374,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ProjectedMap",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -402,7 +402,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ScaledImage",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -430,7 +430,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ArtefactRole:ScaledMap",
-      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.0",
+      "kind": "osdu:wks:reference-data--ArtefactRole:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

@@ -11,6 +11,8 @@ A scheme for packing data into a smaller digital space.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* **Superseded by** &rarr; [`osdu:wks:reference-data--CompressionMethodType:1.0.1`](CompressionMethodType.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--CompressionMethodType:1.0.0` &rarr; `osdu:wks:reference-data--CompressionMethodType:1.0.1`](../../Guides/MigrationGuides/M23.1/reference-data--CompressionMethodType.1.0.0.md)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--CompressionMethodType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--CompressionMethodType.1.0.0.md)
 * Link to &rarr; [Authoring Schema CompressionMethodType.1.0.0.json](../../Authoring/reference-data/CompressionMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema CompressionMethodType.1.0.0.json](../../Generated/reference-data/CompressionMethodType.1.0.0.json)
@@ -130,11 +132,12 @@ A scheme for packing data into a smaller digital space.
 
 # Reference Values for CompressionMethodType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--CompressionMethodType:1.0.1`.
 * Status: Published by PPDM
-* Governance: LOCAL, governed by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Bit-rate Reduction**", PPDM Alias/Alternate Name "**Data Compression**", PPDM Alias/Alternate Name "**Encoding Type**", PPDM List Name "**Compression Method**", PPDM Table Name "**R_ENCODING_TYPE**"
 * The table below shows all 47 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CompressionMethodType](../../ReferenceValues/Manifests/reference-data/LOCAL/CompressionMethodType.1.json).
+* Link to the full reference value manifest for &rarr; [CompressionMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/CompressionMethodType.1.json).
 
 |`id` with prefix `namespace:reference-data--CompressionMethodType:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
