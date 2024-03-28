@@ -1860,7 +1860,8 @@ Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-20
 Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-2024-02-02.md).
 
 1. **Reference Value Lists**
-    1. Reference Value workbooks are renamed; only the major schema version is kept in the file name, minor and patch
+    1. Reference Value workbooks are renamed; **only the major schema version** is kept in the file name, minor and
+       patch
        version are dropped. This is more convenient for minor or patch schema changes. OSDU always ships the latest
        schema version. Changing the record `kind` back to the base version does not make the record invalid as the
        schema is defined as extensible.
@@ -1873,6 +1874,9 @@ Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-20
     4. [HeaderKeyName:1.0.0](./reference-data/HeaderKeyName.1.0.0.md) extensions for SEG-Y rev 1 extensions for
        fractional shot point number codes, e.g., SPSCALED. No deprecations, only augmentations and one additional value
        SPSCALED, see [migration information](../Guides/MigrationGuides/M23.1/reference-data--HeaderKeyName.1.0.0.md).
+    5. [ExternalUnitOfMeasure](./reference-data/ExternalUnitOfMeasure.1.0.0.md) contained a number of incorrect
+       Energistics mappings, which have been corrected. `pH`, which was declared dimensionless, is not supported by
+       Energistics.
 2. **Enabling successful Indexing**
     1. work-product-component--CementJob records were not indexed at all due to the deprecated, erroneous `const`
        properties. Schemas with M23.1 and later will automatically accompany `const` with a `type` corresponding to the
