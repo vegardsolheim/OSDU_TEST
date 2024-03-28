@@ -11,6 +11,8 @@ A piece of printed or electronic material containing communication or evidence t
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* **Superseded by** &rarr; [`osdu:wks:reference-data--DocumentType:1.0.1`](DocumentType.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--DocumentType:1.0.0` &rarr; `osdu:wks:reference-data--DocumentType:1.0.1`](../../Guides/MigrationGuides/M23.1/reference-data--DocumentType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--DocumentType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--DocumentType.1.0.0.md)
 * Link to &rarr; [Authoring Schema DocumentType.1.0.0.json](../../Authoring/reference-data/DocumentType.1.0.0.json)
 * Link to &rarr; [Generated Schema DocumentType.1.0.0.json](../../Generated/reference-data/DocumentType.1.0.0.json)
@@ -130,11 +132,12 @@ A piece of printed or electronic material containing communication or evidence t
 
 # Reference Values for DocumentType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--DocumentType:1.0.1`.
 * Status: Published by PPDM
-* Governance: LOCAL, governed by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Document Type**", PPDM Table Name "**R_ITEM_CATEGORY**"
 * The table below shows all 27 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DocumentType](../../ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.json).
+* Link to the full reference value manifest for &rarr; [DocumentType](../../ReferenceValues/Manifests/reference-data/OPEN/DocumentType.1.json).
 
 |`id` with prefix `namespace:reference-data--DocumentType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

@@ -75,7 +75,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Agreement-Type"></a>
 * **Agreement Type**<br>
   (OSDU entity type **AgreementType** in group-type reference-data) Description: _A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--AgreementType](../../E-R/reference-data/AgreementType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--AgreementType](../../E-R/reference-data/AgreementType.1.0.1.md)
 <a name="Airborne-Clearance-Method"></a>
 * **Airborne Clearance Method**<br>
   (OSDU entity type **AirborneClearanceMethod** in group-type reference-data) Description: _The airborne survey ground clearance method, for example, constant or drape._<br>
@@ -137,7 +137,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Artefact-Role"></a>
 * **Artefact Role**<br>
   (OSDU entity type **ArtefactRole** in group-type reference-data) Description: _A representation of some or all of an original product adapted to a purpose._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ArtefactRole](../../E-R/reference-data/ArtefactRole.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--ArtefactRole](../../E-R/reference-data/ArtefactRole.1.0.1.md)
 <a name="Artificial-Lift-Type"></a>
 * **Artificial Lift Type**<br>
   (OSDU entity type **ArtificialLiftType** in group-type reference-data) Description: _Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',..._<br>
@@ -481,7 +481,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Compression-Method-Type"></a>
 * **Compression Method Type**<br>
   (OSDU entity type **CompressionMethodType** in group-type reference-data) Description: _A scheme for packing data into a smaller digital space._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--CompressionMethodType](../../E-R/reference-data/CompressionMethodType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--CompressionMethodType](../../E-R/reference-data/CompressionMethodType.1.0.1.md)
 <a name="Condition-Legal"></a>
 * **Condition (Legal)**<br>
   (PPDM) A Condition (Legal) is a premise upon which the fulfillment of an agreement depends (stipulation); a provision making the effect of a legal instrument contingent upon an uncertain event; something essential to the appearance or occurrence of something else; a restricting or modifying factor (qualification). Example: A condition laid out in a contract or agreement.
@@ -729,7 +729,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Document-Type"></a>
 * **Document Type**<br>
   (OSDU entity type **DocumentType** in group-type reference-data) Description: _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--DocumentType](../../E-R/reference-data/DocumentType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--DocumentType](../../E-R/reference-data/DocumentType.1.0.1.md)
 <a name="Domain"></a>
 * **Domain**<br>
   * (Geophysics) The set of values an independent variable can take. For example, the independent variable of the time domain is time; and for the frequency domain, it is frequency.
@@ -1715,7 +1715,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Obligation-Type"></a>
 * **Obligation Type**<br>
   (OSDU entity type **ObligationType** in group-type reference-data) Description: _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ObligationType](../../E-R/reference-data/ObligationType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--ObligationType](../../E-R/reference-data/ObligationType.1.0.1.md)
 <a name="Office-Type"></a>
 * **Office Type**<br>
   (OSDU entity type **OfficeType** in group-type reference-data) Description: _A list specifying the kind of office such as  branch office, head office, laboratory, etc._<br>
@@ -2012,8 +2012,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--PreferredSchemaVersion](../../E-R/reference-data/PreferredSchemaVersion.1.0.0.md)
 <a name="Pressure-Measurement-Type"></a>
 * **Pressure Measurement Type**<br>
-  (OSDU entity type **PressureMeasurementType** in group-type reference-data) Description: _The enumeration for PressureMeasurement types like Ambient or Overburden._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--PressureMeasurementType](../../E-R/reference-data/PressureMeasurementType.1.0.0.md)
+  (OSDU entity type **PressureMeasurementType** in group-type reference-data) Description: _The actual or theoretical pressure conditions applied to a rock or fluid sample during an experiment._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PressureMeasurementType](../../E-R/reference-data/PressureMeasurementType.1.0.1.md)
 <a name="Principality"></a>
 * **Principality**<br>
   (GeoPoliticalEntityType) Area governed by a Principality-like related system. Principality is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -2025,7 +2025,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Processing-Parameter-Type"></a>
 * **Processing Parameter Type**<br>
   (OSDU entity type **ProcessingParameterType** in group-type reference-data) Description: _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ProcessingParameterType](../../E-R/reference-data/ProcessingParameterType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--ProcessingParameterType](../../E-R/reference-data/ProcessingParameterType.1.0.1.md)
 <a name="Product-Kind"></a>
 * **Product Kind**<br>
   (OSDU entity type **ProductKind** in group-type reference-data) Description: _The kind of fluid or substance values are recorded for._<br>
@@ -2089,7 +2089,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Qualitative-Spatial-Accuracy-Type"></a>
 * **Qualitative Spatial Accuracy Type**<br>
   (OSDU entity type **QualitativeSpatialAccuracyType** in group-type reference-data) Description: _The level of confidence that the spatial feature is correctly located._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--QualitativeSpatialAccuracyType](../../E-R/reference-data/QualitativeSpatialAccuracyType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--QualitativeSpatialAccuracyType](../../E-R/reference-data/QualitativeSpatialAccuracyType.1.0.1.md)
 <a name="Quality-Assessment-Method"></a>
 * **Quality Assessment Method**<br>
   (OSDU entity type **QualityAssessmentMethod** in group-type reference-data) Description: _Platform-known assessment method types with their descriptions._<br>
@@ -2756,6 +2756,54 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Step"></a>
 * **Step**<br>
   (PPDM) A step is a particular activity or event in an organized set of activities or events that are part of a workflow. Example: Stage, Phase.
+<a name="Stim-Additive-Type"></a>
+* **Stim Additive Type**<br>
+  (OSDU entity type **StimAdditiveType** in group-type reference-data) Description: _The types of fluid additives that may be added to a Stimulation Fluid._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimAdditiveType](../../E-R/reference-data/StimAdditiveType.1.0.0.md)
+<a name="Stim-FE-Test-Analysis-Method"></a>
+* **Stim FE Test Analysis Method**<br>
+  (OSDU entity type **StimFETestAnalysisMethod** in group-type reference-data) Description: _The analysis methods used in a Fluid Efficiency Test for a Stimulation Job Pumping Diagnostic Session._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimFETestAnalysisMethod](../../E-R/reference-data/StimFETestAnalysisMethod.1.0.0.md)
+<a name="Stim-Flow-Path-Type"></a>
+* **Stim Flow Path Type**<br>
+  (OSDU entity type **StimFlowPathType** in group-type reference-data) Description: _The fluid flow path type used during a Stimulation Job which describes how where fluid is pumped from surface to the stimulated interval._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimFlowPathType](../../E-R/reference-data/StimFlowPathType.1.0.0.md)
+<a name="Stim-Job-Diversion-Method"></a>
+* **Stim Job Diversion Method**<br>
+  (OSDU entity type **StimJobDiversionMethod** in group-type reference-data) Description: _The Diversion Method used within a Stimulation Stage._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimJobDiversionMethod](../../E-R/reference-data/StimJobDiversionMethod.1.0.0.md)
+<a name="Stim-Job-Fluid-Type"></a>
+* **Stim Job Fluid Type**<br>
+  (OSDU entity type **StimJobFluidType** in group-type reference-data) Description: _The Fluid Types and associated Sub-types which may be pumped during a Stimulation Job/Stage._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimJobFluidType](../../E-R/reference-data/StimJobFluidType.1.0.0.md)
+<a name="Stim-Job-Step-Type"></a>
+* **Stim Job Step Type**<br>
+  (OSDU entity type **StimJobStepType** in group-type reference-data) Description: _The pumping schedule Step Type that may be performed within a Simulation Stage._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimJobStepType](../../E-R/reference-data/StimJobStepType.1.0.0.md)
+<a name="Stim-Job-Type"></a>
+* **Stim Job Type**<br>
+  (OSDU entity type **StimJobType** in group-type reference-data) Description: _Stimulation Job Types and associated Sub-types._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimJobType](../../E-R/reference-data/StimJobType.1.0.0.md)
+<a name="Stim-Material-Type"></a>
+* **Stim Material Type**<br>
+  (OSDU entity type **StimMaterialType** in group-type reference-data) Description: _The types of materials that may be pumped during a Stimulation Job/Stage._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimMaterialType](../../E-R/reference-data/StimMaterialType.1.0.0.md)
+<a name="Stim-PIDX-Commodity-Code"></a>
+* **Stim PIDX Commodity Code**<br>
+  (OSDU entity type **StimPIDXCommodityCode** in group-type reference-data) Description: _PIDX Commodity Codes associated to a Stimulation Job._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimPIDXCommodityCode](../../E-R/reference-data/StimPIDXCommodityCode.1.0.0.md)
+<a name="Stim-Proppant-Agent-Type"></a>
+* **Stim Proppant Agent Type**<br>
+  (OSDU entity type **StimProppantAgentType** in group-type reference-data) Description: _The types of proppant used within a Stimulation Job/Stage._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--StimProppantAgentType](../../E-R/reference-data/StimProppantAgentType.1.0.0.md)
+<a name="Stimulation-Job"></a>
+* **Stimulation Job**<br>
+  (OSDU entity type **StimulationJob** in group-type work-product-component) Description: _Parent object for all the information for one Frac / Stimulation Job within a Well/Wellbore. A Stimulation Job can be associated to one or more Stimulation Stages with each Stage having one or more Job Steps._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--StimulationJob](../../E-R/work-product-component/StimulationJob.1.0.0.md)
+<a name="Stimulation-Stage"></a>
+* **Stimulation Stage**<br>
+  (OSDU entity type **StimulationStage** in group-type work-product-component) Description: _A Stage treated during a Stimulation Job._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--StimulationStage](../../E-R/work-product-component/StimulationStage.1.0.0.md)
 <a name="Storage-Facility"></a>
 * **Storage Facility**<br>
   (OSDU entity type **StorageFacility** in group-type master-data) Description: _A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc._<br>

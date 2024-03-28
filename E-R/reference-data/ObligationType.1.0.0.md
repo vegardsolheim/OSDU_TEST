@@ -11,6 +11,8 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: LOCAL
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ObligationType:1.0.1`](ObligationType.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--ObligationType:1.0.0` &rarr; `osdu:wks:reference-data--ObligationType:1.0.1`](../../Guides/MigrationGuides/M23.1/reference-data--ObligationType.1.0.0.md)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--ObligationType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--ObligationType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ObligationType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ObligationType.1.0.0.md)
 * Link to &rarr; [Authoring Schema ObligationType.1.0.0.json](../../Authoring/reference-data/ObligationType.1.0.0.json)
@@ -131,11 +133,12 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 
 # Reference Values for ObligationType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ObligationType:1.0.1`.
 * Status: Published by PPDM
-* Governance: LOCAL, governed by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Contract Clause Type**", PPDM List Name "**Contract Provision Condition**", PPDM Table Name "**R_CONT_PROVISION_TYPE**"
 * The table below shows all 20 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ObligationType](../../ReferenceValues/Manifests/reference-data/LOCAL/ObligationType.1.json).
+* Link to the full reference value manifest for &rarr; [ObligationType](../../ReferenceValues/Manifests/reference-data/OPEN/ObligationType.1.json).
 
 |`id` with prefix `namespace:reference-data--ObligationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|

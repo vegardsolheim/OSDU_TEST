@@ -97,6 +97,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | allOf | one |  |
 | Included by | [Agreement.1.1.0](../master-data/Agreement.1.1.0.md) | allOf | one |  |
 | Included by | [AgreementType.1.0.0](../reference-data/AgreementType.1.0.0.md) | allOf | one |  |
+| Included by | [AgreementType.1.0.1](../reference-data/AgreementType.1.0.1.md) | allOf | one |  |
 | Included by | [AirborneClearanceMethod.1.0.0](../reference-data/AirborneClearanceMethod.1.0.0.md) | allOf | one |  |
 | Included by | [AirborneInstrumentation.1.0.0](../reference-data/AirborneInstrumentation.1.0.0.md) | allOf | one |  |
 | Included by | [AliasNameType.1.0.0](../reference-data/AliasNameType.1.0.0.md) | allOf | one |  |
@@ -109,6 +110,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [AquiferInterpretation.1.2.0](../work-product-component/AquiferInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [AquiferStrengthType.1.0.0](../reference-data/AquiferStrengthType.1.0.0.md) | allOf | one |  |
 | Included by | [ArtefactRole.1.0.0](../reference-data/ArtefactRole.1.0.0.md) | allOf | one |  |
+| Included by | [ArtefactRole.1.0.1](../reference-data/ArtefactRole.1.0.1.md) | allOf | one |  |
 | Included by | [ArtificialLiftType.1.0.0](../reference-data/ArtificialLiftType.1.0.0.md) | allOf | one |  |
 | Included by | [AssessedDecisionQuality.1.0.0](../reference-data/AssessedDecisionQuality.1.0.0.md) | allOf | one |  |
 | Included by | [AuthorityType.1.0.0](../reference-data/AuthorityType.1.0.0.md) | allOf | one |  |
@@ -187,6 +189,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ColumnBasedTableType.1.1.0](../reference-data/ColumnBasedTableType.1.1.0.md) | allOf | one |  |
 | Included by | [ColumnShapeType.1.0.0](../reference-data/ColumnShapeType.1.0.0.md) | allOf | one |  |
 | Included by | [CompressionMethodType.1.0.0](../reference-data/CompressionMethodType.1.0.0.md) | allOf | one |  |
+| Included by | [CompressionMethodType.1.0.1](../reference-data/CompressionMethodType.1.0.1.md) | allOf | one |  |
 | Included by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSource.Generic.1.0.1](../dataset/ConnectedSource.Generic.1.0.1.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.0.0](../master-data/ConnectedSourceDataJob.1.0.0.md) | allOf | one |  |
@@ -243,6 +246,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [Document.1.1.0](../work-product-component/Document.1.1.0.md) | allOf | one |  |
 | Included by | [Document.1.2.0](../work-product-component/Document.1.2.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one |  |
+| Included by | [DocumentType.1.0.1](../reference-data/DocumentType.1.0.1.md) | allOf | one |  |
 | Included by | [DomainType.1.0.0](../reference-data/DomainType.1.0.0.md) | allOf | one |  |
 | Included by | [DowntimeComponentType.1.0.0](../reference-data/DowntimeComponentType.1.0.0.md) | allOf | one |  |
 | Included by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | allOf | one |  |
@@ -510,6 +514,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [OAuth2FlowType.1.0.0](../reference-data/OAuth2FlowType.1.0.0.md) | allOf | one |  |
 | Included by | [ObjectiveType.1.0.0](../reference-data/ObjectiveType.1.0.0.md) | allOf | one |  |
 | Included by | [ObligationType.1.0.0](../reference-data/ObligationType.1.0.0.md) | allOf | one |  |
+| Included by | [ObligationType.1.0.1](../reference-data/ObligationType.1.0.1.md) | allOf | one |  |
 | Included by | [OfficeType.1.0.0](../reference-data/OfficeType.1.0.0.md) | allOf | one |  |
 | Included by | [OperatingEnvironment.1.0.0](../reference-data/OperatingEnvironment.1.0.0.md) | allOf | one |  |
 | Included by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | allOf | one |  |
@@ -590,10 +595,12 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [PPFGDataset.1.2.0](../work-product-component/PPFGDataset.1.2.0.md) | allOf | one |  |
 | Included by | [PreferredSchemaVersion.1.0.0](../reference-data/PreferredSchemaVersion.1.0.0.md) | allOf | one |  |
 | Included by | [PressureMeasurementType.1.0.0](../reference-data/PressureMeasurementType.1.0.0.md) | allOf | one |  |
+| Included by | [PressureMeasurementType.1.0.1](../reference-data/PressureMeasurementType.1.0.1.md) | allOf | one |  |
 | Included by | [ProcessedInSAR.1.0.0](../work-product-component/ProcessedInSAR.1.0.0.md) | allOf | one |  |
 | Included by | [ProcessedInSAR.1.1.0](../work-product-component/ProcessedInSAR.1.1.0.md) | allOf | one |  |
 | Included by | [ProcessedInSAR.1.2.0](../work-product-component/ProcessedInSAR.1.2.0.md) | allOf | one |  |
 | Included by | [ProcessingParameterType.1.0.0](../reference-data/ProcessingParameterType.1.0.0.md) | allOf | one |  |
+| Included by | [ProcessingParameterType.1.0.1](../reference-data/ProcessingParameterType.1.0.1.md) | allOf | one |  |
 | Included by | [ProductionPropertyType.1.0.0](../reference-data/ProductionPropertyType.1.0.0.md) | allOf | one |  |
 | Included by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | allOf | one |  |
 | Included by | [ProductKind.1.0.0](../reference-data/ProductKind.1.0.0.md) | allOf | one |  |
@@ -608,6 +615,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ProspectType.1.1.0](../reference-data/ProspectType.1.1.0.md) | allOf | one |  |
 | Included by | [PumpOpType.1.0.0](../reference-data/PumpOpType.1.0.0.md) | allOf | one |  |
 | Included by | [QualitativeSpatialAccuracyType.1.0.0](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md) | allOf | one |  |
+| Included by | [QualitativeSpatialAccuracyType.1.0.1](../reference-data/QualitativeSpatialAccuracyType.1.0.1.md) | allOf | one |  |
 | Included by | [QualityAssessmentMethod.1.0.0](../reference-data/QualityAssessmentMethod.1.0.0.md) | allOf | one |  |
 | Included by | [QualityAssessmentState.1.0.0](../reference-data/QualityAssessmentState.1.0.0.md) | allOf | one |  |
 | Included by | [QualityDataRule.1.0.0](../reference-data/QualityDataRule.1.0.0.md) | allOf | one |  |
@@ -814,6 +822,18 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SpatialGeometryType.1.0.0](../reference-data/SpatialGeometryType.1.0.0.md) | allOf | one |  |
 | Included by | [SpatialParameterType.1.0.0](../reference-data/SpatialParameterType.1.0.0.md) | allOf | one |  |
 | Included by | [StandardsOrganisation.1.0.0](../reference-data/StandardsOrganisation.1.0.0.md) | allOf | one |  |
+| Included by | [StimAdditiveType.1.0.0](../reference-data/StimAdditiveType.1.0.0.md) | allOf | one |  |
+| Included by | [StimFETestAnalysisMethod.1.0.0](../reference-data/StimFETestAnalysisMethod.1.0.0.md) | allOf | one |  |
+| Included by | [StimFlowPathType.1.0.0](../reference-data/StimFlowPathType.1.0.0.md) | allOf | one |  |
+| Included by | [StimJobDiversionMethod.1.0.0](../reference-data/StimJobDiversionMethod.1.0.0.md) | allOf | one |  |
+| Included by | [StimJobFluidType.1.0.0](../reference-data/StimJobFluidType.1.0.0.md) | allOf | one |  |
+| Included by | [StimJobStepType.1.0.0](../reference-data/StimJobStepType.1.0.0.md) | allOf | one |  |
+| Included by | [StimJobType.1.0.0](../reference-data/StimJobType.1.0.0.md) | allOf | one |  |
+| Included by | [StimMaterialType.1.0.0](../reference-data/StimMaterialType.1.0.0.md) | allOf | one |  |
+| Included by | [StimPIDXCommodityCode.1.0.0](../reference-data/StimPIDXCommodityCode.1.0.0.md) | allOf | one |  |
+| Included by | [StimProppantAgentType.1.0.0](../reference-data/StimProppantAgentType.1.0.0.md) | allOf | one |  |
+| Included by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | allOf | one |  |
+| Included by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | allOf | one |  |
 | Included by | [StorageFacility.1.0.0](../master-data/StorageFacility.1.0.0.md) | allOf | one |  |
 | Included by | [StorageFacility.1.1.0](../master-data/StorageFacility.1.1.0.md) | allOf | one |  |
 | Included by | [StorageFacility.1.2.0](../master-data/StorageFacility.1.2.0.md) | allOf | one |  |

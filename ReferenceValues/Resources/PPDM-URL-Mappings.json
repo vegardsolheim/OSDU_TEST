@@ -78,6 +78,9 @@
   "PorosityMeasurementType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Porosity_Measurement_Method"
   ],
+  "PressureMeasurementType.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sample_Pressure_Measurement_Type"
+  ],
   "ProcessingParameterType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Processing_Parameter_Type"
   ],
