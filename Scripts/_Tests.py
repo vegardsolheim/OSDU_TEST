@@ -8,7 +8,8 @@ from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkboo
 from Scripts.SchemaUpgradeConfiguration import (CreateReferenceValueUpgradeResources, ReferenceValueUsage,
                                                 SchemaUpgradeConfiguration)
 from Scripts.IndexerHintsReport import IndexerHintsReport
-from Scripts.RelationshipCompositionChaser import RelationshipCompositionChaser, AbstractSchemaFragments
+from Scripts.RelationshipCompositionChaser import (RelationshipCompositionChaser, AbstractSchemaFragments,
+                                                   AllEntitiesProperties)
 from Scripts.ErDiagram import SimpleErDiagram, PumlHelper
 from Scripts.PPDMLists import PPDMLists
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
@@ -101,6 +102,9 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         path = rvp.save_wb()
         self.assertNotEqual(path, '')
         os.remove(path)
+
+    def test_all_entities_properties(self):
+        aep = AllEntitiesProperties()
 
     def test_methods_in_utility(self):
         path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,

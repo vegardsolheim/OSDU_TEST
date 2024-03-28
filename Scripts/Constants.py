@@ -247,6 +247,7 @@ class Constants(object):
     # exceptional reference-value workbook
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     ALL_REFERENCE_VALUES_WB = 'AllReferenceValues.xlsx'
+    ALL_ENTITIES_PROPERTIES_WB = 'AllEntitiesProperties.xlsx'
     # Exception property names
     JOLT_CONFIGURATIONS = 'JoltConfigurations'
     EXPECTED = 'ExpectedResults'
