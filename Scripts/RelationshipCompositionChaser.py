@@ -435,8 +435,7 @@ class AllEntitiesProperties(object):
 
     @staticmethod
     def __save_workbook(records: list[list[str]]):
-        xls_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER,
-                                    Constants.ALL_ENTITIES_PROPERTIES_WB))
+        xls_path = Constants.ALL_ENTITIES_PROPERTIES_WB_PATH
         wb = Workbook()
         active = wb.sheetnames[0]
         ws = wb.create_sheet('OSDU_Entities_Properties', 0)
