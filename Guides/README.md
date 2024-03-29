@@ -22,7 +22,7 @@
   * [1.2 Audience](Chapters/01-Introduction.md#12-audience)
   * [1.3 Overview](Chapters/01-Introduction.md#13-overview)
   * [1.4 Trade-offs](Chapters/01-Introduction.md#14-trade-offs)
-    * [1.4.1 Search](Chapters/01-Introduction.md#141-search)
+    * [1.4.1 Search, Discoverability](Chapters/01-Introduction.md#141-search-discoverability)
     * [1.4.2 Extensions](Chapters/01-Introduction.md#142-extensions)
   * [1.5 Available Resources](Chapters/01-Introduction.md#15-available-resources)
 * [2 Group Type](Chapters/02-GroupType.md#2-group-type)
