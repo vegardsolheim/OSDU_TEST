@@ -4,10 +4,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 664-set-fragments-to-published</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2024-02-04T08:01:23+01:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|gehrmann|_To be updated manually when publishing to the community repository._|
-|Commit SHA|1c0a6c8ead04befd2b7c846d3e99993ece67d0cf|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2024-02-02T18:12:13+01:00|2024-03-29T12:18:04+00:00|
+|Last changed by|Thomas Gehrmann|Thomas Gehrmann [slb]|
+|Commit SHA|8bc00d44876c1ecc970aad892955526bb6478ae8|b374ec7b815a37feb4fca41e9de7ce060fbf1d01|
 
 
 # `abstract` Schemas
