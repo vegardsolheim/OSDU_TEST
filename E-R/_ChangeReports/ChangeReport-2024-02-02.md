@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 683-ppdm-update</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 664-set-fragments-to-published</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2024-02-04T08:01:23+01:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|gehrmann|_To be updated manually when publishing to the community repository._|
 |Commit SHA|1c0a6c8ead04befd2b7c846d3e99993ece67d0cf|_To be updated manually when publishing to the community repository._|
@@ -37,7 +37,7 @@
 |&rarr; [`osdu:wks:AbstractContent:1.0.0`](../abstract/AbstractContent.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractCoordinates:1.0.0`](../abstract/AbstractCoordinates.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractDataset:1.0.0`](../abstract/AbstractDataset.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:AbstractDataset:1.0.1`](../abstract/AbstractDataset.1.0.1.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractDataset:1.0.1`](../abstract/AbstractDataset.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractDecisionQualityElement:1.0.0`](../abstract/AbstractDecisionQualityElement.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractDowntimeContext:1.0.0`](../abstract/AbstractDowntimeContext.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractFacet:1.0.0`](../abstract/AbstractFacet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -53,9 +53,9 @@
 |&rarr; [`osdu:wks:AbstractFacilityVerticalMeasurement:1.0.0`](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractFeatureCollection:1.0.0`](../abstract/AbstractFeatureCollection.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractFile:1.0.0`](../abstract/AbstractFile.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:AbstractFile:1.0.1`](../abstract/AbstractFile.1.0.1.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractFile:1.0.1`](../abstract/AbstractFile.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractFileCollection:1.0.0`](../abstract/AbstractFileCollection.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:AbstractFileCollection:1.0.1`](../abstract/AbstractFileCollection.1.0.1.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractFileCollection:1.0.1`](../abstract/AbstractFileCollection.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractFileSourceInfo:1.0.0`](../abstract/AbstractFileSourceInfo.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractFileSourceInfo:1.0.1`](../abstract/AbstractFileSourceInfo.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractFluidAdditive:1.0.0`](../abstract/AbstractFluidAdditive.1.0.0.md)|**New schema**|PUBLISHED|-|
@@ -1164,9 +1164,9 @@
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|&rarr; [`osdu:wks:AbstractDataset:1.0.1`](../abstract/AbstractDataset.1.0.1.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:AbstractFile:1.0.1`](../abstract/AbstractFile.1.0.1.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:AbstractFileCollection:1.0.1`](../abstract/AbstractFileCollection.1.0.1.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractDataset:1.0.1`](../abstract/AbstractDataset.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractFile:1.0.1`](../abstract/AbstractFile.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:AbstractFileCollection:1.0.1`](../abstract/AbstractFileCollection.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractFileSourceInfo:1.0.1`](../abstract/AbstractFileSourceInfo.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractFluidAdditive:1.0.0`](../abstract/AbstractFluidAdditive.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractProppantAgent:1.0.0`](../abstract/AbstractProppantAgent.1.0.0.md)|**New schema**|PUBLISHED|-|

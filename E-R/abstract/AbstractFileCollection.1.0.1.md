@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# AbstractFileCollection [Status: Pending]
+# AbstractFileCollection [Status: Accepted]
 The schema fragment representing file collections.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFileCollection:1.0.1`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23.1, tag v0.26.1
 * **Migration Guide (M23.1)** [`osdu:wks:AbstractFileCollection:1.0.0` &rarr; `osdu:wks:AbstractFileCollection:1.0.1`](../../Guides/MigrationGuides/M23.1/abstract--AbstractFileCollection.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractFileCollection.1.0.1.xlsx](../../Proposals/abstract/AbstractFileCollection.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
