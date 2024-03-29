@@ -15,6 +15,8 @@ DDMS (https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/re
 
 RESQML delivers a "knowledge hierarchy" to organize data and transform it into knowledge. OSDU types conating RESQML data carry the repsective term in their name, such as the WPC "HorizonInterpretation".
 
+![Knowledge Hierarchy](./Illustrations/13/RESQML-000-027-0-sv2010.png)
+
 **The RESQML conceptual data model**
 
 | **Construct/Term**                           | **Definition**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
