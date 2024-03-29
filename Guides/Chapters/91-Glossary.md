@@ -699,6 +699,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Dimension Type**<br>
   (OSDU entity type **DimensionType** in group-type reference-data) Description: _Geometry along which a velocity model is defined, such as line (could be checkshot), surface, volume, time series (for 4D/time lapse). Ex. 1D, 2D, 3D, 1D_TL, 2D_TL, and 3D_TL._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DimensionType](../../E-R/reference-data/DimensionType.1.0.0.md)
+<a name="Discoverability"></a>
+* **Discoverability**<br>
+  (OSDU) Understand OSDU discoverability and its limitations. OSDU schemas support extensions, however, without discoverability unless using custom schemas. Recommendations in the Usage Guide Introduction and Known Issues.<br>
+    &rarr; _Schema Usage Guide:_ [1.4.1 Search, Discoverability](01-Introduction.md#141-search-discoverability), [Appendix E.4 Search Queries do not work...](94-KnownIssues.md#appendix-e4-search-queries-do-not-work)
 <a name="Discoverability-By-Search"></a>
 * **Discoverability By Search**<br>
   (OSDU entity type **DiscoverabilityBySearch** in group-type reference-data) Description: _The enumeration of different levels of query discoverability from simple queries, flattened array queries, nested array queries or no discoverability at all (no-indexed arrays of objects)._<br>
@@ -843,7 +847,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Extensibility-of-Schemas"></a>
 * **Extensibility of Schemas**<br>
   (OSDU) OSDU schemas support extensions, however, without discoverability unless using custom schemas. Recommendations in the Usage Guide Introduction.<br>
-    &rarr; _Schema Usage Guide:_ [1.4.1 Extensions](01-Introduction.md#141-extensions)
+    &rarr; _Schema Usage Guide:_ [1.4.2 Extensions](01-Introduction.md#142-extensions)
 <a name="External-Catalog-Namespace"></a>
 * **External Catalog Namespace**<br>
   (OSDU entity type **ExternalCatalogNamespace** in group-type reference-data) Description: _A namespace for a group of catalog records. This is used in conjunction with external catalogs to group records of a particular kind belonging together to achieve unique code and name look-ups._<br>
@@ -1966,6 +1970,9 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="PPDM-Reference-Data"></a>
 * **PPDM Reference Data**<br>
   (OSDU reference-data Records) PPDM curates and governs a number of reference value lists for OSDU. [The PPDM curated/governed lists are summarized here.](../../E-R/PPDM_Lists_Report.md)
+<a name="PPDM-Reference-Value-Lists"></a>
+* **PPDM Reference Value Lists**<br>
+  (PPDM) Also called pick lists - PPDM governed lists and list values are summarized in [README](../../E-R/PPDM_Lists_Report.md). See also the complete [AllReferenceValues.xlsx](../../ReferenceValues/Manifests/AllReferenceValues.xlsx).
 <a name="PPFG-Context-Type"></a>
 * **PPFG Context Type**<br>
   (OSDU entity type **PPFGContextType** in group-type reference-data) Description: _Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)_<br>
@@ -2489,7 +2496,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Schema-Extensibility"></a>
 * **Schema Extensibility**<br>
   (OSDU) OSDU schemas support extensions, however, without discoverability unless using custom schemas. Recommendations in the Usage Guide Introduction.<br>
-    &rarr; _Schema Usage Guide:_ [1.4.1 Extensions](01-Introduction.md#141-extensions)
+    &rarr; _Schema Usage Guide:_ [1.4.2 Extensions](01-Introduction.md#142-extensions)
 <a name="Schema-Format-Type"></a>
 * **Schema Format Type**<br>
   (OSDU entity type **SchemaFormatType** in group-type reference-data) Description: _Used to describe the type of schema formats._<br>
@@ -2521,6 +2528,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Sealed Volume Framework**<br>
   (OSDU entity type **SealedVolumeFramework** in group-type work-product-component) Description: _Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--SealedVolumeFramework](../../E-R/work-product-component/SealedVolumeFramework.1.2.0.md)
+<a name="Search"></a>
+* **Search**<br>
+  (OSDU) Understand OSDU schema search and its limitations. OSDU schemas support extensions, however, without discoverability unless using custom schemas. Recommendations in the Usage Guide Introduction and Known Issues.<br>
+    &rarr; _Schema Usage Guide:_ [1.4.1 Search, Discoverability](01-Introduction.md#141-search-discoverability), [Appendix E.4 Search Queries do not work...](94-KnownIssues.md#appendix-e4-search-queries-do-not-work)
 <a name="Security-Scheme-Type"></a>
 * **Security Scheme Type**<br>
   (OSDU entity type **SecuritySchemeType** in group-type reference-data) Description: _A type of security scheme, such as OAuth2, used to generate access credentials to a resource._<br>

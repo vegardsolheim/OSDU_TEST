@@ -256,9 +256,9 @@ class Report(object):
                 if kind == Constants.SYSTEM_PROPERTIES_KIND \
                 else SchemaInfo.get_schema_status(kind)
             major = Constants.major_version_from_kind(kind)
-            is_experimental = ' - Experimental schema, which will be updated in place and require re-indexing of data.' \
+            experimental = ' - Experimental schema, which will be updated in place and require re-indexing of data.' \
                 if major == "0" else ''
-            lines.append(f'* Schema status: {status}{is_experimental}')
+            lines.append(f'* Schema status: {status}{experimental}')
             milestone, tag = CommunityRepo.milestone_for_kind(kind)
             if milestone and tag and kind != Constants.SYSTEM_PROPERTIES_KIND:
                 lines.append(f'* First deployed with milestone {milestone}, tag {tag}')
@@ -774,7 +774,7 @@ class Report(object):
     def __back_to_overview(self, lines):
         dir_path = os.path.dirname(self.md_path)
         overview_path = Constants.get_overview_readme_path()
-        ref = pathlib.Path(os.path.relpath(overview_path, dir_path)).as_posix()
+        ref = pathlib.Path(str(os.path.relpath(overview_path, dir_path))).as_posix()
         lines.append(' ')
         lines.append(f'[Back to Overview README]({ref}) --- {Constants.BACK_TO_TOC}')
         lines.append(' ')
@@ -829,12 +829,13 @@ class Report(object):
         superseded_gt = superseded.split(Constants.SEPARATOR_UNESCAPED)[0]
         superseded_en = superseded.split(Constants.SEPARATOR_UNESCAPED)[-1]
         root = os.path.dirname(os.path.dirname(md_path))
-        s_md = os.path.join(root, superseded_gt, superseded_en + '.md')
-        rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
+        s_md = str(os.path.join(root, superseded_gt, superseded_en + '.md'))
+        rel_s_md = pathlib.Path(str(os.path.relpath(s_md, str(os.path.dirname(md_path))))).as_posix()
         s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
         return rel_s_md, s_kd
 
     def __find_relations_by_pattern(self, pattern: str):
+        previous_gt = ''
         ets = self.__extract_entity_types_from_pattern(pattern)
         md_paths = []
         entity_types = []
@@ -926,7 +927,7 @@ class Report(object):
                 continue
             if os.path.basename(os.path.dirname(file)) != e_r and \
                     os.path.basename(file) != os.path.basename(path):  # ignore the README.md and siblings
-                ref = pathlib.Path(os.path.relpath(file, dir_path)).as_posix()
+                ref = pathlib.Path(str(os.path.relpath(file, dir_path))).as_posix()
                 entity_version = EntityInfo.from_path(ref).entity_version()
                 entity = os.path.basename(os.path.splitext(file)[0])
                 description = Report.__get_description(entity_version)
@@ -972,8 +973,8 @@ class Report(object):
         Utility.save_md(lines, path)
         Utility.save_md(superseded_lines, Constants.get_superseded_readme_path())
         ppdm_lines = [Constants.TOC_ANCHOR, '', '# List of PPDM Governed Reference Value Lists', '',
-                       f'Total number of PPDM governed reference value lists: {len(ppdm_lines)}.', '',
-                       *ppdm_lines, '', '---', '', Constants.BACK_TO_TOC]
+                      f'Total number of PPDM governed reference value lists: {len(ppdm_lines)}.', '',
+                      *ppdm_lines, '', '---', '', Constants.BACK_TO_TOC]
         Utility.save_md(ppdm_lines, Constants.get_ppdm_lists_report_path())
 
     @staticmethod
@@ -1029,6 +1030,19 @@ class Report(object):
         ref = pathlib.Path(os.path.relpath(ChangeReport.get_change_report_path(), dir_path)).as_posix()
         lines.extend([Report.HDR_FMT.format('Table of Changes/Additions of Entities', 'Changes by OSDU milestone',
                                             ref), '', '---', ' ', Constants.BACK_TO_TOC])
+        lines.extend(['', '# Spreadsheets to "Discover OSDU"', '',
+                      'The following workbooks can be used to discover content and domain coverage both in schema and '
+                      'reference values:', ''])
+        ref = pathlib.Path(os.path.relpath(Constants.ALL_ENTITIES_PROPERTIES_WB_PATH, dir_path)).as_posix()
+        title = Report.__camel_case_split(os.path.splitext(Constants.ALL_ENTITIES_PROPERTIES_WB)[0])
+        lines.append(Report.HDR_FMT.format(title,
+                                           'A workbook listing all active schemas with all their properties.', ref))
+        title = Report.__camel_case_split(os.path.splitext(Constants.ALL_REFERENCE_VALUES_WB)[0])
+        ref = pathlib.Path(os.path.relpath(Constants.ALL_REFERENCE_VALUES_WB_PATH, dir_path)).as_posix()
+        lines.append(Report.HDR_FMT.format(title,
+                                           'A workbook listing all active reference-data entities and their values '
+                                           'with descriptions.', ref))
+        lines.extend(['', '---', ' ', Constants.BACK_TO_TOC])
 
     @staticmethod
     def __skip_it(path: str, e_r: str) -> bool:
@@ -1065,8 +1079,8 @@ class Report(object):
                             gtc = '-'.join(parts[1:])
                             if gtc == gt:
                                 lbl = f'Usage Guide documentation for group type `{gt}`, Chapter {name}'
-                                ref = pathlib.Path(os.path.relpath(os.path.join(base_path, link),
-                                                                   dir_path)).as_posix()
+                                ref = pathlib.Path(str(os.path.relpath(str(os.path.join(base_path, link)),
+                                                                       dir_path))).as_posix()
                                 Report.GROUP_TYPE_GUIDE[gt] = Constants.ARROW_LINK.format(lbl, ref)
                                 break
 

@@ -34,6 +34,8 @@ from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.DomainManagement import EntityDomainAssignments, DomainDescriptions
 from Scripts.OsduSpellChecker import OsduSpellChecker
 from Scripts.CommunityRepo import CommunityRepo
+from Scripts.ReferenceValueExamples import ReferenceValueExamples
+from Scripts.RelationshipCompositionChaser import AllEntitiesProperties
 
 
 class PairedRepos(object):
@@ -577,11 +579,17 @@ class OsduApp(wx.Frame):
                 'with preferred (latest), maximum (latest) and minimum schema version numbers.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__report_active_entities_preferred,
-                                               f'Function "{label}"\n{c_hlp}')
+                                               f'Function "{label}"\n{c_hlp} - please be patient...')
+
+        label = f'Update {Constants.ALL_REFERENCE_VALUES_WB} and {Constants.ALL_ENTITIES_PROPERTIES_WB}'
+        c_hlp = (f'Update the content for the {Constants.ALL_REFERENCE_VALUES_WB} and '
+                 f'{Constants.ALL_ENTITIES_PROPERTIES_WB} workbooks.')
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__make_all_reference_value_workbook,
+                                               f'Function "{label}"\n{c_hlp} - please be patient...')
 
         label = 'Report all superseded entities'
-        c_hlp = 'Create a list of kinds,' \
-                'which have been superseded.'
+        c_hlp = 'Create a list of kinds, which have been superseded.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__report_superseded_types,
                                                f'Function "{label}"\n{c_hlp}')
@@ -990,6 +998,15 @@ class OsduApp(wx.Frame):
     @staticmethod
     def __report_active_entities_preferred(mid):
         PreferredSchemaVersion()
+
+    @staticmethod
+    def __make_all_reference_value_workbook(mid):
+        Logger.stage_info_push(f'Update the {Constants.ALL_REFERENCE_VALUES_WB} workbook... please be patient')
+        ReferenceValueExamples.reference_value_inventory()
+        Logger.stage_info_pop()
+        Logger.stage_info_push(f'Update the {Constants.ALL_ENTITIES_PROPERTIES_WB} workbook... please be patient')
+        AllEntitiesProperties()
+        Logger.stage_info_pop()
 
     @staticmethod
     def __report_superseded_types(mid):

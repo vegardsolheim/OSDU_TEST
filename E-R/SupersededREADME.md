@@ -19,6 +19,17 @@
 
 [Back to TOC](#TOC)
 
+# Spreadsheets to "Discover OSDU"
+
+The following workbooks can be used to discover content and domain coverage both in schema and reference values:
+
+* All Entities Properties: [A workbook listing all active schemas with all their properties.](AllEntitiesProperties.xlsx)
+* All Reference Values: [A workbook listing all active reference-data entities and their values with descriptions.](../ReferenceValues/Manifests/AllReferenceValues.xlsx)
+
+---
+
+[Back to TOC](#TOC)
+
 # List of all Superseded Entity Versions
 
 Legend: each bullet links to the entity type documentation &mdash; followed by the _Entity type description as defined in the schema._
