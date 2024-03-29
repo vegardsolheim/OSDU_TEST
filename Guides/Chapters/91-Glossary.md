@@ -842,8 +842,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _Schema Usage Guide:_ [6.1.2 Record `kind`](06-LifecycleProperties.md#612-record-kind)
 <a name="Extensibility-of-Schemas"></a>
 * **Extensibility of Schemas**<br>
-  (OSDU) OSDU schemas support extensions, however, without discoverability unless using custom schemas. Recommendations in the Usage Guide Introduction.<br>
-    &rarr; _Schema Usage Guide:_ [1.4.1 Extensions](01-Introduction.md#141-extensions)
+  (OSDU) OSDU schemas support extensions, however, without discoverability unless using custom schemas. Recommendations in the Usage Guide Introduction.
 <a name="External-Catalog-Namespace"></a>
 * **External Catalog Namespace**<br>
   (OSDU entity type **ExternalCatalogNamespace** in group-type reference-data) Description: _A namespace for a group of catalog records. This is used in conjunction with external catalogs to group records of a particular kind belonging together to achieve unique code and name look-ups._<br>
@@ -2488,8 +2487,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   A data/metadata model expressed as JSON schema for a type of data, i.e. a `kind`. The phrase 'standardized schema' is used to emphasize that all instances of a given type of data content associate with (conform with) the same schema. In other words, data content can be read and understood based on the associated schema, including to understand and/or process data for loading, ingestion, indexing, as well as direct search/discovery and delivery/consumption.
 <a name="Schema-Extensibility"></a>
 * **Schema Extensibility**<br>
-  (OSDU) OSDU schemas support extensions, however, without discoverability unless using custom schemas. Recommendations in the Usage Guide Introduction.<br>
-    &rarr; _Schema Usage Guide:_ [1.4.1 Extensions](01-Introduction.md#141-extensions)
+  (OSDU) OSDU schemas support extensions, however, without discoverability unless using custom schemas. Recommendations in the Usage Guide Introduction.
 <a name="Schema-Format-Type"></a>
 * **Schema Format Type**<br>
   (OSDU entity type **SchemaFormatType** in group-type reference-data) Description: _Used to describe the type of schema formats._<br>

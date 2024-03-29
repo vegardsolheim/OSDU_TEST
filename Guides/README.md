@@ -22,7 +22,8 @@
   * [1.2 Audience](Chapters/01-Introduction.md#12-audience)
   * [1.3 Overview](Chapters/01-Introduction.md#13-overview)
   * [1.4 Trade-offs](Chapters/01-Introduction.md#14-trade-offs)
-    * [1.4.1 Extensions](Chapters/01-Introduction.md#141-extensions)
+    * [1.4.1 Search](Chapters/01-Introduction.md#141-search)
+    * [1.4.2 Extensions](Chapters/01-Introduction.md#142-extensions)
   * [1.5 Available Resources](Chapters/01-Introduction.md#15-available-resources)
 * [2 Group Type](Chapters/02-GroupType.md#2-group-type)
   * [2.1 Master Data](Chapters/02-GroupType.md#21-master-data)
@@ -251,10 +252,12 @@
     * [Appendix E.1.1 Absent Values, `null`](Chapters/94-KnownIssues.md#appendix-e11-absent-values-null)
     * [Appendix E.1.2 `date-time` Validation](Chapters/94-KnownIssues.md#appendix-e12-date-time-validation)
     * [Appendix E.1.3 GeoContexts](Chapters/94-KnownIssues.md#appendix-e13-geocontexts)
+    * [Appendix E.1.4 `const`](Chapters/94-KnownIssues.md#appendix-e14-const)
   * [Appendix E.2 Relationships](Chapters/94-KnownIssues.md#appendix-e2-relationships)
   * [Appendix E.3 Impacts due to Core Service Issues](Chapters/94-KnownIssues.md#appendix-e3-impacts-due-to-core-service-issues)
     * [Appendix E.3.1 Record id Constraints](Chapters/94-KnownIssues.md#appendix-e31-record-id-constraints)
     * [Appendix E.3.2 Normalization](Chapters/94-KnownIssues.md#appendix-e32-normalization)
+  * [Appendix E.4 Search Queries do not work...](Chapters/94-KnownIssues.md#appendix-e4-search-queries-do-not-work)
 
 # Appendix
 
