@@ -8,7 +8,7 @@
 Enter a meaningful description for WellLogDirection.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogDirection:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M23.1, tag v0.26.1
+* First deployed with milestone M24.0, tag v0.27.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [WellLogDirection.1.xlsx](../../ReferenceValues/Authoring/WellLogDirection.1.xlsx)

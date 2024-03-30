@@ -8,7 +8,7 @@
 A reference value list of well log tool codes and associated information, including LogCurveType references typically expected to be present.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogToolCode:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23.1, tag v0.26.1
+* First deployed with milestone M24.0, tag v0.27.0
 * Governance Authorities: Energistics
 * Reference value type, governance model: LOCAL
 * Reference value workbook [WellLogToolCode.1.xlsx](../../ReferenceValues/Published/WellLogToolCode.1.xlsx)

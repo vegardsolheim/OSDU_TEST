@@ -8,7 +8,7 @@
 A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogToolClass:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23.1, tag v0.26.1
+* First deployed with milestone M24.0, tag v0.27.0
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLogToolClass.1.xlsx](../../ReferenceValues/Published/WellLogToolClass.1.xlsx)

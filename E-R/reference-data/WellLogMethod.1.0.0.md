@@ -8,7 +8,7 @@
 A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogMethod:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23.1, tag v0.26.1
+* First deployed with milestone M24.0, tag v0.27.0
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLogMethod.1.xlsx](../../ReferenceValues/Published/WellLogMethod.1.xlsx)
