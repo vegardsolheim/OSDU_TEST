@@ -19,6 +19,17 @@
 
 [Back to TOC](#TOC)
 
+# Spreadsheets to "Discover OSDU"
+
+The following workbooks can be used to discover content and domain coverage both in schema and reference values:
+
+* All Entities Properties: [A workbook listing all active schemas with all their properties.](AllEntitiesProperties.xlsx)
+* All Reference Values: [A workbook listing all active reference-data entities and their values with descriptions.](../ReferenceValues/Manifests/AllReferenceValues.xlsx)
+
+---
+
+[Back to TOC](#TOC)
+
 # List of the Latest Entity Versions
 
 Legend: each bullet links to the entity type documentation &mdash; followed by the _Entity type description as defined in the schema._
@@ -26,7 +37,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 79
+Total number of schemas in this group-type: 82
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -56,6 +67,7 @@ Total number of schemas in this group-type: 79
 * [AbstractFile.1.0.1](abstract/AbstractFile.1.0.1.md) &mdash; _The schema fragment representing single files_
 * [AbstractFileCollection.1.0.1](abstract/AbstractFileCollection.1.0.1.md) &mdash; _The schema fragment representing file collections._
 * [AbstractFileSourceInfo.1.0.1](abstract/AbstractFileSourceInfo.1.0.1.md) &mdash; _A schema fragment to describe file source information._
+* [AbstractFluidAdditive.1.0.0](abstract/AbstractFluidAdditive.1.0.0.md) &mdash; _Properties of an additive mixed into a Drilling, Stimulation or other type of Wellbore Fluid._
 * [AbstractGenericReservoirUnit.1.1.0](abstract/AbstractGenericReservoirUnit.1.1.0.md) &mdash; _This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,….)_
 * [AbstractGeoBasinContext.1.0.0](abstract/AbstractGeoBasinContext.1.0.0.md) &mdash; _A single, typed basin entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
 * [AbstractGeoContext.1.0.0](abstract/AbstractGeoContext.1.0.0.md) &mdash; _A geographic context to an entity. It can be either a reference to a GeoPoliticalEntity, Basin, Field, Play or Prospect._
@@ -79,6 +91,7 @@ Total number of schemas in this group-type: 79
 * [AbstractProject.1.0.0](abstract/AbstractProject.1.0.0.md) &mdash; _A Project is a business activity that consumes financial and human resources and produces (digital) work products._
 * [AbstractProjectActivity.1.2.0](abstract/AbstractProjectActivity.1.2.0.md) &mdash; _The activity abstraction for projects and surveys (master-data)._
 * [AbstractPropertyType.1.0.0](abstract/AbstractPropertyType.1.0.0.md) &mdash; _A nested object holding the relationship to a PropertyType by id (uuid) and a derived, human-readable name._
+* [AbstractProppantAgent.1.0.0](abstract/AbstractProppantAgent.1.0.0.md) &mdash; _Defines the properties of a Proppant and it's test values._
 * [AbstractPTCondition.1.1.0](abstract/AbstractPTCondition.1.1.0.md) &mdash; _The pair of absolute pressure and temperature values describing the condition for a particular volume measurement or estimation. The unit of measure context is defined via the meta[] block in the record. Search responses will return pressure in Pa (Pascal) and temperature in K (Kelvin)._
 * [AbstractQualityMetric.1.1.0](abstract/AbstractQualityMetric.1.1.0.md) &mdash; _Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects._
 * [AbstractReferenceLevel.1.0.0](abstract/AbstractReferenceLevel.1.0.0.md) &mdash; _A reference level or horizontal reference surface definition, which can be used embedded in other schemas._
@@ -91,6 +104,7 @@ Total number of schemas in this group-type: 79
 * [AbstractSeismicPrecision.1.0.0](abstract/AbstractSeismicPrecision.1.0.0.md) &mdash; _A structure describing the numeric precision of a seismic dataset._
 * [AbstractSpatialLocation.1.1.0](abstract/AbstractSpatialLocation.1.1.0.md) &mdash; _A geographic object which can be described by a set of points._
 * [AbstractSpatialReference.1.0.0](abstract/AbstractSpatialReference.1.0.0.md) &mdash; _A schema fragment providing a spatial reference context, i.e. relationship(s) to CoordinateReferenceSystem instances and persistable reference strings (self-contained, engine consumable CRS definitions)._
+* [AbstractStimMaterialQuantity.1.0.0](abstract/AbstractStimMaterialQuantity.1.0.0.md) &mdash; _Usage and maximum mass or flow rates for a material used in the Stage._
 * [AbstractStorageLocation.1.0.0](abstract/AbstractStorageLocation.1.0.0.md) &mdash; _A record about the storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom (organisation), when (dates) and how (description)._
 * [AbstractSystemProperties.1.0.0](abstract/AbstractSystemProperties.1.0.0.md) &mdash; _System properties to be injected at root level by the OsduSchemaComposer script._
 * [AbstractTechnicalAssurance.1.2.0](abstract/AbstractTechnicalAssurance.1.2.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
@@ -186,7 +200,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 64
+Total number of schemas in this group-type: 63
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -251,7 +265,6 @@ Total number of schemas in this group-type: 64
 * [WellboreArchitecture.1.2.0](master-data/WellboreArchitecture.1.2.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.2.0](master-data/WellboreOpening.1.2.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellLicense.1.0.0](master-data/WellLicense.1.0.0.md) &mdash; _The relationship between a well license and the geographic or geopolitical areas that contain this license provides useful insight into which legislation may be relevant, what environmental controls may be in place, what citizens require notification and more.  This subset primarily provides a place to describe the intersections between the license and areas._
-* [WellLogAcquisition.1.0.0](master-data/WellLogAcquisition.1.0.0.md) &mdash; _A well log acquisition project includes the mobilization of resources i.e. financial, equipment and people, to the well site to conduct a well logging activity and acquisition of well log information. May be referred to as a Logging Job._
 * [WellPlanningWell.1.1.0](master-data/WellPlanningWell.1.1.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
 * [WellPlanningWellbore.1.1.0](master-data/WellPlanningWellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 
@@ -261,7 +274,7 @@ Total number of schemas in this group-type: 64
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 428
+Total number of schemas in this group-type: 430
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -275,7 +288,7 @@ Total number of schemas in this group-type: 428
 * [AdditiveRole.1.0.0](reference-data/AdditiveRole.1.0.0.md) &mdash; _The chief purpose or reason for adding a substance to a fluid used in a downhole operation._ **(PPDM governed)**
 * [AdditiveType.1.0.1](reference-data/AdditiveType.1.0.1.md) &mdash; _A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid._ **(PPDM governed)**
 * [AddressType.1.0.0](reference-data/AddressType.1.0.0.md) &mdash; _Descriptive phrase that classifies the address type (HomeAddress, BusinessAddress, BillingAddress, ShippingAddress)._
-* [AgreementType.1.0.0](reference-data/AgreementType.1.0.0.md) &mdash; _A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties._ **(PPDM governed)**
+* [AgreementType.1.0.1](reference-data/AgreementType.1.0.1.md) &mdash; _A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties._ **(PPDM governed)**
 * [AirborneClearanceMethod.1.0.0](reference-data/AirborneClearanceMethod.1.0.0.md) &mdash; _The airborne survey ground clearance method, for example, constant or drape._
 * [AirborneInstrumentation.1.0.0](reference-data/AirborneInstrumentation.1.0.0.md) &mdash; _The instruments or equipment used to measure the specified flying height. This can be one or several different types of equipment, for example, laser scanner, GPS, radar altimeter._
 * [AliasNameType.1.0.0](reference-data/AliasNameType.1.0.0.md) &mdash; _Used to describe the type of name aliases._
@@ -284,7 +297,7 @@ Total number of schemas in this group-type: 428
 * [AnisotropyType.1.0.0](reference-data/AnisotropyType.1.0.0.md) &mdash; _Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HTI, TTI, Orthorhombic._
 * [AnnularFluidType.1.0.0](reference-data/AnnularFluidType.1.0.0.md) &mdash; _Type of fluid in wellbore at time of perforation job._
 * [AquiferStrengthType.1.0.0](reference-data/AquiferStrengthType.1.0.0.md) &mdash; _A classification of how well an aquifer delivers recharge water to the reservoir. It also refers to how well the aquifer mitigates the reservoir's normal pressure decline._
-* [ArtefactRole.1.0.0](reference-data/ArtefactRole.1.0.0.md) &mdash; _A representation of some or all of an original product adapted to a purpose._ **(PPDM governed)**
+* [ArtefactRole.1.0.1](reference-data/ArtefactRole.1.0.1.md) &mdash; _A representation of some or all of an original product adapted to a purpose._ **(PPDM governed)**
 * [ArtificialLiftType.1.0.0](reference-data/ArtificialLiftType.1.0.0.md) &mdash; _Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',..._
 * [AssessedDecisionQuality.1.0.0](reference-data/AssessedDecisionQuality.1.0.0.md) &mdash; _It is a measure of how well a decision is made, taking into account factors such as the information available, the logic applied, and the potential consequences._
 * [AuthorityType.1.0.0](reference-data/AuthorityType.1.0.0.md) &mdash; _The type of authority given to a business associate, often an employee of a company. Authority may be extended for purchase authorizations, to sign contracts or to enter into negotiations etc._
@@ -339,7 +352,7 @@ Total number of schemas in this group-type: 428
 * [CollectionPurpose.1.0.0](reference-data/CollectionPurpose.1.0.0.md) &mdash; _A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar._
 * [ColumnBasedTableType.1.1.0](reference-data/ColumnBasedTableType.1.1.0.md) &mdash; _ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types._
 * [ColumnShapeType.1.0.0](reference-data/ColumnShapeType.1.0.0.md) &mdash; _An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal._
-* [CompressionMethodType.1.0.0](reference-data/CompressionMethodType.1.0.0.md) &mdash; _A scheme for packing data into a smaller digital space._ **(PPDM governed)**
+* [CompressionMethodType.1.0.1](reference-data/CompressionMethodType.1.0.1.md) &mdash; _A scheme for packing data into a smaller digital space._ **(PPDM governed)**
 * [ContactRoleType.1.0.0](reference-data/ContactRoleType.1.0.0.md) &mdash; _Role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer._
 * [ContractorType.1.0.0](reference-data/ContractorType.1.0.0.md) &mdash; _The role of a contractor providing services, such as Recording, Line Clearing, Positioning, Data Processing._
 * [ConventionalCoreType.1.0.1](reference-data/ConventionalCoreType.1.0.1.md) &mdash; _An interval of rock core extracted from the bottom of a wellbore._ **(PPDM governed)**
@@ -367,7 +380,7 @@ Total number of schemas in this group-type: 428
 * [DiscoverabilityBySearch.1.0.0](reference-data/DiscoverabilityBySearch.1.0.0.md) &mdash; _The enumeration of different levels of query discoverability from simple queries, flattened array queries, nested array queries or no discoverability at all (no-indexed arrays of objects)._
 * [DiscretisationSchemeType.1.0.0](reference-data/DiscretisationSchemeType.1.0.0.md) &mdash; _Describes geometrically where in a discretised cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell._
 * [DispositionType.1.0.0](reference-data/DispositionType.1.0.0.md) &mdash; _Describes the interim or final stages of movement, or use, of product within the value stream._
-* [DocumentType.1.0.0](reference-data/DocumentType.1.0.0.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._ **(PPDM governed)**
+* [DocumentType.1.0.1](reference-data/DocumentType.1.0.1.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._ **(PPDM governed)**
 * [DomainType.1.0.0](reference-data/DomainType.1.0.0.md) &mdash; _The vertical domain type of models, interpretations and representations._
 * [DowntimeComponentType.1.0.0](reference-data/DowntimeComponentType.1.0.0.md) &mdash; _Identifies the "Where" condition of the downtime event; i.e. which component of the system was affected? The downtime component values are further sorted into Surface and Subsurface components_
 * [DowntimeEventStatus.1.0.0](reference-data/DowntimeEventStatus.1.0.0.md) &mdash; _Specifies the downtime event status, such as is 'suspended' or 'complete'._
@@ -465,7 +478,7 @@ Total number of schemas in this group-type: 428
 * [MudTracerType.1.0.1](reference-data/MudTracerType.1.0.1.md) &mdash; _A mud-additive with a unique signature or traceability to help understand mud-movement and/or contamination in subsequent rock, fluid, and subsurface tests._
 * [OAuth2FlowType.1.0.0](reference-data/OAuth2FlowType.1.0.0.md) &mdash; _Flows, or grants, supported within the OAuth 2.0 authorization framework._
 * [ObjectiveType.1.0.0](reference-data/ObjectiveType.1.0.0.md) &mdash; _Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion._
-* [ObligationType.1.0.0](reference-data/ObligationType.1.0.0.md) &mdash; _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._ **(PPDM governed)**
+* [ObligationType.1.0.1](reference-data/ObligationType.1.0.1.md) &mdash; _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._ **(PPDM governed)**
 * [OfficeType.1.0.0](reference-data/OfficeType.1.0.0.md) &mdash; _A list specifying the kind of office such as  branch office, head office, laboratory, etc._
 * [OperatingEnvironment.1.0.0](reference-data/OperatingEnvironment.1.0.0.md) &mdash; _The geographic environment in which operations occur or data is collected._ **(PPDM governed)**
 * [OrderingCriteriaType.1.0.0](reference-data/OrderingCriteriaType.1.0.0.md) &mdash; _Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation_
@@ -509,8 +522,8 @@ Total number of schemas in this group-type: 428
 * [PPFGCurveProcessingType.1.0.0](reference-data/PPFGCurveProcessingType.1.0.0.md) &mdash; _Describes the level of processing each PPFG curve went through_
 * [PPFGCurveTransformModelType.1.0.0](reference-data/PPFGCurveTransformModelType.1.0.0.md) &mdash; _Name of the empirical calibrated model used for pressure calculation from a petrophysical curve (sonic or resistivity logs) - such as "Eaton" and  "Bowers",... _
 * [PreferredSchemaVersion.1.0.0](reference-data/PreferredSchemaVersion.1.0.0.md) &mdash; _A configuration record to identify a minimum, maximum and a preferred schema version for a given schema kind fragment defined by major version number, e.g., `osdu:wks:group-type--EntityType:2.`. This kind fragment is the `data.Code` and part of the `id`  of the reference-data--PreferredSchemaVersion record._
-* [PressureMeasurementType.1.0.0](reference-data/PressureMeasurementType.1.0.0.md) &mdash; _The enumeration for PressureMeasurement types like Ambient or Overburden._
-* [ProcessingParameterType.1.0.0](reference-data/ProcessingParameterType.1.0.0.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_ **(PPDM governed)**
+* [PressureMeasurementType.1.0.1](reference-data/PressureMeasurementType.1.0.1.md) &mdash; _The actual or theoretical pressure conditions applied to a rock or fluid sample during an experiment._ **(PPDM governed)**
+* [ProcessingParameterType.1.0.1](reference-data/ProcessingParameterType.1.0.1.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_ **(PPDM governed)**
 * [ProductionPropertyType.1.0.0](reference-data/ProductionPropertyType.1.0.0.md) &mdash; _The kind of quantity being recorded for a product._
 * [ProductKind.1.0.0](reference-data/ProductKind.1.0.0.md) &mdash; _The kind of fluid or substance values are recorded for._
 * [ProjectRole.1.0.0](reference-data/ProjectRole.1.0.0.md) &mdash; _The role of an individual supporting a Project, such as Project Manager, Party Chief, Client Representative, Senior Observer._
@@ -520,7 +533,7 @@ Total number of schemas in this group-type: 428
 * [PropertyType.1.0.0](reference-data/PropertyType.1.0.0.md) &mdash; _PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy of properties linked to the Energistics UnitQuantity/UnitOfMeasure._
 * [ProspectType.1.1.0](reference-data/ProspectType.1.1.0.md) &mdash; _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._ **(PPDM governed)**
 * [PumpOpType.1.0.0](reference-data/PumpOpType.1.0.0.md) &mdash; _Type of pump operations performed in the operations report_
-* [QualitativeSpatialAccuracyType.1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md) &mdash; _The level of confidence that the spatial feature is correctly located._ **(PPDM governed)**
+* [QualitativeSpatialAccuracyType.1.0.1](reference-data/QualitativeSpatialAccuracyType.1.0.1.md) &mdash; _The level of confidence that the spatial feature is correctly located._ **(PPDM governed)**
 * [QualityAssessmentMethod.1.0.0](reference-data/QualityAssessmentMethod.1.0.0.md) &mdash; _Platform-known assessment method types with their descriptions._
 * [QualityAssessmentState.1.0.0](reference-data/QualityAssessmentState.1.0.0.md) &mdash; _A reference value capturing Quality assessments: Passed, Failed, Error or Unevaluated._
 * [QualityDataRule.1.1.1](reference-data/QualityDataRule.1.1.1.md) &mdash; _~~DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule~~_
@@ -607,6 +620,16 @@ Total number of schemas in this group-type: 428
 * [SpatialGeometryType.1.0.0](reference-data/SpatialGeometryType.1.0.0.md) &mdash; _Used to describe the type of spatial geometries._
 * [SpatialParameterType.1.0.0](reference-data/SpatialParameterType.1.0.0.md) &mdash; _Used to describe the type of spatial parameters._
 * [StandardsOrganisation.1.0.0](reference-data/StandardsOrganisation.1.0.0.md) &mdash; _The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energistics, etc. The main purpose is to define organisations, which provide alias names to reference-data._
+* [StimAdditiveType.1.0.0](reference-data/StimAdditiveType.1.0.0.md) &mdash; _The types of fluid additives that may be added to a Stimulation Fluid._
+* [StimFETestAnalysisMethod.1.0.0](reference-data/StimFETestAnalysisMethod.1.0.0.md) &mdash; _The analysis methods used in a Fluid Efficiency Test for a Stimulation Job Pumping Diagnostic Session._
+* [StimFlowPathType.1.0.0](reference-data/StimFlowPathType.1.0.0.md) &mdash; _The fluid flow path type used during a Stimulation Job which describes how where fluid is pumped from surface to the stimulated interval._
+* [StimJobDiversionMethod.1.0.0](reference-data/StimJobDiversionMethod.1.0.0.md) &mdash; _The Diversion Method used within a Stimulation Stage._
+* [StimJobFluidType.1.0.0](reference-data/StimJobFluidType.1.0.0.md) &mdash; _The Fluid Types and associated Sub-types which may be pumped during a Stimulation Job/Stage._
+* [StimJobStepType.1.0.0](reference-data/StimJobStepType.1.0.0.md) &mdash; _The pumping schedule Step Type that may be performed within a Simulation Stage._
+* [StimJobType.1.0.0](reference-data/StimJobType.1.0.0.md) &mdash; _Stimulation Job Types and associated Sub-types._
+* [StimMaterialType.1.0.0](reference-data/StimMaterialType.1.0.0.md) &mdash; _The types of materials that may be pumped during a Stimulation Job/Stage._
+* [StimPIDXCommodityCode.1.0.0](reference-data/StimPIDXCommodityCode.1.0.0.md) &mdash; _PIDX Commodity Codes associated to a Stimulation Job._
+* [StimProppantAgentType.1.0.0](reference-data/StimProppantAgentType.1.0.0.md) &mdash; _The types of proppant used within a Stimulation Job/Stage._
 * [StratigraphicColumnRankUnitType.1.1.0](reference-data/StratigraphicColumnRankUnitType.1.1.0.md) &mdash; _The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right)._
 * [StratigraphicColumnValidityAreaType.1.0.0](reference-data/StratigraphicColumnValidityAreaType.1.0.0.md) &mdash; _Member where the custom stratigraphic column has been produced._
 * [StratigraphicRoleType.1.0.0](reference-data/StratigraphicRoleType.1.0.0.md) &mdash; _The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic, etc._
@@ -676,15 +699,7 @@ Total number of schemas in this group-type: 428
 * [WellLicenseViolationResolutionMethodClass.1.0.0](reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md) &mdash; _A classification of kinds of violations. This is a broad grouping of violations that can be used for metrics and other analysis._
 * [WellLicenseViolationResolutionMethodType.1.0.0](reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md) &mdash; _The method by which a license violation has been resolved._
 * [WellLicenseViolationType.1.0.0](reference-data/WellLicenseViolationType.1.0.0.md) &mdash; _The type of violation of a license that is being recorded. Can be as simple as failure to submit necessary reports or something more difficult such as improper procedures._
-* [WellLogClass.1.0.0](reference-data/WellLogClass.1.0.0.md) &mdash; _Enter a meaningful description for WellLogClass._
-* [WellLogDirection.1.0.0](reference-data/WellLogDirection.1.0.0.md) &mdash; _Enter a meaningful description for WellLogDirection._
-* [WellLogFlowingCondition.1.0.0](reference-data/WellLogFlowingCondition.1.0.0.md) &mdash; _Enter a meaningful description for WellLogFlowingCondition._
-* [WellLogHoleType.1.0.0](reference-data/WellLogHoleType.1.0.0.md) &mdash; _Enter a meaningful description for WellLogHoleType._
-* [WellLogMethod.1.0.0](reference-data/WellLogMethod.1.0.0.md) &mdash; _A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool._
-* [WellLogPassType.1.0.0](reference-data/WellLogPassType.1.0.0.md) &mdash; _Enter a meaningful description for WellLogPassType._
 * [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md) &mdash; _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._
-* [WellLogToolClass.1.0.0](reference-data/WellLogToolClass.1.0.0.md) &mdash; _A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS)._
-* [WellLogToolCode.1.0.0](reference-data/WellLogToolCode.1.0.0.md) &mdash; _A reference value list of well log tool codes and associated information, including LogCurveType references typically expected to be present._
 * [WellProductType.1.0.0](reference-data/WellProductType.1.0.0.md) &mdash; _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._ **(PPDM governed)**
 * [WellRole.1.0.0](reference-data/WellRole.1.0.0.md) &mdash; _Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well’s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle._ **(PPDM governed)**
 * [WellSiteProductType.1.0.0](reference-data/WellSiteProductType.1.0.0.md) &mdash; _Type of product produced in context of the well site._
@@ -709,7 +724,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 74
+Total number of schemas in this group-type: 75
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -768,6 +783,8 @@ Total number of schemas in this group-type: 74
 * [SeismicLineGeometry.1.2.0](work-product-component/SeismicLineGeometry.1.2.0.md) &mdash; _The 2D processing geometry of a 2D seismic line.  This is not the navigation (acquisition surface geometry). The fully sampled geometry is contained in the work product component's file.  This shows the relationship between CMP, X, Y, and station label. The ends and bends version for mapping purposes is in the work product component's spatial area.  The Name universal property is essential for describing the Line Name._
 * [SeismicTraceData.1.5.1](work-product-component/SeismicTraceData.1.5.1.md) &mdash; _A single logical dataset containing seismic samples._
 * [SoilGasMonitoring.1.1.0](work-product-component/SoilGasMonitoring.1.1.0.md) &mdash; _Soil Gas Monitoring is a type of environmental monitoring. Environment monitoring consists of tools, techniques and processes designed to observe an environment and characterise its quality for the purpose of accurately quantifying the impact an activity has on an environment. Other environmental monitoring types or techniques include air, water, contamination and erosion monitoring. And data is typically comprised of baseline and subsequent temporal data sets._
+* [StimulationJob.1.0.0](work-product-component/StimulationJob.1.0.0.md) &mdash; _Parent object for all the information for one Frac / Stimulation Job within a Well/Wellbore. A Stimulation Job can be associated to one or more Stimulation Stages with each Stage having one or more Job Steps._
+* [StimulationStage.1.0.0](work-product-component/StimulationStage.1.0.0.md) &mdash; _A Stage treated during a Stimulation Job._
 * [StratigraphicColumn.1.2.0](work-product-component/StratigraphicColumn.1.2.0.md) &mdash; _Representation describing the vertical location of rock units in a particular area_
 * [StratigraphicColumnRankInterpretation.1.3.0](work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md) &mdash; _A global hierarchy containing an ordered list of stratigraphic unit interpretations_
 * [StratigraphicUnitInterpretation.1.3.0](work-product-component/StratigraphicUnitInterpretation.1.3.0.md) &mdash; _One of potentially many boundary interpretations as a single consistent description of a local boundary feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members._
@@ -783,8 +800,7 @@ Total number of schemas in this group-type: 74
 * [WellboreMarkerSet.1.4.0](work-product-component/WellboreMarkerSet.1.4.0.md) &mdash; _Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops._
 * [WellboreTrajectory.1.3.0](work-product-component/WellboreTrajectory.1.3.0.md) &mdash; _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._
 * [WellFluidsReport.2.0.0](work-product-component/WellFluidsReport.2.0.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured via data.Artefacts[]._
-* [WellLog.1.5.0](work-product-component/WellLog.1.5.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
-* [WellLogProcessing.1.0.0](work-product-component/WellLogProcessing.1.0.0.md) &mdash; _The well log processing object captures the inputs, outputs and parameters of a well log processing workflow.Inputs typically consist of direct well log measurements and the outputs derived or interpreted data.For example, neutron and density log inputs with the output of a porosity log._
+* [WellLog.1.4.0](work-product-component/WellLog.1.4.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
 * [WellMAASP.1.0.0](work-product-component/WellMAASP.1.0.0.md) &mdash; _Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._
 * [WellOperationsReport.2.0.0](work-product-component/WellOperationsReport.2.0.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._
 

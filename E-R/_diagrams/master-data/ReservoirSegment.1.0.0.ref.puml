@@ -62,6 +62,9 @@ ReportingEntityID
 class "ReservoirEstimatedVolumes" <<work-product-component>> {
 ParentObjectID
 }
+class "StimulationStage" <<work-product-component>> {
+ReservoirSegmentID
+}
 }
 "Abstract" -->  "ReservoirSegment"
 "MasterData" -->  "ReservoirSegment"

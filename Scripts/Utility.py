@@ -318,6 +318,9 @@ class Utility(object):
             state[Utility.__MILESTONE_LAST_DATE] = last_date
         if Utility.__is_milestone_state_ok(state):
             Constants.MILESTONE_STATE = state
+            Constants.MILESTONE_NEXT_NAME = next_name
+            Constants.MILESTONE_NEXT_TAG = next_tag
+            Constants.MILESTONE_LAST_DATE = last_date
             Utility.save_json(Constants.MILESTONE_STATE, Constants.MILESTONE_STATE_FILE)
 
     @staticmethod

@@ -347,6 +347,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "SampleOrientationType"
   },
+  "Sample Pressure Measurement Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "PressureMeasurementType"
+  },
   "Saturation Method": {
     "AliasName": "PPDM List Name",
     "OSDU": "SaturationMethodType"

@@ -2,36 +2,37 @@
 
 # List of PPDM Governed Reference Value Lists
 
-Total number of PPDM governed reference value lists: 55.
+Total number of PPDM governed reference value lists: 56.
 
 * [AdditiveRole.1.0.0](reference-data/AdditiveRole.1.0.0.md) &mdash; _The chief purpose or reason for adding a substance to a fluid used in a downhole operation._
 * [AdditiveType.1.0.1](reference-data/AdditiveType.1.0.1.md) &mdash; _A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid._
-* [AgreementType.1.0.0](reference-data/AgreementType.1.0.0.md) &mdash; _A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties._
-* [ArtefactRole.1.0.0](reference-data/ArtefactRole.1.0.0.md) &mdash; _A representation of some or all of an original product adapted to a purpose._
+* [AgreementType.1.0.1](reference-data/AgreementType.1.0.1.md) &mdash; _A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties._
+* [ArtefactRole.1.0.1](reference-data/ArtefactRole.1.0.1.md) &mdash; _A representation of some or all of an original product adapted to a purpose._
 * [AzimuthReferenceType.1.0.0](reference-data/AzimuthReferenceType.1.0.0.md) &mdash; _The definition of north in a spatial reference survey. A reference table identifying valid north references used in surveying to define angular measurements_
 * [BasinType.1.0.0](reference-data/BasinType.1.0.0.md) &mdash; _A geologic region where an accumulation of deposited sediments has depressed or is preserved within the crust._
 * [BitType.1.0.2](reference-data/BitType.1.0.2.md) &mdash; _The general type of drilling bit used to create a wellbore interval._
 * [CalculationMethodType.1.0.0](reference-data/CalculationMethodType.1.0.0.md) &mdash; _The method to calculate a wellbore path from the discrete station measurements of a wellbore directional survey._
-* [CompressionMethodType.1.0.0](reference-data/CompressionMethodType.1.0.0.md) &mdash; _A scheme for packing data into a smaller digital space._
+* [CompressionMethodType.1.0.1](reference-data/CompressionMethodType.1.0.1.md) &mdash; _A scheme for packing data into a smaller digital space._
 * [ConventionalCoreType.1.0.1](reference-data/ConventionalCoreType.1.0.1.md) &mdash; _An interval of rock core extracted from the bottom of a wellbore._
 * [CorePreservationType.1.0.1](reference-data/CorePreservationType.1.0.1.md) &mdash; _The technique to preserve or stabilize the core sample on removal from the core barrel or at the time of sample extraction._
 * [DataRuleDimensionType.1.0.0](reference-data/DataRuleDimensionType.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
-* [DocumentType.1.0.0](reference-data/DocumentType.1.0.0.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._
+* [DocumentType.1.0.1](reference-data/DocumentType.1.0.1.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._
 * [FacilityStateType.1.0.0](reference-data/FacilityStateType.1.0.0.md) &mdash; _Life Cycle [Facility State Type] is a set of major phases that are significant to regulators and/or business stakeholders. Life Cycle may apply to a well or its components [or other facility]._
 * [GrainDensityMeasurementType.1.0.1](reference-data/GrainDensityMeasurementType.1.0.1.md) &mdash; _The type of measurement used to calculate the mass of solid material within a sample relative to the volume of the sample._
 * [ImageLightingCondition.1.0.1](reference-data/ImageLightingCondition.1.0.1.md) &mdash; _The light used to illuminate a rock sample._
 * [LaheeClass.1.0.0](reference-data/LaheeClass.1.0.0.md) &mdash; _A traditional, commonly accepted, scheme to categorize wells by the general degree of risk assumed by the operator at the time of drilling._
 * [MarkerType.1.0.1](reference-data/MarkerType.1.0.1.md) &mdash; _Type of stratigraphic body for which a geologist picks a wellbore intersection depth._
-* [ObligationType.1.0.0](reference-data/ObligationType.1.0.0.md) &mdash; _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._
+* [ObligationType.1.0.1](reference-data/ObligationType.1.0.1.md) &mdash; _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._
 * [OperatingEnvironment.1.0.0](reference-data/OperatingEnvironment.1.0.0.md) &mdash; _The geographic environment in which operations occur or data is collected._
 * [OrganisationType.1.0.0](reference-data/OrganisationType.1.0.0.md) &mdash; _A general category of an enterprise,  government or other industrial group._
 * [PerforationGunPhasingType.1.0.1](reference-data/PerforationGunPhasingType.1.0.1.md) &mdash; _The angle between shots of a well perforation tool._
 * [PermeabilityMeasurementType.1.0.1](reference-data/PermeabilityMeasurementType.1.0.1.md) &mdash; _The method used in routine core analysis to measure the ability of gas or fluid to flow through a sample._
 * [PlayType.1.0.0](reference-data/PlayType.1.0.0.md) &mdash; _Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir._
 * [PorosityMeasurementType.1.0.1](reference-data/PorosityMeasurementType.1.0.1.md) &mdash; _The method of porosity measurement used to determine basic rock properties by routine core analysis (RCA) and crushed rock analysis. Not for special core analysis._
-* [ProcessingParameterType.1.0.0](reference-data/ProcessingParameterType.1.0.0.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_
+* [PressureMeasurementType.1.0.1](reference-data/PressureMeasurementType.1.0.1.md) &mdash; _The actual or theoretical pressure conditions applied to a rock or fluid sample during an experiment._
+* [ProcessingParameterType.1.0.1](reference-data/ProcessingParameterType.1.0.1.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_
 * [ProspectType.1.1.0](reference-data/ProspectType.1.1.0.md) &mdash; _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._
-* [QualitativeSpatialAccuracyType.1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md) &mdash; _The level of confidence that the spatial feature is correctly located._
+* [QualitativeSpatialAccuracyType.1.0.1](reference-data/QualitativeSpatialAccuracyType.1.0.1.md) &mdash; _The level of confidence that the spatial feature is correctly located._
 * [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value._
 * [SampleOrientationType.1.0.1](reference-data/SampleOrientationType.1.0.1.md) &mdash; _The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path._
 * [SaturationMethodType.1.0.1](reference-data/SaturationMethodType.1.0.1.md) &mdash; _The method used to measure water saturation in routine core analysis._

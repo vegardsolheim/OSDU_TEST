@@ -261,6 +261,7 @@ afswi
 aftc
 aftd
 afterflow
+afterflush
 aftf
 aftl
 aftn
@@ -270,6 +271,7 @@ agc
 agcc
 agd
 agdt
+agglomerated
 aggradational
 agit
 agma
@@ -494,6 +496,7 @@ anch
 anco
 anderdrift
 andergauge
+andor
 andorra
 anec
 anelasticity
@@ -1313,8 +1316,10 @@ binset
 biochronozone
 biocide
 bioclastic
+bioclogging
 biodegraded
 bioevent
+biofilms
 biogeneous
 biomediation
 biostrat
@@ -2735,7 +2740,10 @@ crosscorrelation
 crossflow
 crossline
 crosslines
+crosslinked
 crosslinker
+crosslinkers
+crosslinking
 crossplot
 crossvariance
 crosswell
@@ -3323,6 +3331,7 @@ deghosted
 degk
 dekametre
 dekanewton
+deklerk
 delamination
 delectric
 delimited
@@ -3493,6 +3502,7 @@ dhmtrspd
 dhp
 dhpr
 dhsnr
+dhst
 dhstat
 dhtemp
 dhtn
@@ -5031,6 +5041,7 @@ fdcda
 fdcdl
 fdcls
 fdcss
+fdd
 fddl
 fddp
 fddr
@@ -5076,6 +5087,7 @@ fedo
 feedpipe
 fef
 fegf
+feldspars
 feldspathic
 felsic
 feml
@@ -5406,7 +5418,9 @@ fnin
 fnor
 fnr
 fnt
+fnu
 fnvo
+foamer
 foan
 foff
 fofok
@@ -5432,6 +5446,7 @@ formate
 formatebrine
 formatin
 formationdensity
+formazin
 formpres
 formprqual
 formprsrc
@@ -5534,6 +5549,9 @@ fq
 fqtd
 fr
 frac
+fracced
+fraccing
+fracs
 fractionated
 fractionation
 frad
@@ -5848,6 +5866,7 @@ gdev
 gdfa
 gdgrv
 gdim
+gdk
 gdmd
 gdmn
 gdms
@@ -5859,6 +5878,7 @@ gdtmp
 gdts
 gdv
 gearhart
+geertsma
 gelasian
 gelation
 gellant
@@ -7286,6 +7306,7 @@ inductance
 inductively
 indvar
 indx
+inefficiently
 inel
 inelasic
 inelastic
@@ -7375,6 +7396,7 @@ interfingering
 interfingers
 intergranular
 interlaminated
+intermolecular
 interoperability
 interp
 interpolated
@@ -7507,6 +7529,7 @@ isfaplt
 isfaslist
 isfl
 isfq
+isip
 isk
 islt
 ismpsumlist
@@ -7833,6 +7856,7 @@ kpam
 kppm
 kppos
 kppres
+kprime
 kprm
 kpsi
 kpsm
@@ -7845,10 +7869,12 @@ krevyakinskian
 krg
 kro
 kroc
+krumbein
 krw
 krx
 krxx
 ks
+ksat
 ksdr
 ksea
 ksi
@@ -9832,10 +9858,13 @@ noiser
 noiz
 nolte
 nomthk
+nonacidic
+nonalkaline
 nonane
 nondisclosure
 nonemulsified
 nonemulsifier
+nonflammable
 nonhydrocarbon
 noninvaded
 nonionic
@@ -9905,6 +9934,7 @@ npor
 npr
 npra
 nprex
+nprime
 npsfm
 npsi
 npsim
@@ -10303,6 +10333,7 @@ overbank
 overbody
 overcut
 overdriving
+overflush
 overlain
 overlie
 overpressured
@@ -10837,6 +10868,7 @@ picotesla
 picovolt
 picowatt
 picoweber
+pidx
 piecewise
 pife
 pifl
@@ -11060,6 +11092,7 @@ porhle
 porhme
 porhse
 porid
+porosimetry
 porosities
 porper
 porpl
@@ -11353,6 +11386,7 @@ pronys
 propeff
 proportioning
 proppant
+proppants
 proprietorship
 proscriptive
 protectexistingwellsandflowlines
@@ -12112,6 +12146,7 @@ qud
 quetzal
 quicklook
 quiescent
+quiescently
 quik
 qul
 qura
@@ -14183,6 +14218,7 @@ shsc
 shsp
 sht
 shtm
+shtml
 shtn
 shutin
 shvd
@@ -14247,6 +14283,7 @@ sincl
 sinemurian
 singlestringcompletionrunotheractivities
 sinian
+sintered
 sinusoidal
 sirt
 sisa
@@ -14292,6 +14329,7 @@ slgn
 slickline
 slicklinerunotheractivities
 slimhole
+slickwater
 slimkone
 slir
 slk
@@ -14299,6 +14337,7 @@ sll
 slm
 sloani
 slos
+sloss
 slovakia
 slovenia
 slownesses
@@ -16450,6 +16489,7 @@ usam
 usbi
 usbm
 usec
+usepa
 usez
 usf
 usfl
@@ -16961,6 +17001,7 @@ wdol
 wdp
 wds
 wdsp
+weaklink
 wellbore
 wellbores
 welleye
@@ -17327,6 +17368,7 @@ xiwa
 xj
 xl
 xline
+xlinked
 xlot
 xlq
 xls

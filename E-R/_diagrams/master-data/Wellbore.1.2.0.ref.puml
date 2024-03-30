@@ -187,6 +187,12 @@ WellboreID
 class "SoilGasMonitoring" <<work-product-component>> {
 WellboreIDs[]
 }
+class "StimulationJob" <<work-product-component>> {
+WellboreID
+}
+class "StimulationStage" <<work-product-component>> {
+WellboreID
+}
 class "WellFluidsReport" <<work-product-component>> {
 WellboreID
 }

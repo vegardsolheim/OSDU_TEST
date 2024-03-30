@@ -40,7 +40,9 @@
               "SamplingStart",
               "SamplingStop",
               "Curves[].TopDepth",
-              "Curves[].BaseDepth"
+              "Curves[].BaseDepth",
+              "SeismicReferenceElevation.VerticalMeasurement",
+              "VerticalMeasurement.VerticalMeasurement"
             ]
           }
         ],
@@ -95,7 +97,17 @@
             "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
             "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
             "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5715:",
-            "VerticalMeasurementDescription": "\"mean sea level\""
+            "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
+            "VerticalMeasurementDescription": "Zero time reference: Mean sea level"
+          },
+          "VerticalMeasurement": {
+            "VerticalMeasurement": 22.0,
+            "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KellyBushing:",
+            "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
+            "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+            "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5715:",
+            "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
+            "VerticalMeasurementDescription": "Zero depth point for TVD."
           },
           "IsRegular": false
         },

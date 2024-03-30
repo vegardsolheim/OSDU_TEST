@@ -60,11 +60,20 @@
 
 ## reference-data Group Type
 
+* [Migration from osdu:wks:reference-data--AgreementType:1.0.0 &rarr; osdu:wks:reference-data--AgreementType:1.0.1](reference-data--AgreementType.1.0.0.md)
+* [Migration from osdu:wks:reference-data--ArtefactRole:1.0.0 &rarr; osdu:wks:reference-data--ArtefactRole:1.0.1](reference-data--ArtefactRole.1.0.0.md)
+* [Migration from osdu:wks:reference-data--CompressionMethodType:1.0.0 &rarr; osdu:wks:reference-data--CompressionMethodType:1.0.1](reference-data--CompressionMethodType.1.0.0.md)
+* [Migration from osdu:wks:reference-data--DocumentType:1.0.0 &rarr; osdu:wks:reference-data--DocumentType:1.0.1](reference-data--DocumentType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0](reference-data--ExternalUnitOfMeasure.1.0.0.md)
 * [Content change in osdu:wks:reference-data--FluidContactType:1.0.0](reference-data--FluidContactType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--HeaderKeyName:1.0.0](reference-data--HeaderKeyName.1.0.0.md)
-* [Content change in osdu:wks:reference-data--LogCurveType:1.1.0](reference-data--LogCurveType.1.1.0.md)
+* [Migration from osdu:wks:reference-data--ObligationType:1.0.0 &rarr; osdu:wks:reference-data--ObligationType:1.0.1](reference-data--ObligationType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data--PreferredSchemaVersion.1.0.0.md)
+* [Migration from osdu:wks:reference-data--PressureMeasurementType:1.0.0 &rarr; osdu:wks:reference-data--PressureMeasurementType:1.0.1](reference-data--PressureMeasurementType.1.0.0.md)
+* [Migration from osdu:wks:reference-data--ProcessingParameterType:1.0.0 &rarr; osdu:wks:reference-data--ProcessingParameterType:1.0.1](reference-data--ProcessingParameterType.1.0.0.md)
+* [Migration from osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0 &rarr; osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.1](reference-data--QualitativeSpatialAccuracyType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
+* [Content change in osdu:wks:reference-data--SchemaFormatType:1.0.0](reference-data--SchemaFormatType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeChain:1.0.0](reference-data--SchemaUpgradeChain.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](reference-data--SchemaUpgradeSpecification.1.0.0.md)
 * [Content change in osdu:wks:reference-data--WellboreOpeningType:1.0.0](reference-data--WellboreOpeningType.1.0.0.md)
@@ -76,7 +85,6 @@
 ## work-product-component Group Type
 
 * [Migration from osdu:wks:work-product-component--CementJob:1.1.0 &rarr; osdu:wks:work-product-component--CementJob:1.2.0](work-product-component--CementJob.1.1.0.md)
-* [Migration from osdu:wks:work-product-component--WellLog:1.4.0 &rarr; osdu:wks:work-product-component--WellLog:1.5.0](work-product-component--WellLog.1.4.0.md)
 
 ---
 

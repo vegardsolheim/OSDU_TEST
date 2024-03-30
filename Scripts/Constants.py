@@ -247,6 +247,10 @@ class Constants(object):
     # exceptional reference-value workbook
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     ALL_REFERENCE_VALUES_WB = 'AllReferenceValues.xlsx'
+    ALL_REFERENCE_VALUES_WB_PATH = str(os.path.join(SCHEMA_ROOT, REFERENCE_VALUES, *MANIFESTS_FOLDER,
+                                                    ALL_REFERENCE_VALUES_WB))
+    ALL_ENTITIES_PROPERTIES_WB = 'AllEntitiesProperties.xlsx'
+    ALL_ENTITIES_PROPERTIES_WB_PATH = str(os.path.join(SCHEMA_ROOT, *ER_FOLDER, ALL_ENTITIES_PROPERTIES_WB))
     # Exception property names
     JOLT_CONFIGURATIONS = 'JoltConfigurations'
     EXPECTED = 'ExpectedResults'

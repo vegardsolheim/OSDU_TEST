@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# AbstractDataset [Status: Pending]
+# AbstractDataset [Status: Accepted]
 Schema fragment holding properties common for all datasets.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractDataset:1.0.1`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23.1, tag v0.26.1
 * **Migration Guide (M23.1)** [`osdu:wks:AbstractDataset:1.0.0` &rarr; `osdu:wks:AbstractDataset:1.0.1`](../../Guides/MigrationGuides/M23.1/abstract--AbstractDataset.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractDataset.1.0.1.xlsx](../../Proposals/abstract/AbstractDataset.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

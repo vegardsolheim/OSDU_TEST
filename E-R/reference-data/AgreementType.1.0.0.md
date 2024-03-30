@@ -11,6 +11,8 @@ A kind of document, record or other publication containing the terms of an agree
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* **Superseded by** &rarr; [`osdu:wks:reference-data--AgreementType:1.0.1`](AgreementType.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--AgreementType:1.0.0` &rarr; `osdu:wks:reference-data--AgreementType:1.0.1`](../../Guides/MigrationGuides/M23.1/reference-data--AgreementType.1.0.0.md)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--AgreementType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--AgreementType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--AgreementType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--AgreementType.1.0.0.md)
 * Link to &rarr; [Authoring Schema AgreementType.1.0.0.json](../../Authoring/reference-data/AgreementType.1.0.0.json)
@@ -131,11 +133,12 @@ A kind of document, record or other publication containing the terms of an agree
 
 # Reference Values for AgreementType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--AgreementType:1.0.1`.
 * Status: Published by PPDM
-* Governance: LOCAL, governed by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Agreement Type**", PPDM List Name "**Contract Type**", PPDM Table Name "**R_CONT_TYPE**"
 * The table below shows all 80 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [AgreementType](../../ReferenceValues/Manifests/reference-data/LOCAL/AgreementType.1.json).
+* Link to the full reference value manifest for &rarr; [AgreementType](../../ReferenceValues/Manifests/reference-data/OPEN/AgreementType.1.json).
 
 |`id` with prefix `namespace:reference-data--AgreementType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
