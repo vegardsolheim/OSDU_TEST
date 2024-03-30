@@ -553,7 +553,7 @@ class ReferenceValueChanges(object):
 
     @staticmethod
     def __find_community_manifest(community: str, manifest_key: str) -> str:
-        old_manifest_search = f'{manifest_key}.*.json'
+        old_manifest_search = f'{manifest_key}*.json'
         mirror = os.path.join(community, Constants.REFERENCE_VALUES)
         if fns := Utility.find_files(ReferenceValueChanges.__MANIFEST_FOLDERS, mirror, old_manifest_search):
             sorted_files = sorted(fns, key=str.casefold)
