@@ -1255,80 +1255,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::BHFF",
-      "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "BTU per hour per degree fahrenheit per square foot",
-        "ID": "BHFF",
-        "Code": "LIS-LAS::BHFF",
-        "AttributionAuthority": "Schlumberger",
-        "AttributionRevision": "2021-10-08T12:00:00Z",
-        "CoefficientA": 0,
-        "CoefficientB": 5.67826334111349,
-        "CoefficientC": 1,
-        "CoefficientD": 0,
-        "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::HeatTransfer:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
-        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
-        "PersistableReference": "{\"scaleOffset\":{\"scale\":5.67826334111349,\"offset\":0.0},\"symbol\":\"BHFF\",\"baseMeasurement\":{\"ancestry\":\"HeatTransfer\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::BKPA",
-      "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "barrel per kilopascal",
-        "ID": "BKPA",
-        "Code": "LIS-LAS::BKPA",
-        "AttributionAuthority": "Schlumberger",
-        "AttributionRevision": "2021-10-08T12:00:00Z",
-        "CoefficientA": 0,
-        "CoefficientB": 0.000158987304,
-        "CoefficientC": 1,
-        "CoefficientD": 0,
-        "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::VolumePerPressure:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
-        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
-        "PersistableReference": "{\"scaleOffset\":{\"scale\":0.000158987304,\"offset\":0.0},\"symbol\":\"BKPA\",\"baseMeasurement\":{\"ancestry\":\"VolumePerPressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::BR%2FM",
       "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
       "acl": {
@@ -4261,6 +4187,44 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::G%2FCM",
+      "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "gauss per centimeter",
+        "ID": "G/CM",
+        "Code": "LIS-LAS::G/CM",
+        "AttributionAuthority": "Schlumberger",
+        "AttributionRevision": "2021-10-08T12:00:00Z",
+        "CoefficientA": 0,
+        "CoefficientB": 0.01,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::MagneticFluxDensityPerLength:",
+        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
+        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
+        "PersistableReference": "{\"scaleOffset\":{\"scale\":0.01,\"offset\":0.0},\"symbol\":\"G/CM\",\"baseMeasurement\":{\"ancestry\":\"MagneticFluxDensityPerLength\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gauss%2Fcm:",
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::G%2FS",
       "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
       "acl": {
@@ -6545,13 +6509,13 @@
         "CoefficientB": 1.163,
         "CoefficientC": 1,
         "CoefficientD": 0,
+        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::JSMC:",
         "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::HeatTransfer:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
+        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:conversion:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":1.163,\"offset\":0.0},\"symbol\":\"KHMC\",\"baseMeasurement\":{\"ancestry\":\"HeatTransfer\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:kHz:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -7582,44 +7546,6 @@
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":0.001,\"offset\":0.0},\"symbol\":\"L\",\"baseMeasurement\":{\"ancestry\":\"Volume\",\"type\":\"UM\"},\"type\":\"USO\"}",
         "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:L:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::L%2FBR",
-      "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "liter per bar",
-        "ID": "L/BR",
-        "Code": "LIS-LAS::L/BR",
-        "AttributionAuthority": "Schlumberger",
-        "AttributionRevision": "2021-10-08T12:00:00Z",
-        "CoefficientA": 0,
-        "CoefficientB": 1e-08,
-        "CoefficientC": 1,
-        "CoefficientD": 0,
-        "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::VolumePerPressure:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
-        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
-        "PersistableReference": "{\"scaleOffset\":{\"scale\":1e-08,\"offset\":0.0},\"symbol\":\"L/BR\",\"baseMeasurement\":{\"ancestry\":\"VolumePerPressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft2:",
         "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
         "CommitDate": "2022-02-05T15:50:17+01:00"
       }
@@ -9537,13 +9463,14 @@
         "CoefficientB": 1,
         "CoefficientC": 1,
         "CoefficientD": 0,
+        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::M3%2FP:",
         "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::VolumePerPressure:",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"M3/P\",\"baseMeasurement\":{\"ancestry\":\"VolumePerPressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
         "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2FPa:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -10834,13 +10761,13 @@
         "CoefficientB": 1.01971621297793e-05,
         "CoefficientC": 1,
         "CoefficientD": 0,
+        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::M3%2FP:",
         "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::VolumePerPressure:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
+        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:conversion:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":1.01971621297793e-05,\"offset\":0.0},\"symbol\":\"MKC2\",\"baseMeasurement\":{\"ancestry\":\"VolumePerPressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg.m:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -10910,13 +10837,14 @@
         "CoefficientB": 0.001,
         "CoefficientC": 1,
         "CoefficientD": 0,
+        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::M3%2FP:",
         "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::VolumePerPressure:",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":0.001,\"offset\":0.0},\"symbol\":\"MKPA\",\"baseMeasurement\":{\"ancestry\":\"VolumePerPressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
         "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2FkPa:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -11830,13 +11758,13 @@
         "CoefficientB": 0.000145037737730209,
         "CoefficientC": 1,
         "CoefficientD": 0,
+        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::M3%2FP:",
         "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::VolumePerPressure:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
+        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:conversion:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":0.000145037737730209,\"offset\":0.0},\"symbol\":\"MPSI\",\"baseMeasurement\":{\"ancestry\":\"VolumePerPressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:mC:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -12942,9 +12870,9 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:corrected:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":79.57747,\"offset\":0.0},\"symbol\":\"OER\",\"baseMeasurement\":{\"ancestry\":\"MagneticFieldStrength\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ohm.m:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Oe:",
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -13663,14 +13591,12 @@
         "CoefficientB": 1,
         "CoefficientC": 1,
         "CoefficientD": 0,
-        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::M3M3:",
         "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::Dimensionless:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:conversion:",
+        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"PH\",\"baseMeasurement\":{\"ancestry\":\"Dimensionless\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:0.01%20lbf%2Fft2:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -14055,44 +13981,6 @@
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":1e-12,\"offset\":0.0},\"symbol\":\"PQ\",\"baseMeasurement\":{\"ancestry\":\"ElectricCharge\",\"type\":\"UM\"},\"type\":\"USO\"}",
         "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:pC:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::PRPA",
-      "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "pico inverse pascal",
-        "ID": "PRPA",
-        "Code": "LIS-LAS::PRPA",
-        "AttributionAuthority": "Schlumberger",
-        "AttributionRevision": "2021-10-08T12:00:00Z",
-        "CoefficientA": 0,
-        "CoefficientB": 1e-12,
-        "CoefficientC": 1,
-        "CoefficientD": 0,
-        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::PA%2FM:",
-        "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::InversePressure:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
-        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
-        "PersistableReference": "{\"scaleOffset\":{\"scale\":1e-12,\"offset\":0.0},\"symbol\":\"PRPA\",\"baseMeasurement\":{\"ancestry\":\"InversePressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
         "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
         "CommitDate": "2022-02-05T15:50:17+01:00"
       }
@@ -15047,13 +14935,13 @@
         "CoefficientB": 1.45037737730209e-10,
         "CoefficientC": 1,
         "CoefficientD": 0,
-        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::RA%2FM:",
+        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::RPA:",
         "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::InversePressure:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
+        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:conversion:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":1.45037737730209e-10,\"offset\":0.0},\"symbol\":\"RPSI\",\"baseMeasurement\":{\"ancestry\":\"InversePressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -17032,13 +16920,13 @@
         "CoefficientB": 1e-06,
         "CoefficientC": 1,
         "CoefficientD": 0,
+        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::RPA:",
         "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::InversePressure:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
+        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:conversion:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":1e-06,\"offset\":0.0},\"symbol\":\"URPA\",\"baseMeasurement\":{\"ancestry\":\"InversePressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:us:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -18682,6 +18570,44 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::BHFF",
+      "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BTU per hour per degree fahrenheit per square foot",
+        "ID": "BHFF",
+        "Code": "LIS-LAS::BHFF",
+        "AttributionAuthority": "Schlumberger",
+        "AttributionRevision": "2021-10-08T12:00:00Z",
+        "CoefficientA": 0,
+        "CoefficientB": 5.67826334111349,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::JSMC:",
+        "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::HeatTransfer:",
+        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:conversion:",
+        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
+        "PersistableReference": "{\"scaleOffset\":{\"scale\":5.67826334111349,\"offset\":0.0},\"symbol\":\"BHFF\",\"baseMeasurement\":{\"ancestry\":\"HeatTransfer\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::BITS",
       "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
       "acl": {
@@ -18717,6 +18643,44 @@
         "PersistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"BITS\",\"baseMeasurement\":{\"ancestry\":\"Dimensionless\",\"type\":\"UM\"},\"type\":\"USO\"}",
         "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
         "CommitDate": "2022-02-05T15:50:17+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::BKPA",
+      "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "barrel per kilopascal",
+        "ID": "BKPA",
+        "Code": "LIS-LAS::BKPA",
+        "AttributionAuthority": "Schlumberger",
+        "AttributionRevision": "2021-10-08T12:00:00Z",
+        "CoefficientA": 0,
+        "CoefficientB": 0.000158987304,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::M3%2FP:",
+        "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::VolumePerPressure:",
+        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:conversion:",
+        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
+        "PersistableReference": "{\"scaleOffset\":{\"scale\":0.000158987304,\"offset\":0.0},\"symbol\":\"BKPA\",\"baseMeasurement\":{\"ancestry\":\"VolumePerPressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -18788,11 +18752,11 @@
         "CoefficientD": 0,
         "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::M3%2FP:",
         "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::VolumePerPressure:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:corrected:",
+        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:conversion:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":2.3059158899985e-05,\"offset\":0.0},\"symbol\":\"BPSI\",\"baseMeasurement\":{\"ancestry\":\"VolumePerPressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -19473,12 +19437,12 @@
         "CoefficientD": 0,
         "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::RAD:",
         "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::PlaneAngle:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:conversion:",
+        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":0.0174532925199433,\"offset\":0.0},\"symbol\":\"DEG\",\"baseMeasurement\":{\"ancestry\":\"PlaneAngle\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:degC:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -19942,44 +19906,6 @@
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
         "PersistableReference": "{\"scaleOffset\":{\"scale\":1.3558179483314,\"offset\":0.0},\"symbol\":\"FLBF\",\"baseMeasurement\":{\"ancestry\":\"Energy\",\"type\":\"UM\"},\"type\":\"USO\"}",
         "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fh:",
-        "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::G%2FCM",
-      "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "gauss per centimeter",
-        "ID": "G/CM",
-        "Code": "LIS-LAS::G/CM",
-        "AttributionAuthority": "Schlumberger",
-        "AttributionRevision": "2021-10-08T12:00:00Z",
-        "CoefficientA": 0,
-        "CoefficientB": 0.01,
-        "CoefficientC": 1,
-        "CoefficientD": 0,
-        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::M2:",
-        "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::MagneticFluxDensityPerLength:",
-        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
-        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
-        "PersistableReference": "{\"scaleOffset\":{\"scale\":0.01,\"offset\":0.0},\"symbol\":\"G/CM\",\"baseMeasurement\":{\"ancestry\":\"MagneticFluxDensityPerLength\",\"type\":\"UM\"},\"type\":\"USO\"}",
         "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
         "CommitDate": "2022-02-05T15:50:17+01:00"
       }
@@ -21344,6 +21270,44 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::L%2FBR",
+      "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "liter per bar",
+        "ID": "L/BR",
+        "Code": "LIS-LAS::L/BR",
+        "AttributionAuthority": "Schlumberger",
+        "AttributionRevision": "2021-10-08T12:00:00Z",
+        "CoefficientA": 0,
+        "CoefficientB": 1e-08,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::M3%2FP:",
+        "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::VolumePerPressure:",
+        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:conversion:",
+        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
+        "PersistableReference": "{\"scaleOffset\":{\"scale\":1e-08,\"offset\":0.0},\"symbol\":\"L/BR\",\"baseMeasurement\":{\"ancestry\":\"VolumePerPressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::LFY",
       "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
       "acl": {
@@ -22000,6 +21964,44 @@
         "UnitOfMeasureID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ms%2Fm:",
         "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
         "CommitDate": "2022-02-05T15:50:17+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::PRPA",
+      "kind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "pico inverse pascal",
+        "ID": "PRPA",
+        "Code": "LIS-LAS::PRPA",
+        "AttributionAuthority": "Schlumberger",
+        "AttributionRevision": "2021-10-08T12:00:00Z",
+        "CoefficientA": 0,
+        "CoefficientB": 1e-12,
+        "CoefficientC": 1,
+        "CoefficientD": 0,
+        "CorrectToExternalUnitOfMeasureID": "{{NAMESPACE}}:reference-data--ExternalUnitOfMeasure:LIS-LAS::RPA:",
+        "ExternalUnitQuantityID": "{{NAMESPACE}}:reference-data--ExternalUnitQuantity:SLB-OSDD::InversePressure:",
+        "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:conversion:",
+        "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:LIS-LAS:",
+        "PersistableReference": "{\"scaleOffset\":{\"scale\":1e-12,\"offset\":0.0},\"symbol\":\"PRPA\",\"baseMeasurement\":{\"ancestry\":\"InversePressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {

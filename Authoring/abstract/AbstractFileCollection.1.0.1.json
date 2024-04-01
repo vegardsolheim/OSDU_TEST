@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractFileCollection.1.0.1.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractFileCollection",

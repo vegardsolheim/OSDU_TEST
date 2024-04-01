@@ -86,6 +86,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractProjectActivity:1.2.0](abstract/AbstractProjectActivity.1.2.0.md)|Parameters[]|nested|-|
 |&rarr; [osdu:wks:AbstractProjectActivity:1.2.0](abstract/AbstractProjectActivity.1.2.0.md)|Parameters[].Keys[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractProjectActivity:1.2.0](abstract/AbstractProjectActivity.1.2.0.md)|ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:AbstractProppantAgent:1.0.0](abstract/AbstractProppantAgent.1.0.0.md)|ISO13503_2Properties[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractProppantAgent:1.0.0](abstract/AbstractProppantAgent.1.0.0.md)|ISO13503_2Properties[].CrushTestData[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractProppantAgent:1.0.0](abstract/AbstractProppantAgent.1.0.0.md)|ISO13503_2Properties[].SieveAnalysisData[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractProppantAgent:1.0.0](abstract/AbstractProppantAgent.1.0.0.md)|ISO13503_5Point[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferencePropertyType:1.1.0](abstract/AbstractReferencePropertyType.1.1.0.md)|FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferencePropertyType:1.2.0](abstract/AbstractReferencePropertyType.1.2.0.md)|FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferenceType:1.0.0](abstract/AbstractReferenceType.1.0.0.md)|NameAlias[]|nested|-|
@@ -1854,6 +1858,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--AdditiveType:1.0.1](reference-data/AdditiveType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--AddressType:1.0.0](reference-data/AddressType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--AgreementType:1.0.0](reference-data/AgreementType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--AgreementType:1.0.1](reference-data/AgreementType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--AirborneClearanceMethod:1.0.0](reference-data/AirborneClearanceMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--AirborneInstrumentation:1.0.0](reference-data/AirborneInstrumentation.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--AliasNameType:1.0.0](reference-data/AliasNameType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -1863,6 +1868,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--AnnularFluidType:1.0.0](reference-data/AnnularFluidType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--AquiferStrengthType:1.0.0](reference-data/AquiferStrengthType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ArtefactRole:1.0.0](reference-data/ArtefactRole.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ArtefactRole:1.0.1](reference-data/ArtefactRole.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ArtificialLiftType:1.0.0](reference-data/ArtificialLiftType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--AssessedDecisionQuality:1.0.0](reference-data/AssessedDecisionQuality.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--AuthorityType:1.0.0](reference-data/AuthorityType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -1930,6 +1936,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--ColumnBasedTableType:1.1.0](reference-data/ColumnBasedTableType.1.1.0.md)|data.Columns[].FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--ColumnShapeType:1.0.0](reference-data/ColumnShapeType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CompressionMethodType:1.0.0](reference-data/CompressionMethodType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--CompressionMethodType:1.0.1](reference-data/CompressionMethodType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ContactRoleType:1.0.0](reference-data/ContactRoleType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ContractorType:1.0.0](reference-data/ContractorType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ConventionalCoreType:1.0.0](reference-data/ConventionalCoreType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -1971,6 +1978,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--DiscretisationSchemeType:1.0.0](reference-data/DiscretisationSchemeType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DispositionType:1.0.0](reference-data/DispositionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DocumentType:1.0.0](reference-data/DocumentType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--DocumentType:1.0.1](reference-data/DocumentType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DomainType:1.0.0](reference-data/DomainType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DowntimeComponentType:1.0.0](reference-data/DowntimeComponentType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DowntimeEventStatus:1.0.0](reference-data/DowntimeEventStatus.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -2087,6 +2095,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--OAuth2FlowType:1.0.0](reference-data/OAuth2FlowType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ObjectiveType:1.0.0](reference-data/ObjectiveType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ObligationType:1.0.0](reference-data/ObligationType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ObligationType:1.0.1](reference-data/ObligationType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--OfficeType:1.0.0](reference-data/OfficeType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--OperatingEnvironment:1.0.0](reference-data/OperatingEnvironment.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--OrderingCriteriaType:1.0.0](reference-data/OrderingCriteriaType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -2145,7 +2154,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--PPFGCurveTransformModelType:1.0.0](reference-data/PPFGCurveTransformModelType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data/PreferredSchemaVersion.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PressureMeasurementType:1.0.0](reference-data/PressureMeasurementType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--PressureMeasurementType:1.0.1](reference-data/PressureMeasurementType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ProcessingParameterType:1.0.0](reference-data/ProcessingParameterType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ProcessingParameterType:1.0.1](reference-data/ProcessingParameterType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ProductionPropertyType:1.0.0](reference-data/ProductionPropertyType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ProductKind:1.0.0](reference-data/ProductKind.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ProjectRole:1.0.0](reference-data/ProjectRole.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -2157,6 +2168,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--ProspectType:1.1.0](reference-data/ProspectType.1.1.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PumpOpType:1.0.0](reference-data/PumpOpType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.1](reference-data/QualitativeSpatialAccuracyType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualityAssessmentMethod:1.0.0](reference-data/QualityAssessmentMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualityAssessmentState:1.0.0](reference-data/QualityAssessmentState.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRule:1.0.0](reference-data/QualityDataRule.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -2271,6 +2283,16 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--SpatialGeometryType:1.0.0](reference-data/SpatialGeometryType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SpatialParameterType:1.0.0](reference-data/SpatialParameterType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--StandardsOrganisation:1.0.0](reference-data/StandardsOrganisation.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--StimAdditiveType:1.0.0](reference-data/StimAdditiveType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--StimFETestAnalysisMethod:1.0.0](reference-data/StimFETestAnalysisMethod.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--StimFlowPathType:1.0.0](reference-data/StimFlowPathType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--StimJobDiversionMethod:1.0.0](reference-data/StimJobDiversionMethod.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--StimJobFluidType:1.0.0](reference-data/StimJobFluidType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--StimJobStepType:1.0.0](reference-data/StimJobStepType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--StimJobType:1.0.0](reference-data/StimJobType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--StimMaterialType:1.0.0](reference-data/StimMaterialType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--StimPIDXCommodityCode:1.0.0](reference-data/StimPIDXCommodityCode.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--StimProppantAgentType:1.0.0](reference-data/StimProppantAgentType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0](reference-data/StratigraphicColumnRankUnitType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0](reference-data/StratigraphicColumnRankUnitType.1.1.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--StratigraphicColumnValidityAreaType:1.0.0](reference-data/StratigraphicColumnValidityAreaType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -3886,6 +3908,52 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--SoilGasMonitoring:1.1.0](work-product-component/SoilGasMonitoring.1.1.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--SoilGasMonitoring:1.1.0](work-product-component/SoilGasMonitoring.1.1.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SoilGasMonitoring:1.1.0](work-product-component/SoilGasMonitoring.1.1.0.md)|data.AcquisitionDateRanges[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.MaterialCatalog[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.MaterialCatalog[].Additives[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.MaterialCatalog[].ProppantAgents[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[].CrushTestData[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[].SieveAnalysisData[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.MaterialCatalog[].ProppantAgents[].ISO13503_5Point[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationJob:1.0.0](work-product-component/StimulationJob.1.0.0.md)|data.MaterialUsed[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.JobEvent[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.JobStep[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.JobStep[].Fluid.AdditiveConcentration[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.JobStep[].MaterialUsed[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.JobStep[].MaterialUsedRateStart[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.JobStep[].MaterialUsedRateEnd[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.JobStep[].MaterialUsedRateMax[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.JobStep[].MaterialUsedRateAvg[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.JobStep[].BHMaterialUsedRateStart[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.JobStep[].BHMaterialUsedRateEnd[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.JobStep[].BHMaterialUsedRateAvg[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.MaterialUsageRateMax[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.MaterialUsage[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.PumpDiagnosticSession[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.PumpDiagnosticSession[].StepDownTest[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.PumpDiagnosticSession[].StepDownTest[].FlowBackTestStep[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.PumpDiagnosticSession[].StepRateTest[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.PumpDiagnosticSession[].StepRateTest[].PressureMeasurement[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.PumpDiagnosticSession[].FluidEfficiencyTest[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.PumpDiagnosticSession[].PumpFlowBackTest[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.PumpDiagnosticSession[].PumpFlowBackTest[].Step[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--StimulationStage:1.0.0](work-product-component/StimulationStage.1.0.0.md)|data.ShutInPressure[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--StratigraphicColumn:1.0.0](work-product-component/StratigraphicColumn.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--StratigraphicColumn:1.0.0](work-product-component/StratigraphicColumn.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--StratigraphicColumn:1.0.0](work-product-component/StratigraphicColumn.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|

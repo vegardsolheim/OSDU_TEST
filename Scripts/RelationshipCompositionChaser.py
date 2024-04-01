@@ -1,5 +1,9 @@
 import os.path
 from typing import Union
+from openpyxl.workbook import Workbook
+from openpyxl.worksheet.table import Table, TableStyleInfo
+from openpyxl.styles import Alignment
+from openpyxl.utils import get_column_letter
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -385,3 +389,76 @@ class AbstractSchemaFragments(object):
     @staticmethod
     def reset():
         AbstractSchemaFragments.ABSTRACT_REFERENCE_VALUE_PROPERTIES = set()
+
+
+class AllEntitiesProperties(object):
+    __GTS = [Constants.DATASET_DATA_GROUP_TYPE, Constants.MASTER_DATA_GROUP_TYPE,
+             Constants.REFERENCE_DATA_GROUP_TYPE, Constants.WPC_GROUP_TYPE]
+    __DEFAULT_HDR = ['kind', 'PropertyName', 'ValueType', 'RelatedTypes']
+    __COL_WIDTH = [60, 80, 20, 40]
+
+    def __init__(self):
+        dependencies = EntityDependencies().ENTITY_DEPENDENCIES
+        all_records = []
+        for key, dep in dependencies.items():
+            gt = dep.get(EntityDependencies.ENTITY_GROUP)
+            kind = dep.get(Constants.SYS_KIND)
+            fn = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, gt,
+                                  f'{key.split(Constants.SEPARATOR_UNESCAPED)[-1]}{Constants.JSON_EXTENSION}'))
+            latest = dep.get(Constants.SUPERSEDED_BY_LATEST) == key if dep.get(Constants.SUPERSEDED_BY) else True
+            if gt in self.__GTS and os.path.isfile(fn) and latest:
+                self.__add_one_entity(fn, kind, all_records)
+        self.__save_workbook(all_records)
+
+    @staticmethod
+    def __add_one_entity(fn, kind, all_records):
+        spl = RelationshipCompositionChaser(fn).schema_properties
+        for pd in spl.property_list.values():
+            if not pd.deprecated and pd.value_type:
+                if record := AllEntitiesProperties.__make_record(kind, pd):
+                    all_records.append(record)
+
+    @staticmethod
+    def __make_record(kind: str, pd: SchemaPropertyDef) -> list[str]:
+        rts = '\n'.join(pd.related_types)
+        if '.AsIngestedCoordinates.' in pd.property_name:
+            if pd.property_name.endswith('.AsIngestedCoordinates.features[].type'):
+                name = pd.property_name.replace('.features[].type', '')
+                return [kind, name, 'AbstractAnyCrsFeatureCollection', rts]
+        elif '.Wgs84Coordinates.' in pd.property_name:
+            if pd.property_name.endswith('.Wgs84Coordinates.features[].type'):
+                name = pd.property_name.replace('.features[].type', '')
+                return [kind, name, 'AbstractFeatureCollection', rts]
+        else:
+            return [kind, pd.property_name, pd.value_type, rts]
+        return []
+
+    @staticmethod
+    def __save_workbook(records: list[list[str]]):
+        xls_path = Constants.ALL_ENTITIES_PROPERTIES_WB_PATH
+        wb = Workbook()
+        active = wb.sheetnames[0]
+        ws = wb.create_sheet('OSDU_Entities_Properties', 0)
+        alignment = Alignment(wrapText=True, vertical='center')
+        wb.remove(wb[active])
+        ws.freeze_panes = 'B2'
+        row = 1
+        for i, hdr in enumerate(AllEntitiesProperties.__DEFAULT_HDR):
+            ws.cell(row, i + 1, AllEntitiesProperties.__DEFAULT_HDR[i])
+        for record in records:
+            row += 1
+            for i, cell_value in enumerate(record, 1):  # ,1 to start at 1
+                ws.cell(row, i, cell_value).alignment = alignment
+        rng = f'A1:{get_column_letter(ws.max_column)}{str(ws.max_row)}'
+        table = Table(displayName='OSDU_Entities_Properties', ref=rng)
+        style = TableStyleInfo(name="TableStyleMedium16", showFirstColumn=False,
+                               showLastColumn=False, showRowStripes=True, showColumnStripes=False)
+        table.tableStyleInfo = style
+        for i, column_width in enumerate(AllEntitiesProperties.__COL_WIDTH, 1):  # ,1 to start at 1
+            ws.column_dimensions[get_column_letter(i)].width = column_width
+        ws.add_table(table)
+        try:
+            wb.save(xls_path)
+        except PermissionError:
+            Logger.log_error_or_warning(
+                f'Error: no permission to write {xls_path} - file opened in Excel?')

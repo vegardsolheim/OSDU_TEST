@@ -26,7 +26,7 @@ skinparam class {
 }
 package "WellActivity Referenced-by View" <<rectangle>>
 {
-class "<size:16>WellActivity</size>" as WellActivity <<master-data>>
+class "<size:24>WellActivity</size>" as WellActivity <<master-data>>
 left to right direction
 class "WellActivity" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
@@ -38,6 +38,12 @@ WellActivityID
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "CementJob" <<work-product-component>> {
+WellActivityID
+}
+class "StimulationJob" <<work-product-component>> {
+WellActivityID
+}
+class "StimulationStage" <<work-product-component>> {
 WellActivityID
 }
 class "WellOperationsReport" <<work-product-component>> {
