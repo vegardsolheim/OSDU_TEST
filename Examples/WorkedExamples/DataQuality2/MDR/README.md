@@ -102,3 +102,9 @@ Individual rules are aggregated into dataQualityRuleSet, as shown in this exampl
 ```
 
 </details>
+
+# Building your own Rules
+
+OSDU ships a workbook listing all OSDU entities (latest incremental schema version) with all properties and property
+cumulative property path: [AllEntitiesProperties.xlsx](../../../../E-R/AllEntitiesProperties.xlsx). This can be used to
+create the rules for the minimum requirements directly based on OSDU schemas.
