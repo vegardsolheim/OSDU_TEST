@@ -5,9 +5,8 @@
 [[_TOC_]]
 
 # WellLogProcessing [Status: Pending]
-The well log processing object captures the inputs, outputs and parameters of a well log processing workflow.
-Inputs typically consist of direct well log measurements and the outputs derived or interpreted data.
-For example, neutron and density log inputs with the output of a porosity log.
+The well log processing object captures the input and output parameters of a well log processing workflow.
+Inputs typically consist of direct well log measurements and the outputs derived or interpreted data, for example, neutron and density well log inputs with the output of a porosity well log.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellLogProcessing:1.0.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M24.0, tag v0.27.0
