@@ -2673,7 +2673,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.ActivityStates[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.ContributingCurves[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.ContributingCurves[].Curves[]|nested|-|
-|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.TransformationCurves.Curves[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.TransformationCurveSet.Curves[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|

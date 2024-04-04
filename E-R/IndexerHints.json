@@ -4180,7 +4180,7 @@
     "data.ActivityStates[]": "flattened",
     "data.ContributingCurves[]": "object",
     "data.ContributingCurves[].Curves[]": "nested",
-    "data.TransformationCurves.Curves[]": "nested"
+    "data.TransformationCurveSet.Curves[]": "nested"
   },
   "osdu:wks:work-product-component--Document:1.0.0": {
     "data.Artefacts[]": "flattened",

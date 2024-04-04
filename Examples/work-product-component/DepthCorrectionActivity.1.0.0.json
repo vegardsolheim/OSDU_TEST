@@ -38,7 +38,7 @@
       "propertyNames": [
         "Parameters[0].DataQuantityParameter",
         "ContributingCurves[0].Curves[0].VerticalMeasurement.VerticalMeasurement",
-        "TransformationCurves.Curves[0].VerticalMeasurement.VerticalMeasurement"
+        "TransformationCurveSet.Curves[0].VerticalMeasurement.VerticalMeasurement"
       ]
     }
   ],
@@ -412,7 +412,7 @@
         "RemarkDate": "2020-02-13"
       }
     ],
-    "TransformationCurves": {
+    "TransformationCurveSet": {
       "WellLogID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
       "Curves": [
         {

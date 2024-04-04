@@ -113,7 +113,7 @@
                 "allOf": [
                   {
                     "type": "object",
-                    "title": "Input Well Log"
+                    "title": "ContributingCurve"
                   },
                   {
                     "$ref": "../abstract/AbstractWellLogCurveTransform.1.0.0.json"
@@ -122,13 +122,13 @@
                     "$ref": "../abstract/AbstractRemark.1.0.0.json"
                   }
                 ],
-                "title": "Input Well Log",
+                "title": "ContributingCurve",
                 "description": "The reference to an input or contributor to the depth correction table."
               }
             },
-            "TransformationCurves": {
+            "TransformationCurveSet": {
               "$ref": "../abstract/AbstractWellLogCurveTransform.1.0.0.json",
-              "title": "Transformation Curves",
+              "title": "Transformation Curve Set",
               "description": "The resulting transformation table between defined depths and times with potentially different zero points."
             },
             "Remarks": {

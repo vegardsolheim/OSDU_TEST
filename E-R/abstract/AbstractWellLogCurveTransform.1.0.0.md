@@ -76,7 +76,7 @@ A data structure describing a depth correction set of curves assumed to be inter
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [DepthCorrectionActivity.1.0.0](../work-product-component/DepthCorrectionActivity.1.0.0.md) | ContributingCurves[] | many (as array) |  |
-| Included by | [DepthCorrectionActivity.1.0.0](../work-product-component/DepthCorrectionActivity.1.0.0.md) | TransformationCurves | one |  |
+| Included by | [DepthCorrectionActivity.1.0.0](../work-product-component/DepthCorrectionActivity.1.0.0.md) | TransformationCurveSet | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

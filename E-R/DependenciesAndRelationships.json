@@ -43100,7 +43100,7 @@
       },
       {
         "cardinality": "1",
-        "name": "TransformationCurves",
+        "name": "TransformationCurveSet",
         "targetEntity": "AbstractWellLogCurveTransform.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
