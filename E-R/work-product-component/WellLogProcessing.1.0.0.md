@@ -272,6 +272,8 @@ For example, neutron and density log inputs with the output of a porosity log.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.WellLogAcquisitionID[]<br> &rarr; [WellLogAcquisition](../master-data/WellLogAcquisition.1.0.0.md)| |string|optional|Well Log Acquisition Id|The relationship to the Well Log Acquisition record. Leave blank if the well log was not acquired or no record exists.|<code>^[\w\-\.]+:master-data\-\-WellLogAcquisition:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLogAcquisition](../master-data/WellLogAcquisition.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellLogProcessingID[]<br> &rarr; [WellLogProcessing](WellLogProcessing.1.0.0.md)| |string|optional|Well Log Processing Id|A relationship to another Well Log Processing record that relates to this Well Log Processing workflow activity.|<code>^[\w\-\.]+:work-product-component\-\-WellLogProcessing:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLogProcessing](WellLogProcessing.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

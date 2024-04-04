@@ -381,6 +381,12 @@
       "ActivityStatusID": "namespace:reference-data--ActivityStatus:Planned:",
       "Remark": "Example Remark"
     },
+    "WellLogAcquisitionID": [
+      "namespace:master-data--WellLogAcquisition:SomeUniqueWellLogAcquisitionID:"
+    ],
+    "WellLogProcessingID": [
+      "namespace:work-product-component--WellLogProcessing:WellLogProcessing-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+    ],
     "ExtensionProperties": {}
   }
 }

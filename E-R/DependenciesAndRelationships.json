@@ -62582,6 +62582,20 @@
         "targetEntity": "AbstractWPCActivity.1.2.1",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellLogAcquisitionID[]",
+        "targetEntity": "WellLogAcquisition",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellLogProcessingID[]",
+        "targetEntity": "WellLogProcessing",
+        "targetGroup": "work-product-component",
+        "type": "relation"
       }
     ]
   },

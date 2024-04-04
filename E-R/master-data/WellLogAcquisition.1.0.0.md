@@ -342,6 +342,7 @@ A well log acquisition project includes the mobilization of resources i.e. finan
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | WellLogAcquisitionID | one |  |
+| Referred to by | [WellLogProcessing.1.0.0](../work-product-component/WellLogProcessing.1.0.0.md) | WellLogAcquisitionID[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
