@@ -133,6 +133,10 @@ SEGY-HeaderMappingTemplate  →  VectorHeaderMapping[].UoM
 abstract "AbstractWPCActivity" <<Abstraction>> {
 All Entities including AbstractWPCActivity  →  Parameters[].DataQuantityParameterUOMID
 }
+abstract "AbstractWellLogCurveTransform" <<abstract>> {
+DepthCorrectionActivity  →  ContributingCurves[].Curves[].VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+DepthCorrectionActivity  →  TransformationCurves.Curves[].VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+}
 abstract "AbstractWorkProductComponent" <<Abstraction>> {
 All Entities including AbstractWorkProductComponent  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
 All Entities including AbstractWorkProductComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID

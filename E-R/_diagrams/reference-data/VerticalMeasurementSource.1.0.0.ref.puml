@@ -64,6 +64,10 @@ abstract "AbstractReferenceLevel" <<abstract>> {
 GeoReferencedImage  →  EmbeddedReferenceLevel.VerticalMeasurementSourceID
 ReferenceLevel  →  VerticalMeasurementSourceID
 }
+abstract "AbstractWellLogCurveTransform" <<abstract>> {
+DepthCorrectionActivity  →  ContributingCurves[].Curves[].VerticalMeasurement.VerticalMeasurementSourceID
+DepthCorrectionActivity  →  TransformationCurves.Curves[].VerticalMeasurement.VerticalMeasurementSourceID
+}
 }
 "Abstract" -->  "VerticalMeasurementSource"
 abstract "AbstractCommonResources" <<Abstraction>>

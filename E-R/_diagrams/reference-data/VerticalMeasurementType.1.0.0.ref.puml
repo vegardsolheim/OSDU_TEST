@@ -64,6 +64,10 @@ abstract "AbstractReferenceLevel" <<abstract>> {
 GeoReferencedImage  →  EmbeddedReferenceLevel.VerticalMeasurementTypeID
 ReferenceLevel  →  VerticalMeasurementTypeID
 }
+abstract "AbstractWellLogCurveTransform" <<abstract>> {
+DepthCorrectionActivity  →  ContributingCurves[].Curves[].VerticalMeasurement.VerticalMeasurementTypeID
+DepthCorrectionActivity  →  TransformationCurves.Curves[].VerticalMeasurement.VerticalMeasurementTypeID
+}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {

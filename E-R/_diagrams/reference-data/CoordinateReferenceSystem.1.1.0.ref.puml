@@ -136,6 +136,10 @@ File.Image.WorldFile  →  SpatialReference.VerticalCoordinateReferenceSystemID
 FileCollection.Esri.Shape  →  SpatialReference.CoordinateReferenceSystemID
 FileCollection.Esri.Shape  →  SpatialReference.VerticalCoordinateReferenceSystemID
 }
+abstract "AbstractWellLogCurveTransform" <<abstract>> {
+DepthCorrectionActivity  →  ContributingCurves[].Curves[].VerticalMeasurement.VerticalCRSID
+DepthCorrectionActivity  →  TransformationCurves.Curves[].VerticalMeasurement.VerticalCRSID
+}
 abstract "AbstractWorkProductComponent" <<Abstraction>> {
 All Entities including AbstractWorkProductComponent  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
 All Entities including AbstractWorkProductComponent  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID

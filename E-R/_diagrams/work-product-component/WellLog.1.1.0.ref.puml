@@ -29,6 +29,13 @@ package "WellLog Referenced-by View" <<rectangle>>
 class "<size:24>WellLog</size>" as WellLog <<work-product-component>>
 left to right direction
 class "WellLog" <<work-product-component>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractWellLogCurveTransform" <<abstract>> {
+DepthCorrectionActivity  →  ContributingCurves[].WellLogID
+DepthCorrectionActivity  →  TransformationCurves.WellLogID
+}
+}
 package "master-data Entities" as MasterData <<frame>>
 {
 class "Coring" <<master-data>> {
@@ -56,6 +63,7 @@ class "StimulationStage" <<work-product-component>> {
 WellLog[]
 }
 }
+"Abstract" -->  "WellLog"
 "MasterData" -->  "WellLog"
 "WorkProductComponent" -->  "WellLog"
 abstract "AbstractCommonResources" <<Abstraction>>

@@ -274,6 +274,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWellLogCurveTransform.1.0.0](../abstract/AbstractWellLogCurveTransform.1.0.0.md) | WellLogID | one |  |
 | Referred to by | [CementJob.1.0.0](CementJob.1.0.0.md) | LogEvaluation[].LogID | one |  |
 | Referred to by | [CementJob.1.1.0](CementJob.1.1.0.md) | LogEvaluation[].LogID | one |  |
 | Referred to by | [CementJob.1.2.0](CementJob.1.2.0.md) | LogEvaluation[].LogID | one |  |

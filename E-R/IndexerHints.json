@@ -213,6 +213,9 @@
     "TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "NameAliases[]": "nested"
   },
+  "osdu:wks:AbstractWellLogCurveTransform:1.0.0": {
+    "Curves[]": "nested"
+  },
   "osdu:wks:AbstractWorkProductComponent:1.0.0": {
     "GeoContexts[]": "nested",
     "LineageAssertions[]": "flattened"
@@ -4161,6 +4164,23 @@
     "data.DataRules[]": "nested",
     "data.DataRules[].AssessmentResults[]": "flattened",
     "data.DimensionMetrics[]": "nested"
+  },
+  "osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.SoftwareSpecifications[]": "flattened",
+    "data.ActivityStates[]": "flattened",
+    "data.ContributingCurves[]": "object",
+    "data.ContributingCurves[].Curves[]": "nested",
+    "data.TransformationCurves.Curves[]": "nested"
   },
   "osdu:wks:work-product-component--Document:1.0.0": {
     "data.Artefacts[]": "flattened",

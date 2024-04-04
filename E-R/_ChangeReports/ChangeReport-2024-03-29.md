@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 613-revised-well-log-acquisition</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 613-depth-correction</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2024-03-29T13:31:29+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|36e5a0f24a90d51a98306237426bf303988fae4f|_To be updated manually when publishing to the community repository._|
@@ -36,6 +36,7 @@
 |&rarr; [`osdu:wks:AbstractContactUserProfile:1.0.0`](../abstract/AbstractContactUserProfile.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractContent:1.0.0`](../abstract/AbstractContent.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractCoordinates:1.0.0`](../abstract/AbstractCoordinates.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:AbstractCurveReference:1.0.0`](../abstract/AbstractCurveReference.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractDataset:1.0.0`](../abstract/AbstractDataset.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractDataset:1.0.1`](../abstract/AbstractDataset.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractDecisionQualityElement:1.0.0`](../abstract/AbstractDecisionQualityElement.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -130,6 +131,7 @@
 |&rarr; [`osdu:wks:AbstractWellLicenseService:1.0.0`](../abstract/AbstractWellLicenseService.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractWellLicenseStatus:1.0.0`](../abstract/AbstractWellLicenseStatus.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractWellLicenseViolation:1.0.0`](../abstract/AbstractWellLicenseViolation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:AbstractWellLogCurveTransform:1.0.0`](../abstract/AbstractWellLogCurveTransform.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractWellboreDrillingReason:1.0.0`](../abstract/AbstractWellboreDrillingReason.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractWellboreDrillingReason:1.1.0`](../abstract/AbstractWellboreDrillingReason.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractWellboreDrillingReason:1.1.1`](../abstract/AbstractWellboreDrillingReason.1.1.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -943,6 +945,7 @@
 |&rarr; [`osdu:wks:work-product-component--DataQuality:1.2.0`](../work-product-component/DataQuality.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--DataQuality:1.3.0`](../work-product-component/DataQuality.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--DataQuality:2.0.0`](../work-product-component/DataQuality.2.0.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0`](../work-product-component/DepthCorrectionActivity.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--Document:1.0.0`](../work-product-component/Document.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--Document:1.1.0`](../work-product-component/Document.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--Document:1.2.0`](../work-product-component/Document.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1171,10 +1174,12 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 11**
+**Number of new Schemas: 14**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:AbstractCurveReference:1.0.0`](../abstract/AbstractCurveReference.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractWellLogCurveTransform:1.0.0`](../abstract/AbstractWellLogCurveTransform.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellLogAcquisition:1.0.0`](../master-data/WellLogAcquisition.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellLogClass:1.0.0`](../reference-data/WellLogClass.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellLogDirection:1.0.0`](../reference-data/WellLogDirection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -1184,5 +1189,6 @@
 |&rarr; [`osdu:wks:reference-data--WellLogPassType:1.0.0`](../reference-data/WellLogPassType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellLogToolClass:1.0.0`](../reference-data/WellLogToolClass.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellLogToolCode:1.0.0`](../reference-data/WellLogToolCode.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0`](../work-product-component/DepthCorrectionActivity.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.5.0`](../work-product-component/WellLog.1.5.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--WellLogProcessing:1.0.0`](../work-product-component/WellLogProcessing.1.0.0.md)|**New schema**|DEVELOPMENT|-|

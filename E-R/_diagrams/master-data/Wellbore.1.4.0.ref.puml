@@ -66,6 +66,10 @@ WellLicense  →  LicenseStates[].WellboreID
 abstract "AbstractWellLicenseViolation" <<abstract>> {
 WellLicense  →  LicenseViolations[].WellboreID
 }
+abstract "AbstractWellLogCurveTransform" <<abstract>> {
+DepthCorrectionActivity  →  ContributingCurves[].Curves[].VerticalMeasurement.VerticalReferenceEntityID
+DepthCorrectionActivity  →  TransformationCurves.Curves[].VerticalMeasurement.VerticalReferenceEntityID
+}
 }
 package "master-data Entities" as MasterData <<frame>>
 {

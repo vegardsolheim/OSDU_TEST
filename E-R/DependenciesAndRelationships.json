@@ -700,6 +700,24 @@
     "kind": "osdu:wks:AbstractCoordinates:1.0.0",
     "relations": []
   },
+  "abstract--AbstractCurveReference.1.0.0": {
+    "dependencies": [
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "AbstractCurveReference",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractCurveReference:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "abstract--AbstractDataset.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractDataset",
@@ -4079,6 +4097,31 @@
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
         "type": "relation"
+      }
+    ]
+  },
+  "abstract--AbstractWellLogCurveTransform.1.0.0": {
+    "dependencies": [
+      "AbstractCurveReference.1.0.0"
+    ],
+    "entity_name": "AbstractWellLogCurveTransform",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractWellLogCurveTransform:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "WellLogID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Curves[]",
+        "targetEntity": "AbstractCurveReference.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -42987,6 +43030,87 @@
         "targetEntity": "DataRuleDimensionType",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ]
+  },
+  "work-product-component--DepthCorrectionActivity.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractWPCActivity.1.2.1",
+      "AbstractWellLogCurveTransform.1.0.0",
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "DepthCorrectionActivity",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      },
+      {
+        "kind": "osdu:wks:AbstractWPCActivity:1.2.1",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCActivity.1.2.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "ContributingCurves[]",
+        "targetEntity": "AbstractWellLogCurveTransform.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "ContributingCurves[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "TransformationCurves",
+        "targetEntity": "AbstractWellLogCurveTransform.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "Remarks",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

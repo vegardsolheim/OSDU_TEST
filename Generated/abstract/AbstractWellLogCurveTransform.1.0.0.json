@@ -1,0 +1,40 @@
+{
+  "x-osdu-license": "Copyright 2024, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractWellLogCurveTransform.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:AbstractWellLogCurveTransform:1.0.0",
+  "title": "AbstractWellLogCurveTransform",
+  "description": "A data structure describing a depth correction set of curves assumed to be interpolatable.",
+  "type": "object",
+  "properties": {
+    "WellLogID": {
+      "type": "string",
+      "title": "Well Log ID",
+      "description": "The reference to a WellLog instance, which contains the data.Curves[] sharing the same index (with same number of samples). The curves are designed such that linear interpolation and extrapolation provides good enough quality.",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellLog:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "work-product-component",
+          "EntityType": "WellLog"
+        }
+      ]
+    },
+    "Curves": {
+      "type": "array",
+      "title": "Curves",
+      "description": "Individual curves with firm zero-depth point definitions.",
+      "x-osdu-indexing": {
+        "type": "nested"
+      },
+      "items": {
+        "$ref": "../abstract/AbstractCurveReference.1.0.0.json"
+      }
+    }
+  },
+  "required": [
+    "WellLogID",
+    "Curves"
+  ],
+  "x-osdu-inheriting-from-kind": []
+}

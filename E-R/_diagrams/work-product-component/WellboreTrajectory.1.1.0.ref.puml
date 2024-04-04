@@ -64,6 +64,10 @@ abstract "AbstractReferenceLevel" <<abstract>> {
 GeoReferencedImage  →  EmbeddedReferenceLevel.WellboreTVDTrajectoryID
 ReferenceLevel  →  WellboreTVDTrajectoryID
 }
+abstract "AbstractWellLogCurveTransform" <<abstract>> {
+DepthCorrectionActivity  →  ContributingCurves[].Curves[].VerticalMeasurement.WellboreTVDTrajectoryID
+DepthCorrectionActivity  →  TransformationCurves.Curves[].VerticalMeasurement.WellboreTVDTrajectoryID
+}
 }
 package "master-data Entities" as MasterData <<frame>>
 {

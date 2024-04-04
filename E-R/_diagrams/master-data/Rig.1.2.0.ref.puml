@@ -60,6 +60,10 @@ WellboreMarkerSet  →  VerticalMeasurement.VerticalReferenceEntityID
 WellboreOpening  →  VerticalMeasurement.VerticalReferenceEntityID
 WellboreTrajectory  →  VerticalMeasurement.VerticalReferenceEntityID
 }
+abstract "AbstractWellLogCurveTransform" <<abstract>> {
+DepthCorrectionActivity  →  ContributingCurves[].Curves[].VerticalMeasurement.VerticalReferenceEntityID
+DepthCorrectionActivity  →  TransformationCurves.Curves[].VerticalMeasurement.VerticalReferenceEntityID
+}
 }
 package "master-data Entities" as MasterData <<frame>>
 {

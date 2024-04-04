@@ -109,6 +109,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md)|TraceHeaderOverrides[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md)|TraceHeaderOverrides[].OverrideByExpressions[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.1.0](abstract/AbstractVectorHeaderMapping.1.1.0.md)|BinaryHeaderOverrides[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractWellLogCurveTransform:1.0.0](abstract/AbstractWellLogCurveTransform.1.0.0.md)|Curves[]|nested|-|
 |&rarr; [osdu:wks:AbstractWorkProductComponent:1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md)|GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:AbstractWorkProductComponent:1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md)|LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:AbstractWorkProductComponent:1.1.0](abstract/AbstractWorkProductComponent.1.1.0.md)|GeoContexts[]|nested|-|
@@ -2658,6 +2659,21 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.DataRules[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.DataRules[].AssessmentResults[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.md)|data.DimensionMetrics[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.Parameters[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.SoftwareSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.ContributingCurves[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.ContributingCurves[].Curves[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0](work-product-component/DepthCorrectionActivity.1.0.0.md)|data.TransformationCurves.Curves[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.TechnicalAssurances[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.TechnicalAssurances[].Reviewers[]|object (default)|-|

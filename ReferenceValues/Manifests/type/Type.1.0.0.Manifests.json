@@ -39543,6 +39543,70 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:DepthCorrectionActivity",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DepthCorrectionActivity",
+        "Description": "The record of defining a transformation table for depth shifts, depth corrections and/or time to depth, drilling time to depth mappings. It identifies inputs and the output, which can be re-used by many subsequent processes.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/DepthCorrectionActivity.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:DepthCorrectionActivity.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DepthCorrectionActivity.1",
+        "Description": "The record of defining a transformation table for depth shifts, depth corrections and/or time to depth, drilling time to depth mappings. It identifies inputs and the output, which can be re-used by many subsequent processes.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/DepthCorrectionActivity.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--DepthCorrectionActivity:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:Document",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {

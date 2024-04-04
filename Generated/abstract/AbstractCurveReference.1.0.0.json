@@ -1,0 +1,32 @@
+{
+  "x-osdu-license": "Copyright 2024, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractCurveReference.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:AbstractCurveReference:1.0.0",
+  "title": "AbstractCurveReference",
+  "description": "A single element in an array of WellLogTransform Curves array.",
+  "type": "object",
+  "properties": {
+    "CurveID": {
+      "type": "string",
+      "title": "Curve ID",
+      "description": "The Curve ID, which matches the element in the WellLog data.Curves[].CurveID. The semantics are further defined by the VerticalMeasurement property group. This property is required."
+    },
+    "VerticalMeasurement": {
+      "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+      "title": "Vertical Measurement",
+      "description": "The definition of a zero depth or zero time point for the curve values. This property is required for index curves.  It can be a simple reference to a Well's or Wellbore's zero-depth/zero-time point (VerticalReferenceID) or an explicit distance from a vertical datum (VerticalCRSID (implying direction elevation/height or depth) and VerticalMeasurement)."
+    },
+    "IsMonotonic": {
+      "type": "boolean",
+      "title": "Is Monotonic",
+      "description": "This curve instance is monotonic. If true the look-up with linear interpolation yields a single point in all other curves in the set. If false, a look up may return more than one interpolated value. Assume false if not populated."
+    }
+  },
+  "required": [
+    "CurveID",
+    "VerticalMeasurement"
+  ],
+  "x-osdu-inheriting-from-kind": []
+}
