@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--WellLogProcessing:1.0.0",
   "title": "WellLogProcessing",
-  "description": "The well log processing object captures the inputs, outputs and parameters of a well log processing workflow.\nInputs typically consist of direct well log measurements and the outputs derived or interpreted data.\nFor example, neutron and density log inputs with the output of a porosity log.",
+  "description": "The well log processing object captures the input and output parameters of a well log processing workflow.\nInputs typically consist of direct well log measurements and the outputs derived or interpreted data, for example, neutron and density well log inputs with the output of a porosity well log.",
   "type": "object",
   "properties": {
     "id": {
@@ -104,7 +104,36 @@
         },
         {
           "type": "object",
-          "properties": {},
+          "properties": {
+            "WellLogAcquisitionID": {
+              "type": "array",
+              "description": "The relationship to the Well Log Acquisition record. Leave blank if the well log was not acquired or no record exists.",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellLogAcquisition:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "master-data",
+                    "EntityType": "WellLogAcquisition"
+                  }
+                ]
+              }
+            },
+            "WellLogProcessingID": {
+              "type": "array",
+              "description": "A relationship to another Well Log Processing record that relates to this Well Log Processing workflow activity.",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellLogProcessing:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "work-product-component",
+                    "EntityType": "WellLogProcessing"
+                  }
+                ]
+              }
+            }
+          },
           "title": "IndividualProperties"
         },
         {

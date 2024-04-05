@@ -26,7 +26,7 @@ skinparam class {
 }
 package "WellLogProcessing Outgoing Relationships View" <<rectangle>>
 {
-class "<size:36>WellLogProcessing</size>" as WellLogProcessing <<work-product-component>>
+class "<size:48>WellLogProcessing</size>" as WellLogProcessing <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
 abstract "LineageAssertions[]" <<nested array>>
 "WellLogProcessing" *-- "*" "LineageAssertions[]"
@@ -67,6 +67,8 @@ class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "WellLogAcquisition" <<master-data>>
+"WellLogProcessing" --> "*" "WellLogAcquisition" : "WellLogAcquisitionID[]"
 class "AnyWorkProductComponent" <<work-product-component>>
 "WellLogProcessing" --> "1" "AnyWorkProductComponent" : "ParentActivityID"
 "WellLogProcessing" --> "*" "AnyWorkProductComponent" : "PriorActivityIDs[]"
@@ -77,6 +79,8 @@ abstract "AcceptableUsage[]" <<nested array>>
 abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "WellLogProcessing" <<work-product-component>>
+"WellLogProcessing" --> "*" "WellLogProcessing" : "WellLogProcessingID[]"
 abstract "AbstractCommonResources" <<Abstraction>>
 "WellLogProcessing" -right-|>  "AbstractCommonResources"
 abstract "AbstractWPCActivity" <<Abstraction>>
