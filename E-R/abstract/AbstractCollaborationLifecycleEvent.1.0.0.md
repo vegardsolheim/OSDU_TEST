@@ -13,6 +13,7 @@ An event in the lifecycle of a CollaborationProject containing references to the
 * Link to &rarr; [Authoring Schema AbstractCollaborationLifecycleEvent.1.0.0.json](../../Authoring/abstract/AbstractCollaborationLifecycleEvent.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractCollaborationLifecycleEvent.1.0.0.json](../../Generated/abstract/AbstractCollaborationLifecycleEvent.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractCollaborationLifecycleEvent.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractCollaborationLifecycleEvent.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Collaboration Project](../../Examples/WorkedExamples/Collaboration/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -50,6 +51,7 @@ An event in the lifecycle of a CollaborationProject containing references to the
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|EventID| |string|optional|EventID|A unique identifier of this event element in a sequence of events as, e.g., in CollaborationProject.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|CreationEvent|
 |Name| |string|optional|Name|A user-given event name.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |DateTime| |string|optional|Date and Time|The date and time of the event.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |Remark| |string|optional|Remark|A user defined remark associated with this event.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
