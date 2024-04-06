@@ -26,7 +26,7 @@
         "Description": "Dip-slip fault with hanging wall moving down relative to foot wall.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:55:03+00:00"
+        "CommitDate": "2023-10-24T21:55:03+00:00"
       }
     },
     {
@@ -54,7 +54,7 @@
         "Description": "A fault with significant motion in strike and dip directions.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:55:03+00:00"
+        "CommitDate": "2023-10-24T21:55:03+00:00"
       }
     },
     {
@@ -82,7 +82,7 @@
         "Description": "High angle dip-slip fault with hanging wall moving up relative to footwall.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:55:03+00:00"
+        "CommitDate": "2023-10-24T21:55:03+00:00"
       }
     },
     {
@@ -110,7 +110,7 @@
         "Description": "Fault with lateral slip.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:55:03+00:00"
+        "CommitDate": "2023-10-24T21:55:03+00:00"
       }
     },
     {
@@ -138,7 +138,7 @@
         "Description": "Low angle dip-slip fault with hanging wall moving up relative to footwall.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:55:03+00:00"
+        "CommitDate": "2023-10-24T21:55:03+00:00"
       }
     },
     {
@@ -167,7 +167,7 @@
         "Description": "DEPRECATED: Please use Code=\"StrikeSlip\" with Name=\"Strike-slip\" instead. Fault with lateral slip.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T13:55:03+00:00"
+        "CommitDate": "2023-10-24T21:55:03+00:00"
       }
     }
   ]

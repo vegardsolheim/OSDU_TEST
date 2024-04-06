@@ -1,9 +1,80 @@
 {
+  "osdu:wks:dataset--ConnectedSource.Generic:1.0.1": [
+    "osdu:wks:dataset--ConnectedSource.Generic:1.0.0"
+  ],
+  "osdu:wks:dataset--ETPDataspace:1.0.1": [
+    "osdu:wks:dataset--ETPDataspace:1.0.0"
+  ],
+  "osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0": [
+    "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0"
+  ],
+  "osdu:wks:dataset--File.EML:1.0.1": [
+    "osdu:wks:dataset--File.EML:1.0.0"
+  ],
+  "osdu:wks:dataset--File.Generic:1.0.1": [
+    "osdu:wks:dataset--File.Generic:1.0.0"
+  ],
+  "osdu:wks:dataset--File.GeoJSON:1.0.1": [
+    "osdu:wks:dataset--File.GeoJSON:1.0.0"
+  ],
+  "osdu:wks:dataset--File.HDF5:1.0.1": [
+    "osdu:wks:dataset--File.HDF5:1.0.0"
+  ],
+  "osdu:wks:dataset--File.Image.JPEG:1.0.1": [
+    "osdu:wks:dataset--File.Image.JPEG:1.0.0"
+  ],
+  "osdu:wks:dataset--File.Image.PNG:1.0.1": [
+    "osdu:wks:dataset--File.Image.PNG:1.0.0"
+  ],
+  "osdu:wks:dataset--File.Image.TIFF:1.0.1": [
+    "osdu:wks:dataset--File.Image.TIFF:1.0.0"
+  ],
+  "osdu:wks:dataset--File.Image.WorldFile:1.0.1": [
+    "osdu:wks:dataset--File.Image.WorldFile:1.0.0"
+  ],
+  "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1": [
+    "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0"
+  ],
+  "osdu:wks:dataset--File.PRODML:1.0.1": [
+    "osdu:wks:dataset--File.PRODML:1.0.0"
+  ],
+  "osdu:wks:dataset--File.SeismicHistogram:1.0.1": [
+    "osdu:wks:dataset--File.SeismicHistogram:1.0.0"
+  ],
+  "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1": [
+    "osdu:wks:dataset--File.SeismicLineGeometry:1.0.0"
+  ],
+  "osdu:wks:dataset--File.WITSML:1.0.1": [
+    "osdu:wks:dataset--File.WITSML:1.0.0"
+  ],
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0": [
     "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0"
   ],
+  "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1": [
+    "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0",
+    "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0"
+  ],
+  "osdu:wks:dataset--FileCollection.EPC:1.0.1": [
+    "osdu:wks:dataset--FileCollection.EPC:1.0.0"
+  ],
+  "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1": [
+    "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0"
+  ],
+  "osdu:wks:dataset--FileCollection.Generic:1.0.1": [
+    "osdu:wks:dataset--FileCollection.Generic:1.0.0"
+  ],
+  "osdu:wks:dataset--FileCollection.SEGA:1.1.0": [
+    "osdu:wks:dataset--FileCollection.SEGA:1.0.0"
+  ],
+  "osdu:wks:dataset--FileCollection.SEGB:1.1.0": [
+    "osdu:wks:dataset--FileCollection.SEGB:1.0.0"
+  ],
   "osdu:wks:dataset--FileCollection.SEGD:1.1.0": [
     "osdu:wks:dataset--FileCollection.SEGD:1.0.0"
+  ],
+  "osdu:wks:dataset--FileCollection.SEGD:1.2.0": [
+    "osdu:wks:dataset--FileCollection.SEGD:1.0.0",
+    "osdu:wks:dataset--FileCollection.SEGD:1.1.0"
   ],
   "osdu:wks:dataset--FileCollection.SEGY:1.1.0": [
     "osdu:wks:dataset--FileCollection.SEGY:1.0.0"
@@ -12,8 +83,20 @@
     "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
     "osdu:wks:dataset--FileCollection.SEGY:1.1.0"
   ],
+  "osdu:wks:dataset--FileCollection.SEGY:1.2.1": [
+    "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+    "osdu:wks:dataset--FileCollection.SEGY:1.1.0",
+    "osdu:wks:dataset--FileCollection.SEGY:1.2.0"
+  ],
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0": [
     "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0"
+  ],
+  "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1": [
+    "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0",
+    "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0"
+  ],
+  "osdu:wks:dataset--PhysicalMedia:1.0.1": [
+    "osdu:wks:dataset--PhysicalMedia:1.0.0"
   ],
   "osdu:wks:master-data--ActivityPlan:1.1.0": [
     "osdu:wks:master-data--ActivityPlan:1.0.0"
@@ -447,6 +530,12 @@
   "osdu:wks:reference-data--AdditiveType:1.0.1": [
     "osdu:wks:reference-data--AdditiveType:1.0.0"
   ],
+  "osdu:wks:reference-data--AgreementType:1.0.1": [
+    "osdu:wks:reference-data--AgreementType:1.0.0"
+  ],
+  "osdu:wks:reference-data--ArtefactRole:1.0.1": [
+    "osdu:wks:reference-data--ArtefactRole:1.0.0"
+  ],
   "osdu:wks:reference-data--BitType:1.0.1": [
     "osdu:wks:reference-data--BitType:1.0.0"
   ],
@@ -459,6 +548,9 @@
   ],
   "osdu:wks:reference-data--ColumnBasedTableType:1.1.0": [
     "osdu:wks:reference-data--ColumnBasedTableType:1.0.0"
+  ],
+  "osdu:wks:reference-data--CompressionMethodType:1.0.1": [
+    "osdu:wks:reference-data--CompressionMethodType:1.0.0"
   ],
   "osdu:wks:reference-data--ConventionalCoreType:1.0.1": [
     "osdu:wks:reference-data--ConventionalCoreType:1.0.0"
@@ -474,6 +566,9 @@
   ],
   "osdu:wks:reference-data--DataQualityRuleSet:1.0.1": [
     "osdu:wks:reference-data--DataQualityRuleSet:1.0.0"
+  ],
+  "osdu:wks:reference-data--DocumentType:1.0.1": [
+    "osdu:wks:reference-data--DocumentType:1.0.0"
   ],
   "osdu:wks:reference-data--FacetRole:1.1.0": [
     "osdu:wks:reference-data--FacetRole:1.0.0"
@@ -512,6 +607,9 @@
   "osdu:wks:reference-data--MudTracerType:1.0.1": [
     "osdu:wks:reference-data--MudTracerType:1.0.0"
   ],
+  "osdu:wks:reference-data--ObligationType:1.0.1": [
+    "osdu:wks:reference-data--ObligationType:1.0.0"
+  ],
   "osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0": [
     "osdu:wks:reference-data--ParentMatchingRuleSets:1.0.0"
   ],
@@ -531,8 +629,17 @@
   "osdu:wks:reference-data--PorosityMeasurementType:1.0.1": [
     "osdu:wks:reference-data--PorosityMeasurementType:1.0.0"
   ],
+  "osdu:wks:reference-data--PressureMeasurementType:1.0.1": [
+    "osdu:wks:reference-data--PressureMeasurementType:1.0.0"
+  ],
+  "osdu:wks:reference-data--ProcessingParameterType:1.0.1": [
+    "osdu:wks:reference-data--ProcessingParameterType:1.0.0"
+  ],
   "osdu:wks:reference-data--ProspectType:1.1.0": [
     "osdu:wks:reference-data--ProspectType:1.0.0"
+  ],
+  "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.1": [
+    "osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0"
   ],
   "osdu:wks:reference-data--QualityDataRule:1.1.0": [
     "osdu:wks:reference-data--QualityDataRule:1.0.0"
@@ -673,6 +780,10 @@
   ],
   "osdu:wks:work-product-component--CementJob:1.1.0": [
     "osdu:wks:work-product-component--CementJob:1.0.0"
+  ],
+  "osdu:wks:work-product-component--CementJob:1.2.0": [
+    "osdu:wks:work-product-component--CementJob:1.0.0",
+    "osdu:wks:work-product-component--CementJob:1.1.0"
   ],
   "osdu:wks:work-product-component--ColumnBasedTable:1.1.0": [
     "osdu:wks:work-product-component--ColumnBasedTable:1.0.0"

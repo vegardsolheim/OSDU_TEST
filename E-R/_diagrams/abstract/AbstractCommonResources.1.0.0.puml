@@ -35,7 +35,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "ResourceHostRegionIDs[]" → OSDURegion
 "ResourceLifecycleStatus" → ResourceLifecycleStatus
 "ResourceSecurityClassification" → ResourceSecurityClassification
-"TechnicalAssuranceID" → TechnicalAssuranceType
 }
 "AbstractCommonResources" .up.> "Reference Data Relationships"
 }

@@ -10,12 +10,13 @@ The dataset linked to a connected source.
 * Schema status: PUBLISHED
 * First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:dataset--ConnectedSource.Generic:1.0.1`](ConnectedSource.Generic.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--ConnectedSource.Generic:1.0.0` &rarr; `osdu:wks:dataset--ConnectedSource.Generic:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--ConnectedSource.Generic.1.0.0.md)
 * Link to &rarr; Proposal workbook [ConnectedSource.Generic.1.0.0.xlsx](../../Proposals/dataset/ConnectedSource.Generic.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSource.Generic.1.0.0.json](../../Authoring/dataset/ConnectedSource.Generic.1.0.0.json)
 * Link to &rarr; [Generated Schema ConnectedSource.Generic.1.0.0.json](../../Generated/dataset/ConnectedSource.Generic.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ConnectedSource.Generic.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/ConnectedSource.Generic.1.0.0.json)
 * Link to &rarr; [Example Record ConnectedSource.Generic.1.0.0.json](../../Examples/dataset/ConnectedSource.Generic.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

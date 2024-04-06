@@ -27,10 +27,6 @@ skinparam class {
 package "ActivityType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>ActivityType</size>" as ActivityType <<reference-data>>
-class "Organisation" <<master-data>>
-abstract "NameAlias[]" <<nested array>>
-"ActivityType" *-- "*" "NameAlias[]"
-"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "AbstractCommonResources" <<Abstraction>>
 "ActivityType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

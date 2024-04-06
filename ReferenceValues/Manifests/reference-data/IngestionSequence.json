@@ -51,13 +51,13 @@
     "kind": "reference-data--AdditiveRole:1.0.0",
     "Key": "AdditiveRole.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AdditiveRole.1.json",
-    "LastCommitDate": "2023-10-24T14:02:29+00:00"
+    "LastCommitDate": "2023-10-24T22:02:29+00:00"
   },
   {
     "kind": "reference-data--AdditiveType:1.0.1",
     "Key": "AdditiveType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AdditiveType.1.json",
-    "LastCommitDate": "2023-10-24T14:01:08+00:00"
+    "LastCommitDate": "2023-10-24T22:01:08+00:00"
   },
   {
     "kind": "reference-data--AddressType:1.0.0",
@@ -66,10 +66,10 @@
     "LastCommitDate": "2023-10-16T16:01:42+00:00"
   },
   {
-    "kind": "reference-data--AgreementType:1.0.0",
+    "kind": "reference-data--AgreementType:1.0.1",
     "Key": "AgreementType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/AgreementType.1.json",
-    "LastCommitDate": "2023-10-19T07:23:54+00:00"
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AgreementType.1.json",
+    "LastCommitDate": "2023-10-19T15:23:54+00:00"
   },
   {
     "kind": "reference-data--AirborneClearanceMethod:1.0.0",
@@ -108,10 +108,10 @@
     "LastCommitDate": "2023-12-15T16:42:23+00:00"
   },
   {
-    "kind": "reference-data--ArtefactRole:1.0.0",
+    "kind": "reference-data--ArtefactRole:1.0.1",
     "Key": "ArtefactRole.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ArtefactRole.1.json",
-    "LastCommitDate": "2023-10-19T07:27:55+00:00"
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ArtefactRole.1.json",
+    "LastCommitDate": "2023-10-19T15:27:55+00:00"
   },
   {
     "kind": "reference-data--ArtificialLiftType:1.0.0",
@@ -135,13 +135,13 @@
     "kind": "reference-data--AzimuthReferenceType:1.0.0",
     "Key": "AzimuthReferenceType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AzimuthReferenceType.1.json",
-    "LastCommitDate": "2023-10-24T13:52:41+00:00"
+    "LastCommitDate": "2023-10-24T21:52:41+00:00"
   },
   {
     "kind": "reference-data--BasinType:1.0.0",
     "Key": "BasinType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BasinType.1.json",
-    "LastCommitDate": "2023-10-19T07:54:23+00:00"
+    "LastCommitDate": "2023-10-19T15:54:23+00:00"
   },
   {
     "kind": "reference-data--BhaStatus:1.0.0",
@@ -213,7 +213,7 @@
     "kind": "reference-data--BitType:1.0.2",
     "Key": "BitType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitType.1.json",
-    "LastCommitDate": "2023-10-24T13:58:21+00:00"
+    "LastCommitDate": "2023-10-24T21:58:21+00:00"
   },
   {
     "kind": "reference-data--BottomHolePressureType:1.0.0",
@@ -249,7 +249,7 @@
     "kind": "reference-data--CalculationMethodType:1.0.0",
     "Key": "CalculationMethodType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CalculationMethodType.1.json",
-    "LastCommitDate": "2023-10-24T13:52:14+00:00"
+    "LastCommitDate": "2023-10-24T21:52:14+00:00"
   },
   {
     "kind": "reference-data--CatalogMapStateType:1.0.0",
@@ -432,12 +432,6 @@
     "LastCommitDate": "2023-07-31T09:37:12+00:00"
   },
   {
-    "kind": "reference-data--CollaborationProjectLifecycleStatus:1.0.0",
-    "Key": "CollaborationProjectLifecycleStatus.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CollaborationProjectLifecycleStatus.1.json",
-    "LastCommitDate": "2023-12-14T10:04:34+00:00"
-  },
-  {
     "kind": "reference-data--CollectionPurpose:1.0.0",
     "Key": "CollectionPurpose.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CollectionPurpose.1.json",
@@ -498,10 +492,10 @@
     "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
-    "kind": "reference-data--CompressionMethodType:1.0.0",
+    "kind": "reference-data--CompressionMethodType:1.0.1",
     "Key": "CompressionMethodType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/CompressionMethodType.1.json",
-    "LastCommitDate": "2023-12-15T22:25:43+00:00"
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CompressionMethodType.1.json",
+    "LastCommitDate": "2023-12-16T06:25:43+00:00"
   },
   {
     "kind": "reference-data--ContactRoleType:1.0.0",
@@ -519,7 +513,7 @@
     "kind": "reference-data--ConventionalCoreType:1.0.1",
     "Key": "ConventionalCoreType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/ConventionalCoreType.1.json",
-    "LastCommitDate": "2023-11-09T08:10:44+00:00"
+    "LastCommitDate": "2023-11-09T16:10:44+00:00"
   },
   {
     "kind": "reference-data--ConveyanceMethod:1.0.0",
@@ -537,7 +531,7 @@
     "kind": "reference-data--CorePreservationType:1.0.1",
     "Key": "CorePreservationType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.json",
-    "LastCommitDate": "2023-11-09T08:17:50+00:00"
+    "LastCommitDate": "2023-11-09T16:17:50+00:00"
   },
   {
     "kind": "reference-data--Currency:1.0.0",
@@ -573,7 +567,7 @@
     "kind": "reference-data--DataRuleDimensionType:1.0.0",
     "Key": "DataRuleDimensionType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DataRuleDimensionType.1.json",
-    "LastCommitDate": "2023-10-19T08:41:50+00:00"
+    "LastCommitDate": "2023-10-19T16:41:50+00:00"
   },
   {
     "kind": "reference-data--DataQualityRule:1.0.0",
@@ -660,10 +654,10 @@
     "LastCommitDate": "2024-01-30T13:36:33+00:00"
   },
   {
-    "kind": "reference-data--DocumentType:1.0.0",
+    "kind": "reference-data--DocumentType:1.0.1",
     "Key": "DocumentType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.json",
-    "LastCommitDate": "2023-10-19T07:56:50+00:00"
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DocumentType.1.json",
+    "LastCommitDate": "2023-10-19T15:56:50+00:00"
   },
   {
     "kind": "reference-data--DomainType:1.0.0",
@@ -741,7 +735,7 @@
     "kind": "reference-data--ExternalUnitOfMeasure:1.0.0",
     "Key": "ExternalUnitOfMeasure.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.json",
-    "LastCommitDate": "2024-01-25T15:19:35+00:00"
+    "LastCommitDate": "2024-03-27T07:01:43+00:00"
   },
   {
     "kind": "reference-data--FacilityEventType:1.0.0",
@@ -753,7 +747,7 @@
     "kind": "reference-data--FacilityStateType:1.0.0",
     "Key": "FacilityStateType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FacilityStateType.1.json",
-    "LastCommitDate": "2023-10-19T08:57:39+00:00"
+    "LastCommitDate": "2023-10-19T16:57:39+00:00"
   },
   {
     "kind": "reference-data--FacilityType:1.0.0",
@@ -951,7 +945,7 @@
     "kind": "reference-data--GrainDensityMeasurementType:1.0.1",
     "Key": "GrainDensityMeasurementType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GrainDensityMeasurementType.1.json",
-    "LastCommitDate": "2023-11-09T08:20:22+00:00"
+    "LastCommitDate": "2023-11-09T16:20:22+00:00"
   },
   {
     "kind": "reference-data--GrainSizeAnalysisMethod:1.0.0",
@@ -1005,7 +999,7 @@
     "kind": "reference-data--ImageLightingCondition:1.0.1",
     "Key": "ImageLightingCondition.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ImageLightingCondition.1.json",
-    "LastCommitDate": "2023-11-09T08:19:51+00:00"
+    "LastCommitDate": "2023-11-09T16:19:51+00:00"
   },
   {
     "kind": "reference-data--InSARApplication:1.0.0",
@@ -1095,7 +1089,7 @@
     "kind": "reference-data--LaheeClass:1.0.0",
     "Key": "LaheeClass.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/LaheeClass.1.json",
-    "LastCommitDate": "2023-10-19T08:56:22+00:00"
+    "LastCommitDate": "2023-10-19T16:56:22+00:00"
   },
   {
     "kind": "reference-data--LegalStatus:1.0.0",
@@ -1179,7 +1173,7 @@
     "kind": "reference-data--MarkerType:1.0.1",
     "Key": "MarkerType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/MarkerType.1.json",
-    "LastCommitDate": "2023-11-09T08:09:58+00:00"
+    "LastCommitDate": "2023-11-09T16:09:58+00:00"
   },
   {
     "kind": "reference-data--MaterialType:1.0.0",
@@ -1224,10 +1218,10 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
-    "kind": "reference-data--ObligationType:1.0.0",
+    "kind": "reference-data--ObligationType:1.0.1",
     "Key": "ObligationType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ObligationType.1.json",
-    "LastCommitDate": "2023-10-19T09:24:12+00:00"
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ObligationType.1.json",
+    "LastCommitDate": "2023-10-19T17:24:12+00:00"
   },
   {
     "kind": "reference-data--OfficeType:1.0.0",
@@ -1239,7 +1233,7 @@
     "kind": "reference-data--OperatingEnvironment:1.0.0",
     "Key": "OperatingEnvironment.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/OperatingEnvironment.1.json",
-    "LastCommitDate": "2023-10-19T09:16:56+00:00"
+    "LastCommitDate": "2023-10-19T17:16:56+00:00"
   },
   {
     "kind": "reference-data--OrderingCriteriaType:1.0.0",
@@ -1251,7 +1245,7 @@
     "kind": "reference-data--OrganisationType:1.0.0",
     "Key": "OrganisationType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/OrganisationType.1.json",
-    "LastCommitDate": "2023-10-24T13:54:21+00:00"
+    "LastCommitDate": "2023-10-24T21:54:21+00:00"
   },
   {
     "kind": "reference-data--OsduDomain:1.0.0",
@@ -1395,7 +1389,7 @@
     "kind": "reference-data--PerforationGunPhasingType:1.0.1",
     "Key": "PerforationGunPhasingType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PerforationGunPhasingType.1.json",
-    "LastCommitDate": "2023-10-24T14:04:26+00:00"
+    "LastCommitDate": "2023-10-24T22:04:26+00:00"
   },
   {
     "kind": "reference-data--PerforationIntervalReason:1.0.0",
@@ -1425,7 +1419,7 @@
     "kind": "reference-data--PermeabilityMeasurementType:1.0.1",
     "Key": "PermeabilityMeasurementType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.json",
-    "LastCommitDate": "2023-11-09T08:23:14+00:00"
+    "LastCommitDate": "2023-11-09T16:23:14+00:00"
   },
   {
     "kind": "reference-data--PersonnelOrganisationRole:1.0.0",
@@ -1455,7 +1449,7 @@
     "kind": "reference-data--PlayType:1.0.0",
     "Key": "PlayType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PlayType.1.json",
-    "LastCommitDate": "2023-10-19T08:29:50+00:00"
+    "LastCommitDate": "2023-10-19T16:29:50+00:00"
   },
   {
     "kind": "reference-data--PlugType:1.0.1",
@@ -1467,25 +1461,25 @@
     "kind": "reference-data--PorosityMeasurementType:1.0.1",
     "Key": "PorosityMeasurementType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PorosityMeasurementType.1.json",
-    "LastCommitDate": "2023-11-09T08:23:57+00:00"
+    "LastCommitDate": "2023-11-09T16:23:57+00:00"
   },
   {
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2024-02-02T13:40:20+00:00"
+    "LastCommitDate": "2024-03-29T11:05:13+00:00"
   },
   {
-    "kind": "reference-data--PressureMeasurementType:1.0.0",
+    "kind": "reference-data--PressureMeasurementType:1.0.1",
     "Key": "PressureMeasurementType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PressureMeasurementType.1.json",
-    "LastCommitDate": "2022-05-19T15:16:22+02:00"
+    "LastCommitDate": "2024-03-26T22:40:01+00:00"
   },
   {
-    "kind": "reference-data--ProcessingParameterType:1.0.0",
+    "kind": "reference-data--ProcessingParameterType:1.0.1",
     "Key": "ProcessingParameterType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ProcessingParameterType.1.json",
-    "LastCommitDate": "2023-10-19T08:33:49+00:00"
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ProcessingParameterType.1.json",
+    "LastCommitDate": "2023-10-19T16:33:49+00:00"
   },
   {
     "kind": "reference-data--ProductKind:1.0.0",
@@ -1527,7 +1521,7 @@
     "kind": "reference-data--ProspectType:1.1.0",
     "Key": "ProspectType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ProspectType.1.json",
-    "LastCommitDate": "2024-01-26T13:03:13+00:00"
+    "LastCommitDate": "2024-01-26T21:03:13+00:00"
   },
   {
     "kind": "reference-data--PumpOpType:1.0.0",
@@ -1536,10 +1530,10 @@
     "LastCommitDate": "2022-01-10T17:09:39+01:00"
   },
   {
-    "kind": "reference-data--QualitativeSpatialAccuracyType:1.0.0",
+    "kind": "reference-data--QualitativeSpatialAccuracyType:1.0.1",
     "Key": "QualitativeSpatialAccuracyType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/QualitativeSpatialAccuracyType.1.json",
-    "LastCommitDate": "2023-10-19T08:38:01+00:00"
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/QualitativeSpatialAccuracyType.1.json",
+    "LastCommitDate": "2023-10-19T16:38:01+00:00"
   },
   {
     "kind": "reference-data--QualityAssessmentMethod:1.0.0",
@@ -1563,7 +1557,7 @@
     "kind": "reference-data--QuantitativeAccuracyBand:1.0.0",
     "Key": "QuantitativeAccuracyBand.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/QuantitativeAccuracyBand.1.json",
-    "LastCommitDate": "2023-11-09T08:21:37+00:00"
+    "LastCommitDate": "2023-11-09T16:21:37+00:00"
   },
   {
     "kind": "reference-data--QuantityMethod:1.0.0",
@@ -1767,7 +1761,7 @@
     "kind": "reference-data--SampleOrientationType:1.0.1",
     "Key": "SampleOrientationType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/SampleOrientationType.1.json",
-    "LastCommitDate": "2023-12-15T22:25:43+00:00"
+    "LastCommitDate": "2023-12-16T06:25:43+00:00"
   },
   {
     "kind": "reference-data--SampleOriginType:1.0.0",
@@ -1821,25 +1815,25 @@
     "kind": "reference-data--SaturationMethodType:1.0.1",
     "Key": "SaturationMethodType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SaturationMethodType.1.json",
-    "LastCommitDate": "2023-11-09T08:22:08+00:00"
+    "LastCommitDate": "2023-11-09T16:22:08+00:00"
   },
   {
     "kind": "reference-data--SchemaFormatType:1.0.0",
     "Key": "SchemaFormatType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SchemaFormatType.1.json",
-    "LastCommitDate": "2022-06-15T20:21:07+02:00"
+    "LastCommitDate": "2024-03-25T09:13:40+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2024-03-12T06:45:13+00:00"
+    "LastCommitDate": "2024-03-28T15:28:36+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2024-03-12T06:45:13+00:00"
+    "LastCommitDate": "2024-03-28T15:28:36+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -1881,13 +1875,13 @@
     "kind": "reference-data--SeismicEnergySourceType:1.0.1",
     "Key": "SeismicEnergySourceType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SeismicEnergySourceType.1.json",
-    "LastCommitDate": "2023-10-24T14:00:34+00:00"
+    "LastCommitDate": "2023-10-24T22:00:34+00:00"
   },
   {
     "kind": "reference-data--SeismicFaultType:1.0.1",
     "Key": "SeismicFaultType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.json",
-    "LastCommitDate": "2023-10-24T13:55:03+00:00"
+    "LastCommitDate": "2023-10-24T21:55:03+00:00"
   },
   {
     "kind": "reference-data--SeismicFilteringType:1.0.0",
@@ -1905,19 +1899,19 @@
     "kind": "reference-data--SeismicGeometryType:1.0.2",
     "Key": "SeismicGeometryType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.json",
-    "LastCommitDate": "2023-11-09T08:22:36+00:00"
+    "LastCommitDate": "2023-11-09T16:22:36+00:00"
   },
   {
     "kind": "reference-data--SeismicHorizonType:1.0.1",
     "Key": "SeismicHorizonType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.json",
-    "LastCommitDate": "2023-10-24T13:55:42+00:00"
+    "LastCommitDate": "2023-10-24T21:55:42+00:00"
   },
   {
     "kind": "reference-data--SeismicMigrationType:1.0.1",
     "Key": "SeismicMigrationType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SeismicMigrationType.1.json",
-    "LastCommitDate": "2023-10-24T13:57:04+00:00"
+    "LastCommitDate": "2023-10-24T21:57:04+00:00"
   },
   {
     "kind": "reference-data--SeismicPhase:1.0.0",
@@ -1929,7 +1923,7 @@
     "kind": "reference-data--SeismicPickingType:1.0.1",
     "Key": "SeismicPickingType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SeismicPickingType.1.json",
-    "LastCommitDate": "2023-10-24T13:57:49+00:00"
+    "LastCommitDate": "2023-10-24T21:57:49+00:00"
   },
   {
     "kind": "reference-data--SeismicPolarity:1.0.0",
@@ -1941,7 +1935,7 @@
     "kind": "reference-data--SeismicProcessingStageType:1.0.1",
     "Key": "SeismicProcessingStageType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SeismicProcessingStageType.1.json",
-    "LastCommitDate": "2023-10-24T13:58:52+00:00"
+    "LastCommitDate": "2023-10-24T21:58:52+00:00"
   },
   {
     "kind": "reference-data--SeismicReceiverType:1.0.0",
@@ -1971,7 +1965,7 @@
     "kind": "reference-data--SeismicWaveType:1.0.1",
     "Key": "SeismicWaveType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SeismicWaveType.1.json",
-    "LastCommitDate": "2023-10-24T13:56:22+00:00"
+    "LastCommitDate": "2023-10-24T21:56:22+00:00"
   },
   {
     "kind": "reference-data--SequenceStratigraphicSchemaType:1.0.0",
@@ -1989,7 +1983,7 @@
     "kind": "reference-data--SidewallCoreType:1.0.1",
     "Key": "SidewallCoreType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/SidewallCoreType.1.json",
-    "LastCommitDate": "2023-12-15T22:25:43+00:00"
+    "LastCommitDate": "2023-12-16T06:25:43+00:00"
   },
   {
     "kind": "reference-data--SiteType:1.0.0",
@@ -2026,6 +2020,66 @@
     "Key": "SpatialParameterType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SpatialParameterType.1.json",
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
+  },
+  {
+    "kind": "reference-data--StimAdditiveType:1.0.0",
+    "Key": "StimAdditiveType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimAdditiveType.1.json",
+    "LastCommitDate": "2024-03-05T18:01:26+00:00"
+  },
+  {
+    "kind": "reference-data--StimFETestAnalysisMethod:1.0.0",
+    "Key": "StimFETestAnalysisMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimFETestAnalysisMethod.1.json",
+    "LastCommitDate": "2024-03-05T18:01:26+00:00"
+  },
+  {
+    "kind": "reference-data--StimFlowPathType:1.0.0",
+    "Key": "StimFlowPathType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimFlowPathType.1.json",
+    "LastCommitDate": "2024-03-05T18:01:26+00:00"
+  },
+  {
+    "kind": "reference-data--StimJobDiversionMethod:1.0.0",
+    "Key": "StimJobDiversionMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimJobDiversionMethod.1.json",
+    "LastCommitDate": "2024-03-05T18:01:26+00:00"
+  },
+  {
+    "kind": "reference-data--StimJobFluidType:1.0.0",
+    "Key": "StimJobFluidType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimJobFluidType.1.json",
+    "LastCommitDate": "2024-03-13T18:58:29+00:00"
+  },
+  {
+    "kind": "reference-data--StimJobStepType:1.0.0",
+    "Key": "StimJobStepType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimJobStepType.1.json",
+    "LastCommitDate": "2024-03-05T18:01:26+00:00"
+  },
+  {
+    "kind": "reference-data--StimJobType:1.0.0",
+    "Key": "StimJobType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimJobType.1.json",
+    "LastCommitDate": "2024-03-11T06:37:58+00:00"
+  },
+  {
+    "kind": "reference-data--StimMaterialType:1.0.0",
+    "Key": "StimMaterialType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimMaterialType.1.json",
+    "LastCommitDate": "2024-03-06T09:33:22+00:00"
+  },
+  {
+    "kind": "reference-data--StimPIDXCommodityCode:1.0.0",
+    "Key": "StimPIDXCommodityCode.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimPIDXCommodityCode.1.json",
+    "LastCommitDate": "2024-03-06T09:18:25+00:00"
+  },
+  {
+    "kind": "reference-data--StimProppantAgentType:1.0.0",
+    "Key": "StimProppantAgentType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/StimProppantAgentType.1.json",
+    "LastCommitDate": "2024-03-06T09:33:22+00:00"
   },
   {
     "kind": "reference-data--StratigraphicColumnValidityAreaType:1.0.0",
@@ -2199,25 +2253,25 @@
     "kind": "reference-data--VelocityAnalysisMethod:1.0.1",
     "Key": "VelocityAnalysisMethod.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VelocityAnalysisMethod.1.json",
-    "LastCommitDate": "2023-11-09T08:11:28+00:00"
+    "LastCommitDate": "2023-11-09T16:11:28+00:00"
   },
   {
     "kind": "reference-data--VelocityDirectionType:1.0.1",
     "Key": "VelocityDirectionType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VelocityDirectionType.1.json",
-    "LastCommitDate": "2023-12-18T13:52:33+00:00"
+    "LastCommitDate": "2023-12-18T21:52:33+00:00"
   },
   {
     "kind": "reference-data--VelocityType:1.0.1",
     "Key": "VelocityType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VelocityType.1.json",
-    "LastCommitDate": "2023-12-18T13:51:44+00:00"
+    "LastCommitDate": "2023-12-18T21:51:44+00:00"
   },
   {
     "kind": "reference-data--VerticalMeasurementPath:1.0.1",
     "Key": "VerticalMeasurementPath.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementPath.1.json",
-    "LastCommitDate": "2023-10-24T13:51:24+00:00"
+    "LastCommitDate": "2023-10-24T21:51:24+00:00"
   },
   {
     "kind": "reference-data--VerticalMeasurementSource:1.0.0",
@@ -2229,7 +2283,7 @@
     "kind": "reference-data--VerticalMeasurementType:1.0.2",
     "Key": "VerticalMeasurementType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementType.1.json",
-    "LastCommitDate": "2023-10-19T09:27:07+00:00"
+    "LastCommitDate": "2023-10-19T17:27:07+00:00"
   },
   {
     "kind": "reference-data--VolumeFlowMeasurementType:1.0.0",
@@ -2265,25 +2319,25 @@
     "kind": "reference-data--WellBusinessIntention:1.0.0",
     "Key": "WellBusinessIntention.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellBusinessIntention.1.json",
-    "LastCommitDate": "2023-10-19T08:46:21+00:00"
+    "LastCommitDate": "2023-10-19T16:46:21+00:00"
   },
   {
     "kind": "reference-data--WellBusinessIntentionOutcome:1.0.0",
     "Key": "WellBusinessIntentionOutcome.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellBusinessIntentionOutcome.1.json",
-    "LastCommitDate": "2023-10-19T08:58:59+00:00"
+    "LastCommitDate": "2023-10-19T16:58:59+00:00"
   },
   {
     "kind": "reference-data--WellCondition:1.0.0",
     "Key": "WellCondition.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellCondition.1.json",
-    "LastCommitDate": "2023-10-19T08:52:32+00:00"
+    "LastCommitDate": "2023-10-19T16:52:32+00:00"
   },
   {
     "kind": "reference-data--WellFluidDirection:1.0.0",
     "Key": "WellFluidDirection.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellFluidDirection.1.json",
-    "LastCommitDate": "2023-12-20T14:01:42+00:00"
+    "LastCommitDate": "2023-12-20T22:01:42+00:00"
   },
   {
     "kind": "reference-data--WellFluidRole:1.0.0",
@@ -2301,7 +2355,7 @@
     "kind": "reference-data--WellInterestType:1.0.0",
     "Key": "WellInterestType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellInterestType.1.json",
-    "LastCommitDate": "2023-10-19T08:49:00+00:00"
+    "LastCommitDate": "2023-10-19T16:49:00+00:00"
   },
   {
     "kind": "reference-data--WellLicenseConditionType:1.0.0",
@@ -2385,13 +2439,13 @@
     "kind": "reference-data--WellProductType:1.0.0",
     "Key": "WellProductType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.json",
-    "LastCommitDate": "2023-12-15T22:25:43+00:00"
+    "LastCommitDate": "2023-12-16T06:25:43+00:00"
   },
   {
     "kind": "reference-data--WellRole:1.0.0",
     "Key": "WellRole.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellRole.1.json",
-    "LastCommitDate": "2023-10-19T09:12:44+00:00"
+    "LastCommitDate": "2023-10-19T17:12:44+00:00"
   },
   {
     "kind": "reference-data--WellSiteProductType:1.0.0",
@@ -2427,19 +2481,19 @@
     "kind": "reference-data--WellboreOpeningType:1.0.1",
     "Key": "WellboreOpeningType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellboreOpeningType.1.json",
-    "LastCommitDate": "2024-02-06T07:17:49+00:00"
+    "LastCommitDate": "2024-02-06T15:17:49+00:00"
   },
   {
     "kind": "reference-data--WellboreReason:1.0.1",
     "Key": "WellboreReason.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellboreReason.1.json",
-    "LastCommitDate": "2023-11-09T08:21:07+00:00"
+    "LastCommitDate": "2023-11-09T16:21:07+00:00"
   },
   {
     "kind": "reference-data--WellboreTrajectoryType:1.0.0",
     "Key": "WellboreTrajectoryType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellboreTrajectoryType.1.json",
-    "LastCommitDate": "2023-10-19T09:04:34+00:00"
+    "LastCommitDate": "2023-10-19T17:04:34+00:00"
   },
   {
     "kind": "reference-data--WellheadConnection:1.0.0",
@@ -2469,12 +2523,12 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json",
-    "LastCommitDate": "2024-03-12T06:45:13+00:00"
+    "LastCommitDate": "2024-03-28T15:28:36+00:00"
   },
   {
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-03-12T06:45:13+00:00"
+    "LastCommitDate": "2024-03-28T15:28:36+00:00"
   }
 ]

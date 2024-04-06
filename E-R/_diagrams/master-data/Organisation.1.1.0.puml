@@ -39,9 +39,6 @@ class "Organisation" <<master-data>>
 abstract "NameAliases[]" <<nested array>>
 "Organisation" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
-abstract "OrganisationNameAliases[]" <<nested array>>
-"Organisation" *-- "*" "OrganisationNameAliases[]"
-"OrganisationNameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
 class "Play" <<master-data>>
 "GeoContexts[]" --> "1" "Play" : "PlayID"
@@ -49,9 +46,6 @@ class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 
 class "Reference Data Relationships" <<reference-data>> {
-"data.OrganisationNameAliases[].AliasNameTypeID" → AliasNameType
-"data.OrganisationNameAliases[].DefinitionOrganisationID" → StandardsOrganisation
-==
 "data.OrganisationTypeID" → OrganisationType
 }
 "Organisation" .up.> "Reference Data Relationships"

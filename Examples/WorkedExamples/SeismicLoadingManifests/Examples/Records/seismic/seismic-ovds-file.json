@@ -1,6 +1,6 @@
 {
   "id": "partition-id:dataset--FileCollection.Bluware.OpenVDS:c7b49f00-e6de-4992-9614-326a06876034",
-  "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0",
+  "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1",
   "version": 1605832053000,
   "acl": {
     "owners": [

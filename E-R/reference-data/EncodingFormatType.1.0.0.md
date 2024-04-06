@@ -162,7 +162,9 @@ Used to describe the type of encoding formats.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md) | EncodingFormatTypeID | one |  |
+| Referred to by | [AbstractDataset.1.0.1](../abstract/AbstractDataset.1.0.1.md) | EncodingFormatTypeID | one |  |
 | Referred to by | [AbstractFileSourceInfo.1.0.0](../abstract/AbstractFileSourceInfo.1.0.0.md) | EncodingFormatTypeID | one |  |
+| Referred to by | [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md) | EncodingFormatTypeID | one |  |
 | Referred to by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | data.EncodingFormatTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

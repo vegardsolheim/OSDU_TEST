@@ -1,6 +1,6 @@
 {
   "id": "partition-id:dataset--File.SeismicHistogram:486b349b-0455-5a45-a3ca-17581bddaa0f",
-  "kind": "osdu:wks:dataset--File.SeismicHistogram:1.0.0",
+  "kind": "osdu:wks:dataset--File.SeismicHistogram:1.0.1",
   "version": 1562066009929332,
   "acl": {
     "owners": [

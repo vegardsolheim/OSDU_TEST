@@ -1860,12 +1860,87 @@ Detailed report of changes _after_ [2023-11-24](./_ChangeReports/ChangeReport-20
 Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-2024-02-02.md).
 
 1. **Reference Value Lists**
-    1. [WellboreOpeningType:1.0.1](./reference-data/WellboreOpeningType.1.0.1.md) is now moved under PPDM Governance
+    1. Reference Value workbooks are renamed; **only the major schema version** is kept in the file name, minor and
+       patch
+       version are dropped. This is more convenient for minor or patch schema changes. OSDU always ships the latest
+       schema version. Changing the record `kind` back to the base version does not make the record invalid as the
+       schema is defined as extensible.
+    2. [WellboreOpeningType:1.0.1](./reference-data/WellboreOpeningType.1.0.1.md) is now moved under PPDM Governance
        using the PPDM description and PPDM curated reference values,
        [migration instructions](../Guides/MigrationGuides/M23.1/reference-data--WellboreOpeningType.1.0.0.md).
-    2. [FluidContactType:1.0.0](./reference-data/FluidContactType.1.0.0.md) migration from
+    3. [PressureMeasurementType:1.0.1](./reference-data/PressureMeasurementType.1.0.1.md) is now moved under PPDM
+       Governance
+       using the PPDM description and PPDM curated reference values,
+       [migration instructions](../Guides/MigrationGuides/M23.1/reference-data--PressureMeasurementType.1.0.0.md).
+    4. PPDM governed lists are now all under OPEN or FIXED governance. The following PPDM governed lists are changed to
+       OPEN governance:
+        1. [AgreementType:1.0.1](./reference-data/AgreementType.1.0.1.md)
+        2. [ArtefactRole:1.0.1](./reference-data/ArtefactRole.1.0.1.md)
+        3. [CompressionMethodType:1.0.1](./reference-data/CompressionMethodType.1.0.1.md)
+        4. [DocumentType:1.0.1](./reference-data/DocumentType.1.0.1.md)
+        5. [ObligationType:1.0.1](./reference-data/ObligationType.1.0.1.md)
+        6. [ProcessingParameterType:1.0.1](./reference-data/ProcessingParameterType.1.0.1.md)
+        7. [QualitativeSpatialAccuracyType:1.0.1](./reference-data/QualitativeSpatialAccuracyType.1.0.1.md)
+    5. [FluidContactType:1.0.0](./reference-data/FluidContactType.1.0.0.md) migration from
        [WaterOilContact to OilWaterContact](../Guides/MigrationGuides/M23.1/reference-data--FluidContactType.1.0.0.md)
        for consistency.
-    3. [HeaderKeyName:1.0.0](./reference-data/HeaderKeyName.1.0.0.md) extensions for SEG-Y rev 1 extensions for
+    6. [HeaderKeyName:1.0.0](./reference-data/HeaderKeyName.1.0.0.md) extensions for SEG-Y rev 1 extensions for
        fractional shot point number codes, e.g., SPSCALED. No deprecations, only augmentations and one additional value
        SPSCALED, see [migration information](../Guides/MigrationGuides/M23.1/reference-data--HeaderKeyName.1.0.0.md).
+    7. [ExternalUnitOfMeasure](./reference-data/ExternalUnitOfMeasure.1.0.0.md) contained a number of incorrect
+       Energistics mappings, which have been corrected. `pH`, which was declared dimensionless, is not supported by
+       Energistics.
+2. **Enabling successful Indexing**
+    1. work-product-component--CementJob records were not indexed at all due to the deprecated, erroneous `const`
+       properties. Schemas with M23.1 and later will automatically accompany `const` with a `type` corresponding to the
+       constant value. [osdu:wks:work-product-component--CementJob:1.2.0](./work-product-component/CementJob.1.2.0.md)
+       was created for this purpose. The schema is identical except for the addition `type` declarations. Record updates
+       can be done with the
+       [Storage PATCH API](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md?ref_type=heads#records-patch-api).
+    2. Dataset size values failed to index if they exceeded the capacity of 32-bit integers. This is recorded as
+       [Indexer issue #153](https://community.opengroup.org/osdu/platform/system/indexer-service/-/issues/153). The
+       problem is addressed by changing the format from integer to int64 (not JSON schema standard but accepted by the
+       OSDU Indexer service). The definitions are located in AbstractDataset, AbstractFileSourceInfo, AbstractFile,
+       AbstractFileCollection, which are patch version incremented.
+    3. As a consequence **all 26 schemas in the dataset group type are updated**. A few dataset types were incremented
+       in the minor version due to the inclusion of newer fragments with higher minor versions. With M23.1 all highest
+       version dataset entities include the latest version of fragments. All changes are summarized in the migration
+       guides:
+        1. Changes for [dataset related schema fragments](../Guides/MigrationGuides/M23.1/README.md#abstract-group-type).
+        2. Changes for [dataset group-type schemas](../Guides/MigrationGuides/M23.1/README.md#dataset-group-type).
+3. **Well Delivery**<br>
+   Initial creation of StimulationJob and StimulationStage based on
+   [WITSML StimJob](https://publications.opengroup.org/standards/energistics-standards/v230). StimJob is split into two
+   separate entities with individual schemas, which are linked.
+    1. [StimulationJob:1.0.0](./work-product-component/StimulationJob.1.0.0.md) &mdash; _Parent object for all the
+       information
+       for one Frac / Stimulation Job within a Well/Wellbore. A Stimulation Job can be associated to one or more
+       Stimulation Stages with each Stage having one or more Job Steps._
+    2. [StimulationStage:1.0.0](./work-product-component/StimulationStage.1.0.0.md) &mdash; _A Stage treated during a
+       Stimulation Job._ Instances will refer to a StimulationJob.
+    3. Reference value lists added specifically for Stimulation:
+        1. [StimAdditiveType:1.0.0](reference-data/StimAdditiveType.1.0.0.md)&mdash;_The types of fluid additives that
+           may be added to a Stimulation Fluid._
+        2. [StimFETestAnalysisMethod:1.0.0](reference-data/StimFETestAnalysisMethod.1.0.0.md) &mdash; _The analysis
+           methods used in a Fluid Efficiency Test for a Stimulation Job Pumping Diagnostic Session._
+        3. [StimFlowPathType:1.0.0](reference-data/StimFlowPathType.1.0.0.md) &mdash; _The fluid flow path type used
+           during a Stimulation Job which describes how where fluid is pumped from surface to the stimulated interval._
+        4. [StimJobDiversionMethod:1.0.0](reference-data/StimJobDiversionMethod.1.0.0.md) &mdash; _The Diversion Method
+           used within a Stimulation Stage._
+        5. [StimJobFluidType:1.0.0](reference-data/StimJobFluidType.1.0.0.md) &mdash; _The Fluid Types and associated
+           Sub-types which may be pumped during a Stimulation Job/Stage._
+        6. [StimJobStepType:1.0.0](reference-data/StimJobStepType.1.0.0.md) &mdash; _The pumping schedule Step Type that
+           may be performed within a Simulation Stage._
+        7. [StimJobType:1.0.0](reference-data/StimJobType.1.0.0.md) &mdash; _Stimulation Job Types and associated
+           Sub-types._
+        8. [StimMaterialType:1.0.0](reference-data/StimMaterialType.1.0.0.md) &mdash; _The types of materials that may
+           be pumped during a Stimulation Job/Stage._
+        9. [StimPIDXCommodityCode:1.0.0](reference-data/StimPIDXCommodityCode.1.0.0.md) &mdash; _PIDX Commodity Codes
+           associated to a Stimulation Job._
+        10. [StimProppantAgentType:1.0.0](reference-data/StimProppantAgentType.1.0.0.md) &mdash; _The types of proppant
+            used within a Stimulation Job/Stage._
+
+
+# Milestone M24.0 Tag v0.27.0
+
+Detailed report of changes _after_ [2024-03-29](./_ChangeReports/ChangeReport-2024-03-29.md).

@@ -36,10 +36,6 @@ class "Field" <<master-data>>
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
-"OperationsReport" --> "1" "Organisation" : "CustomerId\nStewardingCompanyID\nStewardingCompanyTeamID"
-abstract "DrillActivity[]" <<nested array>>
-"OperationsReport" *-- "*" "DrillActivity[]"
-"DrillActivity[]" --> "1" "Organisation" : "OperatorID\nServiceProviderID"
 abstract "Incident[]" <<nested array>>
 "OperationsReport" *-- "*" "Incident[]"
 "Incident[]" --> "1" "Organisation" : "OrganisationID"
@@ -60,7 +56,6 @@ class "Play" <<master-data>>
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "TubularAssembly" <<master-data>>
-"DrillActivity[]" --> "1" "TubularAssembly" : "TubularID"
 "OperationsActivity[]" --> "1" "TubularAssembly" : "TubularID"
 class "WellActivity" <<master-data>>
 "OperationsReport" --> "1" "WellActivity" : "WellActivityID"
@@ -68,7 +63,6 @@ class "Wellbore" <<master-data>>
 "OperationsActivity[]" --> "1" "Wellbore" : "WellboreID"
 "OperationsReport" --> "1" "Wellbore" : "WellboreID"
 class "Document" <<work-product-component>>
-"DrillActivity[]" --> "*" "Document" : "AttachmentIDs[]"
 "OperationsActivity[]" --> "*" "Document" : "AttachmentIDs[]"
 class "PPFGDataset" <<work-product-component>>
 "OperationsReport" --> "*" "PPFGDataset" : "PorePressure[]"
@@ -84,11 +78,6 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Cost[].ActivityPhaseID" → WellActivityPhaseType
 "data.Cost[].ProductType" → WellSiteProductType
-==
-"data.DrillActivity[].ActivityCodeID" → ActivityCode
-"data.DrillActivity[].ActivityOutcomeDetailID" → ActivityOutcomeDetail
-"data.DrillActivity[].ActivityOutcomeID" → ActivityOutcome
-"data.DrillActivity[].TypeActivityClassID" → DrillingActivityClassType
 ==
 "data.GasReading[].ReadingType" → GasReadingType
 ==

@@ -52,7 +52,7 @@ A schema fragment containing information about the compression applied. This is 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |LossyCompressionIndicator| |boolean|optional|Lossy Compression Indicator|Boolean that warns that an imperfect compression algorithm has been applied to the bulk binary data.  Details of the compression method need to be discovered from the format properties and file access methods.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|CompressionMethodTypeID<br> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.0.md)| |string|optional|Compression Method Type Id|Name of a compression algorithm applied to the data as stored.|<code>^[\w\-\.]+:reference-data\-\-CompressionMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|CompressionMethodTypeID<br> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.1.md)| |string|optional|Compression Method Type Id|Name of a compression algorithm applied to the data as stored.|<code>^[\w\-\.]+:reference-data\-\-CompressionMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |CompressionLevel| |number|optional|Compression Level|Number indicating degree of fidelity present in bulk data resulting from compression.  Meaning of number depends on algorithm.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |CompressedByteCount| |string|optional|Compressed Byte Count|The byte count of the dataset in its compressed state. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|13378823127|
 |UncompressedByteCount| |string|optional|Uncompressed Byte Count|The byte count of the dataset prior to compression. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|15032385536|
@@ -64,8 +64,11 @@ A schema fragment containing information about the compression applied. This is 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [File.CompressedVectorHeaders.1.1.0](../dataset/File.CompressedVectorHeaders.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.Bluware.OpenVDS.1.1.0](../dataset/FileCollection.Bluware.OpenVDS.1.1.0.md) | Compression | one |  |
+| Included by | [FileCollection.Bluware.OpenVDS.1.1.1](../dataset/FileCollection.Bluware.OpenVDS.1.1.1.md) | Compression | one |  |
 | Included by | [FileCollection.Slb.OpenZGY.1.1.0](../dataset/FileCollection.Slb.OpenZGY.1.1.0.md) | Compression | one |  |
+| Included by | [FileCollection.Slb.OpenZGY.1.1.1](../dataset/FileCollection.Slb.OpenZGY.1.1.1.md) | Compression | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

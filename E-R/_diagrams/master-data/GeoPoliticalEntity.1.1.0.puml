@@ -37,9 +37,6 @@ class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
 class "Organisation" <<master-data>>
-abstract "GeoPoliticalEntityNameAliases[]" <<nested array>>
-"GeoPoliticalEntity" *-- "*" "GeoPoliticalEntityNameAliases[]"
-"GeoPoliticalEntityNameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "NameAliases[]" <<nested array>>
 "GeoPoliticalEntity" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
@@ -61,9 +58,6 @@ abstract "UnacceptableUsage[]" <<nested array>>
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
 
 class "Reference Data Relationships" <<reference-data>> {
-"data.GeoPoliticalEntityNameAliases[].AliasNameTypeID" → AliasNameType
-"data.GeoPoliticalEntityNameAliases[].DefinitionOrganisationID" → StandardsOrganisation
-==
 "data.GeoPoliticalEntityTypeID" → GeoPoliticalEntityType
 }
 "GeoPoliticalEntity" .up.> "Reference Data Relationships"

@@ -1,6 +1,6 @@
 {
   "id": "namespace:dataset--File.Image.JPEG:Photo-3f60865f-1c5c-413c-a721-08734eda94d9",
-  "kind": "osdu:wks:dataset--File.Image.JPEG:1.0.0",
+  "kind": "osdu:wks:dataset--File.Image.JPEG:1.0.1",
   "version": 1562066009929332,
   "acl": {
     "owners": [

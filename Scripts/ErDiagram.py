@@ -131,7 +131,8 @@ class PumlHelper(object):
         return f'{c_type} "{entity}" <<{stereotype}>>', entity
 
     @staticmethod
-    def create_reference_relationship_list(property_to_kind: dict, all_reference_data: bool) -> list:
+    def create_reference_relationship_list(property_to_kind: dict[str, list[str]],
+                                           all_reference_data: bool) -> list[str]:
         lines = []
         for name in sorted(property_to_kind.keys()):
             if (all_reference_data or
@@ -410,7 +411,8 @@ class ErDefinition(object):
 
     def build_outgoing_relationships(self):
         for dep in self.__main_entity_dep.get(EntityDependencies.RELATIONS, []):
-            self.__chase_related_kinds(dep, self.__prefix)
+            if not dep.get(EntityDependencies.IS_DEPRECATED, False):  # hide deprecated
+                self.__chase_related_kinds(dep, self.__prefix)
 
     def build_referencing_relationships(self):
         abstract_entities = []
@@ -491,7 +493,7 @@ class ErDefinition(object):
         keys = sorted(self.__abstractions.keys())
         return {key: sorted(self.__abstractions[key]) for key in keys}
 
-    def get_outgoing_reference_data_relationships_by_property_path(self) -> dict:
+    def get_outgoing_reference_data_relationships_by_property_path(self) -> dict[str, list[str]]:
         inverted = {}
         for kind, properties in self.__out_going_kinds.items():
             if self.__REF_DATA in kind:

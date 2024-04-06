@@ -39,16 +39,12 @@ class GenerateProposedReferenceValueWorkbooks(object):
             if self.__is_reference(file):
                 entity = os.path.splitext(os.path.basename(file))[0]
                 defined.add(entity)
-        files = Utility.find_files(['Published'], Constants.REFERENCE_VALUES_REPO,
-                                   search_expression='*' + ReferenceValueProposalWorkbook.XLS)
-        for file in files:
-            entity = os.path.splitext(os.path.basename(file))[0]
-            existing.add(entity)
-        files = Utility.find_files(['Authoring'], Constants.REFERENCE_VALUES_REPO,
-                                   search_expression='*' + ReferenceValueProposalWorkbook.XLS)
-        for file in files:
-            entity = os.path.splitext(os.path.basename(file))[0]
-            existing.add(entity)
+        for target_folder in [['Published'], ['Authoring']]:
+            files = Utility.find_files(target_folder, Constants.REFERENCE_VALUES_REPO,
+                                       search_expression='*' + Constants.EXCEL_EXTENSION)
+            for file in files:
+                entity = os.path.splitext(os.path.basename(file))[0]
+                existing.add(entity)
         for entity in defined:
             etv = f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{entity}'
             is_deprecated = EntityDependencies.ENTITY_DEPENDENCIES.get(etv, {}).get('superseded_by',

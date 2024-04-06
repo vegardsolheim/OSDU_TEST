@@ -29,18 +29,12 @@ package "AbstractFacility Outgoing Relationships View" <<rectangle>>
 abstract "<size:16>AbstractFacility</size>" as AbstractFacility <<abstract>>
 class "Organisation" <<master-data>>
 "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID\nDataSourceOrganisationID\nInitialOperatorID"
-abstract "FacilityNameAliases[]" <<nested array>>
-"AbstractFacility" *-- "*" "FacilityNameAliases[]"
-"FacilityNameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "FacilityOperators[]" <<nested array>>
 "AbstractFacility" *-- "*" "FacilityOperators[]"
 "FacilityOperators[]" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
 
 class "Reference Data Relationships" <<reference-data>> {
 "FacilityEvents[].FacilityEventTypeID" → FacilityEventType
-==
-"FacilityNameAliases[].AliasNameTypeID" → AliasNameType
-"FacilityNameAliases[].DefinitionOrganisationID" → StandardsOrganisation
 ==
 "FacilitySpecifications[].ParameterTypeID" → ParameterType
 "FacilitySpecifications[].UnitOfMeasureID" → UnitOfMeasure

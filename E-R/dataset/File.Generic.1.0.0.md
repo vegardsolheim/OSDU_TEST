@@ -10,17 +10,13 @@ The Generic File template.
 * Schema status: PUBLISHED
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:dataset--File.Generic:1.0.1`](File.Generic.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--File.Generic:1.0.0` &rarr; `osdu:wks:dataset--File.Generic:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--File.Generic.1.0.0.md)
 * Link to &rarr; Proposal workbook [File.Generic.1.0.0.xlsx](../../Proposals/dataset/File.Generic.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.Generic.1.0.0.json](../../Authoring/dataset/File.Generic.1.0.0.json)
 * Link to &rarr; [Generated Schema File.Generic.1.0.0.json](../../Generated/dataset/File.Generic.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource File.Generic.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.Generic.1.0.0.json)
 * Link to &rarr; [Example Record File.Generic.1.0.0.json](../../Examples/dataset/File.Generic.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Gravity Magnetic Acquisition Survey, Falcon NT/P66](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/README.md)
-* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
-* Link to worked examples in context &rarr; [Topic: Seismic Line Geometry 'Content'](../../Examples/WorkedExamples/Seismic2DLineNavigation/README.md)
-* Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet`](../../Examples/WorkedExamples/WellboreMarkerSet/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

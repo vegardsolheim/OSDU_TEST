@@ -27,10 +27,6 @@ skinparam class {
 package "SectionType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>SectionType</size>" as SectionType <<reference-data>>
-class "Organisation" <<master-data>>
-abstract "NameAlias[]" <<nested array>>
-"SectionType" *-- "*" "NameAlias[]"
-"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "AbstractCommonResources" <<Abstraction>>
 "SectionType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

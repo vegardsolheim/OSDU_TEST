@@ -1,0 +1,72 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.SEGD.1.2.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FileCollection.SEGD",
+  "description": "A generic representation for  SEGD dataset represented as set of files, e.g. representing original tape reels.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractDataset.1.0.1.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFileCollection.1.0.1.json"
+    },
+    {
+      "$ref": "../abstract/AbstractVectorHeaderMapping.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "SEGDRevision": {
+          "type": "string",
+          "title": "SEGD Revision",
+          "description": "The SEGD standard revision the SEGD file set is conforming to.",
+          "example": "rev 0"
+        },
+        "IsOnline": {
+          "type": "boolean",
+          "title": "Is Online?",
+          "description": "The dataset is accessible online if true, else offline."
+        },
+        "StorageFacilityID": {
+          "type": "string",
+          "title": "Offline Storage Facility",
+          "description": "Name of facility.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-StorageFacility:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TapeLabels": {
+          "type": "array",
+          "title": "Tape Labels",
+          "description": "Tape numbers, or other tape identifiers.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "BoxLabels": {
+          "type": "array",
+          "title": "Box Labels",
+          "description": "Box numbers containing tapes if the tapes are in containers, else the list is empty or absent.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "Precision": {
+          "$ref": "../abstract/AbstractSeismicPrecision.1.0.0.json",
+          "title": "Precision",
+          "description": "The numeric precision of the dataset."
+        }
+      }
+    }
+  ]
+}

@@ -37,9 +37,6 @@ abstract "Contractors[]" <<nested array>>
 abstract "Personnel[]" <<nested array>>
 "AbstractProject" *-- "*" "Personnel[]"
 "Personnel[]" --> "1" "Organisation" : "CompanyOrganisationID"
-abstract "ProjectNames[]" <<nested array>>
-"AbstractProject" *-- "*" "ProjectNames[]"
-"ProjectNames[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 
 class "Reference Data Relationships" <<reference-data>> {
 "Contractors[].ContractorTypeID" → ContractorType
@@ -47,9 +44,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "FundsAuthorizations[].CurrencyID" → Currency
 ==
 "Personnel[].ProjectRoleID" → ProjectRole
-==
-"ProjectNames[].AliasNameTypeID" → AliasNameType
-"ProjectNames[].DefinitionOrganisationID" → StandardsOrganisation
 ==
 "ProjectSpecifications[].ParameterTypeID" → ParameterType
 "ProjectSpecifications[].UnitOfMeasureID" → UnitOfMeasure

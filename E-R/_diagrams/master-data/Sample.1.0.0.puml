@@ -26,35 +26,7 @@ skinparam class {
 }
 package "Sample Outgoing Relationships View" <<rectangle>>
 {
-class "<size:24>Sample</size>" as Sample <<master-data>>
-class "Basin" <<master-data>>
-abstract "GeoContexts[]" <<nested array>>
-"Sample" *-- "*" "GeoContexts[]"
-"GeoContexts[]" --> "1" "Basin" : "BasinID"
-class "Field" <<master-data>>
-"GeoContexts[]" --> "1" "Field" : "FieldID"
-class "GeoPoliticalEntity" <<master-data>>
-"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
-class "Organisation" <<master-data>>
-abstract "NameAliases[]" <<nested array>>
-"Sample" *-- "*" "NameAliases[]"
-"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
-abstract "TechnicalAssurances[]" <<nested array>>
-"Sample" *-- "*" "TechnicalAssurances[]"
-abstract "Reviewers[]" <<nested array>>
-"TechnicalAssurances[]" *-- "*" "Reviewers[]"
-"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
-class "Play" <<master-data>>
-"GeoContexts[]" --> "1" "Play" : "PlayID"
-class "Prospect" <<master-data>>
-"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
-class "DataQuality" <<work-product-component>>
-abstract "AcceptableUsage[]" <<nested array>>
-"TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
-"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
-abstract "UnacceptableUsage[]" <<nested array>>
-"TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
-"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "<size:16>Sample</size>" as Sample <<master-data>>
 abstract "AbstractCommonResources" <<Abstraction>>
 "Sample" -right-|>  "AbstractCommonResources"
 abstract "AbstractMaster" <<Abstraction>>

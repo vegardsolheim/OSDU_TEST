@@ -26,7 +26,7 @@ skinparam class {
 }
 package "HoleSection Referenced-by View" <<rectangle>>
 {
-class "<size:24>HoleSection</size>" as HoleSection <<master-data>>
+class "<size:36>HoleSection</size>" as HoleSection <<master-data>>
 left to right direction
 class "HoleSection" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
@@ -59,6 +59,9 @@ class "CementJob" <<work-product-component>> {
 HoleSectionID
 }
 class "FormationIntegrityTest" <<work-product-component>> {
+HoleSectionID
+}
+class "StimulationStage" <<work-product-component>> {
 HoleSectionID
 }
 }

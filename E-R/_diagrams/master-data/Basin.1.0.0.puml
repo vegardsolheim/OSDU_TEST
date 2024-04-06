@@ -37,9 +37,6 @@ class "Field" <<master-data>>
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
-abstract "BasinNameAliases[]" <<nested array>>
-"Basin" *-- "*" "BasinNameAliases[]"
-"BasinNameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "NameAliases[]" <<nested array>>
 "Basin" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
@@ -49,9 +46,6 @@ class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 
 class "Reference Data Relationships" <<reference-data>> {
-"data.BasinNameAliases[].AliasNameTypeID" → AliasNameType
-"data.BasinNameAliases[].DefinitionOrganisationID" → StandardsOrganisation
-==
 "data.BasinTypeID" → BasinType
 }
 "Basin" .up.> "Reference Data Relationships"

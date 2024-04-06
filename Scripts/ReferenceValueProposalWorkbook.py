@@ -5,7 +5,7 @@ from openpyxl.styles import NamedStyle, Font, Border, Side
 import warnings
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
-from Scripts.ExtractPropertyList import ExtractPropertyList
+from Scripts.RelationshipCompositionChaser import RelationshipCompositionChaser
 from Scripts.TypeCatalog import TypeCatalog
 
 
@@ -30,13 +30,13 @@ class ReferenceValueProposalWorkbook(object):
                    'InactiveIndicator', DESCRIPTION, CODE, 'AttributionAuthority', 'AttributionPublication',
                    'AttributionRevision']
     UNPACK_JSON = 'UNPACK_JSON:'
+    __DATA = f'{Constants.SYS_DATA}.'
 
     def __init__(self, entity: str, overwrite=False):
         self.wb = None
-        pl = ExtractPropertyList.from_entity_name(entity)
-        data_prp = pl.property_data_list()
-        if Constants.REFERENCE_VALUES_REPO is not None and pl.path is not None and len(data_prp) > 0:
-            base_name = TypeCatalog.entity_major(pl.path)
+        rcc = RelationshipCompositionChaser.from_entity_name(entity)
+        if Constants.REFERENCE_VALUES_REPO is not None and rcc.path is not None and rcc.schema_properties:
+            base_name = TypeCatalog.entity_major(rcc.path)
             entity_name = TypeCatalog.extract_name(base_name)
             self.xls_path = self.__get_file_path(base_name, overwrite)
             if os.path.isfile(self.xls_path) and not overwrite:
@@ -57,17 +57,18 @@ class ReferenceValueProposalWorkbook(object):
                 self.ws.cell(3, i + 1, hdr).style = header
                 last_col = i
                 self.lut[hdr] = i + 1
-            for d_prp in data_prp:
-                parts = d_prp.split('|')
-                prp = parts[0].split('.', 1)[-1]
-                rel = parts[2] if parts[2] else ''
-                typ = parts[1]
-                if prp not in self.DEFAULT_PRP and not prp.startswith('NameAlias[]'):
-                    last_col += 1
-                    self.ws.cell(1, last_col + 1, typ)
-                    self.ws.cell(2, last_col + 1, rel)
-                    self.ws.cell(3, last_col + 1, prp).style = header
-                    self.lut[prp] = last_col + 1
+            for p_path in sorted(rcc.schema_properties.property_list.keys()):
+                d_prp = rcc.schema_properties.property_list[p_path]
+                if p_path.startswith(self.__DATA) and Constants.EXTENSION_PROPERTIES not in p_path:
+                    prp = p_path[5:]
+                    rel = d_prp.related_reference_data_type
+                    typ = d_prp.value_type
+                    if prp not in self.DEFAULT_PRP and not prp.startswith('NameAlias[]'):
+                        last_col += 1
+                        self.ws.cell(1, last_col + 1, typ)
+                        self.ws.cell(2, last_col + 1, rel)
+                        self.ws.cell(3, last_col + 1, prp).style = header
+                        self.lut[prp] = last_col + 1
             for hdr in self.REVIEW_HDR:
                 last_col += 1
                 self.ws.cell(1, last_col + 1, 'None')
@@ -77,9 +78,9 @@ class ReferenceValueProposalWorkbook(object):
     @staticmethod
     def __get_file_path(file_root: str, overwrite: bool) -> str:
         wb_name = file_root + Constants.EXCEL_EXTENSION
-        xls_path = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Authoring', wb_name)
+        xls_path = str(os.path.join(Constants.REFERENCE_VALUES_REPO, 'Authoring', wb_name))
         if overwrite:
-            try_path = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Published', wb_name)
+            try_path = str(os.path.join(Constants.REFERENCE_VALUES_REPO, 'Published', wb_name))
             if os.path.isfile(try_path):
                 xls_path = try_path
         return xls_path
@@ -102,12 +103,16 @@ class ReferenceValueProposalWorkbook(object):
         self.wb.add_named_style(header)
         return header
 
-    def save_wb(self):
+    def save_wb(self) -> str:
+        """save the reference value template workbook if the path is valid and save was successful.
+        :returns the workbook path or an empty string on error"""
         if self.wb is not None:
             try:
                 self.wb.save(self.xls_path)
+                return self.xls_path
             except PermissionError:
                 Logger.log_error_or_warning(f'Error: no permission to write {self.xls_path} - file opened in Excel?')
+        return ''
 
     def add_record(self, code: str, name: str, description: str, data_block: dict):
         if self.wb is not None:

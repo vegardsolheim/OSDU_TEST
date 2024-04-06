@@ -27,10 +27,6 @@ skinparam class {
 package "FluidType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>FluidType</size>" as FluidType <<reference-data>>
-class "Organisation" <<master-data>>
-abstract "NameAlias[]" <<nested array>>
-"FluidType" *-- "*" "NameAlias[]"
-"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
 abstract "AbstractCommonResources" <<Abstraction>>
 "FluidType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

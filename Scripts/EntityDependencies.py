@@ -142,7 +142,7 @@ class EntityDependencies(object):
         entity_name = dependencies.get(EntityDependencies.ENTITY_NAME)
         if group and kind and entity_name:
             fn = f'{entity_name}.{kind.split(":")[-1]}{Constants.JSON_EXTENSION}'
-            path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, group, fn)
+            path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, group, fn))
             if os.path.exists(path):
                 schema = Utility.load_json(path)
                 return bool(schema.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED))
@@ -164,8 +164,8 @@ class EntityDependencies(object):
         for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
             if '*' not in entity:
                 gt = dep.get(EntityDependencies.ENTITY_GROUP, '-')
-                path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, gt,
-                                    entity + Constants.JSON_EXTENSION)
+                path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, gt,
+                                        entity + Constants.JSON_EXTENSION))
                 if os.path.isfile(path):
                     js = Utility.load_json(path)
                     experimental = EntityDependencies.__is_experimental(js)
@@ -365,14 +365,14 @@ class EntityDependencies(object):
         default[major] = preferred_schema_version
 
     @staticmethod
-    def update_proposal_commands_for_fragment(fragment_to_update: str, increment='minor', status='Pending') -> list[
-        str]:
+    def update_proposal_commands_for_fragment(fragment_to_update: str,
+                                              increment='minor', status='Pending') -> list[str]:
         key = f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}{fragment_to_update}'
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
         if key not in EntityDependencies.ENTITY_DEPENDENCIES:
             return []
-        cmd = 'python ProposalGenerator.py -e {} -v {}'
+        cmd = 'python ProposalGenerator.py -g {} -e {} -v {}'
         if status != 'Pending':
             cmd += f' -status {status}'
         result = []
@@ -397,7 +397,9 @@ class EntityDependencies(object):
                     else:
                         ev.patch_version = ev.patch_version + 1
                     incremented_sem_version = ev.version()
-                    command = cmd.format(et, incremented_sem_version)
+                    gt = et.split(Constants.SEPARATOR_UNESCAPED)[0]
+                    en = et.split(Constants.SEPARATOR_UNESCAPED)[-1]
+                    command = cmd.format(gt, en, incremented_sem_version)
                     result.append(command)
         print('\n\n')
         print('\n'.join(result))
@@ -575,8 +577,8 @@ class DomainAssociation(object):
     def __build_assoc_seed() -> Tuple[list, dict]:
         domains = []
         seeds = {}
-        assoc_seed = Utility.load_json(os.path.join(Constants.SCHEMA_ROOT,
-                                                    *Constants.ER_FOLDER, '_domains', 'DomainAssociation.json'))
+        assoc_seed = Utility.load_json(str(os.path.join(Constants.SCHEMA_ROOT,
+                                                        *Constants.ER_FOLDER, '_domains', 'DomainAssociation.json')))
         for key, item in assoc_seed.items():
             en = key.split(Constants.SEPARATOR_UNESCAPED)[-1]
             seeds[en] = item
@@ -605,4 +607,4 @@ class DomainAssociation(object):
 
 
 if __name__ == '__main__':
-    EntityDependencies.update_proposal_commands_for_fragment('AbstractWPCGroupType.1.1.0', status='Accepted')
+    EntityDependencies.update_proposal_commands_for_fragment('AbstractFileSourceInfo.1.0.0', status='Accepted')

@@ -17,7 +17,6 @@ class TagInfo(object):
     __KEY = 'Key'
     __SHORT_KEY = 'ShortKey'
     __DATE = 'Date'
-    __DATE_TIME = 'DateTime'
     __COMMIT_SHA = 'CommitSHA'
     __MAJOR = 'Major'
     __MINOR = 'Minor'
@@ -61,15 +60,13 @@ class TagInfo(object):
     def __repr__(self):
         return f'TagInfo: {str(self)}'
 
-    def next_version_tag_name(self) -> str:
-        return f'v{self.major}.{self.minor+1}.0{TagInfo.__FILE_SUFFIX}'
-
-    @classmethod
-    def from_dict(cls, in_dict: dict):
-        tag_name = in_dict.get(TagInfo.__TAG_NAME)
-        commit_sha = in_dict.get(TagInfo.__COMMIT_SHA)
-        date = in_dict.get(TagInfo.__DATE)
-        return cls(tag_name, commit_sha, date)
+    @staticmethod
+    def next_load_sequence_tag_file_name() -> str:
+        """Create the next incremental load_sequence file name for the next milestone tag using the configuration in
+        Constants.MILESTONE_STATE_FILE, like v0.26.1_load_sequence.json."""
+        if Utility.milestone_status():
+            return f'{Constants.MILESTONE_NEXT_TAG}{TagInfo.__FILE_SUFFIX}'
+        return ''
 
     def to_dict(self) -> dict:
         result = {}
@@ -203,7 +200,7 @@ class CommunityRepo(object):
             incremental = milestone_type == Constants.MILESTONE_TYPES[0]
             major = latest.major
             minor = latest.minor if incremental else latest.minor + 1
-            patch =int (latest.patch) + 1 if incremental else 0
+            patch = int(latest.patch) + 1 if incremental else 0
             prefix = 'M' if major == 0 else f'M{major}.'
             name = f'{prefix}{minor-3}.{patch}'
             tag = f'v{major}.{minor}.{patch}'
@@ -292,7 +289,7 @@ class CommunityRepo(object):
                 return Constants.MILESTONE_NEXT_NAME, Constants.MILESTONE_NEXT_TAG
         return '', ''
 
-    def __kind_to_milestone_lup(self) -> dict[str: dict[str,str]]:
+    def __kind_to_milestone_lup(self) -> dict[str: dict[str, str]]:
         # if not CommunityRepo.__KIND_TO_MILESTONE:
         result = {}
         if tag_info := self.last_milestone_tag():
@@ -309,7 +306,8 @@ class CommunityRepo(object):
                 self.__augment_kind_to_milestone(file_path, result, tag_info, None)
         return result
 
-    def __augment_kind_to_milestone(self, file_path, result, last_tag_info: TagInfo, milestone_tag: Union[TagInfo, None]):
+    def __augment_kind_to_milestone(self, file_path, result, last_tag_info: TagInfo,
+                                    milestone_tag: Union[TagInfo, None]):
         milestone_info = {'Milestone': milestone_tag.milestone, 'Tag': milestone_tag.tag_name} if milestone_tag else {
             'Milestone': 'Initial R3', 'Tag': 'v0.5.0'}
         file_contents = self.community_repo.git.show(
@@ -328,6 +326,15 @@ class CommunityRepo(object):
         if ms:
             return Constants.MILESTONE_NEXT_NAME == ms
         return True
+
+    @staticmethod
+    def milestone_tag_as_float(milestone_tag: Tuple[str, str]) -> float:
+        tag = milestone_tag[1]
+        parts = tag[1:].split('.')
+        major = parts[0]
+        fraction = ''.join(parts[1:])
+        tag_as_float = float(f'{major}.{fraction}')
+        return tag_as_float
 
 
 class TagComparator(object):
