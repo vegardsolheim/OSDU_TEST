@@ -8,7 +8,7 @@
 An event in the lifecycle of a CollaborationProject containing references to the CollaborationProjectCollections involved at the time of the event.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCollaborationLifecycleEvent:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M23.1, tag v0.26.1
+* First deployed with milestone M24.0, tag v0.27.0
 * Link to &rarr; Proposal workbook [AbstractCollaborationLifecycleEvent.1.0.0.xlsx](../../Proposals/abstract/AbstractCollaborationLifecycleEvent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractCollaborationLifecycleEvent.1.0.0.json](../../Authoring/abstract/AbstractCollaborationLifecycleEvent.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractCollaborationLifecycleEvent.1.0.0.json](../../Generated/abstract/AbstractCollaborationLifecycleEvent.1.0.0.json)

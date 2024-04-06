@@ -432,6 +432,12 @@
     "LastCommitDate": "2023-07-31T09:37:12+00:00"
   },
   {
+    "kind": "reference-data--CollaborationProjectLifecycleStatus:1.0.0",
+    "Key": "CollaborationProjectLifecycleStatus.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CollaborationProjectLifecycleStatus.1.json",
+    "LastCommitDate": "2023-12-14T10:04:34+00:00"
+  },
+  {
     "kind": "reference-data--CollectionPurpose:1.0.0",
     "Key": "CollectionPurpose.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CollectionPurpose.1.json",
