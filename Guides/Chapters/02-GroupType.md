@@ -512,7 +512,22 @@ also cover content provided by [Domain Data Management Systems (DDMS)](./91-Glos
 include the system properties required by the Storage service. The available schemas are provided in this
 [overview](../../E-R/README.md#content-group-type-schemas).
 
-## 2.7 Example
+## 2.7 Determining the group-type
+
+The following decision tree may aid to select the 'best' group-type:
+
+| ![group-type Decision Tree](./Illustrations/02/group-type-Decision.drawio.png) |
+|:------------------------------------------------------------------------------:|
+|            Decision Tree to determine the group-type of an entity.             |
+
+Over time, the community has realized that there is a considerable "gray zone" between the master-data and
+work-product-component group-types. In the past, some group-type assignments have been revised, for example,
+[master-data--FluidsReport to work-product-component--WellFluidsReport](../MigrationGuides/M22/master-data--FluidsReport.1.2.0.md).
+In milestone M22 (tag v0.25.1) quite a few group-type migrations were
+executed, [see ChangeReport](../../E-R/ChangeReport.md#milestone-m22-tag-v0251). Such migrations can be very costly when
+done after applications have started creating records according to the 'theoretically wrong' group-type.
+
+## 2.8 Example
 
 To help explain, here is an example of the group types for a cohesive set of entities. The JSON portion is removed just
 to show the meaningful parts. Note that the reference data values are just samples for illustrative purposes and are not
@@ -549,102 +564,180 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 <details>
 
-<summary markdown="span">master-data--Wellbore schema fragment example</summary>
+<summary markdown="span">master-data--Wellbore record worked example</summary>
 
-<OsduImportJSON>[master-data--Wellbore, Full record](../../Examples/master-data/Wellbore.1.0.0.json#only.data.VerticalMeasurements[0])</OsduImportJSON>
+<OsduImportJSON>[master-data--Wellbore, Full record](../../Examples/WorkedExamples/WellboreTrajectory/master-data/Wellbore.8816.2.json#only.data)</OsduImportJSON>
 
 ```json
 {
   "data": {
+    "NameAliases": [
+      {
+        "AliasName": "8816",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:UWI:"
+      },
+      {
+        "AliasName": "L15-FA-103",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:Borehole%20Code:"
+      },
+      {
+        "AliasName": "L15-FA-103",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:Borehole:"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:L15:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
+      },
+      {
+        "FieldID": "partition-id:master-data--Field:L15b-A:",
+        "GeoTypeID": "Field"
+      }
+    ],
+    "InitialOperatorID": "partition-id:master-data--Organisation:NAM:",
+    "CurrentOperatorID": "partition-id:master-data--Organisation:Neptune%20Energy%20Netherlands%20B.V.:",
+    "OperatingEnvironmentID": "partition-id:reference-data--OperatingEnvironment:OFF:",
+    "FacilityStates": [
+      {
+        "FacilityStateTypeID": "partition-id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
+      }
+    ],
+    "FacilityEvents": [
+      {
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:Drilling%20Start:",
+        "EffectiveDateTime": "1992-04-10T00:00:00"
+      },
+      {
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:Drilling%20Finish:",
+        "EffectiveDateTime": "1992-06-11T00:00:00"
+      }
+    ],
+    "WellID": "partition-id:master-data--Well:8816:",
+    "FacilityTypeID": "partition-id:reference-data--FacilityType:Wellbore:",
+    "SequenceNumber": 1,
     "VerticalMeasurements": [
       {
-        "VerticalMeasurementID": "Example VerticalMeasurementID",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "VerticalMeasurement": 12345.6,
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-        "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
-        "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MeasuredDepth:",
-        "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
-        "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-        "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-        "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-        "VerticalReferenceID": "Example VerticalReferenceID",
-        "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
-        "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
+        "VerticalMeasurementID": "Measured_From",
+        "VerticalMeasurement": 42.51,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      },
+      {
+        "VerticalMeasurementID": "TD-Original",
+        "VerticalMeasurement": 2790.0,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalReferenceID": "Measured_From"
+      },
+      {
+        "VerticalMeasurementID": "TVD",
+        "VerticalMeasurement": 2543.27,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalReferenceID": "Measured_From"
       }
-    ]
-  }
-}
-```
-
-</details>
-
-<details>
-
-<summary markdown="span">work-product--WorkProduct schema fragment example</summary>
-
-<OsduImportJSON>[work-product--WorkProduct, Full record](../../Examples/work-product/WorkProduct.1.0.0.json#only.data.BusinessActivities)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "BusinessActivities": [
-      "Example BusinessActivities"
-    ]
-  }
-}
-```
-
-</details>
-
-<details>
-
-<summary markdown="span">work-product-component--WellLog schema fragment example</summary>
-
-<OsduImportJSON>[work-product-component--WellLog, Full record](../../Examples/work-product-component/WellLog.1.1.0.json#only.data.SpatialArea.AsIngestedCoordinates)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "SpatialArea": {
+    ],
+    "DefaultVerticalMeasurementID": "Measured_From",
+    "DrillingReasons": [
+      {
+        "LaheeClassID": "partition-id:reference-data--LaheeClass:Development:"
+      }
+    ],
+    "TrajectoryTypeID": "partition-id:reference-data--WellboreTrajectoryType:Gedevieerd:",
+    "PrimaryMaterialID": "partition-id:reference-data--MaterialType:FLR:",
+    "ProjectedBottomHoleLocation": {
       "AsIngestedCoordinates": {
         "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-        "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
-        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"32021079\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021\"},\"name\":\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-100.5],PARAMETER[\\\"Standard_Parallel_1\\\",46.18333333333333],PARAMETER[\\\"Standard_Parallel_2\\\",47.48333333333333],PARAMETER[\\\"Latitude_Of_Origin\\\",45.66666666666666],UNIT[\\\"Foot_US\\\",0.3048006096012192],AUTHORITY[\\\"EPSG\\\",32021]]\"},\"name\":\"NAD27 * OGP-Usa Conus / North Dakota CS27 South zone [32021,15851]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\\\"EPSG\\\",15851]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
-        "persistableReferenceVerticalCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5714\"},\"name\":\"MSL_Height\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"VERTCS[\\\"MSL_Height\\\",VDATUM[\\\"Mean_Sea_Level\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5714]]\"}",
-        "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1133:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-mean / UTM zone 31N [23031,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
         "features": [
           {
             "type": "AnyCrsFeature",
-            "properties": {},
             "geometry": {
               "type": "AnyCrsPoint",
               "coordinates": [
-                12345.6,
-                12345.6
-              ],
-              "bbox": [
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6
+                622814.1397135333,
+                5910169.953753791,
+                -2500.7606121688996
               ]
             },
-            "bbox": [
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6
-            ]
+            "properties": {}
           }
-        ],
-        "bbox": [
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6
         ]
+      },
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.84256724021784,
+                53.32455542464951,
+                -2500.7606121688996
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      },
+      "AppliedOperations": [
+        "conversion from ED_1950_TM_5_NE to GCS_European_1950; 1 points converted",
+        "conversion from GCS_European_1950 to ED_1950_UTM_Zone_31N; 1 points converted",
+        "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
+        "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_1; 1 points successfully transformed"
+      ]
+    },
+    "DefinitiveTrajectoryID": "partition-id:work-product-component--WellboreTrajectory:0362ff79-26c2-440f-98a7-7aad2305022b:"
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">work-product--WorkProduct example in a manifest</summary>
+
+<OsduImportJSON>[work-product--WorkProduct, Full manifest record](../../Examples/WorkedExamples/SeismicLoadingManifests/Examples/Manifests/seismic-manifest.json#only.Data.WorkProduct)</OsduImportJSON>
+
+```json
+{
+  "Data": {
+    "WorkProduct": {
+      "kind": "osdu:wks:work-product--WorkProduct:1.0.0",
+      "acl": {
+        "owners": [
+          "someone@company.com"
+        ],
+        "viewers": [
+          "someone@company.com"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "Example legaltags"
+        ],
+        "otherRelevantDataCountries": [
+          "US"
+        ]
+      },
+      "meta": [],
+      "data": {
+        "Source": "Equinor",
+        "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+        "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
+        "Components": [
+          "surrogate-key:wpc-1"
+        ],
+        "Name": "ST0202R08-PS_PSDM_FULL_OFFSET_DEPTH",
+        "Description": "ST0202R08-PS_PSDM_FULL_OFFSET_DEPTH.MIG_FIN.POST_STACK.3D.JS-017534.segy"
       }
     }
   }
@@ -655,7 +748,138 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 <details>
 
+<summary markdown="span">work-product-component--WellLog worked example</summary>
+
+<OsduImportJSON>[work-product-component--WellLog, Full record](../../Examples/WorkedExamples/WellLog/work-product-component/WellLog.in-depth.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellLogTypeID": "partition-id:reference-data--LogType:Raw:",
+    "WellboreID": "partition-id:master-data--Wellbore:1013:",
+    "Name": "1013_akm11_1978_comp.las",
+    "Description": "Inspired by https://gitlab.opengroup.org/osdu/r3-data-loading/-/blob/master/4-instances/TNO/work-products/well%20logs/load_log_1013_akm11_1978_comp_las.json",
+    "ServiceCompanyID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+    "HoleTypeLogging": "OPENHOLE",
+    "Datasets": [
+      "partition-id:dataset--File.LAS2:1013_akm11_1978_comp.las:"
+    ],
+    "VerticalMeasurement": {
+      "VerticalMeasurement": 11.5,
+      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
+      "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5709:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
+      "VerticalMeasurementDescription": "Example for an absolute reference 11.5 m above Normaal Amsterdams Peil, EPSG 5709."
+    },
+    "SeismicReferenceElevation": {
+      "VerticalMeasurement": 0.0,
+      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SeismicReferenceDatum:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
+      "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5709:",
+      "VerticalMeasurementDescription": "Example for an absolute reference at Normaal Amsterdams Peil, EPSG 5709."
+    },
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "TopMeasuredDepth": 2182.0,
+    "BottomMeasuredDepth": 2481.0088,
+    "FrameIdentifier": "0",
+    "ReferenceCurveID": "MeasuredDepth",
+    "SamplingInterval": 0.0254,
+    "SamplingStart": 2182.0,
+    "SamplingStop": 2481.0088,
+    "SamplingDomainTypeID": "partition-id:reference-data--WellLogSamplingDomainType:Depth:",
+    "CompanyID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+    "CandidateReferenceCurveIDs": [
+      "MeasuredDepth",
+      "ElapsedLoggingTime",
+      "TravelTime"
+    ],
+    "ZeroTime": "2020-02-13T09:13:15.55Z",
+    "IsRegular": true,
+    "Curves": [
+      {
+        "CurveID": "MeasuredDepth",
+        "Mnemonic": "MD",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:m:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:MD:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Measured%20Depth:"
+      },
+      {
+        "CurveID": "GR",
+        "Mnemonic": "GR",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:GAPI:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:GR:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Gamma%20Ray:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Gamma%20Ray:"
+      },
+      {
+        "CurveID": "Sonic",
+        "Mnemonic": "DT",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:us%2Fft:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:DT:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Acoustic%20Slowness:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Geophysics:"
+      },
+      {
+        "CurveID": "Density",
+        "Mnemonic": "RHOB",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:RHOB:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Bulk%20Density%20Correction:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Density:",
+        "TopDepth": 2282.0,
+        "BaseDepth": 2460.0
+      },
+      {
+        "CurveID": "DensityCorrection",
+        "Mnemonic": "DRHO",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:DRHO:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Bulk%20Density:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Density:",
+        "TopDepth": 2282.0,
+        "BaseDepth": 2460.0
+      },
+      {
+        "CurveID": "NeutronPorosity",
+        "Mnemonic": "NPHI",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:m3%2Fm3:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:NPHI:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Neutron%20Porosity:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Porosity:",
+        "TopDepth": 2282.0,
+        "BaseDepth": 2460.0
+      },
+      {
+        "CurveID": "ElapsedLoggingTime",
+        "Mnemonic": "ETIM",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:ETIM:",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:us:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Time:"
+      },
+      {
+        "CurveID": "TravelTime",
+        "Mnemonic": "TIME",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:TIME:",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:ms:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Two-Way%20Time:"
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+<details>
+
 <summary markdown="span">dataset--File.Generic.CSV schema fragment example</summary>
+
+Please note that OSDU has not yet published a schema kind `osdu:wks:dataset--File.Generic.CSV:1.*.*`.
 
 <OsduImportJSON>[dataset--File.Generic.CSV, Full record](../../Examples/WorkedExamples/WellboreTrajectory/datasets/File.Generic.CSV.8816.completed.json#only.data)</OsduImportJSON>
 
