@@ -161,6 +161,7 @@
   "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.EPC:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.EPC:1.0.1": "PUBLISHED",
+  "osdu:wks:dataset--FileCollection.EPC:1.0.2": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.Generic:1.0.0": "PUBLISHED",

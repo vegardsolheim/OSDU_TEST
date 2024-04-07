@@ -12723,6 +12723,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
+      "osdu:wks:dataset--FileCollection.EPC:1.0.2": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
       "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -18532,6 +18538,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
+      "osdu:wks:dataset--FileCollection.EPC:1.0.2": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
       "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -24327,6 +24339,12 @@
         }
       ],
       "osdu:wks:dataset--FileCollection.EPC:1.0.1": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:dataset--FileCollection.EPC:1.0.2": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"

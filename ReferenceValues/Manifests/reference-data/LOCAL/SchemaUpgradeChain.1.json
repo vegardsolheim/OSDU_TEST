@@ -585,12 +585,46 @@
         "Name": "osdu:wks:dataset--FileCollection.EPC:1.0.1",
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:dataset--FileCollection.EPC:1.0.1. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:dataset--FileCollection.EPC:1.0.1",
-        "SchemaUpgradeSpecificationIDs": [],
+        "SchemaUpgradeSpecificationIDs": [
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.EPC:1.0.2:"
+        ],
         "SourceKinds": [
           "osdu:wks:dataset--FileCollection.EPC:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 91276575.",
+        "CommitDate": "2024-04-07T07:56:44+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:dataset--FileCollection.EPC:1.0.2",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:dataset--FileCollection.EPC:1.0.2",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:dataset--FileCollection.EPC:1.0.2. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:dataset--FileCollection.EPC:1.0.2",
+        "SchemaUpgradeSpecificationIDs": [],
+        "SourceKinds": [
+          "osdu:wks:dataset--FileCollection.EPC:1.0.0",
+          "osdu:wks:dataset--FileCollection.EPC:1.0.1"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 91276575.",
+        "CommitDate": "2024-04-07T07:56:44+00:00"
       }
     },
     {
@@ -12773,10 +12807,11 @@
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:dataset--FileCollection.EPC:1.0.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:dataset--FileCollection.EPC:1.0.0",
         "SchemaUpgradeSpecificationIDs": [
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.EPC:1.0.1:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.EPC:1.0.1:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.EPC:1.0.2:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 91276575.",
+        "CommitDate": "2024-04-07T07:56:44+00:00"
       }
     },
     {

@@ -1296,8 +1296,8 @@
         "Name": "FileCollection.EPC",
         "Description": "Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.EPC.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.EPC:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.EPC.1.0.2.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.EPC:1.0.2",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1328,8 +1328,8 @@
         "Name": "FileCollection.EPC.1",
         "Description": "Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.EPC.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.EPC:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.EPC.1.0.2.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.EPC:1.0.2",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
