@@ -692,6 +692,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Deprecation**<br>
   (OSDU Data Definition) OSDU Data Definitions may discourage usage of properties or entire entity types by declaring them DEPRECATED. The properties are still indexed and the schemas are still including the definitions.<br>
     &rarr; _Schema Usage Guide:_ [Appendix C.13 Deprecation](92-Proposals.md#appendix-c13-deprecation)
+<a name="Depth-Correction-Activity"></a>
+* **Depth Correction Activity**<br>
+  (OSDU entity type **DepthCorrectionActivity** in group-type work-product-component) Description: _The record of defining a transformation table for depth shifts, depth corrections and/or time to depth, drilling time to depth mappings. It identifies inputs and the output, which can be re-used by many subsequent processes._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--DepthCorrectionActivity](../../E-R/work-product-component/DepthCorrectionActivity.1.0.0.md)
 <a name="Dimension"></a>
 * **Dimension**<br>
   (PPDM) Dimensions describe the number and kind of spatial and temporal properties. A 2D object is linear, 3D objects are polygonal, 4D objects include time. Example: 2D, 3D, 4D, 5D,…
@@ -3337,9 +3341,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogPassType](../../E-R/reference-data/WellLogPassType.1.0.0.md)
 <a name="Well-Log-Processing"></a>
 * **Well Log Processing**<br>
-  (OSDU entity type **WellLogProcessing** in group-type work-product-component) Description: _The well log processing object captures the inputs, outputs and parameters of a well log processing workflow.<br>
-  Inputs typically consist of direct well log measurements and the outputs derived or interpreted data.<br>
-  For example, neutron and density log inputs with the output of a porosity log._<br>
+  (OSDU entity type **WellLogProcessing** in group-type work-product-component) Description: _The well log processing object captures the input and output parameters of a well log processing workflow.<br>
+  Inputs typically consist of direct well log measurements and the outputs derived or interpreted data, for example, neutron and density well log inputs with the output of a porosity well log._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--WellLogProcessing](../../E-R/work-product-component/WellLogProcessing.1.0.0.md)
 <a name="Well-Log-Sampling-Domain-Type"></a>
 * **Well Log Sampling Domain Type**<br>

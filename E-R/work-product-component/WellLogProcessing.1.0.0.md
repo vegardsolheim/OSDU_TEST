@@ -16,6 +16,7 @@ Inputs typically consist of direct well log measurements and the outputs derived
 * Link to &rarr; [Generated Schema WellLogProcessing.1.0.0.json](../../Generated/work-product-component/WellLogProcessing.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource WellLogProcessing.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/WellLogProcessing.1.0.0.json)
 * Link to &rarr; [Example Record WellLogProcessing.1.0.0.json](../../Examples/work-product-component/WellLogProcessing.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Workflows involving WellLog](../../Examples/WorkedExamples/WellLogAcquisition/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

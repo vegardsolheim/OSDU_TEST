@@ -17,6 +17,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 * Link to worked examples in context &rarr; [Topic: Gravity Magnetic Acquisition Survey, Falcon NT/P66](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/README.md)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
+* Link to worked examples in context &rarr; [Topic: Workflows involving WellLog](../../Examples/WorkedExamples/WellLogAcquisition/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
