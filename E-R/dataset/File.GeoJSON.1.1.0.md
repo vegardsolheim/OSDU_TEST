@@ -8,7 +8,7 @@
 GeoJSON is an open standard format designed for representing simple geographical features, optionally along with their non-spatial attributes. It is based on the JSON format; the schema is available via https://geojson.org/schema/FeatureCollection.json. The features include points, line strings, polygons, and multi-part collections of these types. Coordinates are exclusively expressed in EPSG::4326.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.GeoJSON:1.1.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M24.0, tag v0.27.0
+* First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [File.GeoJSON.1.1.0.xlsx](../../Proposals/dataset/File.GeoJSON.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.GeoJSON.1.1.0.json](../../Authoring/dataset/File.GeoJSON.1.1.0.json)

@@ -8,7 +8,7 @@
 The Hierarchical Data Format version 5 (HDF5), is an open source file format that supports large, complex, heterogeneous data. HDF5 uses a "file directory" like structure that allows you to organize data within the file in many different structured ways, as you might do with files on your computer. The HDF5 format also allows for embedding of metadata making it self-describing. If this File.HDF5 file is part of an EPC+HDF5 combo, this dataset should **not** be used but the FileCollection.EPC must be used instead.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.HDF5:1.1.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M24.0, tag v0.27.0
+* First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: HDF Group
 * Link to &rarr; Proposal workbook [File.HDF5.1.1.0.xlsx](../../Proposals/dataset/File.HDF5.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.HDF5.1.1.0.json](../../Authoring/dataset/File.HDF5.1.1.0.json)
