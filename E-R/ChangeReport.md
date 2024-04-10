@@ -1939,3 +1939,8 @@ Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-20
            associated to a Stimulation Job._
         10. [StimProppantAgentType:1.0.0](reference-data/StimProppantAgentType.1.0.0.md) &mdash; _The types of proppant
             used within a Stimulation Job/Stage._
+
+
+# Milestone M24.0 Tag v0.27.0
+
+Detailed report of changes _after_ [2024-03-29](./_ChangeReports/ChangeReport-2024-03-29.md).

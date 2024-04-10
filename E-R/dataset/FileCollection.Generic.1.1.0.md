@@ -4,27 +4,25 @@
 
 [[_TOC_]]
 
-# File.SeismicHistogram [Status: Accepted]
-Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.SeismicHistogram:1.0.1`
+# FileCollection.Generic [Status: Accepted]
+The generic file collection template.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.Generic:1.1.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23.1, tag v0.26.1
+* First deployed with milestone M24.0, tag v0.27.0
 * Governance Authorities: OSDU
-* **Migration Guide (M23.1)** [`osdu:wks:dataset--File.SeismicHistogram:1.0.0` &rarr; `osdu:wks:dataset--File.SeismicHistogram:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--File.SeismicHistogram.1.0.0.md)
-* Link to &rarr; Proposal workbook [File.SeismicHistogram.1.0.1.xlsx](../../Proposals/dataset/File.SeismicHistogram.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema File.SeismicHistogram.1.0.1.json](../../Authoring/dataset/File.SeismicHistogram.1.0.1.json)
-* Link to &rarr; [Generated Schema File.SeismicHistogram.1.0.1.json](../../Generated/dataset/File.SeismicHistogram.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource File.SeismicHistogram.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.SeismicHistogram.1.0.1.json)
-* Link to &rarr; [Example Record File.SeismicHistogram.1.0.1.json](../../Examples/dataset/File.SeismicHistogram.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
+* Link to &rarr; Proposal workbook [FileCollection.Generic.1.1.0.xlsx](../../Proposals/dataset/FileCollection.Generic.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema FileCollection.Generic.1.1.0.json](../../Authoring/dataset/FileCollection.Generic.1.1.0.json)
+* Link to &rarr; [Generated Schema FileCollection.Generic.1.1.0.json](../../Generated/dataset/FileCollection.Generic.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource FileCollection.Generic.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.Generic.1.1.0.json)
+* Link to &rarr; [Example Record FileCollection.Generic.1.1.0.json](../../Examples/dataset/FileCollection.Generic.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams File.SeismicHistogram
+# E-R Diagrams FileCollection.Generic
 
 
-## Outgoing Relationships for File.SeismicHistogram
+## Outgoing Relationships for FileCollection.Generic
 
 <details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
 
@@ -33,19 +31,19 @@ Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record cont
 | ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
 | ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
 | ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.1.png) |
-| ![AbstractFile](../_diagrams/FragmentRelations/AbstractFile.1.0.1.png) |
+| ![AbstractFileCollection](../_diagrams/FragmentRelations/AbstractFileCollection.1.0.1.png) |
 
 </details>
 
-![File.SeismicHistogram](../_diagrams/dataset/File.SeismicHistogram.1.0.1.png)
+![FileCollection.Generic](../_diagrams/dataset/FileCollection.Generic.1.1.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## File.SeismicHistogram Referenced by other Entities
+## FileCollection.Generic Referenced by other Entities
 
-![File.SeismicHistogram](../_diagrams/dataset/File.SeismicHistogram.1.0.1.ref.png)
+![FileCollection.Generic](../_diagrams/dataset/FileCollection.Generic.1.1.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -59,14 +57,14 @@ Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record cont
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# File.SeismicHistogram Properties
+# FileCollection.Generic Properties
 
-## 1. Table of File.SeismicHistogram System Properties (Version 1.0.1)
+## 1. Table of FileCollection.Generic System Properties (Version 1.1.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-File.SeismicHistogram:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:dataset--File.SeismicHistogram:11eb0d5c-a6bd-5d74-8e32-ac8c429ee9f9|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--File.SeismicHistogram:1.0.1|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-FileCollection.Generic:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:dataset--FileCollection.Generic:579d8f1d-c41c-51aa-b314-c3c6d4032829|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--FileCollection.Generic:1.1.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -88,7 +86,7 @@ Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record cont
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of File.SeismicHistogram Data Properties, Section AbstractCommonResources
+## 2. Table of FileCollection.Generic Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -97,7 +95,7 @@ Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record cont
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of File.SeismicHistogram Data Properties, Section AbstractDataset
+## 3. Table of FileCollection.Generic Data Properties, Section AbstractDataset
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -114,40 +112,41 @@ Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record cont
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of File.SeismicHistogram Data Properties, Section AbstractFile
+## 4. Table of FileCollection.Generic Data Properties, Section AbstractFileCollection
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|_data_|_[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md)_|_object_|_optional_|_AbstractFile_|_The schema fragment representing single files_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|_data.DatasetProperties_|_[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md)_|_object_|_required_|_Dataset Properties_|_The dataset properties for a single file._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|_data.DatasetProperties.FileSourceInfo_|_[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)_|_object_|_optional_|_AbstractFileSourceInfo_|_Information about the single file. Fragment Description: A schema fragment to describe file source information._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.DatasetProperties.FileSourceInfo.FileSource|[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|required|File Source|The location of the file. It can be a relative path. The actual access is provided via the File Service. When used in context of a FileCollection (dataset--FileCollection*) FileSource is a relative path from the FileCollectionPath. It can be used by consumers to pull an individual file if they so choose by concatenating the FileCollectionPath with the FileSource. This property is required.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://default_bucket/r1/data/provided/documents/1000.witsml|
-|data.DatasetProperties.FileSourceInfo.PreloadFilePath|[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Path|File system path to the data file as it existed before loading to the data platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://staging-area/r7/raw-data/provided/documents/1000.witsml|
-|data.DatasetProperties.FileSourceInfo.PreloadFileCreateUser|[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Create User|Optional user name or reference, who created the file prior to up-loading to the platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|somebody@acme.org|
-|data.DatasetProperties.FileSourceInfo.PreloadFileCreateDate|[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Create Date|Optional create date and time of the file prior to up-loading to the platform.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2019-12-16T11:46:20.163Z|
-|data.DatasetProperties.FileSourceInfo.PreloadFileModifyUser|[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Modify User|Optional user name or reference, who last modified the file prior to up-loading to the platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|somebody.else@acme.org|
-|data.DatasetProperties.FileSourceInfo.PreloadFileModifyDate|[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Modify Date|Optional last modified date and time of the file prior to up-loading to the platform.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2019-12-20T17:20:05.356Z|
-|data.DatasetProperties.FileSourceInfo.Name|[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Name|Optional, user-friendly file name.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1000.witsml|
-|data.DatasetProperties.FileSourceInfo.FileSize|[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|File Size|Length of file in bytes. Implemented as string. The value must be convertible to a long integer (sizes can become very large).|<code>^[0-9]+$</code>|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|42949672960|
-|data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID<br> &rarr; [EncodingFormatType](../reference-data/EncodingFormatType.1.0.0.md)|[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Encoding Format Type ID|Only used in FileCollection where the EncodingFormatType differs from data DatasetDefault specified in data.EncodingFormatTypeID: the media type specification for this dataset.|<code>^[\w\-\.]+:reference-data\-\-EncodingFormatType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [EncodingFormatType](../reference-data/EncodingFormatType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:|
-|data.DatasetProperties.FileSourceInfo.Checksum|[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Checksum|Checksum of file bytes - a hexadecimal number with even number of bytes.|<code>^([0-9a-fA-F]{2})+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|d41d8cd98f00b204e9800998ecf8427e|
-|data.DatasetProperties.FileSourceInfo.ChecksumAlgorithm|[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Checksum Algorithm|The name of the checksum algorithm e.g. MD5, SHA-256.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|SHA-256|
-|data.Checksum|[AbstractFile.1.0.1](../abstract/AbstractFile.1.0.1.md)|string|optional|MD5 Checksum|MD5 checksum of file bytes - a 32 byte hexadecimal number.|<code>^[0-9a-fA-F]{32}</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|d41d8cd98f00b204e9800998ecf8427e|
+|_data_|_[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)_|_object_|_optional_|_AbstractFileCollection_|_The schema fragment representing file collections._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.DatasetProperties_|_[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)_|_object_|_required_|_Dataset Properties_|_The dataset properties for a file collection._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.DatasetProperties.FileCollectionPath|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)|string|required|File Collection Path|The mandatory path to the file collection. A FileCollectionPath should represent folder level access to a set of files.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://default_bucket/opendes/data/vds-dataset/|
+|data.DatasetProperties.IndexFilePath|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)|string|optional|Index File Path|An optional path to an index file.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://default_bucket/opendes/data/vds-dataset/vds-dataset.index|
+|_data.DatasetProperties.FileSourceInfos[]_|_[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)_|_object_|_optional_|_AbstractFileSourceInfo_|_Array of file collection members as FileSourceInfo. Fragment Description: A schema fragment to describe file source information._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.DatasetProperties.FileSourceInfos[].FileSource|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|required|File Source|The location of the file. It can be a relative path. The actual access is provided via the File Service. When used in context of a FileCollection (dataset--FileCollection*) FileSource is a relative path from the FileCollectionPath. It can be used by consumers to pull an individual file if they so choose by concatenating the FileCollectionPath with the FileSource. This property is required.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://default_bucket/r1/data/provided/documents/1000.witsml|
+|data.DatasetProperties.FileSourceInfos[].PreloadFilePath|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Path|File system path to the data file as it existed before loading to the data platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://staging-area/r7/raw-data/provided/documents/1000.witsml|
+|data.DatasetProperties.FileSourceInfos[].PreloadFileCreateUser|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Create User|Optional user name or reference, who created the file prior to up-loading to the platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|somebody@acme.org|
+|data.DatasetProperties.FileSourceInfos[].PreloadFileCreateDate|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Create Date|Optional create date and time of the file prior to up-loading to the platform.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2019-12-16T11:46:20.163Z|
+|data.DatasetProperties.FileSourceInfos[].PreloadFileModifyUser|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Modify User|Optional user name or reference, who last modified the file prior to up-loading to the platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|somebody.else@acme.org|
+|data.DatasetProperties.FileSourceInfos[].PreloadFileModifyDate|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Modify Date|Optional last modified date and time of the file prior to up-loading to the platform.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2019-12-20T17:20:05.356Z|
+|data.DatasetProperties.FileSourceInfos[].Name|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Name|Optional, user-friendly file name.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1000.witsml|
+|data.DatasetProperties.FileSourceInfos[].FileSize|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|File Size|Length of file in bytes. Implemented as string. The value must be convertible to a long integer (sizes can become very large).|<code>^[0-9]+$</code>|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|42949672960|
+|data.DatasetProperties.FileSourceInfos[].EncodingFormatTypeID<br> &rarr; [EncodingFormatType](../reference-data/EncodingFormatType.1.0.0.md)|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Encoding Format Type ID|Only used in FileCollection where the EncodingFormatType differs from data DatasetDefault specified in data.EncodingFormatTypeID: the media type specification for this dataset.|<code>^[\w\-\.]+:reference-data\-\-EncodingFormatType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [EncodingFormatType](../reference-data/EncodingFormatType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:|
+|data.DatasetProperties.FileSourceInfos[].Checksum|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Checksum|Checksum of file bytes - a hexadecimal number with even number of bytes.|<code>^([0-9a-fA-F]{2})+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|d41d8cd98f00b204e9800998ecf8427e|
+|data.DatasetProperties.FileSourceInfos[].ChecksumAlgorithm|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Checksum Algorithm|The name of the checksum algorithm e.g. MD5, SHA-256.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|SHA-256|
+|data.DatasetProperties.Checksum|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)|string|optional|MD5 Checksum|MD5 checksum of file bytes - a 32 byte hexadecimal number.|<code>^[0-9a-fA-F]{32}</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|d41d8cd98f00b204e9800998ecf8427e|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of File.SeismicHistogram Data Properties, Section IndividualProperties
+## 5. Table of FileCollection.Generic Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.ContentSchemaKind| |string|optional|Content Schema Kind|The schema kind used for the content in the associated file.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:content--SeismicHistogram:1.0.0|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of File.SeismicHistogram Data Properties, Section ExtensionProperties
+## 6. Table of FileCollection.Generic Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -156,7 +155,7 @@ Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record cont
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# File.SeismicHistogram.1.0.1 Usage (Untyped References)
+# FileCollection.Generic.1.1.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

@@ -4,28 +4,26 @@
 
 [[_TOC_]]
 
-# File.Image.JPEG [Status: Accepted]
-An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.JPEG:1.0.1`
+# File.Image.WorldFile [Status: Accepted]
+A file accompanying a File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.WorldFile:1.1.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23.1, tag v0.26.1
+* First deployed with milestone M24.0, tag v0.27.0
 * Governance Authorities: OSDU
-* **Migration Guide (M23.1)** [`osdu:wks:dataset--File.Image.JPEG:1.0.0` &rarr; `osdu:wks:dataset--File.Image.JPEG:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--File.Image.JPEG.1.0.0.md)
-* Link to &rarr; Proposal workbook [File.Image.JPEG.1.0.1.xlsx](../../Proposals/dataset/File.Image.JPEG.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema File.Image.JPEG.1.0.1.json](../../Authoring/dataset/File.Image.JPEG.1.0.1.json)
-* Link to &rarr; [Generated Schema File.Image.JPEG.1.0.1.json](../../Generated/dataset/File.Image.JPEG.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource File.Image.JPEG.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.Image.JPEG.1.0.1.json)
-* Link to &rarr; [Example Record File.Image.JPEG.1.0.1.json](../../Examples/dataset/File.Image.JPEG.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; Proposal workbook [File.Image.WorldFile.1.1.0.xlsx](../../Proposals/dataset/File.Image.WorldFile.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema File.Image.WorldFile.1.1.0.json](../../Authoring/dataset/File.Image.WorldFile.1.1.0.json)
+* Link to &rarr; [Generated Schema File.Image.WorldFile.1.1.0.json](../../Generated/dataset/File.Image.WorldFile.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource File.Image.WorldFile.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.Image.WorldFile.1.1.0.json)
+* Link to &rarr; [Example Record File.Image.WorldFile.1.1.0.json](../../Examples/dataset/File.Image.WorldFile.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Geo-Referenced Images](../../Examples/WorkedExamples/GeoReferencedImage/README.md)
-* Link to worked examples in context &rarr; [Topic: Rock Image, Kentish Knock South 1](../../Examples/WorkedExamples/RockImage/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams File.Image.JPEG
+# E-R Diagrams File.Image.WorldFile
 
 
-## Outgoing Relationships for File.Image.JPEG
+## Outgoing Relationships for File.Image.WorldFile
 
 <details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
 
@@ -38,15 +36,15 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
 
 </details>
 
-![File.Image.JPEG](../_diagrams/dataset/File.Image.JPEG.1.0.1.png)
+![File.Image.WorldFile](../_diagrams/dataset/File.Image.WorldFile.1.1.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## File.Image.JPEG Referenced by other Entities
+## File.Image.WorldFile Referenced by other Entities
 
-![File.Image.JPEG](../_diagrams/dataset/File.Image.JPEG.1.0.1.ref.png)
+![File.Image.WorldFile](../_diagrams/dataset/File.Image.WorldFile.1.1.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -60,14 +58,14 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# File.Image.JPEG Properties
+# File.Image.WorldFile Properties
 
-## 1. Table of File.Image.JPEG System Properties (Version 1.0.1)
+## 1. Table of File.Image.WorldFile System Properties (Version 1.1.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-File.Image.JPEG:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:dataset--File.Image.JPEG:52712fff-5789-5084-b765-7aef2336773e|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--File.Image.JPEG:1.0.1|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-File.Image.WorldFile:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:dataset--File.Image.WorldFile:389718ea-7315-5d40-8926-c20bce7e4075|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--File.Image.WorldFile:1.1.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -89,7 +87,7 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of File.Image.JPEG Data Properties, Section AbstractCommonResources
+## 2. Table of File.Image.WorldFile Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -98,7 +96,7 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of File.Image.JPEG Data Properties, Section AbstractDataset
+## 3. Table of File.Image.WorldFile Data Properties, Section AbstractDataset
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -115,7 +113,7 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of File.Image.JPEG Data Properties, Section AbstractFile
+## 4. Table of File.Image.WorldFile Data Properties, Section AbstractFile
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -138,16 +136,22 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of File.Image.JPEG Data Properties, Section IndividualProperties
+## 5. Table of File.Image.WorldFile Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.SpatialReference_|_[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)_|_object_|_optional_|_AbstractSpatialReference_|_The geo-spatial reference for the data in the geo-referenced image file. The definition typically augments the information provided in the .jgw, .j2w, .pgw, .tfw  'world file'. Augmentation examples: 1) The designated CRS identified by CoordinateReferenceSystemID can be an early BoundCRS providing the selected transformation to WGS 84. 2) If the dataset represents 3-dimensional coordinates, the VerticalCoordinateReferenceSystemID provides the vertical reference. 3) If no vertical CRS is defined, the vertical unit is given by PersistableReferenceUnitZ. Fragment Description: A schema fragment providing a spatial reference context, i.e. relationship(s) to CoordinateReferenceSystem instances and persistable reference strings (self-contained, engine consumable CRS definitions)._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.SpatialReference.CoordinateReferenceSystemID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)|string|optional|Coordinate Reference System ID|The CRS reference into the CoordinateReferenceSystem reference list.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:|
+|data.SpatialReference.VerticalCoordinateReferenceSystemID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)|string|optional|Vertical Coordinate Reference System ID|The explicit VerticalCRS reference into the CoordinateReferenceSystem reference list. This property stays empty for 2D geometries. Absent or empty values for 3D geometries mean the context may be provided by a CompoundCRS in 'CoordinateReferenceSystemID' or implicitly EPSG:5714 MSL height|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:|
+|data.SpatialReference.PersistableReferenceCRS|[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)|string|optional|CRS Reference|The CRS reference as persistableReference string. If populated, the CoordinateReferenceSystemID takes precedence.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"authCode":{"auth":"OSDU","code":"32021079"},"lateBoundCRS":{"authCode":{"auth":"EPSG","code":"32021"},"name":"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302","type":"LBC","ver":"PE_10_9_1","wkt":"PROJCS[\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Lambert_Conformal_Conic\"],PARAMETER[\"False_Easting\",2000000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-100.5],PARAMETER[\"Standard_Parallel_1\",46.18333333333333],PARAMETER[\"Standard_Parallel_2\",47.48333333333333],PARAMETER[\"Latitude_Of_Origin\",45.66666666666666],UNIT[\"Foot_US\",0.3048006096012192],AUTHORITY[\"EPSG\",32021]]"},"name":"NAD27 * OGP-Usa Conus / North Dakota CS27 South zone [32021,15851]","singleCT":{"authCode":{"auth":"EPSG","code":"15851"},"name":"NAD_1927_To_WGS_1984_79_CONUS","type":"ST","ver":"PE_10_9_1","wkt":"GEOGTRAN[\"NAD_1927_To_WGS_1984_79_CONUS\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON\"],PARAMETER[\"Dataset_conus\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\"EPSG\",15851]]"},"type":"EBC","ver":"PE_10_9_1"}|
+|data.SpatialReference.PersistableReferenceVerticalCRS|[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)|string|optional|Vertical CRS Reference|The VerticalCRS reference as persistableReference string. If populated, the VerticalCoordinateReferenceSystemID takes precedence. The property is null or empty for 2D geometries. For 3D geometries and absent or null persistableReferenceVerticalCrs the vertical CRS is either provided via persistableReferenceCrs's CompoundCRS or it is implicitly defined as EPSG:5714 MSL height.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"authCode":{"auth":"EPSG","code":"5714"},"name":"MSL_Height","type":"LBC","ver":"PE_10_9_1","wkt":"VERTCS[\"MSL_Height\",VDATUM[\"Mean_Sea_Level\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0],AUTHORITY[\"EPSG\",5714]]"}|
+|data.SpatialReference.PersistableReferenceUnitZ|[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)|string|optional|Z-Unit Reference|The unit of measure for the Z-axis (only for 3-dimensional coordinates, where the CRS does not describe the vertical unit). Note that the direction is upwards positive, i.e. Z means height.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"scaleOffset":{"scale":1.0,"offset":0.0},"symbol":"m","baseMeasurement":{"ancestry":"Length","type":"UM"},"type":"USO"}|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of File.Image.JPEG Data Properties, Section ExtensionProperties
+## 6. Table of File.Image.WorldFile Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -156,7 +160,7 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# File.Image.JPEG.1.0.1 Usage (Untyped References)
+# File.Image.WorldFile.1.1.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

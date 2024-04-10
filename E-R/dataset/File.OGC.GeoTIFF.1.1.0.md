@@ -4,26 +4,26 @@
 
 [[_TOC_]]
 
-# File.WITSML [Status: Accepted]
-Schema describing a WITSML file resource.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.WITSML:1.0.1`
+# File.OGC.GeoTIFF [Status: Accepted]
+File.OGC.GeoTIFF represents a standard, tagged image file format defined by the Open Geospatial Consortium. The geospatial metadata are included or 'inlined' in the file. The geospatial information includes map projection, coordinate systems, ellipsoids, datums, and everything else necessary to establish the exact spatial reference for the file.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23.1, tag v0.26.1
+* First deployed with milestone M24.0, tag v0.27.0
 * Governance Authorities: OSDU
-* **Migration Guide (M23.1)** [`osdu:wks:dataset--File.WITSML:1.0.0` &rarr; `osdu:wks:dataset--File.WITSML:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--File.WITSML.1.0.0.md)
-* Link to &rarr; Proposal workbook [File.WITSML.1.0.1.xlsx](../../Proposals/dataset/File.WITSML.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema File.WITSML.1.0.1.json](../../Authoring/dataset/File.WITSML.1.0.1.json)
-* Link to &rarr; [Generated Schema File.WITSML.1.0.1.json](../../Generated/dataset/File.WITSML.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource File.WITSML.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.WITSML.1.0.1.json)
-* Link to &rarr; [Example Record File.WITSML.1.0.1.json](../../Examples/dataset/File.WITSML.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; Proposal workbook [File.OGC.GeoTIFF.1.1.0.xlsx](../../Proposals/dataset/File.OGC.GeoTIFF.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema File.OGC.GeoTIFF.1.1.0.json](../../Authoring/dataset/File.OGC.GeoTIFF.1.1.0.json)
+* Link to &rarr; [Generated Schema File.OGC.GeoTIFF.1.1.0.json](../../Generated/dataset/File.OGC.GeoTIFF.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource File.OGC.GeoTIFF.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.OGC.GeoTIFF.1.1.0.json)
+* Link to &rarr; [Example Record File.OGC.GeoTIFF.1.1.0.json](../../Examples/dataset/File.OGC.GeoTIFF.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Geo-Referenced Images](../../Examples/WorkedExamples/GeoReferencedImage/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams File.WITSML
+# E-R Diagrams File.OGC.GeoTIFF
 
 
-## Outgoing Relationships for File.WITSML
+## Outgoing Relationships for File.OGC.GeoTIFF
 
 <details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
 
@@ -36,15 +36,15 @@ Schema describing a WITSML file resource.
 
 </details>
 
-![File.WITSML](../_diagrams/dataset/File.WITSML.1.0.1.png)
+![File.OGC.GeoTIFF](../_diagrams/dataset/File.OGC.GeoTIFF.1.1.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## File.WITSML Referenced by other Entities
+## File.OGC.GeoTIFF Referenced by other Entities
 
-![File.WITSML](../_diagrams/dataset/File.WITSML.1.0.1.ref.png)
+![File.OGC.GeoTIFF](../_diagrams/dataset/File.OGC.GeoTIFF.1.1.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -58,14 +58,14 @@ Schema describing a WITSML file resource.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# File.WITSML Properties
+# File.OGC.GeoTIFF Properties
 
-## 1. Table of File.WITSML System Properties (Version 1.0.1)
+## 1. Table of File.OGC.GeoTIFF System Properties (Version 1.1.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-File.WITSML:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:dataset--File.WITSML:a04d3c5f-3234-5d0d-914a-231b8a69eb43|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--File.WITSML:1.0.1|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-File.OGC.GeoTIFF:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:dataset--File.OGC.GeoTIFF:efd29d82-dadd-5464-9ada-3d8c13531af0|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -87,7 +87,7 @@ Schema describing a WITSML file resource.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of File.WITSML Data Properties, Section AbstractCommonResources
+## 2. Table of File.OGC.GeoTIFF Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -96,7 +96,7 @@ Schema describing a WITSML file resource.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of File.WITSML Data Properties, Section AbstractDataset
+## 3. Table of File.OGC.GeoTIFF Data Properties, Section AbstractDataset
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -113,7 +113,7 @@ Schema describing a WITSML file resource.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of File.WITSML Data Properties, Section AbstractFile
+## 4. Table of File.OGC.GeoTIFF Data Properties, Section AbstractFile
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -136,17 +136,20 @@ Schema describing a WITSML file resource.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of File.WITSML Data Properties, Section IndividualProperties
+## 5. Table of File.OGC.GeoTIFF Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WITSML_Version| |string|optional|WITSML Version|The Version of the WITSML standard.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|WITSML 1.1.4|
+|data.CoordinateReferenceSystemID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)| |string|optional|Coordinate Reference System ID|The OSDU Platform CRS reference into the CoordinateReferenceSystem catalog matching the inlined geospatial definition. This CRS can also be a BoundCRS, which provides the transformation to WGS 84.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32012_EPSG::15851:|
+|data.VerticalCoordinateReferenceSystemID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)| |string|optional|Vertical Coordinate Reference System ID|The explicit VerticalCRS reference into the CoordinateReferenceSystem catalog. This property stays empty for 2D geometries. Absent or empty values for 3D geometries mean the context may be provided by a CompoundCRS in 'CoordinateReferenceSystemID' or implicitly EPSG:5714 MSL height|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:|
+|data.PersistableReferenceCrs| |string|required|CRS Reference|The OSDU Platform CRS reference as persistableReference string. If populated, the CoordinateReferenceSystemID takes precedence. This CRS can also be a BoundCRS, which provides the transformation to WGS 84.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"authCode":{"auth":"OSDU","code":"32021079"},"lateBoundCRS":{"authCode":{"auth":"EPSG","code":"32021"},"name":"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302","type":"LBC","ver":"PE_10_9_1","wkt":"PROJCS[\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Lambert_Conformal_Conic\"],PARAMETER[\"False_Easting\",2000000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-100.5],PARAMETER[\"Standard_Parallel_1\",46.18333333333333],PARAMETER[\"Standard_Parallel_2\",47.48333333333333],PARAMETER[\"Latitude_Of_Origin\",45.66666666666666],UNIT[\"Foot_US\",0.3048006096012192],AUTHORITY[\"EPSG\",32021]]"},"name":"NAD27 * OGP-Usa Conus / North Dakota CS27 South zone [32021,15851]","singleCT":{"authCode":{"auth":"EPSG","code":"15851"},"name":"NAD_1927_To_WGS_1984_79_CONUS","type":"ST","ver":"PE_10_9_1","wkt":"GEOGTRAN[\"NAD_1927_To_WGS_1984_79_CONUS\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON\"],PARAMETER[\"Dataset_conus\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\"EPSG\",15851]]"},"type":"EBC","ver":"PE_10_9_1"}|
+|data.PersistableReferenceVerticalCrs| |string|optional|Vertical CRS Reference|The VerticalCRS reference as persistableReference string. If populated, the VerticalCoordinateReferenceSystemID takes precedence. The property is null or empty for 2D geometries. For 3D geometries and absent or null persistableReferenceVerticalCrs the vertical CRS is either provided via persistableReferenceCrs's CompoundCRS or it is implicitly defined as EPSG:5714 MSL height.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"authCode":{"auth":"EPSG","code":"5714"},"name":"MSL_Height","type":"LBC","ver":"PE_10_9_1","wkt":"VERTCS[\"MSL_Height\",VDATUM[\"Mean_Sea_Level\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0],AUTHORITY[\"EPSG\",5714]]"}|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of File.WITSML Data Properties, Section ExtensionProperties
+## 6. Table of File.OGC.GeoTIFF Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -155,7 +158,7 @@ Schema describing a WITSML file resource.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# File.WITSML.1.0.1 Usage (Untyped References)
+# File.OGC.GeoTIFF.1.1.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

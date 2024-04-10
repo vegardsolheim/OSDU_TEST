@@ -4,27 +4,25 @@
 
 [[_TOC_]]
 
-# File.Image.TIFF [Status: Accepted]
-An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/TIFF.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.TIFF:1.0.1`
+# File.EML [Status: Accepted]
+An EML file is the XML expression of an EML Entity : EnergyML Common Technical Architecture (CTA) Entity like Activity Template, Activity, Graphical Attributes (Energistics industry-specific standard).
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.EML:1.1.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23.1, tag v0.26.1
-* Governance Authorities: OSDU
-* **Migration Guide (M23.1)** [`osdu:wks:dataset--File.Image.TIFF:1.0.0` &rarr; `osdu:wks:dataset--File.Image.TIFF:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--File.Image.TIFF.1.0.0.md)
-* Link to &rarr; Proposal workbook [File.Image.TIFF.1.0.1.xlsx](../../Proposals/dataset/File.Image.TIFF.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema File.Image.TIFF.1.0.1.json](../../Authoring/dataset/File.Image.TIFF.1.0.1.json)
-* Link to &rarr; [Generated Schema File.Image.TIFF.1.0.1.json](../../Generated/dataset/File.Image.TIFF.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource File.Image.TIFF.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.Image.TIFF.1.0.1.json)
-* Link to &rarr; [Example Record File.Image.TIFF.1.0.1.json](../../Examples/dataset/File.Image.TIFF.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Geo-Referenced Images](../../Examples/WorkedExamples/GeoReferencedImage/README.md)
+* First deployed with milestone M24.0, tag v0.27.0
+* Governance Authorities: Energistics
+* Link to &rarr; Proposal workbook [File.EML.1.1.0.xlsx](../../Proposals/dataset/File.EML.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema File.EML.1.1.0.json](../../Authoring/dataset/File.EML.1.1.0.json)
+* Link to &rarr; [Generated Schema File.EML.1.1.0.json](../../Generated/dataset/File.EML.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource File.EML.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.EML.1.1.0.json)
+* Link to &rarr; [Example Record File.EML.1.1.0.json](../../Examples/dataset/File.EML.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams File.Image.TIFF
+# E-R Diagrams File.EML
 
 
-## Outgoing Relationships for File.Image.TIFF
+## Outgoing Relationships for File.EML
 
 <details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
 
@@ -37,15 +35,15 @@ An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/
 
 </details>
 
-![File.Image.TIFF](../_diagrams/dataset/File.Image.TIFF.1.0.1.png)
+![File.EML](../_diagrams/dataset/File.EML.1.1.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## File.Image.TIFF Referenced by other Entities
+## File.EML Referenced by other Entities
 
-![File.Image.TIFF](../_diagrams/dataset/File.Image.TIFF.1.0.1.ref.png)
+![File.EML](../_diagrams/dataset/File.EML.1.1.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -59,14 +57,14 @@ An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# File.Image.TIFF Properties
+# File.EML Properties
 
-## 1. Table of File.Image.TIFF System Properties (Version 1.0.1)
+## 1. Table of File.EML System Properties (Version 1.1.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-File.Image.TIFF:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:dataset--File.Image.TIFF:1859baca-a24b-5e7b-8dc1-96a64763e4f0|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--File.Image.TIFF:1.0.1|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-File.EML:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:dataset--File.EML:d5e9a94a-dd2a-5cde-bac8-0fe5cfed61f7|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--File.EML:1.1.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -88,7 +86,7 @@ An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of File.Image.TIFF Data Properties, Section AbstractCommonResources
+## 2. Table of File.EML Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -97,7 +95,7 @@ An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of File.Image.TIFF Data Properties, Section AbstractDataset
+## 3. Table of File.EML Data Properties, Section AbstractDataset
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -114,7 +112,7 @@ An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of File.Image.TIFF Data Properties, Section AbstractFile
+## 4. Table of File.EML Data Properties, Section AbstractFile
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -137,7 +135,7 @@ An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of File.Image.TIFF Data Properties, Section IndividualProperties
+## 5. Table of File.EML Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -146,7 +144,7 @@ An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of File.Image.TIFF Data Properties, Section ExtensionProperties
+## 6. Table of File.EML Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -155,7 +153,7 @@ An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# File.Image.TIFF.1.0.1 Usage (Untyped References)
+# File.EML.1.1.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

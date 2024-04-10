@@ -10,7 +10,7 @@ Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record cont
 * Schema status: PUBLISHED
 * First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:dataset--File.SeismicHistogram:1.0.1`](File.SeismicHistogram.1.0.1.md)
+* **Superseded by** &rarr; [`osdu:wks:dataset--File.SeismicHistogram:1.1.0`](File.SeismicHistogram.1.1.0.md)
 * **Migration Guide (M23.1)** [`osdu:wks:dataset--File.SeismicHistogram:1.0.0` &rarr; `osdu:wks:dataset--File.SeismicHistogram:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--File.SeismicHistogram.1.0.0.md)
 * Link to &rarr; Proposal workbook [File.SeismicHistogram.1.0.0.xlsx](../../Proposals/dataset/File.SeismicHistogram.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.SeismicHistogram.1.0.0.json](../../Authoring/dataset/File.SeismicHistogram.1.0.0.json)

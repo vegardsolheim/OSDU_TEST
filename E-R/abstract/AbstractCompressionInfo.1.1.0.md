@@ -66,9 +66,9 @@ A schema fragment containing information about the compression applied. This is 
 |-----|-----|-----|-----|-----|
 | Included by | [File.CompressedVectorHeaders.1.1.0](../dataset/File.CompressedVectorHeaders.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.Bluware.OpenVDS.1.1.0](../dataset/FileCollection.Bluware.OpenVDS.1.1.0.md) | Compression | one |  |
-| Included by | [FileCollection.Bluware.OpenVDS.1.1.1](../dataset/FileCollection.Bluware.OpenVDS.1.1.1.md) | Compression | one |  |
+| Included by | [FileCollection.Bluware.OpenVDS.1.2.0](../dataset/FileCollection.Bluware.OpenVDS.1.2.0.md) | Compression | one |  |
 | Included by | [FileCollection.Slb.OpenZGY.1.1.0](../dataset/FileCollection.Slb.OpenZGY.1.1.0.md) | Compression | one |  |
-| Included by | [FileCollection.Slb.OpenZGY.1.1.1](../dataset/FileCollection.Slb.OpenZGY.1.1.1.md) | Compression | one |  |
+| Included by | [FileCollection.Slb.OpenZGY.1.2.0](../dataset/FileCollection.Slb.OpenZGY.1.2.0.md) | Compression | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

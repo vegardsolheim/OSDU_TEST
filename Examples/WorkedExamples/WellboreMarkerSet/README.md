@@ -13,7 +13,7 @@ The starting point is a CSV file, which was used during the OSDU CSV template st
 * [CSV file](./dataset_and_wpc/MarkerSet-b8fd398a-5d74-45fa-8ecb-03b1ad927026.csv)
 
 Assuming this CSV file is represented by a `dataset--File.Generic-CSV`. The schema does not exist, but it would look
-very much like [`osdu:wks:dataset--File.Generic:1.0.0`](../../../E-R/dataset/File.Generic.1.0.1.md). The example record
+very much like [`osdu:wks:dataset--File.Generic:1.0.0`](../../../E-R/dataset/File.Generic.1.1.0.md). The example record
 referring to the file would look like
 
 * `dataset--File.Generic.CSV` [MarkerSet](dataset_and_wpc/File.Generic.CSV.MarkerSet.raw.json)

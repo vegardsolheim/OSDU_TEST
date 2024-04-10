@@ -486,7 +486,7 @@ Consumers wish to deal with an easy to consume navigation matching the seismic t
 
 ```json
 {
-  "kind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1",
+  "kind": "osdu:wks:dataset--File.SeismicLineGeometry:1.1.0",
   "id": "namespace:dataset--File.SeismicLineGeometry:TraceNav-00ffa8a0-e867-4c6b-adde-cef94a9d80b0",
   "data": {
     "Source": "Equinor",

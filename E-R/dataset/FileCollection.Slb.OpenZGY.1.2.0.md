@@ -4,27 +4,28 @@
 
 [[_TOC_]]
 
-# FileCollection.Esri.Shape [Status: Accepted]
-A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1`
+# FileCollection.Slb.OpenZGY [Status: Accepted]
+The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23.1, tag v0.26.1
-* Governance Authorities: OSDU
-* **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.Esri.Shape.1.0.0.md)
-* Link to &rarr; Proposal workbook [FileCollection.Esri.Shape.1.0.1.xlsx](../../Proposals/dataset/FileCollection.Esri.Shape.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema FileCollection.Esri.Shape.1.0.1.json](../../Authoring/dataset/FileCollection.Esri.Shape.1.0.1.json)
-* Link to &rarr; [Generated Schema FileCollection.Esri.Shape.1.0.1.json](../../Generated/dataset/FileCollection.Esri.Shape.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource FileCollection.Esri.Shape.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.Esri.Shape.1.0.1.json)
-* Link to &rarr; [Example Record FileCollection.Esri.Shape.1.0.1.json](../../Examples/dataset/FileCollection.Esri.Shape.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Generic Geometries](../../Examples/WorkedExamples/GenericGeometries/README.md)
+* First deployed with milestone M24.0, tag v0.27.0
+* Governance Authorities: Schlumberger
+* Supported formats: `OpenZGY`
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0` &rarr; `osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.Slb.OpenZGY.1.1.0.md)
+* Link to &rarr; Proposal workbook [FileCollection.Slb.OpenZGY.1.2.0.xlsx](../../Proposals/dataset/FileCollection.Slb.OpenZGY.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema FileCollection.Slb.OpenZGY.1.2.0.json](../../Authoring/dataset/FileCollection.Slb.OpenZGY.1.2.0.json)
+* Link to &rarr; [Generated Schema FileCollection.Slb.OpenZGY.1.2.0.json](../../Generated/dataset/FileCollection.Slb.OpenZGY.1.2.0.json)
+* Link to &rarr; [Community Schema Registration Resource FileCollection.Slb.OpenZGY.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.Slb.OpenZGY.1.2.0.json)
+* Link to &rarr; [Example Record FileCollection.Slb.OpenZGY.1.2.0.json](../../Examples/dataset/FileCollection.Slb.OpenZGY.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams FileCollection.Esri.Shape
+# E-R Diagrams FileCollection.Slb.OpenZGY
 
 
-## Outgoing Relationships for FileCollection.Esri.Shape
+## Outgoing Relationships for FileCollection.Slb.OpenZGY
 
 <details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
 
@@ -37,15 +38,15 @@ A dataset representing a shapefile format, i.e. a collection of files with speci
 
 </details>
 
-![FileCollection.Esri.Shape](../_diagrams/dataset/FileCollection.Esri.Shape.1.0.1.png)
+![FileCollection.Slb.OpenZGY](../_diagrams/dataset/FileCollection.Slb.OpenZGY.1.2.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## FileCollection.Esri.Shape Referenced by other Entities
+## FileCollection.Slb.OpenZGY Referenced by other Entities
 
-![FileCollection.Esri.Shape](../_diagrams/dataset/FileCollection.Esri.Shape.1.0.1.ref.png)
+![FileCollection.Slb.OpenZGY](../_diagrams/dataset/FileCollection.Slb.OpenZGY.1.2.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -59,14 +60,14 @@ A dataset representing a shapefile format, i.e. a collection of files with speci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# FileCollection.Esri.Shape Properties
+# FileCollection.Slb.OpenZGY Properties
 
-## 1. Table of FileCollection.Esri.Shape System Properties (Version 1.0.1)
+## 1. Table of FileCollection.Slb.OpenZGY System Properties (Version 1.2.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-FileCollection.Esri.Shape:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:dataset--FileCollection.Esri.Shape:a47838f2-3373-542b-8a73-426a09fc0017|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:dataset\-\-FileCollection.Slb.OpenZGY:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:dataset--FileCollection.Slb.OpenZGY:5771c352-dc52-5d26-9351-2b8dbc9eb474|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -88,7 +89,7 @@ A dataset representing a shapefile format, i.e. a collection of files with speci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of FileCollection.Esri.Shape Data Properties, Section AbstractCommonResources
+## 2. Table of FileCollection.Slb.OpenZGY Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -97,7 +98,7 @@ A dataset representing a shapefile format, i.e. a collection of files with speci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of FileCollection.Esri.Shape Data Properties, Section AbstractDataset
+## 3. Table of FileCollection.Slb.OpenZGY Data Properties, Section AbstractDataset
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -114,7 +115,7 @@ A dataset representing a shapefile format, i.e. a collection of files with speci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of FileCollection.Esri.Shape Data Properties, Section AbstractFileCollection
+## 4. Table of FileCollection.Slb.OpenZGY Data Properties, Section AbstractFileCollection
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -139,22 +140,25 @@ A dataset representing a shapefile format, i.e. a collection of files with speci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of FileCollection.Esri.Shape Data Properties, Section IndividualProperties
+## 5. Table of FileCollection.Slb.OpenZGY Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|_data.SpatialReference_|_[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)_|_object_|_optional_|_AbstractSpatialReference_|_The geo-spatial reference for the data in the Esri shape file. The definition typically augments the information provided in the .prj file. Augmentation examples: 1) The designated CRS identified by CoordinateReferenceSystemID can be an early BoundCRS providing the selected transformation to WGS 84. 2) If the dataset represents 3-dimensional coordinates, the VerticalCoordinateReferenceSystemID provides the vertical reference. 3) If no vertical CRS is defined, the vertical unit is given by PersistableReferenceUnitZ. Fragment Description: A schema fragment providing a spatial reference context, i.e. relationship(s) to CoordinateReferenceSystem instances and persistable reference strings (self-contained, engine consumable CRS definitions)._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.SpatialReference.CoordinateReferenceSystemID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)|string|optional|Coordinate Reference System ID|The CRS reference into the CoordinateReferenceSystem reference list.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:|
-|data.SpatialReference.VerticalCoordinateReferenceSystemID<br> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)|string|optional|Vertical Coordinate Reference System ID|The explicit VerticalCRS reference into the CoordinateReferenceSystem reference list. This property stays empty for 2D geometries. Absent or empty values for 3D geometries mean the context may be provided by a CompoundCRS in 'CoordinateReferenceSystemID' or implicitly EPSG:5714 MSL height|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:|
-|data.SpatialReference.PersistableReferenceCRS|[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)|string|optional|CRS Reference|The CRS reference as persistableReference string. If populated, the CoordinateReferenceSystemID takes precedence.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"authCode":{"auth":"OSDU","code":"32021079"},"lateBoundCRS":{"authCode":{"auth":"EPSG","code":"32021"},"name":"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302","type":"LBC","ver":"PE_10_9_1","wkt":"PROJCS[\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Lambert_Conformal_Conic\"],PARAMETER[\"False_Easting\",2000000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-100.5],PARAMETER[\"Standard_Parallel_1\",46.18333333333333],PARAMETER[\"Standard_Parallel_2\",47.48333333333333],PARAMETER[\"Latitude_Of_Origin\",45.66666666666666],UNIT[\"Foot_US\",0.3048006096012192],AUTHORITY[\"EPSG\",32021]]"},"name":"NAD27 * OGP-Usa Conus / North Dakota CS27 South zone [32021,15851]","singleCT":{"authCode":{"auth":"EPSG","code":"15851"},"name":"NAD_1927_To_WGS_1984_79_CONUS","type":"ST","ver":"PE_10_9_1","wkt":"GEOGTRAN[\"NAD_1927_To_WGS_1984_79_CONUS\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON\"],PARAMETER[\"Dataset_conus\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\"EPSG\",15851]]"},"type":"EBC","ver":"PE_10_9_1"}|
-|data.SpatialReference.PersistableReferenceVerticalCRS|[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)|string|optional|Vertical CRS Reference|The VerticalCRS reference as persistableReference string. If populated, the VerticalCoordinateReferenceSystemID takes precedence. The property is null or empty for 2D geometries. For 3D geometries and absent or null persistableReferenceVerticalCrs the vertical CRS is either provided via persistableReferenceCrs's CompoundCRS or it is implicitly defined as EPSG:5714 MSL height.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"authCode":{"auth":"EPSG","code":"5714"},"name":"MSL_Height","type":"LBC","ver":"PE_10_9_1","wkt":"VERTCS[\"MSL_Height\",VDATUM[\"Mean_Sea_Level\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0],AUTHORITY[\"EPSG\",5714]]"}|
-|data.SpatialReference.PersistableReferenceUnitZ|[AbstractSpatialReference.1.0.0](../abstract/AbstractSpatialReference.1.0.0.md)|string|optional|Z-Unit Reference|The unit of measure for the Z-axis (only for 3-dimensional coordinates, where the CRS does not describe the vertical unit). Note that the direction is upwards positive, i.e. Z means height.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{"scaleOffset":{"scale":1.0,"offset":0.0},"symbol":"m","baseMeasurement":{"ancestry":"Length","type":"UM"},"type":"USO"}|
+|_data.Compression_|_[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)_|_object_|_optional_|_AbstractCompressionInfo_|_Optional compression information. Fragment Description: A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.Compression.LossyCompressionIndicator|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|boolean|optional|Lossy Compression Indicator|Boolean that warns that an imperfect compression algorithm has been applied to the bulk binary data.  Details of the compression method need to be discovered from the format properties and file access methods.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Compression.CompressionMethodTypeID<br> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.1.md)|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Compression Method Type Id|Name of a compression algorithm applied to the data as stored.|<code>^[\w\-\.]+:reference-data\-\-CompressionMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Compression.CompressionLevel|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|number|optional|Compression Level|Number indicating degree of fidelity present in bulk data resulting from compression.  Meaning of number depends on algorithm.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Compression.CompressedByteCount|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Compressed Byte Count|The byte count of the dataset in its compressed state. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|13378823127|
+|data.Compression.UncompressedByteCount|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Uncompressed Byte Count|The byte count of the dataset prior to compression. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|15032385536|
+|_data.Precision_|_[AbstractSeismicPrecision.1.0.0](../abstract/AbstractSeismicPrecision.1.0.0.md)_|_object_|_optional_|_AbstractSeismicPrecision_|_The numeric precision of the dataset. Fragment Description: A structure describing the numeric precision of a seismic dataset._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.Precision.WordFormat<br> &rarr; [WordFormatType](../reference-data/WordFormatType.1.0.0.md)|[AbstractSeismicPrecision.1.0.0](../abstract/AbstractSeismicPrecision.1.0.0.md)|string|optional|Word Format|Relationship to a reference value record for binary data types, such as INT, UINT, FLOAT, IBM_FLOAT, ASCII, EBCDIC.|<code>^[\w\-\.]+:reference-data\-\-WordFormatType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WordFormatType](../reference-data/WordFormatType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--WordFormatType:INT:|
+|data.Precision.WordWidth|[AbstractSeismicPrecision.1.0.0](../abstract/AbstractSeismicPrecision.1.0.0.md)|integer|optional|Word Width|Size of the word in bytes.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|4|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of FileCollection.Esri.Shape Data Properties, Section ExtensionProperties
+## 6. Table of FileCollection.Slb.OpenZGY Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -163,7 +167,7 @@ A dataset representing a shapefile format, i.e. a collection of files with speci
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# FileCollection.Esri.Shape.1.0.1 Usage (Untyped References)
+# FileCollection.Slb.OpenZGY.1.2.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
