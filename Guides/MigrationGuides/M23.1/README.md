@@ -41,8 +41,8 @@
 * [Migration from osdu:wks:dataset--FileCollection.SEGA:1.0.0 &rarr; osdu:wks:dataset--FileCollection.SEGA:1.1.0](dataset--FileCollection.SEGA.1.0.0.md)
 * [Migration from osdu:wks:dataset--FileCollection.SEGB:1.0.0 &rarr; osdu:wks:dataset--FileCollection.SEGB:1.1.0](dataset--FileCollection.SEGB.1.0.0.md)
 * [Migration from osdu:wks:dataset--FileCollection.SEGD:1.1.0 &rarr; osdu:wks:dataset--FileCollection.SEGD:1.2.0](dataset--FileCollection.SEGD.1.1.0.md)
-* [Migration from osdu:wks:dataset--FileCollection.SEGY:1.2.0 &rarr; osdu:wks:dataset--FileCollection.SEGY:1.2.1](dataset--FileCollection.SEGY.1.2.0.md)
-* [Migration from osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0 &rarr; osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1](dataset--FileCollection.Slb.OpenZGY.1.1.0.md)
+* [Migration from osdu:wks:dataset--FileCollection.SEGY:1.2.0 &rarr; osdu:wks:dataset--FileCollection.SEGY:1.3.0](dataset--FileCollection.SEGY.1.2.0.md)
+* [Migration from osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0 &rarr; osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0](dataset--FileCollection.Slb.OpenZGY.1.1.0.md)
 * [Migration from osdu:wks:dataset--PhysicalMedia:1.0.0 &rarr; osdu:wks:dataset--PhysicalMedia:1.0.1](dataset--PhysicalMedia.1.0.0.md)
 
 ---
@@ -60,18 +60,18 @@
 
 ## reference-data Group Type
 
-* [Migration from osdu:wks:reference-data--AgreementType:1.0.0 &rarr; osdu:wks:reference-data--AgreementType:1.0.1](reference-data--AgreementType.1.0.0.md)
-* [Migration from osdu:wks:reference-data--ArtefactRole:1.0.0 &rarr; osdu:wks:reference-data--ArtefactRole:1.0.1](reference-data--ArtefactRole.1.0.0.md)
-* [Migration from osdu:wks:reference-data--CompressionMethodType:1.0.0 &rarr; osdu:wks:reference-data--CompressionMethodType:1.0.1](reference-data--CompressionMethodType.1.0.0.md)
-* [Migration from osdu:wks:reference-data--DocumentType:1.0.0 &rarr; osdu:wks:reference-data--DocumentType:1.0.1](reference-data--DocumentType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--AgreementType:1.0.1](reference-data--AgreementType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--ArtefactRole:1.0.1](reference-data--ArtefactRole.1.0.0.md)
+* [Content change in osdu:wks:reference-data--CompressionMethodType:1.0.1](reference-data--CompressionMethodType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--DocumentType:1.0.1](reference-data--DocumentType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0](reference-data--ExternalUnitOfMeasure.1.0.0.md)
 * [Content change in osdu:wks:reference-data--FluidContactType:1.0.0](reference-data--FluidContactType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--HeaderKeyName:1.0.0](reference-data--HeaderKeyName.1.0.0.md)
-* [Migration from osdu:wks:reference-data--ObligationType:1.0.0 &rarr; osdu:wks:reference-data--ObligationType:1.0.1](reference-data--ObligationType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--ObligationType:1.0.1](reference-data--ObligationType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data--PreferredSchemaVersion.1.0.0.md)
-* [Migration from osdu:wks:reference-data--PressureMeasurementType:1.0.0 &rarr; osdu:wks:reference-data--PressureMeasurementType:1.0.1](reference-data--PressureMeasurementType.1.0.0.md)
-* [Migration from osdu:wks:reference-data--ProcessingParameterType:1.0.0 &rarr; osdu:wks:reference-data--ProcessingParameterType:1.0.1](reference-data--ProcessingParameterType.1.0.0.md)
-* [Migration from osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0 &rarr; osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.1](reference-data--QualitativeSpatialAccuracyType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--PressureMeasurementType:1.0.1](reference-data--PressureMeasurementType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--ProcessingParameterType:1.0.1](reference-data--ProcessingParameterType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.1](reference-data--QualitativeSpatialAccuracyType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaFormatType:1.0.0](reference-data--SchemaFormatType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeChain:1.0.0](reference-data--SchemaUpgradeChain.1.0.0.md)
