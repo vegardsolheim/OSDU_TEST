@@ -8,7 +8,7 @@
 An EML file is the XML expression of an EML Entity : EnergyML Common Technical Architecture (CTA) Entity like Activity Template, Activity, Graphical Attributes (Energistics industry-specific standard).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.EML:1.1.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M24.0, tag v0.27.0
+* First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: Energistics
 * Link to &rarr; Proposal workbook [File.EML.1.1.0.xlsx](../../Proposals/dataset/File.EML.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.EML.1.1.0.json](../../Authoring/dataset/File.EML.1.1.0.json)
