@@ -1827,7 +1827,7 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2024-03-28T15:28:36+00:00"
+    "LastCommitDate": "2024-04-23T16:04:50+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
