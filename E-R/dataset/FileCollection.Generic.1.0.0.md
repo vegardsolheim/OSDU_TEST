@@ -11,7 +11,7 @@ The generic file collection template.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.Generic:1.1.0`](FileCollection.Generic.1.1.0.md)
-* **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.Generic:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Generic:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.Generic.1.0.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.Generic:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Generic:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.Generic.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.Generic.1.0.0.xlsx](../../Proposals/dataset/FileCollection.Generic.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.Generic.1.0.0.json](../../Authoring/dataset/FileCollection.Generic.1.0.0.json)
 * Link to &rarr; [Generated Schema FileCollection.Generic.1.0.0.json](../../Generated/dataset/FileCollection.Generic.1.0.0.json)

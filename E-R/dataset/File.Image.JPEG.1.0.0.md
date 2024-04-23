@@ -11,7 +11,7 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:dataset--File.Image.JPEG:1.1.0`](File.Image.JPEG.1.1.0.md)
-* **Migration Guide (M23.1)** [`osdu:wks:dataset--File.Image.JPEG:1.0.0` &rarr; `osdu:wks:dataset--File.Image.JPEG:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--File.Image.JPEG.1.0.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--File.Image.JPEG:1.0.0` &rarr; `osdu:wks:dataset--File.Image.JPEG:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--File.Image.JPEG.1.0.0.md)
 * Link to &rarr; Proposal workbook [File.Image.JPEG.1.0.0.xlsx](../../Proposals/dataset/File.Image.JPEG.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.Image.JPEG.1.0.0.json](../../Authoring/dataset/File.Image.JPEG.1.0.0.json)
 * Link to &rarr; [Generated Schema File.Image.JPEG.1.0.0.json](../../Generated/dataset/File.Image.JPEG.1.0.0.json)

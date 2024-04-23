@@ -8,8 +8,9 @@
 A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M23.1, tag v0.26.1
+* First deployed with milestone M24.0, tag v0.27.0
 * Governance Authorities: OSDU
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.Esri.Shape.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.Esri.Shape.1.1.0.xlsx](../../Proposals/dataset/FileCollection.Esri.Shape.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.Esri.Shape.1.1.0.json](../../Authoring/dataset/FileCollection.Esri.Shape.1.1.0.json)
 * Link to &rarr; [Generated Schema FileCollection.Esri.Shape.1.1.0.json](../../Generated/dataset/FileCollection.Esri.Shape.1.1.0.json)
