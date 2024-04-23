@@ -1,6 +1,6 @@
 {
   "SourceKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0",
-  "TargetKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1",
+  "TargetKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0",
   "JoltConfigurations": [
     {
       "operation": "remove",
@@ -12,11 +12,11 @@
       "operation": "shift",
       "spec": {
         "*": "&",
-        "#osdu:wks:dataset--FileCollection\\.Slb\\.OpenZGY:1\\.1\\.1": "kind"
+        "#osdu:wks:dataset--FileCollection\\.Slb\\.OpenZGY:1\\.2\\.0": "kind"
       }
     }
   ],
   "ExpectedResults": {
-    "kind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1"
+    "kind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0"
   }
 }
