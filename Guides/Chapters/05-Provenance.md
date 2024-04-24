@@ -18,7 +18,7 @@ provide provenance information:
 - `originator` – the company that owns the data, and is a proxy for the source organization
 
 For detailed information, see
-the [Compliance Service or Legal Service](https://community.opengroup.org/osdu/platform/security-and-compliance/legal/-/blob/master/docs/tutorial/ComplianceService.md)
+the [Compliance Service or Legal Service](https://community.opengroup.org/osdu/platform/security-and-compliance/legal/-/blob/master/docs/docs/api.md)
 , which is part of system Security and Compliance.
 
 ## 5.2 Ancestry
@@ -30,7 +30,7 @@ enable the system to change discoverability and access permissions if a legal ta
 limited contract.
 
 Details are described in the system Security and Compliance
-section ['What are Derivatives'](https://community.opengroup.org/osdu/platform/security-and-compliance/legal/-/blob/master/docs/tutorial/ComplianceService.md#what-are-derivatives)
+section ['What are Derivatives'](https://community.opengroup.org/osdu/platform/security-and-compliance/legal/-/blob/master/docs/docs/api.md#what-are-derivatives)
 .
 
 ![OSDU Ancestry Parents](Illustrations/05/OSDUAncestryParents.gif)

@@ -71,7 +71,7 @@ It is safe to follow the OSDU naming convention which uses for
 There are currently two reserved keywords defined:
 
 1. `"VirtualProperties"` - currently reserved for derived default name and location properties.
-2. `"AssociatedIdentities"` - a property reserved by the Indexer, [see Indexer tutorial](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexAugmenter.md?ref_type=heads#limitation).
+2. `"AssociatedIdentities"` - a property reserved by the Indexer, [see Indexer tutorial](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/IndexAugmenter.md#accepted-limitations).
 
 If properties with such names are attempted to be created, the schema generation aborts with a fatal error.
 
@@ -595,9 +595,9 @@ owner/operator.
 
 ### Appendix D.6.1 Entity Schema versus Index Schema
 
-The [Indexer system service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md)
+The [Indexer system service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/api.md)
 uses the schema definitions registered with the 
-[Schema service](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/SchemaService-OSDU.md)
+[Schema service](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/docs/index.md)
 as the basis for the indexing schema. The index schema is not identical to the Storage record schema but a transformed
 version of the original schema. Notable differences are:
 
@@ -611,15 +611,15 @@ version of the original schema. Notable differences are:
 ### Appendix D.6.2 Index Extensibility
 
 From milestone M18 (v0.19.0) on, an index schema extension mechanism is introduced, initially as experimental feature, which has to be 
-[enabled explicitly](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/PreviewFeatures.md).
+[enabled explicitly](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/PreviewFeatures.md#index-extension).
 
 Index extensibility is configurable by platform owners/operators via reference values, 
 [reference-data--IndexPropertyPathConfiguration](../../E-R/reference-data/IndexPropertyPathConfiguration.1.0.0.md). 
 The mechanism is explained with worked examples in the 
 [IndexExtensions section](../../Examples/WorkedExamples/IndexExtensions/README.md). For troubleshooting hints, please 
 refer to the 
-[Indexer Service Tutorial](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md) or the dedicated section for 
-[Index Augmentation](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexAugmenter.md).
+[Indexer Service API](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/api.md) or the dedicated section for 
+[Index Augmentation](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/IndexAugmenter.md).
 
 > **Note:**  Using regular expressions in `RelatedConditionMatches` is only supported in Milestone M21 (v0.24.*) and
 > later.
