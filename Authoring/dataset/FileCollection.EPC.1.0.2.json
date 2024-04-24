@@ -1,0 +1,57 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-authorities": [
+    "Energistics"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.EPC.1.0.2.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FileCollection.EPC",
+  "description": "Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractDataset.1.0.1.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "DatasetProperties": {
+          "type": "object",
+          "title": "Dataset Properties",
+          "description": "The standard dataset schema for FileCollection.EPC.",
+          "properties": {
+            "EPCFile": {
+              "$ref": "../abstract/AbstractFileSourceInfo.1.0.1.json",
+              "title": "EPC File",
+              "description": "Energistics Packaging Conventions (EPC) is a file packaging convention based on the Open Packaging Conventions (OPC), a widely used container-file technology that allows multiple types of files to be bundled together into a single package. Built on the widely used ZIP file structure and originally created by Microsoft, OPC is now an open standard supported by two standards organizations. For more information see energistics (https://docs.energistics.org/#EPC/EPC_TOPICS/EPC-000-000-titlepage.html)."
+            },
+            "EPCExternalParts": {
+              "type": "array",
+              "title": "EPC External Parts",
+              "description": "Generally this array contains one HDF5 file when this file collection is used to transfer RESQML2 data. Though, as https://docs.energistics.opengroup.org/EPC/EPC_TOPICS/EPC-000-022-0-C-sv1000.html indicates, EPC external parts are not restricted to HDF5 files only and can be encoded in whatever other format.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
+              "items": {
+                "$ref": "../abstract/AbstractFileSourceInfo.1.0.1.json"
+              }
+            }
+          },
+          "required": [
+            "EPCFile"
+          ]
+        }
+      }
+    }
+  ]
+}

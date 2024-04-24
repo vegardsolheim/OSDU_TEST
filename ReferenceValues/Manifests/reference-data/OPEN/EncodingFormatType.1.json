@@ -486,10 +486,10 @@
         "Description": "Energistics Packaging Conventions (EPC) is a file packaging convention based on the Open Packaging Conventions (OPC), a widely used container-file technology that allows multiple types of files (mainly Energistics ones in practice) to be bundled together into a single package. Built on the widely used ZIP file structure and originally created by Microsoft, OPC is now an open standard supported by two standards organizations.",
         "Code": "application/x-epc+zip",
         "AttributionAuthority": "Energistics",
-        "AttributionPublication": "http://docs.energistics.org/#EPC/EPC_TOPICS/EPC-000-000-titlepage.html",
+        "AttributionPublication": "https://docs.energistics.org/#EPC/EPC_TOPICS/EPC-000-000-titlepage.html",
         "AttributionRevision": "Version 1.0, November 2016",
-        "Source": "Workbook ReferenceValues/Published/EncodingFormatType.1.0.0.xlsx; commit SHA 6f550db0.",
-        "CommitDate": "2023-04-04T16:53:19+00:00"
+        "Source": "Workbook ReferenceValues/Published/EncodingFormatType.1.xlsx; commit SHA 3636b9ca.",
+        "CommitDate": "2024-04-07T11:34:40+00:00"
       }
     }
   ]

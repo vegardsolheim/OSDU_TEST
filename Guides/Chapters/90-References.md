@@ -7,7 +7,7 @@
 The following documents are referenced in this Guide.
 (Please note that the links below are good at the time of writing but cannot be guaranteed for the future.)
 
-- **Energistics RESQML Knowledge Hierarchy**; refer to http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-133-0-C-sv2010.html.
+- **Energistics RESQML Knowledge Hierarchy**; refer to https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-133-0-C-sv2010.html.
 - **EPSG Geodetic Parameter Set**; refer to https://epsg.org/home.html
 - **ISO 19111:2019 OGC Abstract Specification Topic 2: Referencing by coordinates**; refer to http://docs.opengeospatial.org/as/18-005r4/18-005r4.html
 - **IOGP P6/11** Seismic Bin Grid Format; refer

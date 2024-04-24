@@ -57,6 +57,10 @@
   "osdu:wks:dataset--FileCollection.EPC:1.0.1": [
     "osdu:wks:dataset--FileCollection.EPC:1.0.0"
   ],
+  "osdu:wks:dataset--FileCollection.EPC:1.0.2": [
+    "osdu:wks:dataset--FileCollection.EPC:1.0.0",
+    "osdu:wks:dataset--FileCollection.EPC:1.0.1"
+  ],
   "osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0": [
     "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0"
   ],

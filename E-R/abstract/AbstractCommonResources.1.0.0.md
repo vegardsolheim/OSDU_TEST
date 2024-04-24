@@ -321,6 +321,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [FileCollection.Bluware.OpenVDS.1.2.0](../dataset/FileCollection.Bluware.OpenVDS.1.2.0.md) | allOf | one |  |
 | Included by | [FileCollection.EPC.1.0.0](../dataset/FileCollection.EPC.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.EPC.1.0.1](../dataset/FileCollection.EPC.1.0.1.md) | allOf | one |  |
+| Included by | [FileCollection.EPC.1.0.2](../dataset/FileCollection.EPC.1.0.2.md) | allOf | one |  |
 | Included by | [FileCollection.Esri.Shape.1.0.0](../dataset/FileCollection.Esri.Shape.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.Esri.Shape.1.1.0](../dataset/FileCollection.Esri.Shape.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.Generic.1.0.0](../dataset/FileCollection.Generic.1.0.0.md) | allOf | one |  |
