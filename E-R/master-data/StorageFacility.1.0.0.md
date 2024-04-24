@@ -228,7 +228,7 @@ A generic storage facility for e.g., core and rock or fluid samples, seismic tap
 | Referred to by | [FileCollection.SEGD.1.1.0](../dataset/FileCollection.SEGD.1.1.0.md) | StorageFacilityID | one |  |
 | Referred to by | [FileCollection.SEGD.1.2.0](../dataset/FileCollection.SEGD.1.2.0.md) | StorageFacilityID | one |  |
 | Referred to by | [FileCollection.SEGY.1.2.0](../dataset/FileCollection.SEGY.1.2.0.md) | StorageFacilityID | one |  |
-| Referred to by | [FileCollection.SEGY.1.2.1](../dataset/FileCollection.SEGY.1.2.1.md) | StorageFacilityID | one |  |
+| Referred to by | [FileCollection.SEGY.1.3.0](../dataset/FileCollection.SEGY.1.3.0.md) | StorageFacilityID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

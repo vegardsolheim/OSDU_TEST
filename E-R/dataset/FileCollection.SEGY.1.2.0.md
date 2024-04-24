@@ -10,8 +10,8 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
 * Schema status: PUBLISHED
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.2.1`](FileCollection.SEGY.1.2.1.md)
-* **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.SEGY:1.2.0` &rarr; `osdu:wks:dataset--FileCollection.SEGY:1.2.1`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.SEGY.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.3.0`](FileCollection.SEGY.1.3.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.SEGY:1.2.0` &rarr; `osdu:wks:dataset--FileCollection.SEGY:1.3.0`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.SEGY.1.2.0.md)
 * **Migration Guide (M20)** [`osdu:wks:dataset--FileCollection.SEGY:1.1.0` &rarr; `osdu:wks:dataset--FileCollection.SEGY:1.2.0`](../../Guides/MigrationGuides/M20/dataset--FileCollection.SEGY.1.1.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.SEGY.1.2.0.xlsx](../../Proposals/dataset/FileCollection.SEGY.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.SEGY.1.2.0.json](../../Authoring/dataset/FileCollection.SEGY.1.2.0.json)

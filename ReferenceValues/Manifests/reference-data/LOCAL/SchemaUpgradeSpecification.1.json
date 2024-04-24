@@ -143,7 +143,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.EML:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.EML:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -162,11 +162,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--File.EML:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.EML:1.0.0 to osdu:wks:dataset--File.EML:1.0.1",
-        "Code": "osdu:wks:dataset--File.EML:1.0.1",
+        "Name": "osdu:wks:dataset--File.EML:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.EML:1.0.0 to osdu:wks:dataset--File.EML:1.1.0",
+        "Code": "osdu:wks:dataset--File.EML:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--File.EML:1.0.1"
+          "kind": "osdu:wks:dataset--File.EML:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -179,18 +179,18 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--File\\.EML:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--File\\.EML:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--File.EML:1.0.0",
-        "TargetKind": "osdu:wks:dataset--File.EML:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--File.EML:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.Generic:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.Generic:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -209,11 +209,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--File.Generic:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.Generic:1.0.0 to osdu:wks:dataset--File.Generic:1.0.1",
-        "Code": "osdu:wks:dataset--File.Generic:1.0.1",
+        "Name": "osdu:wks:dataset--File.Generic:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.Generic:1.0.0 to osdu:wks:dataset--File.Generic:1.1.0",
+        "Code": "osdu:wks:dataset--File.Generic:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--File.Generic:1.0.1"
+          "kind": "osdu:wks:dataset--File.Generic:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -226,18 +226,18 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--File\\.Generic:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--File\\.Generic:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--File.Generic:1.0.0",
-        "TargetKind": "osdu:wks:dataset--File.Generic:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--File.Generic:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.GeoJSON:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.GeoJSON:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -256,11 +256,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--File.GeoJSON:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.GeoJSON:1.0.0 to osdu:wks:dataset--File.GeoJSON:1.0.1",
-        "Code": "osdu:wks:dataset--File.GeoJSON:1.0.1",
+        "Name": "osdu:wks:dataset--File.GeoJSON:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.GeoJSON:1.0.0 to osdu:wks:dataset--File.GeoJSON:1.1.0",
+        "Code": "osdu:wks:dataset--File.GeoJSON:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--File.GeoJSON:1.0.1"
+          "kind": "osdu:wks:dataset--File.GeoJSON:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -273,18 +273,18 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--File\\.GeoJSON:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--File\\.GeoJSON:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--File.GeoJSON:1.0.0",
-        "TargetKind": "osdu:wks:dataset--File.GeoJSON:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--File.GeoJSON:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.HDF5:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.HDF5:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -303,11 +303,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--File.HDF5:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.HDF5:1.0.0 to osdu:wks:dataset--File.HDF5:1.0.1",
-        "Code": "osdu:wks:dataset--File.HDF5:1.0.1",
+        "Name": "osdu:wks:dataset--File.HDF5:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.HDF5:1.0.0 to osdu:wks:dataset--File.HDF5:1.1.0",
+        "Code": "osdu:wks:dataset--File.HDF5:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--File.HDF5:1.0.1"
+          "kind": "osdu:wks:dataset--File.HDF5:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -320,18 +320,18 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--File\\.HDF5:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--File\\.HDF5:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--File.HDF5:1.0.0",
-        "TargetKind": "osdu:wks:dataset--File.HDF5:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--File.HDF5:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.Image.JPEG:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.Image.JPEG:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -350,11 +350,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--File.Image.JPEG:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.Image.JPEG:1.0.0 to osdu:wks:dataset--File.Image.JPEG:1.0.1",
-        "Code": "osdu:wks:dataset--File.Image.JPEG:1.0.1",
+        "Name": "osdu:wks:dataset--File.Image.JPEG:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.Image.JPEG:1.0.0 to osdu:wks:dataset--File.Image.JPEG:1.1.0",
+        "Code": "osdu:wks:dataset--File.Image.JPEG:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--File.Image.JPEG:1.0.1"
+          "kind": "osdu:wks:dataset--File.Image.JPEG:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -367,18 +367,18 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--File\\.Image\\.JPEG:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--File\\.Image\\.JPEG:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--File.Image.JPEG:1.0.0",
-        "TargetKind": "osdu:wks:dataset--File.Image.JPEG:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA ee0364d2.",
-        "CommitDate": "2024-03-25T09:17:30+00:00"
+        "TargetKind": "osdu:wks:dataset--File.Image.JPEG:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.Image.PNG:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.Image.PNG:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -397,11 +397,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--File.Image.PNG:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.Image.PNG:1.0.0 to osdu:wks:dataset--File.Image.PNG:1.0.1",
-        "Code": "osdu:wks:dataset--File.Image.PNG:1.0.1",
+        "Name": "osdu:wks:dataset--File.Image.PNG:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.Image.PNG:1.0.0 to osdu:wks:dataset--File.Image.PNG:1.1.0",
+        "Code": "osdu:wks:dataset--File.Image.PNG:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--File.Image.PNG:1.0.1"
+          "kind": "osdu:wks:dataset--File.Image.PNG:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -414,18 +414,18 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--File\\.Image\\.PNG:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--File\\.Image\\.PNG:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
-        "TargetKind": "osdu:wks:dataset--File.Image.PNG:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--File.Image.PNG:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.Image.TIFF:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.Image.TIFF:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -444,11 +444,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--File.Image.TIFF:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.Image.TIFF:1.0.0 to osdu:wks:dataset--File.Image.TIFF:1.0.1",
-        "Code": "osdu:wks:dataset--File.Image.TIFF:1.0.1",
+        "Name": "osdu:wks:dataset--File.Image.TIFF:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.Image.TIFF:1.0.0 to osdu:wks:dataset--File.Image.TIFF:1.1.0",
+        "Code": "osdu:wks:dataset--File.Image.TIFF:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--File.Image.TIFF:1.0.1"
+          "kind": "osdu:wks:dataset--File.Image.TIFF:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -461,18 +461,18 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--File\\.Image\\.TIFF:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--File\\.Image\\.TIFF:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--File.Image.TIFF:1.0.0",
-        "TargetKind": "osdu:wks:dataset--File.Image.TIFF:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--File.Image.TIFF:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.Image.WorldFile:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.Image.WorldFile:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -491,11 +491,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--File.Image.WorldFile:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.Image.WorldFile:1.0.0 to osdu:wks:dataset--File.Image.WorldFile:1.0.1",
-        "Code": "osdu:wks:dataset--File.Image.WorldFile:1.0.1",
+        "Name": "osdu:wks:dataset--File.Image.WorldFile:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.Image.WorldFile:1.0.0 to osdu:wks:dataset--File.Image.WorldFile:1.1.0",
+        "Code": "osdu:wks:dataset--File.Image.WorldFile:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--File.Image.WorldFile:1.0.1"
+          "kind": "osdu:wks:dataset--File.Image.WorldFile:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -508,18 +508,18 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--File\\.Image\\.WorldFile:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--File\\.Image\\.WorldFile:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--File.Image.WorldFile:1.0.0",
-        "TargetKind": "osdu:wks:dataset--File.Image.WorldFile:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--File.Image.WorldFile:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -538,11 +538,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0 to osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1",
-        "Code": "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1",
+        "Name": "osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0 to osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0",
+        "Code": "osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1"
+          "kind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -555,18 +555,18 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--File\\.OGC\\.GeoTIFF:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--File\\.OGC\\.GeoTIFF:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0",
-        "TargetKind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.PRODML:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.PRODML:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -585,11 +585,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--File.PRODML:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.PRODML:1.0.0 to osdu:wks:dataset--File.PRODML:1.0.1",
-        "Code": "osdu:wks:dataset--File.PRODML:1.0.1",
+        "Name": "osdu:wks:dataset--File.PRODML:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.PRODML:1.0.0 to osdu:wks:dataset--File.PRODML:1.1.0",
+        "Code": "osdu:wks:dataset--File.PRODML:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--File.PRODML:1.0.1"
+          "kind": "osdu:wks:dataset--File.PRODML:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -602,18 +602,18 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--File\\.PRODML:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--File\\.PRODML:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--File.PRODML:1.0.0",
-        "TargetKind": "osdu:wks:dataset--File.PRODML:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--File.PRODML:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.SeismicHistogram:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.SeismicHistogram:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -632,11 +632,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--File.SeismicHistogram:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.SeismicHistogram:1.0.0 to osdu:wks:dataset--File.SeismicHistogram:1.0.1",
-        "Code": "osdu:wks:dataset--File.SeismicHistogram:1.0.1",
+        "Name": "osdu:wks:dataset--File.SeismicHistogram:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.SeismicHistogram:1.0.0 to osdu:wks:dataset--File.SeismicHistogram:1.1.0",
+        "Code": "osdu:wks:dataset--File.SeismicHistogram:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--File.SeismicHistogram:1.0.1"
+          "kind": "osdu:wks:dataset--File.SeismicHistogram:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -649,18 +649,18 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--File\\.SeismicHistogram:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--File\\.SeismicHistogram:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--File.SeismicHistogram:1.0.0",
-        "TargetKind": "osdu:wks:dataset--File.SeismicHistogram:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--File.SeismicHistogram:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.SeismicLineGeometry:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.SeismicLineGeometry:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -679,11 +679,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.SeismicLineGeometry:1.0.0 to osdu:wks:dataset--File.SeismicLineGeometry:1.0.1",
-        "Code": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1",
+        "Name": "osdu:wks:dataset--File.SeismicLineGeometry:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.SeismicLineGeometry:1.0.0 to osdu:wks:dataset--File.SeismicLineGeometry:1.1.0",
+        "Code": "osdu:wks:dataset--File.SeismicLineGeometry:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1"
+          "kind": "osdu:wks:dataset--File.SeismicLineGeometry:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -696,18 +696,18 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--File\\.SeismicLineGeometry:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--File\\.SeismicLineGeometry:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.0",
-        "TargetKind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--File.SeismicLineGeometry:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.WITSML:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--File.WITSML:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -726,11 +726,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--File.WITSML:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.WITSML:1.0.0 to osdu:wks:dataset--File.WITSML:1.0.1",
-        "Code": "osdu:wks:dataset--File.WITSML:1.0.1",
+        "Name": "osdu:wks:dataset--File.WITSML:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--File.WITSML:1.0.0 to osdu:wks:dataset--File.WITSML:1.1.0",
+        "Code": "osdu:wks:dataset--File.WITSML:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--File.WITSML:1.0.1"
+          "kind": "osdu:wks:dataset--File.WITSML:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -743,14 +743,14 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--File\\.WITSML:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--File\\.WITSML:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--File.WITSML:1.0.0",
-        "TargetKind": "osdu:wks:dataset--File.WITSML:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--File.WITSML:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
@@ -801,7 +801,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -820,11 +820,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0 to osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1",
-        "Code": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1",
+        "Name": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0 to osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0",
+        "Code": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1"
+          "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0"
         },
         "JoltConfigurations": [
           {
@@ -837,14 +837,14 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--FileCollection\\.Bluware\\.OpenVDS:1\\.1\\.1": "kind"
+              "#osdu:wks:dataset--FileCollection\\.Bluware\\.OpenVDS:1\\.2\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0",
-        "TargetKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
@@ -895,7 +895,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -914,11 +914,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0 to osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1",
-        "Code": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1",
+        "Name": "osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0 to osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0",
+        "Code": "osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1"
+          "kind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -931,18 +931,18 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--FileCollection\\.Esri\\.Shape:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--FileCollection\\.Esri\\.Shape:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0",
-        "TargetKind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Generic:1.0.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Generic:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -961,11 +961,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--FileCollection.Generic:1.0.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.Generic:1.0.0 to osdu:wks:dataset--FileCollection.Generic:1.0.1",
-        "Code": "osdu:wks:dataset--FileCollection.Generic:1.0.1",
+        "Name": "osdu:wks:dataset--FileCollection.Generic:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.Generic:1.0.0 to osdu:wks:dataset--FileCollection.Generic:1.1.0",
+        "Code": "osdu:wks:dataset--FileCollection.Generic:1.1.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--FileCollection.Generic:1.0.1"
+          "kind": "osdu:wks:dataset--FileCollection.Generic:1.1.0"
         },
         "JoltConfigurations": [
           {
@@ -978,14 +978,14 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--FileCollection\\.Generic:1\\.0\\.1": "kind"
+              "#osdu:wks:dataset--FileCollection\\.Generic:1\\.1\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--FileCollection.Generic:1.0.0",
-        "TargetKind": "osdu:wks:dataset--FileCollection.Generic:1.0.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--FileCollection.Generic:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
@@ -1271,7 +1271,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.SEGY:1.2.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.SEGY:1.3.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -1290,11 +1290,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--FileCollection.SEGY:1.2.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.SEGY:1.2.0 to osdu:wks:dataset--FileCollection.SEGY:1.2.1",
-        "Code": "osdu:wks:dataset--FileCollection.SEGY:1.2.1",
+        "Name": "osdu:wks:dataset--FileCollection.SEGY:1.3.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.SEGY:1.2.0 to osdu:wks:dataset--FileCollection.SEGY:1.3.0",
+        "Code": "osdu:wks:dataset--FileCollection.SEGY:1.3.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.1"
+          "kind": "osdu:wks:dataset--FileCollection.SEGY:1.3.0"
         },
         "JoltConfigurations": [
           {
@@ -1307,14 +1307,14 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--FileCollection\\.SEGY:1\\.2\\.1": "kind"
+              "#osdu:wks:dataset--FileCollection\\.SEGY:1\\.3\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--FileCollection.SEGY:1.2.0",
-        "TargetKind": "osdu:wks:dataset--FileCollection.SEGY:1.2.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--FileCollection.SEGY:1.3.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
@@ -1365,7 +1365,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
         "owners": [
@@ -1384,11 +1384,11 @@
         ]
       },
       "data": {
-        "Name": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1",
-        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0 to osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1",
-        "Code": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1",
+        "Name": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0 to osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0",
+        "Code": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0",
         "ExpectedResults": {
-          "kind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1"
+          "kind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0"
         },
         "JoltConfigurations": [
           {
@@ -1401,14 +1401,14 @@
             "operation": "shift",
             "spec": {
               "*": "&",
-              "#osdu:wks:dataset--FileCollection\\.Slb\\.OpenZGY:1\\.1\\.1": "kind"
+              "#osdu:wks:dataset--FileCollection\\.Slb\\.OpenZGY:1\\.2\\.0": "kind"
             }
           }
         ],
         "SourceKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0",
-        "TargetKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 66879040.",
-        "CommitDate": "2024-03-22T17:49:35+00:00"
+        "TargetKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0aa65d2b.",
+        "CommitDate": "2024-04-23T16:04:50+00:00"
       }
     },
     {
