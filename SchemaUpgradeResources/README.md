@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 373 configurations defined.
+There are 374 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -26,6 +26,7 @@ There are 373 configurations defined.
 |[osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0](dataset/FileCollection.Bluware.OpenVDS.1.1.0.json)|_Default_|
 |[osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0](dataset/FileCollection.Bluware.OpenVDS.1.2.0.json)|_Default_|
 |[osdu:wks:dataset--FileCollection.EPC:1.0.1](dataset/FileCollection.EPC.1.0.1.json)|_Default_|
+|[osdu:wks:dataset--FileCollection.EPC:1.0.2](dataset/FileCollection.EPC.1.0.2.json)|_Default_|
 |[osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0](dataset/FileCollection.Esri.Shape.1.1.0.json)|_Default_|
 |[osdu:wks:dataset--FileCollection.Generic:1.1.0](dataset/FileCollection.Generic.1.1.0.json)|_Default_|
 |[osdu:wks:dataset--FileCollection.SEGA:1.1.0](dataset/FileCollection.SEGA.1.1.0.json)|_Default_|
