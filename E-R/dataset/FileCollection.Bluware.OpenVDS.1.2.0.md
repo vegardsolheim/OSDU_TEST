@@ -8,7 +8,7 @@
 The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M24.0, tag v0.27.0
+* First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: Bluware
 * Supported formats: `OVDS`
 * **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0` &rarr; `osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.Bluware.OpenVDS.1.1.0.md)

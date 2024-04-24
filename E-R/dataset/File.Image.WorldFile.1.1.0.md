@@ -8,7 +8,7 @@
 A file accompanying a File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.WorldFile:1.1.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M24.0, tag v0.27.0
+* First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * **Migration Guide (M23.1)** [`osdu:wks:dataset--File.Image.WorldFile:1.0.0` &rarr; `osdu:wks:dataset--File.Image.WorldFile:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--File.Image.WorldFile.1.0.0.md)
 * Link to &rarr; Proposal workbook [File.Image.WorldFile.1.1.0.xlsx](../../Proposals/dataset/File.Image.WorldFile.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
