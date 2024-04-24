@@ -30313,6 +30313,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:SampleAnalysisType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleAnalysisType",
+        "Description": "Reference value upgrade look-up table and usage references for SampleAnalysisType.",
+        "Code": "SampleAnalysisType",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--SampleAnalysisType:Stratigraphy.CoreDescription:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:CoreDescription:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0": [
+            {
+              "Path": "data.SampleAnalysisTypeIDs[]",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
+            {
+              "Path": "data.SampleAnalysisTypeIDs[]",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 4d460f6b.",
+        "CommitDate": "2024-04-03T06:58:26+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:SampleOrientationType",
       "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
       "acl": {

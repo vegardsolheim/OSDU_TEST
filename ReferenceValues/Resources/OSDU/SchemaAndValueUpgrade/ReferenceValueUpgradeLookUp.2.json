@@ -39787,6 +39787,35 @@
       ]
     }
   },
+  "SampleAnalysisType": {
+    "Code": "SampleAnalysisType",
+    "Description": "Reference value upgrade look-up table and usage references for SampleAnalysisType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--SampleAnalysisType:Stratigraphy.CoreDescription:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:CoreDescription:"
+      }
+    },
+    "Name": "SampleAnalysisType",
+    "UsingKinds": {
+      "osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0": [
+        {
+          "Path": "data.SampleAnalysisTypeIDs[]",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SamplesAnalysis:1.0.0": [
+        {
+          "Path": "data.SampleAnalysisTypeIDs[]",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
   "SampleOrientationType": {
     "Code": "SampleOrientationType",
     "Description": "Reference value upgrade look-up table and usage references for SampleOrientationType.",

@@ -1725,7 +1725,7 @@
     "kind": "reference-data--SampleAnalysisFamily:1.0.0",
     "Key": "SampleAnalysisFamily.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.json",
-    "LastCommitDate": "2023-11-24T16:45:22+00:00"
+    "LastCommitDate": "2024-04-03T06:53:16+00:00"
   },
   {
     "kind": "reference-data--SampleAnalysisSubFamily:1.0.0",
@@ -1737,7 +1737,7 @@
     "kind": "reference-data--SampleAnalysisType:1.0.0",
     "Key": "SampleAnalysisType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisType.1.json",
-    "LastCommitDate": "2023-11-24T16:45:22+00:00"
+    "LastCommitDate": "2024-04-03T06:53:16+00:00"
   },
   {
     "kind": "reference-data--SampleCompositionComponent:1.0.0",
