@@ -1944,3 +1944,9 @@ Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-20
 # Milestone M24.0 Tag v0.27.0
 
 Detailed report of changes _after_ [2024-03-29](./_ChangeReports/ChangeReport-2024-03-29.md).
+
+1. **Rock and Fluids**
+    1. reference-data--SampleAnalysisFamily: CoreDescription was added
+    2. reference-data--SampleAnalysisType:
+        1. CoreDescription was added
+        2. Stratigraphy.CoreDescription was deprecated, superseded by CoreDescription
