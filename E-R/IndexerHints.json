@@ -3252,6 +3252,9 @@
   "osdu:wks:reference-data--ReasonTripType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": {
     "data.NameAlias[]": "nested",
     "data.UsingKinds.AnyKind[].SearchModeID": "object",

@@ -13,7 +13,7 @@ from Scripts.RelationshipCompositionChaser import (RelationshipCompositionChaser
 from Scripts.ErDiagram import SimpleErDiagram, PumlHelper
 from Scripts.PPDMLists import PPDMLists
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
-
+from Scripts.SchemaToIndexSchema import SchemaToIndexSchema
 
 class SchemaUtilityUnitTest(unittest.TestCase):
 
@@ -207,3 +207,9 @@ class SchemaUtilityUnitTest(unittest.TestCase):
     def test_ppdm_list(self):
         pls = PPDMLists(False)
         self.assertIsNotNone(pls)
+
+    def test_schema_to_index_schema(self):
+        et = 'ReferenceDataIndexTemplate'
+        self.assertIn(et, SchemaToIndexSchema.index_schema_template_kind(), msg=f'No {et} schema found')
+        SchemaToIndexSchema.generate_resource()
+        self.assertTrue(os.path.isfile(SchemaToIndexSchema.JSON_PATH))
