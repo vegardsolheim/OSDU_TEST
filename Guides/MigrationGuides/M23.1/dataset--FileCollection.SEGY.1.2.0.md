@@ -2,9 +2,9 @@
 
 [[_TOC_]]
 
-# Migration to `osdu:wks:dataset--FileCollection.SEGY:1.2.1`
+# Migration to `osdu:wks:dataset--FileCollection.SEGY:1.3.0`
 
-Changes between [osdu:wks:dataset--FileCollection.SEGY:1.2.0](../../../E-R/dataset/FileCollection.SEGY.1.2.0.md) and [osdu:wks:dataset--FileCollection.SEGY:1.2.1](../../../E-R/dataset/FileCollection.SEGY.1.2.1.md) are listed below.
+Changes between [osdu:wks:dataset--FileCollection.SEGY:1.2.0](../../../E-R/dataset/FileCollection.SEGY.1.2.0.md) and [osdu:wks:dataset--FileCollection.SEGY:1.3.0](../../../E-R/dataset/FileCollection.SEGY.1.3.0.md) are listed below.
 
 [//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): No"
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
