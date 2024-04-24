@@ -4,10 +4,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 687-energistics-doc-links</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2024-03-29T13:31:29+00:00|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 686-core-description</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2024-04-24T04:09:55+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
-|Commit SHA|36e5a0f24a90d51a98306237426bf303988fae4f|_To be updated manually when publishing to the community repository._|
+|Commit SHA|ed7948940b7db6d8909a0a8e6206599884b2daec|_To be updated manually when publishing to the community repository._|
 
 
 # `abstract` Schemas
@@ -160,41 +160,40 @@
 |&rarr; [`osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0`](../dataset/File.CompressedVectorHeaders.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0`](../dataset/File.CompressedVectorHeaders.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.EML:1.0.0`](../dataset/File.EML.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.EML:1.0.1`](../dataset/File.EML.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.EML:1.1.0`](../dataset/File.EML.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.Generic:1.0.0`](../dataset/File.Generic.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.Generic:1.0.1`](../dataset/File.Generic.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.Generic:1.1.0`](../dataset/File.Generic.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.GeoJSON:1.0.0`](../dataset/File.GeoJSON.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.GeoJSON:1.0.1`](../dataset/File.GeoJSON.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.GeoJSON:1.1.0`](../dataset/File.GeoJSON.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.HDF5:1.0.0`](../dataset/File.HDF5.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.HDF5:1.0.1`](../dataset/File.HDF5.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.HDF5:1.1.0`](../dataset/File.HDF5.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.Image.JPEG:1.0.0`](../dataset/File.Image.JPEG.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.Image.JPEG:1.0.1`](../dataset/File.Image.JPEG.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.Image.JPEG:1.1.0`](../dataset/File.Image.JPEG.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.Image.PNG:1.0.0`](../dataset/File.Image.PNG.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.Image.PNG:1.0.1`](../dataset/File.Image.PNG.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.Image.PNG:1.1.0`](../dataset/File.Image.PNG.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.Image.TIFF:1.0.0`](../dataset/File.Image.TIFF.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.Image.TIFF:1.0.1`](../dataset/File.Image.TIFF.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.Image.TIFF:1.1.0`](../dataset/File.Image.TIFF.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.Image.WorldFile:1.0.0`](../dataset/File.Image.WorldFile.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.Image.WorldFile:1.0.1`](../dataset/File.Image.WorldFile.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.Image.WorldFile:1.1.0`](../dataset/File.Image.WorldFile.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0`](../dataset/File.OGC.GeoTIFF.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1`](../dataset/File.OGC.GeoTIFF.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0`](../dataset/File.OGC.GeoTIFF.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.PRODML:1.0.0`](../dataset/File.PRODML.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.PRODML:1.0.1`](../dataset/File.PRODML.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.PRODML:1.1.0`](../dataset/File.PRODML.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.SeismicHistogram:1.0.0`](../dataset/File.SeismicHistogram.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.SeismicHistogram:1.0.1`](../dataset/File.SeismicHistogram.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.SeismicHistogram:1.1.0`](../dataset/File.SeismicHistogram.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.SeismicLineGeometry:1.0.0`](../dataset/File.SeismicLineGeometry.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.SeismicLineGeometry:1.0.1`](../dataset/File.SeismicLineGeometry.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.SeismicLineGeometry:1.1.0`](../dataset/File.SeismicLineGeometry.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.WITSML:1.0.0`](../dataset/File.WITSML.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.WITSML:1.0.1`](../dataset/File.WITSML.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--File.WITSML:1.1.0`](../dataset/File.WITSML.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0`](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`](../dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1`](../dataset/FileCollection.Bluware.OpenVDS.1.1.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0`](../dataset/FileCollection.Bluware.OpenVDS.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.EPC:1.0.0`](../dataset/FileCollection.EPC.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.EPC:1.0.1`](../dataset/FileCollection.EPC.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--FileCollection.EPC:1.0.2`](../dataset/FileCollection.EPC.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0`](../dataset/FileCollection.Esri.Shape.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1`](../dataset/FileCollection.Esri.Shape.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0`](../dataset/FileCollection.Esri.Shape.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Generic:1.0.0`](../dataset/FileCollection.Generic.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--FileCollection.Generic:1.0.1`](../dataset/FileCollection.Generic.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--FileCollection.Generic:1.1.0`](../dataset/FileCollection.Generic.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGA:1.0.0`](../dataset/FileCollection.SEGA.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGA:1.1.0`](../dataset/FileCollection.SEGA.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGB:1.0.0`](../dataset/FileCollection.SEGB.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -205,10 +204,10 @@
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.0.0`](../dataset/FileCollection.SEGY.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.1.0`](../dataset/FileCollection.SEGY.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.2.0`](../dataset/FileCollection.SEGY.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.2.1`](../dataset/FileCollection.SEGY.1.2.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--FileCollection.SEGY:1.3.0`](../dataset/FileCollection.SEGY.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0`](../dataset/FileCollection.Slb.OpenZGY.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0`](../dataset/FileCollection.Slb.OpenZGY.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1`](../dataset/FileCollection.Slb.OpenZGY.1.1.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0`](../dataset/FileCollection.Slb.OpenZGY.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--PhysicalMedia:1.0.0`](../dataset/PhysicalMedia.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--PhysicalMedia:1.0.1`](../dataset/PhysicalMedia.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 
@@ -1159,10 +1158,3 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-
-# Summary of New Schemas
-**Number of new Schemas: 1**
-
-|Kind|Status|Status Local|Status Community|
-|----|----|----|----|
-|&rarr; [`osdu:wks:dataset--FileCollection.EPC:1.0.2`](../dataset/FileCollection.EPC.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

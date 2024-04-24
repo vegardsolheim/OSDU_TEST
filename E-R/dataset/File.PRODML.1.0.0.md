@@ -10,8 +10,8 @@ A PRODML file is the expression of a PRODML Entity (Energistics industry-specifi
 * Schema status: PUBLISHED
 * First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: Energistics
-* **Superseded by** &rarr; [`osdu:wks:dataset--File.PRODML:1.0.1`](File.PRODML.1.0.1.md)
-* **Migration Guide (M23.1)** [`osdu:wks:dataset--File.PRODML:1.0.0` &rarr; `osdu:wks:dataset--File.PRODML:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--File.PRODML.1.0.0.md)
+* **Superseded by** &rarr; [`osdu:wks:dataset--File.PRODML:1.1.0`](File.PRODML.1.1.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--File.PRODML:1.0.0` &rarr; `osdu:wks:dataset--File.PRODML:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--File.PRODML.1.0.0.md)
 * Link to &rarr; Proposal workbook [File.PRODML.1.0.0.xlsx](../../Proposals/dataset/File.PRODML.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.PRODML.1.0.0.json](../../Authoring/dataset/File.PRODML.1.0.0.json)
 * Link to &rarr; [Generated Schema File.PRODML.1.0.0.json](../../Generated/dataset/File.PRODML.1.0.0.json)

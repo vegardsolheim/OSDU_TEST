@@ -25,7 +25,21 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 
 # Reference Data Changes
 
-**_No manifest available to compare to._**
+| `id` | Name | Description | Change Notes |
+| ----- | ----- | ----- | ----- |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:CompressionMethodType | CompressionMethodType | Reference value upgrade look-up table and usage references for CompressionMethodType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceCurationStatus | ResourceCurationStatus | Reference value upgrade look-up table and usage references for ResourceCurationStatus. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceLifecycleStatus | ResourceLifecycleStatus | Reference value upgrade look-up table and usage references for ResourceLifecycleStatus. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceSecurityClassification | ResourceSecurityClassification | Reference value upgrade look-up table and usage references for ResourceSecurityClassification. | Changes in UsingKinds |
+
+# Value Spreadsheet and Manifest
+
+* &rarr; [Reference value workbook ReferenceValueUpgradeLookUp.2.xlsx](../../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx)
+* &rarr; [Manifest record ReferenceValueUpgradeLookUp.2.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json)
+
+[Back to TOC](#TOC)
+
+---
 
 [//]: # "End of section Reference Data Changes"
 

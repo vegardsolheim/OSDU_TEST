@@ -10,8 +10,8 @@ The Generic File template.
 * Schema status: PUBLISHED
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:dataset--File.Generic:1.0.1`](File.Generic.1.0.1.md)
-* **Migration Guide (M23.1)** [`osdu:wks:dataset--File.Generic:1.0.0` &rarr; `osdu:wks:dataset--File.Generic:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--File.Generic.1.0.0.md)
+* **Superseded by** &rarr; [`osdu:wks:dataset--File.Generic:1.1.0`](File.Generic.1.1.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--File.Generic:1.0.0` &rarr; `osdu:wks:dataset--File.Generic:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--File.Generic.1.0.0.md)
 * Link to &rarr; Proposal workbook [File.Generic.1.0.0.xlsx](../../Proposals/dataset/File.Generic.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.Generic.1.0.0.json](../../Authoring/dataset/File.Generic.1.0.0.json)
 * Link to &rarr; [Generated Schema File.Generic.1.0.0.json](../../Generated/dataset/File.Generic.1.0.0.json)

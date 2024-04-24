@@ -1,0 +1,42 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/dataset/File.SeismicLineGeometry.1.1.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "File.SeismicLineGeometry",
+  "description": "A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractDataset.1.0.1.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFile.1.0.1.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ContentSchemaKind": {
+          "type": "string",
+          "title": "Content Schema Kind",
+          "description": "The schema version  of the associated content file (content--TraceNavigation).",
+          "example": "osdu:wks:content--TraceNavigation:1.0.0",
+          "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
+          "default": "osdu:wks:content--TraceNavigation:1.0.0"
+        }
+      }
+    }
+  ]
+}
