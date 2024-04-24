@@ -1950,3 +1950,10 @@ Detailed report of changes _after_ [2024-03-29](./_ChangeReports/ChangeReport-20
     2. reference-data--SampleAnalysisType:
         1. CoreDescription was added
         2. Stratigraphy.CoreDescription was deprecated, superseded by CoreDescription
+2. **Minor Changes**
+    1. correct broken hyperlinks in schema documentation for
+       [FileCollection.EPC](../Guides/MigrationGuides/M24.0/dataset--FileCollection.EPC.1.0.1.md) by creating a new
+       patch version `osdu:wks:dataset--FileCollection.EPC:1.0.2`.
+    2. Similarly, in
+       [reference-data--EncodingFormatType](../Guides/MigrationGuides/M24.0/reference-data--EncodingFormatType.1.0.0.md)
+       correct the description of `reference-data--EncodingFormatType:application%2Fx-epc%2Bzip`.

@@ -85,6 +85,7 @@ Schema fragment holding properties common for all datasets.
 | Included by | [File.WITSML.1.1.0](../dataset/File.WITSML.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.Bluware.OpenVDS.1.2.0](../dataset/FileCollection.Bluware.OpenVDS.1.2.0.md) | allOf | one |  |
 | Included by | [FileCollection.EPC.1.0.1](../dataset/FileCollection.EPC.1.0.1.md) | allOf | one |  |
+| Included by | [FileCollection.EPC.1.0.2](../dataset/FileCollection.EPC.1.0.2.md) | allOf | one |  |
 | Included by | [FileCollection.Esri.Shape.1.1.0](../dataset/FileCollection.Esri.Shape.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.Generic.1.1.0](../dataset/FileCollection.Generic.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGA.1.1.0](../dataset/FileCollection.SEGA.1.1.0.md) | allOf | one |  |
