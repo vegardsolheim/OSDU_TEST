@@ -13,6 +13,7 @@ from Scripts.RelationshipCompositionChaser import (RelationshipCompositionChaser
 from Scripts.ErDiagram import SimpleErDiagram, PumlHelper
 from Scripts.PPDMLists import PPDMLists
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
+from Scripts.ExampleValidator import ExampleValidator
 
 
 class SchemaUtilityUnitTest(unittest.TestCase):
@@ -207,3 +208,10 @@ class SchemaUtilityUnitTest(unittest.TestCase):
     def test_ppdm_list(self):
         pls = PPDMLists(False)
         self.assertIsNotNone(pls)
+
+    def test_example_validator(self):
+        path = str(os.path.join(Constants.SCHEMA_ROOT, 'Examples', 'WorkedExamples', 'SeismicWellTie', 'records'))
+        action = ExampleValidator.validate_activity_templates(path)
+        self.assertEqual(action, 1)
+        count = ExampleValidator.validate_all_activity_templates()
+        self.assertGreater(count, 0)
