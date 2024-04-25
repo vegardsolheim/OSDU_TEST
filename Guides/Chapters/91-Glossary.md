@@ -1400,6 +1400,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Indexable Element**<br>
   (OSDU entity type **IndexableElement** in group-type reference-data) Description: _IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--IndexableElement](../../E-R/reference-data/IndexableElement.1.0.0.md)
+<a name="Indexer-Schema-Optimization"></a>
+* **Indexer Schema Optimization**<br>
+  (OSDU) An optimization for the [indexer service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/tree/master/docs/docs) providing a look-up table for `kind`s to find the appropriate indexing schema. The optimization resource is provided in [Generated/SchemaToIndexSchema.json](../../Generated/SchemaToIndexSchema.json).<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.7 Reusable Schemas for Indexing](93-OSDU-Schemas.md#appendix-d7-reusable-schemas-for-indexing)   <br>&rarr; _OSDU types/schemas:_ [reference-data--ReferenceDataIndexTemplate](../../E-R/reference-data/ReferenceDataIndexTemplate.1.0.0.md)
 <a name="Indexing"></a>
 * **Indexing**<br>
   (OSDU) Indexing is a core platform system service, which is driven by the schema definitions. Arrays of objects challenge the indexer; a number of options are available to guide the indexer to deliver good enough support for the expected queries.<br>
@@ -2505,6 +2509,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Schema Format Type**<br>
   (OSDU entity type **SchemaFormatType** in group-type reference-data) Description: _Used to describe the type of schema formats._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SchemaFormatType](../../E-R/reference-data/SchemaFormatType.1.0.0.md)
+<a name="Schema-To-Index-Schema"></a>
+* **Schema To Index Schema**<br>
+  (OSDU) An optimization for the [indexer service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/tree/master/docs/docs) providing a look-up table for `kind`s to find the appropriate indexing schema. The optimization resource is provided in [Generated/SchemaToIndexSchema.json](../../Generated/SchemaToIndexSchema.json).<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.7 Reusable Schemas for Indexing](93-OSDU-Schemas.md#appendix-d7-reusable-schemas-for-indexing)   <br>&rarr; _OSDU types/schemas:_ [reference-data--ReferenceDataIndexTemplate](../../E-R/reference-data/ReferenceDataIndexTemplate.1.0.0.md)
 <a name="Schema-Upgrade"></a>
 * **Schema Upgrade**<br>
   (OSDU Platform, OSDU Data Definition) OSDU schemas and reference-data lists evolve. This requires maintenance of Storage records, which need to be upgraded to newer schema versions and superseded reference-data values. The [Schema Upgrade Service](https://community.opengroup.org/osdu/platform/system/reference/schema-upgrade) is serving that purpose.<br>

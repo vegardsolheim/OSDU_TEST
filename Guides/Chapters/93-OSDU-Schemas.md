@@ -624,6 +624,38 @@ refer to the
 > **Note:**  Using regular expressions in `RelatedConditionMatches` is only supported in Milestone M21 (v0.24.*) and
 > later.
 
+## Appendix D.7 Reusable Schemas for Indexing
+
+Over time a large number of incremental schema versions accumulate. This growing number can cause unnecessary use of
+resources and eventually costs. There are two opportunities for optimization:
+
+1. The rules of semantic versioning ([semver.org](https://semver.org)) adhered to in OSDU Data Definition and enforced
+   by the 
+   [OSDU Schema service](https://community.opengroup.org/osdu/platform/system/schema-service/-/tree/master/docs/docs)
+   imply that the latest minor schema version in a series of minor or patch increments of the **_same_** major version
+   can be used as the union of all defined properties. In minor increments no properties can be removed or change type (
+   or change indexing behavior for arrays of objects).
+2. Schemas in the reference-data group-type are often almost identical, except for the kind and metadata associated with
+   the kind, like title, description, governance mode. Such boilerplate reference-data types can be indexed with the
+   same schema. For this purpose
+   [reference-data--ReferenceDataIndexTemplate](../../E-R/reference-data/ReferenceDataIndexTemplate.1.0.0.md) is
+   defined, which can be used as the substitute index template for all boilerplate reference-data types.<br>Boilerplate
+   reference-data types meet all the following requirements:
+    1. include [AbstractCommonResources](../../E-R/abstract/AbstractCommonResources.1.0.1.md)
+    2. include [AbstractReferenceType](../../E-R/abstract/AbstractReferenceType.1.0.0.md)
+    3. no `IndividualProperties`, or an absent object with title `IndividualProperties`. `ExtensionProperties` are not
+       checked as they, by default, only contain an empty object, which is ignored by the indexer.
+
+| ![SchemaToIndexSchema](./Illustrations/90-Appendix/SchemaToIndexSchema.drawio.png) |
+|:----------------------------------------------------------------------------------:|
+|               **_Illustration of the Schema to Index Schema Mapping_**             |
+
+
+OSDU Data Definition provides a resource for each schema, which maps each schema kind to a indexing schema kind, which
+represents the optimization. This resource is located in the
+subfolder [Generated/SchemaToIndexSchema.json](../../Generated/SchemaToIndexSchema.json). This mapping resource is
+updated during each schema generation cycle.
+
 ---
 
 ## Links
