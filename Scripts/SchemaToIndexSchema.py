@@ -13,11 +13,21 @@ class SchemaToIndexSchema(object):
     __REFERENCE_DATA_INDEX_SCHEMA = None
     __INDEX_SCHEMA = f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}ReferenceDataIndexTemplate'
     __REQUIRED_INCLUDES = ['AbstractCommonResources', 'AbstractReferenceType']
+
     @staticmethod
     def generate_resource():
+        msg = f'Creating {Constants.SCHEMA_TO_INDEX_SCHEMA}'
         if SchemaToIndexSchema.__initialize_constants():
+            Logger.stage_info_push(msg, True)
+            print(msg)
             s2i = SchemaToIndexSchema.__generate_schema2index_schema()
-            Utility.save_json(s2i, SchemaToIndexSchema.JSON_PATH)
+            upd = Utility.save_json(s2i, SchemaToIndexSchema.JSON_PATH)
+            Logger.stage_info_pop()
+            msg = f'Updated {Constants.SCHEMA_TO_INDEX_SCHEMA} successfully.' if upd \
+                else f'No changes required for {Constants.SCHEMA_TO_INDEX_SCHEMA}'
+            print(msg)
+        else:
+            Logger.log_error_or_warning(f'Error: {msg} failed.')
 
     @staticmethod
     def index_schema_template_kind() -> str:
