@@ -48,42 +48,42 @@
     },
     "Parameters": [
       {
-        "Title": "Log with Reflection Coefficients Curve",
+        "Title": "Input Reflection Coefficients WellLog",
         "Selection": "Selected by end-user",
         "DataObjectParameter": "partition-id:work-product-component--WellLog:Impedance--RC:",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
-        "Title": "Reflection Coefficients Curve Name",
+        "Title": "Input Reflection Coefficients Curve Name",
         "Selection": "Selected by end-user",
         "StringParameter": "RC",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
-        "Title": "Ricker Wavelet",
+        "Title": "Input Ricker Wavelet WellLog",
         "Selection": "Selected by end-user",
         "DataObjectParameter": "partition-id:work-product-component--WellLog:Ricker40:",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
-        "Title": "Ricker Wavelet Curve Name",
+        "Title": "Input Ricker Wavelet Curve Name",
         "Selection": "Selected by end-user",
         "StringParameter": "Ricker40",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
-        "Title": "Log with Synthetic Curve",
+        "Title": "Output Synthetic Seismogram WellLog",
         "Selection": "Selected by end-user",
         "DataObjectParameter": "partition-id:work-product-component--WellLog:Synthetic:",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
       },
       {
-        "Title": "Synthetics Curve Name",
+        "Title": "Output Synthetic Seismogram Curve Name",
         "Selection": "Default from ActivityTemplate",
         "StringParameter": "Synthetic Seismogram",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
