@@ -1,13 +1,11 @@
 import os
 from typing import Union
-from openpyxl.workbook import Workbook
-from openpyxl.worksheet.table import Table, TableStyleInfo
-from openpyxl.utils import get_column_letter
+
 from Scripts.Constants import Constants
-from Scripts.Utility import Utility
-from Scripts.Logger import Logger
 from Scripts.EntityDependencies import EntityDependencies
+from Scripts.Logger import Logger
 from Scripts.TypeCatalog import TypeCatalog
+from Scripts.Utility import Utility
 
 
 class ReferenceValueExamples(object):
@@ -16,9 +14,11 @@ class ReferenceValueExamples(object):
     UOM = {}
     UQ = {}
     UNITS = {}
-    __DEFAULT_HDR = ['List_kind', 'Value_id', 'Value_Name', 'Value_Code']
-    __COL_WIDTH = [40, 80, 50, 50]
+    DEFAULT_HDR = ['List_kind', 'Value_id', 'Value_Name', 'Value_Code']
+    COL_WIDTH = [40, 80, 50, 50]
     MERGED_LISTS = []
+    MESSAGE = ''
+    SHEET_NAME = 'OSDU_ReferenceValues'
 
     def __init__(self):
         pass  # static
@@ -58,7 +58,8 @@ class ReferenceValueExamples(object):
                         ReferenceValueExamples.MERGED_LISTS.append(ml)
 
     @staticmethod
-    def reference_value_inventory():
+    def reference_value_inventory() -> bool:
+        ReferenceValueExamples.MESSAGE = ''
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
         ReferenceValueExamples.__get_merged_lists()
@@ -66,13 +67,16 @@ class ReferenceValueExamples(object):
         path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                                 *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE))
         files = ReferenceValueExamples.__find_manifest_files(path)
-        for file in files:
+        for file in sorted(files):
             list_name = os.path.splitext(os.path.basename(file))[0]
             if list_name in ReferenceValueExamples.MERGED_LISTS:
                 continue
             if records := ReferenceValueExamples.__scan_one_file(file):
                 all_records.extend(records)
-        ReferenceValueExamples.__save_workbook(all_records)
+        write = ReferenceValueExamples.__save_workbook(all_records)
+        if write:
+            Logger.log_error_or_warning(ReferenceValueExamples.MESSAGE)
+        return write
 
     @staticmethod
     def __scan_one_file(file: str) -> list[list[str]]:
@@ -104,34 +108,12 @@ class ReferenceValueExamples(object):
         return records
 
     @staticmethod
-    def __save_workbook(records: list[list[str]]):
+    def __save_workbook(records: list[list[str]]) -> bool:
         xls_path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
                                     Constants.ALL_REFERENCE_VALUES_WB))
-        wb = Workbook()
-        active = wb.sheetnames[0]
-        ws = wb.create_sheet('OSDU_ReferenceValues', 0)
-        wb.remove(wb[active])
-        ws.freeze_panes = 'B2'
-        row = 1
-        for i, hdr in enumerate(ReferenceValueExamples.__DEFAULT_HDR):
-            ws.cell(row, i + 1, ReferenceValueExamples.__DEFAULT_HDR[i])
-        for record in records:
-            row += 1
-            for i, cell_value in enumerate(record, 1):  # ,1 to start at 1
-                ws.cell(row, i, cell_value)
-        rng = f'A1:{get_column_letter(ws.max_column)}{str(ws.max_row)}'
-        table = Table(displayName='OSDU_ReferenceValues', ref=rng)
-        style = TableStyleInfo(name="TableStyleMedium16", showFirstColumn=False,
-                               showLastColumn=False, showRowStripes=True, showColumnStripes=False)
-        table.tableStyleInfo = style
-        for i, column_width in enumerate(ReferenceValueExamples.__COL_WIDTH, 1):  # ,1 to start at 1
-            ws.column_dimensions[get_column_letter(i)].width = column_width
-        ws.add_table(table)
-        try:
-            wb.save(xls_path)
-        except PermissionError:
-            Logger.log_error_or_warning(
-                f'Error: no permission to write {xls_path} - file opened in Excel?')
+        write, ReferenceValueExamples.MESSAGE = Utility.save_workbook_string_table(ReferenceValueExamples,
+                                                                                   xls_path, records)
+        return write
 
     @staticmethod
     def initialize():
