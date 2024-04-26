@@ -1001,10 +1001,10 @@ class OsduApp(wx.Frame):
 
     @staticmethod
     def __make_all_reference_value_workbook(mid):
-        Logger.stage_info_push(f'Update the {Constants.ALL_REFERENCE_VALUES_WB} workbook... please be patient')
+        Logger.stage_info_push(f'Update the {Constants.ALL_REFERENCE_VALUES_WB} workbook... please be patient', True)
         ReferenceValueExamples.reference_value_inventory()
         Logger.stage_info_pop()
-        Logger.stage_info_push(f'Update the {Constants.ALL_ENTITIES_PROPERTIES_WB} workbook... please be patient')
+        Logger.stage_info_push(f'Update the {Constants.ALL_ENTITIES_PROPERTIES_WB} workbook... please be patient', True)
         AllEntitiesProperties()
         Logger.stage_info_pop()
 

@@ -10,9 +10,11 @@ from Scripts.SchemaUpgradeConfiguration import (CreateReferenceValueUpgradeResou
 from Scripts.IndexerHintsReport import IndexerHintsReport
 from Scripts.RelationshipCompositionChaser import (RelationshipCompositionChaser, AbstractSchemaFragments,
                                                    AllEntitiesProperties)
+from Scripts.ReferenceValueExamples import ReferenceValueExamples
 from Scripts.ErDiagram import SimpleErDiagram, PumlHelper
 from Scripts.PPDMLists import PPDMLists
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
+from Scripts.ExampleValidator import ExampleValidator
 from Scripts.SchemaToIndexSchema import SchemaToIndexSchema
 
 class SchemaUtilityUnitTest(unittest.TestCase):
@@ -103,8 +105,19 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         self.assertNotEqual(path, '')
         os.remove(path)
 
+    def test_reference_value_inventory(self):
+        updated = ReferenceValueExamples.reference_value_inventory()
+        if updated:
+            print(f'Warning: the workbook was updated {ReferenceValueExamples.MESSAGE}')
+            updated = ReferenceValueExamples.reference_value_inventory()
+        self.assertFalse(updated)
+
     def test_all_entities_properties(self):
         aep = AllEntitiesProperties()
+        if aep.updated:
+            print(f'Warning: the workbook was updated {aep.save_message}')
+            aep = AllEntitiesProperties()  # second time there should not be any updates
+        self.assertFalse(aep.updated)
 
     def test_methods_in_utility(self):
         path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
@@ -207,6 +220,13 @@ class SchemaUtilityUnitTest(unittest.TestCase):
     def test_ppdm_list(self):
         pls = PPDMLists(False)
         self.assertIsNotNone(pls)
+
+    def test_example_validator(self):
+        path = str(os.path.join(Constants.SCHEMA_ROOT, 'Examples', 'WorkedExamples', 'SeismicWellTie', 'records'))
+        action = ExampleValidator.validate_activity_templates(path)
+        self.assertEqual(action, 1)
+        count = ExampleValidator.validate_all_activity_templates()
+        self.assertGreater(count, 0)
 
     def test_schema_to_index_schema(self):
         et = 'ReferenceDataIndexTemplate'
