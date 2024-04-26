@@ -62,6 +62,17 @@ class Utility(object):
         return found
 
     @staticmethod
+    def find_directories(directory_parts=None, root=os.path.dirname(os.path.abspath(__file__))) -> list[str]:
+        """Find all directories in optional sub-path components and root"""
+        if directory_parts is None:
+            directory_parts = []
+        path = Utility.__get_root_path(root)
+        for part in directory_parts:
+            path = os.path.join(path, part)
+        directories = next(os.walk(path))[1]
+        return directories
+
+    @staticmethod
     def __get_root_path(root):
         return os.path.abspath(os.path.dirname(root)) if os.path.isfile(root) else root
 
