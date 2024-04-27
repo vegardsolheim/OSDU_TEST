@@ -248,6 +248,7 @@
   * [Appendix D.6 Index Extensions](Chapters/93-OSDU-Schemas.md#appendix-d6-index-extensions)
     * [Appendix D.6.1 Entity Schema versus Index Schema](Chapters/93-OSDU-Schemas.md#appendix-d61-entity-schema-versus-index-schema)
     * [Appendix D.6.2 Index Extensibility](Chapters/93-OSDU-Schemas.md#appendix-d62-index-extensibility)
+  * [Appendix D.7 Reusable Schemas for Indexing](Chapters/93-OSDU-Schemas.md#appendix-d7-reusable-schemas-for-indexing)
 * [Appendix E Known Issues](Chapters/94-KnownIssues.md#appendix-e-known-issues)
   * [Appendix E.1 Schema Issues](Chapters/94-KnownIssues.md#appendix-e1-schema-issues)
     * [Appendix E.1.1 Absent Values, `null`](Chapters/94-KnownIssues.md#appendix-e11-absent-values-null)

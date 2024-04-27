@@ -15,7 +15,7 @@ from Scripts.ErDiagram import SimpleErDiagram, PumlHelper
 from Scripts.PPDMLists import PPDMLists
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 from Scripts.ExampleValidator import ExampleValidator
-
+from Scripts.SchemaToIndexSchema import SchemaToIndexSchema
 
 class SchemaUtilityUnitTest(unittest.TestCase):
 
@@ -227,3 +227,9 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         self.assertEqual(action, 1)
         count = ExampleValidator.validate_all_activity_templates()
         self.assertGreater(count, 0)
+
+    def test_schema_to_index_schema(self):
+        et = 'ReferenceDataIndexTemplate'
+        self.assertIn(et, SchemaToIndexSchema.index_schema_template_kind(), msg=f'No {et} schema found')
+        SchemaToIndexSchema.generate_resource()
+        self.assertTrue(os.path.isfile(SchemaToIndexSchema.JSON_PATH))

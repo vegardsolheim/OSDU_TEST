@@ -16044,6 +16044,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -18661,8 +18667,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA db673a8f.",
-        "CommitDate": "2024-04-24T05:51:47+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 26315e11.",
+        "CommitDate": "2024-04-24T17:42:33+00:00"
       }
     },
     {
@@ -21881,6 +21887,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -24498,8 +24510,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA db673a8f.",
-        "CommitDate": "2024-04-24T05:51:47+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 26315e11.",
+        "CommitDate": "2024-04-24T17:42:33+00:00"
       }
     },
     {
@@ -27709,6 +27721,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -30326,8 +30344,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA db673a8f.",
-        "CommitDate": "2024-04-24T05:51:47+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 26315e11.",
+        "CommitDate": "2024-04-24T17:42:33+00:00"
       }
     },
     {

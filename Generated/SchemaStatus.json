@@ -659,6 +659,7 @@
   "osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--QuantityMethod:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ReasonTripType:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ReportingPeriod:1.0.0": "PUBLISHED",
