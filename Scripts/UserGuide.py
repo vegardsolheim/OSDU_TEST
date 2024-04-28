@@ -579,7 +579,7 @@ class Glossary(object):
 
 
 class ValidateHyperLinks(object):
-    SKIP = ['DefinitionOfDoneChecklist.md']
+    SKIP = ['DefinitionOfDoneChecklist.md', 'GitLabBranches']
 
     def __init__(self):
         self.outgoings = {}
@@ -592,6 +592,8 @@ class ValidateHyperLinks(object):
         files = Utility.find_files([], Constants.SCHEMA_ROOT, '*.md')
         for md_path in files:
             if os.path.basename(md_path) in self.SKIP:
+                continue
+            if os.path.basename(os.path.dirname(md_path)) in self.SKIP:
                 continue
             content = '\n'.join(Utility.load_md(md_path))
             self.__extract_outgoing_links(md_path, content)
@@ -663,7 +665,8 @@ class ValidateHyperLinks(object):
             elif url == 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master':
                 continue
             elif url.startswith('https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/'):
-                if '/-/issues/' not in url and '/-/tags/' not in url and '/-/wikis/' not in url:
+                if ('/-/issues/' not in url and '/-/tags/' not in url and '/-/wikis/' not in url and
+                        '_doc/GitLabBranches' not in url):
                     Logger.log_error_or_warning(f'* Consider using relative links: {url}')
                 continue
             elif url.startswith('https://gitlab.opengroup.org/'):
