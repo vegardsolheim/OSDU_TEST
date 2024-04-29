@@ -56,7 +56,7 @@
     "WellLogTypeID": "partition-id:reference-data--LogType:Raw:",
     "WellboreID": "partition-id:master-data--Wellbore:1013:",
     "Name": "1013_akm11_1978_comp.las",
-    "Description": "Inspired by https://gitlab.opengroup.org/osdu/r3-data-loading/-/blob/master/4-instances/TNO/work-products/well%20logs/load_log_1013_akm11_1978_comp_las.json",
+    "Description": "Inspired by https://community.opengroup.org/osdu/data/open-test-data/-/blob/master/rc--3.0.0/4-instances/TNO/work-products/well%20logs/load_log_1.0.0_1013_akm11_1978_comp_las.json",
     "ServiceCompanyID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
     "HoleTypeLogging": "OPENHOLE",
     "Datasets": [

@@ -400,8 +400,8 @@
         "Name": "File.EML",
         "Description": "An EML file is the XML expression of an EML Entity : EnergyML Common Technical Architecture (CTA) Entity like Activity Template, Activity, Graphical Attributes (Energistics industry-specific standard).",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.EML.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.EML:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.EML.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.EML:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -432,8 +432,8 @@
         "Name": "File.EML.1",
         "Description": "An EML file is the XML expression of an EML Entity : EnergyML Common Technical Architecture (CTA) Entity like Activity Template, Activity, Graphical Attributes (Energistics industry-specific standard).",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.EML.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.EML:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.EML.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.EML:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -464,8 +464,8 @@
         "Name": "File.Generic",
         "Description": "The Generic File template.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Generic.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.Generic:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Generic.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Generic:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -496,8 +496,8 @@
         "Name": "File.Generic.1",
         "Description": "The Generic File template.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Generic.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.Generic:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Generic.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Generic:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -528,8 +528,8 @@
         "Name": "File.GeoJSON",
         "Description": "GeoJSON is an open standard format designed for representing simple geographical features, optionally along with their non-spatial attributes. It is based on the JSON format; the schema is available via https://geojson.org/schema/FeatureCollection.json. The features include points, line strings, polygons, and multi-part collections of these types. Coordinates are exclusively expressed in EPSG::4326.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.GeoJSON.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.GeoJSON:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.GeoJSON.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.GeoJSON:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -560,8 +560,8 @@
         "Name": "File.GeoJSON.1",
         "Description": "GeoJSON is an open standard format designed for representing simple geographical features, optionally along with their non-spatial attributes. It is based on the JSON format; the schema is available via https://geojson.org/schema/FeatureCollection.json. The features include points, line strings, polygons, and multi-part collections of these types. Coordinates are exclusively expressed in EPSG::4326.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.GeoJSON.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.GeoJSON:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.GeoJSON.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.GeoJSON:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -592,8 +592,8 @@
         "Name": "File.HDF5",
         "Description": "The Hierarchical Data Format version 5 (HDF5), is an open source file format that supports large, complex, heterogeneous data. HDF5 uses a \"file directory\" like structure that allows you to organize data within the file in many different structured ways, as you might do with files on your computer. The HDF5 format also allows for embedding of metadata making it self-describing. If this File.HDF5 file is part of an EPC+HDF5 combo, this dataset should **not** be used but the FileCollection.EPC must be used instead.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.HDF5.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.HDF5:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.HDF5.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.HDF5:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -624,8 +624,8 @@
         "Name": "File.HDF5.1",
         "Description": "The Hierarchical Data Format version 5 (HDF5), is an open source file format that supports large, complex, heterogeneous data. HDF5 uses a \"file directory\" like structure that allows you to organize data within the file in many different structured ways, as you might do with files on your computer. The HDF5 format also allows for embedding of metadata making it self-describing. If this File.HDF5 file is part of an EPC+HDF5 combo, this dataset should **not** be used but the FileCollection.EPC must be used instead.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.HDF5.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.HDF5:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.HDF5.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.HDF5:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -656,8 +656,8 @@
         "Name": "File.Image.JPEG",
         "Description": "An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.JPEG.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.Image.JPEG:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.JPEG.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Image.JPEG:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -688,8 +688,8 @@
         "Name": "File.Image.JPEG.1",
         "Description": "An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.JPEG.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.Image.JPEG:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.JPEG.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Image.JPEG:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -720,8 +720,8 @@
         "Name": "File.Image.PNG",
         "Description": "An image file in Portable Network Graphics (PNG) format, https://en.wikipedia.org/wiki/Portable_Network_Graphics.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.PNG.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.Image.PNG:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.PNG.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Image.PNG:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -752,8 +752,8 @@
         "Name": "File.Image.PNG.1",
         "Description": "An image file in Portable Network Graphics (PNG) format, https://en.wikipedia.org/wiki/Portable_Network_Graphics.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.PNG.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.Image.PNG:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.PNG.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Image.PNG:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -784,8 +784,8 @@
         "Name": "File.Image.TIFF",
         "Description": "An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/TIFF.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.TIFF.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.Image.TIFF:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.TIFF.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Image.TIFF:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -816,8 +816,8 @@
         "Name": "File.Image.TIFF.1",
         "Description": "An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/TIFF.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.TIFF.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.Image.TIFF:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.TIFF.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Image.TIFF:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -848,8 +848,8 @@
         "Name": "File.Image.WorldFile",
         "Description": "A file accompanying a File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.WorldFile.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.Image.WorldFile:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.WorldFile.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Image.WorldFile:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -880,8 +880,8 @@
         "Name": "File.Image.WorldFile.1",
         "Description": "A file accompanying a File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.WorldFile.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.Image.WorldFile:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.WorldFile.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Image.WorldFile:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -912,8 +912,8 @@
         "Name": "File.OGC.GeoTIFF",
         "Description": "File.OGC.GeoTIFF represents a standard, tagged image file format defined by the Open Geospatial Consortium. The geospatial metadata are included or 'inlined' in the file. The geospatial information includes map projection, coordinate systems, ellipsoids, datums, and everything else necessary to establish the exact spatial reference for the file.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.OGC.GeoTIFF.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.OGC.GeoTIFF.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -944,8 +944,8 @@
         "Name": "File.OGC.GeoTIFF.1",
         "Description": "File.OGC.GeoTIFF represents a standard, tagged image file format defined by the Open Geospatial Consortium. The geospatial metadata are included or 'inlined' in the file. The geospatial information includes map projection, coordinate systems, ellipsoids, datums, and everything else necessary to establish the exact spatial reference for the file.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.OGC.GeoTIFF.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.OGC.GeoTIFF.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -976,8 +976,8 @@
         "Name": "File.PRODML",
         "Description": "A PRODML file is the expression of a PRODML Entity (Energistics industry-specific standard). PRODML is a set of standards for optimizing producing oil and gas wells, with a focus on data from the reservoir-wellbore boundary to the custody transfer point. PRODML files follow xml conventions.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.PRODML.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.PRODML:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.PRODML.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.PRODML:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1008,8 +1008,8 @@
         "Name": "File.PRODML.1",
         "Description": "A PRODML file is the expression of a PRODML Entity (Energistics industry-specific standard). PRODML is a set of standards for optimizing producing oil and gas wells, with a focus on data from the reservoir-wellbore boundary to the custody transfer point. PRODML files follow xml conventions.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.PRODML.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.PRODML:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.PRODML.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.PRODML:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1040,8 +1040,8 @@
         "Name": "File.SeismicHistogram",
         "Description": "Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.SeismicHistogram.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.SeismicHistogram:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.SeismicHistogram.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.SeismicHistogram:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1072,8 +1072,8 @@
         "Name": "File.SeismicHistogram.1",
         "Description": "Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.SeismicHistogram.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.SeismicHistogram:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.SeismicHistogram.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.SeismicHistogram:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1104,8 +1104,8 @@
         "Name": "File.SeismicLineGeometry",
         "Description": "A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.SeismicLineGeometry.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.SeismicLineGeometry.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.SeismicLineGeometry:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1136,8 +1136,8 @@
         "Name": "File.SeismicLineGeometry.1",
         "Description": "A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.SeismicLineGeometry.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.SeismicLineGeometry.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.SeismicLineGeometry:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1168,8 +1168,8 @@
         "Name": "File.WITSML",
         "Description": "Schema describing a WITSML file resource.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.WITSML.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.WITSML:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.WITSML.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.WITSML:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1200,8 +1200,8 @@
         "Name": "File.WITSML.1",
         "Description": "Schema describing a WITSML file resource.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.WITSML.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--File.WITSML:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.WITSML.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.WITSML:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1232,8 +1232,8 @@
         "Name": "FileCollection.Bluware.OpenVDS",
         "Description": "The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Bluware.OpenVDS.1.1.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Bluware.OpenVDS.1.2.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1264,8 +1264,8 @@
         "Name": "FileCollection.Bluware.OpenVDS.1",
         "Description": "The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Bluware.OpenVDS.1.1.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Bluware.OpenVDS.1.2.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1296,8 +1296,8 @@
         "Name": "FileCollection.EPC",
         "Description": "Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.EPC.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.EPC:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.EPC.1.0.2.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.EPC:1.0.2",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1328,8 +1328,8 @@
         "Name": "FileCollection.EPC.1",
         "Description": "Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.EPC.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.EPC:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.EPC.1.0.2.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.EPC:1.0.2",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1360,8 +1360,8 @@
         "Name": "FileCollection.Esri.Shape",
         "Description": "A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Esri.Shape.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Esri.Shape.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1392,8 +1392,8 @@
         "Name": "FileCollection.Esri.Shape.1",
         "Description": "A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Esri.Shape.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Esri.Shape.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1424,8 +1424,8 @@
         "Name": "FileCollection.Generic",
         "Description": "The generic file collection template.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Generic.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.Generic:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Generic.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Generic:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1456,8 +1456,8 @@
         "Name": "FileCollection.Generic.1",
         "Description": "The generic file collection template.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Generic.1.0.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.Generic:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Generic.1.1.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Generic:1.1.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1680,8 +1680,8 @@
         "Name": "FileCollection.SEGY",
         "Description": "A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.SEGY.1.2.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.SEGY:1.2.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.SEGY.1.3.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.SEGY:1.3.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1712,8 +1712,8 @@
         "Name": "FileCollection.SEGY.1",
         "Description": "A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.SEGY.1.2.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.SEGY:1.2.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.SEGY.1.3.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.SEGY:1.3.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1744,8 +1744,8 @@
         "Name": "FileCollection.Slb.OpenZGY",
         "Description": "The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Slb.OpenZGY.1.1.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Slb.OpenZGY.1.2.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -1776,8 +1776,8 @@
         "Name": "FileCollection.Slb.OpenZGY.1",
         "Description": "The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Slb.OpenZGY.1.1.1.json",
-        "SchemaKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Slb.OpenZGY.1.2.0.json",
+        "SchemaKind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -26059,6 +26059,80 @@
           "data.Name"
         ],
         "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ReferenceDataIndexTemplate",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ReferenceDataIndexTemplate",
+        "Description": "The formal indexing schema for all reference-data entities, which do not contain any individual properties. ReferenceDataIndexTemplate is not supposed to be populated with reference values. No manifest is provided by OSDU.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReferenceDataIndexTemplate.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ReferenceDataIndexTemplate.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ReferenceDataIndexTemplate.1",
+        "Description": "The formal indexing schema for all reference-data entities, which do not contain any individual properties. ReferenceDataIndexTemplate is not supposed to be populated with reference values. No manifest is provided by OSDU.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReferenceDataIndexTemplate.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
       }
     },
     {
