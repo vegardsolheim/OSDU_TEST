@@ -94,6 +94,13 @@ class SchemaToIndexSchema(object):
                     continue
                 if index_kind := SchemaToIndexSchema.__get_latest_minor_schema(dep):
                     s2i[kind] = index_kind
+        return SchemaToIndexSchema.__sort_schema2index_schema(s2i)
+
+    @staticmethod
+    def __sort_schema2index_schema(in_s2i: dict[str, str]) -> dict[str, str]:
+        s2i = {}
+        for key in sorted(in_s2i.keys()):
+            s2i[key] = in_s2i[key]
         return s2i
 
     @staticmethod
