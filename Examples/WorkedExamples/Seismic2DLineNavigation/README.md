@@ -15,16 +15,16 @@ Taking the Open Test Data for Volve as example case with a SEG-Y file and a sepa
 
 ### 1. SEG-Y `ST0299-05005+MIG_FIN.segy`
 
-   ([OpenTestData location](https://community.opengroup.org/osdu/platform/data-flow/data-loading/open-test-data/-/blob/master/rc--3.0.0/4-instances/Volve/work-products/seismics_1_2_0/load_ST0299-05005%2BMIG_FIN-segy.json#L136-142))
+   ([OpenTestData location](https://community.opengroup.org/osdu/data/open-test-data/-/blob/master/rc--3.0.0/4-instances/Volve/work-products/seismics_1_2_0/load_ST0299-05005%2BMIG_FIN-segy.json#L136-142))
    claims to have 1034 traces, in reality there are only 984 when downloading the SEG-Y from s3. First shot point (1001)
    and first CMP (2100) are correct. The CRS seems correct, Norwegian sector, South of 62 degrees North
    (BoundProjected:EPSG::23031_EPSG::1613).
 
 ### 2. The matching seismic navigation file is `ST0299-CMP-05005.p190`
 
-   ([OpenTestData location](https://community.opengroup.org/osdu/platform/data-flow/data-loading/open-test-data/-/blob/master/rc--3.0.0/4-instances/Volve/work-products/seismics_1_2_0/load_ST0299-05005%2BMIG_FIN_segp1.json#L246-251)).
+   ([OpenTestData location](https://community.opengroup.org/osdu/data/open-test-data/-/blob/master/rc--3.0.0/4-instances/Volve/work-products/seismics_1_2_0/load_ST0299-05005%2BMIG_FIN_segp1.json#L246-251)).
    The advertised FirstCMP is in fact the first shot point (1001)
-   ([OpenTestData](https://community.opengroup.org/osdu/platform/data-flow/data-loading/open-test-data/-/blob/master/rc--3.0.0/4-instances/Volve/work-products/seismics_1_2_0/load_ST0299-05005%2BMIG_FIN_segp1.json#L136-137))
+   ([OpenTestData](https://community.opengroup.org/osdu/data/open-test-data/-/blob/master/rc--3.0.0/4-instances/Volve/work-products/seismics_1_2_0/load_ST0299-05005%2BMIG_FIN_segp1.json#L136-137))
    The coordinate reference system is the one for the UK sector (BoundProjected:EPSG::23031_EPSG::1133) and different
    from the SEG-Y file's CRS. The navigation file confirms `H1400 GEODETIC DATUM SURVEYED   ED50(NOR)S62` with the
    7-parameter values for EPSG::1613.
@@ -34,8 +34,8 @@ Taking the Open Test Data for Volve as example case with a SEG-Y file and a sepa
 ### 3. Manifest-based ingestion
 
 It is possible to use manifest based ingestion to register the work-product-components/dataset pairs using the resources in the OpenTestData for
-   1. SEG-Y: [ST0299-05005+MIG_FIN.segy](https://community.opengroup.org/osdu/platform/data-flow/data-loading/open-test-data/-/blob/master/rc--3.0.0/4-instances/Volve/work-products/seismics_1_2_0/load_ST0299-05005%2BMIG_FIN-segy.json#L136-142)
-   2. Navigation: [ST0299-CMP-05005.p190](https://community.opengroup.org/osdu/platform/data-flow/data-loading/open-test-data/-/blob/master/rc--3.0.0/4-instances/Volve/work-products/seismics_1_2_0/load_ST0299-05005%2BMIG_FIN_segp1.json)
+   1. SEG-Y: [ST0299-05005+MIG_FIN.segy](https://community.opengroup.org/osdu/data/open-test-data/-/blob/master/rc--3.0.0/4-instances/Volve/work-products/seismics_1_2_0/load_ST0299-05005%2BMIG_FIN-segy.json#L136-142)
+   2. Navigation: [ST0299-CMP-05005.p190](https://community.opengroup.org/osdu/data/open-test-data/-/blob/master/rc--3.0.0/4-instances/Volve/work-products/seismics_1_2_0/load_ST0299-05005%2BMIG_FIN_segp1.json)
 
 ### 4. Ingestion Outcome
 

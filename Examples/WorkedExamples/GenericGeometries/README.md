@@ -11,7 +11,7 @@ in a ED50 UTM zone 31 projection.
 
 An introduction to the GeoJSON format is available in [Wikipedia](https://en.wikipedia.org/wiki/GeoJSON). OSDU promotes
 the highest level `FeatureCollection` in for example
-[AbstractSpatialLocation](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/abstract/AbstractSpatialLocation.1.0.0.md)
+[AbstractSpatialLocation](../../../E-R/abstract/AbstractSpatialLocation.1.0.0.md)
 `Wgs84Coordinates`, with schema
 fragment [`AbstractFeatureCollection`](../../../E-R/abstract/AbstractFeatureCollection.1.0.0.md).
 

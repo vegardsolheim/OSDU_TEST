@@ -2,6 +2,7 @@ import unittest
 import os
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.Logger import Logger
 from Scripts.TypeCatalog import TypeCatalog
 from Scripts.ManifestGenerator import ReferenceCatalogs
 from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
@@ -15,6 +16,8 @@ from Scripts.ErDiagram import SimpleErDiagram, PumlHelper
 from Scripts.PPDMLists import PPDMLists
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 from Scripts.ExampleValidator import ExampleValidator
+from Scripts.UserGuide import ValidateHyperLinks
+
 from Scripts.SchemaToIndexSchema import SchemaToIndexSchema
 
 class SchemaUtilityUnitTest(unittest.TestCase):
@@ -227,6 +230,13 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         self.assertEqual(action, 1)
         count = ExampleValidator.validate_all_activity_templates()
         self.assertGreater(count, 0)
+
+    def test_validate_links(self):
+        validator = ValidateHyperLinks()
+        self.assertIsNotNone(validator)
+        validator.validate_internal_links()
+        validator.validate_external_urls()
+        self.assertIsNotNone(Logger.ERRORS)
 
     def test_schema_to_index_schema(self):
         et = 'ReferenceDataIndexTemplate'

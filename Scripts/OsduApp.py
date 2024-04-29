@@ -20,7 +20,7 @@ from Scripts.ErAnalyzer import ErAnalyzer, ErAnalyzerArguments
 from Scripts.Progress import Progress
 from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.EntityDependencies import EntityDependencies
-from Scripts.UserGuide import ValidateInternalLinks, Glossary, UsageGuide
+from Scripts.UserGuide import ValidateHyperLinks, Glossary, UsageGuide
 from Scripts.Utility import Utility
 from Scripts.MarkdownJsonFragmentMerger import MarkdownJsonFragmentMerger
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
@@ -550,7 +550,12 @@ class OsduApp(wx.Frame):
         label = 'Validate Internal Links'
         c_hlp = 'Look for broken hyperlinks in the repository.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
-        self.__populate_widget_function_lookup(m_widget, ValidateInternalLinks().validate,
+        self.__populate_widget_function_lookup(m_widget, ValidateHyperLinks().validate_internal_links,
+                                               f'Function "{label}"\n{c_hlp}')
+        label = 'Validate External Links (takes a long time)'
+        c_hlp = 'Look for broken external hyperlinks in the repository.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, ValidateHyperLinks().validate_external_urls,
                                                f'Function "{label}"\n{c_hlp}')
         label = 'Domain Update: augment Entity - Domain Association CSV and update Domain pages'
         c_hlp = ('Add new entities to the entity to domain association CSV '
@@ -808,6 +813,8 @@ class OsduApp(wx.Frame):
             if fileDialog.ShowModal() == wx.ID_CANCEL:
                 return  # the user changed their mind
             pathname = fileDialog.GetPath()
+            if pathname.endswith('.md.txt'):
+                pathname = pathname[:-4]
             try:
                 lines = self.logs.GetValue().split('\n')
                 with open(pathname, 'w') as file:
@@ -953,7 +960,7 @@ class OsduApp(wx.Frame):
         Glossary(ug)
         Logger.stage_info_pop()
         Logger.stage_info_push('Validate Internal Hyperlinks')
-        ValidateInternalLinks().validate()
+        ValidateHyperLinks().validate_internal_links()
         #  done
         Progress.increment_guides_examples(finish=True)
         Logger.stage_info_pop()
