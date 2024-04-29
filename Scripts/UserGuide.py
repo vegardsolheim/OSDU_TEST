@@ -686,14 +686,16 @@ class ValidateHyperLinks(object):
             msg = ''
             Logger.stage_info_push(f'Checking {url}', flush=True)
             try:
-                tested_urls.append(url)
                 with (requests.get(url, stream=True) as response):
                     url_dash = url.replace('/-/tree/', '/-/blob/') # sometimes blob/tree alternate
                     not_found = response.status_code != requests.codes.ok or not (
                                 url_dash == response.url or url == response.url)  # try both
                 if not_found:
+                    tested_urls.append(f'{url}  --> {response.url}')
                     locations = '\n'.join(mds)
                     msg = f'* Warning or Error: {url}\n{locations}'
+                else:
+                    tested_urls.append(url)
                 if self.__is_schema_registration_resource(url):
                     check_registration_resources = False
             except requests.exceptions.ConnectionError as err:
@@ -702,6 +704,7 @@ class ValidateHyperLinks(object):
                 Logger.log_error_or_warning(msg)
             Logger.stage_info_pop()
         Logger.log_error_or_warning('\nSave the log as ".md" and open it in a markdown capable application.')
+        print('\nAll tested URL:\n')
         print('\n'.join(tested_urls))
 
     @staticmethod
