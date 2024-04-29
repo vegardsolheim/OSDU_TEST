@@ -589,6 +589,7 @@ class ValidateHyperLinks(object):
     def __reload(self):
         self.outgoings = {}
         self.anchors = {}
+        self.externals = {}
         files = Utility.find_files([], Constants.SCHEMA_ROOT, '*.md')
         for md_path in files:
             if os.path.basename(md_path) in self.SKIP:
@@ -650,8 +651,11 @@ class ValidateHyperLinks(object):
                     self.__validate_file_reference(md_path, text, link.replace('//tree/master', '/'))
 
     def __validate_external_links(self):
+        tested_urls = []
         els = {}
-        for md_path, out_specs in self.externals.items():
+        sorted_paths = sorted(self.externals.keys())
+        for md_path in sorted_paths:
+            out_specs = self.externals[md_path]
             for spec in out_specs:
                 rel_path = Utility.get_relative_path(md_path, Constants.SCHEMA_ROOT)
                 mds = els.get(spec[1], [])
@@ -664,11 +668,16 @@ class ValidateHyperLinks(object):
                 continue
             elif url == 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master':
                 continue
-            elif url.startswith('https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/'):
-                if ('/-/issues/' not in url and '/-/tags/' not in url and '/-/wikis/' not in url and
-                        '_doc/GitLabBranches' not in url):
-                    Logger.log_error_or_warning(f'* Consider using relative links: {url}')
+            elif url.startswith('https://refval.ppdm.org/dist/ReferenceList.php'):  # all require member access
                 continue
+            elif url.startswith('https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/'):
+                # schema repo
+                if ('/-/issues/' not in url and  # skip issues
+                        '/-/tags/' not in url and  # skip tags
+                        '/-/wikis/' not in url and  # skip wikis
+                        '_doc/GitLabBranches' not in url):  # skip altogether
+                    Logger.log_error_or_warning(f'* Consider using relative links: {url}')  # the rest relative paths
+                continue  # 2FA will make this fail anyway
             elif url.startswith('https://gitlab.opengroup.org/'):
                 Logger.log_error_or_warning(f'* Check this manually because of two-factor authentication: {url}')
                 continue
@@ -677,20 +686,23 @@ class ValidateHyperLinks(object):
             msg = ''
             Logger.stage_info_push(f'Checking {url}', flush=True)
             try:
+                tested_urls.append(url)
                 with (requests.get(url, stream=True) as response):
-                    url_dash = url.replace('/-/tree/', '/-/blob/')
-                    not_found = response.status_code != requests.codes.ok or url_dash != response.url
+                    url_dash = url.replace('/-/tree/', '/-/blob/') # sometimes blob/tree alternate
+                    not_found = response.status_code != requests.codes.ok or not (
+                                url_dash == response.url or url == response.url)  # try both
                 if not_found:
                     locations = '\n'.join(mds)
                     msg = f'* Warning or Error: {url}\n{locations}'
-                elif self.__is_schema_registration_resource(url):
+                if self.__is_schema_registration_resource(url):
                     check_registration_resources = False
             except requests.exceptions.ConnectionError as err:
-                msg = f'* Warning/Error: {str(err)}'
+                msg = f'* Warning/Error: {url}\n{str(err)}'
             if msg:
                 Logger.log_error_or_warning(msg)
             Logger.stage_info_pop()
         Logger.log_error_or_warning('\nSave the log as ".md" and open it in a markdown capable application.')
+        print('\n'.join(tested_urls))
 
     @staticmethod
     def __is_schema_registration_resource(url: str) -> bool:

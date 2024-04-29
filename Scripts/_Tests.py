@@ -235,6 +235,7 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         validator = ValidateHyperLinks()
         self.assertIsNotNone(validator)
         validator.validate_internal_links()
+        validator.validate_external_urls()
         self.assertIsNotNone(Logger.ERRORS)
 
     def test_schema_to_index_schema(self):
