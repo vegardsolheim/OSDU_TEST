@@ -15675,6 +15675,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
+      "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
       "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -21490,6 +21496,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
+      "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
       "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -27291,6 +27303,12 @@
         }
       ],
       "osdu:wks:reference-data--ReasonTripType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"

@@ -18,6 +18,7 @@ from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedRefe
 from Scripts.ExampleValidator import ExampleValidator
 from Scripts.UserGuide import ValidateHyperLinks
 
+from Scripts.SchemaToIndexSchema import SchemaToIndexSchema
 
 class SchemaUtilityUnitTest(unittest.TestCase):
 
@@ -234,4 +235,10 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         validator = ValidateHyperLinks()
         self.assertIsNotNone(validator)
         validator.validate_internal_links()
-        errors = Logger.ERRORS
+        self.assertIsNotNone(Logger.ERRORS)
+
+    def test_schema_to_index_schema(self):
+        et = 'ReferenceDataIndexTemplate'
+        self.assertIn(et, SchemaToIndexSchema.index_schema_template_kind(), msg=f'No {et} schema found')
+        SchemaToIndexSchema.generate_resource()
+        self.assertTrue(os.path.isfile(SchemaToIndexSchema.JSON_PATH))

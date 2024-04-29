@@ -627,6 +627,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [QuantitativeAccuracyBand.1.0.0](../reference-data/QuantitativeAccuracyBand.1.0.0.md) | allOf | one |  |
 | Included by | [QuantityMethod.1.0.0](../reference-data/QuantityMethod.1.0.0.md) | allOf | one |  |
 | Included by | [ReasonTripType.1.0.0](../reference-data/ReasonTripType.1.0.0.md) | allOf | one |  |
+| Included by | [ReferenceDataIndexTemplate.1.0.0](../reference-data/ReferenceDataIndexTemplate.1.0.0.md) | allOf | one |  |
 | Included by | [ReferenceLevel.1.0.0](../master-data/ReferenceLevel.1.0.0.md) | allOf | one |  |
 | Included by | [ReferenceLevel.1.1.0](../master-data/ReferenceLevel.1.1.0.md) | allOf | one |  |
 | Included by | [ReferenceValueUpgradeLookUp.1.0.0](../reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) | allOf | one |  |

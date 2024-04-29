@@ -380,6 +380,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [QuantitativeAccuracyBand.1.0.0](../reference-data/QuantitativeAccuracyBand.1.0.0.md) | allOf | one |  |
 | Included by | [QuantityMethod.1.0.0](../reference-data/QuantityMethod.1.0.0.md) | allOf | one |  |
 | Included by | [ReasonTripType.1.0.0](../reference-data/ReasonTripType.1.0.0.md) | allOf | one |  |
+| Included by | [ReferenceDataIndexTemplate.1.0.0](../reference-data/ReferenceDataIndexTemplate.1.0.0.md) | allOf | one |  |
 | Included by | [ReferenceValueUpgradeLookUp.1.0.0](../reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) | allOf | one |  |
 | Included by | [ReferenceValueUpgradeLookUp.2.0.0](../reference-data/ReferenceValueUpgradeLookUp.2.0.0.md) | allOf | one |  |
 | Included by | [ReportingPeriod.1.0.0](../reference-data/ReportingPeriod.1.0.0.md) | allOf | one |  |

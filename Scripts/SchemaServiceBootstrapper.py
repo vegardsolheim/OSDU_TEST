@@ -17,7 +17,7 @@ class SchemaServiceBootstrapper(object):
     INCREMENTAL_SEQUENCES = [*Constants.LOAD_PATH, '_IncrementalLoadSequences']
     SKIP = ['abstract--AbstractSystemProperties.1.0.0.json',
             'AbstractSystemProperties.1.0.0.json',
-            'SchemaStatus.json',
+            *Constants.TO_SKIP_IN_GENERATED,
             'Proposal_Template.1.0.0.json']
 
     def __init__(self, arguments=None):
