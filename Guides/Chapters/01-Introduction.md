@@ -61,15 +61,15 @@ should help to inform users of the platform of those who can provide that protec
 ### 1.4.1 Search, Discoverability
 
 There are four services playing a role,
-1. [Schema Service](https://community.opengroup.org/osdu/platform/system/schema-service/-/tree/master/docs/docs)
+1. [Schema Service](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/docs/api.md)
    where the contributions by OSDU Data Definitions are bootstrapped and custom schemas can be added. Schemas are
    identified by their `kind`.
-2. [Storage Service](https://community.opengroup.org/osdu/platform/system/schema-service/-/tree/master/docs/docs),
+2. [Storage Service](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/docs/api.md),
    which receives the PUT requests for records, where `kind` is mandatory.
-3. [Indexer Service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md),
+3. [Indexer Service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/api.md),
    which responds to Storage change events. It transforms the records into searchable index records and performs
    potentially dynamic index extensions, see [Appendix D.6.2 Index Extensibility](./93-OSDU-Schemas.md#appendix-d62-index-extensibility).
-4. [Search](https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md),
+4. [Search](https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/api.md),
    finally, uses the index to respond to queries.
 
 The `data.ExtensionProperties` is intended as container for non-OSDU content, however, the OSDU schema is

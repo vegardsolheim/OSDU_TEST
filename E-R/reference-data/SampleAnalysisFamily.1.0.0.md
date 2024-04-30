@@ -12,6 +12,7 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleAnalysisFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.xlsx)
+* **Migration Guide (M24.0)** [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](../../Guides/MigrationGuides/M24.0/reference-data--SampleAnalysisFamily.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--SampleAnalysisFamily.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SampleAnalysisFamily.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleAnalysisFamily.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleAnalysisFamily.1.0.0.json](../../Authoring/reference-data/SampleAnalysisFamily.1.0.0.json)
@@ -143,7 +144,7 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 26 values in the reference-values repository's manifest.
+* The table below shows all 27 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleAnalysisFamily](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.json).
 * Link to the reference value workbook for &rarr; [SampleAnalysisFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.xlsx).
 
@@ -152,6 +153,7 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 |BasicRockProperties|BasicRockProperties|Basic Rock Properties|-|Basic Rock Properties are the result of basic analysis typically performed on rock samples before performing more advanced measurements. This category includes a suite often called &quot;Routine Core Analysis&quot;, which is typically for conventional rocks like sandstone, but also basic analysis (like Crushed Rock Analysis) done on unconventional rocks like shale. This suite is characterized by measuring Porosity, Permeability, Density, and/or Saturation with a specific and basic set of methods.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |BrinePermeability|BrinePermeability|Brine Permeability|-|Permeability of a rock sample to brine (salt water similar to formation water or injection water); These experiments are typically carried out at several flow rates using simulated formation water.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |CapillaryPressure|CapillaryPressure|Capillary Pressure|-|Capillary pressure defines the fluid distribution within a porous media.  It measures the difference in pressure across the interface between two phases, which are typically oil/water, gas/water or gas/oil.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|CoreDescription|CoreDescription|Core Description|-|Written and/or diagrammatic representation of the core to describe the lithologies, minerals, fractures, fossils, and structure of the core|Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA a60f7069.|2024-04-03T06:53:16+00:00|
 |ElectricalProperties|ElectricalProperties|Electrical Properties|-|Measurements of the electrical properties of rock provide fundamental input to calibrate and interpret resistivity log measurements for water saturation interpretation. The primary electrical property tests are: formation resistivity factor (F or FRF), resistivity index (I) and cation-exchange capacity tests (wet chemistry CEC and multiple salinity Qv methods). These data are applied in fluid saturation models.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |ElementalComposition|ElementalComposition|Elemental Composition|-|The goal of elemental composition analysis is understand the chemical make-up of a sample. Typically measured on either rock or fluid samples. Since WaterAnalysis is separate, note here that Water Analysis and composition is handled separately.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |Extraction|Extraction|Extraction|-|Data related to the separation of a liquid (e.g. oil, water) from a rock sample. Data typically include weight/mass of the samples and methods of extraction.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|

@@ -3108,12 +3108,13 @@
       },
       "data": {
         "Name": "Stratigraphy, Core Description",
-        "Description": "Written and/or diagrammatic representation of the core to describe the lithologies, minerals, fractures, fossils, and structure of the core ",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"CoreDescription\" with Name=\"Core Description\" instead. Written and/or diagrammatic representation of the core to describe the lithologies, minerals, fractures, fossils, and structure of the core ",
         "Code": "Stratigraphy.CoreDescription",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Stratigraphy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CoreDescription:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -3259,6 +3260,34 @@
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM:",
         "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
         "CommitDate": "2023-11-24T16:45:22+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:CoreDescription",
+      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Core Description",
+        "Description": "Written and/or diagrammatic representation of the core to describe the lithologies, minerals, fractures, fossils, and structure of the core ",
+        "Code": "CoreDescription",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CoreDescription:",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     }
   ]

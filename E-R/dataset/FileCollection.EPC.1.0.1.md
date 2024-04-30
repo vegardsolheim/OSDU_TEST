@@ -10,6 +10,8 @@ Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. T
 * Schema status: PUBLISHED
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: Energistics
+* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.EPC:1.0.2`](FileCollection.EPC.1.0.2.md)
+* **Migration Guide (M24.0)** [`osdu:wks:dataset--FileCollection.EPC:1.0.1` &rarr; `osdu:wks:dataset--FileCollection.EPC:1.0.2`](../../Guides/MigrationGuides/M24.0/dataset--FileCollection.EPC.1.0.1.md)
 * **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.EPC:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.EPC:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.EPC.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.EPC.1.0.1.xlsx](../../Proposals/dataset/FileCollection.EPC.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.EPC.1.0.1.json](../../Authoring/dataset/FileCollection.EPC.1.0.1.json)

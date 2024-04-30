@@ -13,7 +13,7 @@ M23 on, new schemas with `const` properties are automatically augmented with a t
 
 Since this is an additional element in the schema, a new minor schema version increment was necessary. No other changes
 were done, which are in line with the statement below: **_No Schema Changes_**. Record upgrades can be performed
-via [Storage patch](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md?ref_type=heads#records-patch-api).
+via [Storage patch](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/docs/api.md#metadata-update-api).
 
 [//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): No"
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."

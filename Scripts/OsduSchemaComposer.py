@@ -25,6 +25,7 @@ from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.TypeCatalog import TypeCatalog
 from Scripts.RelationshipCompositionChaser import RelationshipCompositionChaser
+from Scripts.SchemaToIndexSchema import SchemaToIndexSchema
 
 
 class OsduSchemaComposer(object):
@@ -71,7 +72,8 @@ class OsduSchemaComposer(object):
         self.spell = OsduSpellChecker()
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         self.__nof_schemas = len(all_files)
-        Progress.SCHEMAS_RANGE = 3 * self.__nof_schemas if arguments.speculative else 4 * self.__nof_schemas
+        # the added constant is slack for additional activities
+        Progress.SCHEMAS_RANGE = 3 * self.__nof_schemas if arguments.speculative else 4 * self.__nof_schemas + 50
         ExcelProposalParser(self.spell, arguments.force)
         self.entity_dependencies = {}
         self.example_matches = self.__get_fixed_example_matches()
@@ -159,6 +161,7 @@ class OsduSchemaComposer(object):
         ChangeReport(self.entity_dependencies, self.__force)
         if not arguments.speculative:
             EntityDependencies.report_non_approved_schemas(Progress.increment_schemas)
+        SchemaToIndexSchema.generate_resource()
         Logger.report()
         self.spell.export()
         for file_path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.SCHEMA_SPELLING):

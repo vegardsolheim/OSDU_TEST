@@ -11,8 +11,8 @@ The dataset representation for optimized seismic access to the OpenZGY framework
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: Schlumberger
 * Supported formats: `OpenZGY`
-* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1`](FileCollection.Slb.OpenZGY.1.1.1.md)
-* **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0` &rarr; `osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.Slb.OpenZGY.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0`](FileCollection.Slb.OpenZGY.1.2.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0` &rarr; `osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.Slb.OpenZGY.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0`](../../Guides/MigrationGuides/M19/dataset--FileCollection.Slb.OpenZGY.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.Slb.OpenZGY.1.1.0.xlsx](../../Proposals/dataset/FileCollection.Slb.OpenZGY.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.Slb.OpenZGY.1.1.0.json](../../Authoring/dataset/FileCollection.Slb.OpenZGY.1.1.0.json)

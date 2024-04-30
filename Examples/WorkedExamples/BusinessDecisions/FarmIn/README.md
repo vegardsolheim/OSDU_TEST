@@ -49,58 +49,58 @@ parameters together with the approved expectations.
       {
         "Title": "External-DataPackage-As-GeoLabelSet",
         "Selection": "Data package as provided by Operator Blue",
-        "DataObjectParameter": "namespace:work-product-component--GeoLabelSet:WPC_GeoLabels_04Dec23_Delta:",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+        "DataObjectParameter": "partition-id:work-product-component--GeoLabelSet:WPC_GeoLabels_04Dec23_Delta:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "External-ReservoirEstimatedVolumes",
         "Selection": "ReservoirEstimatedVolumes as provided by Operator Blue",
-        "DataObjectParameter": "namespace:work-product-component--ReservoirEstimatedVolumes:WPC_ReservoirEstimatedVolumes_04Dec23_Delta:",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+        "DataObjectParameter": "partition-id:work-product-component--ReservoirEstimatedVolumes:WPC_ReservoirEstimatedVolumes_04Dec23_Delta:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "Internal-DataPackage-As-GeoLabelSet",
         "Selection": "Opportunity evaluation by Operator Green",
-        "DataObjectParameter": "namespace:work-product-component--GeoLabelSet:WPC_GeoLabels_05Dec23_Delta:",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+        "DataObjectParameter": "partition-id:work-product-component--GeoLabelSet:WPC_GeoLabels_05Dec23_Delta:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "Internal-ReservoirEstimatedVolumes",
         "Selection": "ReservoirEstimatedVolumes as estimated by Operator Green",
-        "DataObjectParameter": "namespace:work-product-component--ReservoirEstimatedVolumes:WPC_ReservoirEstimatedVolumes_05Dec23_Delta:",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+        "DataObjectParameter": "partition-id:work-product-component--ReservoirEstimatedVolumes:WPC_ReservoirEstimatedVolumes_05Dec23_Delta:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "OIIP-Volumes-Expectations (low)",
         "Selection": "Estimated by Operator Green",
         "DataQuantityParameter": 304604800.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:bbl:"
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:bbl:"
       },
       {
         "Title": "OIIP-Volumes-Expectations (mid)",
         "Selection": "Estimated by Operator Green",
         "DataQuantityParameter": 234604829.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:bbl:"
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:bbl:"
       },
       {
         "Title": "OIIP-Volumes-Expectations (high)",
         "Selection": "Estimated by Operator Green",
         "DataQuantityParameter": 494604830,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:bbl:"
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:bbl:"
       },
       {
         "Title": "OIIP-Volumes-Confidence",
         "Selection": "Confidence is high",
-        "DataObjectParameter": "namespace:reference-data--SubjectiveClassificationRating:Confidence.Confident:",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+        "DataObjectParameter": "partition-id:reference-data--SubjectiveClassificationRating:Confidence.Confident:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       }
     ]
   }
@@ -134,9 +134,9 @@ parameter element matches a template prescription by `Title`.
       {
         "Title": "External-DataPackage-As-GeoLabelSet",
         "Selection": "Data package as provided by Operator Blue",
-        "DataObjectParameter": "namespace:work-product-component--GeoLabelSet:WPC_GeoLabels_04Dec23_Delta:",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+        "DataObjectParameter": "partition-id:work-product-component--GeoLabelSet:WPC_GeoLabels_04Dec23_Delta:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       }
     ]
   }
@@ -189,8 +189,8 @@ parameter element matches a template prescription by `Title`.
         "Title": "OIIP-Volumes-Expectations (high)",
         "Selection": "Estimated by Operator Green",
         "DataQuantityParameter": 494604830,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:bbl:"
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
+        "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:bbl:"
       }
     ]
   }

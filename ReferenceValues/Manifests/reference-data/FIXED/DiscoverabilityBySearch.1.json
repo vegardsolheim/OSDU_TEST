@@ -22,7 +22,7 @@
       },
       "data": {
         "Name": "Query Simple",
-        "Description": "The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md#text-queries.",
+        "Description": "The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/api.md#text-queries.",
         "Code": "QuerySimple",
         "AttributionAuthority": "OSDU",
         "Source": "Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.",
@@ -50,7 +50,7 @@
       },
       "data": {
         "Name": "Query Nested ",
-        "Description": "The property in context is located in an object inside an array, which is indexed as 'nested', see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#nested-queries.",
+        "Description": "The property in context is located in an object inside an array, which is indexed as 'nested', see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#nested-queries.",
         "Code": "QueryNested ",
         "AttributionAuthority": "OSDU",
         "Source": "Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.",
@@ -78,7 +78,7 @@
       },
       "data": {
         "Name": "Query Flattened",
-        "Description": "The property in context is located in an object inside an array, which is indexed as flattened', see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#flattened-queries.",
+        "Description": "The property in context is located in an object inside an array, which is indexed as flattened', see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#flattened-queries.",
         "Code": "QueryFlattened",
         "AttributionAuthority": "OSDU",
         "Source": "Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.",
@@ -106,7 +106,7 @@
       },
       "data": {
         "Name": "None",
-        "Description": "The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#default-1.",
+        "Description": "The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#default-1.",
         "Code": "None",
         "AttributionAuthority": "OSDU",
         "Source": "Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.",
