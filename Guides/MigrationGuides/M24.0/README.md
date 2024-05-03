@@ -27,6 +27,14 @@
 
 [Back to TOC](#TOC)
 
+## work-product-component Group Type
+
+* [Migration from osdu:wks:work-product-component--RockImage:1.3.0 &rarr; osdu:wks:work-product-component--RockImage:1.4.0](work-product-component--RockImage.1.3.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ---
 
 # Links

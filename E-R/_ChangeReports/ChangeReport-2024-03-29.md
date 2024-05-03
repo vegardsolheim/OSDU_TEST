@@ -1038,10 +1038,10 @@
 |&rarr; [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.2.0`](../work-product-component/RockFluidUnitInterpretation.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.3.0`](../work-product-component/RockFluidUnitInterpretation.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockImage:1.0.0`](../work-product-component/RockImage.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--RockImage:1.1.0`](../work-product-component/RockImage.1.1.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--RockImage:1.2.0`](../work-product-component/RockImage.1.2.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--RockImage:1.3.0`](../work-product-component/RockImage.1.3.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--RockImage:1.4.0`](../work-product-component/RockImage.1.4.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--RockImage:1.1.0`](../work-product-component/RockImage.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--RockImage:1.2.0`](../work-product-component/RockImage.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--RockImage:1.3.0`](../work-product-component/RockImage.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--RockImage:1.4.0`](../work-product-component/RockImage.1.4.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0`](../work-product-component/RockSampleAnalysis.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](../work-product-component/RockSampleAnalysis.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.2.0`](../work-product-component/RockSampleAnalysis.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1169,4 +1169,4 @@
 |----|----|----|----|
 |&rarr; [`osdu:wks:dataset--FileCollection.EPC:1.0.2`](../dataset/FileCollection.EPC.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0`](../reference-data/ReferenceDataIndexTemplate.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:work-product-component--RockImage:1.4.0`](../work-product-component/RockImage.1.4.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--RockImage:1.4.0`](../work-product-component/RockImage.1.4.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|

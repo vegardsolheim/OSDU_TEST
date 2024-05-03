@@ -117,6 +117,21 @@
                 ]
               }
             },
+            "SampleIDs": {
+              "type": "array",
+              "title": "Sample IDs",
+              "description": "The sample that this image relates to. One or many Sample relationships are permitted. The Sample object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples / specimens or derived through the application of some laboratory process on the parent sample.",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Sample:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "master-data",
+                    "EntityType": "Sample"
+                  }
+                ]
+              }
+            },
             "WellboreID": {
               "type": "string",
               "title": "WellboreID",
@@ -251,21 +266,6 @@
               "title": "Magnification",
               "description": "Magnification of the image",
               "example": 5
-            },
-            "SampleIDs": {
-              "type": "array",
-              "title": "Sample IDs",
-              "description": "The sample that this image relates to. One or many Sample relationships are permitted. The Sample object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples / specimens or derived through the application of some laboratory process on the parent sample.",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Sample:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "master-data",
-                    "EntityType": "Sample"
-                  }
-                ]
-              }
             }
           },
           "title": "IndividualProperties"

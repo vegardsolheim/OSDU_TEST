@@ -333,6 +333,9 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
+    "SampleIDs": [
+      "namespace:master-data--Sample:SomeUniqueSampleID:"
+    ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "RockImageTypeID": "namespace:reference-data--RockImageType:Photo:",
     "TopDepthMeasuredDepth": 3000.0,
@@ -362,9 +365,6 @@
     ],
     "LightingConditionID": "namespace:reference-data--ImageLightingCondition:Natural:",
     "Magnification": 5.0,
-    "SampleIDs": [
-      "namespace:master-data--Sample:SomeUniqueSampleID:"
-    ],
     "ExtensionProperties": {}
   }
 }
