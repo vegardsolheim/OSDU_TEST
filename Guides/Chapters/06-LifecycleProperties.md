@@ -92,18 +92,18 @@ to the business object in question. See the [schema documentation](../../E-R/REA
 ### 6.1.5 Access Control List `acl`
 
 The access control list is a mandatory system property. The usage is described in
-the [Storage Service Tutorial](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md#record-structure)
+the [Storage Service Tutorial](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/docs/index.md#record-structure)
 .
 
 The Storage `PATCH` API enables the modification of the `acl` without changing the record version number. For
 details, see
-the [Storage Service tutorial](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md#patch-api)
+the [Storage Service tutorial](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/docs/api.md#metadata-update-api)
 .
 
 ### 6.1.6 Legal context
 
 Another mandatory root property is `legal` containing the so-called legal tags. These tags are owned by
-the [Compliance Service](https://community.opengroup.org/osdu/platform/security-and-compliance/legal/-/blob/master/docs/tutorial/ComplianceService.md)
+the [Compliance Service](https://community.opengroup.org/osdu/platform/security-and-compliance/legal/-/blob/master/docs/docs/api.md)
 and bundle a number of legal properties like country of origin, export classification, contract information, potential
 expiration dates, and more.
 
@@ -111,7 +111,7 @@ The `legal.status` property is populated by the system and ignored on Storage `P
 
 The Storage `PATCH` API enables the modification of the legal tags without changing the record version number. For
 details, see
-the [Storage Service tutorial](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md#patch-api)
+the [Storage Service tutorial](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/docs/api.md#metadata-update-api)
 .
 
 ### 6.1.7 Record Dates and Users
@@ -144,7 +144,7 @@ The `tags` dictionary is indexed and available for queries through the Search se
 
 The Storage `PATCH` API enables the modification of the `tags` without changing the record version number. For
 details, see
-the [Storage Service tutorial](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md#patch-api)
+the [Storage Service tutorial](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/docs/api.md#metadata-update-api)
 .
 
 The `tags` dictionary values are **_not supposed_** to contain data, which should be located in the `data` block and

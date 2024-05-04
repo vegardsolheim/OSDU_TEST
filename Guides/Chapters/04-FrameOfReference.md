@@ -89,7 +89,7 @@ data. Other consumers require similar transformations into an application FoR co
 
 > **Note**<br>
 > The normalization is performed by the Storage Service's
-> [_"Fetch Records"_](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md#fetch-records)
+> [_"Fetch Records"_](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/docs/api.md#fetch-records)
 > API. The normalization is currently **_only_** processing the frame of reference information in the `meta[]` property.
 > Traditionally, relationships to reference-data--UnitOfMeasure were embedded in the record. These definitions are
 > **_not_** processed.

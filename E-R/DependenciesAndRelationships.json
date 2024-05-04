@@ -4674,10 +4674,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--File.EML.1.0.1",
-    "superseded_by_latest": "dataset--File.EML.1.0.1"
+    "superseded_by": "dataset--File.EML.1.1.0",
+    "superseded_by_latest": "dataset--File.EML.1.1.0"
   },
-  "dataset--File.EML.1.0.1": {
+  "dataset--File.EML.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -4695,7 +4695,7 @@
         "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.EML:1.0.1",
+    "kind": "osdu:wks:dataset--File.EML:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -4762,10 +4762,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--File.Generic.1.0.1",
-    "superseded_by_latest": "dataset--File.Generic.1.0.1"
+    "superseded_by": "dataset--File.Generic.1.1.0",
+    "superseded_by_latest": "dataset--File.Generic.1.1.0"
   },
-  "dataset--File.Generic.1.0.1": {
+  "dataset--File.Generic.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -4783,7 +4783,7 @@
         "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.Generic:1.0.1",
+    "kind": "osdu:wks:dataset--File.Generic:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -4850,10 +4850,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--File.GeoJSON.1.0.1",
-    "superseded_by_latest": "dataset--File.GeoJSON.1.0.1"
+    "superseded_by": "dataset--File.GeoJSON.1.1.0",
+    "superseded_by_latest": "dataset--File.GeoJSON.1.1.0"
   },
-  "dataset--File.GeoJSON.1.0.1": {
+  "dataset--File.GeoJSON.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -4871,7 +4871,7 @@
         "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.GeoJSON:1.0.1",
+    "kind": "osdu:wks:dataset--File.GeoJSON:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -4938,10 +4938,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--File.HDF5.1.0.1",
-    "superseded_by_latest": "dataset--File.HDF5.1.0.1"
+    "superseded_by": "dataset--File.HDF5.1.1.0",
+    "superseded_by_latest": "dataset--File.HDF5.1.1.0"
   },
-  "dataset--File.HDF5.1.0.1": {
+  "dataset--File.HDF5.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -4959,7 +4959,7 @@
         "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.HDF5:1.0.1",
+    "kind": "osdu:wks:dataset--File.HDF5:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -5026,10 +5026,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--File.Image.JPEG.1.0.1",
-    "superseded_by_latest": "dataset--File.Image.JPEG.1.0.1"
+    "superseded_by": "dataset--File.Image.JPEG.1.1.0",
+    "superseded_by_latest": "dataset--File.Image.JPEG.1.1.0"
   },
-  "dataset--File.Image.JPEG.1.0.1": {
+  "dataset--File.Image.JPEG.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -5047,7 +5047,7 @@
         "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.Image.JPEG:1.0.1",
+    "kind": "osdu:wks:dataset--File.Image.JPEG:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -5114,10 +5114,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--File.Image.PNG.1.0.1",
-    "superseded_by_latest": "dataset--File.Image.PNG.1.0.1"
+    "superseded_by": "dataset--File.Image.PNG.1.1.0",
+    "superseded_by_latest": "dataset--File.Image.PNG.1.1.0"
   },
-  "dataset--File.Image.PNG.1.0.1": {
+  "dataset--File.Image.PNG.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -5135,7 +5135,7 @@
         "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.Image.PNG:1.0.1",
+    "kind": "osdu:wks:dataset--File.Image.PNG:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -5202,10 +5202,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--File.Image.TIFF.1.0.1",
-    "superseded_by_latest": "dataset--File.Image.TIFF.1.0.1"
+    "superseded_by": "dataset--File.Image.TIFF.1.1.0",
+    "superseded_by_latest": "dataset--File.Image.TIFF.1.1.0"
   },
-  "dataset--File.Image.TIFF.1.0.1": {
+  "dataset--File.Image.TIFF.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -5223,7 +5223,7 @@
         "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.Image.TIFF:1.0.1",
+    "kind": "osdu:wks:dataset--File.Image.TIFF:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -5298,10 +5298,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--File.Image.WorldFile.1.0.1",
-    "superseded_by_latest": "dataset--File.Image.WorldFile.1.0.1"
+    "superseded_by": "dataset--File.Image.WorldFile.1.1.0",
+    "superseded_by_latest": "dataset--File.Image.WorldFile.1.1.0"
   },
-  "dataset--File.Image.WorldFile.1.0.1": {
+  "dataset--File.Image.WorldFile.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -5320,7 +5320,7 @@
         "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.Image.WorldFile:1.0.1",
+    "kind": "osdu:wks:dataset--File.Image.WorldFile:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -5408,10 +5408,10 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "dataset--File.OGC.GeoTIFF.1.0.1",
-    "superseded_by_latest": "dataset--File.OGC.GeoTIFF.1.0.1"
+    "superseded_by": "dataset--File.OGC.GeoTIFF.1.1.0",
+    "superseded_by_latest": "dataset--File.OGC.GeoTIFF.1.1.0"
   },
-  "dataset--File.OGC.GeoTIFF.1.0.1": {
+  "dataset--File.OGC.GeoTIFF.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -5429,7 +5429,7 @@
         "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.1",
+    "kind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -5510,10 +5510,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--File.PRODML.1.0.1",
-    "superseded_by_latest": "dataset--File.PRODML.1.0.1"
+    "superseded_by": "dataset--File.PRODML.1.1.0",
+    "superseded_by_latest": "dataset--File.PRODML.1.1.0"
   },
-  "dataset--File.PRODML.1.0.1": {
+  "dataset--File.PRODML.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -5531,7 +5531,7 @@
         "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.PRODML:1.0.1",
+    "kind": "osdu:wks:dataset--File.PRODML:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -5598,10 +5598,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--File.SeismicHistogram.1.0.1",
-    "superseded_by_latest": "dataset--File.SeismicHistogram.1.0.1"
+    "superseded_by": "dataset--File.SeismicHistogram.1.1.0",
+    "superseded_by_latest": "dataset--File.SeismicHistogram.1.1.0"
   },
-  "dataset--File.SeismicHistogram.1.0.1": {
+  "dataset--File.SeismicHistogram.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -5619,7 +5619,7 @@
         "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.SeismicHistogram:1.0.1",
+    "kind": "osdu:wks:dataset--File.SeismicHistogram:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -5686,10 +5686,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--File.SeismicLineGeometry.1.0.1",
-    "superseded_by_latest": "dataset--File.SeismicLineGeometry.1.0.1"
+    "superseded_by": "dataset--File.SeismicLineGeometry.1.1.0",
+    "superseded_by_latest": "dataset--File.SeismicLineGeometry.1.1.0"
   },
-  "dataset--File.SeismicLineGeometry.1.0.1": {
+  "dataset--File.SeismicLineGeometry.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -5707,7 +5707,7 @@
         "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.SeismicLineGeometry:1.0.1",
+    "kind": "osdu:wks:dataset--File.SeismicLineGeometry:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -5774,10 +5774,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--File.WITSML.1.0.1",
-    "superseded_by_latest": "dataset--File.WITSML.1.0.1"
+    "superseded_by": "dataset--File.WITSML.1.1.0",
+    "superseded_by_latest": "dataset--File.WITSML.1.1.0"
   },
-  "dataset--File.WITSML.1.0.1": {
+  "dataset--File.WITSML.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -5795,7 +5795,7 @@
         "name": "File"
       }
     ],
-    "kind": "osdu:wks:dataset--File.WITSML:1.0.1",
+    "kind": "osdu:wks:dataset--File.WITSML:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -5863,7 +5863,7 @@
       }
     ],
     "superseded_by": "dataset--FileCollection.Bluware.OpenVDS.1.1.0",
-    "superseded_by_latest": "dataset--FileCollection.Bluware.OpenVDS.1.1.1"
+    "superseded_by_latest": "dataset--FileCollection.Bluware.OpenVDS.1.2.0"
   },
   "dataset--FileCollection.Bluware.OpenVDS.1.1.0": {
     "dependencies": [
@@ -5923,10 +5923,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--FileCollection.Bluware.OpenVDS.1.1.1",
-    "superseded_by_latest": "dataset--FileCollection.Bluware.OpenVDS.1.1.1"
+    "superseded_by": "dataset--FileCollection.Bluware.OpenVDS.1.2.0",
+    "superseded_by_latest": "dataset--FileCollection.Bluware.OpenVDS.1.2.0"
   },
-  "dataset--FileCollection.Bluware.OpenVDS.1.1.1": {
+  "dataset--FileCollection.Bluware.OpenVDS.1.2.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -5946,7 +5946,7 @@
         "name": "FileCollection"
       }
     ],
-    "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1",
+    "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0",
     "relations": [
       {
         "cardinality": "1",
@@ -6031,7 +6031,7 @@
       }
     ],
     "superseded_by": "dataset--FileCollection.EPC.1.0.1",
-    "superseded_by_latest": "dataset--FileCollection.EPC.1.0.1"
+    "superseded_by_latest": "dataset--FileCollection.EPC.1.0.2"
   },
   "dataset--FileCollection.EPC.1.0.1": {
     "dependencies": [
@@ -6048,6 +6048,54 @@
       }
     ],
     "kind": "osdu:wks:dataset--FileCollection.EPC:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DatasetProperties.EPCFile",
+        "targetEntity": "AbstractFileSourceInfo.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DatasetProperties.EPCExternalParts[]",
+        "targetEntity": "AbstractFileSourceInfo.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "dataset--FileCollection.EPC.1.0.2",
+    "superseded_by_latest": "dataset--FileCollection.EPC.1.0.2"
+  },
+  "dataset--FileCollection.EPC.1.0.2": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFileSourceInfo.1.0.1"
+    ],
+    "entity_name": "FileCollection.EPC",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.EPC:1.0.2",
     "relations": [
       {
         "cardinality": "1",
@@ -6129,10 +6177,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--FileCollection.Esri.Shape.1.0.1",
-    "superseded_by_latest": "dataset--FileCollection.Esri.Shape.1.0.1"
+    "superseded_by": "dataset--FileCollection.Esri.Shape.1.1.0",
+    "superseded_by_latest": "dataset--FileCollection.Esri.Shape.1.1.0"
   },
-  "dataset--FileCollection.Esri.Shape.1.0.1": {
+  "dataset--FileCollection.Esri.Shape.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -6151,7 +6199,7 @@
         "name": "FileCollection"
       }
     ],
-    "kind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1",
+    "kind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -6225,10 +6273,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--FileCollection.Generic.1.0.1",
-    "superseded_by_latest": "dataset--FileCollection.Generic.1.0.1"
+    "superseded_by": "dataset--FileCollection.Generic.1.1.0",
+    "superseded_by_latest": "dataset--FileCollection.Generic.1.1.0"
   },
-  "dataset--FileCollection.Generic.1.0.1": {
+  "dataset--FileCollection.Generic.1.1.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -6246,7 +6294,7 @@
         "name": "FileCollection"
       }
     ],
-    "kind": "osdu:wks:dataset--FileCollection.Generic:1.0.1",
+    "kind": "osdu:wks:dataset--FileCollection.Generic:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -6752,7 +6800,7 @@
       }
     ],
     "superseded_by": "dataset--FileCollection.SEGY.1.1.0",
-    "superseded_by_latest": "dataset--FileCollection.SEGY.1.2.1"
+    "superseded_by_latest": "dataset--FileCollection.SEGY.1.3.0"
   },
   "dataset--FileCollection.SEGY.1.1.0": {
     "dependencies": [
@@ -6813,7 +6861,7 @@
       }
     ],
     "superseded_by": "dataset--FileCollection.SEGY.1.2.0",
-    "superseded_by_latest": "dataset--FileCollection.SEGY.1.2.1"
+    "superseded_by_latest": "dataset--FileCollection.SEGY.1.3.0"
   },
   "dataset--FileCollection.SEGY.1.2.0": {
     "dependencies": [
@@ -6880,10 +6928,10 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "dataset--FileCollection.SEGY.1.2.1",
-    "superseded_by_latest": "dataset--FileCollection.SEGY.1.2.1"
+    "superseded_by": "dataset--FileCollection.SEGY.1.3.0",
+    "superseded_by_latest": "dataset--FileCollection.SEGY.1.3.0"
   },
-  "dataset--FileCollection.SEGY.1.2.1": {
+  "dataset--FileCollection.SEGY.1.3.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -6903,7 +6951,7 @@
         "name": "FileCollection"
       }
     ],
-    "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.1",
+    "kind": "osdu:wks:dataset--FileCollection.SEGY:1.3.0",
     "relations": [
       {
         "cardinality": "1",
@@ -6992,7 +7040,7 @@
       }
     ],
     "superseded_by": "dataset--FileCollection.Slb.OpenZGY.1.1.0",
-    "superseded_by_latest": "dataset--FileCollection.Slb.OpenZGY.1.1.1"
+    "superseded_by_latest": "dataset--FileCollection.Slb.OpenZGY.1.2.0"
   },
   "dataset--FileCollection.Slb.OpenZGY.1.1.0": {
     "dependencies": [
@@ -7052,10 +7100,10 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "dataset--FileCollection.Slb.OpenZGY.1.1.1",
-    "superseded_by_latest": "dataset--FileCollection.Slb.OpenZGY.1.1.1"
+    "superseded_by": "dataset--FileCollection.Slb.OpenZGY.1.2.0",
+    "superseded_by_latest": "dataset--FileCollection.Slb.OpenZGY.1.2.0"
   },
-  "dataset--FileCollection.Slb.OpenZGY.1.1.1": {
+  "dataset--FileCollection.Slb.OpenZGY.1.2.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractDataset.1.0.1",
@@ -7075,7 +7123,7 @@
         "name": "FileCollection"
       }
     ],
-    "kind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1",
+    "kind": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0",
     "relations": [
       {
         "cardinality": "1",
@@ -33733,6 +33781,37 @@
       }
     ],
     "kind": "osdu:wks:reference-data--ReasonTripType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--ReferenceDataIndexTemplate.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ReferenceDataIndexTemplate",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
     "relations": [
       {
         "cardinality": "1",

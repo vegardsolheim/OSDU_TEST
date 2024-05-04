@@ -133,12 +133,16 @@ class Constants(object):
     SUPERSEDED_BY = 'superseded_by'
     SUPERSEDED_BY_LATEST = 'superseded_by_latest'
     SCHEMA_STATUS_SETTINGS = 'SchemaStatus.json'
+    SCHEMA_TO_INDEX_SCHEMA = 'SchemaToIndexSchema.json'
+    PROPOSAL_TEMPLATE_JSON = 'Proposals_Template.json'
+    TO_SKIP_IN_GENERATED = [SCHEMA_STATUS_SETTINGS, SCHEMA_TO_INDEX_SCHEMA, PROPOSAL_TEMPLATE_JSON]
     TYPE_MANIFESTS = '{}.Manifests.json'
     REFERENCE_VALUES_FOLDER = ['Generated', 'reference-values']
     DICTIONARY_EXT = '.dictionary'
     DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
     DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
     SPELLING_ERROR_REPORT = 'osdu-spelling-error-report.txt'
+    INDIVIDUAL_PROPERTIES = 'IndividualProperties'
     EXTENSION_PROPERTIES = 'ExtensionProperties'
     STRING_FORMATS = ['date-time', 'date', 'time', 'email', 'idn-email', 'hostname', 'idn-hostname', 'ipv4', 'ipv6',
                       'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
@@ -289,7 +293,8 @@ class Constants(object):
 
     @staticmethod
     def skip_this(entity: str) -> bool:
-        return entity.startswith('ProposalTest') or entity in {'SchemaStatus', 'Proposals_Template'}
+        return (entity.startswith('ProposalTest') or
+                f'{entity}{Constants.JSON_EXTENSION}' in Constants.TO_SKIP_IN_GENERATED)
 
     @staticmethod
     def create_pattern(group_type: str, entity_type: str) -> str:

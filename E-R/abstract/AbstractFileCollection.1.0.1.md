@@ -75,14 +75,14 @@ The schema fragment representing file collections.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [FileCollection.Bluware.OpenVDS.1.1.1](../dataset/FileCollection.Bluware.OpenVDS.1.1.1.md) | allOf | one |  |
-| Included by | [FileCollection.Esri.Shape.1.0.1](../dataset/FileCollection.Esri.Shape.1.0.1.md) | allOf | one |  |
-| Included by | [FileCollection.Generic.1.0.1](../dataset/FileCollection.Generic.1.0.1.md) | allOf | one |  |
+| Included by | [FileCollection.Bluware.OpenVDS.1.2.0](../dataset/FileCollection.Bluware.OpenVDS.1.2.0.md) | allOf | one |  |
+| Included by | [FileCollection.Esri.Shape.1.1.0](../dataset/FileCollection.Esri.Shape.1.1.0.md) | allOf | one |  |
+| Included by | [FileCollection.Generic.1.1.0](../dataset/FileCollection.Generic.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGA.1.1.0](../dataset/FileCollection.SEGA.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGB.1.1.0](../dataset/FileCollection.SEGB.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGD.1.2.0](../dataset/FileCollection.SEGD.1.2.0.md) | allOf | one |  |
-| Included by | [FileCollection.SEGY.1.2.1](../dataset/FileCollection.SEGY.1.2.1.md) | allOf | one |  |
-| Included by | [FileCollection.Slb.OpenZGY.1.1.1](../dataset/FileCollection.Slb.OpenZGY.1.1.1.md) | allOf | one |  |
+| Included by | [FileCollection.SEGY.1.3.0](../dataset/FileCollection.SEGY.1.3.0.md) | allOf | one |  |
+| Included by | [FileCollection.Slb.OpenZGY.1.2.0](../dataset/FileCollection.Slb.OpenZGY.1.2.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

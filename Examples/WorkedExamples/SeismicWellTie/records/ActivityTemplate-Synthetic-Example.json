@@ -35,7 +35,7 @@
     "VersionCreationReason": "Demonstrate seismic-synthetic tie",
     "Parameters": [
       {
-        "Title": "WellLog with Reflection Coefficients Curve",
+        "Title": "Input Reflection Coefficients WellLog",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:DataObject:",
         "IsInput": true,
         "IsOutput": false,
@@ -46,7 +46,7 @@
         "MinOccurs": 1
       },
       {
-        "Title": "Reflection Coefficients Curve Name",
+        "Title": "Input Reflection Coefficients Curve Name",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:String:",
         "IsInput": true,
         "IsOutput": false,
@@ -54,7 +54,7 @@
         "MinOccurs": 1
       },
       {
-        "Title": "WellLog with Wavelet",
+        "Title": "Input Ricker Wavelet WellLog",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:DataObject:",
         "IsInput": true,
         "IsOutput": false,
@@ -65,7 +65,7 @@
         "MinOccurs": 1
       },
       {
-        "Title": "Wavelet Curve Name",
+        "Title": "Input Ricker Wavelet Curve Name",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:String:",
         "IsInput": true,
         "IsOutput": false,
@@ -73,7 +73,7 @@
         "MinOccurs": 1
       },
       {
-        "Title": "WellLog with Synthetic Seismogram Curve",
+        "Title": "Output Synthetic Seismogram WellLog",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:DataObject:",
         "IsInput": false,
         "IsOutput": true,
@@ -84,7 +84,7 @@
         "MinOccurs": 1
       },
       {
-        "Title": "Synthetic Seismogram Curve Name",
+        "Title": "Output Synthetic Seismogram Curve Name",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:String:",
         "IsInput": false,
         "IsOutput": true,

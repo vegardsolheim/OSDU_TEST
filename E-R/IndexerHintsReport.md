@@ -168,13 +168,14 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0](dataset/File.CompressedVectorHeaders.1.1.0.md)|data.BinaryHeaderOverrides[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0](dataset/FileCollection.Bluware.OpenVDS.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
-|&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.1](dataset/FileCollection.Bluware.OpenVDS.1.1.1.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0](dataset/FileCollection.Bluware.OpenVDS.1.2.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.EPC:1.0.0](dataset/FileCollection.EPC.1.0.0.md)|data.DatasetProperties.EPCExternalParts[]|nested|-|
 |&rarr; [osdu:wks:dataset--FileCollection.EPC:1.0.1](dataset/FileCollection.EPC.1.0.1.md)|data.DatasetProperties.EPCExternalParts[]|nested|-|
+|&rarr; [osdu:wks:dataset--FileCollection.EPC:1.0.2](dataset/FileCollection.EPC.1.0.2.md)|data.DatasetProperties.EPCExternalParts[]|nested|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
-|&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.0.1](dataset/FileCollection.Esri.Shape.1.0.1.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0](dataset/FileCollection.Esri.Shape.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Generic:1.0.0](dataset/FileCollection.Generic.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
-|&rarr; [osdu:wks:dataset--FileCollection.Generic:1.0.1](dataset/FileCollection.Generic.1.0.1.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.Generic:1.1.0](dataset/FileCollection.Generic.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGA:1.0.0](dataset/FileCollection.SEGA.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGA:1.0.0](dataset/FileCollection.SEGA.1.0.0.md)|data.VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGA:1.1.0](dataset/FileCollection.SEGA.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
@@ -207,14 +208,14 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.0](dataset/FileCollection.SEGY.1.2.0.md)|data.TraceHeaderOverrides[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.0](dataset/FileCollection.SEGY.1.2.0.md)|data.TraceHeaderOverrides[].OverrideByExpressions[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.0](dataset/FileCollection.SEGY.1.2.0.md)|data.BinaryHeaderOverrides[]|object (default)|-|
-|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.1](dataset/FileCollection.SEGY.1.2.1.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
-|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.1](dataset/FileCollection.SEGY.1.2.1.md)|data.VectorHeaderMapping[]|object (default)|-|
-|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.1](dataset/FileCollection.SEGY.1.2.1.md)|data.TraceHeaderOverrides[]|object (default)|-|
-|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.1](dataset/FileCollection.SEGY.1.2.1.md)|data.TraceHeaderOverrides[].OverrideByExpressions[]|object (default)|-|
-|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.2.1](dataset/FileCollection.SEGY.1.2.1.md)|data.BinaryHeaderOverrides[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.3.0](dataset/FileCollection.SEGY.1.3.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.3.0](dataset/FileCollection.SEGY.1.3.0.md)|data.VectorHeaderMapping[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.3.0](dataset/FileCollection.SEGY.1.3.0.md)|data.TraceHeaderOverrides[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.3.0](dataset/FileCollection.SEGY.1.3.0.md)|data.TraceHeaderOverrides[].OverrideByExpressions[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.SEGY:1.3.0](dataset/FileCollection.SEGY.1.3.0.md)|data.BinaryHeaderOverrides[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0](dataset/FileCollection.Slb.OpenZGY.1.1.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
-|&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.1](dataset/FileCollection.Slb.OpenZGY.1.1.1.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
+|&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0](dataset/FileCollection.Slb.OpenZGY.1.2.0.md)|data.DatasetProperties.FileSourceInfos[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--PhysicalMedia:1.0.0](dataset/PhysicalMedia.1.0.0.md)|data.DatasetProperties.PreviousStorageLocations[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--PhysicalMedia:1.0.0](dataset/PhysicalMedia.1.0.0.md)|data.DatasetProperties.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:dataset--PhysicalMedia:1.0.1](dataset/PhysicalMedia.1.0.1.md)|data.DatasetProperties.PreviousStorageLocations[]|object (default)|-|
@@ -2199,6 +2200,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QuantityMethod:1.0.0](reference-data/QuantityMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ReasonTripType:1.0.0](reference-data/ReasonTripType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0](reference-data/ReferenceDataIndexTemplate.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data/ReferenceValueUpgradeLookUp.2.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ReportingPeriod:1.0.0](reference-data/ReportingPeriod.1.0.0.md)|data.NameAlias[]|nested|-|
