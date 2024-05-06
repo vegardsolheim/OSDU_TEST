@@ -33,7 +33,7 @@ from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.DomainManagement import EntityDomainAssignments, DomainDescriptions
 from Scripts.OsduSpellChecker import OsduSpellChecker
-from Scripts.CommunityRepo import CommunityRepo
+from Scripts.CommunityRepo import CommunityRepo, MilestoneSyncRepo
 from Scripts.ReferenceValueExamples import ReferenceValueExamples
 from Scripts.RelationshipCompositionChaser import AllEntitiesProperties
 
@@ -44,6 +44,7 @@ class PairedRepos(object):
     RV_REPO = 'ReferenceValueRepo'
     BRANCH_PAIRS = 'BranchPairs'
     COMMUNITY = 'CommunityMirror'
+    SYNC_COMMUNITY = 'CommunitySyncMirror'
 
     def __init__(self):
         self.PATH = os.path.join(Constants.SCHEMA_ROOT, self.PR_SETUP)
@@ -72,6 +73,14 @@ class PairedRepos(object):
     def set_community_mirror(self, community: Union[str, None]):
         if community is not None:
             self.setup[self.COMMUNITY] = community
+            self.save()
+
+    def get_community_sync_mirror(self) -> Union[str, None]:
+        return self.setup.get(self.SYNC_COMMUNITY)
+
+    def set_community_sync_mirror(self, sync_community: Union[str, None]):
+        if sync_community is not None:
+            self.setup[self.SYNC_COMMUNITY] = sync_community
             self.save()
 
     def save(self):
@@ -383,6 +392,7 @@ class OsduApp(wx.Frame):
         self.schema_repo_branch = None
         self.schema_branch_combo = None
         self.community = None
+        self.milestone_sync_repo = None
         min_size = wx.Size(970, 650)
         self.paired_repos = PairedRepos()
         community_repo = self.paired_repos.get_community_mirror()
@@ -609,6 +619,12 @@ class OsduApp(wx.Frame):
         c_hlp = 'Create the Schema Service bootstrap resources in ./SchemaRegistrationResources/shared-schemas/osdu.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__bootstrap,
+                                               f'Function "{label}"\n{c_hlp}')
+        functions_menu.AppendSeparator()
+        label = 'Prepare Milestone Publishing'
+        c_hlp = 'Prepare the Milestone Publishing - switch to master, generate, commit to Community mirror branch'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__create_milestone,
                                                f'Function "{label}"\n{c_hlp}')
         menu_bar.Append(functions_menu, "&Functions")
         if self.__ENABLE_BRANCH_REPORT:
@@ -877,7 +893,44 @@ class OsduApp(wx.Frame):
                 with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
                     message.ShowModal()
 
+    def __on_community_sync_select(self, event):
+        with wx.DirDialog(self, "Select Path to Community Mirror "
+                                "Milestone Synchronization Repository") as fileDialog:
+            if fileDialog.ShowModal() == wx.ID_CANCEL:
+                return
+            msg = ''
+            # Proceed loading the file chosen by the user
+            pathname = fileDialog.GetPath()
+            if os.path.exists(pathname):
+                try:
+                    msg = self.__initialize_milestone_sync_repo(pathname)
+                except git.InvalidGitRepositoryError as err:
+                    msg = f'GitLab error:\n{str(err)}'
+            if msg:
+                with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
+                    message.ShowModal()
+
+    def __initialize_milestone_sync_repo(self, pathname: str):
+        repo = LocalRepo(path=pathname)
+        readme = os.path.join('E-R', Constants.README_MD)
+        sha, _ = repo.last_commit(readme)
+        if sha is None:
+            msg = "The repository doesn't seem to be correct."
+        else:
+            msg = ''
+            self.paired_repos.set_community_sync_mirror(pathname)
+            m_name = Constants.MILESTONE_NEXT_NAME.replace('.', '-').lower()
+            m_tag = Constants.MILESTONE_NEXT_TAG.replace('.', '-').lower()
+            branch_name = f'publish-dd-{m_name}-{m_tag}'
+            self.milestone_sync_repo = MilestoneSyncRepo(pathname, branch_name)
+        return msg
+
     def __on_start(self, event):
+        self.__generate_all()
+        if HintsDialog.launch(self.panel):
+            self.__update_action_checkboxes()
+
+    def __generate_all(self):
         OsduSpellChecker.reset()  # clear the word list
         Progress.reset()
         Logger.reset()
@@ -893,8 +946,6 @@ class OsduApp(wx.Frame):
             with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                 message.ShowModal()
         self.__start_and_finish_logging(start=False)
-        if HintsDialog.launch(self.panel):
-            self.__update_action_checkboxes()
 
     def __update_action_checkboxes(self):
         for action, enabled in HintsDialog.ACTIONS.items():
@@ -1126,6 +1177,44 @@ class OsduApp(wx.Frame):
     def __bootstrap(self, mid):
         arguments = SchemaServiceBootstrapper.external_arguments()
         SchemaServiceBootstrapper(arguments)
+
+    def __create_milestone(self, mid):
+        if not self.paired_repos.get_community_sync_mirror():
+            self.__on_community_sync_select(event=None)
+        else:
+            self.__initialize_milestone_sync_repo(self.paired_repos.get_community_sync_mirror())
+        if not self.milestone_sync_repo:
+            return
+        self.__bootstrap(mid)
+        local_repo = self.milestone_sync_repo.checkout_master_locally()
+        if local_repo:
+            self.__set_generate_all_options()
+            self.__generate_all()
+            branch = self.milestone_sync_repo.branch.name
+            Logger.stage_info_push(f'Synchronizing to Community branch "{branch}".')
+            self.milestone_sync_repo.synchronize_all()
+            Logger.stage_info_pop()
+        else:
+            Logger.log_error_or_warning('Error: could not check out local master.')
+
+    def __set_generate_all_options(self):
+        self.composer_to_run.SetValue(True)
+        self.speculative.SetValue(False)
+        self.force.SetValue(True)
+
+        self.reference_values_to_run.SetValue(True)
+        self.integrity_tests.SetValue(True)
+
+        self.example_to_run.SetValue(True)
+        self.validate_worked_examples.SetValue(True)
+        self.auto_generated_examples.SetValue(True)
+
+        self.documentation_to_run.SetValue(True)
+        self.skip_er.SetValue(False)
+        self.skip_md.SetValue(False)
+
+        self.guides_to_run.SetValue(True)
+        self.upgrades_to_run.SetValue(True)
 
     def __manifest_generator_community_compare(self, mid):
         message = ''

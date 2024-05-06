@@ -2,7 +2,8 @@ import contextlib
 import json
 import os
 import re
-from git import Repo, IndexFile, Remote, Commit, GitCommandError
+import shutil
+from git import Repo, IndexFile, Remote, Commit, GitCommandError, Head
 from typing import Tuple, Union
 
 from Scripts.Logger import Logger
@@ -88,6 +89,7 @@ class CommunityRepo(object):
     __COMMUNITY_LOAD_SEQUENCE_PATH = 'SchemaRegistrationResources/shared-schemas/osdu/load_sequence.1.0.0.json'
     __INCREMENTAL_LOAD_SEQUENCES = 'SchemaRegistrationResources/shared-schemas/osdu/_IncrementalLoadSequences'
     __KIND_TO_MILESTONE = {}
+    MASTER = 'master'
 
     def __init__(self, path=None):
         self.__m_tags = {}
@@ -176,7 +178,7 @@ class CommunityRepo(object):
     @staticmethod
     def __local_repo_info() -> Tuple[str, str, str]:
         repo = LocalRepo()
-        if repo.branch_name == 'master':
+        if repo.branch_name == CommunityRepo.MASTER:
             return repo.repo.active_branch.commit.committed_datetime.isoformat(), \
                 repo.repo.active_branch.commit.committer.name, \
                 repo.repo.active_branch.commit.hexsha
@@ -365,3 +367,132 @@ class TagComparator(object):
         for i, sv in enumerate(sv2):
             sv2[i] = int(sv)
         return Utility.compare_sem_ver_arrays(sv1, sv2)
+
+
+class MilestoneSyncRepo(object):
+
+    def __init__(self, dir_path: str, branch_name: str):
+        """Initialize the milestone synchronization, connect to a git repo and create a branch."""
+        Utility.milestone_status()
+        self.__dir_path = dir_path
+        self.url = None
+        self.repo = None
+        self.ok = os.path.isdir(dir_path)
+        self.branch = None
+        if self.ok:
+            self.repo = Repo(dir_path)
+            remote = Remote(self.repo, 'origin')
+            for item in remote.urls:
+                self.url = LocalRepo.remove_credentials(item)
+                break
+            self.branch = self.__activate_branch(self.repo, branch_name)
+        else:
+            Logger.error_abort(f'Fatal error: {dir_path} is not connected to git.')
+
+    @staticmethod
+    def __all_actions() -> dict[str, list[list[str]]]:
+        """The constant dictionary of 'what' with folder groups - all the items to synchronize."""
+        actions = {'Schema Registration Resources':  [['SchemaRegistrationResources', 'shared-schemas', 'osdu']],
+                   'Authoring Schemas':[['Authoring']],
+                   'Generated Schemas':[['Generated']],
+                   'Examples, WorkedExamples': [['Examples']],
+                   'E-R and Documentation': [['E-R']],
+                   'Reference Data': [['ReferenceValues', 'Authoring'],
+                                      ['ReferenceValues', 'ChangeLogs'],
+                                      ['ReferenceValues', 'Manifests'],
+                                      ['ReferenceValues', 'Published']],
+                   'Usage Guide': [['Guides']]
+                   }
+        return actions
+
+    def checkout_master_locally(self) -> Union[LocalRepo, None]:
+        local_repo = LocalRepo()
+        if local_repo.repo.active_branch.name != CommunityRepo.MASTER and self.repo.is_dirty():
+            Logger.log_error_or_warning(f'Error: the milestone publish branch must be prepared on the schema repo '
+                                        f'master branch. The current branch {local_repo.repo.active_branch.name} '
+                                        f'contains uncommitted changes')
+            return None
+        elif local_repo.repo.active_branch.name != CommunityRepo.MASTER:
+            self.__activate_branch(local_repo.repo, CommunityRepo.MASTER)
+        return local_repo
+
+    def synchronize_all(self):
+        """Perform a milestone synchronization from local schema (master) to community branch with 7 commits."""
+        local_repo = self.checkout_master_locally()
+        all_actions = self.__all_actions()
+        commit_id = local_repo.repo.active_branch.commit.hexsha
+        for label, path_sets in all_actions.items():
+            commit_msg = f'{label} {Constants.MILESTONE_NEXT_NAME} DD schema repo commit {commit_id}'
+            print(commit_msg)
+            for path_set in path_sets:
+                self.synchronize(path_set)
+            self.repo.git.commit(m=commit_msg)
+
+    def synchronize(self, dir_parts: list[str]) -> Tuple[int, int]:
+        n_added = 0
+        n_removed = 0
+        to_commit = []
+        local_files = Utility.find_files(dir_parts, Constants.SCHEMA_ROOT, '*')
+        community_files = Utility.find_files(dir_parts, self.__dir_path, '*')
+        for file in local_files:
+            if self.__copy_a_file(file, to_commit):
+                n_added += 1
+        for file in community_files:
+            if self.__check_if_needs_removing(file):
+                n_removed += 1
+        self.repo.index.add(to_commit)
+        return n_added, n_removed
+
+    def __copy_a_file(self, path: str, to_commit: list[str]) -> bool:
+        rel_path = Utility.get_relative_path(path, Constants.SCHEMA_ROOT)
+        target_path = os.path.join(self.__dir_path, rel_path)
+        if self.__is_ignored(target_path):
+            return False
+        add = not os.path.isfile(target_path)
+        what = 'add' if add else 'update'
+        if path.endswith(Constants.JSON_EXTENSION):
+            wrote = Utility.save_json(Utility.load_json(path), target_path)
+            if wrote:
+                to_commit.append(target_path)
+        elif path.endswith('.md') or path.endswith('.puml'):
+            wrote = Utility.save_md(Utility.load_md(path), target_path)
+            if wrote:
+                to_commit.append(target_path)
+        else:
+            shutil.copy2(path, target_path)
+            to_commit.append(target_path)  # add, we don't know whether it changed
+            wrote = True
+        if wrote:
+            print(f'Milestone {Constants.MILESTONE_NEXT_NAME}: {what} {rel_path}')
+        return add
+
+    def __check_if_needs_removing(self, community_path: str) -> bool:
+        rel_path = Utility.get_relative_path(community_path, self.__dir_path)
+        target_path = os.path.join(Constants.SCHEMA_ROOT, rel_path)
+        # if self.__is_ignored(target_path):
+        #    return False
+        remove = not os.path.isfile(target_path)
+        if remove:
+            self.repo.index.remove(community_path)
+            os.remove(community_path)
+            print(f'removing {community_path}')
+        return remove
+
+    @staticmethod
+    def __is_ignored(path: str) -> bool:
+        return path.endswith('.DS_Store') or path.endswith('.bkp') or os.path.basename(path).startswith('~$')
+
+    @staticmethod
+    def __activate_branch(repo: Repo, branch_name: str) -> Union[Head, None]:
+        branch = None
+        print(f'Checking out "{branch_name}", previously: "{repo.active_branch.name}"')
+        for b in repo.branches:
+            if b.name == branch_name:
+                branch = b
+                break
+        if not branch and branch_name != CommunityRepo.MASTER:
+            print(f'Created new branch "{branch_name}"')
+            branch = repo.create_head(branch_name)
+        if branch:
+            branch.checkout()
+        return branch

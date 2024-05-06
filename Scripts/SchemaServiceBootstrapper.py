@@ -2,6 +2,7 @@ import os
 import pathlib
 import argparse
 import functools
+import shutil
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -39,6 +40,8 @@ class SchemaServiceBootstrapper(object):
         if not self.community_repo.ok:
             Logger.error_abort(f'Fatal error: {self.community_repo.url}')
         self.custom_wks = f'{arguments.a}:wks:'
+        root = os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH)
+        shutil.rmtree(root)  # this folder is not tracked, clean all files before re-creating
         self.load_seq_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH,
                                           f'load_sequence.{arguments.l}.json')
 
