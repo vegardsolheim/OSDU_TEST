@@ -243,16 +243,3 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         self.assertIn(et, SchemaToIndexSchema.index_schema_template_kind(), msg=f'No {et} schema found')
         SchemaToIndexSchema.generate_resource()
         self.assertTrue(os.path.isfile(SchemaToIndexSchema.JSON_PATH))
-
-    def test_git_milestone_branch(self):
-        branch_name = 'test-branch'
-        repo = MilestoneSyncRepo('/Users/tomg/PycharmProjects/dd-mirror-milestone', branch_name)
-        self.assertTrue(repo.ok)
-        self.assertIsNotNone(repo.repo)
-        self.assertIsNotNone(repo.url)
-        self.assertIsNotNone(repo.branch)
-        self.assertEqual(repo.branch.name, branch_name)
-        repo.synchronize_all()
-        parts = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
-        # n_added, n_removed = repo.synchronize(parts)
-        pass

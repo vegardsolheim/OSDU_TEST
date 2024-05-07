@@ -782,6 +782,9 @@ class OsduApp(wx.Frame):
 
     def __on_schema_repo_branch_select(self, event):
         cid = event.EventObject.GetId()
+        if self.schema_repo.repo.is_dirty():
+            self.schema_branch_combo.SetValue(self.schema_repo_branch)  # force back to current branch
+            return
         branch = event.EventObject.GetValue()
         self.__set_branch(cid, branch)
 
@@ -793,6 +796,14 @@ class OsduApp(wx.Frame):
         for branch in branches:
             if branch not in already_known:
                 widget.Append(branch)
+        if repo.repo.is_dirty():
+            self.__branch_dirty_error()
+
+    def __branch_dirty_error(self):
+        msg = (f'Error:\n\nThe current branch "{self.schema_repo_branch}" contains uncommitted changes.\n'
+               f'Please commit or shelve the changes before changing branch.')
+        with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
+            message.ShowModal()
 
     def __set_branch(self, cid: int, branch: str):
         if cid != self._schema_repo_sid:
