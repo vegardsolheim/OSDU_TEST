@@ -469,8 +469,8 @@ class MilestoneSyncRepo(object):
     def __check_if_needs_removing(self, community_path: str) -> bool:
         rel_path = Utility.get_relative_path(community_path, self.__dir_path)
         target_path = os.path.join(Constants.SCHEMA_ROOT, rel_path)
-        # if self.__is_ignored(target_path):
-        #    return False
+        if target_path.endswith('.DS_Store'):  # MacOS artefact
+            return False
         remove = not os.path.isfile(target_path)
         if remove:
             self.repo.index.remove(community_path)
