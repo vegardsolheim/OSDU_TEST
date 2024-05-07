@@ -41281,7 +41281,7 @@
       },
       "data": {
         "Name": "RockImage",
-        "Description": "An image taken of a sample / specimen such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.",
+        "Description": "An image captured of a sample or specimen, such as a core, sidewall core, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockImage.1.4.0.json",
         "SchemaKind": "osdu:wks:work-product-component--RockImage:1.4.0",
@@ -41313,7 +41313,7 @@
       },
       "data": {
         "Name": "RockImage.1",
-        "Description": "An image taken of a sample / specimen such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.",
+        "Description": "An image captured of a sample or specimen, such as a core, sidewall core, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockImage.1.4.0.json",
         "SchemaKind": "osdu:wks:work-product-component--RockImage:1.4.0",

@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--RockImage:1.4.0",
   "title": "RockImage",
-  "description": "An image taken of a sample / specimen such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.",
+  "description": "An image captured of a sample or specimen, such as a core, sidewall core, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample.",
   "type": "object",
   "properties": {
     "id": {

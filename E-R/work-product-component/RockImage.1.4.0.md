@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # RockImage [Status: Pending]
-An image taken of a sample / specimen such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.
+An image captured of a sample or specimen, such as a core, sidewall core, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--RockImage:1.4.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M24.0, tag v0.27.0
