@@ -65,7 +65,7 @@ class PreferredSchemaVersion(object):
         for test in self.COLUMNS:
             rv = record.get(Constants.SYS_DATA, {}).get(test)
             dv = default.get(test)
-            if rv and dv and rv == dv:
+            if (rv is not None and dv is not None) and rv == dv:
                 continue
             return False
         return True
