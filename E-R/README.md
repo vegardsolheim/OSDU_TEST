@@ -37,7 +37,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 82
+Total number of schemas in this group-type: 83
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -85,6 +85,7 @@ Total number of schemas in this group-type: 82
 * [AbstractLabelAndValue.1.0.0](abstract/AbstractLabelAndValue.1.0.0.md) &mdash; _One LabelType, e.g., GeoLabelType, associated with a value. The value type (number, integer, boolean, string, relationship) is implied by the label type (related via LabelTypeID). If the label type's ValueCount is greater than 1, then arrays of number, integer, boolean, string or relationships are expected to be populated._
 * [AbstractLegalParentList.1.0.0](abstract/AbstractLegalParentList.1.0.0.md) &mdash; _A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._
 * [AbstractLegalTags.1.0.0](abstract/AbstractLegalTags.1.0.0.md) &mdash; _Legal meta data like legal tags, relevant other countries, legal status. This structure is included by the SystemProperties "legal", which is part of all OSDU records. Not extensible._
+* [AbstractLocationUncertainty.1.0.0](abstract/AbstractLocationUncertainty.1.0.0.md) &mdash; _Enter a meaningful description for AbstractLocationUncertainty._
 * [AbstractMaster.1.2.0](abstract/AbstractMaster.1.2.0.md) &mdash; _Properties shared with all master-data schema instances._
 * [AbstractMetaItem.1.0.0](abstract/AbstractMetaItem.1.0.0.md) &mdash; _A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._
 * [AbstractPersistableReference.1.0.0](abstract/AbstractPersistableReference.1.0.0.md) &mdash; _So-called persistable reference strings carry a serialized JSON structure simply for convenience of transport; the carrier does not need to understand the internal details. This schema declares the structure of this self-contained reference value payload. PersistableReferences come in various specializations. All variants contain a property "type", which can be used to parse into a specific class. The JSON string-serialized structures are used e.g. in abstract/AbstractMetaItem and in some reference-data entities._
@@ -200,7 +201,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 63
+Total number of schemas in this group-type: 64
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -258,6 +259,7 @@ Total number of schemas in this group-type: 63
 * [TubularUmbilical.2.0.0](master-data/TubularUmbilical.2.0.0.md) &mdash; _An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic._
 * [UserProfile.1.0.0](master-data/UserProfile.1.0.0.md) &mdash; _A user profile for an individual using the OSDU data platform. This profile represents one given instance of the user activation._
 * [Well.1.3.0](master-data/Well.1.3.0.md) &mdash; _The origin of a set of wellbores._
+* [Well.1.4.0](master-data/Well.1.4.0.md) &mdash; _The origin of a set of wellbores._
 * [WellActivity.1.2.0](master-data/WellActivity.1.2.0.md) &mdash; _A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._
 * [WellActivityProgram.1.1.0](master-data/WellActivityProgram.1.1.0.md) &mdash; _A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)_
 * [WellBarrierElementTest.1.2.0](master-data/WellBarrierElementTest.1.2.0.md) &mdash; _Describes a complete sequence to test for the Well Integrity_

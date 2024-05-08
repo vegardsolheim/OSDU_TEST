@@ -106,6 +106,7 @@ The schema fragment included by facilities. A facility is a grouping of equipmen
 | Included by | [StorageFacility.1.2.0](../master-data/StorageFacility.1.2.0.md) | allOf | one |  |
 | Included by | [Well.1.2.0](../master-data/Well.1.2.0.md) | allOf | one |  |
 | Included by | [Well.1.3.0](../master-data/Well.1.3.0.md) | allOf | one |  |
+| Included by | [Well.1.4.0](../master-data/Well.1.4.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | allOf | one |  |

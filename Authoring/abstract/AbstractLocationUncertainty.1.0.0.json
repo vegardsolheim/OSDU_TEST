@@ -1,0 +1,25 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractLocationUncertainty.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractLocationUncertainty",
+  "description": "Enter a meaningful description for AbstractLocationUncertainty.",
+  "type": "object",
+  "properties": {
+    "HorizontalRadiusOfUncertainty": {
+      "type": "number",
+      "example": "1.5 m",
+      "x-osdu-frame-of-reference": "UOM:length"
+    },
+    "VerticalUncertainty": {
+      "type": "number",
+      "example": "2.0 m",
+      "x-osdu-frame-of-reference": "UOM:length"
+    },
+    "Confidence": {
+      "type": "integer",
+      "description": "number of standard deviations",
+      "example": 2
+    }
+  }
+}
