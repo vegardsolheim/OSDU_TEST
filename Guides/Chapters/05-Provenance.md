@@ -139,9 +139,15 @@ including relationships to other data objects in the platform.
 The optional relationships to [ActivityTemplate](../../E-R/master-data/ActivityTemplate.1.1.0.md)
 allow the abstraction: Describe the essence of an activity, provide defaults, where desired. A common ActivityTemplate
 defines a classification of 'executed' activity instances. ActivityTemplates themselves can be bound together to build
-workflows. This is achieved by [ActivityTemplateArcs](../../E-R/master-data/ActivityTemplateArc.1.1.0.md)
-. The latter is not only used to create sequences of ActivityTemplates but also to bind outputs of preceding
+workflows. This is achieved by [ActivityTemplateArcs](../../E-R/master-data/ActivityTemplateArc.1.1.0.md). 
+The latter is not only used to create sequences of ActivityTemplates but also to bind outputs of preceding
 ActivityTemplates to inputs of succeeding ActivityTemplates.
+
+> **_Recommendation_**
+>
+> It is good practice to treat the relationship `ActivityTemplateID` to an ActivityTemplate as practically mandatory:
+> With the ActivityTemplate metadata consumers of master-data and work-product-component activity record instances will
+> know what `data.Parameters[]` to expect.
 
 The flexibility and power of the OSDU Activity model may be hard to grasp at the beginning. The schema documentation
 delivers [WorkedExamples for Activity](../../Examples/WorkedExamples/Activity/README.md), which show simple examples.
