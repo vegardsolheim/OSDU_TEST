@@ -725,7 +725,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 75
+Total number of schemas in this group-type: 76
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -772,6 +772,7 @@ Total number of schemas in this group-type: 75
 * [RockFluidUnitInterpretation.1.3.0](work-product-component/RockFluidUnitInterpretation.1.3.0.md) &mdash; _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._
 * [RockImage.1.3.0](work-product-component/RockImage.1.3.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
 * [RockSampleAnalysis.1.3.0](work-product-component/RockSampleAnalysis.1.3.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
+* [SampleImage.1.0.0](work-product-component/SampleImage.1.0.0.md) &mdash; _An image captured of a rock or fluid sample or specimen, such as a core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample_
 * [SamplesAnalysesReport.1.0.0](work-product-component/SamplesAnalysesReport.1.0.0.md) &mdash; _Attributes needed to find and retrieve a delivered report containing rock and/or fluid sample analysis data. Often this report contains more than one data frame of analysis data and/or more than one Analysis Family. Examples of this could include end-of-well reports, well completion reports, regional multi-well studies, or SCAL reports. This report can be decomposed into analysis sets via the SamplesAnalysis work-product-component. In other cases, this report contains part of a dataset which could then be aggregated into a SamplesAnalysis work-product-component._
 * [SamplesAnalysis.1.0.0](work-product-component/SamplesAnalysis.1.0.0.md) &mdash; _Attributes needed to find and retrieve the analysis of one particular rock or fluid sample analysis dataset, which generally contains one batch of analyses in one Analysis Family or SubFamily. For example, this could represent one table of data from a SamplesAnalysesReport,  or one dataset delivered as a work-product-component from a lab._
 * [SealedSurfaceFramework.1.2.0](work-product-component/SealedSurfaceFramework.1.2.0.md) &mdash; _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._

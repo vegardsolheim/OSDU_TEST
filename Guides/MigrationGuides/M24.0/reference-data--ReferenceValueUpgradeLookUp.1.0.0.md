@@ -25,12 +25,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 
 # Reference Data Changes
 
-| `id` | Name | Description | Change Notes |
-| ----- | ----- | ----- | ----- |
-| partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceCurationStatus | ResourceCurationStatus | Reference value upgrade look-up table and usage references for ResourceCurationStatus. | Changes in UsingKinds |
-| partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceLifecycleStatus | ResourceLifecycleStatus | Reference value upgrade look-up table and usage references for ResourceLifecycleStatus. | Changes in UsingKinds |
-| partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceSecurityClassification | ResourceSecurityClassification | Reference value upgrade look-up table and usage references for ResourceSecurityClassification. | Changes in UsingKinds |
-| partition-id:reference-data--ReferenceValueUpgradeLookUp:SampleAnalysisType | SampleAnalysisType | Reference value upgrade look-up table and usage references for SampleAnalysisType. | Value added. |
+**_No Reference Value Changes._**
 
 # Value Spreadsheet and Manifest
 
