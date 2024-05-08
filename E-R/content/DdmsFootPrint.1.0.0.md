@@ -1,0 +1,98 @@
+<a name="TOC"></a>
+
+### Table of Contents
+
+[[_TOC_]]
+
+# DdmsFootPrint [Status: Pending]
+A content schema defining which group-type--EntityType a given DDMS instance can serve.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:content--DdmsFootPrint:1.0.0`
+* Schema status: DEVELOPMENT
+* First deployed with milestone M24.0, tag v0.27.0
+* Link to &rarr; Proposal workbook [DdmsFootPrint.1.0.0.xlsx](../../Proposals/content/DdmsFootPrint.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema DdmsFootPrint.1.0.0.json](../../Authoring/content/DdmsFootPrint.1.0.0.json)
+* Link to &rarr; [Generated Schema DdmsFootPrint.1.0.0.json](../../Generated/content/DdmsFootPrint.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DdmsFootPrint.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/content/DdmsFootPrint.1.0.0.json)
+* Link to &rarr; [Example Record DdmsFootPrint.1.0.0.json](../../Examples/content/DdmsFootPrint.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# E-R Diagrams DdmsFootPrint
+
+
+## Outgoing Relationships for DdmsFootPrint
+
+![DdmsFootPrint](../_diagrams/content/DdmsFootPrint.1.0.0.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## DdmsFootPrint Referenced by other Entities
+
+![DdmsFootPrint](../_diagrams/content/DdmsFootPrint.1.0.0.ref.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# DdmsFootPrint Properties
+
+## 1. Table of DdmsFootPrint Properties (Version 1.0.0)
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|SchemaKind|[AbstractContent.1.0.0](../abstract/AbstractContent.1.0.0.md)|string|required|Schema Kind|The schema id, aka. Kind, which this record is conforming to.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osd:wks:content--SomeExampleContent:1.0.0|
+|Name|[AbstractContent.1.0.0](../abstract/AbstractContent.1.0.0.md)|string|optional|Name|The name of this record.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|Description|[AbstractContent.1.0.0](../abstract/AbstractContent.1.0.0.md)|string|optional|Description|A description or remark about this content record.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_ExtensionProperties_|_[AbstractContent.1.0.0](../abstract/AbstractContent.1.0.0.md)_|_object_|_optional_|_Extension Properties_|_The standard OSDU extension point for customizations. It is good practice to declare the schema fragment kind(s) for the extension(s) in the object._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|ExtensionProperties|[AbstractContent.1.0.0](../abstract/AbstractContent.1.0.0.md)|object|optional|Extension Properties|The standard OSDU extension point for customizations. It is good practice to declare the schema fragment kind(s) for the extension(s) in the object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## 2. Table of DdmsFootPrint Data Properties, Section DdmsFootPrint
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_CoveredItems[]_| |_object_|_optional_|_CoveredItem_|_The data footprint of the DDMS. Fragment Description: One group-type--EntityType 'catalog' item handled by the DDMS_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_[{"WKS": "work-product-component--Activity", "ContentTypes": ["resqml20.obj_Activity", "eml23.Activity"]}, {"WKS": "master-data--ActivityTemplate", "ContentTypes": ["resqml20.obj_ActivityTemplate", "eml23.ActivityTemplate"]}]_|
+|CoveredItems[].WKS| |string|required|Well-Known-Schema|The well-known schema expressed as group-type--EntityType, which is handled by the DDMS instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|CoveredItems[].ContentTypes[]| |string|optional|Content Types|The content types or schemas served by the DDMS, which are associated with the OSDU WKS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# About the Report
+
+The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
+```
+{
+  "PropertyBlock": {
+    "NestedProperty": "Value"
+  }
+}
+```
+This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.
+The documentation of the `PropertyBlock` object will appear in _italic_.
+
+DEPRECATED properties or sub-structures are marked with ~~strike through text~~.
+
+Arrays are indicated in "Cumulative Name" by `[]`.
+
+In some places the schema uses the `oneOf` JSON schema keyword. The array members represent schema options or alternatives. Only one option is realized in a specific record. For the documentation the alternatives are listed in the "Parent Type" column with the `oneOf[n]` label; "n" represents the running number of the option in the `oneOf` array.
+
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+# Copyright Notice
+_**Copyright 2024, The Open Group**_ <br/>
+_Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

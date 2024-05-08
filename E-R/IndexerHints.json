@@ -221,6 +221,9 @@
     "GeoContexts[]": "nested",
     "LineageAssertions[]": "flattened"
   },
+  "osdu:wks:content--DdmsFootPrint:1.0.0": {
+    "CoveredItems[]": "object"
+  },
   "osdu:wks:content--SeismicHistogram:1.0.0": {
     "Histograms[]": "object"
   },

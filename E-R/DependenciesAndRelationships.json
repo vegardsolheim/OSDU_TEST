@@ -4245,6 +4245,24 @@
       }
     ]
   },
+  "content--DdmsFootPrint.1.0.0": {
+    "dependencies": [
+      "AbstractContent.1.0.0"
+    ],
+    "entity_name": "DdmsFootPrint",
+    "group": "content",
+    "inherited_from": [],
+    "kind": "osdu:wks:content--DdmsFootPrint:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractContent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "content--SeismicHistogram.1.0.0": {
     "dependencies": [
       "AbstractContent.1.0.0"

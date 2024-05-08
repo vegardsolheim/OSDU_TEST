@@ -2,6 +2,66 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
+      "id": "{{NAMESPACE}}:type--Type:DdmsFootPrint",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DdmsFootPrint",
+        "Description": "A content schema defining which group-type--EntityType a given DDMS instance can serve.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/content/DdmsFootPrint.1.0.0.json",
+        "SchemaKind": "osdu:wks:content--DdmsFootPrint:1.0.0",
+        "GroupType": "content",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": []
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:DdmsFootPrint.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DdmsFootPrint.1",
+        "Description": "A content schema defining which group-type--EntityType a given DDMS instance can serve.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/content/DdmsFootPrint.1.0.0.json",
+        "SchemaKind": "osdu:wks:content--DdmsFootPrint:1.0.0",
+        "GroupType": "content",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": []
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:SeismicHistogram",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
