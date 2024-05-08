@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/SampleImage.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SampleImage",
@@ -54,7 +54,7 @@
         "ImageTypeID": {
           "type": "string",
           "title": "Image Type ID",
-          "description": "The type of image. Examples include Photograph, Computed Tomography (CT), Thin Section, etc.",
+          "description": "The type of image. Examples include Photograph, Computed Tomography, Thin Section, etc.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RockImageType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TopDepthMeasuredDepth": {
