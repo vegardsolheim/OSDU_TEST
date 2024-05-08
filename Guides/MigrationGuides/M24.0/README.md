@@ -16,6 +16,7 @@
 
 * [Content change in osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0](reference-data--DiscoverabilityBySearch.1.0.0.md)
 * [Content change in osdu:wks:reference-data--EncodingFormatType:1.0.0](reference-data--EncodingFormatType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data--PreferredSchemaVersion.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * [Content change in osdu:wks:reference-data--SampleAnalysisFamily:1.0.0](reference-data--SampleAnalysisFamily.1.0.0.md)
