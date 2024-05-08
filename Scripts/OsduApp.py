@@ -1069,13 +1069,16 @@ class OsduApp(wx.Frame):
         PreferredSchemaVersion()
 
     @staticmethod
-    def __make_all_reference_value_workbook(mid):
-        Logger.stage_info_push(f'Update the {Constants.ALL_REFERENCE_VALUES_WB} workbook... please be patient', True)
-        ReferenceValueExamples.reference_value_inventory()
+    def __make_all_reference_value_workbook(mid, write_file=True) -> bool:
+        what = 'Updating' if write_file else 'Checking'
+        Logger.stage_info_push(f'{what} the {Constants.ALL_REFERENCE_VALUES_WB} workbook... please be patient', True)
+        wrote_ref = ReferenceValueExamples.reference_value_inventory(write_file)
         Logger.stage_info_pop()
-        Logger.stage_info_push(f'Update the {Constants.ALL_ENTITIES_PROPERTIES_WB} workbook... please be patient', True)
-        AllEntitiesProperties()
+        Logger.stage_info_push(f'{what} the {Constants.ALL_ENTITIES_PROPERTIES_WB} workbook... please be patient', True)
+        aep = AllEntitiesProperties(write_file)
+        wrote_prp = aep.update_required
         Logger.stage_info_pop()
+        return wrote_ref or wrote_prp
 
     @staticmethod
     def __report_superseded_types(mid):
@@ -1196,17 +1199,39 @@ class OsduApp(wx.Frame):
             self.__initialize_milestone_sync_repo(self.paired_repos.get_community_sync_mirror())
         if not self.milestone_sync_repo:
             return
-        self.__bootstrap(mid)
         local_repo = self.milestone_sync_repo.checkout_master_locally()
-        if local_repo:
-            self.__set_generate_all_options()
-            self.__generate_all()
-            branch = self.milestone_sync_repo.branch.name
-            Logger.stage_info_push(f'Synchronizing to Community branch "{branch}".')
-            self.milestone_sync_repo.synchronize_all()
-            Logger.stage_info_pop()
-        else:
+        if not local_repo:
             Logger.log_error_or_warning('Error: could not check out local master.')
+            return
+        if self.__make_all_reference_value_workbook(mid, write_file=False):
+            msg = (f'{Constants.ALL_REFERENCE_VALUES_WB} and/or {Constants.ALL_ENTITIES_PROPERTIES_WB} '
+                   f'must be regenerated and committed.')
+            with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
+                message.ShowModal()
+            Logger.log_error_or_warning(msg)
+            self.milestone_sync_repo.checkout_previous_local_branch(local_repo)
+            return
+        if self.__preferred_schema_version_update_required():
+            self.milestone_sync_repo.checkout_previous_local_branch(local_repo)
+            return
+
+        self.__bootstrap(mid)
+        self.__set_generate_all_options()
+        self.__generate_all()
+        branch = self.milestone_sync_repo.branch.name
+        Logger.stage_info_push(f'Synchronizing to Community branch "{branch}".')
+        self.milestone_sync_repo.synchronize_all()
+        Logger.stage_info_pop()
+
+    def __preferred_schema_version_update_required(self) -> bool:
+        psv = PreferredSchemaVersion(write=False)
+        if psv.update_required:
+            msg = (f'The {os.path.basename(psv.PREFERRED_SCHEMA_VERSION_WORKBOOK)} must be updated first, '
+                   f'committed, followed by re-generating Reference Value manifests.')
+            Logger.log_error_or_warning(msg)
+            with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
+                message.ShowModal()
+        return psv.update_required
 
     def __set_generate_all_options(self):
         self.composer_to_run.SetValue(True)

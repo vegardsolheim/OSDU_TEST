@@ -89,7 +89,7 @@ class CommunityRepo(object):
     __COMMUNITY_LOAD_SEQUENCE_PATH = 'SchemaRegistrationResources/shared-schemas/osdu/load_sequence.1.0.0.json'
     __INCREMENTAL_LOAD_SEQUENCES = 'SchemaRegistrationResources/shared-schemas/osdu/_IncrementalLoadSequences'
     __KIND_TO_MILESTONE = {}
-    MASTER = 'master'
+    MASTER_BRANCH_NAME = 'master'
 
     def __init__(self, path=None):
         self.__m_tags = {}
@@ -100,13 +100,14 @@ class CommunityRepo(object):
         if self.path is None:
             self.path = os.getenv('COMMUNITY_SCHEMA_REPO')
         if self.path is not None:
-            Logger.stage_info_push('Fetching Community GitLab Repo - this can take a long time, please be patient!')
+            msg = 'Fetching Community GitLab Repo master branch - this can take a long time, please be patient!'
+            Logger.stage_info_push(msg)
             self.community_repo = Repo(self.path)
             self.master = self.community_repo.heads.master
             self.index = IndexFile(self.community_repo)
             self.master.checkout(force=True)
             self.remote = Remote(self.community_repo, 'origin')
-            print('Fetching Community GitLab Repo - this can take a long time, please be patient!')
+            print(msg)
             try:
                 self.remote.pull()
             except GitCommandError as err:
@@ -178,7 +179,7 @@ class CommunityRepo(object):
     @staticmethod
     def __local_repo_info() -> Tuple[str, str, str]:
         repo = LocalRepo()
-        if repo.branch_name == CommunityRepo.MASTER:
+        if repo.branch_name == CommunityRepo.MASTER_BRANCH_NAME:
             return repo.repo.active_branch.commit.committed_datetime.isoformat(), \
                 repo.repo.active_branch.commit.committer.name, \
                 repo.repo.active_branch.commit.hexsha
@@ -379,6 +380,7 @@ class MilestoneSyncRepo(object):
         self.repo = None
         self.ok = os.path.isdir(dir_path)
         self.branch = None
+        self.previous_local_branch_name = ''
         if self.ok:
             self.repo = Repo(dir_path)
             remote = Remote(self.repo, 'origin')
@@ -407,14 +409,20 @@ class MilestoneSyncRepo(object):
 
     def checkout_master_locally(self) -> Union[LocalRepo, None]:
         local_repo = LocalRepo()
-        if local_repo.repo.active_branch.name != CommunityRepo.MASTER and self.repo.is_dirty():
+        if local_repo.repo.active_branch.name != CommunityRepo.MASTER_BRANCH_NAME and self.repo.is_dirty():
             Logger.log_error_or_warning(f'Error: the milestone publish branch must be prepared on the schema repo '
                                         f'master branch. The current branch {local_repo.repo.active_branch.name} '
                                         f'contains uncommitted changes')
             return None
-        elif local_repo.repo.active_branch.name != CommunityRepo.MASTER:
-            self.__activate_branch(local_repo.repo, CommunityRepo.MASTER)
+        elif local_repo.repo.active_branch.name != CommunityRepo.MASTER_BRANCH_NAME:
+            self.previous_local_branch_name = local_repo.repo.active_branch.name
+            self.__activate_branch(local_repo.repo, CommunityRepo.MASTER_BRANCH_NAME)
         return local_repo
+
+    def checkout_previous_local_branch(self, local_repo: LocalRepo):
+        if self.previous_local_branch_name:
+            self.__activate_branch(local_repo.repo, self.previous_local_branch_name)
+
 
     def synchronize_all(self):
         """Perform a milestone synchronization from local schema (master) to community branch with 7 commits."""
@@ -490,9 +498,13 @@ class MilestoneSyncRepo(object):
             if b.name == branch_name:
                 branch = b
                 break
-        if not branch and branch_name != CommunityRepo.MASTER:
+        if not branch and branch_name != CommunityRepo.MASTER_BRANCH_NAME:
             print(f'Created new branch "{branch_name}"')
             branch = repo.create_head(branch_name)
+        elif repo.is_dirty() and repo.active_branch.name != branch_name:
+            Logger.error_abort(f'Error: The branch "{repo.active_branch.name}" has uncommitted changes.\n'
+                               f'Please commit or shelve the changes.')
+            return None
         if branch:
             branch.checkout()
         return branch
