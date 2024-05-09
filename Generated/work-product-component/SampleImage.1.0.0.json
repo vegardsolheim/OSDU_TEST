@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--SampleImage:1.0.0",
   "title": "SampleImage",
-  "description": "An image captured of a rock or fluid sample or specimen, such as a core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample",
+  "description": "An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample",
   "type": "object",
   "properties": {
     "id": {
@@ -105,7 +105,7 @@
             "SampleIDs": {
               "type": "array",
               "title": "Sample IDs",
-              "description": "The sample that this image relates to. One or many Sample relationships are permitted. The Sample object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples / specimens or derived through the application of some laboratory process on the parent sample.",
+              "description": "The samples that the image relates to. One or many Sample relationships are permitted. The Sample object captures attributes of a sample/ specimen (rock or fluid) acquired either through an original acquisition event, sub-sampling event, generated from recombination of other samples / specimens or derived through the application of some laboratory process on the parent sample.",
               "items": {
                 "type": "string",
                 "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Sample:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -261,7 +261,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Accepted",
+  "x-osdu-review-status": "Pending",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
       "type": "string",

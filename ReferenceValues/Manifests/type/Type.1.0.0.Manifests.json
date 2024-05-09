@@ -41409,7 +41409,7 @@
       },
       "data": {
         "Name": "SampleImage",
-        "Description": "An image captured of a rock or fluid sample or specimen, such as a core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample",
+        "Description": "An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SampleImage.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--SampleImage:1.0.0",
@@ -41441,7 +41441,7 @@
       },
       "data": {
         "Name": "SampleImage.1",
-        "Description": "An image captured of a rock or fluid sample or specimen, such as a core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample",
+        "Description": "An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SampleImage.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--SampleImage:1.0.0",

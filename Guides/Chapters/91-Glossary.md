@@ -2448,7 +2448,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--SampleContainerType](../../E-R/reference-data/SampleContainerType.1.0.0.md)
 <a name="Sample-Image"></a>
 * **Sample Image**<br>
-  (OSDU entity type **SampleImage** in group-type work-product-component) Description: _An image captured of a rock or fluid sample or specimen, such as a core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample_<br>
+  (OSDU entity type **SampleImage** in group-type work-product-component) Description: _An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample_<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--SampleImage](../../E-R/work-product-component/SampleImage.1.0.0.md)
 <a name="Sample-Orientation-Type"></a>
 * **Sample Orientation Type**<br>

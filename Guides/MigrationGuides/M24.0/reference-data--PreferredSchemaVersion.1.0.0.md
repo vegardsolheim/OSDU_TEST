@@ -21,6 +21,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PreferredSchemaVers
 | ----- | ----- | ----- | ----- |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:dataset--FileCollection.EPC:1 | dataset--FileCollection.EPC major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:dataset--FileCollection.EPC:1". | Changes in PreferredKindVersion, MaximumKindVersion |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ReferenceDataIndexTemplate:1 | reference-data--ReferenceDataIndexTemplate major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--ReferenceDataIndexTemplate:1". | Value added. |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--SampleImage:1 | work-product-component--SampleImage major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:work-product-component--SampleImage:1". | Value added. |
 
 # Value Spreadsheet and Manifest
 
