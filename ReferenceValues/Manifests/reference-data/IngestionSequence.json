@@ -1467,7 +1467,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2024-04-11T07:38:54+00:00"
+    "LastCommitDate": "2024-05-09T13:16:52+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -2523,12 +2523,12 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json",
-    "LastCommitDate": "2024-04-24T17:42:33+00:00"
+    "LastCommitDate": "2024-05-09T13:16:52+00:00"
   },
   {
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-04-24T17:42:33+00:00"
+    "LastCommitDate": "2024-05-09T13:16:52+00:00"
   }
 ]

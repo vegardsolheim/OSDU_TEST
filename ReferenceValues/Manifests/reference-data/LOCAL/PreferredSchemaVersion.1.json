@@ -614,11 +614,11 @@
         "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:dataset--FileCollection.EPC:1\".",
         "Code": "osdu:wks:dataset--FileCollection.EPC:1",
         "MinimumKindVersion": "osdu:wks:dataset--FileCollection.EPC:1.0.0",
-        "PreferredKindVersion": "osdu:wks:dataset--FileCollection.EPC:1.0.1",
-        "MaximumKindVersion": "osdu:wks:dataset--FileCollection.EPC:1.0.1",
+        "PreferredKindVersion": "osdu:wks:dataset--FileCollection.EPC:1.0.2",
+        "MaximumKindVersion": "osdu:wks:dataset--FileCollection.EPC:1.0.2",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA b2cd5c37.",
-        "CommitDate": "2024-03-29T11:05:13+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA f0242cc4.",
+        "CommitDate": "2024-05-09T13:16:52+00:00"
       }
     },
     {
@@ -11162,6 +11162,37 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ReferenceDataIndexTemplate:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "reference-data--ReferenceDataIndexTemplate major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--ReferenceDataIndexTemplate:1\".",
+        "Code": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1",
+        "MinimumKindVersion": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA f0242cc4.",
+        "CommitDate": "2024-05-09T13:16:52+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {
@@ -17793,6 +17824,37 @@
         "IsPreferredMajorVersion": true,
         "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA bf8ec23b.",
         "CommitDate": "2024-01-25T15:20:00+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--SampleImage:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "work-product-component--SampleImage major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:work-product-component--SampleImage:1\".",
+        "Code": "osdu:wks:work-product-component--SampleImage:1",
+        "MinimumKindVersion": "osdu:wks:work-product-component--SampleImage:1.0.0",
+        "PreferredKindVersion": "osdu:wks:work-product-component--SampleImage:1.0.0",
+        "MaximumKindVersion": "osdu:wks:work-product-component--SampleImage:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA f0242cc4.",
+        "CommitDate": "2024-05-09T13:16:52+00:00"
       }
     },
     {
