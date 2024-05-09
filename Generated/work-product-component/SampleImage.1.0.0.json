@@ -225,7 +225,7 @@
             "LightingConditionID": {
               "type": "string",
               "title": "Lighting Condition ID",
-              "description": "The type of lighting conditions captured in the image. Examples include Ultraviolet, White, Natural, etc",
+              "description": "The type of lighting conditions used when capturing the image. Examples include Ultraviolet, White, Natural, etc",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ImageLightingCondition:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {

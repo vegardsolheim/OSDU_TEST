@@ -19,6 +19,15 @@ An image captured of a rock or fluid sample or specimen, such as a core, sidewal
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for work-product-component--SampleImage
+
+* Governing Domain: &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams SampleImage
 
 
@@ -237,7 +246,7 @@ An image captured of a rock or fluid sample or specimen, such as a core, sidewal
 |data.Remark| |string|optional|Remark|Remarks regarding the image acquisition and or processing environment or parameters|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Natural light. Taken in the field.|
 |data.FormatInterval| |number|optional|Format Interval|The interval included in the image. Typically used for conventional core. For example 1m or 4m|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|4|
 |data.TextualHeader[]| |string|optional|Textual Header|A free text array to capture the image file header or image parameters for knowledge capture, index and search purposes. Header values can be extracted from, e.g., Exchangeable Image File Format (EXIF) properties, Digital Imaging and Communications in Medicine (DICOM) header properties (such as x-ray intensity) and etc.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["File Size: 322 kB\nFile Type: JPEG\nMIME Type: image/jpeg\nImage Width: 1231\nImage Height: 927\nEncoding Process: Baseline DCT, Huffman coding\nBits Per Sample: 8\nColor Components: 3\nX Resolution: 1\nY Resolution: 1\nSoftware: Google\nYCbCr Sub Sampling: YCbCr4:2:0 (2 2)"]|
-|data.LightingConditionID<br> &rarr; [ImageLightingCondition](../reference-data/ImageLightingCondition.1.0.1.md)| |string|optional|Lighting Condition ID|The type of lighting conditions captured in the image. Examples include Ultraviolet, White, Natural, etc|<code>^[\w\-\.]+:reference-data\-\-ImageLightingCondition:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ImageLightingCondition](../reference-data/ImageLightingCondition.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.LightingConditionID<br> &rarr; [ImageLightingCondition](../reference-data/ImageLightingCondition.1.0.1.md)| |string|optional|Lighting Condition ID|The type of lighting conditions used when capturing the image. Examples include Ultraviolet, White, Natural, etc|<code>^[\w\-\.]+:reference-data\-\-ImageLightingCondition:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ImageLightingCondition](../reference-data/ImageLightingCondition.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Magnification| |number|optional|Magnification|Magnification of the image|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|5|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
