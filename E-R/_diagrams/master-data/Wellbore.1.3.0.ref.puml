@@ -45,6 +45,7 @@ RockImage  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSample  →  VerticalMeasurement.VerticalReferenceEntityID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalReferenceEntityID
 Sample  →  SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalReferenceEntityID
+SampleImage  →  VerticalMeasurement.VerticalReferenceEntityID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
 SurveyProgram  →  VerticalMeasurement.VerticalReferenceEntityID
 TubularAssembly  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -178,6 +179,9 @@ class "RockImage" <<work-product-component>> {
 WellboreID
 }
 class "RockSampleAnalysis" <<work-product-component>> {
+WellboreID
+}
+class "SampleImage" <<work-product-component>> {
 WellboreID
 }
 class "SoilGasMonitoring" <<work-product-component>> {
