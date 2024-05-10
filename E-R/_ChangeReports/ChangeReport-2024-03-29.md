@@ -4,10 +4,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 698-sampleimage-from-rocksampleige</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2024-04-24T04:09:55+00:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
-|Commit SHA|ed7948940b7db6d8909a0a8e6206599884b2daec|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2024-04-24T04:09:55+00:00|2024-05-10T08:17:02+00:00|
+|Last changed by|Thomas Gehrmann [slb]|Thomas Gehrmann [InvitedE]|
+|Commit SHA|ed7948940b7db6d8909a0a8e6206599884b2daec|3da4c2b720f0603ab3769e14a78a3c54f8552e2c|
 
 
 # `abstract` Schemas

@@ -493,7 +493,7 @@ class MilestoneSyncRepo(object):
     @staticmethod
     def __activate_branch(repo: Repo, branch_name: str) -> Union[Head, None]:
         branch = None
-        print(f'Checking out "{branch_name}", previously: "{repo.active_branch.name}"')
+        print(f'On {repo.working_dir}: Checking out "{branch_name}", previously: "{repo.active_branch.name}"')
         for b in repo.branches:
             if b.name == branch_name:
                 branch = b
