@@ -1046,6 +1046,7 @@
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](../work-product-component/RockSampleAnalysis.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.2.0`](../work-product-component/RockSampleAnalysis.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.3.0`](../work-product-component/RockSampleAnalysis.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SampleImage:1.0.0`](../work-product-component/SampleImage.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0`](../work-product-component/SamplesAnalysesReport.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SamplesAnalysis:1.0.0`](../work-product-component/SamplesAnalysis.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0`](../work-product-component/SealedSurfaceFramework.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1170,3 +1171,4 @@
 |&rarr; [`osdu:wks:content--DdmsFootPrint:1.0.0`](../content/DdmsFootPrint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.EPC:1.0.2`](../dataset/FileCollection.EPC.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0`](../reference-data/ReferenceDataIndexTemplate.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--SampleImage:1.0.0`](../work-product-component/SampleImage.1.0.0.md)|**New schema**|DEVELOPMENT|-|

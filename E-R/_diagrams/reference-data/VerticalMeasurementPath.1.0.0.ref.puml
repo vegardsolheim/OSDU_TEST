@@ -45,6 +45,7 @@ RockImage  →  VerticalMeasurement.VerticalMeasurementPathID
 RockSample  →  VerticalMeasurement.VerticalMeasurementPathID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementPathID
 Sample  →  SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalMeasurementPathID
+SampleImage  →  VerticalMeasurement.VerticalMeasurementPathID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementPathID
 SurveyProgram  →  VerticalMeasurement.VerticalMeasurementPathID
 TubularAssembly  →  VerticalMeasurement.VerticalMeasurementPathID

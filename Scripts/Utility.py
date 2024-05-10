@@ -413,7 +413,8 @@ class Utility(object):
         return ''
 
     @staticmethod
-    def save_workbook_string_table(parent_class, xls_path: str, records: list[list[str]]) -> Tuple[bool, str]:
+    def save_workbook_string_table(parent_class, xls_path: str,
+                                   records: list[list[str]], write_file=True) -> Tuple[bool, str]:
         """Create a Workbook and fill it with a table; some constants are required from the parent_class,
         like SHEET_NAME, etc. The future content is compared with a potentially existing workbook.
         If there are no changes, the workbook is not updated to avoid git noise."""
@@ -433,7 +434,7 @@ class Utility(object):
                 ws.cell(row, i, cell_value).alignment = alignment
         if old_wb:
             old_wb.close()
-        if not write:
+        if not write or not write_file:
             return write, message
         message = Utility.__save_workbook_table(parent_class, wb, ws, xls_path)
         return write, message

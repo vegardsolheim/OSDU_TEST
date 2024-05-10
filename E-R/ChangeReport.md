@@ -1946,10 +1946,13 @@ Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-20
 Detailed report of changes _after_ [2024-03-29](./_ChangeReports/ChangeReport-2024-03-29.md).
 
 1. **Rock and Fluids**
-    1. reference-data--SampleAnalysisFamily: CoreDescription was added
-    2. reference-data--SampleAnalysisType:
+    1. [reference-data--SampleAnalysisFamily](./reference-data/SampleAnalysisFamily.1.0.0.md): CoreDescription was added
+    2. [reference-data--SampleAnalysisType](./reference-data/SampleAnalysisType.1.0.0.md):
         1. CoreDescription was added
         2. Stratigraphy.CoreDescription was deprecated, superseded by CoreDescription
+    3. [work-product-component--SampleImage](./work-product-component/SampleImage.1.0.0.md) is intended to supersede
+       work-product-component--RockSample, however, still in development mode without schema upgrade support. It
+       associates to unified Sample(s) covering the needs of rock **and** fluid samples.
 2. **Minor Changes**
     1. correct broken hyperlinks in schema documentation for
        [FileCollection.EPC](../Guides/MigrationGuides/M24.0/dataset--FileCollection.EPC.1.0.1.md) by creating a new
