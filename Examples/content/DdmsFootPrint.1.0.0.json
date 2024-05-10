@@ -2,10 +2,8 @@
   "SchemaKind": "osdu:wks:content--DdmsFootPrint:1.0.0",
   "Name": "Reservoir DDMS",
   "Description": "The data footprint declared by the Reservoir DDMS as capability.",
-  "ExtensionProperties": {
-    "Kind": "abc:xyz:CustomKind:0.0.0",
-    "Custom": "Value"
-  },
+  "ExtensionProperties": {},
+  "DdmsVersion": "DDMS Version 1.1",
   "CoveredItems": [
     {
       "WKS": "work-product-component--Activity",
@@ -18,6 +16,24 @@
       "WKS": "master-data--ActivityTemplate",
       "ContentTypes": [
         "resqml20.obj_ActivityTemplate",
+        "eml23.ActivityTemplate"
+      ]
+    }
+  ],
+  "AuthorityToContentTypes": [
+    {
+      "Authority": "Energistics RESQML",
+      "Description": "RESQML 2.0.1",
+      "ContentTypes": [
+        "resqml20.obj_Activity",
+        "resqml20.obj_ActivityTemplate"
+      ]
+    },
+    {
+      "Authority": "Energistics EML",
+      "Description": "EML 2.3",
+      "ContentTypes": [
+        "eml23.Activity",
         "eml23.ActivityTemplate"
       ]
     }

@@ -12,15 +12,18 @@
         "SchemaKind": "osdu:wks:content--DdmsFootPrint:1.0.0",
         "Name": "Reservoir DDMS",
         "Description": "The data footprint declared by the Reservoir DDMS as capability.",
-        "ExtensionProperties": {
-          "Kind": "abc:xyz:CustomKind:0.0.0",
-          "Custom": "Value"
-        }
+        "ExtensionProperties": {}
       }
     },
     {
       "type": "object",
       "properties": {
+        "DdmsVersion": {
+          "type": "string",
+          "title": "DDMS Version",
+          "description": "The version number this footprint belongs to, typically an API version.",
+          "example": "DDMS Version 1.1"
+        },
         "CoveredItems": {
           "type": "array",
           "title": "Covered Items",
@@ -65,6 +68,63 @@
             },
             "required": [
               "WKS"
+            ]
+          }
+        },
+        "AuthorityToContentTypes": {
+          "type": "array",
+          "title": "Authority to Content Types",
+          "description": "An optional association of governing authorities to content types.",
+          "example": [
+            {
+              "Authority": "Energistics RESQML",
+              "Description": "RESQML 2.0.1",
+              "ContentTypes": [
+                "resqml20.obj_Activity",
+                "resqml20.obj_ActivityTemplate"
+              ]
+            },
+            {
+              "Authority": "Energistics EML",
+              "Description": "EML 2.3",
+              "ContentTypes": [
+                "eml23.Activity",
+                "eml23.ActivityTemplate"
+              ]
+            }
+          ],
+          "items": {
+            "type": "object",
+            "title": "AuthorityItem",
+            "description": "One group-type--EntityType 'catalog' item handled by the DDMS",
+            "properties": {
+              "Authority": {
+                "type": "string",
+                "title": "Authority",
+                "description": "The authority governing the content types."
+              },
+              "Description": {
+                "type": "string",
+                "title": "Description",
+                "description": "Optional description for the authority.",
+                "x-osdu-indexing": {
+                  "type": "flattened"
+                }
+              },
+              "ContentTypes": {
+                "type": "array",
+                "title": "Content Types",
+                "description": "The content types or schemas served by the DDMS, which are associated with the OSDU WKS.",
+                "x-osdu-indexing": {
+                  "type": "flattened"
+                },
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "Authority"
             ]
           }
         }

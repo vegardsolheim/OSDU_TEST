@@ -64,9 +64,14 @@ A content schema defining which group-type--EntityType a given DDMS instance can
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|DdmsVersion| |string|optional|DDMS Version|The version number this footprint belongs to, typically an API version.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|DDMS Version 1.1|
 |_CoveredItems[]_| |_object_|_optional_|_CoveredItem_|_The data footprint of the DDMS. Fragment Description: One group-type--EntityType 'catalog' item handled by the DDMS_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_[{"WKS": "work-product-component--Activity", "ContentTypes": ["resqml20.obj_Activity", "eml23.Activity"]}, {"WKS": "master-data--ActivityTemplate", "ContentTypes": ["resqml20.obj_ActivityTemplate", "eml23.ActivityTemplate"]}]_|
 |CoveredItems[].WKS| |string|required|Well-Known-Schema|The well-known schema expressed as group-type--EntityType, which is handled by the DDMS instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |CoveredItems[].ContentTypes[]| |string|optional|Content Types|The content types or schemas served by the DDMS, which are associated with the OSDU WKS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_AuthorityToContentTypes[]_| |_object_|_optional_|_AuthorityItem_|_An optional association of governing authorities to content types. Fragment Description: One group-type--EntityType 'catalog' item handled by the DDMS_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_[{"Authority": "Energistics RESQML", "Description": "RESQML 2.0.1", "ContentTypes": ["resqml20.obj_Activity", "resqml20.obj_ActivityTemplate"]}, {"Authority": "Energistics EML", "Description": "EML 2.3", "ContentTypes": ["eml23.Activity", "eml23.ActivityTemplate"]}]_|
+|AuthorityToContentTypes[].Authority| |string|required|Authority|The authority governing the content types.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|AuthorityToContentTypes[].Description| |string|optional|Description|Optional description for the authority.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|AuthorityToContentTypes[].ContentTypes[]| |string|optional|Content Types|The content types or schemas served by the DDMS, which are associated with the OSDU WKS.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

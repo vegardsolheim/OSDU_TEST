@@ -153,6 +153,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |Kind|Cumulative Name|Indexer Hint|Comment|
 |----|----|----|----|
 |&rarr; [osdu:wks:content--DdmsFootPrint:1.0.0](content/DdmsFootPrint.1.0.0.md)|CoveredItems[]|object (default)|-|
+|&rarr; [osdu:wks:content--DdmsFootPrint:1.0.0](content/DdmsFootPrint.1.0.0.md)|AuthorityToContentTypes[]|object (default)|-|
 |&rarr; [osdu:wks:content--SeismicHistogram:1.0.0](content/SeismicHistogram.1.0.0.md)|Histograms[]|object (default)|-|
 |&rarr; [osdu:wks:content--SeismicTraceNavigation:1.0.0](content/SeismicTraceNavigation.1.0.0.md)|LineSegments[]|object (default)|-|
 
