@@ -1960,5 +1960,10 @@ Detailed report of changes _after_ [2024-03-29](./_ChangeReports/ChangeReport-20
     2. Similarly, in
        [reference-data--EncodingFormatType](../Guides/MigrationGuides/M24.0/reference-data--EncodingFormatType.1.0.0.md)
        correct the description of `reference-data--EncodingFormatType:application%2Fx-epc%2Bzip`.
-    3. Correction of URL references to OSDU platform services. This includes the update of the descriptions in 
+    3. Correction of URL references to OSDU platform services. This includes the update of the descriptions in
        [DiscoverabilityBySearch](../Guides/MigrationGuides/M24.0/reference-data--DiscoverabilityBySearch.1.0.0.md).
+
+
+# Milestone M24.1 Tag v0.27.1
+
+Detailed report of changes _after_ [2024-05-10](./_ChangeReports/ChangeReport-2024-05-10.md).
