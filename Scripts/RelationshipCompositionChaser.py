@@ -394,7 +394,7 @@ class AllEntitiesProperties(object):
     COL_WIDTH = [60, 80, 20, 40]
     SHEET_NAME = 'OSDU_Entities_Properties'
 
-    def __init__(self):
+    def __init__(self, write_file=True):
         self.__message = ''
         dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         all_records = []
@@ -406,12 +406,17 @@ class AllEntitiesProperties(object):
             latest = dep.get(Constants.SUPERSEDED_BY_LATEST) == key if dep.get(Constants.SUPERSEDED_BY) else True
             if gt in self.__GTS and os.path.isfile(fn) and latest:
                 self.__add_one_entity(fn, kind, all_records)
-        self.__saved = self.__save_workbook(all_records)
+        self.__update_required = self.__save_workbook(all_records, write_file)
+        self.__saved = self.__update_required and write_file
 
     @property
     def updated(self) -> bool:
         """Returns whether the workbook had to be saved or any error occurred."""
         return self.__saved
+
+    @property
+    def update_required(self) -> bool:
+        return self.__update_required
 
     @property
     def save_message(self) -> str:
@@ -440,9 +445,9 @@ class AllEntitiesProperties(object):
             return [kind, pd.property_name, pd.value_type, rts]
         return []
 
-    def __save_workbook(self, records: list[list[str]]) -> bool:
+    def __save_workbook(self, records: list[list[str]], write_file: bool) -> bool:
         xls_path = Constants.ALL_ENTITIES_PROPERTIES_WB_PATH
-        write, self.__message = Utility.save_workbook_string_table(AllEntitiesProperties, xls_path, records)
+        write, self.__message = Utility.save_workbook_string_table(AllEntitiesProperties, xls_path, records, write_file)
         if write:
             Logger.log_error_or_warning(self.__message)
         return write
