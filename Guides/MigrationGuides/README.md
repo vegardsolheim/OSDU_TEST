@@ -21,6 +21,7 @@ This section presents schema changes and reference value list content changes to
 * [Milestone M23.0](./M23.0/README.md)
 * [Milestone M23.1](./M23.1/README.md)
 * [Milestone M24.0](./M24.0/README.md)
+* [Milestone M24.1](./M24.1/README.md)
 
 ---
 
