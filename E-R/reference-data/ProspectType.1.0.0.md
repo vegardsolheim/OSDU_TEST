@@ -11,7 +11,8 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* **Migration Guide (M23)** [`osdu:wks:reference-data--ProspectType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--ProspectType.1.0.0.md)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ProspectType:1.1.0`](ProspectType.1.1.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--ProspectType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--ProspectType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ProspectType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ProspectType.1.0.0.md)
 * Link to &rarr; [Authoring Schema ProspectType.1.0.0.json](../../Authoring/reference-data/ProspectType.1.0.0.json)
 * Link to &rarr; [Generated Schema ProspectType.1.0.0.json](../../Generated/reference-data/ProspectType.1.0.0.json)
@@ -25,6 +26,16 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 
 
 ## Outgoing Relationships for ProspectType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![ProspectType](../_diagrams/reference-data/ProspectType.1.0.0.png)
 
@@ -119,40 +130,48 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ProspectType.1.0.0
+# Reference Values for ProspectType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ProspectType:1.1.0`.
 * Status: Published by PPDM
-* Governance: LOCAL, governed by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Prospect Type**"
-  * [PPDM Association "Prospect_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Prospect_Type)
-* The table below shows all 23 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ProspectType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProspectType.1.0.0.json).
+* The table below shows all 31 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ProspectType](../../ReferenceValues/Manifests/reference-data/OPEN/ProspectType.1.json).
 
-|`id` with prefix `namespace:reference-data--ProspectType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
+|`id` with prefix `namespace:reference-data--ProspectType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Stratigraphic.Backreef|Stratigraphic.Backreef|Backreef|-|Porous carbonate reservoir behind a reef margin.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Backreef",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Stratigraphic.Beach|Stratigraphic.Beach|Beach|-|Reservoir is sand beach on a marine margin.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Beach",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Stratigraphic.Channel|Stratigraphic.Channel|Channel|-|Reservoir is sand fill in a river channel.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Channel",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Stratigraphic.DeltaSand|Stratigraphic.DeltaSand|Delta sand|-|Reservoir is river deposits at the marine margin.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Delta",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Stratigraphic.Pinchout|Stratigraphic.Pinchout|Pinchout|-|Reservoir is porous sand tapering updip into shale.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pinchout",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Stratigraphic.PinnacleReef|Stratigraphic.PinnacleReef|Pinnacle reef|-|Isolated carbonate reef in marine shale.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Stratigraphic.ReefMargin|Stratigraphic.ReefMargin|Reef margin|-|Carbonate reef margin with updip and top seals of marine shale|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Stratigraphic.Reef|Stratigraphic.Reef|Reef|-|Porous carbonate reef|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Reef",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Stratigraphic.SandBar|Stratigraphic.SandBar|Sand bar|-|Reservoir is sand bar deposited in a river.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|https://en.wikipedia.org/wiki/Petroleum_trap#Stratigraphic_trap|-|
-|Stratigraphic.StackedPay|Stratigraphic.StackedPay|Stacked pay|-|Multiple hydrocarbon reservoir zones in a thick vertical section.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Stratigraphic.TurbiditeSand|Stratigraphic.TurbiditeSand|Turbidite sand|-|Reservoir is sand moved by gravity flow down the continental margin and deposited as a sand lens in the basin.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Turbidite",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Stratigraphic.Unconformity|Stratigraphic.Unconformity|Unconformity|-|Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Unconformity",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap|-|
-|Structural.Anticline|Structural.Anticline|Anticline|-|Reservoir is convex-upward sequence of porous rocks capped by a seal (impermeable rock).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Anticline",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Structural.FaultPlane|Structural.FaultPlane|Fault plane|-|Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Structural.SaltDome|Structural.SaltDome|Salt dome|-|Porous rocks deformed and sealed by a salt diapir moving upward through the strata.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Structural.Subsalt|Structural.Subsalt|Subsalt|-|Reservoir is tilted or deformed porous sediments beneath a salt layer.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Subsalt",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|StructuralStratigraphic.FaultImbricate|StructuralStratigraphic.FaultImbricate|Fault imbricate|-|Porous reservoir capped by top seal and laterally truncated by sealing fault.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|https://project.geo.msu.edu/geogmich/pinnacle_reefs_II.html|-|
-|StructuralStratigraphic.HybridTrap|StructuralStratigraphic.HybridTrap|Hybrid trap|-|Prospect involves more than one trapping constraint.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|StructuralStratigraphic.Hybrid|~~StructuralStratigraphic.Hybrid~~|~~Hybrid trap~~|~~-~~|~~DEPRECATED: Please use Code=&quot;StructuralStratigraphic.HybridTrap&quot; with Name=&quot;Hybrid trap&quot; instead. Prospect involves more than one trapping constraint.~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Hybrid&nbsp;trap",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-20T14:05:30+00:00~~|~~-~~|~~True~~|
-|Unconventional.HydrodynamicTrap|Unconventional.HydrodynamicTrap|Hydrodynamic|-|Hydrocarbons trapped by a flowing aquifer in reservoir.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Hydrodynamic&nbsp;trap",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Unconventional.Hydrodynamic|~~Unconventional.Hydrodynamic~~|~~Hydrodynamic~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Unconventional.HydrodynamicTrap&quot; with Name=&quot;Hydrodynamic&quot; instead. Hydrocarbons trapped by a flowing aquifer in reservoir.~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Hydrodynamic&nbsp;trap",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-20T14:05:30+00:00~~|~~-~~|~~True~~|
-|Unconventional.Shale|Unconventional.Shale|Shale|-|Hydrocarbon-bearing shale requiring specialized unconventional completion methods.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Shale",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
-|Unconventional.TightSand|Unconventional.TightSand|Tight sand|-|Very low porosity sand requiring specialized unconventional completion methods.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T14:05:30+00:00|-|-|
+|Stratigraphic.Backreef|Stratigraphic.Backreef|Backreef|-|Porous carbonate reservoir behind a reef margin.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Stratigraphic.Beach|Stratigraphic.Beach|Beach|-|Reservoir is sand beach on a marine margin.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Stratigraphic.Channel|Stratigraphic.Channel|Channel|-|Reservoir is sand fill in a river channel.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Stratigraphic.DeltaSand|Stratigraphic.DeltaSand|Delta sand|-|Reservoir is river deposits at the marine margin.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Delta",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|-|
+|Stratigraphic.Pinchout|Stratigraphic.Pinchout|Pinchout|-|Reservoir is porous sand tapering updip into shale.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Stratigraphic.PinnacleReef|Stratigraphic.PinnacleReef|Pinnacle reef|-|Isolated carbonate reef in marine shale.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Stratigraphic.ReefMargin|Stratigraphic.ReefMargin|Reef margin|-|Carbonate reef margin with updip and top seals of marine shale|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Stratigraphic.Reef|Stratigraphic.Reef|Reef|-|Porous carbonate reef|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Stratigraphic.SandBar|Stratigraphic.SandBar|Sand bar|-|Reservoir is sand bar deposited in a river.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|https://en.wikipedia.org/wiki/Petroleum_trap#Stratigraphic_trap|-|
+|Stratigraphic.StackedPay|Stratigraphic.StackedPay|Stacked pay|-|Multiple hydrocarbon reservoir zones in a thick vertical section.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Stratigraphic.TurbiditeSand|Stratigraphic.TurbiditeSand|Turbidite sand|-|Reservoir is sand moved by gravity flow down the continental margin and deposited as a sand lens in the basin.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Turbidite",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|-|
+|Stratigraphic.Unconformity|Stratigraphic.Unconformity|Unconformity|-|Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|https://en.wikipedia.org/wiki/Petroleum_trap#Salt_dome_trap|-|
+|Structural.Anticline|Structural.Anticline|Anticline|-|Reservoir is convex-upward sequence of porous rocks capped by a seal (impermeable rock).|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Structural.Duplex|Structural.Duplex|Duplex|-|A principal trapping feature is a volume of rock bound by thrust faults below and above.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Structural.FaultPlane|Structural.FaultPlane|Fault plane|-|Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Structural.Horst|Structural.Horst|Horst|-|A principal trapping feature is a raised fault block bounded by normal faults.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Structural.NormalFault|Structural.NormalFault|Normal fault|-|A principal trapping feature a high-angle fault where the hanging wall moved downward relative to the footwall.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Structural.SaltDome|Structural.SaltDome|Salt dome|-|Porous rocks deformed and sealed by a salt diapir moving upward through the strata.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Structural.SaltWall|Structural.SaltWall|Salt wall|-|The trap is provided by the margin of a salt dome.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Structural.StrikeSlipFault|Structural.StrikeSlipFault|Strike slip fault|-|A principal trapping feature is a fault surface that is usually near vertical; the opposing sides have moved left or right with very little vertical motion.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Structural.Subsalt|Structural.Subsalt|Subsalt|-|Reservoir is tilted or deformed porous sediments beneath a salt layer.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Structural.Syncline|Structural.Syncline|Syncline|-|A principal trapping feature is a fold with younger layers closer to the center of the structure.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Structural.ThrustFault|Structural.ThrustFault|Thrust fault|-|A principal trapping feature is a low-angle fault with older rocks pushed above younger rocks.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Structural.ThrustSheet|Structural.ThrustSheet|Thrust sheet|-|A principal trapping feature is a large sheetlike body of rock that has moved a long distance (several km) above a thrust fault.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|StructuralStratigraphic.FaultImbricate|StructuralStratigraphic.FaultImbricate|Fault imbricate|-|Porous reservoir capped by top seal and laterally truncated by sealing fault.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|https://project.geo.msu.edu/geogmich/pinnacle_reefs_II.html|-|
+|StructuralStratigraphic.HybridTrap|StructuralStratigraphic.HybridTrap|Hybrid trap|-|Prospect involves more than one trapping constraint.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|StructuralStratigraphic.Hybrid|~~StructuralStratigraphic.Hybrid~~|~~Hybrid trap~~|~~-~~|~~DEPRECATED: Please use Code=&quot;StructuralStratigraphic.HybridTrap&quot; with Name=&quot;Hybrid trap&quot; instead. Prospect involves more than one trapping constraint.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2024-01-26T21:03:13+00:00~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Hybrid&nbsp;trap",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]~~|~~-~~|~~True~~|
+|Unconventional.HydrodynamicTrap|Unconventional.HydrodynamicTrap|Hydrodynamic|-|Hydrocarbons trapped by a flowing aquifer in reservoir.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Hydrodynamic&nbsp;trap",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|-|
+|Unconventional.Hydrodynamic|~~Unconventional.Hydrodynamic~~|~~Hydrodynamic~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Unconventional.HydrodynamicTrap&quot; with Name=&quot;Hydrodynamic&quot; instead. Hydrocarbons trapped by a flowing aquifer in reservoir.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2024-01-26T21:03:13+00:00~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Hydrodynamic&nbsp;trap",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]~~|~~-~~|~~True~~|
+|Unconventional.Shale|Unconventional.Shale|Shale|-|Hydrocarbon-bearing shale requiring specialized unconventional completion methods.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
+|Unconventional.TightSand|Unconventional.TightSand|Tight sand|-|Very low porosity sand requiring specialized unconventional completion methods.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-01-26T21:03:13+00:00|-|-|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -163,12 +182,23 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md) | GeoTypeID | one |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectTypeID | one |  |
+| Referred to by | [Prospect.1.1.0](../master-data/Prospect.1.1.0.md) | ProspectTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# ProspectType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -176,8 +206,6 @@ A kind of potential trap that must be evaluated by drilling to determine whether
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectTypeID | one |  |
-| Referred to by | [Prospect.1.1.0](../master-data/Prospect.1.1.0.md) | ProspectTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

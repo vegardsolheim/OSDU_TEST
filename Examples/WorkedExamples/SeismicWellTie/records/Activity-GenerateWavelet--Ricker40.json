@@ -64,7 +64,7 @@
       {
         "Title": "Wavelet Number of Samples",
         "Selection": "Default from ActivityTemplate",
-        "DataQuantityParameter": 256,
+        "IntegerQuantityParameter": 256,
         "ParameterKindID": "partition-id:reference-data--ParameterKind:Integer:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
@@ -72,7 +72,7 @@
         "Title": "Wavelet Sample Interval",
         "Selection": "Selected by end-user",
         "DataQuantityParameter": 0.5,
-        "ParameterKindID": "partition-id:reference-data--ParameterKind:Integer:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:",
         "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:ms:"
       },
@@ -84,14 +84,14 @@
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
-        "Title": "Output Wavelet",
+        "Title": "Output Ricker Wavelet WellLog",
         "Selection": "Selected by end-user",
         "DataObjectParameter": "partition-id:work-product-component--WellLog:Ricker40:",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
       },
       {
-        "Title": "Output Wavelet Curve Name",
+        "Title": "Output Ricker Wavelet Curve Name",
         "Selection": "Selected by end-user",
         "StringParameter": "Ricker40:",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",

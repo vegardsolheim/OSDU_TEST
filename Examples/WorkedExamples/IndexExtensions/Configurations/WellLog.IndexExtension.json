@@ -1,5 +1,5 @@
 {
-  "id": "partition-id:reference-data--IndexPropertyPathConfiguration:work-product-component--WellLog:1.",
+  "id": "partition-id:reference-data--IndexPropertyPathConfiguration:work-product-component--WellLog:1",
   "kind": "osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0",
   "acl": {
     "owners": [
@@ -40,7 +40,7 @@
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:RegulatoryName:$",
                 "^[\\w\\-\\.]+:reference-data--AliasNameType:ShortName:$"
               ],
-              "RelatedConditionProperty": "NameAliases[].AliasNameTypeID",
+              "RelatedConditionProperty": "data.NameAliases[].AliasNameTypeID",
               "ValuePath": "NameAliases[].AliasName"
             }
           },
@@ -51,7 +51,7 @@
               "RelatedObjectID": "data.WellboreID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.VirtualProperties.DefaultName"
+              "ValuePath": "VirtualProperties.DefaultName"
             }
           },
           {
@@ -73,7 +73,7 @@
         "Paths": [
           {
             "ValueExtraction": {
-              "ValuePath": "data.TechnicalAssurances[].Reviewers[].Name"
+              "ValuePath": "TechnicalAssurances[].Reviewers[].Name"
             }
           }
         ],
@@ -90,7 +90,7 @@
               "RelatedObjectID": "data.TechnicalAssurances[].Reviewers[].OrganisationID"
             },
             "ValueExtraction": {
-              "ValuePath": "data.OrganisationName"
+              "ValuePath": "OrganisationName"
             }
           }
         ],

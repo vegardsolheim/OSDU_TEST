@@ -1,0 +1,70 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "LOCAL",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/DowntimeReasonType.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Downtime Reason Type",
+  "description": "Identifies the \"What\" condition of the downtime event; i.e. what general type of activity or issue was involved? The downtime reason codes are grouped into Planned and Unplanned categories",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Planned": {
+          "type": "boolean",
+          "title": "Planned",
+          "description": "Boolean property identifying if the reason activity was planned, or unplanned. A value of true indicates that the activity was planned, otherwise a value of false indicates it was unplanned",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "Controllable": {
+          "type": "boolean",
+          "title": "Controllable",
+          "description": "Boolean property identifying if the reason activity was controllable, or uncontrollable. A value of true indicates that the activity was controllable, otherwise a value of false indicates it was uncontrollable",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "DowntimeComponentIDs": {
+          "type": "array",
+          "title": "Downtime Components",
+          "description": "Downtime components for which this downtime reason is valid for.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DowntimeComponentType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        }
+      },
+      "required": [
+        "Planned",
+        "Controllable",
+        "DowntimeComponentIDs"
+      ]
+    }
+  ]
+}

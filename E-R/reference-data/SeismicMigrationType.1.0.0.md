@@ -26,6 +26,16 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 
 ## Outgoing Relationships for SeismicMigrationType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SeismicMigrationType](../_diagrams/reference-data/SeismicMigrationType.1.0.0.png)
 
 
@@ -119,34 +129,33 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicMigrationType.1.0.1
+# Reference Values for SeismicMigrationType
 
-* **Note:** The example records refer to a newer schema version SeismicMigrationType.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--SeismicMigrationType:1.0.1`.
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Seismic Migration Type**", PPDM List Name "**Seismic Migration Method**", PPDM Table Name "**R_SEIS_PROC_STEP_TYPE**"
-  * [PPDM Association "Seismic_Migration_Method" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Migration_Method)
 * The table below shows all 16 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicMigrationType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicMigrationType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [SeismicMigrationType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicMigrationType.1.json).
 
 |`id` with prefix `namespace:reference-data--SeismicMigrationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|DepthMig-Kirch|~~DepthMig-Kirch~~|~~DepthMig-Kirch~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PoststackDepthKirchhoff&quot; with Name=&quot;Poststack depth - Kirchhoff&quot; instead. Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:57:04+00:00~~|~~True~~|
-|DepthMig|~~DepthMig~~|~~DepthMig~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PoststackDepth&quot; with Name=&quot;Poststack depth&quot; instead. Imaging with lateral velocity gradients applied to stacked traces~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:57:04+00:00~~|~~True~~|
-|PoststackDepthKirchhoff|PoststackDepthKirchhoff|Poststack depth - Kirchhoff|-|Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:57:04+00:00|-|
-|PoststackDepth|PoststackDepth|Poststack depth|-|Imaging with lateral velocity gradients applied to stacked traces|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:57:04+00:00|-|
-|PoststackTimeKirchhoff|PoststackTimeKirchhoff|Poststack time - Kirchhoff|-|Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:57:04+00:00|-|
-|PoststackTime|PoststackTime|Poststack time|-|Imaging with approximately flat earth assumption applied to stacked traces|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:57:04+00:00|-|
-|PrestackDepthKirchhoff|PrestackDepthKirchhoff|Prestack depth - Kirchhoff|-|Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:57:04+00:00|-|
-|PrestackDepth|PrestackDepth|Prestack depth|-|Imaging with lateral velocity gradients applied to gathers|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:57:04+00:00|-|
-|PrestackTimeKirchhoff|PrestackTimeKirchhoff|Prestack time - Kirchhoff|-|Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:57:04+00:00|-|
-|PrestackTime|PrestackTime|Prestack time|-|Imaging with approximately flat earth assumption applied to gathers|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:57:04+00:00|-|
-|PSDM-Kirch|~~PSDM-Kirch~~|~~PSDM-Kirch~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PrestackDepthKirchhoff&quot; with Name=&quot;Prestack depth - Kirchhoff&quot; instead. Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:57:04+00:00~~|~~True~~|
-|PSDM|~~PSDM~~|~~PSDM~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PrestackDepth&quot; with Name=&quot;Prestack depth&quot; instead. Imaging with lateral velocity gradients applied to gathers~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:57:04+00:00~~|~~True~~|
-|PSTM-Kirch|~~PSTM-Kirch~~|~~PSTM-Kirch~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PrestackTimeKirchhoff&quot; with Name=&quot;Prestack time - Kirchhoff&quot; instead. Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:57:04+00:00~~|~~True~~|
-|PSTM|~~PSTM~~|~~PSTM~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PrestackTime&quot; with Name=&quot;Prestack time&quot; instead. Imaging with approximately flat earth assumption applied to gathers~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:57:04+00:00~~|~~True~~|
-|TimeMig-Kirch|~~TimeMig-Kirch~~|~~TimeMig-Kirch~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PoststackTimeKirchhoff&quot; with Name=&quot;Poststack time - Kirchhoff&quot; instead. Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:57:04+00:00~~|~~True~~|
-|TimeMig|~~TimeMig~~|~~TimeMig~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PoststackTime&quot; with Name=&quot;Poststack time&quot; instead. Imaging with approximately flat earth assumption applied to stacked traces~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:57:04+00:00~~|~~True~~|
+|DepthMig-Kirch|~~DepthMig-Kirch~~|~~DepthMig-Kirch~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PoststackDepthKirchhoff&quot; with Name=&quot;Poststack depth - Kirchhoff&quot; instead. Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:57:04+00:00~~|~~True~~|
+|DepthMig|~~DepthMig~~|~~DepthMig~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PoststackDepth&quot; with Name=&quot;Poststack depth&quot; instead. Imaging with lateral velocity gradients applied to stacked traces~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:57:04+00:00~~|~~True~~|
+|PoststackDepthKirchhoff|PoststackDepthKirchhoff|Poststack depth - Kirchhoff|-|Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:57:04+00:00|-|
+|PoststackDepth|PoststackDepth|Poststack depth|-|Imaging with lateral velocity gradients applied to stacked traces|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:57:04+00:00|-|
+|PoststackTimeKirchhoff|PoststackTimeKirchhoff|Poststack time - Kirchhoff|-|Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:57:04+00:00|-|
+|PoststackTime|PoststackTime|Poststack time|-|Imaging with approximately flat earth assumption applied to stacked traces|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:57:04+00:00|-|
+|PrestackDepthKirchhoff|PrestackDepthKirchhoff|Prestack depth - Kirchhoff|-|Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:57:04+00:00|-|
+|PrestackDepth|PrestackDepth|Prestack depth|-|Imaging with lateral velocity gradients applied to gathers|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:57:04+00:00|-|
+|PrestackTimeKirchhoff|PrestackTimeKirchhoff|Prestack time - Kirchhoff|-|Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:57:04+00:00|-|
+|PrestackTime|PrestackTime|Prestack time|-|Imaging with approximately flat earth assumption applied to gathers|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:57:04+00:00|-|
+|PSDM-Kirch|~~PSDM-Kirch~~|~~PSDM-Kirch~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PrestackDepthKirchhoff&quot; with Name=&quot;Prestack depth - Kirchhoff&quot; instead. Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:57:04+00:00~~|~~True~~|
+|PSDM|~~PSDM~~|~~PSDM~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PrestackDepth&quot; with Name=&quot;Prestack depth&quot; instead. Imaging with lateral velocity gradients applied to gathers~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:57:04+00:00~~|~~True~~|
+|PSTM-Kirch|~~PSTM-Kirch~~|~~PSTM-Kirch~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PrestackTimeKirchhoff&quot; with Name=&quot;Prestack time - Kirchhoff&quot; instead. Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:57:04+00:00~~|~~True~~|
+|PSTM|~~PSTM~~|~~PSTM~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PrestackTime&quot; with Name=&quot;Prestack time&quot; instead. Imaging with approximately flat earth assumption applied to gathers~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:57:04+00:00~~|~~True~~|
+|TimeMig-Kirch|~~TimeMig-Kirch~~|~~TimeMig-Kirch~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PoststackTimeKirchhoff&quot; with Name=&quot;Poststack time - Kirchhoff&quot; instead. Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:57:04+00:00~~|~~True~~|
+|TimeMig|~~TimeMig~~|~~TimeMig~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PoststackTime&quot; with Name=&quot;Poststack time&quot; instead. Imaging with approximately flat earth assumption applied to stacked traces~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:57:04+00:00~~|~~True~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -156,19 +165,6 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
-| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicMigrationTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicMigrationTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | SeismicMigrationTypeID | one |  |
@@ -176,6 +172,28 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 | Referred to by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | SeismicMigrationTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | SeismicMigrationTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | SeismicMigrationTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# SeismicMigrationType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

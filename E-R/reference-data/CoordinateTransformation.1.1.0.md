@@ -11,7 +11,7 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
-* Reference value workbook [CoordinateTransformation.1.1.0.xlsx](../../ReferenceValues/Published/CoordinateTransformation.1.1.0.xlsx)
+* Reference value workbook [CoordinateTransformation.1.xlsx](../../ReferenceValues/Published/CoordinateTransformation.1.xlsx)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--CoordinateTransformation:1.0.0` &rarr; `osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../../Guides/MigrationGuides/M12/CoordinateTransformation.1.0.0.md)
 * Link to &rarr; [Authoring Schema CoordinateTransformation.1.1.0.json](../../Authoring/reference-data/CoordinateTransformation.1.1.0.json)
 * Link to &rarr; [Generated Schema CoordinateTransformation.1.1.0.json](../../Generated/reference-data/CoordinateTransformation.1.1.0.json)
@@ -50,6 +50,16 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 
 
 ## Outgoing Relationships for CoordinateTransformation
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![CoordinateTransformation](../_diagrams/reference-data/CoordinateTransformation.1.1.0.png)
 
@@ -227,13 +237,13 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CoordinateTransformation.1.1.0
+# Reference Values for CoordinateTransformation
 
 * Status: Published
 * Governance: LOCAL
 * The table below **is truncated** and shows only 100 of total 353 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CoordinateTransformation](../../ReferenceValues/Manifests/reference-data/LOCAL/CoordinateTransformation.1.1.0.json).
-* Link to the reference value workbook for &rarr; [CoordinateTransformation.1.1.0.xlsx](../../ReferenceValues/Published/CoordinateTransformation.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CoordinateTransformation](../../ReferenceValues/Manifests/reference-data/LOCAL/CoordinateTransformation.1.json).
+* Link to the reference value workbook for &rarr; [CoordinateTransformation.1.xlsx](../../ReferenceValues/Published/CoordinateTransformation.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CoordinateTransformation:`|Code|Name|Alias|Description|CoordinateTransformationType|Kind|PreferredUsage|
 |-----|-----|-----|-----|-----|-----|-----|-----|
@@ -349,15 +359,24 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | TransformationID | one |  |
-| Referred to by | [CoordinateReferenceSystem.1.1.0](CoordinateReferenceSystem.1.1.0.md) | TransformationID | one |  |
-| Referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | ConcatenatedTransformations[].TransformationID | many (as array) |  |
+| Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | Transformation.TransformationID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.1.0](CoordinateReferenceSystem.1.1.0.md) | Transformation.TransformationID | one |  |
+| Referred to by | [CoordinateTransformation.1.0.0](CoordinateTransformation.1.0.0.md) | ConcatenatedTransformations[].TransformationID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# CoordinateTransformation.1.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

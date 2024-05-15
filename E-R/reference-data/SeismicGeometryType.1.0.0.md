@@ -26,6 +26,16 @@ Standard values for the general geometrical layout of the seismic acquisition su
 
 ## Outgoing Relationships for SeismicGeometryType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SeismicGeometryType](../_diagrams/reference-data/SeismicGeometryType.1.0.0.png)
 
 
@@ -129,26 +139,25 @@ Standard values for the general geometrical layout of the seismic acquisition su
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicGeometryType.1.0.2
+# Reference Values for SeismicGeometryType
 
-* **Note:** The example records refer to a newer schema version SeismicGeometryType.1.0.2.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--SeismicGeometryType:1.0.2`.
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Geometry Type**", PPDM Table Name "**R_SEIS_DIMENSION**"
-  * [PPDM Association "Seismic_Geometry_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Geometry_Type)
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.0.2.json).
+* Link to the full reference value manifest for &rarr; [SeismicGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.json).
 
 |`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|2D|2D|2D|-|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:22:36+00:00|-|-|
-|3D.MultiAzimuth|3D.MultiAzimuth|Multi azimuth|-|3D acquisition with a design involving at least 3 narrow azimuth surveys that cover the same survey area. The data is then combined during processing.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:22:36+00:00|https://wiki.seg.org/wiki/Acquisition|-|
-|3D.NarrowAzimuth|3D.NarrowAzimuth|Narrow azimuth|-|3D acquisition where one ship tows streamers and deploys airguns.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:22:36+00:00|https://wiki.seg.org/wiki/Acquisition|-|
-|3D.ParallelGeometry|3D.ParallelGeometry|Parallel geometry|-|3D acquisition where the ship sails a series of parallel lines.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:22:36+00:00|https://wiki.seg.org/wiki/Acquisition|-|
-|3D.WideAzimuth|3D.WideAzimuth|Wide azimuth|-|3D acquisition with at least two source ships and one receiver ship are used, where one will tow streamers and one deploys the airguns. The goal is to increase the range of offsets for each source-receiver pair. This technique is commonly used for sub-salt imaging.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:22:36+00:00|https://wiki.seg.org/wiki/Acquisition|-|
-|3D|3D|3D|-|In three-dimensional (3D) reflection seismic surveying the sound detectors (numbering up to a thousand or more) are spread out over an area and the sound source is moved from location to location through the area. 3D seismic programs are generally a uniform and evenly spaced grid of lines.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:22:36+00:00|-|-|
-|4D|~~4D~~|~~4D~~|~~-~~|~~Recorded intentionally with time lapse.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:22:36+00:00~~|~~-~~|~~True~~|
-|Borehole|Borehole|Borehole|-|Receivers and/or energy sources in wellbore(s).|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:22:36+00:00|-|-|
+|2D|2D|2D|-|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:22:36+00:00|-|-|
+|3D.MultiAzimuth|3D.MultiAzimuth|Multi azimuth|-|3D acquisition with a design involving at least 3 narrow azimuth surveys that cover the same survey area. The data is then combined during processing.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:22:36+00:00|https://wiki.seg.org/wiki/Acquisition|-|
+|3D.NarrowAzimuth|3D.NarrowAzimuth|Narrow azimuth|-|3D acquisition where one ship tows streamers and deploys airguns.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:22:36+00:00|https://wiki.seg.org/wiki/Acquisition|-|
+|3D.ParallelGeometry|3D.ParallelGeometry|Parallel geometry|-|3D acquisition where the ship sails a series of parallel lines.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:22:36+00:00|https://wiki.seg.org/wiki/Acquisition|-|
+|3D.WideAzimuth|3D.WideAzimuth|Wide azimuth|-|3D acquisition with at least two source ships and one receiver ship are used, where one will tow streamers and one deploys the airguns. The goal is to increase the range of offsets for each source-receiver pair. This technique is commonly used for sub-salt imaging.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:22:36+00:00|https://wiki.seg.org/wiki/Acquisition|-|
+|3D|3D|3D|-|In three-dimensional (3D) reflection seismic surveying the sound detectors (numbering up to a thousand or more) are spread out over an area and the sound source is moved from location to location through the area. 3D seismic programs are generally a uniform and evenly spaced grid of lines.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:22:36+00:00|-|-|
+|4D|~~4D~~|~~4D~~|~~-~~|~~Recorded intentionally with time lapse.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T16:22:36+00:00~~|~~-~~|~~True~~|
+|Borehole|Borehole|Borehole|-|Receivers and/or energy sources in wellbore(s).|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:22:36+00:00|-|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -158,19 +167,6 @@ Standard values for the general geometrical layout of the seismic acquisition su
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
-| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | SeismicGeometryTypeID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | SeismicGeometryTypeID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | SeismicGeometryTypeID | one |  |
@@ -178,6 +174,28 @@ Standard values for the general geometrical layout of the seismic acquisition su
 | Referred to by | [SeismicAcquisitionSurvey.1.4.0](../master-data/SeismicAcquisitionSurvey.1.4.0.md) | SeismicGeometryTypeID | one |  |
 | Referred to by | [SeismicGeometryType.1.0.1](SeismicGeometryType.1.0.1.md) | ParentID | one |  |
 | Referred to by | [SeismicGeometryType.1.0.2](SeismicGeometryType.1.0.2.md) | ParentID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# SeismicGeometryType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

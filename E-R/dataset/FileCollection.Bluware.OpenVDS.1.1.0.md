@@ -11,13 +11,14 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: Bluware
 * Supported formats: `OVDS`
+* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0`](FileCollection.Bluware.OpenVDS.1.2.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0` &rarr; `osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.Bluware.OpenVDS.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`](../../Guides/MigrationGuides/M19/dataset--FileCollection.Bluware.OpenVDS.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.Bluware.OpenVDS.1.1.0.xlsx](../../Proposals/dataset/FileCollection.Bluware.OpenVDS.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.Bluware.OpenVDS.1.1.0.json](../../Authoring/dataset/FileCollection.Bluware.OpenVDS.1.1.0.json)
 * Link to &rarr; [Generated Schema FileCollection.Bluware.OpenVDS.1.1.0.json](../../Generated/dataset/FileCollection.Bluware.OpenVDS.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource FileCollection.Bluware.OpenVDS.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.Bluware.OpenVDS.1.1.0.json)
 * Link to &rarr; [Example Record FileCollection.Bluware.OpenVDS.1.1.0.json](../../Examples/dataset/FileCollection.Bluware.OpenVDS.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -26,6 +27,17 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 
 
 ## Outgoing Relationships for FileCollection.Bluware.OpenVDS
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFileCollection](../_diagrams/FragmentRelations/AbstractFileCollection.1.0.0.png) |
+
+</details>
 
 ![FileCollection.Bluware.OpenVDS](../_diagrams/dataset/FileCollection.Bluware.OpenVDS.1.1.0.png)
 
@@ -136,7 +148,7 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.Compression_|_[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)_|_object_|_optional_|_AbstractCompressionInfo_|_Optional compression information. Fragment Description: A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Compression.LossyCompressionIndicator|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|boolean|optional|Lossy Compression Indicator|Boolean that warns that an imperfect compression algorithm has been applied to the bulk binary data.  Details of the compression method need to be discovered from the format properties and file access methods.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.Compression.CompressionMethodTypeID<br> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.0.md)|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Compression Method Type Id|Name of a compression algorithm applied to the data as stored.|<code>^[\w\-\.]+:reference-data\-\-CompressionMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Compression.CompressionMethodTypeID<br> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.1.md)|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Compression Method Type Id|Name of a compression algorithm applied to the data as stored.|<code>^[\w\-\.]+:reference-data\-\-CompressionMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Compression.CompressionLevel|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|number|optional|Compression Level|Number indicating degree of fidelity present in bulk data resulting from compression.  Meaning of number depends on algorithm.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Compression.CompressedByteCount|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Compressed Byte Count|The byte count of the dataset in its compressed state. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|13378823127|
 |data.Compression.UncompressedByteCount|[AbstractCompressionInfo.1.1.0](../abstract/AbstractCompressionInfo.1.1.0.md)|string|optional|Uncompressed Byte Count|The byte count of the dataset prior to compression. The value type is string, but it must be convertible to a long integer.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|15032385536|
@@ -165,16 +177,16 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# FileCollection.Bluware.OpenVDS.1.1.0 Usage
+# FileCollection.Bluware.OpenVDS.1.1.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

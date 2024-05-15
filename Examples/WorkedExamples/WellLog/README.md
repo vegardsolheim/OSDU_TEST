@@ -327,7 +327,7 @@ Both CurveDescription and LogRemark are hence needed, but the terms should not b
 ## `WellLog:1.1.0`
 
 The example data sets are inspired by a TNO WellLog manifest content taken from
-[here](https://gitlab.opengroup.org/osdu/r3-data-loading/-/blob/master/4-instances/TNO/work-products/well%20logs/load_log_1013_akm11_1978_comp_las.json)
+[here](https://community.opengroup.org/osdu/data/open-test-data/-/blob/master/rc--3.0.0/4-instances/TNO/work-products/well%20logs/load_log_1.0.0_1013_akm11_1978_comp_las.json)
 . the list of curves has been augmented by hypothetical elapsed time and seismic travel time channels to demonstrate the
 new capabilities in WellLog:1.1.0.
 
@@ -374,9 +374,9 @@ curve.
 
 <details>
 
-<summary markdown="span">Example <code>"ReferenceCurveID": "DEPT"</code> depth indexed log</summary>
+<summary markdown="span">Example <code>"ReferenceCurveID": "MeasuredDepth"</code> depth indexed log</summary>
 
-<OsduImportJSON>[`"ReferenceCurveID": "DEPT"` depth indexed log](work-product-component/WellLog.in-depth.json#only.data.ReferenceCurveID)</OsduImportJSON>
+<OsduImportJSON>[`"ReferenceCurveID": "MeasuredDepth"` depth indexed log](work-product-component/WellLog.in-depth.json#only.data.ReferenceCurveID)</OsduImportJSON>
 
 ```json
 {
@@ -390,9 +390,9 @@ curve.
 
 <details>
 
-<summary markdown="span">Example <code>"ReferenceCurveID": "ETIM"</code> elapsed time indexed log</summary>
+<summary markdown="span">Example <code>"ReferenceCurveID": "ElapsedTime"</code> elapsed time indexed log</summary>
 
-<OsduImportJSON>[`"ReferenceCurveID": "ETIM"` elapsed time indexed log](work-product-component/WellLog.in-elapsed-time.json#only.data.ReferenceCurveID)</OsduImportJSON>
+<OsduImportJSON>[`"ReferenceCurveID": "ElapsedTime"` elapsed time indexed log](work-product-component/WellLog.in-elapsed-time.json#only.data.ReferenceCurveID)</OsduImportJSON>
 
 ```json
 {
@@ -406,9 +406,9 @@ curve.
 
 <details>
 
-<summary markdown="span">Example <code>"ReferenceCurveID": "TIME"</code> seismic time indexed log</summary>
+<summary markdown="span">Example <code>"ReferenceCurveID": "TravelTime"</code> seismic time indexed log</summary>
 
-<OsduImportJSON>[`"ReferenceCurveID": "TIME"` seismic time indexed log](work-product-component/WellLog.in-seismic-time.json#only.data.ReferenceCurveID)</OsduImportJSON>
+<OsduImportJSON>[`"ReferenceCurveID": "TravelTime"` seismic time indexed log](work-product-component/WellLog.in-seismic-time.json#only.data.ReferenceCurveID)</OsduImportJSON>
 
 ```json
 {
@@ -420,8 +420,29 @@ curve.
 
 </details>
 
-**TO DO - Check with Thomas if WellLog.in-seismic-time.json#L87 (original relative path), which is
-data.ReferenceCurveID, is meant for `"ReferenceCurveID": "TIME"` seismic time indexed log?**
+<details>
+
+<summary markdown="span">Curve with <code>"CurveID": "TravelTime"</code> defining the reference</summary>
+
+<OsduImportJSON>[Curve with CurveID `"CurveID": "TravelTime"` seismic time index curve](work-product-component/WellLog.in-seismic-time.json#only.data.Curves[7])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Curves": [
+      {
+        "CurveID": "TravelTime",
+        "Mnemonic": "TIME",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:TIME:",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:ms:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Two-Way%20Time:"
+      }
+    ]
+  }
+}
+```
+
+</details>
 
 #### 3. Indexing Domains other than Depth
 

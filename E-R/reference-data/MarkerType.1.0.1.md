@@ -11,7 +11,7 @@ Type of stratigraphic body for which a geologist picks a wellbore intersection d
 * First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--MarkerType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--MarkerType.1.0.1.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--MarkerType:1.0.1`](../../Guides/MigrationGuides/M23.0/reference-data--MarkerType.1.0.1.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--MarkerType:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--MarkerType.1.0.1.md)
 * **Migration Guide (M16)** [`osdu:wks:reference-data--MarkerType:1.0.0` &rarr; `osdu:wks:reference-data--MarkerType:1.0.1`](../../Guides/MigrationGuides/M16/MarkerType.1.0.0.md)
 * Link to &rarr; [Authoring Schema MarkerType.1.0.1.json](../../Authoring/reference-data/MarkerType.1.0.1.json)
@@ -26,6 +26,16 @@ Type of stratigraphic body for which a geologist picks a wellbore intersection d
 
 
 ## Outgoing Relationships for MarkerType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![MarkerType](../_diagrams/reference-data/MarkerType.1.0.1.png)
 
@@ -120,29 +130,28 @@ Type of stratigraphic body for which a geologist picks a wellbore intersection d
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for MarkerType.1.0.1
+# Reference Values for MarkerType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Wellbore Marker Type**", PPDM Table Name "**R_STRAT_TYPE**"
-  * [PPDM Association "Wellbore_Marker_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Wellbore_Marker_Type)
 * The table below shows all 12 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [MarkerType](../../ReferenceValues/Manifests/reference-data/OPEN/MarkerType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [MarkerType](../../ReferenceValues/Manifests/reference-data/OPEN/MarkerType.1.json).
 
 |`id` with prefix `namespace:reference-data--MarkerType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Biostratigraphy|Biostratigraphy|Biostratigraphy|-|A marker associated with a bio stratigraphic horizon. Biostratigraphy assigns relative ages of rock strata by using the fossil assemblages contained within them.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:09:58+00:00|-|
-|BioStratigraphy|~~BioStratigraphy~~|~~Bio Stratigraphy~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Biostratigraphy&quot; with Name=&quot;Biostratigraphy&quot; instead. A bio-stratigraphic marker. Bio-stratigraphy is the branch of stratigraphy which focuses on correlating and assigning relative ages of rock strata by using the fossil assemblages contained within them.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:09:58+00:00~~|~~True~~|
-|Chronostratigraphy|Chronostratigraphy|Chronostratigraphy|-|A marker associated with a chronostratigraphic horizon. Chronostratigraphic studies the ages of rock strata in relation to time.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:09:58+00:00|-|
-|ChronoStratigraphy|~~ChronoStratigraphy~~|~~Chrono Stratigraphy~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Chronostratigraphy&quot; with Name=&quot;Chronostratigraphy&quot; instead. A chrono-stratigraphic marker. Chrono-stratigraphy is the branch of stratigraphy that studies the ages of rock strata in relation to time.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:09:58+00:00~~|~~True~~|
-|FluidStratigraphy|FluidStratigraphy|Fluid Stratigraphy|-|A marker associated with seismic reflection related to a uniform fluid interface (e.g. oil-water contact).|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:09:58+00:00|-|
-|Lithostratigraphy|Lithostratigraphy|Lithostratigraphy|-|A marker associated with a lithostratigraphic horizon. Lithostratigraphy studies rock layers on the basis of their physical composition and structure.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:09:58+00:00|-|
-|LithoStratigraphy|~~LithoStratigraphy~~|~~Litho Stratigraphy~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Lithostratigraphy&quot; with Name=&quot;Lithostratigraphy&quot; instead. A litho-stratigraphic marker. Litho-stratigraphy is a sub-discipline of stratigraphy, the geological science associated with the study of strata or rock layers.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:09:58+00:00~~|~~True~~|
-|Magnetostratigraphy|Magnetostratigraphy|Magnetostratigraphy|-|A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:09:58+00:00|-|
-|MagnetoStratigraphy|~~MagnetoStratigraphy~~|~~Magneto Stratigraphy~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Magnetostratigraphy&quot; with Name=&quot;Magnetostratigraphy&quot; instead. A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:09:58+00:00~~|~~True~~|
-|Seismic|~~Seismic~~|~~Seismic~~|~~-~~|~~DEPRECATED: Please use Code=&quot;SequenceStratigraphy&quot; with Name=&quot;Sequence Stratigraphy&quot; instead. A seismic marker, typically based on an interpretation of seismic reflection data at a depth for well log correlation.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T08:09:58+00:00~~|~~True~~|
-|SequenceStratigraphy|SequenceStratigraphy|Sequence Stratigraphy|-|A marker in a sequence stratigraphy interpretation. Sequence stratigraphy divides sedimentary deposits into units separated by unconformity surfaces as a way to model the depositional history of a basin.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:09:58+00:00|-|
-|Unspecified|Unspecified|Unspecified|-|A general kind of seismic marker having no stratigraphic interpretation.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T08:09:58+00:00|-|
+|Biostratigraphy|Biostratigraphy|Biostratigraphy|-|A marker associated with a bio stratigraphic horizon. Biostratigraphy assigns relative ages of rock strata by using the fossil assemblages contained within them.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:09:58+00:00|-|
+|BioStratigraphy|~~BioStratigraphy~~|~~Bio Stratigraphy~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Biostratigraphy&quot; with Name=&quot;Biostratigraphy&quot; instead. A bio-stratigraphic marker. Bio-stratigraphy is the branch of stratigraphy which focuses on correlating and assigning relative ages of rock strata by using the fossil assemblages contained within them.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T16:09:58+00:00~~|~~True~~|
+|Chronostratigraphy|Chronostratigraphy|Chronostratigraphy|-|A marker associated with a chronostratigraphic horizon. Chronostratigraphic studies the ages of rock strata in relation to time.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:09:58+00:00|-|
+|ChronoStratigraphy|~~ChronoStratigraphy~~|~~Chrono Stratigraphy~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Chronostratigraphy&quot; with Name=&quot;Chronostratigraphy&quot; instead. A chrono-stratigraphic marker. Chrono-stratigraphy is the branch of stratigraphy that studies the ages of rock strata in relation to time.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T16:09:58+00:00~~|~~True~~|
+|FluidStratigraphy|FluidStratigraphy|Fluid Stratigraphy|-|A marker associated with seismic reflection related to a uniform fluid interface (e.g. oil-water contact).|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:09:58+00:00|-|
+|Lithostratigraphy|Lithostratigraphy|Lithostratigraphy|-|A marker associated with a lithostratigraphic horizon. Lithostratigraphy studies rock layers on the basis of their physical composition and structure.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:09:58+00:00|-|
+|LithoStratigraphy|~~LithoStratigraphy~~|~~Litho Stratigraphy~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Lithostratigraphy&quot; with Name=&quot;Lithostratigraphy&quot; instead. A litho-stratigraphic marker. Litho-stratigraphy is a sub-discipline of stratigraphy, the geological science associated with the study of strata or rock layers.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T16:09:58+00:00~~|~~True~~|
+|Magnetostratigraphy|Magnetostratigraphy|Magnetostratigraphy|-|A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:09:58+00:00|-|
+|MagnetoStratigraphy|~~MagnetoStratigraphy~~|~~Magneto Stratigraphy~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Magnetostratigraphy&quot; with Name=&quot;Magnetostratigraphy&quot; instead. A magneto stratigraphic marker. Magneto-stratigraphy is a geophysical correlation technique used to date sedimentary and volcanic sequences.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T16:09:58+00:00~~|~~True~~|
+|Seismic|~~Seismic~~|~~Seismic~~|~~-~~|~~DEPRECATED: Please use Code=&quot;SequenceStratigraphy&quot; with Name=&quot;Sequence Stratigraphy&quot; instead. A seismic marker, typically based on an interpretation of seismic reflection data at a depth for well log correlation.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T16:09:58+00:00~~|~~True~~|
+|SequenceStratigraphy|SequenceStratigraphy|Sequence Stratigraphy|-|A marker in a sequence stratigraphy interpretation. Sequence stratigraphy divides sedimentary deposits into units separated by unconformity surfaces as a way to model the depositional history of a basin.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:09:58+00:00|-|
+|Unspecified|Unspecified|Unspecified|-|A general kind of seismic marker having no stratigraphic interpretation.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:09:58+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -152,12 +161,27 @@ Type of stratigraphic body for which a geologist picks a wellbore intersection d
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | Markers[].MarkerTypeID | one |  |
+| Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | Markers[].MarkerTypeID | one |  |
+| Referred to by | [WellboreMarkerSet.1.2.0](../work-product-component/WellboreMarkerSet.1.2.0.md) | Markers[].MarkerTypeID | one |  |
+| Referred to by | [WellboreMarkerSet.1.2.1](../work-product-component/WellboreMarkerSet.1.2.1.md) | Markers[].MarkerTypeID | one |  |
+| Referred to by | [WellboreMarkerSet.1.3.0](../work-product-component/WellboreMarkerSet.1.3.0.md) | Markers[].MarkerTypeID | one |  |
+| Referred to by | [WellboreMarkerSet.1.4.0](../work-product-component/WellboreMarkerSet.1.4.0.md) | Markers[].MarkerTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# MarkerType.1.0.1 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -165,12 +189,6 @@ Type of stratigraphic body for which a geologist picks a wellbore intersection d
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | Markers[].MarkerTypeID | many (as array) |  |
-| Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | Markers[].MarkerTypeID | many (as array) |  |
-| Referred to by | [WellboreMarkerSet.1.2.0](../work-product-component/WellboreMarkerSet.1.2.0.md) | Markers[].MarkerTypeID | many (as array) |  |
-| Referred to by | [WellboreMarkerSet.1.2.1](../work-product-component/WellboreMarkerSet.1.2.1.md) | Markers[].MarkerTypeID | many (as array) |  |
-| Referred to by | [WellboreMarkerSet.1.3.0](../work-product-component/WellboreMarkerSet.1.3.0.md) | Markers[].MarkerTypeID | many (as array) |  |
-| Referred to by | [WellboreMarkerSet.1.4.0](../work-product-component/WellboreMarkerSet.1.4.0.md) | Markers[].MarkerTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

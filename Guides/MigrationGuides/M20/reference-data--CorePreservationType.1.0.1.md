@@ -41,7 +41,7 @@ Changes between [osdu:wks:reference-data--CorePreservationType:1.0.1](../../../E
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record CorePreservationType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.0.1.json)
+* [Manifest record CorePreservationType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/CorePreservationType.1.json)
 
 [Back to TOC](#TOC)
 

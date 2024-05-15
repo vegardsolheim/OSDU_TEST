@@ -10,6 +10,8 @@ Describes the location and attributes of a Dataspace accessible through ETP (Ene
 * Schema status: PUBLISHED
 * First deployed with milestone M12, tag v0.15.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:dataset--ETPDataspace:1.0.1`](ETPDataspace.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--ETPDataspace:1.0.0` &rarr; `osdu:wks:dataset--ETPDataspace:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--ETPDataspace.1.0.0.md)
 * Link to &rarr; Proposal workbook [ETPDataspace.1.0.0.xlsx](../../Proposals/dataset/ETPDataspace.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ETPDataspace.1.0.0.json](../../Authoring/dataset/ETPDataspace.1.0.0.json)
 * Link to &rarr; [Generated Schema ETPDataspace.1.0.0.json](../../Generated/dataset/ETPDataspace.1.0.0.json)
@@ -23,6 +25,16 @@ Describes the location and attributes of a Dataspace accessible through ETP (Ene
 
 
 ## Outgoing Relationships for ETPDataspace
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+
+</details>
 
 ![ETPDataspace](../_diagrams/dataset/ETPDataspace.1.0.0.png)
 
@@ -123,16 +135,16 @@ Describes the location and attributes of a Dataspace accessible through ETP (Ene
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# ETPDataspace.1.0.0 Usage
+# ETPDataspace.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

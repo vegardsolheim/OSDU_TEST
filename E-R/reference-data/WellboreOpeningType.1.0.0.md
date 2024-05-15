@@ -11,7 +11,8 @@ The type of Opening constructed along a Wellbore depth interval to enable flow b
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellboreOpeningType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--WellboreOpeningType:1.0.1`](WellboreOpeningType.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--WellboreOpeningType:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--WellboreOpeningType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellboreOpeningType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellboreOpeningType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreOpeningType.1.0.0.json](../../Authoring/reference-data/WellboreOpeningType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreOpeningType.1.0.0.json](../../Generated/reference-data/WellboreOpeningType.1.0.0.json)
@@ -25,6 +26,16 @@ The type of Opening constructed along a Wellbore depth interval to enable flow b
 
 
 ## Outgoing Relationships for WellboreOpeningType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![WellboreOpeningType](../_diagrams/reference-data/WellboreOpeningType.1.0.0.png)
 
@@ -128,22 +139,26 @@ The type of Opening constructed along a Wellbore depth interval to enable flow b
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellboreOpeningType.1.0.0
+# Reference Values for WellboreOpeningType
 
-* Status: Published
-* Governance: OPEN
-* The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellboreOpeningType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreOpeningType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellboreOpeningType.1.0.0.xlsx](../../ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx).
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--WellboreOpeningType:1.0.1`.
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Reservoir Contact Type**", PPDM Table Name "**R_PERFORATION_METHOD**"
+* The table below shows all 9 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellboreOpeningType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreOpeningType.1.json).
 
-|`id` with prefix `namespace:reference-data--WellboreOpeningType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|NameAlias|
+|`id` with prefix `namespace:reference-data--WellboreOpeningType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|OpenHole|OpenHole|Open Hole|-|Where the production casing is set above the reservoir with no cemented casing set through the reservoir interval. Open Hole completion achieves direct communication with the wellbore wall/reservoir to the production tubing (lower completion).|OpenHole|OSDU|Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.|2023-02-13T15:50:51+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Barefoot"<br>&nbsp;&nbsp;}<br>]|
-|Perforated|Perforated|Perforated|-|Opening created from explosive perforating through pipe. Perforating is the process of piercing the casing wall and the cement behind it to provide openings through which formation fluids may enter the borehole.|Perforated|OSDU|Workbook Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 435431d9.|2023-02-07T08:24:48+00:00|-|
-|Screen|Screen|Screen|-|Mechanical Opening created from installation of a screen along the reservoir interval.|Screen|OSDU|Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.|2023-02-13T15:50:51+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Wire&nbsp;Wrap&nbsp;Screen"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WWS"<br>&nbsp;&nbsp;}<br>]|
-|SlidingSleeve|SlidingSleeve|Sliding Sleeve|-|Mechanical Opening created from installation of a sliding sleeve in the production tubing which can be opened (or closed) thus creating a flowpath  to the surface.|SlidingSleeve|OSDU|Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.|2023-02-13T15:50:51+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sliding&nbsp;Side&nbsp;Door"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SSD"<br>&nbsp;&nbsp;}<br>]|
-|Slotted|Slotted|Slotted Liner|-|Mechanical Opening created from installation of slotted liner along the reservoir interval. The slots allow hydraulic communication between the reservoir and the production tubing. This type includes holed or preperforated liner.|Slotted|OSDU|Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.|2023-02-13T15:50:51+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Preperforated"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Holed"<br>&nbsp;&nbsp;}<br>]|
-|TubingPunch|TubingPunch|Tubing Punch|-|Tubing punches enable circulation to be achieved between tubing and an annulus open to the reservoir.|TubingPunch|OSDU|Workbook ReferenceValues/Published/WellboreOpeningType.1.0.0.xlsx; commit SHA 07fec0ef.|2023-02-13T15:50:51+00:00|-|
+|OpenHole|OpenHole|Open Hole|-|There is no cemented casing though the reservoir interval.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Barefoot",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-02-06T15:17:49+00:00|-|
+|Perforated|~~Perforated~~|~~Perforated~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Perforation&quot; with Name=&quot;Perforation&quot; instead. Opening created from explosive perforating through pipe. Perforating is the process of piercing the casing wall and the cement behind it to provide openings through which formation fluids may enter the borehole.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2024-02-06T15:17:49+00:00~~|~~True~~|
+|Perforation|Perforation|Perforation|-|Connections between the reservoir and the wellbore are created by a device that creates holes in the casing.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-02-06T15:17:49+00:00|-|
+|Preperforated|Preperforated|Pre-perforated|-|A section of liner or tubing with holes or slots that were made before being placed in the well.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Holed",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"slotted",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-02-06T15:17:49+00:00|-|
+|Punch|Punch|Punch|-|A hole created one at a time in the casing or tubing.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-02-06T15:17:49+00:00|-|
+|Screen|~~Screen~~|~~Screen~~|~~-~~|~~Mechanical opening created from installation of a screen along the reservoir interval.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2024-02-06T15:17:49+00:00~~|~~True~~|
+|SlidingSleeve|~~SlidingSleeve~~|~~Sliding Sleeve~~|~~-~~|~~Mechanical Opening created from installation of a sliding sleeve in the production tubing which can be opened (or closed) thus creating a flowpath  to the surface.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2024-02-06T15:17:49+00:00~~|~~True~~|
+|Slotted|~~Slotted~~|~~Slotted Liner~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Preperforated&quot; with Name=&quot;Pre-perforated&quot; instead. Mechanical Opening created from installation of slotted liner along the reservoir interval. The slots allow hydraulic communication between the reservoir and the production tubing. This type includes holed or preperforated liner.~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sliding&nbsp;Side&nbsp;Door",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SSD",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2024-02-06T15:17:49+00:00~~|~~True~~|
+|TubingPunch|~~TubingPunch~~|~~Tubing Punch~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Punch&quot; with Name=&quot;Punch&quot; instead. Tubing punches enable circulation to be achieved between tubing and an annulus open to the reservoir.~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Wire&nbsp;Wrap&nbsp;Screen",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WWS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2024-02-06T15:17:49+00:00~~|~~True~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -153,12 +168,23 @@ The type of Opening constructed along a Wellbore depth interval to enable flow b
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [WellboreOpening.1.1.0](../master-data/WellboreOpening.1.1.0.md) | WellboreOpeningTypeID | one |  |
+| Referred to by | [WellboreOpening.1.2.0](../master-data/WellboreOpening.1.2.0.md) | WellboreOpeningTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WellboreOpeningType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -166,8 +192,6 @@ The type of Opening constructed along a Wellbore depth interval to enable flow b
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellboreOpening.1.1.0](../master-data/WellboreOpening.1.1.0.md) | WellboreOpeningTypeID | one |  |
-| Referred to by | [WellboreOpening.1.2.0](../master-data/WellboreOpening.1.2.0.md) | WellboreOpeningTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

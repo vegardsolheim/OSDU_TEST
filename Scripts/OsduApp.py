@@ -8,7 +8,7 @@ import git
 import datetime
 from tzlocal import get_localzone
 from git import GitCommandError
-from typing import Tuple, Union
+from typing import Union
 
 from Scripts.ProposalGenerator import ProposalGenerator, Arguments
 from Scripts.Constants import Constants
@@ -20,7 +20,7 @@ from Scripts.ErAnalyzer import ErAnalyzer, ErAnalyzerArguments
 from Scripts.Progress import Progress
 from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.EntityDependencies import EntityDependencies
-from Scripts.UserGuide import ValidateInternalLinks, Glossary, UsageGuide
+from Scripts.UserGuide import ValidateHyperLinks, Glossary, UsageGuide
 from Scripts.Utility import Utility
 from Scripts.MarkdownJsonFragmentMerger import MarkdownJsonFragmentMerger
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
@@ -28,11 +28,14 @@ from Scripts.PreferredSchemaVersion import PreferredSchemaVersion
 from Scripts.ReferenceDataOrphanCheck import ReferenceDataOrphanCheck
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, SchemaUpgradeReferenceCatalog
 from Scripts.SchemaUpgradeConfigurationTester import SchemaUpgradeTester
-from Scripts.ManifestGenerator import ManifestGenerator, WorkbookReader
+from Scripts.ManifestGenerator import ManifestGenerator
 from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.DomainManagement import EntityDomainAssignments, DomainDescriptions
 from Scripts.OsduSpellChecker import OsduSpellChecker
+from Scripts.CommunityRepo import CommunityRepo, MilestoneSyncRepo
+from Scripts.ReferenceValueExamples import ReferenceValueExamples
+from Scripts.RelationshipCompositionChaser import AllEntitiesProperties
 
 
 class PairedRepos(object):
@@ -41,6 +44,7 @@ class PairedRepos(object):
     RV_REPO = 'ReferenceValueRepo'
     BRANCH_PAIRS = 'BranchPairs'
     COMMUNITY = 'CommunityMirror'
+    SYNC_COMMUNITY = 'CommunitySyncMirror'
 
     def __init__(self):
         self.PATH = os.path.join(Constants.SCHEMA_ROOT, self.PR_SETUP)
@@ -71,6 +75,14 @@ class PairedRepos(object):
             self.setup[self.COMMUNITY] = community
             self.save()
 
+    def get_community_sync_mirror(self) -> Union[str, None]:
+        return self.setup.get(self.SYNC_COMMUNITY)
+
+    def set_community_sync_mirror(self, sync_community: Union[str, None]):
+        if sync_community is not None:
+            self.setup[self.SYNC_COMMUNITY] = sync_community
+            self.save()
+
     def save(self):
         Utility.save_json(self.setup, self.PATH, True)
 
@@ -82,7 +94,6 @@ class HintsDialog(wx.Dialog):
                ItemsRequiringUpdates.DOCUMENTATION_MDS: True}
 
     def __init__(self, parent):
-        # items_requiring_updates = ItemsRequiringUpdates
         title = 'Schema Generation Status'
         size = wx.Size(550, 180)
         super().__init__(parent=parent, title=title,
@@ -132,7 +143,7 @@ class HintsDialog(wx.Dialog):
                      (label_dc, 1, wx.RIGHT), (self.text_dc, 1, wx.EXPAND)])
         # fgs.AddGrowableRow(2, 1)
         fgs.AddGrowableCol(1, 1)
-        panel_sizer.Add(fgs, border=5, flag = wx.ALL|wx.EXPAND)
+        panel_sizer.Add(fgs, border=5, flag=wx.ALL | wx.EXPAND)
         # complete
         self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
         self.panel.SetSizer(panel_sizer)
@@ -150,6 +161,92 @@ class HintsDialog(wx.Dialog):
     def update_actions():
         for key in HintsDialog.ACTIONS.keys():
             HintsDialog.ACTIONS[key] = ItemsRequiringUpdates.get_action_state(key)
+
+
+class NewMilestone(wx.Dialog):
+    def __init__(self, parent: wx.Panel, repo: CommunityRepo):
+        self.repo = repo
+        ti = repo.last_milestone_tag()
+        last_milestone = f'Name: {ti.milestone} Tag: {ti.tag_name}'
+        self.milestone_name, self.milestone_tag = self.repo.next_milestone_default(None)
+        title = 'New Milestone type required'
+        size = wx.Size(350, 230)
+        super().__init__(parent=parent, title=title,
+                         size=size,
+                         style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
+        self.SetMinSize(size)
+        self.panel = wx.Panel(self)
+        self.buttonOk = wx.Button(self, wx.ID_OK)
+        self.buttonCancel = wx.Button(self, wx.ID_CANCEL)
+        self.sizerB = wx.StdDialogButtonSizer()
+        self.sizerB.AddButton(self.buttonOk)
+        self.sizerB.AddButton(self.buttonCancel)
+        self.sizerB.Realize()
+        self.sizer = wx.BoxSizer(wx.VERTICAL)
+        panel_sizer = wx.BoxSizer(wx.VERTICAL)
+        # Milestone-type Combo
+        bs0 = wx.BoxSizer(wx.HORIZONTAL)
+        label_name = wx.StaticText(self.panel, label="Milestone Name:", style=wx.ALIGN_RIGHT)
+        l_size = label_name.GetSize()
+        style = 0 if OsduApp.on_windows() else wx.CB_READONLY
+        combo = wx.Choice(self.panel, choices=Constants.MILESTONE_TYPES, style=style, name='MilestoneType')
+        self.milestone_type = Constants.MILESTONE_TYPES[0]
+        combo.SetSelection(0)
+        bs0.Add(combo, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs0, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        combo.Bind(wx.EVT_CHOICE, self.__on_milestone_type_select)
+        # Milestone Last
+        bs1 = wx.BoxSizer(wx.HORIZONTAL)
+        label_last = wx.StaticText(self.panel, label="Last Milestone:", style=wx.ALIGN_RIGHT, size=l_size)
+        bs1.Add(label_last, 1, wx.EXPAND | wx.ALL, 5)
+        self.last_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=last_milestone, pos=wx.DefaultPosition,
+                                         style=wx.SUNKEN_BORDER | wx.TE_READONLY)
+        bs1.Add(self.last_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs1, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
+        # Milestone Name
+        bs2 = wx.BoxSizer(wx.HORIZONTAL)
+        bs2.Add(label_name, 1, wx.EXPAND | wx.ALL, 5)
+        self.nam_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.milestone_name, pos=wx.DefaultPosition,
+                                        style=wx.SUNKEN_BORDER | wx.TE_READONLY)
+        bs2.Add(self.nam_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs2, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
+        label_tag = wx.StaticText(self.panel, label="Milestone Tag:", style=wx.ALIGN_RIGHT, size=l_size)
+        bs3 = wx.BoxSizer(wx.HORIZONTAL)
+        bs3.Add(label_tag, 1, wx.EXPAND | wx.ALL, 5)
+        self.tag_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.milestone_tag, pos=wx.DefaultPosition,
+                                        style=wx.SUNKEN_BORDER | wx.TE_READONLY)
+        bs3.Add(self.tag_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+        panel_sizer.Add(bs3, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
+        self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
+        self.panel.SetSizer(panel_sizer)
+        self.sizer.Add(self.sizerB, border=5, flag=wx.ALIGN_RIGHT | wx.ALL)
+        self.SetSizer(self.sizer)
+
+    def __on_milestone_type_select(self, event):
+        self.milestone_type = Constants.MILESTONE_TYPES[event.EventObject.CurrentSelection]
+        self.milestone_name, self.milestone_tag = self.repo.next_milestone_default(self.milestone_type)
+        print(f'Got {self.milestone_type}:  Updating {self.milestone_name} {self.milestone_tag}')
+        self.nam_txt_ctrl.ChangeValue(self.milestone_name)
+        self.tag_txt_ctrl.ChangeValue(self.milestone_tag)
+
+    @staticmethod
+    def launch(parent: wx.Panel, repo: CommunityRepo) -> bool:
+        popup = not Utility.milestone_status()
+        ti = repo.last_milestone_tag()
+        popup = popup or ti.tag_name != Utility.last_saved_milestone_tag()
+        if popup:
+            with NewMilestone(parent, repo) as dlg:
+                if dlg.ShowModal() == wx.ID_OK:
+                    if dlg.milestone_name and dlg.milestone_tag:
+                        Utility.save_milestone_status(dlg.milestone_type,
+                                                      dlg.milestone_name, dlg.milestone_tag,
+                                                      ti.milestone, ti.tag_name, ti.date)
+                        return True
+            return False
+        return True
 
 
 class ProposalSelector(wx.Dialog):
@@ -287,6 +384,7 @@ class ProposalSelector(wx.Dialog):
 class OsduApp(wx.Frame):
     ARGUMENTS = None
     __ENABLE_BRANCH_REPORT = False
+
     def __init__(self):
         self.__start_date = datetime.datetime.now(datetime.timezone.utc)
         self.action_to_checkbox = {}
@@ -294,6 +392,7 @@ class OsduApp(wx.Frame):
         self.schema_repo_branch = None
         self.schema_branch_combo = None
         self.community = None
+        self.milestone_sync_repo = None
         min_size = wx.Size(970, 650)
         self.paired_repos = PairedRepos()
         community_repo = self.paired_repos.get_community_mirror()
@@ -330,6 +429,11 @@ class OsduApp(wx.Frame):
         self.__guide_examples_gauge(size)
         self.__upgrade_resources_gauge(size)
         self.__log_window()
+        repo = CommunityRepo()
+        if repo.ok:
+            ok = NewMilestone.launch(self.panel, repo)
+            if not ok:
+                exit('The next milestone type must be set. Exit')
 
     @staticmethod
     def on_windows() -> bool:
@@ -443,8 +547,7 @@ class OsduApp(wx.Frame):
     def __setup_function_menu(self, menu_bar: wx.MenuBar):
         functions_menu = wx.Menu()
         label = 'Report Orphan Types'
-        c_hlp = 'Report types, which are not referred to by any other type. ' \
-                'Unused reference-data types are considered real orphans.'
+        c_hlp = 'Report types, which are not explicitly referred to by any other type.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__on_report_orphans,
                                                f'Function "{label}"\n{c_hlp}')
@@ -457,7 +560,12 @@ class OsduApp(wx.Frame):
         label = 'Validate Internal Links'
         c_hlp = 'Look for broken hyperlinks in the repository.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
-        self.__populate_widget_function_lookup(m_widget, ValidateInternalLinks().validate,
+        self.__populate_widget_function_lookup(m_widget, ValidateHyperLinks().validate_internal_links,
+                                               f'Function "{label}"\n{c_hlp}')
+        label = 'Validate External Links (takes a long time)'
+        c_hlp = 'Look for broken external hyperlinks in the repository.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, ValidateHyperLinks().validate_external_urls,
                                                f'Function "{label}"\n{c_hlp}')
         label = 'Domain Update: augment Entity - Domain Association CSV and update Domain pages'
         c_hlp = ('Add new entities to the entity to domain association CSV '
@@ -481,16 +589,22 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__report_active_entities,
                                                f'Function "{label}"\n{c_hlp}')
 
-        label = 'Update PreferredSchemaVersions.1.0.0 with defaults'
-        c_hlp = 'Create default content for osdu:wks:reference-data--PreferredSchemaVersions:1.0.0 ' \
+        label = 'Update PreferredSchemaVersions.1 with defaults'
+        c_hlp = 'Create default content for osdu:wks:reference-data--PreferredSchemaVersions:1 ' \
                 'with preferred (latest), maximum (latest) and minimum schema version numbers.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__report_active_entities_preferred,
-                                               f'Function "{label}"\n{c_hlp}')
+                                               f'Function "{label}"\n{c_hlp} - please be patient...')
+
+        label = f'Update {Constants.ALL_REFERENCE_VALUES_WB} and {Constants.ALL_ENTITIES_PROPERTIES_WB}'
+        c_hlp = (f'Update the content for the {Constants.ALL_REFERENCE_VALUES_WB} and '
+                 f'{Constants.ALL_ENTITIES_PROPERTIES_WB} workbooks.')
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__make_all_reference_value_workbook,
+                                               f'Function "{label}"\n{c_hlp} - please be patient...')
 
         label = 'Report all superseded entities'
-        c_hlp = 'Create a list of kinds,' \
-                'which have been superseded.'
+        c_hlp = 'Create a list of kinds, which have been superseded.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__report_superseded_types,
                                                f'Function "{label}"\n{c_hlp}')
@@ -505,6 +619,12 @@ class OsduApp(wx.Frame):
         c_hlp = 'Create the Schema Service bootstrap resources in ./SchemaRegistrationResources/shared-schemas/osdu.'
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__bootstrap,
+                                               f'Function "{label}"\n{c_hlp}')
+        functions_menu.AppendSeparator()
+        label = 'Prepare Milestone Publishing'
+        c_hlp = 'Prepare the Milestone Publishing - switch to master, generate, commit to Community mirror branch'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__create_milestone,
                                                f'Function "{label}"\n{c_hlp}')
         menu_bar.Append(functions_menu, "&Functions")
         if self.__ENABLE_BRANCH_REPORT:
@@ -532,7 +652,6 @@ class OsduApp(wx.Frame):
 
     def __setup_manifest_generator_options(self, menu_bar) -> dict:
         options = wx.Menu()
-        result = {}
         label = 'Compare against Community Repo'
         c_hlp = 'Check manifests against Community Repository and ' \
                 'compute changed, added and dropped records (the latter are clearly undesirable).'
@@ -663,6 +782,9 @@ class OsduApp(wx.Frame):
 
     def __on_schema_repo_branch_select(self, event):
         cid = event.EventObject.GetId()
+        if self.schema_repo.repo.is_dirty():
+            self.schema_branch_combo.SetValue(self.schema_repo_branch)  # force back to current branch
+            return
         branch = event.EventObject.GetValue()
         self.__set_branch(cid, branch)
 
@@ -674,6 +796,14 @@ class OsduApp(wx.Frame):
         for branch in branches:
             if branch not in already_known:
                 widget.Append(branch)
+        if repo.repo.is_dirty():
+            self.__branch_dirty_error()
+
+    def __branch_dirty_error(self):
+        msg = (f'Error:\n\nThe current branch "{self.schema_repo_branch}" contains uncommitted changes.\n'
+               f'Please commit or shelve the changes before changing branch.')
+        with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
+            message.ShowModal()
 
     def __set_branch(self, cid: int, branch: str):
         if cid != self._schema_repo_sid:
@@ -710,6 +840,8 @@ class OsduApp(wx.Frame):
             if fileDialog.ShowModal() == wx.ID_CANCEL:
                 return  # the user changed their mind
             pathname = fileDialog.GetPath()
+            if pathname.endswith('.md.txt'):
+                pathname = pathname[:-4]
             try:
                 lines = self.logs.GetValue().split('\n')
                 with open(pathname, 'w') as file:
@@ -755,23 +887,65 @@ class OsduApp(wx.Frame):
                     repo = LocalRepo(path=pathname)
                     os.environ['COMMUNITY_SCHEMA_REPO'] = pathname
                     readme = os.path.join('E-R', Constants.README_MD)
-                    sha, time = repo.last_commit(readme)
+                    sha, _ = repo.last_commit(readme)
                     if sha is None:
                         msg = "The repository doesn't seem to be correct."
                     else:
                         self.community.Clear()
                         self.community.AppendText(pathname)
                         self.paired_repos.set_community_mirror(pathname)
+                        community_repo = CommunityRepo(pathname)
+                        ok = NewMilestone.launch(self.panel, community_repo)
+                        if not ok:
+                            exit('The next milestone type must be set. Exit')
                 except git.InvalidGitRepositoryError as err:
                     msg = f'GitLab error:\n{str(err)}'
             if msg is not None:
                 with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
                     message.ShowModal()
 
+    def __on_community_sync_select(self, event):
+        with wx.DirDialog(self, "Select Path to Community Mirror "
+                                "Milestone Synchronization Repository") as fileDialog:
+            if fileDialog.ShowModal() == wx.ID_CANCEL:
+                return
+            msg = ''
+            # Proceed loading the file chosen by the user
+            pathname = fileDialog.GetPath()
+            if os.path.exists(pathname):
+                try:
+                    msg = self.__initialize_milestone_sync_repo(pathname)
+                except git.InvalidGitRepositoryError as err:
+                    msg = f'GitLab error:\n{str(err)}'
+            if msg:
+                with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
+                    message.ShowModal()
+
+    def __initialize_milestone_sync_repo(self, pathname: str):
+        repo = LocalRepo(path=pathname)
+        readme = os.path.join('E-R', Constants.README_MD)
+        sha, _ = repo.last_commit(readme)
+        if sha is None:
+            msg = "The repository doesn't seem to be correct."
+        else:
+            msg = ''
+            self.paired_repos.set_community_sync_mirror(pathname)
+            m_name = Constants.MILESTONE_NEXT_NAME.replace('.', '-').lower()
+            m_tag = Constants.MILESTONE_NEXT_TAG.replace('.', '-').lower()
+            branch_name = f'publish-dd-{m_name}-{m_tag}'
+            self.milestone_sync_repo = MilestoneSyncRepo(pathname, branch_name)
+        return msg
+
     def __on_start(self, event):
+        self.__generate_all()
+        if HintsDialog.launch(self.panel):
+            self.__update_action_checkboxes()
+
+    def __generate_all(self):
         OsduSpellChecker.reset()  # clear the word list
         Progress.reset()
         Logger.reset()
+        Utility.milestone_status()
         self.__update_branch_name()
         self.__start_and_finish_logging(start=True)
         if isinstance(Logger.WIDGET, wx.TextCtrl):
@@ -783,8 +957,6 @@ class OsduApp(wx.Frame):
             with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
                 message.ShowModal()
         self.__start_and_finish_logging(start=False)
-        if HintsDialog.launch(self.panel):
-            self.__update_action_checkboxes()
 
     def __update_action_checkboxes(self):
         for action, enabled in HintsDialog.ACTIONS.items():
@@ -797,24 +969,31 @@ class OsduApp(wx.Frame):
         ItemsRequiringUpdates.set_speculative_parsing_mode(self.speculative.GetValue())
         if self.composer_to_run.GetValue():
             Logger.stage_info_push('Schema Generation')
+            if self.__schema_generator_arguments().force:
+                ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.SCHEMAS)
             OsduSchemaComposer(arguments=self.__schema_generator_arguments())
             Progress.increment_schemas(finish=True)
             Logger.stage_info_pop()
         if self.reference_values_to_run.GetValue():
             Logger.stage_info_push('Reference Value Manifests')
             arguments = self.__manifest_generator_arguments()
+            if self.__schema_generator_arguments().force:
+                ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS)
             ManifestGenerator(arguments)
-            self.__manifest_generator_community_compare(self.__manifest_generator_option_widgets['CommunityCompare'])
             Logger.stage_info_pop()
         if self.example_to_run.GetValue():
             Logger.stage_info_push('Examples')
             example_args = self.__example_arguments()
+            if example_args.validate_worked_examples and example_args.auto_generate_examples:
+                ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.GENERATED_EXAMPLES)
             MainExampleGenerator(example_args)
             Progress.increment_examples(finish=True)
             Logger.stage_info_pop()
         if self.documentation_to_run.GetValue():
             Logger.stage_info_push('Documentation')
             er_arguments = self.__er_analyzer_arguments()
+            if not er_arguments.drop_diagrams and not er_arguments.only_milestone:
+                ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.DOCUMENTATION_MDS)
             ErAnalyzer(er_arguments)
             Progress.increment_documentations(finish=True)
             Logger.stage_info_pop()
@@ -843,7 +1022,7 @@ class OsduApp(wx.Frame):
         Glossary(ug)
         Logger.stage_info_pop()
         Logger.stage_info_push('Validate Internal Hyperlinks')
-        ValidateInternalLinks().validate()
+        ValidateHyperLinks().validate_internal_links()
         #  done
         Progress.increment_guides_examples(finish=True)
         Logger.stage_info_pop()
@@ -890,6 +1069,18 @@ class OsduApp(wx.Frame):
         PreferredSchemaVersion()
 
     @staticmethod
+    def __make_all_reference_value_workbook(mid, write_file=True) -> bool:
+        what = 'Updating' if write_file else 'Checking'
+        Logger.stage_info_push(f'{what} the {Constants.ALL_REFERENCE_VALUES_WB} workbook... please be patient', True)
+        wrote_ref = ReferenceValueExamples.reference_value_inventory(write_file)
+        Logger.stage_info_pop()
+        Logger.stage_info_push(f'{what} the {Constants.ALL_ENTITIES_PROPERTIES_WB} workbook... please be patient', True)
+        aep = AllEntitiesProperties(write_file)
+        wrote_prp = aep.update_required
+        Logger.stage_info_pop()
+        return wrote_ref or wrote_prp
+
+    @staticmethod
     def __report_superseded_types(mid):
         EntityDependencies.reset()
         EntityDependencies()
@@ -902,7 +1093,7 @@ class OsduApp(wx.Frame):
     def __rework_worked_examples_referring_to_superseded_types(mid):
         EntityDependencies.reset()
         EntityDependencies()
-        lns =['', 'Reworking Worked example JSON files if necessary...', '']
+        lns = ['', 'Reworking Worked example JSON files if necessary...', '']
         kinds = EntityDependencies.list_superseded_kinds()
         files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT)
         md_refs = {}
@@ -911,9 +1102,8 @@ class OsduApp(wx.Frame):
                 continue
             text = json.dumps(Utility.load_json(path))
             for kind in kinds:
-                dep = EntityDependencies.dependency_by_kind(kind)
                 superseded = EntityDependencies.latest_superseded_minor_version_kind(kind)
-                if superseded == kind:  #no action required
+                if superseded == kind:  # no action required
                     continue
                 superseded_key = EntityDependencies.entity_key_by_kind(superseded)
                 kind_key = EntityDependencies.entity_key_by_kind(kind)
@@ -1002,6 +1192,66 @@ class OsduApp(wx.Frame):
         arguments = SchemaServiceBootstrapper.external_arguments()
         SchemaServiceBootstrapper(arguments)
 
+    def __create_milestone(self, mid):
+        if not self.paired_repos.get_community_sync_mirror():
+            self.__on_community_sync_select(event=None)
+        else:
+            self.__initialize_milestone_sync_repo(self.paired_repos.get_community_sync_mirror())
+        if not self.milestone_sync_repo:
+            return
+        local_repo = self.milestone_sync_repo.checkout_master_locally()
+        if not local_repo:
+            Logger.log_error_or_warning('Error: could not check out local master.')
+            return
+        if self.__make_all_reference_value_workbook(mid, write_file=False):
+            msg = (f'{Constants.ALL_REFERENCE_VALUES_WB} and/or {Constants.ALL_ENTITIES_PROPERTIES_WB} '
+                   f'must be regenerated and committed.')
+            with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
+                message.ShowModal()
+            Logger.log_error_or_warning(msg)
+            self.milestone_sync_repo.checkout_previous_local_branch(local_repo)
+            return
+        if self.__preferred_schema_version_update_required():
+            self.milestone_sync_repo.checkout_previous_local_branch(local_repo)
+            return
+
+        self.__bootstrap(mid)
+        self.__set_generate_all_options()
+        self.__generate_all()
+        branch = self.milestone_sync_repo.branch.name
+        Logger.stage_info_push(f'Synchronizing to Community branch "{branch}".')
+        self.milestone_sync_repo.synchronize_all()
+        Logger.stage_info_pop()
+
+    def __preferred_schema_version_update_required(self) -> bool:
+        psv = PreferredSchemaVersion(write=False)
+        if psv.update_required:
+            msg = (f'The {os.path.basename(psv.PREFERRED_SCHEMA_VERSION_WORKBOOK)} must be updated first, '
+                   f'committed, followed by re-generating Reference Value manifests.')
+            Logger.log_error_or_warning(msg)
+            with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
+                message.ShowModal()
+        return psv.update_required
+
+    def __set_generate_all_options(self):
+        self.composer_to_run.SetValue(True)
+        self.speculative.SetValue(False)
+        self.force.SetValue(True)
+
+        self.reference_values_to_run.SetValue(True)
+        self.integrity_tests.SetValue(True)
+
+        self.example_to_run.SetValue(True)
+        self.validate_worked_examples.SetValue(True)
+        self.auto_generated_examples.SetValue(True)
+
+        self.documentation_to_run.SetValue(True)
+        self.skip_er.SetValue(False)
+        self.skip_md.SetValue(False)
+
+        self.guides_to_run.SetValue(True)
+        self.upgrades_to_run.SetValue(True)
+
     def __manifest_generator_community_compare(self, mid):
         message = ''
         if self.__manifest_generator_option_widgets['CommunityCompare'] == mid:
@@ -1016,11 +1266,11 @@ class OsduApp(wx.Frame):
             args = ManifestGenerator.external_arguments()
             args.report_community = path
             ManifestGenerator(args)
-            result = f'Output to the following JSON file:\n{ManifestGenerator.CHANGE_DETAILS_PATH}.'
             Logger.stage_info_pop()
         else:
-            result = 'No comparison possible. No path to the "Local OSDU Community Mirror Repository" selected.'
-        return result
+            Logger.log_error_or_warning('No comparison possible. '
+                                        'No path to the "Local OSDU Community Mirror Repository" selected.')
+        return ''
 
     def __schema_generator_arguments(self) -> argparse.Namespace:
         args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS
@@ -1042,6 +1292,8 @@ class OsduApp(wx.Frame):
                 args.g = dlg.group_type
                 args.e = dlg.entity_name_version
                 pg = ProposalGenerator(args)
+                kind = Constants.path_to_kind(pg.workbook_path)
+                Logger.WIDGET.AppendText(f'Created proposal for kind {kind}')
                 fn = os.path.basename(pg.workbook.path)
                 gt = os.path.basename(os.path.dirname(pg.workbook_path))
                 info = f'Please open the workbook {fn}\nin folder {gt}\n' \
@@ -1061,6 +1313,10 @@ class OsduApp(wx.Frame):
                 pg = ProposalGenerator(args)
                 fn = os.path.basename(pg.workbook.path)
                 gt = os.path.basename(os.path.dirname(pg.workbook_path))
+                kind = Constants.path_to_kind(pg.workbook_path)
+                Logger.WIDGET.AppendText(f'Created proposal for kind {kind}')
+                if gt == Constants.ABSTRACT:
+                    self.__dependent_proposals_create_commands(args)
                 print(f'Ok selected: group-type: {dlg.group_type}--{dlg.entity_name_version} '
                       f'new version {dlg.version}')
                 info = f'Please open the workbook {fn}\nin folder {gt}\n' \
@@ -1069,6 +1325,25 @@ class OsduApp(wx.Frame):
                     message.ShowModal()
             else:
                 print('Gave up incrementing a schema version')
+
+    @staticmethod
+    def __dependent_proposals_create_commands(in_args: Arguments):
+        new_v = in_args.v.split('.')
+        old_v = in_args.e.split('.')[-3:]
+        if new_v[0] != old_v[0]:
+            increment = 'major'
+        elif new_v[1] != old_v[1]:
+            increment = 'minor'
+        else:
+            increment = 'patch'
+        if commands := EntityDependencies.update_proposal_commands_for_fragment(in_args.e,
+                                                                                increment=increment, status='Accepted'):
+            lines = ['-', 'The updated schema fragment is included by other fragments/entities.',
+                     'To update the consuming fragments/entities, run the following command(s) at the repository root:',
+                     '-', *commands, '-']
+        else:
+            lines = [f'{in_args.e} was not used']
+        Logger.WIDGET.AppendText('\n'.join(lines))
 
     @staticmethod
     def launch_app(arguments=None):

@@ -11,7 +11,7 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--WellInterestType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--WellInterestType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--WellInterestType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--WellInterestType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellInterestType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--WellInterestType.1.0.0.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--WellInterestType:1.0.0`](../../Guides/MigrationGuides/M12/WellInterestType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-WellInterestType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellInterestType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -27,6 +27,16 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 
 
 ## Outgoing Relationships for WellInterestType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![WellInterestType](../_diagrams/reference-data/WellInterestType.1.0.0.png)
 
@@ -130,27 +140,25 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellInterestType.1.0.0
+# Reference Values for WellInterestType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Business Interest**", PPDM Alias/Alternate Name "**Well Interest Type**", PPDM List Name "**Well Business Interest**", PPDM Table Name "**R_WELL_STATUS**"
-  * [PPDM Association "Well_Business_Interest" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Business_Interest)
-  * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 9 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellInterestType](../../ReferenceValues/Manifests/reference-data/OPEN/WellInterestType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [WellInterestType](../../ReferenceValues/Manifests/reference-data/OPEN/WellInterestType.1.json).
 
 |`id` with prefix `namespace:reference-data--WellInterestType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Competitor|~~Competitor~~|~~Competitor~~|~~-~~|~~Competitor - no longer supported. Use either Yes.Obligatory (1) or Yes.Technical (2) or No (3).  (1) The Obligatory qualifier indicates that the business has reason to monitor a well entity in order to ensure that the business fulfills any obligations. Obligatory Interest well entities necessarily have Technical Interest.  (2) The Technical qualifier indicates that the business has an interest in monitoring a well entity and/or maintaining non-public data about a well entity.  (3) A No Business Interest means that the company does not currently consider a well entity or its data to be a real or planned asset in which the company is interested.  Given that &quot;Non Operated Joint Venture&quot; was an option, &quot;Competitor&quot; may be inferred to indicate any lesser level of interest than &quot;Non Operated Joint Venture&quot;. However, since there are several potential levels of &quot;lesser interest&quot;, some extra analysis will be necessary to map Competitor to the appropriate new category.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-19T08:49:00+00:00~~|~~True~~|
-|Non%20Operated%20Joint%20Venture|~~Non Operated Joint Venture~~|~~Non Operated Joint Venture~~|~~-~~|~~Non Operated Joint Venture - no longer supported. Use Yes.FinancialNonOperated instead.  The Financial - Non-operated qualifier indicates that the well entity affects the business&#x27;s income statement through revenue and/or expenses in a scenario where the business does not have the primary accountability for all activities performed on the well entity. Financial - Non-operated well entities necessarily have Obligatory and Technical Interest. Precluding rare circumstances, &quot;Joint Venture&quot; implies financial interest. But if you are aware of rare circumstances, consider whether Yes.Obligatory or Yes.Technical are more apt.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-19T08:49:00+00:00~~|~~True~~|
-|No|No|No|-|A No Business Interest means that the company does not currently consider a well entity or its data to be a real or planned asset in which the company is interested.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:49:00+00:00|-|
-|Operated|~~Operated~~|~~Operated~~|~~-~~|~~Operated - no longer supported. Use Yes.FinancialOperated instead. The Financial - Operated qualifier indicates that the business has primary accountability for all activities performed on the well entity. Financial - Operated well entities necessarily have Obligatory and Technical Interest.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-19T08:49:00+00:00~~|~~True~~|
-|Yes.FinancialNonOperated|Yes.FinancialNonOperated|Financial - Non-Operated|-|The Financial - Non-operated qualifier indicates that the well entity affects the business&#x27;s income statement through revenue and/or expenses in a scenario where the business does not have the primary accountability for all activities performed on the well entity. Financial - Non-operated well entities necessarily have Obligatory and Technical Interest.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:49:00+00:00|-|
-|Yes.FinancialOperated|Yes.FinancialOperated|Financial - Operated|-|The Financial - Operated qualifier indicates that the business has primary accountability for all activities performed on the well entity. Financial - Operated well entities necessarily have Obligatory and Technical Interest.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:49:00+00:00|-|
-|Yes.Obligatory|Yes.Obligatory|Obligatory|-|The Obligatory qualifier indicates that the business has reason to monitor a well entity in order to ensure that the business fulfills any obligations. Obligatory Interest well entities necessarily have Technical Interest.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:49:00+00:00|-|
-|Yes.Technical|Yes.Technical|Technical|-|The Technical qualifier indicates that the business has an interest in monitoring a well entity and/or maintaining non-public data about a well entity.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:49:00+00:00|-|
-|Yes|Yes|Yes|-|A Yes Business Interest means that the company currently considers a well entity or its data to be a real or planned asset in which the company is interested.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:49:00+00:00|-|
+|Competitor|~~Competitor~~|~~Competitor~~|~~-~~|~~Competitor - no longer supported. Use either Yes.Obligatory (1) or Yes.Technical (2) or No (3).  (1) The Obligatory qualifier indicates that the business has reason to monitor a well entity in order to ensure that the business fulfills any obligations. Obligatory Interest well entities necessarily have Technical Interest.  (2) The Technical qualifier indicates that the business has an interest in monitoring a well entity and/or maintaining non-public data about a well entity.  (3) A No Business Interest means that the company does not currently consider a well entity or its data to be a real or planned asset in which the company is interested.  Given that &quot;Non Operated Joint Venture&quot; was an option, &quot;Competitor&quot; may be inferred to indicate any lesser level of interest than &quot;Non Operated Joint Venture&quot;. However, since there are several potential levels of &quot;lesser interest&quot;, some extra analysis will be necessary to map Competitor to the appropriate new category.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-19T16:49:00+00:00~~|~~True~~|
+|Non%20Operated%20Joint%20Venture|~~Non Operated Joint Venture~~|~~Non Operated Joint Venture~~|~~-~~|~~Non Operated Joint Venture - no longer supported. Use Yes.FinancialNonOperated instead.  The Financial - Non-operated qualifier indicates that the well entity affects the business&#x27;s income statement through revenue and/or expenses in a scenario where the business does not have the primary accountability for all activities performed on the well entity. Financial - Non-operated well entities necessarily have Obligatory and Technical Interest. Precluding rare circumstances, &quot;Joint Venture&quot; implies financial interest. But if you are aware of rare circumstances, consider whether Yes.Obligatory or Yes.Technical are more apt.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-19T16:49:00+00:00~~|~~True~~|
+|No|No|No|-|A No Business Interest means that the company does not currently consider a well entity or its data to be a real or planned asset in which the company is interested.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:49:00+00:00|-|
+|Operated|~~Operated~~|~~Operated~~|~~-~~|~~Operated - no longer supported. Use Yes.FinancialOperated instead. The Financial - Operated qualifier indicates that the business has primary accountability for all activities performed on the well entity. Financial - Operated well entities necessarily have Obligatory and Technical Interest.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-19T16:49:00+00:00~~|~~True~~|
+|Yes.FinancialNonOperated|Yes.FinancialNonOperated|Financial - Non-Operated|-|The Financial - Non-operated qualifier indicates that the well entity affects the business&#x27;s income statement through revenue and/or expenses in a scenario where the business does not have the primary accountability for all activities performed on the well entity. Financial - Non-operated well entities necessarily have Obligatory and Technical Interest.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:49:00+00:00|-|
+|Yes.FinancialOperated|Yes.FinancialOperated|Financial - Operated|-|The Financial - Operated qualifier indicates that the business has primary accountability for all activities performed on the well entity. Financial - Operated well entities necessarily have Obligatory and Technical Interest.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:49:00+00:00|-|
+|Yes.Obligatory|Yes.Obligatory|Obligatory|-|The Obligatory qualifier indicates that the business has reason to monitor a well entity in order to ensure that the business fulfills any obligations. Obligatory Interest well entities necessarily have Technical Interest.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:49:00+00:00|-|
+|Yes.Technical|Yes.Technical|Technical|-|The Technical qualifier indicates that the business has an interest in monitoring a well entity and/or maintaining non-public data about a well entity.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:49:00+00:00|-|
+|Yes|Yes|Yes|-|A Yes Business Interest means that the company currently considers a well entity or its data to be a real or planned asset in which the company is interested.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:49:00+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -160,12 +168,42 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [Well.1.0.0](../master-data/Well.1.0.0.md) | InterestTypeID | one |  |
+| Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | InterestTypeID | one |  |
+| Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | HistoricalInterests[].InterestTypeID | one |  |
+| Referred to by | [Well.1.2.0](../master-data/Well.1.2.0.md) | InterestTypeID | one |  |
+| Referred to by | [Well.1.2.0](../master-data/Well.1.2.0.md) | HistoricalInterests[].InterestTypeID | one |  |
+| Referred to by | [Well.1.3.0](../master-data/Well.1.3.0.md) | InterestTypeID | one |  |
+| Referred to by | [Well.1.3.0](../master-data/Well.1.3.0.md) | HistoricalInterests[].InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | HistoricalInterests[].InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | HistoricalInterests[].InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | HistoricalInterests[].InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | HistoricalInterests[].InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | HistoricalInterests[].InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | HistoricalInterests[].InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | HistoricalInterests[].InterestTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WellInterestType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -173,25 +211,6 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [Well.1.0.0](../master-data/Well.1.0.0.md) | InterestTypeID | one |  |
-| Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | InterestTypeID | one |  |
-| Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
-| Referred to by | [Well.1.2.0](../master-data/Well.1.2.0.md) | InterestTypeID | one |  |
-| Referred to by | [Well.1.2.0](../master-data/Well.1.2.0.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
-| Referred to by | [Well.1.3.0](../master-data/Well.1.3.0.md) | InterestTypeID | one |  |
-| Referred to by | [Well.1.3.0](../master-data/Well.1.3.0.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
-| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | InterestTypeID | one |  |
-| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
-| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | InterestTypeID | one |  |
-| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
-| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | InterestTypeID | one |  |
-| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
-| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | InterestTypeID | one |  |
-| Referred to by | [Wellbore.1.3.0](../master-data/Wellbore.1.3.0.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
-| Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | InterestTypeID | one |  |
-| Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
-| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | InterestTypeID | one |  |
-| Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

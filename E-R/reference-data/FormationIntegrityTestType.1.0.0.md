@@ -11,7 +11,7 @@ The list of different types of Formation Integrity Tests that can be performed.
 * First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FormationIntegrityTestType.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegrityTestType.1.0.0.xlsx)
+* Reference value workbook [FormationIntegrityTestType.1.xlsx](../../ReferenceValues/Published/FormationIntegrityTestType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-FormationIntegrityTestType.1.0.0.xlsx](../../Proposals/reference-data/schema-FormationIntegrityTestType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FormationIntegrityTestType.1.0.0.json](../../Authoring/reference-data/FormationIntegrityTestType.1.0.0.json)
 * Link to &rarr; [Generated Schema FormationIntegrityTestType.1.0.0.json](../../Generated/reference-data/FormationIntegrityTestType.1.0.0.json)
@@ -25,6 +25,16 @@ The list of different types of Formation Integrity Tests that can be performed.
 
 
 ## Outgoing Relationships for FormationIntegrityTestType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![FormationIntegrityTestType](../_diagrams/reference-data/FormationIntegrityTestType.1.0.0.png)
 
@@ -128,13 +138,13 @@ The list of different types of Formation Integrity Tests that can be performed.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FormationIntegrityTestType.1.0.0
+# Reference Values for FormationIntegrityTestType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 8 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FormationIntegrityTestType](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegrityTestType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FormationIntegrityTestType.1.0.0.xlsx](../../ReferenceValues/Published/FormationIntegrityTestType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [FormationIntegrityTestType](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegrityTestType.1.json).
+* Link to the reference value workbook for &rarr; [FormationIntegrityTestType.1.xlsx](../../ReferenceValues/Published/FormationIntegrityTestType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--FormationIntegrityTestType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -155,15 +165,24 @@ The list of different types of Formation Integrity Tests that can be performed.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FormationIntegrityTest.1.0.0](../work-product-component/FormationIntegrityTest.1.0.0.md) | TestType | one |  |
 | Referred to by | [FormationIntegrityTest.1.1.0](../work-product-component/FormationIntegrityTest.1.1.0.md) | TestType | one |  |
 | Referred to by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | TestType | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# FormationIntegrityTestType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

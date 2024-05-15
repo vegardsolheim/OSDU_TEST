@@ -39,6 +39,16 @@ A legal or administrative body, institution, or company, or any of its divisions
 
 ## Outgoing Relationships for Organisation
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractMaster](../_diagrams/FragmentRelations/AbstractMaster.1.2.0.png) |
+
+</details>
+
 ![Organisation](../_diagrams/master-data/Organisation.1.2.0.png)
 
 
@@ -124,11 +134,11 @@ A legal or administrative body, institution, or company, or any of its divisions
 |data.GeoContexts[].GeoTypeID<br> &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|[AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) [AbstractGeoContext.1.0.0](../abstract/AbstractGeoContext.1.0.0.md) oneOf[3] [AbstractGeoPlayContext.1.0.0](../abstract/AbstractGeoPlayContext.1.0.0.md)|string|optional|Geo Type Id|The PlayType reference of the Play (via PlayID) for application convenience.|<code>^[\w\-\.]+:reference-data\-\-PlayType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PlayType](../reference-data/PlayType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "PlayID", "TargetPropertyName": "PlayTypeID"}|(No natural key)|(No example)|
 |_data.GeoContexts[]_|_[AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) [AbstractGeoContext.1.0.0](../abstract/AbstractGeoContext.1.0.0.md) oneOf[4] [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)_|_object_|_optional_|_AbstractGeoProspectContext_|_A single, typed Prospect entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.GeoContexts[].ProspectID<br> &rarr; [Prospect](Prospect.1.1.0.md)|[AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) [AbstractGeoContext.1.0.0](../abstract/AbstractGeoContext.1.0.0.md) oneOf[4] [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Prospect Id|Reference to the prospect.|<code>^[\w\-\.]+:master-data\-\-Prospect:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Prospect](Prospect.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.GeoContexts[].GeoTypeID<br> &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|[AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) [AbstractGeoContext.1.0.0](../abstract/AbstractGeoContext.1.0.0.md) oneOf[4] [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Geo Type Id|The ProspectType reference of the Prospect (via ProspectID) for application convenience.|<code>^[\w\-\.]+:reference-data\-\-ProspectType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ProspectType](../reference-data/ProspectType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "ProspectID", "TargetPropertyName": "ProspectTypeID"}|(No natural key)|(No example)|
+|data.GeoContexts[].GeoTypeID<br> &rarr; [ProspectType](../reference-data/ProspectType.1.1.0.md)|[AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) [AbstractGeoContext.1.0.0](../abstract/AbstractGeoContext.1.0.0.md) oneOf[4] [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md)|string|optional|Geo Type Id|The ProspectType reference of the Prospect (via ProspectID) for application convenience.|<code>^[\w\-\.]+:reference-data\-\-ProspectType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ProspectType](../reference-data/ProspectType.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "ProspectID", "TargetPropertyName": "ProspectTypeID"}|(No natural key)|(No example)|
 |_data.SpatialLocation_|_[AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)_|_object_|_optional_|_AbstractSpatialLocation_|_The spatial location information such as coordinates, CRS information (left empty when not appropriate). Fragment Description: A geographic object which can be described by a set of points._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SpatialLocation.SpatialLocationCoordinatesDate|[AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Spatial Location Coordinates Date|Date when coordinates were measured or retrieved.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SpatialLocation.QuantitativeAccuracyBandID<br> &rarr; [QuantitativeAccuracyBand](../reference-data/QuantitativeAccuracyBand.1.0.0.md)|[AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Quantitative Accuracy Band Id|An approximate quantitative assessment of the quality of a location (accurate to > 500 m (i.e. not very accurate)), to < 1 m, etc.|<code>^[\w\-\.]+:reference-data\-\-QuantitativeAccuracyBand:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QuantitativeAccuracyBand](../reference-data/QuantitativeAccuracyBand.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SpatialLocation.QualitativeSpatialAccuracyTypeID<br> &rarr; [QualitativeSpatialAccuracyType](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md)|[AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Qualitative Spatial Accuracy Type Id|A qualitative description of the quality of a spatial location, e.g. unverifiable, not verified, basic validation.|<code>^[\w\-\.]+:reference-data\-\-QualitativeSpatialAccuracyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualitativeSpatialAccuracyType](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SpatialLocation.QualitativeSpatialAccuracyTypeID<br> &rarr; [QualitativeSpatialAccuracyType](../reference-data/QualitativeSpatialAccuracyType.1.0.1.md)|[AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Qualitative Spatial Accuracy Type Id|A qualitative description of the quality of a spatial location, e.g. unverifiable, not verified, basic validation.|<code>^[\w\-\.]+:reference-data\-\-QualitativeSpatialAccuracyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualitativeSpatialAccuracyType](../reference-data/QualitativeSpatialAccuracyType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SpatialLocation.CoordinateQualityCheckPerformedBy|[AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Coordinate Quality Check Performed By|The user who performed the Quality Check.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SpatialLocation.CoordinateQualityCheckDateTime|[AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Coordinate Quality Check Date Time|The date of the Quality Check.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SpatialLocation.CoordinateQualityCheckRemarks[]|[AbstractMaster.1.2.0](../abstract/AbstractMaster.1.2.0.md) [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Coordinate Quality Check Remarks|Freetext remarks on Quality Check.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -223,88 +233,80 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [AbstractFacilityOperator.1.0.0](../abstract/AbstractFacilityOperator.1.0.0.md) | FacilityOperatorOrganisationID | one |  |
 | Referred to by | [AbstractFacilityOperator.1.1.0](../abstract/AbstractFacilityOperator.1.1.0.md) | FacilityOperatorOrganisationID | one |  |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Operator | one |  |
-| Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Contractors[].ContractorOrganisationID | many (as array) |  |
-| Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Personnel[].CompanyOrganisationID | many (as array) |  |
-| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Contractors[].ContractorOrganisationID | one |  |
+| Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Personnel[].CompanyOrganisationID | one |  |
+| Referred to by | [AbstractProppantAgent.1.0.0](../abstract/AbstractProppantAgent.1.0.0.md) | SupplierID | one |  |
 | Referred to by | [AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md) | StorageOrganisationID | one |  |
-| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
-| Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [Agreement.1.0.0](Agreement.1.0.0.md) | Counterparties[] | many (as array) |  |
 | Referred to by | [Agreement.1.1.0](Agreement.1.1.0.md) | Counterparties[] | many (as array) |  |
 | Referred to by | [BusinessAssociate.1.0.0](BusinessAssociate.1.0.0.md) | OrganisationID | one |  |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | ContractorID | one |  |
-| Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].CementingFluid[].FluidSupplier | many (as array) |  |
-| Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].PlugManufacturer | many (as array) |  |
+| Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].CementingFluid[].FluidSupplier | one |  |
+| Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].PlugManufacturer | one |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | ContractorID | one |  |
-| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].CementingFluid[].FluidSupplier | many (as array) |  |
-| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].PlugManufacturer | many (as array) |  |
+| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].CementingFluid[].FluidSupplier | one |  |
+| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].PlugManufacturer | one |  |
+| Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | ContractorID | one |  |
+| Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | CementStages[].CementingFluid[].FluidSupplier | one |  |
+| Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | CementStages[].PlugManufacturer | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.0.0](ConnectedSourceRegistryEntry.1.0.0.md) | SourceOrganisationID | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.1.0](ConnectedSourceRegistryEntry.1.1.0.md) | SourceOrganisationID | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.2.0](ConnectedSourceRegistryEntry.1.2.0.md) | SourceOrganisationID | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.3.0](ConnectedSourceRegistryEntry.1.3.0.md) | SourceOrganisationID | one |  |
+| Referred to by | [ConnectedSourceRegistryEntry.1.4.0](ConnectedSourceRegistryEntry.1.4.0.md) | SourceOrganisationID | one |  |
 | Referred to by | [Coring.1.0.0](Coring.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [Coring.1.1.0](Coring.1.1.0.md) | ServiceCompanyID | one |  |
-| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | TestedByID | one |  |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | FluidsSupplierID | one |  |
 | Referred to by | [FluidsProgram.1.1.0](FluidsProgram.1.1.0.md) | FluidsSupplierID | one |  |
 | Referred to by | [FluidsProgram.1.2.0](FluidsProgram.1.2.0.md) | FluidsSupplierID | one |  |
-| Referred to by | [FluidsReport.1.0.0](FluidsReport.1.0.0.md) | Fluid[].CompanyID | many (as array) |  |
-| Referred to by | [FluidsReport.1.1.0](FluidsReport.1.1.0.md) | Fluid[].CompanyID | many (as array) |  |
-| Referred to by | [FluidsReport.1.2.0](FluidsReport.1.2.0.md) | Fluid[].CompanyID | many (as array) |  |
-| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [FluidsReport.1.0.0](FluidsReport.1.0.0.md) | Fluid[].CompanyID | one |  |
+| Referred to by | [FluidsReport.1.1.0](FluidsReport.1.1.0.md) | Fluid[].CompanyID | one |  |
+| Referred to by | [FluidsReport.1.2.0](FluidsReport.1.2.0.md) | Fluid[].CompanyID | one |  |
 | Referred to by | [GravityMagneticAcquisitionSurvey.1.0.0](GravityMagneticAcquisitionSurvey.1.0.0.md) | ServiceCompanyID | one |  |
-| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | DrillActivity[].OperatorID | many (as array) |  |
-| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | DrillActivity[].ServiceProviderID | many (as array) |  |
+| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | DrillActivity[].OperatorID | one |  |
+| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | DrillActivity[].ServiceProviderID | one |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | CustomerId | one |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | StewardingCompanyID | one |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | StewardingCompanyTeamID | one |  |
-| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | Personnel[].OrganizationID | many (as array) |  |
-| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | Incident[].OrganisationID | many (as array) |  |
-| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | DrillActivity[].OperatorID | many (as array) |  |
-| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | DrillActivity[].ServiceProviderID | many (as array) |  |
-| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | OperationsActivity[].OperatorID | many (as array) |  |
-| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | OperationsActivity[].ServiceProviderID | many (as array) |  |
-| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | CustomerId | one |  |
-| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | StewardingCompanyID | one |  |
-| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | StewardingCompanyTeamID | one |  |
-| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | Personnel[].OrganizationID | many (as array) |  |
-| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | Incident[].OrganisationID | many (as array) |  |
-| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | DrillActivity[].OperatorID | many (as array) |  |
-| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | DrillActivity[].ServiceProviderID | many (as array) |  |
-| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | OperationsActivity[].OperatorID | many (as array) |  |
-| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | OperationsActivity[].ServiceProviderID | many (as array) |  |
-| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | CustomerId | one |  |
-| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | StewardingCompanyID | one |  |
-| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | StewardingCompanyTeamID | one |  |
-| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | Personnel[].OrganizationID | many (as array) |  |
-| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | Incident[].OrganisationID | many (as array) |  |
-| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | DrillActivity[].OperatorID | many (as array) |  |
-| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | DrillActivity[].ServiceProviderID | many (as array) |  |
-| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | OperationsActivity[].OperatorID | many (as array) |  |
-| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | OperationsActivity[].ServiceProviderID | many (as array) |  |
-| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | CustomerId | one |  |
-| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | StewardingCompanyID | one |  |
-| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | StewardingCompanyTeamID | one |  |
-| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | Personnel[].OrganizationID | many (as array) |  |
-| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | Incident[].OrganisationID | many (as array) |  |
-| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | DrillActivity[].OperatorID | many (as array) |  |
-| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | DrillActivity[].ServiceProviderID | many (as array) |  |
-| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | OperationsActivity[].OperatorID | many (as array) |  |
-| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | OperationsActivity[].ServiceProviderID | many (as array) |  |
-| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | CustomerId | one |  |
-| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | StewardingCompanyID | one |  |
-| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | StewardingCompanyTeamID | one |  |
-| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | Personnel[].OrganizationID | many (as array) |  |
-| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | Incident[].OrganisationID | many (as array) |  |
+| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | Personnel[].OrganizationID | one |  |
+| Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | Incident[].OrganisationID | one |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | DrillActivity[].OperatorID | one | Deprecated |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | DrillActivity[].ServiceProviderID | one | Deprecated |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | OperationsActivity[].OperatorID | one |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | OperationsActivity[].ServiceProviderID | one |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | CustomerId | one | Deprecated |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | StewardingCompanyID | one | Deprecated |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | StewardingCompanyTeamID | one | Deprecated |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | Personnel[].OrganizationID | one |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | Incident[].OrganisationID | one |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | DrillActivity[].OperatorID | one | Deprecated |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | DrillActivity[].ServiceProviderID | one | Deprecated |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | OperationsActivity[].OperatorID | one |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | OperationsActivity[].ServiceProviderID | one |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | CustomerId | one | Deprecated |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | StewardingCompanyID | one | Deprecated |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | StewardingCompanyTeamID | one | Deprecated |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | Personnel[].OrganizationID | one |  |
+| Referred to by | [OperationsReport.1.2.0](OperationsReport.1.2.0.md) | Incident[].OrganisationID | one |  |
+| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | DrillActivity[].OperatorID | one | Deprecated |
+| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | DrillActivity[].ServiceProviderID | one | Deprecated |
+| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | OperationsActivity[].OperatorID | one |  |
+| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | OperationsActivity[].ServiceProviderID | one |  |
+| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | CustomerId | one | Deprecated |
+| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | StewardingCompanyID | one | Deprecated |
+| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | StewardingCompanyTeamID | one | Deprecated |
+| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | Personnel[].OrganizationID | one |  |
+| Referred to by | [OperationsReport.1.3.0](OperationsReport.1.3.0.md) | Incident[].OrganisationID | one |  |
+| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | DrillActivity[].OperatorID | one | Deprecated |
+| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | DrillActivity[].ServiceProviderID | one | Deprecated |
+| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | OperationsActivity[].OperatorID | one |  |
+| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | OperationsActivity[].ServiceProviderID | one |  |
+| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | CustomerId | one | Deprecated |
+| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | StewardingCompanyID | one | Deprecated |
+| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | StewardingCompanyTeamID | one | Deprecated |
+| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | Personnel[].OrganizationID | one |  |
+| Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | Incident[].OrganisationID | one |  |
 | Referred to by | [Organisation.1.1.0](Organisation.1.1.0.md) | ParentOrganisationID | one |  |
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | GunCarrierManufacturerID | one |  |
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | ChargeManufacturerID | one |  |
@@ -313,9 +315,6 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [PerforationJob.1.0.0](PerforationJob.1.0.0.md) | ContractorID | one |  |
 | Referred to by | [PerforationJob.1.1.0](PerforationJob.1.1.0.md) | ContractorID | one |  |
 | Referred to by | [PerforationJob.1.2.0](PerforationJob.1.2.0.md) | ContractorID | one |  |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | ContractorID | one |  |
 | Referred to by | [PlannedCementJob.1.1.0](PlannedCementJob.1.1.0.md) | ContractorID | one |  |
 | Referred to by | [PlannedCementJob.1.2.0](PlannedCementJob.1.2.0.md) | ContractorID | one |  |
@@ -342,18 +341,22 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | AnalysisOrganisationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | AnalysisOrganisationID | one |  |
-| Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | CollectionServiceCompanyID | one |  |
-| Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | HandlingServiceCompanyID | one |  |
-| Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | CollectionServiceCompanyID | one |  |
-| Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | HandlingServiceCompanyID | one |  |
+| Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.CollectionServiceCompanyID | one |  |
+| Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.HandlingServiceCompanyID | one |  |
+| Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.CollectionServiceCompanyID | one |  |
+| Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.HandlingServiceCompanyID | one |  |
 | Referred to by | [SampleChainOfCustodyEvent.1.0.0](SampleChainOfCustodyEvent.1.0.0.md) | CustodyEventLocationID | one |  |
 | Referred to by | [SampleContainer.1.0.0](SampleContainer.1.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [SampleContainer.1.0.0](SampleContainer.1.0.0.md) | OwnerID | one |  |
+| Referred to by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
-| Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | SurveySections[].SurveyCompanyID | many (as array) |  |
-| Referred to by | [SurveyProgram.1.1.0](SurveyProgram.1.1.0.md) | SurveySections[].SurveyCompanyID | many (as array) |  |
-| Referred to by | [SurveyProgram.1.2.0](SurveyProgram.1.2.0.md) | SurveySections[].SurveyCompanyID | many (as array) |  |
+| Referred to by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | ContractorID | one |  |
+| Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | JobStep[].Fluid.SupplierID | one |  |
+| Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | SurveySections[].SurveyCompanyID | one |  |
+| Referred to by | [SurveyProgram.1.1.0](SurveyProgram.1.1.0.md) | SurveySections[].SurveyCompanyID | one |  |
+| Referred to by | [SurveyProgram.1.2.0](SurveyProgram.1.2.0.md) | SurveySections[].SurveyCompanyID | one |  |
+| Referred to by | [TubularAssembly.2.1.0](TubularAssembly.2.1.0.md) | ContractorID | one |  |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | SupplierID | one |  |
 | Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | ManufacturerID | one |  |
@@ -364,9 +367,11 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | SupplierID | one |  |
 | Referred to by | [TubularComponent.2.0.0](TubularComponent.2.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [TubularComponent.2.0.0](TubularComponent.2.0.0.md) | SupplierID | one |  |
+| Referred to by | [TubularComponent.2.1.0](TubularComponent.2.1.0.md) | ManufacturerID | one |  |
+| Referred to by | [TubularComponent.2.1.0](TubularComponent.2.1.0.md) | SupplierID | one |  |
 | Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [UserProfile.1.0.0](UserProfile.1.0.0.md) | UserCompanyID | one |  |
-| Referred to by | [UserProfile.1.0.0](UserProfile.1.0.0.md) | UserDataGovernanceRoles[].OrganisationID | many (as array) |  |
+| Referred to by | [UserProfile.1.0.0](UserProfile.1.0.0.md) | UserDataGovernanceRoles[].OrganisationID | one |  |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | CompanyID | one |  |
@@ -374,7 +379,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellboreTrajectory.1.2.0](../work-product-component/WellboreTrajectory.1.2.0.md) | CompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | CompanyID | one |  |
-| Referred to by | [WellFluidsReport.2.0.0](../work-product-component/WellFluidsReport.2.0.0.md) | Fluid[].CompanyID | many (as array) |  |
+| Referred to by | [WellFluidsReport.2.0.0](../work-product-component/WellFluidsReport.2.0.0.md) | Fluid[].CompanyID | one |  |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | CompanyID | one |  |
@@ -384,16 +389,37 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | CompanyID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | CompanyID | one |  |
-| Referred to by | [WellLogAcquisitionActivity.1.0.0](../work-product-component/WellLogAcquisitionActivity.1.0.0.md) | ServiceCompanyID | one |  |
-| Referred to by | [WellLogAcquisitionActivity.1.0.0](../work-product-component/WellLogAcquisitionActivity.1.0.0.md) | CompanyID | one |  |
-| Referred to by | [WellLogInterpretationActivity.1.0.0](../work-product-component/WellLogInterpretationActivity.1.0.0.md) | ServiceCompanyID | one |  |
-| Referred to by | [WellLogInterpretationActivity.1.0.0](../work-product-component/WellLogInterpretationActivity.1.0.0.md) | CompanyID | one |  |
-| Referred to by | [WellLogProcessingActivity.1.0.0](../work-product-component/WellLogProcessingActivity.1.0.0.md) | ServiceCompanyID | one |  |
-| Referred to by | [WellLogProcessingActivity.1.0.0](../work-product-component/WellLogProcessingActivity.1.0.0.md) | CompanyID | one |  |
-| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].OperatorID | many (as array) |  |
-| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].ServiceProviderID | many (as array) |  |
-| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | Personnel[].OrganizationID | many (as array) |  |
-| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | Incident[].OrganisationID | many (as array) |  |
+| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | ServiceCompanyID | one | Deprecated |
+| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | CompanyID | one |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].OperatorID | one |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].ServiceProviderID | one |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | Personnel[].OrganizationID | one |  |
+| Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | Incident[].OrganisationID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Organisation.1.2.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractProjectActivity.1.2.0](../abstract/AbstractProjectActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

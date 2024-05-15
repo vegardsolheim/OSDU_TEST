@@ -1,0 +1,11 @@
+{
+  "{{NAMESPACE}}:reference-data--WellboreOpeningType:Perforated:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreOpeningType:Perforation:"
+  },
+  "{{NAMESPACE}}:reference-data--WellboreOpeningType:Slotted:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreOpeningType:Preperforated:"
+  },
+  "{{NAMESPACE}}:reference-data--WellboreOpeningType:TubingPunch:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--WellboreOpeningType:Punch:"
+  }
+}

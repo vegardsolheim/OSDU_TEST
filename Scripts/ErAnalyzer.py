@@ -18,6 +18,7 @@ from Scripts.MigrationGuideInventory import MigrationGuideInventory
 from Scripts.WorkedExamples import WorkedExamples
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.ErDiagram import SimpleErDiagram, ErDefinition
+from Scripts.RelationshipCompositionChaser import AbstractSchemaFragments
 from Scripts.EntityInfo import EntityInfo
 from Scripts.LocalRepo import LocalRepo
 from Scripts.ChangeReport import ChangeReport, MigrationGuide
@@ -79,9 +80,7 @@ class ErAnalyzer(object):
         ProposalInventory.reset()
         EntityDependencies.reset()  # force Re-load
         Report.COMMUNITY_LINK = LocalRepo().branch_name == 'master'  # Proposal links from community to member GitLab
-        e_dep = EntityDependencies()
-        self.dependency_file = e_dep.ENTITY_DEPENDENCIES_PATH
-        self.entity_dependencies = e_dep.ENTITY_DEPENDENCIES
+        self.entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         self.suppressed_items = arguments.suppress.split(',')
         self.skip_filter = None
         self.main_entity = None
@@ -117,6 +116,16 @@ class ErAnalyzer(object):
 
     def __create_e_r_diagrams(self, entities: list):
         ErDefinition.reset()
+        AbstractSchemaFragments.reset()
+        asf = AbstractSchemaFragments()
+        SimpleErDiagram.set_is_abstract_reference_data_relationship(
+            AbstractSchemaFragments.is_abstract_reference_value_property  # dependency injection
+        )
+        for key, value in asf.fragment_relations.items():
+            kind = Constants.kind_from_entity_version(key)
+            sed = SimpleErDiagram.schema_fragments(kind, value)
+            sed.save_puml()
+
         for entity in entities:
             print(f'Working on E-R for {entity}')
             self.abstract_type = entity.startswith('Abstract')
@@ -163,6 +172,7 @@ class ErAnalyzer(object):
                 Progress.DOCUMENTATIONS_RANGE += len(entities)
                 count += 1  # emergency break
         Report.create_e_r_readme()
+        Report.check_missing_domain_assignments()
         ChangeReport.update_change_report_links()  # now that we have the md files, make the missing links
 
     def __do_reporting(self, entity_version: str) -> bool:

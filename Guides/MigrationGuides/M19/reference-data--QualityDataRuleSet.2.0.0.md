@@ -21,9 +21,7 @@ Changes between [osdu:wks:reference-data--QualityDataRuleSet:2.0.0](../../../E-R
 
 # Reference Data Changes
 
-# Reference Data Changes
-
-**_Error obtaining change data._**
+**_No manifest available to compare to._**
 
 [//]: # "End of section Reference Data Changes"
 

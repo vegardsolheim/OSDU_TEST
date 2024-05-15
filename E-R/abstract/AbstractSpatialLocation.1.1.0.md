@@ -53,7 +53,7 @@ A geographic object which can be described by a set of points.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |SpatialLocationCoordinatesDate| |string|optional|Spatial Location Coordinates Date|Date when coordinates were measured or retrieved.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |QuantitativeAccuracyBandID<br> &rarr; [QuantitativeAccuracyBand](../reference-data/QuantitativeAccuracyBand.1.0.0.md)| |string|optional|Quantitative Accuracy Band Id|An approximate quantitative assessment of the quality of a location (accurate to > 500 m (i.e. not very accurate)), to < 1 m, etc.|<code>^[\w\-\.]+:reference-data\-\-QuantitativeAccuracyBand:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QuantitativeAccuracyBand](../reference-data/QuantitativeAccuracyBand.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|QualitativeSpatialAccuracyTypeID<br> &rarr; [QualitativeSpatialAccuracyType](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md)| |string|optional|Qualitative Spatial Accuracy Type Id|A qualitative description of the quality of a spatial location, e.g. unverifiable, not verified, basic validation.|<code>^[\w\-\.]+:reference-data\-\-QualitativeSpatialAccuracyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualitativeSpatialAccuracyType](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|QualitativeSpatialAccuracyTypeID<br> &rarr; [QualitativeSpatialAccuracyType](../reference-data/QualitativeSpatialAccuracyType.1.0.1.md)| |string|optional|Qualitative Spatial Accuracy Type Id|A qualitative description of the quality of a spatial location, e.g. unverifiable, not verified, basic validation.|<code>^[\w\-\.]+:reference-data\-\-QualitativeSpatialAccuracyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualitativeSpatialAccuracyType](../reference-data/QualitativeSpatialAccuracyType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |CoordinateQualityCheckPerformedBy| |string|optional|Coordinate Quality Check Performed By|The user who performed the Quality Check.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |CoordinateQualityCheckDateTime| |string|optional|Coordinate Quality Check Date Time|The date of the Quality Check.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |CoordinateQualityCheckRemarks[]| |string|optional|Coordinate Quality Check Remarks|Freetext remarks on Quality Check.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -75,8 +75,8 @@ A geographic object which can be described by a set of points.
 | Included by | [AbstractMaster.1.2.0](AbstractMaster.1.2.0.md) | SpatialLocation | one |  |
 | Included by | [AbstractWorkProductComponent.1.1.0](AbstractWorkProductComponent.1.1.0.md) | SpatialPoint | one |  |
 | Included by | [AbstractWorkProductComponent.1.1.0](AbstractWorkProductComponent.1.1.0.md) | SpatialArea | one |  |
-| Included by | [GeometricTargetSet.1.1.0](../master-data/GeometricTargetSet.1.1.0.md) | Targets[].Location | many (as array) |  |
-| Included by | [GeometricTargetSet.1.1.0](../master-data/GeometricTargetSet.1.1.0.md) | Targets[].Geometry.GeometrySections[].Location | many (as array) |  |
+| Included by | [GeometricTargetSet.1.1.0](../master-data/GeometricTargetSet.1.1.0.md) | Targets[].Location | one |  |
+| Included by | [GeometricTargetSet.1.1.0](../master-data/GeometricTargetSet.1.1.0.md) | Targets[].Geometry.GeometrySections[].Location | one |  |
 | Included by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | LiveTraceOutline | one |  |
 | Included by | [SeismicFieldTraceData.1.1.0](../work-product-component/SeismicFieldTraceData.1.1.0.md) | LiveTraceOutline | one |  |
 | Included by | [SeismicLineGeometry.1.1.0](../work-product-component/SeismicLineGeometry.1.1.0.md) | FirstLocation | one |  |
@@ -101,6 +101,8 @@ A geographic object which can be described by a set of points.
 | Included by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | GeographicBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | ProjectedBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | GeographicBottomHoleLocation | one |  |
+| Included by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | ProjectedBottomHoleLocation | one |  |
+| Included by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | GeographicBottomHoleLocation | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -152,7 +152,7 @@ example: DataQuality:1.3.0 to DataQuality:2.0.0
 ]
 ```
 
-Refer to migration guide for detailed changes - https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Guides/MigrationGuides/M19/work-product-component--DataQuality.1.3.0.md
+[Refer to migration guide for detailed changes](../Guides/MigrationGuides/M19/work-product-component--DataQuality.1.3.0.md)
 
 * Remove operation is used for deprecated attributes, e.g., QualityMetric.
 * Shift operation moves data from BusinessRules to DataRules. This is a JSON structural change.

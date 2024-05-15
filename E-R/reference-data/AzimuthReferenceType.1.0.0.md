@@ -25,6 +25,16 @@ The definition of north in a spatial reference survey. A reference table identif
 
 ## Outgoing Relationships for AzimuthReferenceType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![AzimuthReferenceType](../_diagrams/reference-data/AzimuthReferenceType.1.0.0.png)
 
 
@@ -118,29 +128,28 @@ The definition of north in a spatial reference survey. A reference table identif
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for AzimuthReferenceType.1.0.0
+# Reference Values for AzimuthReferenceType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Azimuth Reference Type**", PPDM List Name "**Reference North**", PPDM Table Name "**R_NORTH**"
-  * [PPDM Association "Reference_North" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reference_North)
 * The table below shows all 12 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [AzimuthReferenceType](../../ReferenceValues/Manifests/reference-data/OPEN/AzimuthReferenceType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [AzimuthReferenceType](../../ReferenceValues/Manifests/reference-data/OPEN/AzimuthReferenceType.1.json).
 
 |`id` with prefix `namespace:reference-data--AzimuthReferenceType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AssumedGridNorth|AssumedGridNorth|Assumed grid north|-|North reference is not explicitly stated but is assumed as Grid north based on dates, historical trends, or other criteria.|https://www.tgs.com/products-services/well-data/products/directional-survey-ds|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:52:41+00:00|-|
-|AssumedMagneticNorth|AssumedMagneticNorth|Assumed magnetic north|-|North reference is not explicitly stated but is assumed as Magnetic north based on dates, historical trends, or other criteria.|https://www.tgs.com/products-services/well-data/products/directional-survey-ds|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:52:41+00:00|-|
-|AssumedTrueNorth|AssumedTrueNorth|Assumed true north|-|North reference is not explicitly stated but is assumed as True north based on dates, historical trends, or other criteria.|https://www.tgs.com/products-services/well-data/products/directional-survey-ds|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:52:41+00:00|-|
-|AstronomicNorth|AstronomicNorth|Astronomic north|-|The direction toward the north celestial pole, derived from astronomic observations.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:52:41+00:00|-|
-|CompassNorth|CompassNorth|Compass north|-|A raw reading of the north-seeking end of a needle or other magnetic component of a compass. This differs from magnetic north because of the influence of iron and other magnetic materials which disturb the Earth&#x27;s magnetic field close to the compass instrument. There may be a correction applied to compass north to realize a magnetic north reading. This kind of north is encountered in older oil &amp; gas data.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:52:41+00:00|-|
-|GridNorth|GridNorth|Grid north|-|The direction of the north lines on a map projection.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:52:41+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GN",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Map&nbsp;north",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
-|InferredGridNorth|InferredGridNorth|Inferred grid north|-|North reference is not explicitly stated but can be confidently determined as Grid north based on other information data on the survey.|https://www.tgs.com/products-services/well-data/products/directional-survey-ds|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:52:41+00:00|-|
-|InferredMagneticNorth|InferredMagneticNorth|Inferred magnetic north|-|North reference is not explicitly stated but can be confidently determined as Magnetic north based on other information data on the survey.|https://www.tgs.com/products-services/well-data/products/directional-survey-ds|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:52:41+00:00|-|
-|InferredTrueNorth|InferredTrueNorth|Inferred true north|-|North reference is not explicitly stated but can be confidently determined as True north based on other information data on the survey.|https://www.tgs.com/products-services/well-data/products/directional-survey-ds|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:52:41+00:00|-|
-|MagneticNorth|MagneticNorth|Magnetic north|-|The direction to the Earth&#x27;s magnetic north pole.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:52:41+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MagN",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Mag&nbsp;north",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
-|PlantNorth|PlantNorth|Plant north|-|A direction in a local engineering coordinate reference system which is normally oriented more or less north. This is used in industrial facilities (like gas plants or offshore platforms) and for smaller areas like drilling pads. Distances and directions in this local system are easier to handle without need for a professional land surveyor because the need for accuracy is less and the distances involved are limited. In this case a surveyor might determine the location of a corner of the facility and the angle between true north and the apparent north of the facility.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:52:41+00:00|-|
-|TrueNorth|TrueNorth|Geodetic north|-|The direction towards the true North Pole. Formally, it is the positive direction of that line parallel to the Earth&#x27;s axis of rotation and perpendicularly to the left of an observer facing in the direction of the Earth&#x27;s rotation.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:52:41+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"True&nbsp;north",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TN",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Geographic&nbsp;north",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|AssumedGridNorth|AssumedGridNorth|Assumed grid north|-|North reference is not explicitly stated but is assumed as Grid north based on dates, historical trends, or other criteria.|https://www.tgs.com/products-services/well-data/products/directional-survey-ds|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:52:41+00:00|-|
+|AssumedMagneticNorth|AssumedMagneticNorth|Assumed magnetic north|-|North reference is not explicitly stated but is assumed as Magnetic north based on dates, historical trends, or other criteria.|https://www.tgs.com/products-services/well-data/products/directional-survey-ds|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:52:41+00:00|-|
+|AssumedTrueNorth|AssumedTrueNorth|Assumed true north|-|North reference is not explicitly stated but is assumed as True north based on dates, historical trends, or other criteria.|https://www.tgs.com/products-services/well-data/products/directional-survey-ds|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:52:41+00:00|-|
+|AstronomicNorth|AstronomicNorth|Astronomic north|-|The direction toward the north celestial pole, derived from astronomic observations.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:52:41+00:00|-|
+|CompassNorth|CompassNorth|Compass north|-|A raw reading of the north-seeking end of a needle or other magnetic component of a compass. This differs from magnetic north because of the influence of iron and other magnetic materials which disturb the Earth&#x27;s magnetic field close to the compass instrument. There may be a correction applied to compass north to realize a magnetic north reading. This kind of north is encountered in older oil &amp; gas data.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:52:41+00:00|-|
+|GridNorth|GridNorth|Grid north|-|The direction of the north lines on a map projection.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:52:41+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"GN",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Map&nbsp;north",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|InferredGridNorth|InferredGridNorth|Inferred grid north|-|North reference is not explicitly stated but can be confidently determined as Grid north based on other information data on the survey.|https://www.tgs.com/products-services/well-data/products/directional-survey-ds|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:52:41+00:00|-|
+|InferredMagneticNorth|InferredMagneticNorth|Inferred magnetic north|-|North reference is not explicitly stated but can be confidently determined as Magnetic north based on other information data on the survey.|https://www.tgs.com/products-services/well-data/products/directional-survey-ds|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:52:41+00:00|-|
+|InferredTrueNorth|InferredTrueNorth|Inferred true north|-|North reference is not explicitly stated but can be confidently determined as True north based on other information data on the survey.|https://www.tgs.com/products-services/well-data/products/directional-survey-ds|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:52:41+00:00|-|
+|MagneticNorth|MagneticNorth|Magnetic north|-|The direction to the Earth&#x27;s magnetic north pole.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:52:41+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MagN",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Mag&nbsp;north",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|PlantNorth|PlantNorth|Plant north|-|A direction in a local engineering coordinate reference system which is normally oriented more or less north. This is used in industrial facilities (like gas plants or offshore platforms) and for smaller areas like drilling pads. Distances and directions in this local system are easier to handle without need for a professional land surveyor because the need for accuracy is less and the distances involved are limited. In this case a surveyor might determine the location of a corner of the facility and the angle between true north and the apparent north of the facility.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:52:41+00:00|-|
+|TrueNorth|TrueNorth|Geodetic north|-|The direction towards the true North Pole. Formally, it is the positive direction of that line parallel to the Earth&#x27;s axis of rotation and perpendicularly to the left of an observer facing in the direction of the Earth&#x27;s rotation.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:52:41+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"True&nbsp;north",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TN",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Geographic&nbsp;north",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -150,15 +159,28 @@ The definition of north in a spatial reference survey. A reference table identif
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | RepresentativeDipDirection.NorthKind | one |  |
+| Referred to by | [FaultInterpretation.1.1.0](../work-product-component/FaultInterpretation.1.1.0.md) | RepresentativeDipDirection.NorthKind | one |  |
+| Referred to by | [FaultInterpretation.1.2.0](../work-product-component/FaultInterpretation.1.2.0.md) | RepresentativeDipDirection.NorthKind | one |  |
+| Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | AzimuthReferenceType | one |  |
+| Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | AzimuthReferenceType | one |  |
+| Referred to by | [WellboreTrajectory.1.2.0](../work-product-component/WellboreTrajectory.1.2.0.md) | AzimuthReferenceType | one |  |
+| Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | AzimuthReferenceType | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# AzimuthReferenceType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
-| Referred to by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | NorthKind | one |  |
-| Referred to by | [FaultInterpretation.1.1.0](../work-product-component/FaultInterpretation.1.1.0.md) | NorthKind | one |  |
-| Referred to by | [FaultInterpretation.1.2.0](../work-product-component/FaultInterpretation.1.2.0.md) | NorthKind | one |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -166,10 +188,6 @@ The definition of north in a spatial reference survey. A reference table identif
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | AzimuthReferenceType | one |  |
-| Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | AzimuthReferenceType | one |  |
-| Referred to by | [WellboreTrajectory.1.2.0](../work-product-component/WellboreTrajectory.1.2.0.md) | AzimuthReferenceType | one |  |
-| Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | AzimuthReferenceType | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -11,7 +11,7 @@ References the consequence sub-category of the risk. Possible effects arising we
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [RiskConsequenceSubCategory.1.0.0.xlsx](../../ReferenceValues/Published/RiskConsequenceSubCategory.1.0.0.xlsx)
+* Reference value workbook [RiskConsequenceSubCategory.1.xlsx](../../ReferenceValues/Published/RiskConsequenceSubCategory.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-RiskConsequenceSubCategory.1.0.0.xlsx](../../Proposals/reference-data/schema-RiskConsequenceSubCategory.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RiskConsequenceSubCategory.1.0.0.json](../../Authoring/reference-data/RiskConsequenceSubCategory.1.0.0.json)
 * Link to &rarr; [Generated Schema RiskConsequenceSubCategory.1.0.0.json](../../Generated/reference-data/RiskConsequenceSubCategory.1.0.0.json)
@@ -25,6 +25,16 @@ References the consequence sub-category of the risk. Possible effects arising we
 
 
 ## Outgoing Relationships for RiskConsequenceSubCategory
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![RiskConsequenceSubCategory](../_diagrams/reference-data/RiskConsequenceSubCategory.1.0.0.png)
 
@@ -129,13 +139,13 @@ References the consequence sub-category of the risk. Possible effects arising we
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for RiskConsequenceSubCategory.1.0.0
+# Reference Values for RiskConsequenceSubCategory
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 38 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [RiskConsequenceSubCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskConsequenceSubCategory.1.0.0.json).
-* Link to the reference value workbook for &rarr; [RiskConsequenceSubCategory.1.0.0.xlsx](../../ReferenceValues/Published/RiskConsequenceSubCategory.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [RiskConsequenceSubCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskConsequenceSubCategory.1.json).
+* Link to the reference value workbook for &rarr; [RiskConsequenceSubCategory.1.xlsx](../../ReferenceValues/Published/RiskConsequenceSubCategory.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--RiskConsequenceSubCategory:`|Code|Name|Alias|Description|AttributionAuthority|RiskConsequenceCategoryID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -186,12 +196,24 @@ References the consequence sub-category of the risk. Possible effects arising we
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | ConsequenceSubCategoryID | one |  |
+| Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | ConsequenceSubCategoryID | one |  |
+| Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | ConsequenceSubCategoryID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# RiskConsequenceSubCategory.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -199,9 +221,6 @@ References the consequence sub-category of the risk. Possible effects arising we
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | ConsequenceSubCategoryID | one |  |
-| Referred to by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | ConsequenceSubCategoryID | one |  |
-| Referred to by | [Risk.1.2.0](../master-data/Risk.1.2.0.md) | ConsequenceSubCategoryID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

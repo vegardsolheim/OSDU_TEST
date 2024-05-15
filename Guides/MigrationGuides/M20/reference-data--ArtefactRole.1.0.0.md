@@ -38,7 +38,7 @@ Changes between [osdu:wks:reference-data--ArtefactRole:1.0.0](../../../E-R/refer
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record ArtefactRole.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ArtefactRole.1.0.0.json)
+* [Manifest record ArtefactRole.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/ArtefactRole.1.json)
 
 [Back to TOC](#TOC)
 

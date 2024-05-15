@@ -11,7 +11,7 @@ A general category of an enterprise,  government or other industrial group.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--OrganisationType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--OrganisationType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--OrganisationType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--OrganisationType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--OrganisationType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--OrganisationType.1.0.0.md)
 * Link to &rarr; [Authoring Schema OrganisationType.1.0.0.json](../../Authoring/reference-data/OrganisationType.1.0.0.json)
 * Link to &rarr; [Generated Schema OrganisationType.1.0.0.json](../../Generated/reference-data/OrganisationType.1.0.0.json)
@@ -25,6 +25,16 @@ A general category of an enterprise,  government or other industrial group.
 
 
 ## Outgoing Relationships for OrganisationType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![OrganisationType](../_diagrams/reference-data/OrganisationType.1.0.0.png)
 
@@ -119,30 +129,29 @@ A general category of an enterprise,  government or other industrial group.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for OrganisationType.1.0.0
+# Reference Values for OrganisationType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Organisation Type**", PPDM List Name "**Organization Type**", PPDM Table Name "**R_BA_TYPE**"
-  * [PPDM Association "Organization_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Organization_Type)
 * The table below shows all 13 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [OrganisationType](../../ReferenceValues/Manifests/reference-data/OPEN/OrganisationType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [OrganisationType](../../ReferenceValues/Manifests/reference-data/OPEN/OrganisationType.1.json).
 
 |`id` with prefix `namespace:reference-data--OrganisationType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AcademicInstitution|~~AcademicInstitution~~|~~Academic institution~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Academy&quot; with Name=&quot;Academic institution&quot; instead. Institution of higher learning.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:54:21+00:00~~|~~True~~|
-|Academy|Academy|Academic institution|-|An educational institution|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Academy",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:54:21+00:00|-|
-|Association|Association|Not-for-profit association|-|A group of persons or entities having a common purpose with a focus on collaboration among industry players.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Association",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Society",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:54:21+00:00|-|
-|Consortium|Consortium|Consortium|-|Group of companies with common for-profit interest such as a Joint Venture for Oil Exploration and Development.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:54:21+00:00|-|
-|Corporation|Corporation|For-profit industrial corporation|-|A legal entity in the energy industry that exists for a profit and is owned by investors.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Corporation",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Company",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:54:21+00:00|-|
-|GovernmentAgency|~~GovernmentAgency~~|~~Government agency~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Government&quot; with Name=&quot;Government agency&quot; instead. An organization performing an official governmental function.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:54:21+00:00~~|~~True~~|
-|Government|Government|Government agency|-|The governing authority of a political unit or an  agent of the government|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Government",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:54:21+00:00|-|
-|IndustryOrganization|~~IndustryOrganization~~|~~Industry organization~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Association&quot; with Name=&quot;Not-for-profit association&quot; instead. Association or industry companies~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:54:21+00:00~~|~~True~~|
-|NationalEnterprise|NationalEnterprise|National enterprise|-|An entity that operates in the business sphere and is owned by a government.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:54:21+00:00|-|
-|NonGovernmentalOrganization|NonGovernmentalOrganization|Non-governmental organization|-|A not-for-profit entity generally independent of government.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"NGO",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Civil&nbsp;society",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:54:21+00:00|-|
-|OrganisationUnit|~~OrganisationUnit~~|~~Organization unit~~|~~-~~|~~Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit).~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Business&nbsp;unit",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T13:54:21+00:00~~|~~True~~|
-|OrganizationUnit|OrganizationUnit|Organization unit|-|Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Business&nbsp;unit",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:54:21+00:00|-|
-|Proprietorship|Proprietorship|Sole proprietorship|-|A business enterprise with no legal distinction between the owner and the enterprise.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Proprietorship",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T13:54:21+00:00|-|
+|AcademicInstitution|~~AcademicInstitution~~|~~Academic institution~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Academy&quot; with Name=&quot;Academic institution&quot; instead. Institution of higher learning.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:54:21+00:00~~|~~True~~|
+|Academy|Academy|Academic institution|-|An educational institution|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Academy",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:54:21+00:00|-|
+|Association|Association|Not-for-profit association|-|A group of persons or entities having a common purpose with a focus on collaboration among industry players.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Association",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Society",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:54:21+00:00|-|
+|Consortium|Consortium|Consortium|-|Group of companies with common for-profit interest such as a Joint Venture for Oil Exploration and Development.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:54:21+00:00|-|
+|Corporation|Corporation|For-profit industrial corporation|-|A legal entity in the energy industry that exists for a profit and is owned by investors.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Corporation",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Company",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:54:21+00:00|-|
+|GovernmentAgency|~~GovernmentAgency~~|~~Government agency~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Government&quot; with Name=&quot;Government agency&quot; instead. An organization performing an official governmental function.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:54:21+00:00~~|~~True~~|
+|Government|Government|Government agency|-|The governing authority of a political unit or an  agent of the government|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Government",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:54:21+00:00|-|
+|IndustryOrganization|~~IndustryOrganization~~|~~Industry organization~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Association&quot; with Name=&quot;Not-for-profit association&quot; instead. Association or industry companies~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:54:21+00:00~~|~~True~~|
+|NationalEnterprise|NationalEnterprise|National enterprise|-|An entity that operates in the business sphere and is owned by a government.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:54:21+00:00|-|
+|NonGovernmentalOrganization|NonGovernmentalOrganization|Non-governmental organization|-|A not-for-profit entity generally independent of government.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"NGO",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Civil&nbsp;society",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:54:21+00:00|-|
+|OrganisationUnit|~~OrganisationUnit~~|~~Organization unit~~|~~-~~|~~Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit).~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Business&nbsp;unit",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:54:21+00:00~~|~~True~~|
+|OrganizationUnit|OrganizationUnit|Organization unit|-|Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Business&nbsp;unit",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:54:21+00:00|-|
+|Proprietorship|Proprietorship|Sole proprietorship|-|A business enterprise with no legal distinction between the owner and the enterprise.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Proprietorship",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:54:21+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -152,20 +161,29 @@ A general category of an enterprise,  government or other industrial group.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | OrganisationTypeID | one |  |
+| Referred to by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | OrganisationTypeID | one |  |
+| Referred to by | [Organisation.1.1.0](../master-data/Organisation.1.1.0.md) | OrganisationTypeID | one |  |
+| Referred to by | [Organisation.1.2.0](../master-data/Organisation.1.2.0.md) | OrganisationTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# OrganisationType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | OrganisationTypeID | one |  |
-| Referred to by | [Organisation.1.1.0](../master-data/Organisation.1.1.0.md) | OrganisationTypeID | one |  |
-| Referred to by | [Organisation.1.2.0](../master-data/Organisation.1.2.0.md) | OrganisationTypeID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

@@ -8,28 +8,32 @@ from Scripts.Logger import Logger
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.ManifestGenerator import ManifestGenerator, ReferenceCatalogs, RvConstants
 
+
 class PreferredSchemaVersion(object):
-    PREFERRED_SCHEMA_VERSION = 'PreferredSchemaVersion.1.0.0'
-    PREFERRED_SCHEMA_VERSION_MANIFEST = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                                     *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE,
-                                                     'LOCAL', f'{PREFERRED_SCHEMA_VERSION}.json')
-    PREFERRED_SCHEMA_VERSION_WORKBOOK = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                                     RvConstants.AUTHORING, f'{PREFERRED_SCHEMA_VERSION}.xlsx')
+    PREFERRED_SCHEMA_VERSION = 'PreferredSchemaVersion.1'
+    PREFERRED_SCHEMA_VERSION_MANIFEST = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                                         *Constants.MANIFESTS_FOLDER,
+                                                         Constants.REFERENCE_DATA_GROUP_TYPE,
+                                                         'LOCAL', f'{PREFERRED_SCHEMA_VERSION}.json'))
+    PREFERRED_SCHEMA_VERSION_WORKBOOK = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                                         RvConstants.AUTHORING, f'{PREFERRED_SCHEMA_VERSION}.xlsx'))
 
     COLUMNS = ['Name', 'Description', 'Code',
                EntityDependencies.MIN_KIND_VER, EntityDependencies.MAX_KIND_VER, EntityDependencies.PRF_KIND_VER,
                EntityDependencies.PREFERRED_MAJOR]
-    def __init__(self):
+
+    def __init__(self, write=True):
         self.__header_row = -1
         self.__header_lut = {}
         self.__sheet = None
         self.__alignment = Alignment(wrap_text=True, vertical='top')
         self.__wb_path = PreferredSchemaVersion.PREFERRED_SCHEMA_VERSION_WORKBOOK
         self.__wb = None
-
+        self.__update_required = False
         EntityDependencies.reset()
         defaults = EntityDependencies.preferred_schema_version_defaults()
-        previous_records = ReferenceCatalogs.load_manifest_records(PreferredSchemaVersion.PREFERRED_SCHEMA_VERSION_MANIFEST)
+        previous_records = (
+            ReferenceCatalogs.load_manifest_records(PreferredSchemaVersion.PREFERRED_SCHEMA_VERSION_MANIFEST))
         lut = {}
         for i, record in enumerate(previous_records):
             code = record.get(Constants.SYS_DATA, {}).get('Code')
@@ -42,19 +46,26 @@ class PreferredSchemaVersion(object):
                 write_it = True
             if write_it:
                 break
-        if write_it and self.__read():
+        self.__update_required = write_it
+        read_it = self.__read()
+        if write_it and read_it:
             self.__populate(defaults)
-            self.__wb_save()
-        elif write_it:
+            if write:
+                self.__wb_save()
+        elif write_it and not read_it:
             Logger.error_abort(f'Error: Problems reading {self.__wb_path}, workbook not updated.')
         else:
             Logger.log_error_or_warning(f'No update to {self.__wb_path} required.')
+
+    @property
+    def update_required(self) -> bool:
+        return self.__update_required
 
     def __are_record_and_default_identical(self, record: dict, default: dict) -> bool:
         for test in self.COLUMNS:
             rv = record.get(Constants.SYS_DATA, {}).get(test)
             dv = default.get(test)
-            if rv and dv and rv == dv:
+            if (rv is not None and dv is not None) and rv == dv:
                 continue
             return False
         return True
@@ -110,6 +121,6 @@ class PreferredSchemaVersion(object):
             try:
                 self.__wb.save(self.__wb_path)
                 Logger.log_error_or_warning(f'Updated {self.__wb_path}\n'
-                                            f'Please run "Reference Values" manifest regeneration.' )
+                                            f'Please run "Reference Values" manifest regeneration.')
             except PermissionError:
                 Logger.log_error_or_warning(f'Error: no permission to write {self.__wb_path} - file opened in Excel?')

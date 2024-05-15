@@ -11,7 +11,9 @@ A unit of measure description belonging to an external system, which is intended
 * First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Reference value workbook [ExternalUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/ExternalUnitOfMeasure.1.0.0.xlsx)
+* Reference value workbook [ExternalUnitOfMeasure.1.xlsx](../../ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--ExternalUnitOfMeasure.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--ExternalUnitOfMeasure.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ExternalUnitOfMeasure.1.0.0.xlsx](../../Proposals/reference-data/schema-ExternalUnitOfMeasure.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ExternalUnitOfMeasure.1.0.0.json](../../Authoring/reference-data/ExternalUnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Generated Schema ExternalUnitOfMeasure.1.0.0.json](../../Generated/reference-data/ExternalUnitOfMeasure.1.0.0.json)
@@ -26,6 +28,16 @@ A unit of measure description belonging to an external system, which is intended
 
 
 ## Outgoing Relationships for ExternalUnitOfMeasure
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![ExternalUnitOfMeasure](../_diagrams/reference-data/ExternalUnitOfMeasure.1.0.0.png)
 
@@ -143,13 +155,13 @@ A unit of measure description belonging to an external system, which is intended
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ExternalUnitOfMeasure.1.0.0
+# Reference Values for ExternalUnitOfMeasure
 
 * Status: Published
 * Governance: LOCAL
-* The table below **is truncated** and shows only 100 of total 589 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ExternalUnitOfMeasure](../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ExternalUnitOfMeasure.1.0.0.xlsx](../../ReferenceValues/Published/ExternalUnitOfMeasure.1.0.0.xlsx).
+* The table below **is truncated** and shows only 100 of total 588 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [ExternalUnitOfMeasure](../../ReferenceValues/Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.json).
+* Link to the reference value workbook for &rarr; [ExternalUnitOfMeasure.1.xlsx](../../ReferenceValues/Published/ExternalUnitOfMeasure.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ExternalUnitOfMeasure:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionRevision|CoefficientA|CoefficientB|CoefficientC|CoefficientD|ExternalUnitQuantityID|MapStateID|NamespaceID|PersistableReference|UnitOfMeasureID|Source|CommitDate|CorrectToExternalUnitOfMeasureID|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -186,8 +198,6 @@ A unit of measure description belonging to an external system, which is intended
 |LIS-LAS::BAR|LIS-LAS::BAR|bar|-|-|BAR|Schlumberger|2021-10-08T12:00:00Z|0|100000|1|0|ExternalUnitQuantity:SLB-OSDD::Pressure:|CatalogMapStateType:identical:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:100000.0,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;BAR&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;Pressure&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|UnitOfMeasure:bar:|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
 |LIS-LAS::BDKP|LIS-LAS::BDKP|barrel per day per kilopascal|-|-|BDKP|Schlumberger|2021-10-08T12:00:00Z|0|1.84013083333333e-09|1|0|ExternalUnitQuantity:SLB-OSDD::FlowratePerPressure:|CatalogMapStateType:unsupported:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:1.84013083333333e-09,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;BDKP&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;FlowratePerPressure&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|-|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
 |LIS-LAS::BDPS|LIS-LAS::BDPS|barrel per day per (pound per square inch)|-|-|BDPS|Schlumberger|2021-10-08T12:00:00Z|0|2.66888413194271e-10|1|0|ExternalUnitQuantity:SLB-OSDD::FlowratePerPressure:|CatalogMapStateType:unsupported:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:2.66888413194271e-10,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;BDPS&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;FlowratePerPressure&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|-|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
-|LIS-LAS::BHFF|LIS-LAS::BHFF|BTU per hour per degree fahrenheit per square foot|-|-|BHFF|Schlumberger|2021-10-08T12:00:00Z|0|5.67826334111349|1|0|ExternalUnitQuantity:SLB-OSDD::HeatTransfer:|CatalogMapStateType:unsupported:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:5.67826334111349,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;BHFF&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;HeatTransfer&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|-|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
-|LIS-LAS::BKPA|LIS-LAS::BKPA|barrel per kilopascal|-|-|BKPA|Schlumberger|2021-10-08T12:00:00Z|0|0.000158987304|1|0|ExternalUnitQuantity:SLB-OSDD::VolumePerPressure:|CatalogMapStateType:unsupported:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:0.000158987304,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;BKPA&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;VolumePerPressure&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|-|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
 |LIS-LAS::BR%2FM|LIS-LAS::BR/M|bar per meter|-|-|BR/M|Schlumberger|2021-10-08T12:00:00Z|0|100000|1|0|ExternalUnitQuantity:SLB-OSDD::PressurePerLength:|CatalogMapStateType:identical:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:100000.0,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;BR/M&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;PressurePerLength&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|UnitOfMeasure:bar%2Fm:|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
 |LIS-LAS::BSTB|LIS-LAS::BSTB|barrel per stock tank barrel|-|-|BSTB|Schlumberger|2021-10-08T12:00:00Z|0|1|1|0|ExternalUnitQuantity:SLB-OSDD::Dimensionless:|CatalogMapStateType:identical:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:1.0,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;BSTB&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;Dimensionless&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|UnitOfMeasure:bbl%2Fbbl:|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
 |LIS-LAS::BTU|LIS-LAS::BTU|British thermal unit (international)|-|-|BTU|Schlumberger|2021-10-08T12:00:00Z|0|1055.05585262|1|0|ExternalUnitQuantity:SLB-OSDD::Energy:|CatalogMapStateType:identical:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:1055.05585262,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;BTU&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;Energy&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|UnitOfMeasure:Btu%5BIT%5D:|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
@@ -253,6 +263,8 @@ A unit of measure description belonging to an external system, which is intended
 |LIS-LAS::FPPM|LIS-LAS::FPPM|foot per pound mass|-|-|FPPM|Schlumberger|2021-10-08T12:00:00Z|0|0.671968975139507|1|0|ExternalUnitQuantity:SLB-OSDD::LengthPerMass:|CatalogMapStateType:identical:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:0.671968975139507,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;FPPM&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;LengthPerMass&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|UnitOfMeasure:ft%2Flbm:|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
 |LIS-LAS::FQ|LIS-LAS::FQ|femtocoulomb|-|-|FQ|Schlumberger|2021-10-08T12:00:00Z|0|1e-15|1|0|ExternalUnitQuantity:SLB-OSDD::ElectricCharge:|CatalogMapStateType:identical:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:1e-15,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;FQ&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;ElectricCharge&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|UnitOfMeasure:fC:|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
 |LIS-LAS::FSGC|LIS-LAS::FSGC|(gram per cubic centimeter)-(foot per second)|-|-|FSGC|Schlumberger|2021-10-08T12:00:00Z|0|304.8|1|0|ExternalUnitQuantity:SLB-OSDD::MassPerAreaPerTime:|CatalogMapStateType:identical:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:304.8,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;FSGC&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;MassPerAreaPerTime&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|UnitOfMeasure:g.ft%2F%28cm3.s%29:|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
+|LIS-LAS::FT%2FH|LIS-LAS::FT/H|foot per hour|-|-|FT/H|Schlumberger|2021-10-08T12:00:00Z|0|8.46666666666667e-05|1|0|ExternalUnitQuantity:SLB-OSDD::Velocity:|CatalogMapStateType:identical:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:8.46666666666667e-05,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;FT/H&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;Velocity&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|UnitOfMeasure:ft%2Fh:|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
+|LIS-LAS::FT|LIS-LAS::FT|foot|-|-|FT|Schlumberger|2021-10-08T12:00:00Z|0|0.3048|1|0|ExternalUnitQuantity:SLB-OSDD::Length:|CatalogMapStateType:identical:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:0.3048,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;FT&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;Length&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|UnitOfMeasure:ft:|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
 |LIS-LAS::F|LIS-LAS::F|foot|-|-|F|Schlumberger|2021-10-08T12:00:00Z|0|0.3048|1|0|ExternalUnitQuantity:SLB-OSDD::Length:|CatalogMapStateType:identical:|ExternalCatalogNamespace:LIS-LAS:|{&quot;scaleOffset&quot;:{&quot;scale&quot;:0.3048,&quot;offset&quot;:0.0},&quot;symbol&quot;:&quot;F&quot;,&quot;baseMeasurement&quot;:{&quot;ancestry&quot;:&quot;Length&quot;,&quot;type&quot;:&quot;UM&quot;},&quot;type&quot;:&quot;USO&quot;}|UnitOfMeasure:ft:|Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|-|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
@@ -261,16 +273,17 @@ A unit of measure description belonging to an external system, which is intended
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# ExternalUnitOfMeasure.1.0.0 Usage
+# ExternalUnitOfMeasure.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

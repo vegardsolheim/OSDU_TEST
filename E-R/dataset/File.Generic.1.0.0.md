@@ -10,17 +10,13 @@ The Generic File template.
 * Schema status: PUBLISHED
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:dataset--File.Generic:1.1.0`](File.Generic.1.1.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--File.Generic:1.0.0` &rarr; `osdu:wks:dataset--File.Generic:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--File.Generic.1.0.0.md)
 * Link to &rarr; Proposal workbook [File.Generic.1.0.0.xlsx](../../Proposals/dataset/File.Generic.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.Generic.1.0.0.json](../../Authoring/dataset/File.Generic.1.0.0.json)
 * Link to &rarr; [Generated Schema File.Generic.1.0.0.json](../../Generated/dataset/File.Generic.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource File.Generic.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.Generic.1.0.0.json)
 * Link to &rarr; [Example Record File.Generic.1.0.0.json](../../Examples/dataset/File.Generic.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Gravity Magnetic Acquisition Survey, Falcon NT/P66](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/README.md)
-* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
-* Link to worked examples in context &rarr; [Topic: Seismic Line Geometry 'Content'](../../Examples/WorkedExamples/Seismic2DLineNavigation/README.md)
-* Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet`](../../Examples/WorkedExamples/WellboreMarkerSet/README.md)
-* Link to worked examples in context &rarr; [Topic: WellLogs, Acquisition, Processing and Interpretation](../../Examples/WorkedExamples/WellLog/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -29,6 +25,17 @@ The Generic File template.
 
 
 ## Outgoing Relationships for File.Generic
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFile](../_diagrams/FragmentRelations/AbstractFile.1.0.0.png) |
+
+</details>
 
 ![File.Generic](../_diagrams/dataset/File.Generic.1.0.0.png)
 
@@ -148,16 +155,16 @@ The Generic File template.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# File.Generic.1.0.0 Usage
+# File.Generic.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

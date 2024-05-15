@@ -370,7 +370,7 @@
         },
         "AcquisitionGOR": 340.0,
         "MudBaseTypeID": "namespace:reference-data--MudBaseType:Brine:",
-        "MudTracerTypeID": "namespace:reference-data--MudTracerType:SomeUniqueMudTracerTypeID:"
+        "MudTracerTypeID": "namespace:reference-data--MudTracerType:ChemicalTracer:"
       },
       "SampleAcquisitionTypeID": "namespace:reference-data--SampleAcquisitionType:DownholeSampleAcquisition:",
       "SampleAcquisitionContainerID": "namespace:master-data--SampleContainer:dr23383830303032991154:",

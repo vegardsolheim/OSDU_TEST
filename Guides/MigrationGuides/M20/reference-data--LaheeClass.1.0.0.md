@@ -32,7 +32,7 @@ Changes between [osdu:wks:reference-data--LaheeClass:1.0.0](../../../E-R/referen
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record LaheeClass.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/LaheeClass.1.0.0.json)
+* [Manifest record LaheeClass.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/LaheeClass.1.json)
 
 [Back to TOC](#TOC)
 

@@ -11,7 +11,7 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Reference value workbook [ChronoStratigraphy.1.1.0.xlsx](../../ReferenceValues/Published/ChronoStratigraphy.1.1.0.xlsx)
+* Reference value workbook [ChronoStratigraphy.1.xlsx](../../ReferenceValues/Published/ChronoStratigraphy.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ChronoStratigraphy.1.1.0.xlsx](../../Proposals/reference-data/schema-ChronoStratigraphy.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ChronoStratigraphy.1.1.0.json](../../Authoring/reference-data/ChronoStratigraphy.1.1.0.json)
 * Link to &rarr; [Generated Schema ChronoStratigraphy.1.1.0.json](../../Generated/reference-data/ChronoStratigraphy.1.1.0.json)
@@ -42,6 +42,16 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 
 
 ## Outgoing Relationships for ChronoStratigraphy
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![ChronoStratigraphy](../_diagrams/reference-data/ChronoStratigraphy.1.1.0.png)
 
@@ -152,13 +162,13 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ChronoStratigraphy.1.1.0
+# Reference Values for ChronoStratigraphy
 
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 1370 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ChronoStratigraphy](../../ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphy.1.1.0.json).
-* Link to the reference value workbook for &rarr; [ChronoStratigraphy.1.1.0.xlsx](../../ReferenceValues/Published/ChronoStratigraphy.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ChronoStratigraphy](../../ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphy.1.json).
+* Link to the reference value workbook for &rarr; [ChronoStratigraphy.1.xlsx](../../ReferenceValues/Published/ChronoStratigraphy.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ChronoStratigraphy:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|AgeBegin|AgeEnd|ChronoStratigraphicSchemeID|ChildCodes[]|Colour|StratigraphicColumnRankUnitTypeID|ParentIDs|Source|CommitDate|ParentIDs[]|ChildCodes|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -274,13 +284,28 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ChronoStratigraphy.1.0.0](ChronoStratigraphy.1.0.0.md) | ParentIDs[] | many (as array) |  |
+| Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | GeologyIntervals[].ChronostratigraphicIDs[] | many (as array) |  |
+| Referred to by | [PlannedLithology.1.1.0](../work-product-component/PlannedLithology.1.1.0.md) | GeologyIntervals[].ChronostratigraphicIDs[] | many (as array) |  |
+| Referred to by | [PlannedLithology.1.2.0](../work-product-component/PlannedLithology.1.2.0.md) | GeologyIntervals[].ChronostratigraphicIDs[] | many (as array) |  |
+| Referred to by | [StratigraphicColumnRankInterpretation.1.1.0](../work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) | ChronoStratigraphySet[] | many (as array) |  |
+| Referred to by | [StratigraphicColumnRankInterpretation.1.2.0](../work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md) | ChronoStratigraphySet[] | many (as array) |  |
+| Referred to by | [StratigraphicColumnRankInterpretation.1.3.0](../work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md) | ChronoStratigraphySet[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# ChronoStratigraphy.1.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -288,12 +313,6 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | GeologyIntervals[].ChronostratigraphicIDs[] | many (as array) |  |
-| Referred to by | [PlannedLithology.1.1.0](../work-product-component/PlannedLithology.1.1.0.md) | GeologyIntervals[].ChronostratigraphicIDs[] | many (as array) |  |
-| Referred to by | [PlannedLithology.1.2.0](../work-product-component/PlannedLithology.1.2.0.md) | GeologyIntervals[].ChronostratigraphicIDs[] | many (as array) |  |
-| Referred to by | [StratigraphicColumnRankInterpretation.1.1.0](../work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) | ChronoStratigraphySet[] | many (as array) |  |
-| Referred to by | [StratigraphicColumnRankInterpretation.1.2.0](../work-product-component/StratigraphicColumnRankInterpretation.1.2.0.md) | ChronoStratigraphySet[] | many (as array) |  |
-| Referred to by | [StratigraphicColumnRankInterpretation.1.3.0](../work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md) | ChronoStratigraphySet[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

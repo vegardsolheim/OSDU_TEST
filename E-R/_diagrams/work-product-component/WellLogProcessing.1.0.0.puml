@@ -1,0 +1,93 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
+    packageStyle rectangle
+}
+package "WellLogProcessing Outgoing Relationships View" <<rectangle>>
+{
+class "<size:48>WellLogProcessing</size>" as WellLogProcessing <<work-product-component>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "LineageAssertions[]" <<nested array>>
+"WellLogProcessing" *-- "*" "LineageAssertions[]"
+"LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
+abstract "Parameters[]" <<nested array>>
+"WellLogProcessing" *-- "*" "Parameters[]"
+"Parameters[]" --> "1" "AnyGroupTypeObject" : "DataObjectParameter"
+abstract "Keys[]" <<nested array>>
+"Parameters[]" *-- "*" "Keys[]"
+"Keys[]" --> "1" "AnyGroupTypeObject" : "ObjectParameterKey"
+class "AnyDataset" <<dataset>>
+abstract "Artefacts[]" <<nested array>>
+"WellLogProcessing" *-- "*" "Artefacts[]"
+"Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
+"WellLogProcessing" --> "*" "AnyDataset" : "Datasets[]"
+class "ActivityTemplate" <<master-data>>
+"WellLogProcessing" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+class "AnyMasterData" <<master-data>>
+"WellLogProcessing" --> "1" "AnyMasterData" : "ParentProjectID"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"WellLogProcessing" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "Organisation" <<master-data>>
+abstract "NameAliases[]" <<nested array>>
+"WellLogProcessing" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"WellLogProcessing" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "WellLogAcquisition" <<master-data>>
+"WellLogProcessing" --> "*" "WellLogAcquisition" : "WellLogAcquisitionID[]"
+class "AnyWorkProductComponent" <<work-product-component>>
+"WellLogProcessing" --> "1" "AnyWorkProductComponent" : "ParentActivityID"
+"WellLogProcessing" --> "*" "AnyWorkProductComponent" : "PriorActivityIDs[]"
+class "DataQuality" <<work-product-component>>
+abstract "AcceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
+"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+abstract "UnacceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
+"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "WellLogProcessing" <<work-product-component>>
+"WellLogProcessing" --> "*" "WellLogProcessing" : "WellLogProcessingID[]"
+abstract "AbstractCommonResources" <<Abstraction>>
+"WellLogProcessing" -right-|>  "AbstractCommonResources"
+abstract "AbstractWPCActivity" <<Abstraction>>
+"WellLogProcessing" -right-|>  "AbstractWPCActivity"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"WellLogProcessing" -right-|>  "AbstractWPCGroupType"
+abstract "AbstractWorkProductComponent" <<Abstraction>>
+"WellLogProcessing" -right-|>  "AbstractWorkProductComponent"
+}
+@enduml

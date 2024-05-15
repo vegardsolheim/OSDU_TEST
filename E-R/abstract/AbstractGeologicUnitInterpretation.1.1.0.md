@@ -8,7 +8,7 @@
 Common properties for entities describing an opinion of a volume-based geologic feature or unit.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeologicUnitInterpretation:1.1.0`
 * Schema status: PUBLISHED
-* First deployed with milestone Initial R3, tag v0.5.0
+* First deployed with milestone M22, tag v0.25.1
 * **Migration Guide (M22)** [`osdu:wks:AbstractGeologicUnitInterpretation:1.0.0` &rarr; `osdu:wks:AbstractGeologicUnitInterpretation:1.1.0`](../../Guides/MigrationGuides/M22/abstract--AbstractGeologicUnitInterpretation.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractGeologicUnitInterpretation.1.1.0.xlsx](../../Proposals/abstract/AbstractGeologicUnitInterpretation.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGeologicUnitInterpretation.1.1.0.json](../../Authoring/abstract/AbstractGeologicUnitInterpretation.1.1.0.json)

@@ -27,6 +27,16 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 
 ## Outgoing Relationships for DataRuleDimensionType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![DataRuleDimensionType](../_diagrams/reference-data/DataRuleDimensionType.1.0.0.png)
 
 
@@ -129,26 +139,25 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DataRuleDimensionType.1.0.0
+# Reference Values for DataRuleDimensionType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Data Quality Dimensions**", PPDM Alias/Alternate Name "**Data quality dimensions**", PPDM List Name "**Quality Data Rule Set**", PPDM Table Name "**R_PPDM_RULE_CLASS**"
-  * [PPDM Association "Quality_Data_Rule_Set" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality_Data_Rule_Set)
 * The table below shows all 9 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DataRuleDimensionType](../../ReferenceValues/Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [DataRuleDimensionType](../../ReferenceValues/Manifests/reference-data/OPEN/DataRuleDimensionType.1.json).
 
 |`id` with prefix `namespace:reference-data--DataRuleDimensionType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Accuracy|Accuracy|Accuracy|-|is the data correctly representing the real world entity or event?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
-|Availability|Availability|Availability|-|Can the data be accessed now and over time?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
-|Completeness|Completeness|Completeness|-|Does the date include all the data items representing an entity or event?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
-|Conformance|Conformance|Conformance|-|Is the data following accepted standards?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
-|Consistency|Consistency|Consistency|-|Is the data not containing contradictions?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
-|Processability|Processability|Processability|-|Is the data machine readable?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
-|Relevance|Relevance|Relevance|-|Does the dataset include an appropriate amount of data?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
-|Statistics|Statistics|Statistics|-|Data assessment is based on a statistical analysis (outliers are identified).|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
-|Timeliness|Timeliness|Timeliness|-|is the data representing the actual situation and is it published soon enough?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:41:50+00:00|
+|Accuracy|Accuracy|Accuracy|-|is the data correctly representing the real world entity or event?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:41:50+00:00|
+|Availability|Availability|Availability|-|Can the data be accessed now and over time?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:41:50+00:00|
+|Completeness|Completeness|Completeness|-|Does the date include all the data items representing an entity or event?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:41:50+00:00|
+|Conformance|Conformance|Conformance|-|Is the data following accepted standards?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:41:50+00:00|
+|Consistency|Consistency|Consistency|-|Is the data not containing contradictions?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:41:50+00:00|
+|Processability|Processability|Processability|-|Is the data machine readable?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:41:50+00:00|
+|Relevance|Relevance|Relevance|-|Does the dataset include an appropriate amount of data?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:41:50+00:00|
+|Statistics|Statistics|Statistics|-|Data assessment is based on a statistical analysis (outliers are identified).|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:41:50+00:00|
+|Timeliness|Timeliness|Timeliness|-|is the data representing the actual situation and is it published soon enough?|https://www.w3.org/TR/vocab-dqv/#DimentsionsMetricsHints|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:41:50+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -158,15 +167,26 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataRules[].DataRuleDimensionTypeID | one |  |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DimensionMetrics[].DataRuleDimensionTypeID | one |  |
+| Referred to by | [DataQualityRule.1.0.0](DataQualityRule.1.0.0.md) | DataRuleDimensionTypeID | one |  |
+| Referred to by | [QualityDataRule.1.1.0](QualityDataRule.1.1.0.md) | DataRuleDimensionTypeID | one |  |
+| Referred to by | [QualityDataRule.1.1.1](QualityDataRule.1.1.1.md) | DataRuleDimensionTypeID | one | Deprecated |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# DataRuleDimensionType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataRules[].DataRuleDimensionTypeID | many (as array) |  |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DimensionMetrics[].DataRuleDimensionTypeID | many (as array) |  |
-| Referred to by | [DataQualityRule.1.0.0](DataQualityRule.1.0.0.md) | DataRuleDimensionTypeID | one |  |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -174,8 +194,6 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [QualityDataRule.1.1.0](QualityDataRule.1.1.0.md) | DataRuleDimensionTypeID | one |  |
-| Referred to by | [QualityDataRule.1.1.1](QualityDataRule.1.1.1.md) | DataRuleDimensionTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

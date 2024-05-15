@@ -119,6 +119,7 @@ class DomainAssignment(object):
 
 
 class EntityDomainAssignments(object):
+    DOMAIN_REGISTRY = os.path.join('_doc', '_Domain', 'Domains-and-datatypes-Registry.csv')
     __GT = 'group-type'
     __NM = 'EntityType'
     __ST = 'Status'
@@ -137,7 +138,7 @@ class EntityDomainAssignments(object):
     __BACK_TO_TOC = ['', '[Back to TOC](#TOC)', '', '---']
 
     def __init__(self):
-        path = os.path.join(Constants.SCHEMA_ROOT, '_doc', '_Domain', 'Domains-and-datatypes-Registry.csv')
+        path = os.path.join(Constants.SCHEMA_ROOT, self.DOMAIN_REGISTRY)
         self.__path = path
         self.ok = os.path.isfile(self.__path)
         self.__extensions = []
@@ -152,7 +153,7 @@ class EntityDomainAssignments(object):
                   f'{Constants.SEPARATOR_UNESCAPED}{g_t.get(EntityDependencies.ENTITY_NAME, "")}'
             self.__active_entities_list.append(key)
         if self.ok:
-            with open(self.__path, newline='', encoding=Constants.UTF8) as csvfile:
+            with open(self.__path, newline='', encoding='utf-8-sig') as csvfile:  # suppress byte order mark (BOM)
                 csv_reader = csv.reader(csvfile)
                 for row in csv_reader:
                     if not self.__header:
@@ -245,7 +246,7 @@ class EntityDomainAssignments(object):
             else kind_or_group_type_entity_type
         return self.__domain_assignments.get(gt_et)
 
-    def __set_producer_consumer(self, cell: str, domain: str, level: str, record: dict[str]):
+    def __set_producer_consumer(self, cell: str, domain: str, level: str, record: dict[str, str]):
         if cell == self.__P:
             if level in record:
                 comments = record.get(self.__GC).split(self.__SEP) if self.__GC in record else []
@@ -278,7 +279,7 @@ class EntityDomainAssignments(object):
             writer = csv.writer(csv_file, delimiter=',',
                                 quotechar='"', quoting=csv.QUOTE_MINIMAL)
             writer.writerow(self.__columns.keys())
-            keys = sorted(self.__assignments.keys())  # , key=str.casefold)
+            keys = sorted(self.__assignments.keys())
             i = 0
             for key in keys:
                 if key in self.__active_entities_list:
@@ -358,11 +359,22 @@ class EntityDomainAssignments(object):
                 n_da[key] = domain_assignment
         self.__domain_assignments = n_da
 
+    def report_entities_missing_domain_assignments(self) -> str:
+        self.__augment_entity_list()
+        missing = []
+        for key, domain_assignment in self.__domain_assignments.items():
+            if not domain_assignment.data_domain():
+                missing.append(key)
+        if missing:
+            lbr = '\n'
+            return f"Warning: Missing Domain Assignment in {self.DOMAIN_REGISTRY} for{lbr}{lbr.join(missing)}"
+        return ''
+
 
 class DomainDescriptions(object):
     __E_D_ASSIGNMENTS = EntityDomainAssignments()
     ROOT_REPORT = 'Domains.md'
-    ROOT_PATH = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, ROOT_REPORT)
+    ROOT_PATH = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, ROOT_REPORT))
     DOMAIN_FOLDER = '_SubDomains'
     COLLAPSIBLE = '<details><summary>{}</summary>{}</details>'
     __TABLE_HDR = ['# OSDU Domains', '',
@@ -375,8 +387,8 @@ class DomainDescriptions(object):
                                '(https://osduforum.org/getting-started/osdu-data-definition-documentation).')
 
     def __init__(self):
-        path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
-                            Constants.REFERENCE_DATA_GROUP_TYPE, 'FIXED', 'OsduDomain.1.0.0.json')
+        path = str(os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
+                                Constants.REFERENCE_DATA_GROUP_TYPE, 'FIXED', 'OsduDomain.1.json'))
         root_domains = []
         self.root_domains = []
         if not os.path.isfile(path):
@@ -404,7 +416,8 @@ class DomainDescriptions(object):
     def report(self):
         lines = []
         lines.extend(self.__TABLE_HDR)
-        self.__loop_over_subdomains(self.root_domains, os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER), lines)
+        self.__loop_over_subdomains(self.root_domains,
+                                    str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER)), lines)
         lines.extend(['', '---', '', DomainDescriptions.BACK_TO_GETTING_STARTED])
         path = os.path.join(self.ROOT_PATH)
         Utility.save_md(lines, path)
@@ -429,7 +442,7 @@ class DomainDescriptions(object):
         details = False
         if domain.sub_domains:
             lines = [f'# Domain {domain.name}', '']
-            path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, DomainDescriptions.DOMAIN_FOLDER)
+            path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, DomainDescriptions.DOMAIN_FOLDER))
             table = []
             if DomainDescriptions.__loop_over_subdomains(domain.sub_domains, path, table):
                 with_sub_domains = ['| Subdomain Name | Description | Subdomains |',
@@ -460,8 +473,8 @@ class DomainDescriptions(object):
 
     @staticmethod
     def sub_domain_path(code: str) -> str:
-        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, DomainDescriptions.DOMAIN_FOLDER,
-                            f'Domain-{code}.md')
+        return str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, DomainDescriptions.DOMAIN_FOLDER,
+                                f'Domain-{code}.md'))
 
     @staticmethod
     def __sub_domains_to_cell(domain: Domain, path: str) -> str:

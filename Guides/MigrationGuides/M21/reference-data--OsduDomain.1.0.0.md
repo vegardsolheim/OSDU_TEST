@@ -23,8 +23,8 @@ Changes between [osdu:wks:reference-data--OsduDomain:1.0.0](../../../E-R/referen
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook OsduDomain.1.0.0.xlsx](../../../ReferenceValues/Published/OsduDomain.1.0.0.xlsx)
-* [Manifest record OsduDomain.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.0.0.json)
+* [Reference value workbook OsduDomain.1.0.0.xlsx](../../../ReferenceValues/Published/OsduDomain.1.xlsx)
+* [Manifest record OsduDomain.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.json)
 
 [Back to TOC](#TOC)
 

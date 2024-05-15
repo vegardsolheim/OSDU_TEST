@@ -4,22 +4,24 @@ skinparam groupInheritance 2
 skinparam class {
     ArrowColor Black
     BorderColor Black
-    BackgroundColor<<master-data>> LightSalmon
-    BackgroundColor<<work-product-component>> Gold
-    BackgroundColor<<abstract>> LightSteelBlue
-    BackgroundColor<<dataset>> Ivory
-    BackgroundColor<<reference-data>> Turquoise
-    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
     BackgroundColor<<error>> Red
-    BackgroundColor<<Activity>> LightSkyBlue
-    BackgroundColor<<ReferenceType>> LightSkyBlue
-    BackgroundColor<<WorkProductComponent>> LightSkyBlue
-    BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<File>> LightSkyBlue
-    BackgroundColor<<FileCollection>> LightSkyBlue
-    BackgroundColor<<MasterData>> LightSkyBlue
-    BackgroundColor<<nested array>> WhiteSmoke
-    BackgroundColor<<nested>> WhiteSmoke
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
 package "Prospect Referenced-by View" <<rectangle>>
@@ -29,151 +31,31 @@ left to right direction
 class "Prospect" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
-abstract "AbstractMaster" <<Abstraction>> {
-ActivityPlan  →  GeoContexts[].ProspectID
-ActivityTemplate  →  GeoContexts[].ProspectID
-ActivityTemplateArc  →  GeoContexts[].ProspectID
-Agreement  →  GeoContexts[].ProspectID
-BHARun  →  GeoContexts[].ProspectID
-Basin  →  GeoContexts[].ProspectID
-BoundaryFeature  →  GeoContexts[].ProspectID
-BusinessAssociate  →  GeoContexts[].ProspectID
-CasingDesign  →  GeoContexts[].ProspectID
-ConnectedSourceDataJob  →  GeoContexts[].ProspectID
-ConnectedSourceRegistryEntry  →  GeoContexts[].ProspectID
-Coring  →  GeoContexts[].ProspectID
-EvaluationPlan  →  GeoContexts[].ProspectID
-Field  →  GeoContexts[].ProspectID
-FluidsProgram  →  GeoContexts[].ProspectID
-GenericFacility  →  GeoContexts[].ProspectID
-GenericSite  →  GeoContexts[].ProspectID
-GeoPoliticalEntity  →  GeoContexts[].ProspectID
-GeometricTargetSet  →  GeoContexts[].ProspectID
-GravityMagneticAcquisitionSurvey  →  GeoContexts[].ProspectID
-HoleSection  →  GeoContexts[].ProspectID
-IsolatedInterval  →  GeoContexts[].ProspectID
-ModelFeature  →  GeoContexts[].ProspectID
-Organisation  →  GeoContexts[].ProspectID
-PerforationInterval  →  GeoContexts[].ProspectID
-PerforationJob  →  GeoContexts[].ProspectID
-PlannedCementJob  →  GeoContexts[].ProspectID
-Play  →  GeoContexts[].ProspectID
-Prospect  →  GeoContexts[].ProspectID
-ReferenceLevel  →  GeoContexts[].ProspectID
-Reservoir  →  GeoContexts[].ProspectID
-ReservoirSegment  →  GeoContexts[].ProspectID
-Rig  →  GeoContexts[].ProspectID
-RigUtilization  →  GeoContexts[].ProspectID
-Risk  →  GeoContexts[].ProspectID
-RockSample  →  GeoContexts[].ProspectID
-RockVolumeFeature  →  GeoContexts[].ProspectID
-Sample  →  GeoContexts[].ProspectID
-SampleAcquisitionJob  →  GeoContexts[].ProspectID
-SampleChainOfCustodyEvent  →  GeoContexts[].ProspectID
-SampleContainer  →  GeoContexts[].ProspectID
-Seismic2DInterpretationSet  →  GeoContexts[].ProspectID
-Seismic3DInterpretationSet  →  GeoContexts[].ProspectID
-SeismicAcquisitionSurvey  →  GeoContexts[].ProspectID
-SeismicProcessingProject  →  GeoContexts[].ProspectID
-StorageFacility  →  GeoContexts[].ProspectID
-SurveyProgram  →  GeoContexts[].ProspectID
-TubularAssembly  →  GeoContexts[].ProspectID
-TubularComponent  →  GeoContexts[].ProspectID
-TubularExternalComponent  →  GeoContexts[].ProspectID
-TubularUmbilical  →  GeoContexts[].ProspectID
-UserProfile  →  GeoContexts[].ProspectID
-Well  →  GeoContexts[].ProspectID
-WellActivity  →  GeoContexts[].ProspectID
-WellActivityProgram  →  GeoContexts[].ProspectID
-WellBarrierElementTest  →  GeoContexts[].ProspectID
-WellFluidsReport  →  GeoContexts[].ProspectID
-WellLicense  →  GeoContexts[].ProspectID
-WellOperationsReport  →  GeoContexts[].ProspectID
-WellPlanningWell  →  GeoContexts[].ProspectID
-WellPlanningWellbore  →  GeoContexts[].ProspectID
-Wellbore  →  GeoContexts[].ProspectID
-WellboreArchitecture  →  GeoContexts[].ProspectID
-WellboreOpening  →  GeoContexts[].ProspectID
+abstract "AbstractGeoContext" <<abstract>> {
+GenericMasterData  →  data.GeoContexts[].ProspectID
+GenericWorkProduct  →  data.GeoContexts[].ProspectID
+GenericWorkProductComponent  →  data.GeoContexts[].ProspectID
+Manifest  →  Data.WorkProduct.data.GeoContexts[].ProspectID
+Manifest  →  Data.WorkProductComponents[].data.GeoContexts[].ProspectID
+Manifest  →  MasterData[].data.GeoContexts[].ProspectID
 }
-abstract "AbstractWorkProductComponent" <<abstract>> {
-Activity  →  GeoContexts[].ProspectID
-AquiferInterpretation  →  GeoContexts[].ProspectID
-CementJob  →  GeoContexts[].ProspectID
-ColumnBasedTable  →  GeoContexts[].ProspectID
-DataQuality  →  GeoContexts[].ProspectID
-Document  →  GeoContexts[].ProspectID
-EarthModelInterpretation  →  GeoContexts[].ProspectID
-FaultInterpretation  →  GeoContexts[].ProspectID
-FaultSystem  →  GeoContexts[].ProspectID
-FluidBoundaryInterpretation  →  GeoContexts[].ProspectID
-FormationIntegrityTest  →  GeoContexts[].ProspectID
-GenericImage  →  GeoContexts[].ProspectID
-GenericProperty  →  GeoContexts[].ProspectID
-GenericRepresentation  →  GeoContexts[].ProspectID
-GeoReferencedImage  →  GeoContexts[].ProspectID
-GeobodyBoundaryInterpretation  →  GeoContexts[].ProspectID
-GeobodyInterpretation  →  GeoContexts[].ProspectID
-GeologicUnitOccurrenceInterpretation  →  GeoContexts[].ProspectID
-GpGridRepresentation  →  GeoContexts[].ProspectID
-GridConnectionSetRepresentation  →  GeoContexts[].ProspectID
-HorizonInterpretation  →  GeoContexts[].ProspectID
-IjkGridNumericalAquiferRepresentation  →  GeoContexts[].ProspectID
-IjkGridRepresentation  →  GeoContexts[].ProspectID
-LocalBoundaryFeature  →  GeoContexts[].ProspectID
-LocalModelCompoundCrs  →  GeoContexts[].ProspectID
-LocalModelFeature  →  GeoContexts[].ProspectID
-LocalRockVolumeFeature  →  GeoContexts[].ProspectID
-NotionalSeismicLine  →  GeoContexts[].ProspectID
-PPFGDataset  →  GeoContexts[].ProspectID
-PersistedCollection  →  GeoContexts[].ProspectID
-PlannedLithology  →  GeoContexts[].ProspectID
-ProcessedInSAR  →  GeoContexts[].ProspectID
-ReservoirCompartmentInterpretation  →  GeoContexts[].ProspectID
-ReservoirEstimatedVolumes  →  GeoContexts[].ProspectID
-ReservoirModelScenario  →  GeoContexts[].ProspectID
-RockFluidOrganizationInterpretation  →  GeoContexts[].ProspectID
-RockFluidUnitInterpretation  →  GeoContexts[].ProspectID
-RockImage  →  GeoContexts[].ProspectID
-RockSampleAnalysis  →  GeoContexts[].ProspectID
-SamplesAnalysesReport  →  GeoContexts[].ProspectID
-SamplesAnalysis  →  GeoContexts[].ProspectID
-SealedSurfaceFramework  →  GeoContexts[].ProspectID
-SealedVolumeFramework  →  GeoContexts[].ProspectID
-SeismicAcquisitionDocuments  →  GeoContexts[].ProspectID
-SeismicBinGrid  →  GeoContexts[].ProspectID
-SeismicFault  →  GeoContexts[].ProspectID
-SeismicFieldTraceData  →  GeoContexts[].ProspectID
-SeismicHorizon  →  GeoContexts[].ProspectID
-SeismicLineGeometry  →  GeoContexts[].ProspectID
-SeismicTraceData  →  GeoContexts[].ProspectID
-SoilGasMonitoring  →  GeoContexts[].ProspectID
-StratigraphicColumn  →  GeoContexts[].ProspectID
-StratigraphicColumnRankInterpretation  →  GeoContexts[].ProspectID
-StratigraphicUnitInterpretation  →  GeoContexts[].ProspectID
-StructuralOrganizationInterpretation  →  GeoContexts[].ProspectID
-SubRepresentation  →  GeoContexts[].ProspectID
-TimeSeries  →  GeoContexts[].ProspectID
-TubularAssembly  →  GeoContexts[].ProspectID
-TubularComponent  →  GeoContexts[].ProspectID
-TubularExternalComponent  →  GeoContexts[].ProspectID
-TubularUmbilical  →  GeoContexts[].ProspectID
-UnsealedSurfaceFramework  →  GeoContexts[].ProspectID
-UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].ProspectID
-UnstructuredGridRepresentation  →  GeoContexts[].ProspectID
-VelocityModeling  →  GeoContexts[].ProspectID
-VoidageGroupInterpretation  →  GeoContexts[].ProspectID
-WellFluidsReport  →  GeoContexts[].ProspectID
-WellLog  →  GeoContexts[].ProspectID
-WellLogAcquisitionActivity  →  GeoContexts[].ProspectID
-WellLogInterpretationActivity  →  GeoContexts[].ProspectID
-WellLogProcessingActivity  →  GeoContexts[].ProspectID
-WellOperationsReport  →  GeoContexts[].ProspectID
-WellboreIntervalSet  →  GeoContexts[].ProspectID
-WellboreMarkerSet  →  GeoContexts[].ProspectID
-WellboreTrajectory  →  GeoContexts[].ProspectID
+abstract "AbstractMaster" <<Abstraction>> {
+All Entities including AbstractMaster  →  GeoContexts[].ProspectID
+}
+abstract "AbstractWorkProductComponent" <<Abstraction>> {
+All Entities including AbstractWorkProductComponent  →  GeoContexts[].ProspectID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "GeoLabelSet" <<work-product-component>> {
+LabelledEntityID
 }
 }
 "Abstract" -->  "Prospect"
+"WorkProductComponent" -->  "Prospect"
+abstract "AbstractCommonResources" <<Abstraction>>
+"Prospect" -right-|>  "AbstractCommonResources"
 abstract "AbstractMaster" <<Abstraction>>
 "Prospect" -right-|>  "AbstractMaster"
 }

@@ -4,22 +4,24 @@ skinparam groupInheritance 2
 skinparam class {
     ArrowColor Black
     BorderColor Black
-    BackgroundColor<<master-data>> LightSalmon
-    BackgroundColor<<work-product-component>> Gold
-    BackgroundColor<<abstract>> LightSteelBlue
-    BackgroundColor<<dataset>> Ivory
-    BackgroundColor<<reference-data>> Turquoise
-    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
     BackgroundColor<<error>> Red
-    BackgroundColor<<Activity>> LightSkyBlue
-    BackgroundColor<<ReferenceType>> LightSkyBlue
-    BackgroundColor<<WorkProductComponent>> LightSkyBlue
-    BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<File>> LightSkyBlue
-    BackgroundColor<<FileCollection>> LightSkyBlue
-    BackgroundColor<<MasterData>> LightSkyBlue
-    BackgroundColor<<nested array>> WhiteSmoke
-    BackgroundColor<<nested>> WhiteSmoke
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
 package "ActivityStatus Referenced-by View" <<rectangle>>
@@ -30,41 +32,19 @@ class "ActivityStatus" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractProjectActivity" <<Abstraction>> {
-ConnectedSourceDataJob  →  ActivityStates[].ActivityStatusID
-ConnectedSourceDataJob  →  LastActivityState.ActivityStatusID
-ConnectedSourceRegistryEntry  →  ActivityStates[].ActivityStatusID
-ConnectedSourceRegistryEntry  →  LastActivityState.ActivityStatusID
-GravityMagneticAcquisitionSurvey  →  ActivityStates[].ActivityStatusID
-GravityMagneticAcquisitionSurvey  →  LastActivityState.ActivityStatusID
-SampleAcquisitionJob  →  ActivityStates[].ActivityStatusID
-SampleAcquisitionJob  →  LastActivityState.ActivityStatusID
-Seismic2DInterpretationSet  →  ActivityStates[].ActivityStatusID
-Seismic2DInterpretationSet  →  LastActivityState.ActivityStatusID
-Seismic3DInterpretationSet  →  ActivityStates[].ActivityStatusID
-Seismic3DInterpretationSet  →  LastActivityState.ActivityStatusID
-SeismicAcquisitionSurvey  →  ActivityStates[].ActivityStatusID
-SeismicAcquisitionSurvey  →  LastActivityState.ActivityStatusID
-SeismicProcessingProject  →  ActivityStates[].ActivityStatusID
-SeismicProcessingProject  →  LastActivityState.ActivityStatusID
-WellActivity  →  ActivityStates[].ActivityStatusID
-WellActivity  →  LastActivityState.ActivityStatusID
+All Entities including AbstractProjectActivity  →  ActivityStates[].ActivityStatusID
+All Entities including AbstractProjectActivity  →  LastActivityState.ActivityStatusID
 }
 abstract "AbstractWPCActivity" <<Abstraction>> {
-Activity  →  ActivityStates[].ActivityStatusID
-Activity  →  LastActivityState.ActivityStatusID
-RockSampleAnalysis  →  ActivityStates[].ActivityStatusID
-RockSampleAnalysis  →  LastActivityState.ActivityStatusID
-SamplesAnalysis  →  ActivityStates[].ActivityStatusID
-SamplesAnalysis  →  LastActivityState.ActivityStatusID
-WellLogAcquisitionActivity  →  ActivityStates[].ActivityStatusID
-WellLogAcquisitionActivity  →  LastActivityState.ActivityStatusID
-WellLogInterpretationActivity  →  ActivityStates[].ActivityStatusID
-WellLogInterpretationActivity  →  LastActivityState.ActivityStatusID
-WellLogProcessingActivity  →  ActivityStates[].ActivityStatusID
-WellLogProcessingActivity  →  LastActivityState.ActivityStatusID
+All Entities including AbstractWPCActivity  →  All Entities including AbstractWPCActivityStates[].All Entities including AbstractWPCActivityStatusID
+All Entities including AbstractWPCActivity  →  LastAll Entities including AbstractWPCActivityState.All Entities including AbstractWPCActivityStatusID
+All Entities including AbstractWPCActivity  →  ActivityStates[].ActivityStatusID
+All Entities including AbstractWPCActivity  →  LastActivityState.ActivityStatusID
 }
 }
 "Abstract" -->  "ActivityStatus"
+abstract "AbstractCommonResources" <<Abstraction>>
+"ActivityStatus" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>
 "ActivityStatus" -right-|>  "AbstractReferenceType"
 }

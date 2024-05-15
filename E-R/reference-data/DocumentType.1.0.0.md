@@ -11,6 +11,8 @@ A piece of printed or electronic material containing communication or evidence t
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
+* **Superseded by** &rarr; [`osdu:wks:reference-data--DocumentType:1.0.1`](DocumentType.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--DocumentType:1.0.0` &rarr; `osdu:wks:reference-data--DocumentType:1.0.1`](../../Guides/MigrationGuides/M23.1/reference-data--DocumentType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--DocumentType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--DocumentType.1.0.0.md)
 * Link to &rarr; [Authoring Schema DocumentType.1.0.0.json](../../Authoring/reference-data/DocumentType.1.0.0.json)
 * Link to &rarr; [Generated Schema DocumentType.1.0.0.json](../../Generated/reference-data/DocumentType.1.0.0.json)
@@ -24,6 +26,16 @@ A piece of printed or electronic material containing communication or evidence t
 
 
 ## Outgoing Relationships for DocumentType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![DocumentType](../_diagrams/reference-data/DocumentType.1.0.0.png)
 
@@ -118,44 +130,44 @@ A piece of printed or electronic material containing communication or evidence t
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DocumentType.1.0.0
+# Reference Values for DocumentType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--DocumentType:1.0.1`.
 * Status: Published by PPDM
-* Governance: LOCAL, governed by PPDM
+* Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Document Type**", PPDM Table Name "**R_ITEM_CATEGORY**"
-  * [PPDM Association "Document_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Document_Type)
 * The table below shows all 27 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DocumentType](../../ReferenceValues/Manifests/reference-data/LOCAL/DocumentType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [DocumentType](../../ReferenceValues/Manifests/reference-data/OPEN/DocumentType.1.json).
 
 |`id` with prefix `namespace:reference-data--DocumentType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Affidavit|Affidavit|Affidavit|-|A statement reduced to writing and sworn or affirmed before someone who is authorized to administer an oath.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|Assignment|Assignment|Assignment|-|A document outlining the transfer of interest between various parties.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|AuthorityForExpenditure|AuthorityForExpenditure|Authority For Expenditure|-|Proposed expenses for a particular project.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"AFE",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
-|CompletionReport|CompletionReport|End of Drilling Report|-|A completion report is written at the conclusion of specified operations in constructing a well. Regulatory and regional differences impact the details included, but often describe the lithology of the well, the steps taken to construct a wellbore, the results of various analysis and the outcome of the operation.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Completion&nbsp;Report",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
-|Contract|Contract|Contract|-|Documentation agreement between parties|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|CorePhotograph|CorePhotograph|Core Photograph|-|High resolution photographs are used as pictorial evidence of the rock structure in a core section.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|Correspondence|Correspondence|Correspondence|-|Communications between two parties, emails, written documents|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|DataDump|DataDump|Data Dump|-|Typically logs from tapes, job runs, and other necessary printouts|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|DrillingReport|DrillingReport|Daily Drilling Report|-|Drilling reports are created by field operatives while a well is being drilled. They usually contain details about the equipment in use, the crew on duty, the lithology encountered, and materials used.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Drilling&nbsp;Report",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"DDR",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
-|EmergencyResponsePlan|EmergencyResponsePlan|Emergency Response Plan|-|A document that lays out the plans for emergency response to an physical or environmental incident.  Usually lays out communications, activities, notifications and lines of authority.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ERP",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
-|EquipmentSpecifications|EquipmentSpecifications|Equipment Specifications|-|Equipment specifications are written documents or manuals that describe of production capacity, mechanical tolerances, sizes, power requirement, fabrication methods and other details of the equipment.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|FieldNotes|FieldNotes|Field Notes|-|Field notes are usually organized by time and may be taken during any field operations, and often provide informal descriptions about activities, materials and events.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|FinancialReport|FinancialReport|Financial Report|-|Report of financial activities of particular projects, entities, or businesses|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|Instrument|Instrument|Instrument|-|A legal term for any formally executed written document that...expresses a legally enforceable act, process, or contractual duty, obligation, or right...Examples include deed, lease, contract, legislative act.|https://en.wikipedia.org/wiki/Legal_instrument|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|Invoice|Invoice|Invoice|-|A request for payment for a product or service.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|Legislation|Legislation|Legislation|-|Legislation, often called Acts, are passed by governments to describe what must or must not be done.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|ObserverLog|ObserverLog|Observers log|-|The observers log is a document completed during seismic field work.  It records conditions for each energy source (shot point), the recording(s) made and other pertinent information.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Observer&nbsp;Log",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
-|ProductCatalog|ProductCatalog|Product Catalog|-|A list and description of products, usually from a specific vendor.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|QuitClaim|QuitClaim|Quit Claim|-|Document or notice under an agreement that relinquishes to other parties any rights or interests that a party may have in a property. No monetary compensation is involved.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|Regulations|Regulations|Regulations|-|Regulations are laws that control the way that a business can operate, or a group of laws considered together. Regulations specify how legislation or Acts are enacted.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|RegulatoryGuide|RegulatoryGuide|Regulatory Guide|-|Regulatory guides are developed by regulators to assist in consistent fulfillment of regulations using structured or organized methods.  Regulatory guides usually provide the most detailed descriptions of regulatory requirements.  These are based on current legislation and are subject to change.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|Report|Report|Report|-|Processing, interpretation, geological reports|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|SafetyMeetingReport|SafetyMeetingReport|Safety Meeting Report|-|A report about a daily or weekly safety meeting that covers attendance, schedules, current events or incidents, and action items.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|SampleAnalysisReport|SampleAnalysisReport|Sample Analysis Report|-|Laboratory analysis of solid, liquid or gaseous materials are provided in a report describing methods and results. The data may be presented as lists or charts and may be in proprietary format or PDF.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|ServiceCatalog|ServiceCatalog|Service Catalog|-|A list and description of services, usually from a specific vendor.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|ShippingRecord|ShippingRecord|Shipping Record|-|Shipping transmittal, courier documents|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
-|Workflow|Workflow|Workflow|-|Processing workflow|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T07:56:50+00:00|-|
+|Affidavit|Affidavit|Affidavit|-|A statement reduced to writing and sworn or affirmed before someone who is authorized to administer an oath.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|Assignment|Assignment|Assignment|-|A document outlining the transfer of interest between various parties.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|AuthorityForExpenditure|AuthorityForExpenditure|Authority For Expenditure|-|Proposed expenses for a particular project.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"AFE",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|CompletionReport|CompletionReport|End of Drilling Report|-|A completion report is written at the conclusion of specified operations in constructing a well. Regulatory and regional differences impact the details included, but often describe the lithology of the well, the steps taken to construct a wellbore, the results of various analysis and the outcome of the operation.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Completion&nbsp;Report",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|Contract|Contract|Contract|-|Documentation agreement between parties|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|CorePhotograph|CorePhotograph|Core Photograph|-|High resolution photographs are used as pictorial evidence of the rock structure in a core section.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|Correspondence|Correspondence|Correspondence|-|Communications between two parties, emails, written documents|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|DataDump|DataDump|Data Dump|-|Typically logs from tapes, job runs, and other necessary printouts|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|DrillingReport|DrillingReport|Daily Drilling Report|-|Drilling reports are created by field operatives while a well is being drilled. They usually contain details about the equipment in use, the crew on duty, the lithology encountered, and materials used.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Drilling&nbsp;Report",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"DDR",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|EmergencyResponsePlan|EmergencyResponsePlan|Emergency Response Plan|-|A document that lays out the plans for emergency response to an physical or environmental incident.  Usually lays out communications, activities, notifications and lines of authority.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ERP",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|EquipmentSpecifications|EquipmentSpecifications|Equipment Specifications|-|Equipment specifications are written documents or manuals that describe of production capacity, mechanical tolerances, sizes, power requirement, fabrication methods and other details of the equipment.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|FieldNotes|FieldNotes|Field Notes|-|Field notes are usually organized by time and may be taken during any field operations, and often provide informal descriptions about activities, materials and events.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|FinancialReport|FinancialReport|Financial Report|-|Report of financial activities of particular projects, entities, or businesses|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|Instrument|Instrument|Instrument|-|A legal term for any formally executed written document that...expresses a legally enforceable act, process, or contractual duty, obligation, or right...Examples include deed, lease, contract, legislative act.|https://en.wikipedia.org/wiki/Legal_instrument|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|Invoice|Invoice|Invoice|-|A request for payment for a product or service.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|Legislation|Legislation|Legislation|-|Legislation, often called Acts, are passed by governments to describe what must or must not be done.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|ObserverLog|ObserverLog|Observers log|-|The observers log is a document completed during seismic field work.  It records conditions for each energy source (shot point), the recording(s) made and other pertinent information.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Observer&nbsp;Log",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|
+|ProductCatalog|ProductCatalog|Product Catalog|-|A list and description of products, usually from a specific vendor.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|QuitClaim|QuitClaim|Quit Claim|-|Document or notice under an agreement that relinquishes to other parties any rights or interests that a party may have in a property. No monetary compensation is involved.|https://caplacanada.org/wp-content/uploads/2015/02/CAPLA-Glossary-of-Land-Terms-2016.pdf|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|Regulations|Regulations|Regulations|-|Regulations are laws that control the way that a business can operate, or a group of laws considered together. Regulations specify how legislation or Acts are enacted.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|RegulatoryGuide|RegulatoryGuide|Regulatory Guide|-|Regulatory guides are developed by regulators to assist in consistent fulfillment of regulations using structured or organized methods.  Regulatory guides usually provide the most detailed descriptions of regulatory requirements.  These are based on current legislation and are subject to change.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|Report|Report|Report|-|Processing, interpretation, geological reports|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|SafetyMeetingReport|SafetyMeetingReport|Safety Meeting Report|-|A report about a daily or weekly safety meeting that covers attendance, schedules, current events or incidents, and action items.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|SampleAnalysisReport|SampleAnalysisReport|Sample Analysis Report|-|Laboratory analysis of solid, liquid or gaseous materials are provided in a report describing methods and results. The data may be presented as lists or charts and may be in proprietary format or PDF.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|ServiceCatalog|ServiceCatalog|Service Catalog|-|A list and description of services, usually from a specific vendor.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|ShippingRecord|ShippingRecord|Shipping Record|-|Shipping transmittal, courier documents|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
+|Workflow|Workflow|Workflow|-|Processing workflow|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T15:56:50+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -165,15 +177,25 @@ A piece of printed or electronic material containing communication or evidence t
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | DocumentTypeID | one |  |
 | Referred to by | [Document.1.1.0](../work-product-component/Document.1.1.0.md) | DocumentTypeID | one |  |
 | Referred to by | [Document.1.2.0](../work-product-component/Document.1.2.0.md) | DocumentTypeID | one |  |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | DocumentTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# DocumentType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -181,7 +203,6 @@ A piece of printed or electronic material containing communication or evidence t
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | DocumentTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

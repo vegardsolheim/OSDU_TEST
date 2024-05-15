@@ -28,8 +28,8 @@ Changes between [osdu:wks:reference-data--TubularUmbilicalType:1.0.0](../../../E
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook TubularUmbilicalType.1.0.0.xlsx](../../../ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx)
-* [Manifest record TubularUmbilicalType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/TubularUmbilicalType.1.0.0.json)
+* [Reference value workbook TubularUmbilicalType.1.0.0.xlsx](../../../ReferenceValues/Published/TubularUmbilicalType.1.xlsx)
+* [Manifest record TubularUmbilicalType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/TubularUmbilicalType.1.json)
 
 [Back to TOC](#TOC)
 

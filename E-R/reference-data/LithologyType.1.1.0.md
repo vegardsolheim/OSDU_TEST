@@ -8,10 +8,10 @@
 Geological description for the type of lithology.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LithologyType:1.1.0`
 * Schema status: PUBLISHED
-* First deployed with milestone Initial R3, tag v0.5.0
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [LithologyType.1.1.0.xlsx](../../ReferenceValues/Published/LithologyType.1.1.0.xlsx)
+* Reference value workbook [LithologyType.1.xlsx](../../ReferenceValues/Published/LithologyType.1.xlsx)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--LithologyType:1.0.0` &rarr; `osdu:wks:reference-data--LithologyType:1.1.0`](../../Guides/MigrationGuides/M22/reference-data--LithologyType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-LithologyType.1.1.0.xlsx](../../Proposals/reference-data/schema-LithologyType.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema LithologyType.1.1.0.json](../../Authoring/reference-data/LithologyType.1.1.0.json)
@@ -26,6 +26,16 @@ Geological description for the type of lithology.
 
 
 ## Outgoing Relationships for LithologyType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![LithologyType](../_diagrams/reference-data/LithologyType.1.1.0.png)
 
@@ -130,13 +140,13 @@ Geological description for the type of lithology.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for LithologyType.1.1.0
+# Reference Values for LithologyType
 
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 139 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LithologyType](../../ReferenceValues/Manifests/reference-data/OPEN/LithologyType.1.1.0.json).
-* Link to the reference value workbook for &rarr; [LithologyType.1.1.0.xlsx](../../ReferenceValues/Published/LithologyType.1.1.0.xlsx).
+* Link to the full reference value manifest for &rarr; [LithologyType](../../ReferenceValues/Manifests/reference-data/OPEN/LithologyType.1.json).
+* Link to the reference value workbook for &rarr; [LithologyType.1.xlsx](../../ReferenceValues/Published/LithologyType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--LithologyType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|LithologyCategory|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -254,15 +264,30 @@ Geological description for the type of lithology.
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractGeologicUnitInterpretation.1.0.0](../abstract/AbstractGeologicUnitInterpretation.1.0.0.md) | LithologyTypeID | one |  |
 | Referred to by | [AbstractGeologicUnitInterpretation.1.1.0](../abstract/AbstractGeologicUnitInterpretation.1.1.0.md) | LithologyTypeID | one |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FormationIntegrityTest.1.0.0](../work-product-component/FormationIntegrityTest.1.0.0.md) | LithologyTypeID | one |  |
 | Referred to by | [FormationIntegrityTest.1.1.0](../work-product-component/FormationIntegrityTest.1.1.0.md) | LithologyTypeID | one |  |
 | Referred to by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | LithologyTypeID | one |  |
+| Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | GeologyIntervals[].LithologyTypeID | one |  |
+| Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | GeologyIntervals[].LithologyTypeIDs[] | many (as array) |  |
+| Referred to by | [PlannedLithology.1.1.0](../work-product-component/PlannedLithology.1.1.0.md) | GeologyIntervals[].LithologyTypeID | one |  |
+| Referred to by | [PlannedLithology.1.1.0](../work-product-component/PlannedLithology.1.1.0.md) | GeologyIntervals[].LithologyTypeIDs[] | many (as array) |  |
+| Referred to by | [PlannedLithology.1.2.0](../work-product-component/PlannedLithology.1.2.0.md) | GeologyIntervals[].LithologyTypeID | one |  |
+| Referred to by | [PlannedLithology.1.2.0](../work-product-component/PlannedLithology.1.2.0.md) | GeologyIntervals[].LithologyTypeIDs[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# LithologyType.1.1.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -270,12 +295,6 @@ Geological description for the type of lithology.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | GeologyIntervals[].LithologyTypeID | many (as array) |  |
-| Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | GeologyIntervals[].LithologyTypeIDs[] | many (as array) |  |
-| Referred to by | [PlannedLithology.1.1.0](../work-product-component/PlannedLithology.1.1.0.md) | GeologyIntervals[].LithologyTypeID | many (as array) |  |
-| Referred to by | [PlannedLithology.1.1.0](../work-product-component/PlannedLithology.1.1.0.md) | GeologyIntervals[].LithologyTypeIDs[] | many (as array) |  |
-| Referred to by | [PlannedLithology.1.2.0](../work-product-component/PlannedLithology.1.2.0.md) | GeologyIntervals[].LithologyTypeID | many (as array) |  |
-| Referred to by | [PlannedLithology.1.2.0](../work-product-component/PlannedLithology.1.2.0.md) | GeologyIntervals[].LithologyTypeIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

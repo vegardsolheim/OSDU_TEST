@@ -77,7 +77,7 @@
         "DefaultValue": {
           "Title": "Wavelet Number of Samples",
           "Selection": "Default from ActivityTemplate",
-          "DataQuantityParameter": 256,
+          "IntegerQuantityParameter": 256,
           "ParameterKindID": "partition-id:reference-data--ParameterKind:Integer:",
           "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
         }
@@ -114,7 +114,7 @@
         }
       },
       {
-        "Title": "WellLog with Wavelet",
+        "Title": "Output Ricker Wavelet WellLog",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:DataObject:",
         "IsInput": false,
         "IsOutput": true,
@@ -125,7 +125,7 @@
         "MinOccurs": 1
       },
       {
-        "Title": "Wavelet Curve Name",
+        "Title": "Output Ricker Wavelet Curve Name",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:String:",
         "IsInput": false,
         "IsOutput": true,

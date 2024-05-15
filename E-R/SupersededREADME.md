@@ -19,6 +19,17 @@
 
 [Back to TOC](#TOC)
 
+# Spreadsheets to "Discover OSDU"
+
+The following workbooks can be used to discover content and domain coverage both in schema and reference values:
+
+* All Entities Properties: [A workbook listing all active schemas with all their properties.](AllEntitiesProperties.xlsx)
+* All Reference Values: [A workbook listing all active reference-data entities and their values with descriptions.](../ReferenceValues/Manifests/AllReferenceValues.xlsx)
+
+---
+
+[Back to TOC](#TOC)
+
 # List of all Superseded Entity Versions
 
 Legend: each bullet links to the entity type documentation &mdash; followed by the _Entity type description as defined in the schema._
@@ -26,7 +37,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 33
+Total number of schemas in this group-type: 40
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
@@ -34,10 +45,14 @@ Total number of schemas in this group-type: 33
 * [AbstractCommonResources.1.0.0](abstract/AbstractCommonResources.1.0.0.md) &mdash; _Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._
 * [AbstractCompressionInfo.1.0.0](abstract/AbstractCompressionInfo.1.0.0.md) &mdash; _A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type._
 * [AbstractContact.1.0.0](abstract/AbstractContact.1.0.0.md) &mdash; _An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios._
+* [AbstractDataset.1.0.0](abstract/AbstractDataset.1.0.0.md) &mdash; _Schema fragment holding properties common for all datasets._
 * [AbstractFacility.1.0.0](abstract/AbstractFacility.1.0.0.md) &mdash; _The schema fragment included by facilities. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one. This schema fragment is included by Well, Wellbore, Rig, as well as Tank Batteries, Compression Stations, Storage Facilities, Wind Farms, Wind Turbines, Mining Facilities, etc., once these types are included in to the OSDU._
 * [AbstractFacilityEvent.1.0.0](abstract/AbstractFacilityEvent.1.0.0.md) &mdash; _A significant occurrence in the life of a facility, which often changes its state, or the state of one of its components. It can describe a point-in-time (event) or a time interval of a specific type (FacilityEventType)._
 * [AbstractFacilityOperator.1.0.0](abstract/AbstractFacilityOperator.1.0.0.md) &mdash; _The organisation that was responsible for a facility at some point in time._
 * [AbstractFacilityState.1.0.0](abstract/AbstractFacilityState.1.0.0.md) &mdash; _The life cycle status of a facility at some point in time._
+* [AbstractFile.1.0.0](abstract/AbstractFile.1.0.0.md) &mdash; _The schema fragment representing single files_
+* [AbstractFileCollection.1.0.0](abstract/AbstractFileCollection.1.0.0.md) &mdash; _The schema fragment representing file collections._
+* [AbstractFileSourceInfo.1.0.0](abstract/AbstractFileSourceInfo.1.0.0.md) &mdash; _A schema fragment to describe file source information._
 * [AbstractGenericReservoirUnit.1.0.0](abstract/AbstractGenericReservoirUnit.1.0.0.md) &mdash; _This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,….)_
 * [AbstractGeologicUnitInterpretation.1.0.0](abstract/AbstractGeologicUnitInterpretation.1.0.0.md) &mdash; _Common properties for entities describing an opinion of a volume-based geologic feature or unit._
 * [AbstractInterpretation.1.0.0](abstract/AbstractInterpretation.1.0.0.md) &mdash; _The group of properties shared by different kinds of interpretations_
@@ -45,15 +60,18 @@ Total number of schemas in this group-type: 33
 * [AbstractMaster.1.1.0](abstract/AbstractMaster.1.1.0.md) &mdash; _Properties shared with all master-data schema instances._
 * [AbstractProjectActivity.1.0.0](abstract/AbstractProjectActivity.1.0.0.md) &mdash; _The activity abstraction for projects and surveys (master-data)._
 * [AbstractProjectActivity.1.1.0](abstract/AbstractProjectActivity.1.1.0.md) &mdash; _The activity abstraction for projects and surveys (master-data)._
+* [AbstractPTCondition.1.0.0](abstract/AbstractPTCondition.1.0.0.md) &mdash; _The pair of absolute pressure and temperature values describing the condition for a particular volume measurement or estimation. The unit of measure context is defined via the meta[] block in the record. Search responses will return pressure in Pa (Pascal) and temperature in K (Kelvin)._
 * [AbstractQualityMetric.1.0.0](abstract/AbstractQualityMetric.1.0.0.md) &mdash; _Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects._
 * [AbstractReferencePropertyType.1.0.0](abstract/AbstractReferencePropertyType.1.0.0.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
 * [AbstractReferencePropertyType.1.1.0](abstract/AbstractReferencePropertyType.1.1.0.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
+* [AbstractReferenceValueUpgrade.1.0.0](abstract/AbstractReferenceValueUpgrade.1.0.0.md) &mdash; _Schema for reference-value upgrade usages and value look-up tables._
 * [AbstractSampleProperties.1.0.0](abstract/AbstractSampleProperties.1.0.0.md) &mdash; _Enter a meaningful description for AbstractSampleProperties._
 * [AbstractSpatialLocation.1.0.0](abstract/AbstractSpatialLocation.1.0.0.md) &mdash; _A geographic object which can be described by a set of points._
 * [AbstractTechnicalAssurance.1.0.0](abstract/AbstractTechnicalAssurance.1.0.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
 * [AbstractTechnicalAssurance.1.1.0](abstract/AbstractTechnicalAssurance.1.1.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
 * [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
 * [AbstractWellboreDrillingReason.1.0.0](abstract/AbstractWellboreDrillingReason.1.0.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
+* [AbstractWellboreDrillingReason.1.1.0](abstract/AbstractWellboreDrillingReason.1.1.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
 * [AbstractWorkProductComponent.1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md) &mdash; _Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 * [AbstractWPCActivity.1.0.0](abstract/AbstractWPCActivity.1.0.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
 * [AbstractWPCActivity.1.1.0](abstract/AbstractWPCActivity.1.1.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
@@ -67,15 +85,42 @@ Total number of schemas in this group-type: 33
 
 ## "dataset" Group-Type Schemas
 
-Total number of schemas in this group-type: 5
+Total number of schemas in this group-type: 32
 
 &rarr; [Usage Guide documentation for group type `dataset`, Chapter 2.3 Dataset](../Guides/Chapters/02-GroupType.md#23-dataset)
 
+* [ConnectedSource.Generic.1.0.0](dataset/ConnectedSource.Generic.1.0.0.md) &mdash; _The dataset linked to a connected source._
+* [ETPDataspace.1.0.0](dataset/ETPDataspace.1.0.0.md) &mdash; _Describes the location and attributes of a Dataspace accessible through ETP (Energistics Transfer Protocol) APIs, for ETP 1.2 and above_
+* [File.CompressedVectorHeaders.1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md) &mdash; _A File type carrying compression and vector header mapping information._
+* [File.EML.1.0.0](dataset/File.EML.1.0.0.md) &mdash; _An EML file is the XML expression of an EML Entity : EnergyML Common Technical Architecture (CTA) Entity like Activity Template, Activity, Graphical Attributes (Energistics industry-specific standard)._
+* [File.Generic.1.0.0](dataset/File.Generic.1.0.0.md) &mdash; _The Generic File template._
+* [File.GeoJSON.1.0.0](dataset/File.GeoJSON.1.0.0.md) &mdash; _GeoJSON is an open standard format designed for representing simple geographical features, optionally along with their non-spatial attributes. It is based on the JSON format; the schema is available via https://geojson.org/schema/FeatureCollection.json. The features include points, line strings, polygons, and multi-part collections of these types. Coordinates are exclusively expressed in EPSG::4326._
+* [File.HDF5.1.0.0](dataset/File.HDF5.1.0.0.md) &mdash; _The Hierarchical Data Format version 5 (HDF5), is an open source file format that supports large, complex, heterogeneous data. HDF5 uses a "file directory" like structure that allows you to organize data within the file in many different structured ways, as you might do with files on your computer. The HDF5 format also allows for embedding of metadata making it self-describing. If this File.HDF5 file is part of an EPC+HDF5 combo, this dataset should **not** be used but the FileCollection.EPC must be used instead._
+* [File.Image.JPEG.1.0.0](dataset/File.Image.JPEG.1.0.0.md) &mdash; _An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG._
+* [File.Image.PNG.1.0.0](dataset/File.Image.PNG.1.0.0.md) &mdash; _An image file in Portable Network Graphics (PNG) format, https://en.wikipedia.org/wiki/Portable_Network_Graphics._
+* [File.Image.TIFF.1.0.0](dataset/File.Image.TIFF.1.0.0.md) &mdash; _An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/TIFF._
+* [File.Image.WorldFile.1.0.0](dataset/File.Image.WorldFile.1.0.0.md) &mdash; _A file accompanying a File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context._
+* [File.OGC.GeoTIFF.1.0.0](dataset/File.OGC.GeoTIFF.1.0.0.md) &mdash; _File.OGC.GeoTIFF represents a standard, tagged image file format defined by the Open Geospatial Consortium. The geospatial metadata are included or 'inlined' in the file. The geospatial information includes map projection, coordinate systems, ellipsoids, datums, and everything else necessary to establish the exact spatial reference for the file._
+* [File.PRODML.1.0.0](dataset/File.PRODML.1.0.0.md) &mdash; _A PRODML file is the expression of a PRODML Entity (Energistics industry-specific standard). PRODML is a set of standards for optimizing producing oil and gas wells, with a focus on data from the reservoir-wellbore boundary to the custody transfer point. PRODML files follow xml conventions._
+* [File.SeismicHistogram.1.0.0](dataset/File.SeismicHistogram.1.0.0.md) &mdash; _Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._
+* [File.SeismicLineGeometry.1.0.0](dataset/File.SeismicLineGeometry.1.0.0.md) &mdash; _A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation._
+* [File.WITSML.1.0.0](dataset/File.WITSML.1.0.0.md) &mdash; _Schema describing a WITSML file resource._
 * [FileCollection.Bluware.OpenVDS.1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) &mdash; _The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework._
+* [FileCollection.Bluware.OpenVDS.1.1.0](dataset/FileCollection.Bluware.OpenVDS.1.1.0.md) &mdash; _The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework._
+* [FileCollection.EPC.1.0.0](dataset/FileCollection.EPC.1.0.0.md) &mdash; _Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together._
+* [FileCollection.EPC.1.0.1](dataset/FileCollection.EPC.1.0.1.md) &mdash; _Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together._
+* [FileCollection.Esri.Shape.1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md) &mdash; _A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc._
+* [FileCollection.Generic.1.0.0](dataset/FileCollection.Generic.1.0.0.md) &mdash; _The generic file collection template._
+* [FileCollection.SEGA.1.0.0](dataset/FileCollection.SEGA.1.0.0.md) &mdash; _A representation for a SEG Format A dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf._
+* [FileCollection.SEGB.1.0.0](dataset/FileCollection.SEGB.1.0.0.md) &mdash; _A representation for a SEG Format B dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf._
 * [FileCollection.SEGD.1.0.0](dataset/FileCollection.SEGD.1.0.0.md) &mdash; _A generic representation for  SEGD dataset represented as set of files, e.g. representing original tape reels._
+* [FileCollection.SEGD.1.1.0](dataset/FileCollection.SEGD.1.1.0.md) &mdash; _A generic representation for  SEGD dataset represented as set of files, e.g. representing original tape reels._
 * [FileCollection.SEGY.1.0.0](dataset/FileCollection.SEGY.1.0.0.md) &mdash; _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._
 * [FileCollection.SEGY.1.1.0](dataset/FileCollection.SEGY.1.1.0.md) &mdash; _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._
+* [FileCollection.SEGY.1.2.0](dataset/FileCollection.SEGY.1.2.0.md) &mdash; _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._
 * [FileCollection.Slb.OpenZGY.1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md) &mdash; _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._
+* [FileCollection.Slb.OpenZGY.1.1.0](dataset/FileCollection.Slb.OpenZGY.1.1.0.md) &mdash; _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._
+* [PhysicalMedia.1.0.0](dataset/PhysicalMedia.1.0.0.md) &mdash; _A dataset record representing physical (non-digital) media, for example tape reels, tape cassettes, paper hard copies, prints, which are located in some warehouse represented by a StorageFacility._
 
 ---
 
@@ -83,7 +128,7 @@ Total number of schemas in this group-type: 5
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 100
+Total number of schemas in this group-type: 105
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -103,9 +148,11 @@ Total number of schemas in this group-type: 100
 * [ConnectedSourceDataJob.1.1.0](master-data/ConnectedSourceDataJob.1.1.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceDataJob.1.2.0](master-data/ConnectedSourceDataJob.1.2.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceDataJob.1.3.0](master-data/ConnectedSourceDataJob.1.3.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
+* [ConnectedSourceDataJob.1.4.0](master-data/ConnectedSourceDataJob.1.4.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.0.0](master-data/ConnectedSourceRegistryEntry.1.0.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [ConnectedSourceRegistryEntry.1.1.0](master-data/ConnectedSourceRegistryEntry.1.1.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [ConnectedSourceRegistryEntry.1.2.0](master-data/ConnectedSourceRegistryEntry.1.2.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
+* [ConnectedSourceRegistryEntry.1.3.0](master-data/ConnectedSourceRegistryEntry.1.3.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [Coring.1.0.0](master-data/Coring.1.0.0.md) &mdash; _The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling._
 * [EvaluationPlan.1.0.0](master-data/EvaluationPlan.1.0.0.md) &mdash; _A planned evaluation on a drilling operation_
 * [Field.1.0.0](master-data/Field.1.0.0.md) &mdash; _A mineral deposit that has been exploited for commercial purposes._
@@ -167,6 +214,8 @@ Total number of schemas in this group-type: 100
 * [StorageFacility.1.1.0](master-data/StorageFacility.1.1.0.md) &mdash; _A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc._
 * [SurveyProgram.1.0.0](master-data/SurveyProgram.1.0.0.md) &mdash; _Describes the non-contextual content of an OSDU Survey Program object._
 * [SurveyProgram.1.1.0](master-data/SurveyProgram.1.1.0.md) &mdash; _Describes the non-contextual content of an OSDU Survey Program object._
+* [TubularAssembly.2.0.0](master-data/TubularAssembly.2.0.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
+* [TubularComponent.2.0.0](master-data/TubularComponent.2.0.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
 * [Well.1.0.0](master-data/Well.1.0.0.md) &mdash; _The origin of a set of wellbores._
 * [Well.1.1.0](master-data/Well.1.1.0.md) &mdash; _The origin of a set of wellbores._
 * [Well.1.2.0](master-data/Well.1.2.0.md) &mdash; _The origin of a set of wellbores._
@@ -181,6 +230,7 @@ Total number of schemas in this group-type: 100
 * [Wellbore.1.2.0](master-data/Wellbore.1.2.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.3.0](master-data/Wellbore.1.3.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.4.0](master-data/Wellbore.1.4.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
+* [Wellbore.1.5.0](master-data/Wellbore.1.5.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.0.0](master-data/WellboreArchitecture.1.0.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreArchitecture.1.1.0](master-data/WellboreArchitecture.1.1.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.0.0](master-data/WellboreOpening.1.0.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
@@ -194,21 +244,26 @@ Total number of schemas in this group-type: 100
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 63
+Total number of schemas in this group-type: 75
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
 * [ActivityCode.1.0.0](reference-data/ActivityCode.1.0.0.md) &mdash; _ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), …_
 * [ActivityType.1.0.0](reference-data/ActivityType.1.0.0.md) &mdash; _Used to describe the type of activity the data results - such as RunActivity, PullActivity,..._
 * [AdditiveType.1.0.0](reference-data/AdditiveType.1.0.0.md) &mdash; _Items added to cement slurry or cement spacers, washes and fluids_
+* [AgreementType.1.0.0](reference-data/AgreementType.1.0.0.md) &mdash; _A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties._
+* [ArtefactRole.1.0.0](reference-data/ArtefactRole.1.0.0.md) &mdash; _A representation of some or all of an original product adapted to a purpose._
 * [BitType.1.0.0](reference-data/BitType.1.0.0.md) &mdash; _The IADC list of Bit Types_
 * [BitType.1.0.1](reference-data/BitType.1.0.1.md) &mdash; _The general type of drilling bit used to create a wellbore interval._
 * [ChronoStratigraphy.1.0.0](reference-data/ChronoStratigraphy.1.0.0.md) &mdash; _The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent._
+* [ColumnBasedTableType.1.0.0](reference-data/ColumnBasedTableType.1.0.0.md) &mdash; _ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types._
+* [CompressionMethodType.1.0.0](reference-data/CompressionMethodType.1.0.0.md) &mdash; _A scheme for packing data into a smaller digital space._
 * [ConventionalCoreType.1.0.0](reference-data/ConventionalCoreType.1.0.0.md) &mdash; _A reference value type for Conventional Cores._
 * [CoordinateReferenceSystem.1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md) &mdash; _Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CoordinateTransformation.1.0.0](reference-data/CoordinateTransformation.1.0.0.md) &mdash; _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CorePreservationType.1.0.0](reference-data/CorePreservationType.1.0.0.md) &mdash; _The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._
 * [DataQualityRuleSet.1.0.0](reference-data/DataQualityRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can_
+* [DocumentType.1.0.0](reference-data/DocumentType.1.0.0.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._
 * [FacetRole.1.0.0](reference-data/FacetRole.1.0.0.md) &mdash; _The role of a facet, e.g. maximum threshold, cumulative, surface condition, reservoir condition, oil, water, gas, condensate._
 * [FluidRheologicalModelType.1.0.0](reference-data/FluidRheologicalModelType.1.0.0.md) &mdash; _Mathematical model used in cement calculations_
 * [FluidRole.1.0.0](reference-data/FluidRole.1.0.0.md) &mdash; _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_
@@ -219,18 +274,24 @@ Total number of schemas in this group-type: 63
 * [LithologyType.1.0.0](reference-data/LithologyType.1.0.0.md) &mdash; _Geological description for the type of lithology_
 * [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity_
 * [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md) &mdash; _LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list_
-* [LogType.1.0.0](reference-data/LogType.1.0.0.md) &mdash; _Used to describe the type of logs._
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md) &mdash; _Used to describe the type of markers._
+* [MudTracerType.1.0.0](reference-data/MudTracerType.1.0.0.md) &mdash; _Enter a meaningful description for MudTracerType._
+* [ObligationType.1.0.0](reference-data/ObligationType.1.0.0.md) &mdash; _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._
 * [ParentMatchingRuleSets.1.0.0](reference-data/ParentMatchingRuleSets.1.0.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._
 * [ParentMatchingRuleSets.1.1.0](reference-data/ParentMatchingRuleSets.1.1.0.md) &mdash; _Given a namespace, source and target schema kinds, provide matching rule sets to configure external to target object matching._
 * [PerforationGunPhasingType.1.0.0](reference-data/PerforationGunPhasingType.1.0.0.md) &mdash; _The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc._
 * [PermeabilityMeasurementType.1.0.0](reference-data/PermeabilityMeasurementType.1.0.0.md) &mdash; _The kind of permeability measurement applied in, e.g., routine core analysis._
 * [PlugType.1.0.0](reference-data/PlugType.1.0.0.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
 * [PorosityMeasurementType.1.0.0](reference-data/PorosityMeasurementType.1.0.0.md) &mdash; _The kind of porosity measurement applied in, e.g., routine core analysis._
+* [PressureMeasurementType.1.0.0](reference-data/PressureMeasurementType.1.0.0.md) &mdash; _The enumeration for PressureMeasurement types like Ambient or Overburden._
+* [ProcessingParameterType.1.0.0](reference-data/ProcessingParameterType.1.0.0.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_
+* [ProspectType.1.0.0](reference-data/ProspectType.1.0.0.md) &mdash; _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._
+* [QualitativeSpatialAccuracyType.1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md) &mdash; _The level of confidence that the spatial feature is correctly located._
 * [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRule.1.1.0](reference-data/QualityDataRule.1.1.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
 * [QualityDataRuleSet.2.0.0](reference-data/QualityDataRuleSet.2.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
+* [ReferenceValueUpgradeLookUp.1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) &mdash; _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values._
 * [ResourceSecurityClassification.1.0.0](reference-data/ResourceSecurityClassification.1.0.0.md) &mdash; _Used to describe the resource security classifications._
 * [RiskCategory.1.0.0](reference-data/RiskCategory.1.0.0.md) &mdash; _Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown_
 * [RiskDiscipline.1.0.0](reference-data/RiskDiscipline.1.0.0.md) &mdash; _Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders_
@@ -258,6 +319,7 @@ Total number of schemas in this group-type: 63
 * [VerticalMeasurementPath.1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md) &mdash; _The type of vertical distance of a point in a well relative to a defined reference point._
 * [VerticalMeasurementType.1.0.0](reference-data/VerticalMeasurementType.1.0.0.md) &mdash; _The horizontal plane of reference for depth measurement in a well, where the measured value is zero._
 * [VerticalMeasurementType.1.0.1](reference-data/VerticalMeasurementType.1.0.1.md) &mdash; _The horizontal plane of reference for well depth and elevation measurements, where the measured value is zero._
+* [WellboreOpeningType.1.0.0](reference-data/WellboreOpeningType.1.0.0.md) &mdash; _The type of Opening constructed along a Wellbore depth interval to enable flow between the reservoir and production tubing._
 * [WellboreReason.1.0.0](reference-data/WellboreReason.1.0.0.md) &mdash; _The reason why a Wellbore has been drilled._
 * [WorkflowPersonaType.1.0.0](reference-data/WorkflowPersonaType.1.0.0.md) &mdash; _Name of the role or personas that the record is technical assurance value is valid or not valid for._
 * [WorkflowUsageType.1.0.0](reference-data/WorkflowUsageType.1.0.0.md) &mdash; _Describes the workflows that the technical assurance value is valid or not valid for._
@@ -268,7 +330,7 @@ Total number of schemas in this group-type: 63
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 161
+Total number of schemas in this group-type: 163
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -279,6 +341,7 @@ Total number of schemas in this group-type: 161
 * [AquiferInterpretation.1.0.0](work-product-component/AquiferInterpretation.1.0.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
 * [AquiferInterpretation.1.1.0](work-product-component/AquiferInterpretation.1.1.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
 * [CementJob.1.0.0](work-product-component/CementJob.1.0.0.md) &mdash; _An actual single cement job post-job report/description/summary._
+* [CementJob.1.1.0](work-product-component/CementJob.1.1.0.md) &mdash; _An actual single cement job post-job report/description/summary._
 * [ColumnBasedTable.1.0.0](work-product-component/ColumnBasedTable.1.0.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [ColumnBasedTable.1.1.0](work-product-component/ColumnBasedTable.1.1.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
@@ -433,6 +496,7 @@ Total number of schemas in this group-type: 161
 * [WellLog.1.1.0](work-product-component/WellLog.1.1.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
 * [WellLog.1.2.0](work-product-component/WellLog.1.2.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
 * [WellLog.1.3.0](work-product-component/WellLog.1.3.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
+* [WellLog.1.4.0](work-product-component/WellLog.1.4.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
 
 ---
 

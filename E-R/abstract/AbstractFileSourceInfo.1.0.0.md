@@ -9,6 +9,8 @@ A schema fragment to describe file source information.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFileSourceInfo:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone Initial R3, tag v0.5.0
+* **Superseded by** &rarr; [`osdu:wks:AbstractFileSourceInfo:1.0.1`](AbstractFileSourceInfo.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:AbstractFileSourceInfo:1.0.0` &rarr; `osdu:wks:AbstractFileSourceInfo:1.0.1`](../../Guides/MigrationGuides/M23.1/abstract--AbstractFileSourceInfo.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractFileSourceInfo.1.0.0.xlsx](../../Proposals/abstract/AbstractFileSourceInfo.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFileSourceInfo.1.0.0.json](../../Authoring/abstract/AbstractFileSourceInfo.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFileSourceInfo.1.0.0.json](../../Generated/abstract/AbstractFileSourceInfo.1.0.0.json)
@@ -69,10 +71,10 @@ A schema fragment to describe file source information.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [AbstractFile.1.0.0](AbstractFile.1.0.0.md) | FileSourceInfo | one |  |
-| Included by | [AbstractFileCollection.1.0.0](AbstractFileCollection.1.0.0.md) | FileSourceInfos[] | many (as array) |  |
-| Included by | [FileCollection.EPC.1.0.0](../dataset/FileCollection.EPC.1.0.0.md) | EPCFile | one |  |
-| Included by | [FileCollection.EPC.1.0.0](../dataset/FileCollection.EPC.1.0.0.md) | EPCExternalParts[] | many (as array) |  |
+| Included by | [AbstractFile.1.0.0](AbstractFile.1.0.0.md) | DatasetProperties.FileSourceInfo | one |  |
+| Included by | [AbstractFileCollection.1.0.0](AbstractFileCollection.1.0.0.md) | DatasetProperties.FileSourceInfos[] | many (as array) |  |
+| Included by | [FileCollection.EPC.1.0.0](../dataset/FileCollection.EPC.1.0.0.md) | DatasetProperties.EPCFile | one |  |
+| Included by | [FileCollection.EPC.1.0.0](../dataset/FileCollection.EPC.1.0.0.md) | DatasetProperties.EPCExternalParts[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

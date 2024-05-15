@@ -66,6 +66,15 @@ It is safe to follow the OSDU naming convention which uses for
 
 > **_Avoid schema kinds, which only differ in casing under all circumstances._**
 
+### Appendix D.1.4 Reserved Property Names
+
+There are currently two reserved keywords defined:
+
+1. `"VirtualProperties"` - currently reserved for derived default name and location properties.
+2. `"AssociatedIdentities"` - a property reserved by the Indexer, [see Indexer tutorial](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/IndexAugmenter.md#accepted-limitations).
+
+If properties with such names are attempted to be created, the schema generation aborts with a fatal error.
+
 ## Appendix D.2 OSDU Schema Design Patterns
 
 The following sections explain aspects of OSDU schema design.
@@ -575,7 +584,7 @@ With milestone M19 a reference value list is introduced, which allows the defini
 This control is available via
 the [reference-data--PreferredSchemaVersion](../../E-R/reference-data/PreferredSchemaVersion.1.0.0.md).
 OSDU ships default reference value records
-in [this manifest](../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.0.0.json). The list is
+in [this manifest](../../ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json). The list is
 under LOCAL governance and therefore only considered as example for local modification.
 
 'Good citizen' applications and services will query PreferredSchemaVersion and create Storage records with the preferred
@@ -586,9 +595,9 @@ owner/operator.
 
 ### Appendix D.6.1 Entity Schema versus Index Schema
 
-The [Indexer system service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md)
+The [Indexer system service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/api.md)
 uses the schema definitions registered with the 
-[Schema service](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/SchemaService-OSDU.md)
+[Schema service](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/docs/index.md)
 as the basis for the indexing schema. The index schema is not identical to the Storage record schema but a transformed
 version of the original schema. Notable differences are:
 
@@ -602,25 +611,57 @@ version of the original schema. Notable differences are:
 ### Appendix D.6.2 Index Extensibility
 
 From milestone M18 (v0.19.0) on, an index schema extension mechanism is introduced, initially as experimental feature, which has to be 
-[enabled explicitly](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/PreviewFeatures.md).
+[enabled explicitly](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/PreviewFeatures.md#index-extension).
 
 Index extensibility is configurable by platform owners/operators via reference values, 
 [reference-data--IndexPropertyPathConfiguration](../../E-R/reference-data/IndexPropertyPathConfiguration.1.0.0.md). 
 The mechanism is explained with worked examples in the 
 [IndexExtensions section](../../Examples/WorkedExamples/IndexExtensions/README.md). For troubleshooting hints, please 
 refer to the 
-[Indexer Service Tutorial](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md) or the dedicated section for 
-[Index Augmentation](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexAugmenter.md).
+[Indexer Service API](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/api.md) or the dedicated section for 
+[Index Augmentation](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/IndexAugmenter.md).
 
 > **Note:**  Using regular expressions in `RelatedConditionMatches` is only supported in Milestone M21 (v0.24.*) and
 > later.
+
+## Appendix D.7 Reusable Schemas for Indexing
+
+Over time a large number of incremental schema versions accumulate. This growing number can cause unnecessary use of
+resources and eventually costs. There are two opportunities for optimization:
+
+1. The rules of semantic versioning ([semver.org](https://semver.org)) adhered to in OSDU Data Definition and enforced
+   by the 
+   [OSDU Schema service](https://community.opengroup.org/osdu/platform/system/schema-service/-/tree/master/docs/docs)
+   imply that the latest minor schema version in a series of minor or patch increments of the **_same_** major version
+   can be used as the union of all defined properties. In minor increments no properties can be removed or change type (
+   or change indexing behavior for arrays of objects).
+2. Schemas in the reference-data group-type are often almost identical, except for the kind and metadata associated with
+   the kind, like title, description, governance mode. Such boilerplate reference-data types can be indexed with the
+   same schema. For this purpose
+   [reference-data--ReferenceDataIndexTemplate](../../E-R/reference-data/ReferenceDataIndexTemplate.1.0.0.md) is
+   defined, which can be used as the substitute index template for all boilerplate reference-data types.<br>Boilerplate
+   reference-data types meet all the following requirements:
+    1. include [AbstractCommonResources](../../E-R/abstract/AbstractCommonResources.1.0.1.md)
+    2. include [AbstractReferenceType](../../E-R/abstract/AbstractReferenceType.1.0.0.md)
+    3. no `IndividualProperties`, or an absent object with title `IndividualProperties`. `ExtensionProperties` are not
+       checked as they, by default, only contain an empty object, which is ignored by the indexer.
+
+| ![SchemaToIndexSchema](./Illustrations/90-Appendix/SchemaToIndexSchema.drawio.png) |
+|:----------------------------------------------------------------------------------:|
+|               **_Illustration of the Schema to Index Schema Mapping_**             |
+
+
+OSDU Data Definition provides a resource for each schema, which maps each schema kind to a indexing schema kind, which
+represents the optimization. This resource is located in the
+subfolder [Generated/SchemaToIndexSchema.json](../../Generated/SchemaToIndexSchema.json). This mapping resource is
+updated during each schema generation cycle.
 
 ---
 
 ## Links
 
 1. Return to the [Beginning of the Chapter](#TOC)
-2. [Schema Usage Guide Table of Contents](../README.md)
+2. Next Chapter: [Appendix E Known Issues](94-KnownIssues.md)
 3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
 
 ---

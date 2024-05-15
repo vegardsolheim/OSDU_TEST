@@ -25,8 +25,8 @@ Changes between [osdu:wks:reference-data--SectionType:1.0.0](../../../E-R/refere
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook SectionType.1.0.1.xlsx](../../../ReferenceValues/Published/SectionType.1.0.1.xlsx)
-* [Manifest record SectionType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/SectionType.1.0.1.json)
+* [Reference value workbook SectionType.1.0.1.xlsx](../../../ReferenceValues/Published/SectionType.1.xlsx)
+* [Manifest record SectionType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/SectionType.1.json)
 
 [Back to TOC](#TOC)
 

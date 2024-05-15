@@ -75,6 +75,46 @@ The smoothed curve is constrained to a misfit of 4 ms.
 - The resampled and smoothed curve manifest has the IsRegular flag set true, and has the SamplingIncrement set to 20.
   - [load_log.1.1.0_NPD-2105_resamp.json](manifests/load_log.1.1.0_NPD-2105_resamp.json)
 
+Please note the **_two_** vertical references for time and depth defining the zero depth and zero time:
+
+<details>
+
+<summary markdown="span"><code>SeismicReferenceElevation</code> (zero time) and <code>VerticalMeasurement</code> (zero depth)</summary>
+
+<OsduImportJSON>[load_log.1.1.0_NPD-2105.json, Full](manifests/load_log.1.1.0_NPD-2105.json#only.Data.WorkProductComponents[0].data.SeismicReferenceElevation|VerticalMeasurement)</OsduImportJSON>
+
+```json
+{
+  "Data": {
+    "WorkProductComponents": {
+      "data": {
+        "SeismicReferenceElevation": {
+          "VerticalMeasurement": 0.0,
+          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SeismicReferenceDatum:",
+          "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
+          "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+          "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5715:",
+          "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
+          "VerticalMeasurementDescription": "Zero time reference: Mean sea level"
+        },
+        "VerticalMeasurement": {
+          "VerticalMeasurement": 22.0,
+          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KellyBushing:",
+          "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalHeight:",
+          "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+          "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5715:",
+          "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
+          "VerticalMeasurementDescription": "Zero depth point for TVD."
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+
 ## Vertical Seismic Profiles (VSP)
 
 Vertical Seismic Profiles, or VSPs, initially referred to seismic recordings in which the source was on the surface, and
@@ -204,7 +244,7 @@ The initial model does not explicitly support the files used for DAS or microsei
 - Receiver configurations
   - The receivers were a downhole array tool with 8 3-component geophones, spaced at 15 m apart.
   - The group spacing describes the distance between a set-up of the receiver string and the next set-up.
-  - The `WellboreID` identifies the [wellbore](../../../E-R/master-data/Wellbore.1.5.0.md).
+  - The `WellboreID` identifies the [wellbore](../../../E-R/master-data/Wellbore.1.5.1.md).
 
   ### Loadable Example – Acme-1 Well
 
@@ -212,7 +252,7 @@ A loadable VSP and associated data are available in the Open Test directory, NOP
 
 - The VSP trace data is in the shared s3 repository,
   at [trace data](s3://osdu-seismic-test-data/nopims/seismic/CVX_Acme-1_upp.sgy).
-- The  [Instances directory](https://community.opengroup.org/osdu/platform/data-flow/data-loading/open-test-data/-/tree/master/rc--3.0.0/4-instances/NOPIMS)
+- The  [Instances directory](https://community.opengroup.org/osdu/data/open-test-data/-/tree/master/rc--3.0.0/4-instances/NOPIMS)
   contains loadable manifests.Subdirectories are:
 - Master data contains well and wellbore. The Misc_master_data contains manifests for context including Basin, Field,
   GeopoliticalEntity, Organisation, Prospect, and Rig. It also contains SeismicAcquisitionSurvey, which describes the
@@ -223,4 +263,4 @@ A loadable VSP and associated data are available in the Open Test directory, NOP
   are only values that are not in the standard set.
 - The work-products `/seismics` directory contains the trace data manifest.
 
-The [ Data Directory](https://community.opengroup.org/osdu/platform/data-flow/data-loading/open-test-data/-/tree/master/rc--3.0.0/1-data/3-provided/NOPIMS) contains csv files formatted for input to the Python scripts that generate the JSON manifests. They are not needed if you will  be loading the JSON manifests from the Instances directory.
+The [Data Directory](https://community.opengroup.org/osdu/data/open-test-data/-/tree/master/rc--3.0.0/1-data/3-provided/NOPIMS) contains csv files formatted for input to the Python scripts that generate the JSON manifests. They are not needed if you will  be loading the JSON manifests from the Instances directory.

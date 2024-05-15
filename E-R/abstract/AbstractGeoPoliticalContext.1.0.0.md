@@ -61,9 +61,9 @@ A single, typed geo-political entity reference, which is 'abstracted' to Abstrac
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractGeoContext.1.0.0](AbstractGeoContext.1.0.0.md) | oneOf | one |  |
-| Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | Addresses[].City | many (as array) |  |
-| Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | Addresses[].ProvinceState | many (as array) |  |
-| Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | Addresses[].Country | many (as array) |  |
+| Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | Addresses[].City | one |  |
+| Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | Addresses[].ProvinceState | one |  |
+| Included by | [BusinessAssociate.1.0.0](../master-data/BusinessAssociate.1.0.0.md) | Addresses[].Country | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -11,7 +11,7 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide (M23)** [`osdu:wks:reference-data--PlayType:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--PlayType.1.0.0.md)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--PlayType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--PlayType.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--PlayType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--PlayType.1.0.0.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--PlayType:1.0.0`](../../Guides/MigrationGuides/M12/PlayType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-PlayType.1.0.0.xlsx](../../Proposals/reference-data/schema-PlayType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -27,6 +27,16 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
 
 
 ## Outgoing Relationships for PlayType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![PlayType](../_diagrams/reference-data/PlayType.1.0.0.png)
 
@@ -130,32 +140,30 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for PlayType.1.0.0
+# Reference Values for PlayType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM Alias/Alternate Name "**Play Type**", PPDM Alias/Alternate Name "**Resource Play Type**", PPDM List Name "**Well Play Type**", PPDM Table Name "**R_WELL_STATUS**"
-  * [PPDM Association "Well_Play_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Play_Type)
-  * [PPDM Association "Well_Status_Classification" URL _(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)
 * The table below shows all 14 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [PlayType](../../ReferenceValues/Manifests/reference-data/OPEN/PlayType.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [PlayType](../../ReferenceValues/Manifests/reference-data/OPEN/PlayType.1.json).
 
 |`id` with prefix `namespace:reference-data--PlayType:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CarbonCaptureAndStorage|CarbonCaptureAndStorage|Carbon Capture and Storage|-|A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CCS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:29:50+00:00|-|
-|CarbonCaptureStorage|~~CarbonCaptureStorage~~|~~Carbon Capture and Storage~~|~~-~~|~~DEPRECATED: Please use Code=&quot;CarbonCaptureAndStorage&quot; with Name=&quot;Carbon Capture and Storage&quot; instead. A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface.~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CCS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]~~|~~https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-19T08:29:50+00:00~~|~~True~~|
-|CoalbedMethane|CoalbedMethane|Coalbed Methane|-|A Coalbed Methane (CBM) Play Type describes an intention or development to produce hydrocarbons from an impermeable matrix of coal beds.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CBM",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:29:50+00:00|-|
-|Conventional|Conventional|Conventional|-|A Conventional Play Type describes an intention or development to produce hydrocarbons from a typical, porous and permeable reservoir.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:29:50+00:00|-|
-|GasHydrate|GasHydrate|Gas Hydrate|-|A Gas Hydrate Play Type describes an intention or development to produce methane trapped within the molecular structure of solid water (ice.)|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:29:50+00:00|-|
-|NonHydrocarbon|NonHydrocarbon|Non-hydrocarbon|-|A Non-hydrocarbon Play Type does not have hydrocarbons as the main objective. Examples are geothermal, potash, uranium and sulfur.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:29:50+00:00|-|
-|OilSands.InSitu|OilSands.InSitu|In Situ|-|Oil sands in situ describes using special technology to mobilize the oil with heat or solvent.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:29:50+00:00|-|
-|OilSands.Mineable|OilSands.Mineable|Mineable|-|Oil sands mineable describes using surface mining techniques.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:29:50+00:00|-|
-|OilSands|OilSands|Oil sands|-|An Oil Sands Play Type describes an intention or development to produce bitumen or very heavy oil from a sand reservoir.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:29:50+00:00|-|
-|Shale.ShaleGas|Shale.ShaleGas|Shale gas|-|Shale gas plays primarily produce gas from shale formations.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:29:50+00:00|-|
-|Shale.ShaleOil|Shale.ShaleOil|Shale oil|-|Shale oil plays primarily produce oil from shale formations.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:29:50+00:00|-|
-|Shale|Shale|Shale|-|A Shale Play Type describes an intention or development to produce hydrocarbons from shale, using special methods to release the hydrocarbons from the very low permeability mudrock.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:29:50+00:00|-|
-|SubSalt|SubSalt|Subsalt|-|A Sub-salt Play Type describes an intention or development to produce hydrocarbons from beneath a salt layer.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sub-salt",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:29:50+00:00|-|
-|TightSand|TightSand|Tight Sand|-|A Tight Sand Play Type describes an intention or development to produce hydrocarbons from a low-permeability reservoir using special completion techniques.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:29:50+00:00|-|
+|CarbonCaptureAndStorage|CarbonCaptureAndStorage|Carbon Capture and Storage|-|A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CCS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:29:50+00:00|-|
+|CarbonCaptureStorage|~~CarbonCaptureStorage~~|~~Carbon Capture and Storage~~|~~-~~|~~DEPRECATED: Please use Code=&quot;CarbonCaptureAndStorage&quot; with Name=&quot;Carbon Capture and Storage&quot; instead. A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface.~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CCS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]~~|~~https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-19T16:29:50+00:00~~|~~True~~|
+|CoalbedMethane|CoalbedMethane|Coalbed Methane|-|A Coalbed Methane (CBM) Play Type describes an intention or development to produce hydrocarbons from an impermeable matrix of coal beds.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CBM",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:29:50+00:00|-|
+|Conventional|Conventional|Conventional|-|A Conventional Play Type describes an intention or development to produce hydrocarbons from a typical, porous and permeable reservoir.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:29:50+00:00|-|
+|GasHydrate|GasHydrate|Gas Hydrate|-|A Gas Hydrate Play Type describes an intention or development to produce methane trapped within the molecular structure of solid water (ice.)|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:29:50+00:00|-|
+|NonHydrocarbon|NonHydrocarbon|Non-hydrocarbon|-|A Non-hydrocarbon Play Type does not have hydrocarbons as the main objective. Examples are geothermal, potash, uranium and sulfur.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:29:50+00:00|-|
+|OilSands.InSitu|OilSands.InSitu|In Situ|-|Oil sands in situ describes using special technology to mobilize the oil with heat or solvent.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:29:50+00:00|-|
+|OilSands.Mineable|OilSands.Mineable|Mineable|-|Oil sands mineable describes using surface mining techniques.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:29:50+00:00|-|
+|OilSands|OilSands|Oil sands|-|An Oil Sands Play Type describes an intention or development to produce bitumen or very heavy oil from a sand reservoir.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:29:50+00:00|-|
+|Shale.ShaleGas|Shale.ShaleGas|Shale gas|-|Shale gas plays primarily produce gas from shale formations.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:29:50+00:00|-|
+|Shale.ShaleOil|Shale.ShaleOil|Shale oil|-|Shale oil plays primarily produce oil from shale formations.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:29:50+00:00|-|
+|Shale|Shale|Shale|-|A Shale Play Type describes an intention or development to produce hydrocarbons from shale, using special methods to release the hydrocarbons from the very low permeability mudrock.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:29:50+00:00|-|
+|SubSalt|SubSalt|Subsalt|-|A Sub-salt Play Type describes an intention or development to produce hydrocarbons from beneath a salt layer.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sub-salt",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:29:50+00:00|-|
+|TightSand|TightSand|Tight Sand|-|A Tight Sand Play Type describes an intention or development to produce hydrocarbons from a low-permeability reservoir using special completion techniques.|-|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:29:50+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -166,12 +174,24 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractGeoPlayContext.1.0.0](../abstract/AbstractGeoPlayContext.1.0.0.md) | GeoTypeID | one |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayTypeID | one |  |
+| Referred to by | [Play.1.1.0](../master-data/Play.1.1.0.md) | PlayTypeID | one |  |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | PlayTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# PlayType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -179,9 +199,6 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayTypeID | one |  |
-| Referred to by | [Play.1.1.0](../master-data/Play.1.1.0.md) | PlayTypeID | one |  |
-| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | PlayTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

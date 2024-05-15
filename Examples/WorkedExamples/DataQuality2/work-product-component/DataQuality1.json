@@ -41,6 +41,12 @@
         "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
       }
     ],
+    "LineageAssertions": [
+      {
+        "ID": "namespace:any-group-type--work-product-component--Activity:XxxAssessmentEngineRun-bcab6f05-d832-4b52-942e-91e508bf7053:",
+        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
+      }
+    ],
     "IsExtendedLoad": true,
     "IsDiscoverable": true,
     "EvaluatedRecordID": "namespace:work-product-component--SampleAnalyses:53cf0bae-355b-461b-9d60-a6800d451315:",
@@ -56,7 +62,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "HydrogenIndex should not be negative",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -70,7 +76,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "OxygenIndex should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -84,7 +90,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "ProductionIndex should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -98,7 +104,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S1 should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -112,7 +118,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S2 should not be outside allowed range",
         "Weight": 0.2,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 22.0,
         "AssessmentResults": [
           {
@@ -132,7 +138,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "S3 should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -146,7 +152,7 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TMax should not be outside allowed range",
         "Weight": 0.2,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
@@ -160,11 +166,11 @@
         "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:Warning:",
         "DataRuleStatement": "TOC should not be negative and TOC should not be outside allowed range",
         "Weight": 0.075,
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "ExecutionTime": 23.0,
         "AssessmentResults": [
           {
-            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Pass:",
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Fail:",
             "ExtensionProperties": {}
           }
         ]
@@ -188,7 +194,7 @@
     "TotalScore": 57.5,
     "DimensionMetrics": [
       {
-        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Conformance:",
         "Score": 67.65,
         "Weight": 0.85
       },

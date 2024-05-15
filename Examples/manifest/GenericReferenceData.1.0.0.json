@@ -39,6 +39,24 @@
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:"
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "Name": "Example Name",
+    "NameAlias": [
+      {
+        "AliasName": "Example AliasName",
+        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
+        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
+      }
+    ],
+    "ID": "Example External Identifier",
+    "InactiveIndicator": true,
+    "Description": "Example Description",
+    "Code": "Example Code",
+    "AttributionAuthority": "Example AttributionAuthority",
+    "AttributionPublication": "Example AttributionPublication",
+    "AttributionRevision": "Example AttributionRevision",
+    "CommitDate": "2021-02-08T21:36:40-05:00"
   }
 }

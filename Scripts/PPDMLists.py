@@ -1,10 +1,9 @@
 import os
 import warnings
 import openpyxl
-import datetime
+import xlrd
+from datetime import datetime
 import pytz
-from datetime import datetime, timezone
-import urllib.request
 from typing import Tuple
 
 from Scripts.Constants import Constants
@@ -14,11 +13,15 @@ from Scripts.Progress import Progress
 
 import pathlib
 
+
 class PPDMList(object):
+    __PPDM_TZ = pytz.timezone('America/Edmonton')  # picking arbitrarily Alberta as PPDM time zone
+
     def __init__(self, workbook='', path='', last_update='', url=''):
         self.__workbook = workbook
         self.__path = path
-        self.__last_update = last_update
+        self.__last_update_date_time = PPDMList.ppdm_time_as_utc(last_update)
+        self.__last_update = self.__last_update_date_time.isoformat()
         self.__url = url
 
     @property
@@ -35,8 +38,7 @@ class PPDMList(object):
 
     @property
     def last_update_datetime(self) -> datetime:
-        lup = self.last_update if self.last_update else PPDMLists.VERY_OLD
-        return datetime.fromisoformat(lup).astimezone(pytz.utc)
+        return self.__last_update_date_time
 
     @property
     def ppdm_url(self):
@@ -44,6 +46,21 @@ class PPDMList(object):
 
     def __str__(self):
         return f'{self.workbook}: {self.last_update}'
+
+    @staticmethod
+    def ppdm_time_as_utc(ppdm_time: str) -> datetime:
+        """Take an incoming ISO date string in Alberta time and convert it to UTC"""
+        try:
+            dt = datetime.fromisoformat(ppdm_time)
+            if not dt.tzinfo:
+                dt = PPDMList.__PPDM_TZ.localize(dt)  # from string to PPDM time
+            return dt.astimezone(pytz.utc)
+        except ValueError as err:
+            value = float(ppdm_time)
+            dt = xlrd.xldate_as_datetime(value, 0)
+            if not dt.tzinfo:
+                dt = PPDMList.__PPDM_TZ.localize(dt)  # from string to PPDM time
+            return dt.astimezone(pytz.utc)
 
     @classmethod
     def from_dict(cls, item: dict[str, str]):
@@ -60,6 +77,7 @@ class PPDMLists(object):
     __INVENTORY_XLS = 'InventoryOfLists'
     __PPDM = 'PPDM'
     __PPDM_LISTS = f'PPDM_ReferenceLists{Constants.JSON_EXTENSION}'
+    __PPDM_TIME_STAMP = 'ReferenceLists_LastUpdate.json'
     __HDR = ['LIST_NAME', 'LIST_AUTHORITY', 'LIST_SHEET_NM', 'OSDU_OBJECT', 'LAST_UPDATED']
     __PPDM_ASSOC = 'PPDM Association'
     __KEY_LUT = {'LIST_NAME': 'PPDM_Name',
@@ -80,10 +98,14 @@ class PPDMLists(object):
     PPDM_CACHE_PATH = str(os.path.join(Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
                                        __PPDM, __CACHE))  # relative path
     PPDM_CACHE_PATH_POSIX = pathlib.Path(PPDM_CACHE_PATH).as_posix()
-    PPDM_LIST_JSON_PATH = str(os.path.join(Constants.REFERENCE_VALUES,  # absolute path
+    PPDM_LIST_JSON_PATH = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,  # absolute path
                                            Constants.REFERENCE_VALUES_RESOURCES, __PPDM, __URLS, __PPDM_LISTS))
+    PPDM_TIME_JSON_PATH = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,  # absolute path
+                                           Constants.REFERENCE_VALUES_RESOURCES, __PPDM, __INVENTORY_XLS,
+                                           __PPDM_TIME_STAMP))
 
     def __init__(self, force: bool):
+        self.__last_update = self.__load_time_stamp()
         self.__ok = False
         self.__wb = None
         self.__force = force
@@ -105,9 +127,10 @@ class PPDMLists(object):
             Logger.stage_info_push('PPDM workbook download', True)
             print(f'PPDM Inventory: {ppdm_workbook} ({datetime.fromtimestamp(lup)})')
             self.__clean_cache(self.__force)
-            self.__parse_wb(ppdm_workbook)
+            last_update = self.__parse_wb(ppdm_workbook)
             self.__download()
             Utility.save_json(self.__inventory, PPDMLists.PPDM_LIST_JSON_PATH)
+            self.__save_time_stamp(last_update)
             PPDMLists.__PPDM_INVENTORY = self.__inventory
             Logger.stage_info_pop()
 
@@ -132,7 +155,7 @@ class PPDMLists(object):
             kind = data.get('SchemaKind')
             name = data.get('Name')
             entity = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-            version = kind.split(':')[-1]
+            version = kind.split(':')[-1].split('.')[0]
             if data.get(Constants.GROUP_TYPE_LABEL, '') == Constants.REFERENCE_DATA_GROUP_TYPE and kind and name:
                 self.__ref_data_versions[name] = f'{entity}.{version}'
 
@@ -149,15 +172,13 @@ class PPDMLists(object):
                 path = os.path.join(self.__cache_path, workbook)
                 row_dict[PPDMLists.__WORKBOOK] = workbook
                 row_dict[PPDMLists.__PATH] = path
-                file_lup = os.path.getmtime(path) if os.path.isfile(path) \
-                    else datetime.fromisoformat(PPDMLists.VERY_OLD).timestamp()
-                file_dt = datetime.fromtimestamp(file_lup, timezone.utc)
-                ppdm_dt = datetime.fromisoformat(lup).astimezone(pytz.utc)
-                if not os.path.isfile(path) or ppdm_dt > file_dt:
+                ppdm_dt = PPDMList.ppdm_time_as_utc(lup)
+                if not os.path.isfile(path) or ppdm_dt > self.__last_update:
                     print(f'PPDM Downloading {entity_version}')
                     os.makedirs(os.path.dirname(path), exist_ok=True)
                     Logger.stage_info_push(f'{os.path.basename(path)}', True)
-                    urllib.request.urlretrieve(url, path)
+                    # urllib.request.urlretrieve(url, path)
+                    Utility.url_retrieve_file(url, path)
                     Logger.stage_info_pop()
                 else:
                     print(f'PPDM (already up to date): {entity_version}')
@@ -165,11 +186,18 @@ class PPDMLists(object):
                 Progress.REF_VALUES += 1
                 Progress.set_gauge_reference_values_gauge_values(Progress.REF_VALUES, Progress.REF_VALUES_RANGE)
 
-    def __parse_wb(self, file_path: str):
+    def __parse_wb(self, file_path: str) -> datetime:
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
-        self.__wb = openpyxl.load_workbook(filename=file_path, data_only=True)
+        try:
+            self.__wb = openpyxl.load_workbook(filename=file_path, data_only=True)
+        except ValueError as err:
+            Logger.error_abort(f'{os.path.basename(file_path)} read error: {str(err)}\n\n'
+                               f'Rollback to the previous version and copy the new content '
+                               f'into the previous version of the file.')
+            return PPDMList.ppdm_time_as_utc(PPDMLists.VERY_OLD)
         header_complete = False
         look_up = {}
+        latest_update = PPDMList.ppdm_time_as_utc(PPDMLists.VERY_OLD)
         for i, row in enumerate(self.__wb.active):
             if i == 0 or not header_complete:
                 header_complete = self.__create_columns_look_up(look_up, row)
@@ -178,6 +206,11 @@ class PPDMLists(object):
                 url = row_dict.get(PPDMLists.__URL)
                 if key and row_dict and url:
                     self.__inventory[key] = row_dict
+                    if lup := row_dict.get(PPDMLists.__LUP):
+                        dt = PPDMList.ppdm_time_as_utc(lup)
+                        if dt > latest_update:
+                            latest_update = dt
+        return latest_update
 
     def ppdm_workbooks(self):
         workbooks = []
@@ -241,7 +274,7 @@ class PPDMLists(object):
         for item in inventory.values():
             info = PPDMList.from_dict(item)
             if info.workbook == xlsx_workbook:
-                return datetime.fromisoformat(info.last_update).astimezone(pytz.utc).isoformat()
+                return PPDMList.ppdm_time_as_utc(info.last_update).isoformat()
         return PPDMLists.VERY_OLD
 
     @staticmethod
@@ -270,6 +303,14 @@ class PPDMLists(object):
                 result[wb.replace(Constants.EXCEL_EXTENSION, '')] = info
         return result
 
+    def __load_time_stamp(self) -> datetime:
+        lup = PPDMLists.VERY_OLD
+        if os.path.isfile(self.PPDM_TIME_JSON_PATH):
+            time_stamp = Utility.load_json(self.PPDM_TIME_JSON_PATH)
+            if time_stamp and time_stamp.get(PPDMLists.__LUP):
+                lup = time_stamp.get(PPDMLists.__LUP)
+        return PPDMList.ppdm_time_as_utc(lup)
 
-if __name__ == '__main__':
-    PPDMLists(False)
+    def __save_time_stamp(self, latest_update: datetime):
+        js = {PPDMLists.__LUP: latest_update.isoformat()}
+        Utility.save_json(js, self.PPDM_TIME_JSON_PATH)

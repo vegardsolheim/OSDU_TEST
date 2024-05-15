@@ -11,7 +11,7 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: Bluware
 * Supported formats: `OVDS`
-* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`](FileCollection.Bluware.OpenVDS.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`](FileCollection.Bluware.OpenVDS.1.1.0.md); **latest version**  &rarr; [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.2.0`](FileCollection.Bluware.OpenVDS.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.1.0`](../../Guides/MigrationGuides/M19/dataset--FileCollection.Bluware.OpenVDS.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.Bluware.OpenVDS.1.0.0.xlsx](../../Proposals/dataset/FileCollection.Bluware.OpenVDS.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.Bluware.OpenVDS.1.0.0.json](../../Authoring/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json)
@@ -26,6 +26,17 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 
 
 ## Outgoing Relationships for FileCollection.Bluware.OpenVDS
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFileCollection](../_diagrams/FragmentRelations/AbstractFileCollection.1.0.0.png) |
+
+</details>
 
 ![FileCollection.Bluware.OpenVDS](../_diagrams/dataset/FileCollection.Bluware.OpenVDS.1.0.0.png)
 
@@ -148,16 +159,16 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# FileCollection.Bluware.OpenVDS.1.0.0 Usage
+# FileCollection.Bluware.OpenVDS.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

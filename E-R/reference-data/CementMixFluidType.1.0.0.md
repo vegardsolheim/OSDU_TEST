@@ -11,7 +11,7 @@ High-level definition of the Cement slurry mixing fluid type.
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [CementMixFluidType.1.0.0.xlsx](../../ReferenceValues/Published/CementMixFluidType.1.0.0.xlsx)
+* Reference value workbook [CementMixFluidType.1.xlsx](../../ReferenceValues/Published/CementMixFluidType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-CementMixFluidType.1.0.0.xlsx](../../Proposals/reference-data/schema-CementMixFluidType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementMixFluidType.1.0.0.json](../../Authoring/reference-data/CementMixFluidType.1.0.0.json)
 * Link to &rarr; [Generated Schema CementMixFluidType.1.0.0.json](../../Generated/reference-data/CementMixFluidType.1.0.0.json)
@@ -25,6 +25,16 @@ High-level definition of the Cement slurry mixing fluid type.
 
 
 ## Outgoing Relationships for CementMixFluidType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![CementMixFluidType](../_diagrams/reference-data/CementMixFluidType.1.0.0.png)
 
@@ -128,13 +138,13 @@ High-level definition of the Cement slurry mixing fluid type.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for CementMixFluidType.1.0.0
+# Reference Values for CementMixFluidType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [CementMixFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/CementMixFluidType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [CementMixFluidType.1.0.0.xlsx](../../ReferenceValues/Published/CementMixFluidType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [CementMixFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/CementMixFluidType.1.json).
+* Link to the reference value workbook for &rarr; [CementMixFluidType.1.xlsx](../../ReferenceValues/Published/CementMixFluidType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--CementMixFluidType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
@@ -151,14 +161,24 @@ High-level definition of the Cement slurry mixing fluid type.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].CementingFluid[].MixFluidTypeID | many (as array) |  |
-| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].CementingFluid[].MixFluidTypeID | many (as array) |  |
+| Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].CementingFluid[].MixFluidTypeID | one |  |
+| Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].CementingFluid[].MixFluidTypeID | one |  |
+| Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | CementStages[].CementingFluid[].MixFluidTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# CementMixFluidType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

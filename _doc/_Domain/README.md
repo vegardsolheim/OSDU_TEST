@@ -4,7 +4,7 @@
 
 # Domain Definitions
 
-Domains and domain descriptions (definitions) are define in the
+Domains and domain descriptions (definitions) are defined in the
 [Domains-and-datatypes-Registry.xlsx](Domains-and-datatypes-Registry.xlsx) workbook, sheet name "CategoriesDefinition".
 The description texts here represent the original definitions by the Documentation work-stream:
 
@@ -17,22 +17,22 @@ The description texts here represent the original definitions by the Documentati
 The changing the values in this workbook does not have an effect on the published domain descriptions. Instead, the
 descriptions have been copied into OSDU reference data `reference-data--OsduDomain`, which are delivered as manifests.
 
-* [OsduDomain Value Documentation](../../E-R/reference-data/OsduDomain.1.0.0.md#reference-values-for-osdudomain100)
-* [OsduDomain Manifest](../../ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.0.0.json)
+* [OsduDomain Value Documentation](../../E-R/reference-data/OsduDomain.1.0.0.md#reference-values-for-osdudomain)
+* [OsduDomain Manifest](../../ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.json)
 
 ## Extending Domain Descriptions
 
 Should it be required to augment or change the domain descriptions, apply the following changes:
 
-1. Open the [OsduDomain.1.0.0.xlsx](../../ReferenceValues/Published/OsduDomain.1.0.0.xlsx) workbook.
+1. Open the [OsduDomain.1.0.0.xlsx](../../ReferenceValues/Published/OsduDomain.1.xlsx) workbook.
 2. Make the necessary/desired changes in the reference value definitions, save the workbook.
 3. Then
     1. Optionally: run a test generation of
-       the [manifest](../../ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.0.0.json) by
+       the [manifest](../../ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.json) by
        running `python OsduSchemaComposer.py -app`. Fix any spelling mistakes if necessary.
-    2. Mandatory: Commit the changes in [OsduDomain.1.0.0.xlsx](../../ReferenceValues/Published/OsduDomain.1.0.0.xlsx)
+    2. Mandatory: Commit the changes in [OsduDomain.1.0.0.xlsx](../../ReferenceValues/Published/OsduDomain.1.xlsx)
        in git and run `python OsduSchemaComposer.py -app`.
-    3. Commit the updated [manifest](../../ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.0.0.json)
+    3. Commit the updated [manifest](../../ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.json)
        and [README.md](../../ReferenceValues/Manifests/README.md) and any other files, which may have been changed.
     4. Push the committed changes to the remote repo on the OSDU git server.
 

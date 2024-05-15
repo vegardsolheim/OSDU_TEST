@@ -234,7 +234,7 @@
       "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
-    "WellboreOpeningTypeID": "namespace:reference-data--WellboreOpeningType:Perforated:",
+    "WellboreOpeningTypeID": "namespace:reference-data--WellboreOpeningType:OpenHole:",
     "IsGravelPack": true,
     "MeasuredDepthTop": 12345.6,
     "MeasuredDepthBase": 12345.6,

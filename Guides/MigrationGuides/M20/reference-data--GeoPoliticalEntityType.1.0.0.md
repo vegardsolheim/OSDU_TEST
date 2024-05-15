@@ -25,8 +25,8 @@ Changes between [osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0](../../..
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook GeoPoliticalEntityType.1.0.0.xlsx](../../../ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx)
-* [Manifest record GeoPoliticalEntityType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.0.0.json)
+* [Reference value workbook GeoPoliticalEntityType.1.0.0.xlsx](../../../ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx)
+* [Manifest record GeoPoliticalEntityType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.json)
 
 [Back to TOC](#TOC)
 

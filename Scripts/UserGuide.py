@@ -5,6 +5,7 @@ import pathlib
 import openpyxl
 import warnings
 import csv
+import requests
 from typing import Tuple, Union
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
@@ -248,7 +249,7 @@ class UsageGuide(object):
                     continue
                 title = UsageGuide.__clean_decorators(title)
                 ch_count = UsageGuide.__increment(level, level_count, skip_sub_chapter_no)
-                anchor = ValidateInternalLinks.clean_anchor(title)
+                anchor = ValidateHyperLinks.clean_anchor(title)
                 parts = [t.lower() for t in anchor.split()]
                 if ch_count != '':
                     ch_count_anchor = '-'.join([t.lower() for t in ch_count.split()])
@@ -307,6 +308,8 @@ class GlossaryItem(object):
             if k in self.PRP:
                 if isinstance(v, str):
                     v = v.replace('\r\n', '\n')  # Windows text file exception
+                    if v.endswith('\n'):
+                        v = v[:-1] + '<br>'  # preserve this line break
                 self.__setattr__(self.PRP[k], v)
 
     def term(self) -> Union[str, None]:
@@ -354,7 +357,7 @@ class GlossaryItem(object):
     def get_link(self) -> Union[str, None]:
         references = []
         if self.see_also() is not None:
-            target = '#' + '-'.join(ValidateInternalLinks.clean_anchor(self.see_also()).split())
+            target = '#' + '-'.join(ValidateHyperLinks.clean_anchor(self.see_also()).split())
             references.append(f'&rarr; _See also_ {UsageGuide.MD_LINK.format(self.see_also(), target)}.')
         if self.usage_guide_links() is not None:
             md_links = []
@@ -437,7 +440,7 @@ class Glossary(object):
                 toc_line += f" {UsageGuide.MD_LINK.format(letter, f'#{letter.lower()}')}"
                 lines.extend(['', self.LINK_TO_INDEX, '', f'## {letter}', ''])
             indent = '  ' if len(terms[term]) > 1 else ''
-            target = '-'.join(ValidateInternalLinks.clean_anchor(term).split())
+            target = '-'.join(ValidateHyperLinks.clean_anchor(term).split())
             lines.append(f'<a name="{target}"></a>')
             if len(terms[term]) > 1:
                 lines.append(f'* **{term}**')
@@ -450,7 +453,15 @@ class Glossary(object):
         for i, line in enumerate(lines):
             lines[i] = lines[i].replace(self.LINK_TO_INDEX, toc_line)
         lines.extend(self.__get_footer())
+        lines = self.__treat_line_breaks(lines)
         Utility.save_md(lines, self.GLOSSARY_PATH)
+
+    @staticmethod
+    def __treat_line_breaks(lines: list[str]) -> list[str]:
+        new_lines = []
+        for line in lines:
+            new_lines.extend(re.split('[\n\r]', line))
+        return new_lines
 
     @staticmethod
     def get_guide_chapters() -> dict:
@@ -567,19 +578,23 @@ class Glossary(object):
         return items
 
 
-class ValidateInternalLinks(object):
-    SKIP = ['DefinitionOfDoneChecklist.md']
+class ValidateHyperLinks(object):
+    SKIP = ['DefinitionOfDoneChecklist.md', 'GitLabBranches']
 
     def __init__(self):
         self.outgoings = {}
         self.anchors = {}
+        self.externals = {}
 
     def __reload(self):
         self.outgoings = {}
         self.anchors = {}
+        self.externals = {}
         files = Utility.find_files([], Constants.SCHEMA_ROOT, '*.md')
         for md_path in files:
             if os.path.basename(md_path) in self.SKIP:
+                continue
+            if os.path.basename(os.path.dirname(md_path)) in self.SKIP:
                 continue
             content = '\n'.join(Utility.load_md(md_path))
             self.__extract_outgoing_links(md_path, content)
@@ -592,6 +607,10 @@ class ValidateInternalLinks(object):
                 link_specs = self.outgoings.get(md_path, [])
                 link_specs.append((key, value))
                 self.outgoings[md_path] = link_specs
+            elif value.startswith('http'):
+                link_specs = self.externals.get(md_path, [])
+                link_specs.append((key, value))
+                self.externals[md_path] = link_specs
 
     def __extract_anchors(self, md_path: str, content: str):
         lines = content.split('\n')
@@ -608,8 +627,15 @@ class ValidateInternalLinks(object):
                 anchors.append(anchor_str)
                 self.anchors[md_path] = anchors
 
-    def validate(self, menu_id=None):
+    def validate_external_urls(self, menu_id=None):
         self.__reload()
+        self.__validate_external_links()
+
+    def validate_internal_links(self, menu_id=None):
+        self.__reload()
+        self.__validate_internal_links()
+
+    def __validate_internal_links(self):
         for md_path, out_specs in self.outgoings.items():
             for text, link in out_specs:
                 if text == 'Text' and link in [
@@ -623,6 +649,71 @@ class ValidateInternalLinks(object):
                     self.__validate_markdown_link(md_path, text, link)
                 else:
                     self.__validate_file_reference(md_path, text, link.replace('//tree/master', '/'))
+
+    def __validate_external_links(self):
+        tested_urls = []
+        els = {}
+        sorted_paths = sorted(self.externals.keys())
+        for md_path in sorted_paths:
+            out_specs = self.externals[md_path]
+            for spec in out_specs:
+                rel_path = Utility.get_relative_path(md_path, Constants.SCHEMA_ROOT)
+                mds = els.get(spec[1], [])
+                location = f'  * ...referred to by {rel_path}, "{spec[0]}"'
+                mds.append(location)
+                els[spec[1]] = mds
+        check_registration_resources = True
+        for url, mds in els.items():
+            if url == 'https://community.opengroup.org/osdu/data/data-definitions.git':  # no worries
+                continue
+            elif url == 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master':
+                continue
+            elif url.startswith('https://refval.ppdm.org/dist/ReferenceList.php'):  # all require member access
+                continue
+            elif url.startswith('https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/'):
+                # schema repo
+                if ('/-/issues/' not in url and  # skip issues
+                        '/-/tags/' not in url and  # skip tags
+                        '/-/wikis/' not in url and  # skip wikis
+                        '_doc/GitLabBranches' not in url):  # skip altogether
+                    Logger.log_error_or_warning(f'* Consider using relative links: {url}')  # the rest relative paths
+                continue  # 2FA will make this fail anyway
+            elif url.startswith('https://gitlab.opengroup.org/'):
+                Logger.log_error_or_warning(f'* Check this manually because of two-factor authentication: {url}')
+                continue
+            elif self.__is_schema_registration_resource(url) and not check_registration_resources:
+                continue
+            msg = ''
+            Logger.stage_info_push(f'Checking {url}', flush=True)
+            try:
+                with (requests.get(url, stream=True) as response):
+                    url_dash = url.replace('/-/tree/', '/-/blob/') # sometimes blob/tree alternate
+                    not_found = response.status_code != requests.codes.ok or not (
+                                url_dash == response.url or url == response.url)  # try both
+                if not_found:
+                    tested_urls.append(f'{url}  --> {response.url}')
+                    locations = '\n'.join(mds)
+                    msg = f'* Warning or Error: {url}\n{locations}'
+                else:
+                    tested_urls.append(url)
+                if self.__is_schema_registration_resource(url):
+                    check_registration_resources = False
+            except requests.exceptions.ConnectionError as err:
+                msg = f'* Warning/Error: {url}\n{str(err)}'
+            if msg:
+                Logger.log_error_or_warning(msg)
+            Logger.stage_info_pop()
+        Logger.log_error_or_warning('\nSave the log as ".md" and open it in a markdown capable application.')
+        print('\nAll tested URL:\n')
+        print('\n'.join(tested_urls))
+
+    @staticmethod
+    def __is_schema_registration_resource(url: str) -> bool:
+        return url.startswith(
+            'https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/'
+            'SchemaRegistrationResources/shared-schemas/osdu') or url.startswith(
+            'https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/'
+            'SchemaRegistrationResources/shared-schemas/osdu')
 
     def __validate_internal_link(self, md_path, text, link) -> bool:
         if link not in self.anchors.get(md_path, []):
@@ -654,8 +745,3 @@ class ValidateInternalLinks(object):
     @staticmethod
     def clean_anchor(anchor: str) -> str:
         return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:|_\*\*|\*\*_|\*\*|`|"', '', anchor)
-
-
-if __name__ == '__main__':
-    ValidateInternalLinks().validate()
-    Glossary(UsageGuide())

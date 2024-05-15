@@ -10,6 +10,8 @@ A File type carrying compression and vector header mapping information.
 * Schema status: PUBLISHED
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0`](File.CompressedVectorHeaders.1.1.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0` &rarr; `osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--File.CompressedVectorHeaders.1.0.0.md)
 * Link to &rarr; Proposal workbook [File.CompressedVectorHeaders.1.0.0.xlsx](../../Proposals/dataset/File.CompressedVectorHeaders.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.CompressedVectorHeaders.1.0.0.json](../../Authoring/dataset/File.CompressedVectorHeaders.1.0.0.json)
 * Link to &rarr; [Generated Schema File.CompressedVectorHeaders.1.0.0.json](../../Generated/dataset/File.CompressedVectorHeaders.1.0.0.json)
@@ -23,6 +25,17 @@ A File type carrying compression and vector header mapping information.
 
 
 ## Outgoing Relationships for File.CompressedVectorHeaders
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFile](../_diagrams/FragmentRelations/AbstractFile.1.0.0.png) |
+
+</details>
 
 ![File.CompressedVectorHeaders](../_diagrams/dataset/File.CompressedVectorHeaders.1.0.0.png)
 
@@ -130,7 +143,7 @@ A File type carrying compression and vector header mapping information.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractCompressionInfo.1.0.0](../abstract/AbstractCompressionInfo.1.0.0.md)_|_object_|_optional_|_AbstractCompressionInfo_|_A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.LossyCompressionIndicator|[AbstractCompressionInfo.1.0.0](../abstract/AbstractCompressionInfo.1.0.0.md)|boolean|optional|Lossy Compression Indicator|Boolean that warns that an imperfect compression algorithm has been applied to the bulk binary data.  Details of the compression method need to be discovered from the format properties and file access methods.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.CompressionMethodTypeID<br> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.0.md)|[AbstractCompressionInfo.1.0.0](../abstract/AbstractCompressionInfo.1.0.0.md)|string|optional|Compression Method Type Id|Name of a compression algorithm applied to the data as stored.|<code>^[\w\-\.]+:reference-data\-\-CompressionMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CompressionMethodTypeID<br> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.1.md)|[AbstractCompressionInfo.1.0.0](../abstract/AbstractCompressionInfo.1.0.0.md)|string|optional|Compression Method Type Id|Name of a compression algorithm applied to the data as stored.|<code>^[\w\-\.]+:reference-data\-\-CompressionMethodType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CompressionMethodType](../reference-data/CompressionMethodType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CompressionLevel|[AbstractCompressionInfo.1.0.0](../abstract/AbstractCompressionInfo.1.0.0.md)|number|optional|Compression Level|Number indicating degree of fidelity present in bulk data resulting from compression.  Meaning of number depends on algorithm.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -171,16 +184,16 @@ A File type carrying compression and vector header mapping information.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# File.CompressedVectorHeaders.1.0.0 Usage
+# File.CompressedVectorHeaders.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

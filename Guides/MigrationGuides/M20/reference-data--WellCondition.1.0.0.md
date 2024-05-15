@@ -27,7 +27,7 @@ Changes between [osdu:wks:reference-data--WellCondition:1.0.0](../../../E-R/refe
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record WellCondition.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellCondition.1.0.0.json)
+* [Manifest record WellCondition.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/WellCondition.1.json)
 
 [Back to TOC](#TOC)
 

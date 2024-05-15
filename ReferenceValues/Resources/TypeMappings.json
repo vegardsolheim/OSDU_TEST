@@ -267,6 +267,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "AzimuthReferenceType"
   },
+  "R_PERFORATION_METHOD": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "WellboreOpeningType"
+  },
   "R_PPDM_QC_QUALITY": {
     "AliasName": "PPDM Table Name",
     "OSDU": "QuantitativeAccuracyBand"
@@ -327,6 +331,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "AzimuthReferenceType"
   },
+  "Reservoir Contact Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "WellboreOpeningType"
+  },
   "Resource Play Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "PlayType"
@@ -338,6 +346,10 @@
   "Sample Orientation Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "SampleOrientationType"
+  },
+  "Sample Pressure Measurement Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "PressureMeasurementType"
   },
   "Saturation Method": {
     "AliasName": "PPDM List Name",

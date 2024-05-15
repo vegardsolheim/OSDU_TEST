@@ -1,0 +1,64 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
+    packageStyle rectangle
+}
+package "PhysicalMedia Outgoing Relationships View" <<rectangle>>
+{
+class "<size:24>PhysicalMedia</size>" as PhysicalMedia <<dataset>>
+class "File·Image·JPEG" <<dataset>>
+abstract "DatasetProperties" <<nested>>
+"PhysicalMedia" *-- "1" "DatasetProperties"
+"DatasetProperties" --> "*" "File·Image·JPEG" : "Previews[]"
+class "File·Image·PNG" <<dataset>>
+"DatasetProperties" --> "*" "File·Image·PNG" : "Previews[]"
+class "File·Image·TIFF" <<dataset>>
+"DatasetProperties" --> "*" "File·Image·TIFF" : "Previews[]"
+class "PhysicalMedia" <<dataset>>
+"DatasetProperties" --> "1" "PhysicalMedia" : "NextPhysicalMediaID"
+class "Organisation" <<master-data>>
+abstract "CurrentStorageLocation" <<nested>>
+"DatasetProperties" *-- "1" "CurrentStorageLocation"
+"CurrentStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
+abstract "NameAliases[]" <<nested array>>
+"DatasetProperties" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "PreviousStorageLocations[]" <<nested array>>
+"DatasetProperties" *-- "*" "PreviousStorageLocations[]"
+"PreviousStorageLocations[]" --> "1" "Organisation" : "StorageOrganisationID"
+class "StorageFacility" <<master-data>>
+"CurrentStorageLocation" --> "1" "StorageFacility" : "StorageFacilityID"
+"PreviousStorageLocations[]" --> "1" "StorageFacility" : "StorageFacilityID"
+
+class "Reference Data Relationships" <<reference-data>> {
+"data.DatasetProperties.NameAliases[].AliasNameTypeID" → AliasNameType
+"data.DatasetProperties.NameAliases[].DefinitionOrganisationID" → StandardsOrganisation
+}
+"PhysicalMedia" .up.> "Reference Data Relationships"
+abstract "AbstractCommonResources" <<Abstraction>>
+"PhysicalMedia" -right-|>  "AbstractCommonResources"
+abstract "AbstractDataset" <<Abstraction>>
+"PhysicalMedia" -right-|>  "AbstractDataset"
+}
+@enduml

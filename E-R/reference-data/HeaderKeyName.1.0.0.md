@@ -11,7 +11,8 @@ Reference data for header names of standard fields used in storage file formats,
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [HeaderKeyName.1.0.0.xlsx](../../ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx)
+* Reference value workbook [HeaderKeyName.1.xlsx](../../ReferenceValues/Published/HeaderKeyName.1.xlsx)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--HeaderKeyName:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--HeaderKeyName.1.0.0.md)
 * Link to &rarr; [Authoring Schema HeaderKeyName.1.0.0.json](../../Authoring/reference-data/HeaderKeyName.1.0.0.json)
 * Link to &rarr; [Generated Schema HeaderKeyName.1.0.0.json](../../Generated/reference-data/HeaderKeyName.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource HeaderKeyName.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/HeaderKeyName.1.0.0.json)
@@ -25,6 +26,16 @@ Reference data for header names of standard fields used in storage file formats,
 
 
 ## Outgoing Relationships for HeaderKeyName
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![HeaderKeyName](../_diagrams/reference-data/HeaderKeyName.1.0.0.png)
 
@@ -119,40 +130,41 @@ Reference data for header names of standard fields used in storage file formats,
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for HeaderKeyName.1.0.0
+# Reference Values for HeaderKeyName
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 24 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [HeaderKeyName](../../ReferenceValues/Manifests/reference-data/OPEN/HeaderKeyName.1.0.0.json).
-* Link to the reference value workbook for &rarr; [HeaderKeyName.1.0.0.xlsx](../../ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx).
+* The table below shows all 25 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [HeaderKeyName](../../ReferenceValues/Manifests/reference-data/OPEN/HeaderKeyName.1.json).
+* Link to the reference value workbook for &rarr; [HeaderKeyName.1.xlsx](../../ReferenceValues/Published/HeaderKeyName.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--HeaderKeyName:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|CMPX|CMPX|CMPX|-|X coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|CMPY|CMPY|CMPY|-|Y coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|CMP|CMP|CMP|-|Bin number for 2D|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Crossline|Crossline|Crossline|-|Crossline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|DATUMELEVREC|DATUMELEVREC|Datum Elevation REC|-|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|DATUMELEVSRC|DATUMELEVSRC|Datum Elevation SRC|-|Elevation of vertical datum at source, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Inline|Inline|Inline|-|Inline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|NSAMP|NSAMP|NSAMP|-|Number of samples|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RECELEV|RECELEV|REC-Elev|-|Receiver elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RECWATERZ|RECWATERZ|REC-Water-Z|-|Receiver water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RECX|RECX|RECX|-|X coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|RECY|RECY|RECY|-|Y coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SAMPINT|SAMPINT|SAMPINT|-|Sample interval|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SPSCALAR|SPSCALAR|SP-Scalar|-|Scalar for Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SP|SP|SP|-|Shotpoint number|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SRCELEV|SRCELEV|SRC-Elev|-|Source ground elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SRCWATERZ|SRCWATERZ|SRC-Water-Z|-|Source water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SRCX|SRCX|SRCX|-|X coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SRCY|SRCY|SRCY|-|Y coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|SRCZ|SRCZ|SRCZ|-|Source depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|STARTTIME|STARTTIME|Start Time|-|The time associated with the first sample, often the delay recording time.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|TIMEDATUM|TIMEDATUM|Time Datum|-|Elevation at zero time, usually referenced to MSL.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|XYSCALAR|XYSCALAR|XY-Scalar|-|Scalar for position coordinates|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|ZSCALAR|ZSCALAR|Z-Scalar|-|Scalar for elevations|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--HeaderKeyName:`|Code|Name|Alias|Description|Source|CommitDate|AttributionAuthority|AttributionPublication|AttributionRevision|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CMPX|CMPX|CMPX|-|X coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|CMPY|CMPY|CMPY|-|Y coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|CMP|CMP|CMP|-|Bin number for 2D|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|Crossline|Crossline|Crossline|-|Crossline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|DATUMELEVREC|DATUMELEVREC|Datum Elevation REC|-|Elevation of vertical datum at receiver, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|DATUMELEVSRC|DATUMELEVSRC|Datum Elevation SRC|-|Elevation of vertical datum at source, referenced to geodetic datum of CRS|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|Inline|Inline|Inline|-|Inline coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|NSAMP|NSAMP|NSAMP|-|Number of samples|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|RECELEV|RECELEV|REC-Elev|-|Receiver elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|RECWATERZ|RECWATERZ|REC-Water-Z|-|Receiver water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|RECX|RECX|RECX|-|X coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|RECY|RECY|RECY|-|Y coordinate of receiver|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|SAMPINT|SAMPINT|SAMPINT|-|Sample interval|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|SPSCALAR|SPSCALAR|SP-Scalar|-|Scalar for Shotpoint number. If positive, scalar is used as a multiplier; if negative as a divisor; if zero the shotpoint number is not scaled, i.e., it is an integer.|Workbook ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx; commit SHA d93c6466.|2024-02-14T16:58:01+00:00|SEG|SEG-Y standard|rev 1|
+|SPSCALED|SPSCALED|SP-Scaled|-|Scaled SP value supporting fractional SP values|Workbook ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx; commit SHA d93c6466.|2024-02-14T16:58:01+00:00|SEG|SEG-Y standard|rev 1|
+|SP|SP|SP|-|Shotpoint number (INT)|Workbook ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx; commit SHA d93c6466.|2024-02-14T16:58:01+00:00|SEG|SEG-Y standard|rev 0|
+|SRCELEV|SRCELEV|SRC-Elev|-|Source ground elevation|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|SRCWATERZ|SRCWATERZ|SRC-Water-Z|-|Source water depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|SRCX|SRCX|SRCX|-|X coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|SRCY|SRCY|SRCY|-|Y coordinate of energy source|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|SRCZ|SRCZ|SRCZ|-|Source depth|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|STARTTIME|STARTTIME|Start Time|-|The time associated with the first sample, often the delay recording time.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|TIMEDATUM|TIMEDATUM|Time Datum|-|Elevation at zero time, usually referenced to MSL.|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|XYSCALAR|XYSCALAR|XY-Scalar|-|Scalar for position coordinates|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
+|ZSCALAR|ZSCALAR|Z-Scalar|-|Scalar for elevations|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -162,19 +174,28 @@ Reference data for header names of standard fields used in storage file formats,
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].KeyName | many (as array) |  |
-| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | VectorHeaderMapping[].KeyName | many (as array) |  |
-| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].KeyName | many (as array) |  |
-| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].OverrideByExpressions[].Input | many (as array) |  |
-| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].OverrideByExpressions[].Operand1Variable | many (as array) |  |
-| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].OverrideByExpressions[].Operand2Variable | many (as array) |  |
-| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | BinaryHeaderOverrides[].KeyName | many (as array) |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.0.0](../abstract/AbstractVectorHeaderMapping.1.0.0.md) | VectorHeaderMapping[].KeyName | one |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | VectorHeaderMapping[].KeyName | one |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].KeyName | one |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].OverrideByExpressions[].Input | one |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].OverrideByExpressions[].Operand1Variable | one |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | TraceHeaderOverrides[].OverrideByExpressions[].Operand2Variable | one |  |
+| Referred to by | [AbstractVectorHeaderMapping.1.1.0](../abstract/AbstractVectorHeaderMapping.1.1.0.md) | BinaryHeaderOverrides[].KeyName | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# HeaderKeyName.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

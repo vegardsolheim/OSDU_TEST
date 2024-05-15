@@ -11,7 +11,8 @@ Describes the kind of contact of this boundary.
 * First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [FluidContactType.1.0.0.xlsx](../../ReferenceValues/Published/FluidContactType.1.0.0.xlsx)
+* Reference value workbook [FluidContactType.1.xlsx](../../ReferenceValues/Published/FluidContactType.1.xlsx)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--FluidContactType:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--FluidContactType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-FluidContactType.1.0.0.xlsx](../../Proposals/reference-data/schema-FluidContactType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidContactType.1.0.0.json](../../Authoring/reference-data/FluidContactType.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidContactType.1.0.0.json](../../Generated/reference-data/FluidContactType.1.0.0.json)
@@ -25,6 +26,16 @@ Describes the kind of contact of this boundary.
 
 
 ## Outgoing Relationships for FluidContactType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![FluidContactType](../_diagrams/reference-data/FluidContactType.1.0.0.png)
 
@@ -128,21 +139,22 @@ Describes the kind of contact of this boundary.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for FluidContactType.1.0.0
+# Reference Values for FluidContactType
 
 * Status: Published
 * Governance: FIXED
-* The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [FluidContactType](../../ReferenceValues/Manifests/reference-data/FIXED/FluidContactType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [FluidContactType.1.0.0.xlsx](../../ReferenceValues/Published/FluidContactType.1.0.0.xlsx).
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [FluidContactType](../../ReferenceValues/Manifests/reference-data/FIXED/FluidContactType.1.json).
+* Link to the reference value workbook for &rarr; [FluidContactType.1.xlsx](../../ReferenceValues/Published/FluidContactType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FluidContactType:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|FreeWaterContact|FreeWaterContact|Free Water Contact|-|Water, lower level.|Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
-|GasOilContact|GasOilContact|Gas Oil Contact|-|The separation level between gas and oil.|Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
-|GasWaterContact|GasWaterContact|Gas Water Contact|-|The separation level between water and gas.|Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
-|Seal|Seal|Seal|-|The sealing level.|Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
-|WaterOilContact|WaterOilContact|Water Oil Contact|-|The separation level between water and oil.|Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|`id` with prefix `namespace:reference-data--FluidContactType:`|Code|Name|Alias|Description|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|FreeWaterContact|FreeWaterContact|Free Water Contact|-|Water, lower level.|Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|-|
+|GasOilContact|GasOilContact|Gas Oil Contact|-|The separation level between gas and oil.|Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|-|
+|GasWaterContact|GasWaterContact|Gas Water Contact|-|The separation level between water and gas.|Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|-|
+|OilWaterContact|OilWaterContact|Oil Water Contact|-|The separation level between oil and water.|Workbook ReferenceValues/Published/FluidContactType.1.0.0.xlsx; commit SHA 51c893fe.|2024-02-06T16:07:03+00:00|-|
+|Seal|Seal|Seal|-|The sealing level.|Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|-|
+|WaterOilContact|~~WaterOilContact~~|~~Water Oil Contact~~|~~-~~|~~DEPRECATED: Please use Code=&quot;OilWaterContact&quot; with Name=&quot;Oil Water Contact&quot; instead. The separation level between water and oil.~~|~~Workbook ReferenceValues/Published/FluidContactType.1.0.0.xlsx; commit SHA 51c893fe.~~|~~2024-02-06T16:07:03+00:00~~|~~True~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -152,15 +164,24 @@ Describes the kind of contact of this boundary.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
 | Referred to by | [FluidBoundaryInterpretation.1.0.0](../work-product-component/FluidBoundaryInterpretation.1.0.0.md) | FluidContactTypeID | one |  |
 | Referred to by | [FluidBoundaryInterpretation.1.1.0](../work-product-component/FluidBoundaryInterpretation.1.1.0.md) | FluidContactTypeID | one |  |
 | Referred to by | [FluidBoundaryInterpretation.1.2.0](../work-product-component/FluidBoundaryInterpretation.1.2.0.md) | FluidContactTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# FluidContactType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

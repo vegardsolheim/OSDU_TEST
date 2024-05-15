@@ -26,6 +26,16 @@ A traditional, commonly accepted, scheme to categorize wells by the general degr
 
 ## Outgoing Relationships for LaheeClass
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![LaheeClass](../_diagrams/reference-data/LaheeClass.1.0.0.png)
 
 
@@ -128,28 +138,26 @@ A traditional, commonly accepted, scheme to categorize wells by the general degr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for LaheeClass.1.0.0
+# Reference Values for LaheeClass
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Lahee Class**", PPDM Table Name "**R_WELL_STATUS**"
-  * [PPDM Association "Lahee_Class" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Lahee_Class)
-  * [Additional External Reference index.htm](https://www.searchanddiscovery.com/documents/murray/index.htm)
 * The table below shows all 10 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LaheeClass](../../ReferenceValues/Manifests/reference-data/OPEN/LaheeClass.1.0.0.json).
+* Link to the full reference value manifest for &rarr; [LaheeClass](../../ReferenceValues/Manifests/reference-data/OPEN/LaheeClass.1.json).
 
 |`id` with prefix `namespace:reference-data--LaheeClass:`|Code|Name|Alias|Description|NameAlias|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|DeeperPoolTest|DeeperPoolTest|Deeper pool test|-|An exploratory well drilled in proximity to known pools of hydrocarbon, with the purpose of discovering new pools at deeper stratigraphic levels.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Deeper&nbsp;pool&nbsp;wildcat",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:56:22+00:00|
-|Development|Development|Development|-|A well drilled to further exploit or expand a known pool (AER).  A wellbore drilled in a zone in an area already proved productive. (AAPG, POSC definition – Development)|-|AER (https://static.aer.ca/prd/documents/manuals/Manual012.pdf), AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:56:22+00:00|
-|Extension|Extension|Extension|-|Well to significantly extend partly developed pool.  An exploratory well drilled to extend the limits of a known pool.|-|AAPG|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:56:22+00:00|
-|NewFieldWildcat|NewFieldWildcat|New field wildcat|-|An exploratory well located at a considerable distance beyond the limits of known pools, drilled to search for hydrocarbons.|-|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:56:22+00:00|
-|NewPoolWildcat|NewPoolWildcat|New pool wildcat|-|An exploratory well drilled to discover new pools in an already discovered field.  Such wells usually will be less than 2 miles from the nearest productive area.|-|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:56:22+00:00|
-|Other|Other|Other|-|A well drilled with the intent other than the production of oil or gas, or stimulation of hydrocarbons. This was not in the original Lahee classification.|-|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:56:22+00:00|
-|Outpost|Outpost|Outpost|-|A well located and drilled with the expectation of extending for a considerable distance the productive area of a partly developed pool. It is usually 2 or more locations distant from the nearest productive site.|-|https://www.searchanddiscovery.com/documents/murray/index.htm|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:56:22+00:00|
-|Service|Service|Service|-|Well to support production (injection, disposal, observation)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"General&nbsp;service",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:56:22+00:00|
-|ShallowerPoolTest|ShallowerPoolTest|Shallower pool test|-|An exploratory well drilled in proximity to known pools of hydrocarbon, with the purpose of discovering new pools at shallower stratigraphic levels.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Shallower&nbsp;pool&nbsp;wildcat",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:56:22+00:00|
-|StratigraphicTest|StratigraphicTest|Stratigraphic test|-|A well drilled with the purpose of gathering geological information on the stratigraphy of an area.|-|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T08:56:22+00:00|
+|DeeperPoolTest|DeeperPoolTest|Deeper pool test|-|An exploratory well drilled in proximity to known pools of hydrocarbon, with the purpose of discovering new pools at deeper stratigraphic levels.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Deeper&nbsp;pool&nbsp;wildcat",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:56:22+00:00|
+|Development|Development|Development|-|A well drilled to further exploit or expand a known pool (AER).  A wellbore drilled in a zone in an area already proved productive. (AAPG, POSC definition – Development)|-|AER (https://static.aer.ca/prd/documents/manuals/Manual012.pdf), AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:56:22+00:00|
+|Extension|Extension|Extension|-|Well to significantly extend partly developed pool.  An exploratory well drilled to extend the limits of a known pool.|-|AAPG|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:56:22+00:00|
+|NewFieldWildcat|NewFieldWildcat|New field wildcat|-|An exploratory well located at a considerable distance beyond the limits of known pools, drilled to search for hydrocarbons.|-|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:56:22+00:00|
+|NewPoolWildcat|NewPoolWildcat|New pool wildcat|-|An exploratory well drilled to discover new pools in an already discovered field.  Such wells usually will be less than 2 miles from the nearest productive area.|-|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:56:22+00:00|
+|Other|Other|Other|-|A well drilled with the intent other than the production of oil or gas, or stimulation of hydrocarbons. This was not in the original Lahee classification.|-|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:56:22+00:00|
+|Outpost|Outpost|Outpost|-|A well located and drilled with the expectation of extending for a considerable distance the productive area of a partly developed pool. It is usually 2 or more locations distant from the nearest productive site.|-|https://www.searchanddiscovery.com/documents/murray/index.htm|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:56:22+00:00|
+|Service|Service|Service|-|Well to support production (injection, disposal, observation)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"General&nbsp;service",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:56:22+00:00|
+|ShallowerPoolTest|ShallowerPoolTest|Shallower pool test|-|An exploratory well drilled in proximity to known pools of hydrocarbon, with the purpose of discovering new pools at shallower stratigraphic levels.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Shallower&nbsp;pool&nbsp;wildcat",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:56:22+00:00|
+|StratigraphicTest|StratigraphicTest|Stratigraphic test|-|A well drilled with the purpose of gathering geological information on the stratigraphy of an area.|-|AAPG (https://www.searchanddiscovery.com/documents/murray/index.htm)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:56:22+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -159,13 +167,23 @@ A traditional, commonly accepted, scheme to categorize wells by the general degr
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractWellboreDrillingReason.1.1.0](../abstract/AbstractWellboreDrillingReason.1.1.0.md) | LaheeClassID | one |  |
+| Referred to by | [AbstractWellboreDrillingReason.1.1.1](../abstract/AbstractWellboreDrillingReason.1.1.1.md) | LaheeClassID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# LaheeClass.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

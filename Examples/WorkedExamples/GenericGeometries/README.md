@@ -11,7 +11,7 @@ in a ED50 UTM zone 31 projection.
 
 An introduction to the GeoJSON format is available in [Wikipedia](https://en.wikipedia.org/wiki/GeoJSON). OSDU promotes
 the highest level `FeatureCollection` in for example
-[AbstractSpatialLocation](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/abstract/AbstractSpatialLocation.1.0.0.md)
+[AbstractSpatialLocation](../../../E-R/abstract/AbstractSpatialLocation.1.0.0.md)
 `Wgs84Coordinates`, with schema
 fragment [`AbstractFeatureCollection`](../../../E-R/abstract/AbstractFeatureCollection.1.0.0.md).
 
@@ -26,7 +26,7 @@ where `dataset--File.GeoJSON` offers the solution:
 The use of GeoJSON in Storage records is limited due to the size limitation of Storage records. The embedded GeoJSON is
 intended as a low-resolution geometry approximation 'good enough' for the spatial search capabilities on Storage records
 via Elastic. Large, arbitrary sizes of GeoJSON geometries must be handled
-via [`dataset--File.GeoJSON`](../../../E-R/dataset/File.GeoJSON.1.0.0.md) with SchemaFormatTypeID
+via [`dataset--File.GeoJSON`](../../../E-R/dataset/File.GeoJSON.1.1.0.md) with SchemaFormatTypeID
 `partition-id:reference-data--SchemaFormatType:GeoJSON.FeatureCollection:`. GIS applications should prefer the full
 resolution `dataset--File.GeoJSON` over the embedded, approximated GeoJSON.
 

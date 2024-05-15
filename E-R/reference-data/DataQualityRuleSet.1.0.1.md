@@ -8,11 +8,11 @@
 A set of data quality rules to assess specific aspects of the trustworthiness of data. It can aggregate references to individual DataQualityRule records as well as other DataQualityRuleSet  records. It is not permitted to create cyclic references.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataQualityRuleSet:1.0.1`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: SomeAuthority
 * Reference value type, governance model: LOCAL
-* Reference value workbook [DataQualityRuleSet.1.0.1.xlsx](../../ReferenceValues/Published/DataQualityRuleSet.1.0.1.xlsx)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0` &rarr; `osdu:wks:reference-data--DataQualityRuleSet:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--DataQualityRuleSet.1.0.0.md)
+* Reference value workbook [DataQualityRuleSet.1.xlsx](../../ReferenceValues/Published/DataQualityRuleSet.1.xlsx)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0` &rarr; `osdu:wks:reference-data--DataQualityRuleSet:1.0.1`](../../Guides/MigrationGuides/M23.0/reference-data--DataQualityRuleSet.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DataQualityRuleSet.1.0.1.xlsx](../../Proposals/reference-data/schema-DataQualityRuleSet.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataQualityRuleSet.1.0.1.json](../../Authoring/reference-data/DataQualityRuleSet.1.0.1.json)
 * Link to &rarr; [Generated Schema DataQualityRuleSet.1.0.1.json](../../Generated/reference-data/DataQualityRuleSet.1.0.1.json)
@@ -27,6 +27,16 @@ A set of data quality rules to assess specific aspects of the trustworthiness of
 
 
 ## Outgoing Relationships for DataQualityRuleSet
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![DataQualityRuleSet](../_diagrams/reference-data/DataQualityRuleSet.1.0.1.png)
 
@@ -136,13 +146,13 @@ A set of data quality rules to assess specific aspects of the trustworthiness of
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DataQualityRuleSet.1.0.1
+# Reference Values for DataQualityRuleSet
 
 * Status: Published
 * Governance: LOCAL
 * The table below shows all 1 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DataQualityRuleSet](../../ReferenceValues/Manifests/reference-data/LOCAL/DataQualityRuleSet.1.0.1.json).
-* Link to the reference value workbook for &rarr; [DataQualityRuleSet.1.0.1.xlsx](../../ReferenceValues/Published/DataQualityRuleSet.1.0.1.xlsx).
+* Link to the full reference value manifest for &rarr; [DataQualityRuleSet](../../ReferenceValues/Manifests/reference-data/LOCAL/DataQualityRuleSet.1.json).
+* Link to the reference value workbook for &rarr; [DataQualityRuleSet.1.xlsx](../../ReferenceValues/Published/DataQualityRuleSet.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DataQualityRuleSet:`|Code|Name|Alias|Description|DataRules|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
@@ -156,16 +166,25 @@ A set of data quality rules to assess specific aspects of the trustworthiness of
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
-| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | AcceptableUsage[].DataQualityRuleSetID | many (as array) |  |
-| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | UnacceptableUsage[].DataQualityRuleSetID | many (as array) |  |
+| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | AcceptableUsage[].DataQualityRuleSetID | one |  |
+| Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | UnacceptableUsage[].DataQualityRuleSetID | one |  |
+| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataQualityRuleSetID | one |  |
+| Referred to by | [DataQualityRuleSet.1.0.0](DataQualityRuleSet.1.0.0.md) | DataRuleSetIDs[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# DataQualityRuleSet.1.0.1 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataQualityRuleSetID | one |  |
-| Referred to by | [DataQualityRuleSet.1.0.0](DataQualityRuleSet.1.0.0.md) | DataRuleSetIDs[] | many (as array) |  |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

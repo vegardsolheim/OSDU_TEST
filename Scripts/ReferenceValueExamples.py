@@ -1,12 +1,11 @@
 import os
 from typing import Union
-from openpyxl.workbook import Workbook
-from openpyxl.worksheet.table import Table, TableStyleInfo
-from openpyxl.utils import get_column_letter
+
 from Scripts.Constants import Constants
-from Scripts.Utility import Utility
-from Scripts.Logger import Logger
 from Scripts.EntityDependencies import EntityDependencies
+from Scripts.Logger import Logger
+from Scripts.TypeCatalog import TypeCatalog
+from Scripts.Utility import Utility
 
 
 class ReferenceValueExamples(object):
@@ -15,9 +14,11 @@ class ReferenceValueExamples(object):
     UOM = {}
     UQ = {}
     UNITS = {}
-    __DEFAULT_HDR = ['List_kind', 'Value_id', 'Value_Name', 'Value_Code']
-    __COL_WIDTH = [40, 80, 50, 50]
+    DEFAULT_HDR = ['List_kind', 'Value_id', 'Value_Name', 'Value_Code']
+    COL_WIDTH = [40, 80, 50, 50]
     MERGED_LISTS = []
+    MESSAGE = ''
+    SHEET_NAME = 'OSDU_ReferenceValues'
 
     def __init__(self):
         pass  # static
@@ -46,10 +47,10 @@ class ReferenceValueExamples(object):
     @staticmethod
     def __get_merged_lists():
         if not ReferenceValueExamples.MERGED_LISTS:
-            if dependencies := Utility.load_json(os.path.join(Constants.REFERENCE_VALUES_REPO,
-                                                              *Constants.MANIFESTS_FOLDER,
-                                                              Constants.REFERENCE_DATA_GROUP_TYPE,
-                                                              Constants.REF_VALUE_INGESTION_SEQUENCE)):
+            if dependencies := Utility.load_json(str(os.path.join(Constants.REFERENCE_VALUES_REPO,
+                                                                  *Constants.MANIFESTS_FOLDER,
+                                                                  Constants.REFERENCE_DATA_GROUP_TYPE,
+                                                                  Constants.REF_VALUE_INGESTION_SEQUENCE))):
                 merged = dependencies.get(Constants.MERGED_MANIFESTS, {})
                 for item in merged.values():
                     ml = item.get(Constants.MERGED_MANIFEST)
@@ -57,21 +58,25 @@ class ReferenceValueExamples(object):
                         ReferenceValueExamples.MERGED_LISTS.append(ml)
 
     @staticmethod
-    def reference_value_inventory():
+    def reference_value_inventory(write=True) -> bool:
+        ReferenceValueExamples.MESSAGE = ''
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
         ReferenceValueExamples.__get_merged_lists()
         all_records = []
-        path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                            *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE)
+        path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE))
         files = ReferenceValueExamples.__find_manifest_files(path)
-        for file in files:
+        for file in sorted(files):
             list_name = os.path.splitext(os.path.basename(file))[0]
             if list_name in ReferenceValueExamples.MERGED_LISTS:
                 continue
             if records := ReferenceValueExamples.__scan_one_file(file):
                 all_records.extend(records)
-        ReferenceValueExamples.__save_workbook(all_records)
+        write = ReferenceValueExamples.__save_workbook(all_records, write)
+        if write:
+            Logger.log_error_or_warning(ReferenceValueExamples.MESSAGE)
+        return write
 
     @staticmethod
     def __scan_one_file(file: str) -> list[list[str]]:
@@ -103,40 +108,19 @@ class ReferenceValueExamples(object):
         return records
 
     @staticmethod
-    def __save_workbook(records: list[list[str]]):
-        xls_path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
-                                Constants.ALL_REFERENCE_VALUES_WB)
-        wb = Workbook()
-        active = wb.sheetnames[0]
-        ws = wb.create_sheet('OSDU_ReferenceValues', 0)
-        wb.remove(wb[active])
-        ws.freeze_panes = 'B2'
-        row = 1
-        for i, hdr in enumerate(ReferenceValueExamples.__DEFAULT_HDR):
-            ws.cell(row, i + 1, ReferenceValueExamples.__DEFAULT_HDR[i])
-        for record in records:
-            row += 1
-            for i, cell_value in enumerate(record, 1):  # ,1 to start at 1
-                ws.cell(row, i, cell_value)
-        rng = f'A1:{get_column_letter(ws.max_column)}{str(ws.max_row)}'
-        table = Table(displayName='OSDU_ReferenceValues', ref=rng)
-        style = TableStyleInfo(name="TableStyleMedium16", showFirstColumn=False,
-                               showLastColumn=False, showRowStripes=True, showColumnStripes=False)
-        table.tableStyleInfo = style
-        for i, column_width in enumerate(ReferenceValueExamples.__COL_WIDTH, 1):  # ,1 to start at 1
-            ws.column_dimensions[get_column_letter(i)].width = column_width
-        ws.add_table(table)
-        try:
-            wb.save(xls_path)
-        except PermissionError:
-            Logger.log_error_or_warning(
-                f'Error: no permission to write {xls_path} - file opened in Excel?')
+    def __save_workbook(records: list[list[str]], write_file: bool) -> bool:
+        xls_path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
+                                    Constants.ALL_REFERENCE_VALUES_WB))
+        write, ReferenceValueExamples.MESSAGE = Utility.save_workbook_string_table(ReferenceValueExamples,
+                                                                                   xls_path, records,
+                                                                                   write_file=write_file)
+        return write
 
     @staticmethod
     def initialize():
         if not ReferenceValueExamples.INITIALIZED and Constants.REFERENCE_VALUES_REPO:
-            path = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
-                                *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE)
+            path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
+                                    *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE))
             files = ReferenceValueExamples.__find_manifest_files(path)
             for file in files:
                 ReferenceValueExamples.__parse_one_file(file)
@@ -154,18 +138,20 @@ class ReferenceValueExamples(object):
         others = []
         for file in all_files:
             base_name = os.path.basename(file)
-            if 'UnitQuantity' in base_name:
-                if base_name.count('.') == 4:  # e.g. UnitQuantity.1.2.3.json
+            entity_major = TypeCatalog.entity_major(file)
+            name = TypeCatalog.extract_name(file)
+            if name == 'UnitQuantity':
+                if f'{entity_major}{Constants.JSON_EXTENSION}' == base_name:  # e.g. UnitQuantity.1.json
                     uqs[0] = file
                 else:
                     uqs.append(file)
-            elif 'UnitOfMeasure' in base_name:
-                if base_name.count('.') == 4 and base_name.split('.')[0] == 'UnitOfMeasure':
-                    ums[0] = file  # e.g. UnitOfMeasure.3.4.12.json must be first in the list
-                elif base_name.count('.') == 4:
-                    others.append(file)
-                else:
+            elif name == 'UnitOfMeasure':
+                if f'{entity_major}{Constants.JSON_EXTENSION}' == base_name:
+                    ums[0] = file  # e.g. UnitOfMeasure.3.json must be first in the list
+                elif base_name.startswith(entity_major):
                     ums.append(file)
+                else:
+                    others.append(file)
             else:
                 others.append(file)
         files = uqs  # first UnitQuantity

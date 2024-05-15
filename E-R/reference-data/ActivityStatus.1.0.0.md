@@ -11,7 +11,7 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 * First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [ActivityStatus.1.0.0.xlsx](../../ReferenceValues/Published/ActivityStatus.1.0.0.xlsx)
+* Reference value workbook [ActivityStatus.1.xlsx](../../ReferenceValues/Published/ActivityStatus.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-ActivityStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-ActivityStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ActivityStatus.1.0.0.json](../../Authoring/reference-data/ActivityStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityStatus.1.0.0.json](../../Generated/reference-data/ActivityStatus.1.0.0.json)
@@ -27,6 +27,16 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 
 
 ## Outgoing Relationships for ActivityStatus
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![ActivityStatus](../_diagrams/reference-data/ActivityStatus.1.0.0.png)
 
@@ -130,13 +140,13 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for ActivityStatus.1.0.0
+# Reference Values for ActivityStatus
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [ActivityStatus](../../ReferenceValues/Manifests/reference-data/OPEN/ActivityStatus.1.0.0.json).
-* Link to the reference value workbook for &rarr; [ActivityStatus.1.0.0.xlsx](../../ReferenceValues/Published/ActivityStatus.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [ActivityStatus](../../ReferenceValues/Manifests/reference-data/OPEN/ActivityStatus.1.json).
+* Link to the reference value workbook for &rarr; [ActivityStatus.1.xlsx](../../ReferenceValues/Published/ActivityStatus.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ActivityStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
@@ -155,12 +165,21 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractActivityState.1.0.0](../abstract/AbstractActivityState.1.0.0.md) | ActivityStatusID | one |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# ActivityStatus.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

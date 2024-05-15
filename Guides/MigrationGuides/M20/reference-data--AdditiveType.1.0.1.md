@@ -77,7 +77,7 @@ Changes between [osdu:wks:reference-data--AdditiveType:1.0.1](../../../E-R/refer
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record AdditiveType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/AdditiveType.1.0.1.json)
+* [Manifest record AdditiveType.1.0.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/AdditiveType.1.json)
 
 [Back to TOC](#TOC)
 

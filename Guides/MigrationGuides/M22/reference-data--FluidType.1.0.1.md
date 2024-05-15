@@ -53,8 +53,8 @@ Changes between [osdu:wks:reference-data--FluidType:1.0.1](../../../E-R/referenc
 
 # Value Spreadsheet and Manifest
 
-* [Reference value workbook FluidType.1.0.2.xlsx](../../../ReferenceValues/Published/FluidType.1.0.2.xlsx)
-* [Manifest record FluidType.1.0.2.json](../../../ReferenceValues/Manifests/reference-data/OPEN/FluidType.1.0.2.json)
+* [Reference value workbook FluidType.1.0.2.xlsx](../../../ReferenceValues/Published/FluidType.1.xlsx)
+* [Manifest record FluidType.1.0.2.json](../../../ReferenceValues/Manifests/reference-data/OPEN/FluidType.1.json)
 
 [Back to TOC](#TOC)
 

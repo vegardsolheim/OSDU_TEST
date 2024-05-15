@@ -11,7 +11,8 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleAnalysisFamily.1.0.0.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.0.0.xlsx)
+* Reference value workbook [SampleAnalysisFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.xlsx)
+* **Migration Guide (M24.0)** [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](../../Guides/MigrationGuides/M24.0/reference-data--SampleAnalysisFamily.1.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--SampleAnalysisFamily:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--SampleAnalysisFamily.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SampleAnalysisFamily.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleAnalysisFamily.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleAnalysisFamily.1.0.0.json](../../Authoring/reference-data/SampleAnalysisFamily.1.0.0.json)
@@ -26,6 +27,16 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 
 
 ## Outgoing Relationships for SampleAnalysisFamily
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![SampleAnalysisFamily](../_diagrams/reference-data/SampleAnalysisFamily.1.0.0.png)
 
@@ -129,19 +140,20 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SampleAnalysisFamily.1.0.0
+# Reference Values for SampleAnalysisFamily
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 26 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SampleAnalysisFamily](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SampleAnalysisFamily.1.0.0.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.0.0.xlsx).
+* The table below shows all 27 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [SampleAnalysisFamily](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.json).
+* Link to the reference value workbook for &rarr; [SampleAnalysisFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleAnalysisFamily:`|Code|Name|Alias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |BasicRockProperties|BasicRockProperties|Basic Rock Properties|-|Basic Rock Properties are the result of basic analysis typically performed on rock samples before performing more advanced measurements. This category includes a suite often called &quot;Routine Core Analysis&quot;, which is typically for conventional rocks like sandstone, but also basic analysis (like Crushed Rock Analysis) done on unconventional rocks like shale. This suite is characterized by measuring Porosity, Permeability, Density, and/or Saturation with a specific and basic set of methods.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |BrinePermeability|BrinePermeability|Brine Permeability|-|Permeability of a rock sample to brine (salt water similar to formation water or injection water); These experiments are typically carried out at several flow rates using simulated formation water.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |CapillaryPressure|CapillaryPressure|Capillary Pressure|-|Capillary pressure defines the fluid distribution within a porous media.  It measures the difference in pressure across the interface between two phases, which are typically oil/water, gas/water or gas/oil.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|CoreDescription|CoreDescription|Core Description|-|Written and/or diagrammatic representation of the core to describe the lithologies, minerals, fractures, fossils, and structure of the core|Workbook ReferenceValues/Published/SampleAnalysisFamily.1.xlsx; commit SHA a60f7069.|2024-04-03T06:53:16+00:00|
 |ElectricalProperties|ElectricalProperties|Electrical Properties|-|Measurements of the electrical properties of rock provide fundamental input to calibrate and interpret resistivity log measurements for water saturation interpretation. The primary electrical property tests are: formation resistivity factor (F or FRF), resistivity index (I) and cation-exchange capacity tests (wet chemistry CEC and multiple salinity Qv methods). These data are applied in fluid saturation models.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |ElementalComposition|ElementalComposition|Elemental Composition|-|The goal of elemental composition analysis is understand the chemical make-up of a sample. Typically measured on either rock or fluid samples. Since WaterAnalysis is separate, note here that Water Analysis and composition is handled separately.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |Extraction|Extraction|Extraction|-|Data related to the separation of a liquid (e.g. oil, water) from a rock sample. Data typically include weight/mass of the samples and methods of extraction.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
@@ -174,12 +186,22 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [SampleAnalysisType.1.0.0](SampleAnalysisType.1.0.0.md) | FamilyID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# SampleAnalysisFamily.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -187,7 +209,6 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [SampleAnalysisType.1.0.0](SampleAnalysisType.1.0.0.md) | FamilyID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -41,7 +41,7 @@ Changes between [osdu:wks:reference-data--ProcessingParameterType:1.0.0](../../.
 
 # Value Spreadsheet and Manifest
 
-* [Manifest record ProcessingParameterType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/LOCAL/ProcessingParameterType.1.0.0.json)
+* [Manifest record ProcessingParameterType.1.0.0.json](../../../ReferenceValues/Manifests/reference-data/OPEN/ProcessingParameterType.1.json)
 
 [Back to TOC](#TOC)
 

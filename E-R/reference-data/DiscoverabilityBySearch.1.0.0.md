@@ -11,7 +11,8 @@ The enumeration of different levels of query discoverability from simple queries
 * First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [DiscoverabilityBySearch.1.0.0.xlsx](../../ReferenceValues/Published/DiscoverabilityBySearch.1.0.0.xlsx)
+* Reference value workbook [DiscoverabilityBySearch.1.xlsx](../../ReferenceValues/Published/DiscoverabilityBySearch.1.xlsx)
+* **Migration Guide (M24.0)** [`osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0`](../../Guides/MigrationGuides/M24.0/reference-data--DiscoverabilityBySearch.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DiscoverabilityBySearch.1.0.0.xlsx](../../Proposals/reference-data/schema-DiscoverabilityBySearch.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DiscoverabilityBySearch.1.0.0.json](../../Authoring/reference-data/DiscoverabilityBySearch.1.0.0.json)
 * Link to &rarr; [Generated Schema DiscoverabilityBySearch.1.0.0.json](../../Generated/reference-data/DiscoverabilityBySearch.1.0.0.json)
@@ -25,6 +26,16 @@ The enumeration of different levels of query discoverability from simple queries
 
 
 ## Outgoing Relationships for DiscoverabilityBySearch
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![DiscoverabilityBySearch](../_diagrams/reference-data/DiscoverabilityBySearch.1.0.0.png)
 
@@ -128,20 +139,20 @@ The enumeration of different levels of query discoverability from simple queries
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DiscoverabilityBySearch.1.0.0
+# Reference Values for DiscoverabilityBySearch
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DiscoverabilityBySearch](../../ReferenceValues/Manifests/reference-data/FIXED/DiscoverabilityBySearch.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DiscoverabilityBySearch.1.0.0.xlsx](../../ReferenceValues/Published/DiscoverabilityBySearch.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DiscoverabilityBySearch](../../ReferenceValues/Manifests/reference-data/FIXED/DiscoverabilityBySearch.1.json).
+* Link to the reference value workbook for &rarr; [DiscoverabilityBySearch.1.xlsx](../../ReferenceValues/Published/DiscoverabilityBySearch.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DiscoverabilityBySearch:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|None|None|None|-|The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#default-1.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
-|QueryFlattened|QueryFlattened|Query Flattened|-|The property in context is located in an object inside an array, which is indexed as flattened&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#flattened-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
-|QueryNested|QueryNested|Query Nested|-|The property in context is located in an object inside an array, which is indexed as &#x27;nested&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#nested-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
-|QuerySimple|QuerySimple|Query Simple|-|The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md#text-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
+|None|None|None|-|The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#default-1.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
+|QueryFlattened|QueryFlattened|Query Flattened|-|The property in context is located in an object inside an array, which is indexed as flattened&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#flattened-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
+|QueryNested|QueryNested|Query Nested|-|The property in context is located in an object inside an array, which is indexed as &#x27;nested&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#nested-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
+|QuerySimple|QuerySimple|Query Simple|-|The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/api.md#text-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -151,13 +162,23 @@ The enumeration of different levels of query discoverability from simple queries
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | ^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$[].SearchModeID | many (as array) |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | UsingKinds.AnyKind[].SearchModeID | one |  |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | UsingKinds.AnyKind[].SearchModeIDs[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# DiscoverabilityBySearch.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

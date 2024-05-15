@@ -10,12 +10,13 @@ The dataset linked to a connected source.
 * Schema status: PUBLISHED
 * First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:dataset--ConnectedSource.Generic:1.0.1`](ConnectedSource.Generic.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--ConnectedSource.Generic:1.0.0` &rarr; `osdu:wks:dataset--ConnectedSource.Generic:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--ConnectedSource.Generic.1.0.0.md)
 * Link to &rarr; Proposal workbook [ConnectedSource.Generic.1.0.0.xlsx](../../Proposals/dataset/ConnectedSource.Generic.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSource.Generic.1.0.0.json](../../Authoring/dataset/ConnectedSource.Generic.1.0.0.json)
 * Link to &rarr; [Generated Schema ConnectedSource.Generic.1.0.0.json](../../Generated/dataset/ConnectedSource.Generic.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ConnectedSource.Generic.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/ConnectedSource.Generic.1.0.0.json)
 * Link to &rarr; [Example Record ConnectedSource.Generic.1.0.0.json](../../Examples/dataset/ConnectedSource.Generic.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -24,6 +25,16 @@ The dataset linked to a connected source.
 
 
 ## Outgoing Relationships for ConnectedSource.Generic
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+
+</details>
 
 ![ConnectedSource.Generic](../_diagrams/dataset/ConnectedSource.Generic.1.0.0.png)
 
@@ -108,8 +119,8 @@ The dataset linked to a connected source.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |_data.DatasetProperties_| |_object_|_required_|_Dataset Properties_|_Properties specific to a dataset via a connected source._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.DatasetProperties.ConnectedSourceRegistryEntryID<br> &rarr; [ConnectedSourceRegistryEntry](../master-data/ConnectedSourceRegistryEntry.1.3.0.md)| |string|required|Connected Source Registry Entity ID|The relationship to the OSDU -compliant external, connected data source.|<code>^[\w\-\.]+:master-data\-\-ConnectedSourceRegistryEntry:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConnectedSourceRegistryEntry](../master-data/ConnectedSourceRegistryEntry.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.DatasetProperties.ConnectedSourceDataJobID<br> &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.1.4.0.md)| |string|required|Connected Source Data Job ID|The relationship to the scheduling, fetch and ingestion configuration.|<code>^[\w\-\.]+:master-data\-\-ConnectedSourceDataJob:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DatasetProperties.ConnectedSourceRegistryEntryID<br> &rarr; [ConnectedSourceRegistryEntry](../master-data/ConnectedSourceRegistryEntry.1.4.0.md)| |string|required|Connected Source Registry Entity ID|The relationship to the OSDU -compliant external, connected data source.|<code>^[\w\-\.]+:master-data\-\-ConnectedSourceRegistryEntry:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConnectedSourceRegistryEntry](../master-data/ConnectedSourceRegistryEntry.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DatasetProperties.ConnectedSourceDataJobID<br> &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.1.5.0.md)| |string|required|Connected Source Data Job ID|The relationship to the scheduling, fetch and ingestion configuration.|<code>^[\w\-\.]+:master-data\-\-ConnectedSourceDataJob:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConnectedSourceDataJob](../master-data/ConnectedSourceDataJob.1.5.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DatasetProperties.SourceDataPartitionID| |string|required|Connected Source Data Partition ID|The ID of the external data partition|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DatasetProperties.SourceRecordID| |string|required|Connected Source Record ID|The original ID of the dataset record in the external source|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
@@ -125,16 +136,16 @@ The dataset linked to a connected source.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# ConnectedSource.Generic.1.0.0 Usage
+# ConnectedSource.Generic.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

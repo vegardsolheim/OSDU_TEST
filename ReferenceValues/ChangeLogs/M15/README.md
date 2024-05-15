@@ -120,9 +120,9 @@ defined in a new reference value list `AdditiveRole`. Further context is provide
 A non-trivial upgrade is required; details in the following list:
 
 PPDM revised the description, which requires a patch version increment to
-[`osdu:wks:reference-data--AdditiveType:1.0.1`](../../Manifests/reference-data/OPEN/AdditiveType.1.0.1.json). In addition,
+[`osdu:wks:reference-data--AdditiveType:1.0.1`](../../Manifests/reference-data/OPEN/AdditiveType.1.json). In addition,
 AdditiveType has been split into AdditiveType (a smaller list of non-deprecated codes) and 
-[AdditiveRole](../../Manifests/reference-data/OPEN/AdditiveRole.1.0.0.json) capturing the
+[AdditiveRole](../../Manifests/reference-data/OPEN/AdditiveRole.1.json) capturing the
 role for the additive rather than the type. This causes a more complex upgrade.
 
 Deprecations are listed below:
@@ -386,10 +386,10 @@ four values:
 
 | `id`                                                                | Name            | Description                                                                                                                                                                                                                               |
 |---------------------------------------------------------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| partition-id:reference-data--DiscoverabilityBySearch:None           | None            | The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#default-1.                   |-|
-| partition-id:reference-data--DiscoverabilityBySearch:QueryFlattened | Query Flattened | The property in context is located in an object inside an array, which is indexed as flattened', see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#flattened-queries. |-|
-| partition-id:reference-data--DiscoverabilityBySearch:QueryNested    | Query Nested    | The property in context is located in an object inside an array, which is indexed as 'nested', see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#nested-queries.      |-|
-| partition-id:reference-data--DiscoverabilityBySearch:QuerySimple    | Query Simple    | The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md#text-queries.     |-|
+| partition-id:reference-data--DiscoverabilityBySearch:None           | None            | The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#default-1.                   |-|
+| partition-id:reference-data--DiscoverabilityBySearch:QueryFlattened | Query Flattened | The property in context is located in an object inside an array, which is indexed as flattened', see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#flattened-queries. |-|
+| partition-id:reference-data--DiscoverabilityBySearch:QueryNested    | Query Nested    | The property in context is located in an object inside an array, which is indexed as 'nested', see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#nested-queries.      |-|
+| partition-id:reference-data--DiscoverabilityBySearch:QuerySimple    | Query Simple    | The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/api.md#text-queries.     |-|
 
 
 [Back to TOC](#TOC)

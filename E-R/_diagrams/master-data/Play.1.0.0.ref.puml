@@ -4,22 +4,24 @@ skinparam groupInheritance 2
 skinparam class {
     ArrowColor Black
     BorderColor Black
-    BackgroundColor<<master-data>> LightSalmon
-    BackgroundColor<<work-product-component>> Gold
-    BackgroundColor<<abstract>> LightSteelBlue
-    BackgroundColor<<dataset>> Ivory
-    BackgroundColor<<reference-data>> Turquoise
-    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
     BackgroundColor<<error>> Red
-    BackgroundColor<<Activity>> LightSkyBlue
-    BackgroundColor<<ReferenceType>> LightSkyBlue
-    BackgroundColor<<WorkProductComponent>> LightSkyBlue
-    BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<File>> LightSkyBlue
-    BackgroundColor<<FileCollection>> LightSkyBlue
-    BackgroundColor<<MasterData>> LightSkyBlue
-    BackgroundColor<<nested array>> WhiteSmoke
-    BackgroundColor<<nested>> WhiteSmoke
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
 package "Play Referenced-by View" <<rectangle>>
@@ -29,151 +31,24 @@ left to right direction
 class "Play" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
-abstract "AbstractMaster" <<Abstraction>> {
-ActivityPlan  →  GeoContexts[].PlayID
-ActivityTemplate  →  GeoContexts[].PlayID
-ActivityTemplateArc  →  GeoContexts[].PlayID
-Agreement  →  GeoContexts[].PlayID
-BHARun  →  GeoContexts[].PlayID
-Basin  →  GeoContexts[].PlayID
-BoundaryFeature  →  GeoContexts[].PlayID
-BusinessAssociate  →  GeoContexts[].PlayID
-CasingDesign  →  GeoContexts[].PlayID
-ConnectedSourceDataJob  →  GeoContexts[].PlayID
-ConnectedSourceRegistryEntry  →  GeoContexts[].PlayID
-Coring  →  GeoContexts[].PlayID
-EvaluationPlan  →  GeoContexts[].PlayID
-Field  →  GeoContexts[].PlayID
-FluidsProgram  →  GeoContexts[].PlayID
-GenericFacility  →  GeoContexts[].PlayID
-GenericSite  →  GeoContexts[].PlayID
-GeoPoliticalEntity  →  GeoContexts[].PlayID
-GeometricTargetSet  →  GeoContexts[].PlayID
-GravityMagneticAcquisitionSurvey  →  GeoContexts[].PlayID
-HoleSection  →  GeoContexts[].PlayID
-IsolatedInterval  →  GeoContexts[].PlayID
-ModelFeature  →  GeoContexts[].PlayID
-Organisation  →  GeoContexts[].PlayID
-PerforationInterval  →  GeoContexts[].PlayID
-PerforationJob  →  GeoContexts[].PlayID
-PlannedCementJob  →  GeoContexts[].PlayID
-Play  →  GeoContexts[].PlayID
-Prospect  →  GeoContexts[].PlayID
-ReferenceLevel  →  GeoContexts[].PlayID
-Reservoir  →  GeoContexts[].PlayID
-ReservoirSegment  →  GeoContexts[].PlayID
-Rig  →  GeoContexts[].PlayID
-RigUtilization  →  GeoContexts[].PlayID
-Risk  →  GeoContexts[].PlayID
-RockSample  →  GeoContexts[].PlayID
-RockVolumeFeature  →  GeoContexts[].PlayID
-Sample  →  GeoContexts[].PlayID
-SampleAcquisitionJob  →  GeoContexts[].PlayID
-SampleChainOfCustodyEvent  →  GeoContexts[].PlayID
-SampleContainer  →  GeoContexts[].PlayID
-Seismic2DInterpretationSet  →  GeoContexts[].PlayID
-Seismic3DInterpretationSet  →  GeoContexts[].PlayID
-SeismicAcquisitionSurvey  →  GeoContexts[].PlayID
-SeismicProcessingProject  →  GeoContexts[].PlayID
-StorageFacility  →  GeoContexts[].PlayID
-SurveyProgram  →  GeoContexts[].PlayID
-TubularAssembly  →  GeoContexts[].PlayID
-TubularComponent  →  GeoContexts[].PlayID
-TubularExternalComponent  →  GeoContexts[].PlayID
-TubularUmbilical  →  GeoContexts[].PlayID
-UserProfile  →  GeoContexts[].PlayID
-Well  →  GeoContexts[].PlayID
-WellActivity  →  GeoContexts[].PlayID
-WellActivityProgram  →  GeoContexts[].PlayID
-WellBarrierElementTest  →  GeoContexts[].PlayID
-WellFluidsReport  →  GeoContexts[].PlayID
-WellLicense  →  GeoContexts[].PlayID
-WellOperationsReport  →  GeoContexts[].PlayID
-WellPlanningWell  →  GeoContexts[].PlayID
-WellPlanningWellbore  →  GeoContexts[].PlayID
-Wellbore  →  GeoContexts[].PlayID
-WellboreArchitecture  →  GeoContexts[].PlayID
-WellboreOpening  →  GeoContexts[].PlayID
+abstract "AbstractGeoContext" <<abstract>> {
+GenericMasterData  →  data.GeoContexts[].PlayID
+GenericWorkProduct  →  data.GeoContexts[].PlayID
+GenericWorkProductComponent  →  data.GeoContexts[].PlayID
+Manifest  →  Data.WorkProduct.data.GeoContexts[].PlayID
+Manifest  →  Data.WorkProductComponents[].data.GeoContexts[].PlayID
+Manifest  →  MasterData[].data.GeoContexts[].PlayID
 }
-abstract "AbstractWorkProductComponent" <<abstract>> {
-Activity  →  GeoContexts[].PlayID
-AquiferInterpretation  →  GeoContexts[].PlayID
-CementJob  →  GeoContexts[].PlayID
-ColumnBasedTable  →  GeoContexts[].PlayID
-DataQuality  →  GeoContexts[].PlayID
-Document  →  GeoContexts[].PlayID
-EarthModelInterpretation  →  GeoContexts[].PlayID
-FaultInterpretation  →  GeoContexts[].PlayID
-FaultSystem  →  GeoContexts[].PlayID
-FluidBoundaryInterpretation  →  GeoContexts[].PlayID
-FormationIntegrityTest  →  GeoContexts[].PlayID
-GenericImage  →  GeoContexts[].PlayID
-GenericProperty  →  GeoContexts[].PlayID
-GenericRepresentation  →  GeoContexts[].PlayID
-GeoReferencedImage  →  GeoContexts[].PlayID
-GeobodyBoundaryInterpretation  →  GeoContexts[].PlayID
-GeobodyInterpretation  →  GeoContexts[].PlayID
-GeologicUnitOccurrenceInterpretation  →  GeoContexts[].PlayID
-GpGridRepresentation  →  GeoContexts[].PlayID
-GridConnectionSetRepresentation  →  GeoContexts[].PlayID
-HorizonInterpretation  →  GeoContexts[].PlayID
-IjkGridNumericalAquiferRepresentation  →  GeoContexts[].PlayID
-IjkGridRepresentation  →  GeoContexts[].PlayID
-LocalBoundaryFeature  →  GeoContexts[].PlayID
-LocalModelCompoundCrs  →  GeoContexts[].PlayID
-LocalModelFeature  →  GeoContexts[].PlayID
-LocalRockVolumeFeature  →  GeoContexts[].PlayID
-NotionalSeismicLine  →  GeoContexts[].PlayID
-PPFGDataset  →  GeoContexts[].PlayID
-PersistedCollection  →  GeoContexts[].PlayID
-PlannedLithology  →  GeoContexts[].PlayID
-ProcessedInSAR  →  GeoContexts[].PlayID
-ReservoirCompartmentInterpretation  →  GeoContexts[].PlayID
-ReservoirEstimatedVolumes  →  GeoContexts[].PlayID
-ReservoirModelScenario  →  GeoContexts[].PlayID
-RockFluidOrganizationInterpretation  →  GeoContexts[].PlayID
-RockFluidUnitInterpretation  →  GeoContexts[].PlayID
-RockImage  →  GeoContexts[].PlayID
-RockSampleAnalysis  →  GeoContexts[].PlayID
-SamplesAnalysesReport  →  GeoContexts[].PlayID
-SamplesAnalysis  →  GeoContexts[].PlayID
-SealedSurfaceFramework  →  GeoContexts[].PlayID
-SealedVolumeFramework  →  GeoContexts[].PlayID
-SeismicAcquisitionDocuments  →  GeoContexts[].PlayID
-SeismicBinGrid  →  GeoContexts[].PlayID
-SeismicFault  →  GeoContexts[].PlayID
-SeismicFieldTraceData  →  GeoContexts[].PlayID
-SeismicHorizon  →  GeoContexts[].PlayID
-SeismicLineGeometry  →  GeoContexts[].PlayID
-SeismicTraceData  →  GeoContexts[].PlayID
-SoilGasMonitoring  →  GeoContexts[].PlayID
-StratigraphicColumn  →  GeoContexts[].PlayID
-StratigraphicColumnRankInterpretation  →  GeoContexts[].PlayID
-StratigraphicUnitInterpretation  →  GeoContexts[].PlayID
-StructuralOrganizationInterpretation  →  GeoContexts[].PlayID
-SubRepresentation  →  GeoContexts[].PlayID
-TimeSeries  →  GeoContexts[].PlayID
-TubularAssembly  →  GeoContexts[].PlayID
-TubularComponent  →  GeoContexts[].PlayID
-TubularExternalComponent  →  GeoContexts[].PlayID
-TubularUmbilical  →  GeoContexts[].PlayID
-UnsealedSurfaceFramework  →  GeoContexts[].PlayID
-UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].PlayID
-UnstructuredGridRepresentation  →  GeoContexts[].PlayID
-VelocityModeling  →  GeoContexts[].PlayID
-VoidageGroupInterpretation  →  GeoContexts[].PlayID
-WellFluidsReport  →  GeoContexts[].PlayID
-WellLog  →  GeoContexts[].PlayID
-WellLogAcquisitionActivity  →  GeoContexts[].PlayID
-WellLogInterpretationActivity  →  GeoContexts[].PlayID
-WellLogProcessingActivity  →  GeoContexts[].PlayID
-WellOperationsReport  →  GeoContexts[].PlayID
-WellboreIntervalSet  →  GeoContexts[].PlayID
-WellboreMarkerSet  →  GeoContexts[].PlayID
-WellboreTrajectory  →  GeoContexts[].PlayID
+abstract "AbstractMaster" <<Abstraction>> {
+All Entities including AbstractMaster  →  GeoContexts[].PlayID
+}
+abstract "AbstractWorkProductComponent" <<Abstraction>> {
+All Entities including AbstractWorkProductComponent  →  GeoContexts[].PlayID
 }
 }
 "Abstract" -->  "Play"
+abstract "AbstractCommonResources" <<Abstraction>>
+"Play" -right-|>  "AbstractCommonResources"
 abstract "AbstractMaster" <<Abstraction>>
 "Play" -right-|>  "AbstractMaster"
 }

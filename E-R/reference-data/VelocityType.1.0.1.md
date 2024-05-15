@@ -8,7 +8,7 @@
 A descriptive term applied to a seismic velocity to indicate the type of calculation applied to the seismic data.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VelocityType:1.0.1`
 * Schema status: PUBLISHED
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VelocityType.1.0.1.json](../../Authoring/reference-data/VelocityType.1.0.1.json)
@@ -23,6 +23,16 @@ A descriptive term applied to a seismic velocity to indicate the type of calcula
 
 
 ## Outgoing Relationships for VelocityType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![VelocityType](../_diagrams/reference-data/VelocityType.1.0.1.png)
 
@@ -117,29 +127,27 @@ A descriptive term applied to a seismic velocity to indicate the type of calcula
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for VelocityType.1.0.1
+# Reference Values for VelocityType
 
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Velocity Type**", PPDM Table Name "**R_Velocity_Type**"
-  * [PPDM Association "Seismic_Velocity_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Velocity_Type)
-  * [Additional External Reference Dictionary:Velocity](https://wiki.seg.org/wiki/Dictionary:Velocity)
 * The table below shows all 11 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [VelocityType](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [VelocityType](../../ReferenceValues/Manifests/reference-data/OPEN/VelocityType.1.json).
 
 |`id` with prefix `namespace:reference-data--VelocityType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Apparent|Apparent|Apparent|-|The phase velocity that a wavefront appears to have along a line of geophones.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T13:51:44+00:00|-|-|
-|Average|Average|Average|-|The distance traversed divided by the time required, both with respect to some particular travel path and with respect to a datum.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T13:51:44+00:00|-|-|
-|Dix|~~Dix~~|~~Dix~~|~~-~~|~~Indicates that the Velocity has been computed using Dix formula~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-18T13:51:44+00:00~~|~~-~~|~~True~~|
-|Instantaneous|Instantaneous|Instantaneous|-|The speed at any given moment of a wavefront in the direction of the energy propagation.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T13:51:44+00:00|-|-|
-|Interval|Interval|Interval|-|The average velocity over some interval of travel path.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T13:51:44+00:00|-|-|
-|Migration|~~Migration~~|~~Migration~~|~~-~~|~~Indicates that the Velocity type is a Migration velocity~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-18T13:51:44+00:00~~|~~-~~|~~True~~|
-|NMO|~~NMO~~|~~NMO~~|~~-~~|~~DEPRECATED: Please use Code=&quot;NormalMoveout&quot; with Name=&quot;Normal moveout&quot; instead. Indicates that the Velocity type is a Normal Moveout velocity~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-18T13:51:44+00:00~~|~~-~~|~~True~~|
-|NormalMoveout|NormalMoveout|Normal moveout|-|The velocity for the normal-moveout correction in the limit as the source-receiver distance becomes very small.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T13:51:44+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"NMO",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
-|RMS|~~RMS~~|~~RMS~~|~~-~~|~~DEPRECATED: Please use Code=&quot;RootMeanSquare&quot; with Name=&quot;Root mean square&quot; instead. Indicates that the Velocity type is a Root Mean Square velocity~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-18T13:51:44+00:00~~|~~-~~|~~True~~|
-|RootMeanSquare|RootMeanSquare|Root mean square|-|The square root of the average of the squares of a series of measurements. The autocorrelation value (without normalising) for zero lag is the mean square value.|Encyclopedic Dictionary Of Applied Geophysics, Third Edition|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T13:51:44+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RMS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
-|Stacking|~~Stacking~~|~~Stacking~~|~~-~~|~~Indicates that the Velocity type is a Stacking velocity~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-18T13:51:44+00:00~~|~~-~~|~~True~~|
+|Apparent|Apparent|Apparent|-|The phase velocity that a wavefront appears to have along a line of geophones.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T21:51:44+00:00|-|-|
+|Average|Average|Average|-|The distance traversed divided by the time required, both with respect to some particular travel path and with respect to a datum.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T21:51:44+00:00|-|-|
+|Dix|~~Dix~~|~~Dix~~|~~-~~|~~Indicates that the Velocity has been computed using Dix formula~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-18T21:51:44+00:00~~|~~-~~|~~True~~|
+|Instantaneous|Instantaneous|Instantaneous|-|The speed at any given moment of a wavefront in the direction of the energy propagation.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T21:51:44+00:00|-|-|
+|Interval|Interval|Interval|-|The average velocity over some interval of travel path.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T21:51:44+00:00|-|-|
+|Migration|~~Migration~~|~~Migration~~|~~-~~|~~Indicates that the Velocity type is a Migration velocity~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-18T21:51:44+00:00~~|~~-~~|~~True~~|
+|NMO|~~NMO~~|~~NMO~~|~~-~~|~~DEPRECATED: Please use Code=&quot;NormalMoveout&quot; with Name=&quot;Normal moveout&quot; instead. Indicates that the Velocity type is a Normal Moveout velocity~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-18T21:51:44+00:00~~|~~-~~|~~True~~|
+|NormalMoveout|NormalMoveout|Normal moveout|-|The velocity for the normal-moveout correction in the limit as the source-receiver distance becomes very small.|https://wiki.seg.org/wiki/Dictionary:Velocity|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T21:51:44+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"NMO",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|RMS|~~RMS~~|~~RMS~~|~~-~~|~~DEPRECATED: Please use Code=&quot;RootMeanSquare&quot; with Name=&quot;Root mean square&quot; instead. Indicates that the Velocity type is a Root Mean Square velocity~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-18T21:51:44+00:00~~|~~-~~|~~True~~|
+|RootMeanSquare|RootMeanSquare|Root mean square|-|The square root of the average of the squares of a series of measurements. The autocorrelation value (without normalising) for zero lag is the mean square value.|Encyclopedic Dictionary Of Applied Geophysics, Third Edition|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T21:51:44+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"RMS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|Stacking|~~Stacking~~|~~Stacking~~|~~-~~|~~Indicates that the Velocity type is a Stacking velocity~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-12-18T21:51:44+00:00~~|~~-~~|~~True~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -149,12 +157,25 @@ A descriptive term applied to a seismic velocity to indicate the type of calcula
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | VelocityType | one |  |
+| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | VelocityType | one |  |
+| Referred to by | [VelocityModeling.1.2.0](../work-product-component/VelocityModeling.1.2.0.md) | VelocityType | one |  |
+| Referred to by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | VelocityType | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# VelocityType.1.0.1 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -162,10 +183,6 @@ A descriptive term applied to a seismic velocity to indicate the type of calcula
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | VelocityType | one |  |
-| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | VelocityType | one |  |
-| Referred to by | [VelocityModeling.1.2.0](../work-product-component/VelocityModeling.1.2.0.md) | VelocityType | one |  |
-| Referred to by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | VelocityType | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

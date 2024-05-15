@@ -4,8 +4,10 @@ pyspellchecker==0.6.3
 parse
 XlsxWriter
 GitPython
+gitdb
 wxPython
 tzlocal
 pytz
 python-dateutil
-
+xlrd
+requests

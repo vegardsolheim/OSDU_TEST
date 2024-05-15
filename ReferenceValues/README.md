@@ -41,7 +41,7 @@ is the [ChangeLogs/README.md](./ChangeLogs/README.md).
 ### Starting with Authoring
 
 The `schema` repository offers with
-[`ErAnalyzer.py -ref_val_workbooks`](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/ErAnalyzer.md#eranalyzerpy)
+[`ErAnalyzer.py -ref_val_workbooks`](../_doc/ErAnalyzer.md#eranalyzerpy)
 an option to _Create not yet existing reference value workbooks for reference value types_.
 
 This will place empty workbooks for reference value content in the Authoring folder. The authoring process involving the
@@ -54,8 +54,8 @@ relevant OSDU workstreams will typically happen a branch paired with the schema 
 2. Commit the workbook.
 3. Run the [ManifestGenerator](#generation).
 4. Re-run
-   the [ExampleGenerator](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/Examples.md)
-   and [ErAnalyzer](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/ErAnalyzer.md)
+   the [ExampleGenerator](../_doc/Examples.md)
+   and [ErAnalyzer](../_doc/ErAnalyzer.md)
    in the schema repository.
 
 ### Publishing
@@ -65,8 +65,8 @@ relevant OSDU workstreams will typically happen a branch paired with the schema 
 2. Commit the move,
 3. Run the [ManifestGenerator](#generation).
 4. Re-run
-   the [ExampleGenerator](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/Examples.md)
-   and [ErAnalyzer](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/ErAnalyzer.md)
+   the [ExampleGenerator](../_doc/Examples.md)
+   and [ErAnalyzer](../_doc/ErAnalyzer.md)
    in the schema repository.
 5. Create the merge request.
 
@@ -78,8 +78,8 @@ For larger revisions, which require a longer process with a parallel branch on t
 2. Commit the move.
 3. Run the [ManifestGenerator](#generation).
 4. Re-run
-   the [ExampleGenerator](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/Examples.md)
-   and [ErAnalyzer](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/ErAnalyzer.md)
+   the [ExampleGenerator](../_doc/Examples.md)
+   and [ErAnalyzer](../_doc/ErAnalyzer.md)
    in the schema repository.
 
 When the augmented/revised workbooks are accepted, the revised reference values can be re-published,
@@ -96,7 +96,7 @@ relationships are built into the schema.
 
 Reference value type declarations, specifically the OSDU Governance mode, are defined in the schema and then published
 into the [type/Type.1.0.0.Manifests](Manifests/type/Type.1.0.0.Manifests.json) - each time
-the [OsduSchemaComposer](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/OsduSchemaComposer.md)
+the [OsduSchemaComposer](../_doc/OsduSchemaComposer.md)
 is run. The OsduSchemaComposer also manages interdependencies, which allows the manifest generation to figure out the
 ingestion sequence and which types have to be merged due to interdependencies. This resource is made available to the
 reference-values repository
@@ -112,7 +112,7 @@ be added using `git`, of course.
 
 ### Reference Value Documentation
 
-The [schema documentation](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/README.md)
+The [schema documentation](../E-R/README.md)
 include the reference values (or at least up to 100 example values) in a tabular form as declared in the manifests
 located in [Manifests/reference-data](Manifests/reference-data) folder. This is to make the schema documentation more
 relevant for data architects and developers.

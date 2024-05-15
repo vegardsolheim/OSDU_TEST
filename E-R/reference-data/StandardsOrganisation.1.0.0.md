@@ -11,8 +11,7 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [StandardsOrganisation.1.0.0.xlsx](../../ReferenceValues/Published/StandardsOrganisation.1.0.0.xlsx)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--StandardsOrganisation:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--StandardsOrganisation.1.0.0.md)
+* Reference value workbook [StandardsOrganisation.1.xlsx](../../ReferenceValues/Published/StandardsOrganisation.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-StandardsOrganisation.1.0.0.xlsx](../../Proposals/reference-data/schema-StandardsOrganisation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StandardsOrganisation.1.0.0.json](../../Authoring/reference-data/StandardsOrganisation.1.0.0.json)
 * Link to &rarr; [Generated Schema StandardsOrganisation.1.0.0.json](../../Generated/reference-data/StandardsOrganisation.1.0.0.json)
@@ -26,6 +25,16 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 
 
 ## Outgoing Relationships for StandardsOrganisation
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![StandardsOrganisation](../_diagrams/reference-data/StandardsOrganisation.1.0.0.png)
 
@@ -129,20 +138,19 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for StandardsOrganisation.1.0.0
+# Reference Values for StandardsOrganisation
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 31 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [StandardsOrganisation](../../ReferenceValues/Manifests/reference-data/OPEN/StandardsOrganisation.1.0.0.json).
-* Link to the reference value workbook for &rarr; [StandardsOrganisation.1.0.0.xlsx](../../ReferenceValues/Published/StandardsOrganisation.1.0.0.xlsx).
+* The table below shows all 30 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [StandardsOrganisation](../../ReferenceValues/Manifests/reference-data/OPEN/StandardsOrganisation.1.json).
+* Link to the reference value workbook for &rarr; [StandardsOrganisation.1.xlsx](../../ReferenceValues/Published/StandardsOrganisation.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--StandardsOrganisation:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|AttributionRevision|NameAlias|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |API|API|The American Petroleum Institute|-|The American Petroleum Institute (API) is the largest U.S. trade association for the oil and natural gas industry. Its mission is to promote safety across the industry globally and influence public policy in support of a strong, viable U.S. oil and natural gas industry.|OSDU|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.|2021-11-22T09:20:33+01:00|-|-|-|
 |ASTM|ASTM|ASTM International|-|ASTM International, formerly known as American Society for Testing and Materials, is an international standards organization that develops and publishes voluntary consensus technical standards for a wide range of materials, products, systems, and services.|OSDU|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.|2021-11-22T09:20:33+01:00|-|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"American&nbsp;Society&nbsp;for&nbsp;Testing&nbsp;and&nbsp;Materials"<br>&nbsp;&nbsp;}<br>]|
-|BakerAtlas%28formerlyDresserAtlas%29|BakerAtlas(formerlyDresserAtlas)|Baker Atlas|-|DEPRECATED: Please use Code=&quot;BakerAtlas-formerlyDresserAtlas&quot; with Name=&quot;Baker Atlas&quot; instead. Baker Atlas (formerly Dresser Atlas). Company code used by PWLS 3.0 Logs.|Energistics|Workbook ReferenceValues/Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c58baa46.|2024-01-02T16:10:43+00:00|PWLS|V3.0|-|
-|BakerAtlas-formerlyDresserAtlas|BakerAtlas-formerlyDresserAtlas|Baker Atlas|-|Baker Atlas (formerly Dresser Atlas). Company code used by PWLS 3.0 Logs.|Energistics|Workbook ReferenceValues/Published/StandardsOrganisation.1.0.0.xlsx; commit SHA c58baa46.|2024-01-02T16:10:43+00:00|PWLS|V3.0|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"150",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20PWLS%203:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Dresser&nbsp;Atlas",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20PWLS%203:"<br>&nbsp;&nbsp;}<br>]|
+|BakerAtlas%28formerlyDresserAtlas%29|BakerAtlas(formerlyDresserAtlas)|Baker Atlas|-|Baker Atlas (formerly Dresser Atlas). Company code used by PWLS 3.0 Logs.|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.|2021-11-22T09:20:33+01:00|PWLS|V3.0|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"150",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20PWLS%203:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Dresser&nbsp;Atlas",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20PWLS%203:"<br>&nbsp;&nbsp;}<br>]|
 |BakerHughesInteq|BakerHughesInteq|Baker Hughes Inteq|-|Baker Hughes Inteq. Company code used by PWLS 3.0 Logs.|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.|2021-11-22T09:20:33+01:00|PWLS|V3.0|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"15",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics%20PWLS%203:"<br>&nbsp;&nbsp;}<br>]|
 |BP|BP|BP|-|BP. Company code used by PWLS 3.0 Logs.|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.|2021-11-22T09:20:33+01:00|PWLS|V3.0|-|
 |CWLS|CWLS|Canadian Well Logging Society|-|Canadian Well Logging Society - The oldest organization devoted to log analysis, incorporated in Calgary, Canada in 1957.|CWLS|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.|2021-11-22T09:20:33+01:00|https://www.cwls.org|-|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CWLS",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|
@@ -180,18 +188,27 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md) | DefinitionOrganisationID | one |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [FluidAdditiveName.1.0.0](FluidAdditiveName.1.0.0.md) | VendorOrganisationID | one |  |
+| Referred to by | [LogCurveType.1.1.0](LogCurveType.1.1.0.md) | AcquisitionCompanyID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# StandardsOrganisation.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
-| Referred to by | [FluidAdditiveName.1.0.0](FluidAdditiveName.1.0.0.md) | VendorOrganisationID | one |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [LogCurveType.1.1.0](LogCurveType.1.1.0.md) | AcquisitionCompanyID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

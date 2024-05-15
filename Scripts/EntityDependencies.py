@@ -14,11 +14,12 @@ from Scripts.EntityInfo import EntityInfo
 
 class EntityDependencies(object):
     ENTITY_DEPENDENCIES = None
-    ENTITY_DEPENDENCIES_PATH = None
+    ENTITY_DEPENDENCIES_PATH = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
     ED_DEPENDENCIES = 'dependencies'
     RELATIONS = 'relations'
     COMPOSITION = 'composition'
     RELATION = 'relation'
+    INHERITED_FROM = 'inherited_from'
     TARGET_GROUP = 'targetGroup'
     TARGET_ENTITY = 'targetEntity'
     NAME = 'name'
@@ -36,14 +37,13 @@ class EntityDependencies(object):
 
     def __init__(self):
         if EntityDependencies.ENTITY_DEPENDENCIES is None:
-            path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
-            if not os.path.exists(path):
+            if not os.path.exists(EntityDependencies.ENTITY_DEPENDENCIES_PATH):
                 raise FatalOsduComposerException(
-                    f'Error dependency and relationship resource not found: {path}'
+                    f'Error dependency and relationship resource not found: '
+                    f'{EntityDependencies.ENTITY_DEPENDENCIES_PATH}'
                 )
-
-            self.ENTITY_DEPENDENCIES_PATH = path
-            raw = Utility.load_json(path)
+            raw = Utility.load_json(str(EntityDependencies.ENTITY_DEPENDENCIES_PATH))
+            raw = EntityDependencies.__remove_stale_definitions(raw)  # remove any deleted or renamed schemas
             EntityDependencies.ENTITY_DEPENDENCIES = dict(sorted(raw.items()))  # order by schema names, alphabetically
 
     @staticmethod
@@ -60,10 +60,6 @@ class EntityDependencies(object):
             if value.get(EntityDependencies.ENTITY_NAME, '') == entity_name and gt and gt not in result:
                 result.append(gt)
         return result
-
-    @staticmethod
-    def dependency_file():
-        return EntityDependencies.ENTITY_DEPENDENCIES_PATH
 
     @staticmethod
     def __find_orphaned_types() -> dict:
@@ -146,7 +142,7 @@ class EntityDependencies(object):
         entity_name = dependencies.get(EntityDependencies.ENTITY_NAME)
         if group and kind and entity_name:
             fn = f'{entity_name}.{kind.split(":")[-1]}{Constants.JSON_EXTENSION}'
-            path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, group, fn)
+            path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, group, fn))
             if os.path.exists(path):
                 schema = Utility.load_json(path)
                 return bool(schema.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED))
@@ -168,8 +164,8 @@ class EntityDependencies(object):
         for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
             if '*' not in entity:
                 gt = dep.get(EntityDependencies.ENTITY_GROUP, '-')
-                path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, gt,
-                                    entity + Constants.JSON_EXTENSION)
+                path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, gt,
+                                        entity + Constants.JSON_EXTENSION))
                 if os.path.isfile(path):
                     js = Utility.load_json(path)
                     experimental = EntityDependencies.__is_experimental(js)
@@ -325,7 +321,7 @@ class EntityDependencies(object):
                 ei = EntityInfo.from_kind(kind)
                 major_v = ei.major_version
                 name = f'{kind.split(":")[2]} major version {major_v}'
-                major = f'{":".join(kind.split(":")[:-1])}:{major_v}.'
+                major = f'{":".join(kind.split(":")[:-1])}:{major_v}'
                 preferred_schema_version = default.get(major, {})
                 min_kind = preferred_schema_version.get(EntityDependencies.MIN_KIND_VER, '')
                 minor_v = ei.minor_version * 100000 + ei.patch_version
@@ -369,14 +365,14 @@ class EntityDependencies(object):
         default[major] = preferred_schema_version
 
     @staticmethod
-    def update_proposal_commands_for_fragment(fragment_to_update: str, increment='minor', status='Pending') -> list[
-        str]:
+    def update_proposal_commands_for_fragment(fragment_to_update: str,
+                                              increment='minor', status='Pending') -> list[str]:
         key = f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}{fragment_to_update}'
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
         if key not in EntityDependencies.ENTITY_DEPENDENCIES:
             return []
-        cmd = 'python ProposalGenerator.py -e {} -v {}'
+        cmd = 'python ProposalGenerator.py -g {} -e {} -v {}'
         if status != 'Pending':
             cmd += f' -status {status}'
         result = []
@@ -401,7 +397,9 @@ class EntityDependencies(object):
                     else:
                         ev.patch_version = ev.patch_version + 1
                     incremented_sem_version = ev.version()
-                    command = cmd.format(et, incremented_sem_version)
+                    gt = et.split(Constants.SEPARATOR_UNESCAPED)[0]
+                    en = et.split(Constants.SEPARATOR_UNESCAPED)[-1]
+                    command = cmd.format(gt, en, incremented_sem_version)
                     result.append(command)
         print('\n\n')
         print('\n'.join(result))
@@ -450,7 +448,7 @@ class EntityDependencies(object):
             js_fn = f'{ei.name_with_version()}{Constants.JSON_EXTENSION}'
             md_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, ei.group_type, md_fn)
             js_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, ei.group_type, js_fn)
-            return js_path, md_path
+            return str(js_path), str(md_path)
         return '', ''
 
     @staticmethod
@@ -473,6 +471,32 @@ class EntityDependencies(object):
                             result[latest_kind] = {Constants.DESCRIPTION: description.replace('\n', ''),
                                                    Constants.RELATIVE_PATH: rel_path}
         return result
+
+    @staticmethod
+    def __remove_stale_definitions(incoming_ed: dict[str, dict]) -> dict[str, dict]:
+        new_ed = {}
+        if incoming_ed:
+            all_live_entities = []
+            for file in Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT):  # all json
+                gt = os.path.basename(os.path.dirname(file))
+                ev = os.path.splitext(os.path.basename(file))[0]
+                all_live_entities.append(f'{gt}--{ev}')
+            for entity, dep in incoming_ed.items():
+                if '*' in entity or entity in all_live_entities:
+                    new_ed[entity] = dep
+                else:
+                    print(f'{entity} does not have a json schema')
+        return new_ed
+
+    @staticmethod
+    def kind_by_entity_key(entity_key: str) -> str:
+        return EntityDependencies.ENTITY_DEPENDENCIES.get(entity_key, {}).get(Constants.SYS_KIND, '')
+
+    @staticmethod
+    def save_dependencies(dependencies: dict[str, dict]):
+        dependencies = EntityDependencies.__remove_stale_definitions(dependencies)
+        Utility.save_json(dependencies, EntityDependencies.ENTITY_DEPENDENCIES_PATH, sort_keys=True)  # save
+        EntityDependencies.ENTITY_DEPENDENCIES = dependencies  # update with latest
 
 
 class DomainAssociation(object):
@@ -553,8 +577,8 @@ class DomainAssociation(object):
     def __build_assoc_seed() -> Tuple[list, dict]:
         domains = []
         seeds = {}
-        assoc_seed = Utility.load_json(os.path.join(Constants.SCHEMA_ROOT,
-                                                    *Constants.ER_FOLDER, '_domains', 'DomainAssociation.json'))
+        assoc_seed = Utility.load_json(str(os.path.join(Constants.SCHEMA_ROOT,
+                                                        *Constants.ER_FOLDER, '_domains', 'DomainAssociation.json')))
         for key, item in assoc_seed.items():
             en = key.split(Constants.SEPARATOR_UNESCAPED)[-1]
             seeds[en] = item
@@ -583,4 +607,4 @@ class DomainAssociation(object):
 
 
 if __name__ == '__main__':
-    EntityDependencies.update_proposal_commands_for_fragment('AbstractWPCGroupType.1.1.0', status='Accepted')
+    EntityDependencies.update_proposal_commands_for_fragment('AbstractFileSourceInfo.1.0.0', status='Accepted')

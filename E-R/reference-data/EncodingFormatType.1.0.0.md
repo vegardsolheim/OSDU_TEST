@@ -11,7 +11,8 @@ Used to describe the type of encoding formats.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: None
 * Reference value type, governance model: OPEN
-* Reference value workbook [EncodingFormatType.1.0.0.xlsx](../../ReferenceValues/Published/EncodingFormatType.1.0.0.xlsx)
+* Reference value workbook [EncodingFormatType.1.xlsx](../../ReferenceValues/Published/EncodingFormatType.1.xlsx)
+* **Migration Guide (M24.0)** [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](../../Guides/MigrationGuides/M24.0/reference-data--EncodingFormatType.1.0.0.md)
 * **Migration Guide (M18)** [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](../../Guides/MigrationGuides/M18/EncodingFormatType.1.0.0.md)
 * Link to &rarr; [Authoring Schema EncodingFormatType.1.0.0.json](../../Authoring/reference-data/EncodingFormatType.1.0.0.json)
 * Link to &rarr; [Generated Schema EncodingFormatType.1.0.0.json](../../Generated/reference-data/EncodingFormatType.1.0.0.json)
@@ -25,6 +26,16 @@ Used to describe the type of encoding formats.
 
 
 ## Outgoing Relationships for EncodingFormatType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![EncodingFormatType](../_diagrams/reference-data/EncodingFormatType.1.0.0.png)
 
@@ -119,13 +130,13 @@ Used to describe the type of encoding formats.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for EncodingFormatType.1.0.0
+# Reference Values for EncodingFormatType
 
 * Status: Published
 * Governance: OPEN
 * The table below shows all 13 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [EncodingFormatType](../../ReferenceValues/Manifests/reference-data/OPEN/EncodingFormatType.1.0.0.json).
-* Link to the reference value workbook for &rarr; [EncodingFormatType.1.0.0.xlsx](../../ReferenceValues/Published/EncodingFormatType.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [EncodingFormatType](../../ReferenceValues/Manifests/reference-data/OPEN/EncodingFormatType.1.json).
+* Link to the reference value workbook for &rarr; [EncodingFormatType.1.xlsx](../../ReferenceValues/Published/EncodingFormatType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--EncodingFormatType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -133,7 +144,7 @@ Used to describe the type of encoding formats.
 |application%2Fjson|application/json|application/json|-|Media type for JSON (JavaScript Object Notation), usually text based.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"json"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"JSON"<br>&nbsp;&nbsp;}<br>]|IETF|https://www.rfc-editor.org/rfc/rfc8259.html|RFC 8259 December 2017|Workbook ReferenceValues/Published/EncodingFormatType.1.0.0.xlsx; commit SHA ae5c2913.|2023-04-03T06:33:06+00:00|
 |application%2Fpdf|application/pdf|application/pdf|-|Media type for portable document format (PDF).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"pdf"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PDF"<br>&nbsp;&nbsp;}<br>]|IANA|https://www.rfc-editor.org/rfc/rfc8118.html|RFC 8118, March 2017|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
 |application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|-|Excel or OpenOffice spreadsheets.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"XLSX"<br>&nbsp;&nbsp;}<br>]|IANA|https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet|MURATA Makoto, 2011-03-16|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|application%2Fx-epc%2Bzip|application/x-epc+zip|application/x-epc+zip|-|Energistics Packaging Conventions (EPC) is a file packaging convention based on the Open Packaging Conventions (OPC), a widely used container-file technology that allows multiple types of files (mainly Energistics ones in practice) to be bundled together into a single package. Built on the widely used ZIP file structure and originally created by Microsoft, OPC is now an open standard supported by two standards organizations.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"epc"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"EPC"<br>&nbsp;&nbsp;}<br>]|Energistics|http://docs.energistics.org/#EPC/EPC_TOPICS/EPC-000-000-titlepage.html|Version 1.0, November 2016|Workbook ReferenceValues/Published/EncodingFormatType.1.0.0.xlsx; commit SHA 6f550db0.|2023-04-04T16:53:19+00:00|
+|application%2Fx-epc%2Bzip|application/x-epc+zip|application/x-epc+zip|-|Energistics Packaging Conventions (EPC) is a file packaging convention based on the Open Packaging Conventions (OPC), a widely used container-file technology that allows multiple types of files (mainly Energistics ones in practice) to be bundled together into a single package. Built on the widely used ZIP file structure and originally created by Microsoft, OPC is now an open standard supported by two standards organizations.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"epc"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"EPC"<br>&nbsp;&nbsp;}<br>]|Energistics|https://docs.energistics.org/#EPC/EPC_TOPICS/EPC-000-000-titlepage.html|Version 1.0, November 2016|Workbook ReferenceValues/Published/EncodingFormatType.1.xlsx; commit SHA 3636b9ca.|2024-04-07T11:34:40+00:00|
 |application%2Fx-hdf5|application/x-hdf5|application/x-hdf5|-|HDF5 is a data model, library, and file format for storing and managing data. It supports an unlimited variety of data types, and is designed for flexible and efficient I/O and for high volume and complex data. HDF5 is portable and is extensible, allowing applications to evolve in their use of HDF5. The HDF5 Technology suite includes tools and applications for managing, manipulating, viewing, and analyzing data in the HDF5 format. It is used in various domains as for Energistics RESQML.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"hdf5"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"HDF5"<br>&nbsp;&nbsp;}<br>]|HDF Group|https://www.hdfgroup.org/solutions/hdf5/|-|Workbook ReferenceValues/Published/EncodingFormatType.1.0.0.xlsx; commit SHA 6f550db0.|2023-04-04T16:53:19+00:00|
 |image%2Fjpeg|image/jpeg|image/jpeg|-|Media type (previously mime type) for JPEG images.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"jpg"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"JPG"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"jpeg"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"JPEG"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"jif"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"JIF"<br>&nbsp;&nbsp;}<br>]|IANA|https://www.rfc-editor.org/rfc/rfc2046.html|RFC 2046, November 1996|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
 |image%2Fpng|image/png|image/png|-|Media type for portable network graphic images.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"png"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PNG"<br>&nbsp;&nbsp;}<br>]|W3C|https://www.w3.org/TR/PNG/#A-Media-type|PNG Specification W3C, Recommendation 10 November 2003|Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|
@@ -152,14 +163,25 @@ Used to describe the type of encoding formats.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractDataset.1.0.0](../abstract/AbstractDataset.1.0.0.md) | EncodingFormatTypeID | one |  |
+| Referred to by | [AbstractDataset.1.0.1](../abstract/AbstractDataset.1.0.1.md) | EncodingFormatTypeID | one |  |
 | Referred to by | [AbstractFileSourceInfo.1.0.0](../abstract/AbstractFileSourceInfo.1.0.0.md) | EncodingFormatTypeID | one |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md) | EncodingFormatTypeID | one |  |
+| Referred to by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | data.EncodingFormatTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# EncodingFormatType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
-| Referred to by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | EncodingFormatTypeID | one |  |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |

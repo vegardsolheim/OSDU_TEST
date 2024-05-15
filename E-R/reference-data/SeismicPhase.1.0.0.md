@@ -11,8 +11,8 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 * First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [SeismicPhase.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPhase.1.0.0.xlsx)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--SeismicPhase:1.0.0`](../../Guides/MigrationGuides/M23/reference-data--SeismicPhase.1.0.0.md)
+* Reference value workbook [SeismicPhase.1.xlsx](../../ReferenceValues/Published/SeismicPhase.1.xlsx)
+* **Migration Guide (M23.0)** [`osdu:wks:reference-data--SeismicPhase:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--SeismicPhase.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SeismicPhase.1.0.0.xlsx](../../Proposals/reference-data/schema-SeismicPhase.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicPhase.1.0.0.json](../../Authoring/reference-data/SeismicPhase.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicPhase.1.0.0.json](../../Generated/reference-data/SeismicPhase.1.0.0.json)
@@ -26,6 +26,16 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 
 
 ## Outgoing Relationships for SeismicPhase
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![SeismicPhase](../_diagrams/reference-data/SeismicPhase.1.0.0.png)
 
@@ -129,13 +139,13 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicPhase.1.0.0
+# Reference Values for SeismicPhase
 
 * Status: Published
 * Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicPhase](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPhase.1.0.0.json).
-* Link to the reference value workbook for &rarr; [SeismicPhase.1.0.0.xlsx](../../ReferenceValues/Published/SeismicPhase.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [SeismicPhase](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPhase.1.json).
+* Link to the reference value workbook for &rarr; [SeismicPhase.1.xlsx](../../ReferenceValues/Published/SeismicPhase.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SeismicPhase:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -152,12 +162,27 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | SeismicPhaseID | one |  |
+| Referred to by | [SeismicFieldTraceData.1.1.0](../work-product-component/SeismicFieldTraceData.1.1.0.md) | SeismicPhaseID | one |  |
+| Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | SeismicPhaseID | one |  |
+| Referred to by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | SeismicPhaseID | one |  |
+| Referred to by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | SeismicPhaseID | one |  |
+| Referred to by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | SeismicPhaseID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# SeismicPhase.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -165,12 +190,6 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | SeismicPhaseID | one |  |
-| Referred to by | [SeismicFieldTraceData.1.1.0](../work-product-component/SeismicFieldTraceData.1.1.0.md) | SeismicPhaseID | one |  |
-| Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | SeismicPhaseID | one |  |
-| Referred to by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | SeismicPhaseID | one |  |
-| Referred to by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | SeismicPhaseID | one |  |
-| Referred to by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | SeismicPhaseID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

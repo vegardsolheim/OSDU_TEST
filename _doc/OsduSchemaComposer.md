@@ -38,6 +38,21 @@ Back to the [TOC](#TOC)
 
 # Launching OsduSchemaComposer -app
 
+The script depends on having a local clone of the 
+[Community GitLab repository 'data-definitions'](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master) 
+available. This is required for proper change computation, where the published last milestone state is used as 
+reference. 
+
+The simplest clone command (without embedded authorization) for the community repo (see also [README](./README.md#connections-to-other-repositories)) is:
+
+```shell
+git clone https://community.opengroup.org/osdu/data/data-definitions.git community_mirror
+cd community_mirror
+git fetch
+```
+
+This command takes quite a while to complete because many files need to be downloaded the first time.
+
 The launch command is:
 
 ```shell
@@ -123,29 +138,32 @@ There are 6 phases, which can be enabled or disabled individually by checkboxes.
 
 is a button, which starts the processing. If the checkbox next to the button is
 
-1. enabled, the proposal workbooks are parsed and converted to JSON schemas or schema fragments. Serious errors cause
+1. **enabled**, the proposal workbooks are parsed and converted to JSON schemas or schema fragments. Serious errors cause
    the generation to stop. After fixing the root cause of the error, the Run Schema Generation can be restarted.
    Suspected spelling errors are reported, but also saved
    in [`osdu-spelling-error-report.txt`](../osdu-spelling-error-report.txt).
    This file excluded from `git`.
-2. disabled, the schema generation is skipped (to be used when Worked Examples are created/worked on).
+2. **disabled**, the schema generation is skipped (to be used when Worked Examples are created/worked on).
 
 ### 2. Reference Values
 
 If the checkbox next to the label is
 
-1. enabled, then the [controls](#3-reference-values-controls) determine whether only changed or all workbooks are
-   parsed, converted into manifests, and whether an integrity test is executed.
-2. disabled, then no manifests are updated or tested.
+1. **enabled**, then the [controls](#3-reference-values-controls) determine whether only changed or all workbooks are
+   parsed, converted into manifests, and whether an integrity test is executed.<br>
+   In any case, if a valid local community repo clone is specified, the current reference values are checked for
+   changes. The script reports reference value types with dropped values as warning. Details about added and changed
+   values are available in [ChangeDetails.json](../ReferenceValues/CompareToArea/ChangeDetails.json).
+2. **disabled**, then no manifests are updated or tested.
 
 ### 3. Examples
 
 If the checkbox next to the label is
 
-1. enabled, then the worked examples are validated against the schema defined in the `kind` and the auto-generated
+1. **enabled**, then the worked examples are validated against the schema defined in the `kind` and the auto-generated
    examples are produced. Detailed documentation in [Examples.md](Examples.md), which can also be run from the command
    line.
-2. disabled, then the example validation/creation is skipped. This is useful in the early phases of the schema
+2. **disabled**, then the example validation/creation is skipped. This is useful in the early phases of the schema
    proposal work.
 
 Two additional checkboxes control whether to
@@ -160,26 +178,27 @@ created for new schemas, which have not been published to the OSDU mirror site (
 
 If the checkbox next to the label is
 
-1. enabled, then the individual schema documentation pages, the links to examples, worked examples and migration
-   guides are updated. More details in [ErAnalyzer.md](ErAnalyzer.md), which can also be run via command line.
-2. disabled, then this step is skipped.
+1. **enabled**, then the individual schema documentation pages, the links to examples, worked examples and migration
+   guides are updated. More details in [ErAnalyzer.md](ErAnalyzer.md), which can also be run via command line.<br>
+   Missing entity-domain associations are reported as warning.
+2. **disabled**, then this step is skipped.
 
 ### 5. Guides/JSON Injection
 
 If the checkbox next to the label is
 
-1. enabled, then the Schema Usage Guide is updated (potentially renumbering chapters), the glossary is re-built and
+1. **enabled**, then the Schema Usage Guide is updated (potentially renumbering chapters), the glossary is re-built and
    JSON schema or record fragments are inserted from example records (which have been validated(!) in step 2).
-2. disabled, then this step is skipped (This is appropriate if no changes occur in the examples or Usage Guide).
+2. **disabled**, then this step is skipped (This is appropriate if no changes occur in the examples or Usage Guide).
 
 ### 6. Schema Upgrades
 
-1. If the checkbox is enabled then
+1. If the checkbox is **enabled** then
     1. default schema upgrade resources are created if they do not exist (JOLT instructions to change the record kind to
        the next version). Manually overwritten JOLT instructions are kept;
     2. the schema update resources are tested and the resulting upgraded record is validated against the (new) schema.
     3. Reference-value look-up tables are created for lists, which contain deprecated values and superseded values.
-2. If disabled, then this step is skipped.
+2. If **disabled**, then this step is skipped.
 
 ---
 
@@ -190,6 +209,7 @@ run `python Examples.py -v <file-to-validate.json>`.
 Back to the [TOC](#TOC)
 
 # Menubar 
+
 ## Functions
 
 ![OsduSchemaComposer App Functions](_illustrations/OsduSchemaComposer-Functions.png)
@@ -294,7 +314,7 @@ The CRS Catalog manifest generation consists of
 
 Back to the [TOC](#TOC)
 
-# Environment Variables (only for standalone usage)
+# Environment Variables (only when scripts standalone)
 
 | Environment Variable Name | Description                                                                                                                                      |
 |---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -315,7 +335,8 @@ Back to the [TOC](#TOC)
 | Invalid entity type schema in {path}.                                                                                                             | Abort: The `$id` is missing or the schema is not a JSON dictionary. The path is given.                                                                                                                                                 |
 | Error: entities must not exist in multiple folders.                                                                                               | Abort: An entity with same name is found in different group-type folders.                                                                                                                                                              |
 | Error: workbook with unevaluated formulas: open in Excel and save the file.                                                                       | Abort: the proposal workbook contains unevaluated formulas. To fix, open the workbook in Excel and save it in place. This evaluates the formulas and makes the data parsable.                                                          |
-| Error: empty property name.                                                                                                                       | Abort: a property name is empty, which is not allowed.                                                                                                                                                                                 |
+| Error: empty property name.                                                                                                                       | Abort: a property name is empty or not a string, which is not allowed.                                                                                                                                                                 |
+| Error: {name} is a reserved name and cannot be used as property name.                                                                             | Abort: the property name is matching one of the reserved names, e.g., 'VirtualProperties', 'AssociatedIdentities' (defined as `Constants.RESERVED_PROPERTY_NAMES`).                                                                    |
 | Error: Unable to derive the value type for the array property "{PropertyName}"                                                                    | In the Proposal workbook row defining the property {PropertyName}, the cell containing the array value type is empty. Most likely the formula copying the value from the original proposal cells is corrupted or missing.              | 
 | **Non Fatal Errors or Warnings**                                                                                                                  |                                                                                                                                                                                                                                        |
 | Warning: the workbook {path} does not contain the (hidden) {validation} sheet.                                                                    | The workbook does not contain the required 'Validation' sheet containing the values to validate against.                                                                                                                               |
@@ -343,10 +364,17 @@ Back to the [TOC](#TOC)
 | Warning: Mismatch in name {proposal-workbook}.xlsx versus {schema-name}.json                                                                      | Warning that the proposal workbook name produces schemas with a different name, which makes it difficult to trace the schemas back to the workbook. Recommended: EntityName.1.2.3 where 1 is major, 2 is minor and 3 is patch version. |
 | Warning: Mismatch in group-type/folder {folder} ({proposal-workbook}.xlsx) versus {folder} ({schema-name}.json)                                   | Warning that the proposal is assigned to one group-type/folder while the produced schema is generated in another group-type/folder. Recommended: The workbook is located in the same folder name as the generated schema.              |
 | Warning for {proposal-workbook, sheet}: Incomplete relationship, only one of "Related Object" and "RO Group Type" is populated for {PropertyName} | Warning - the property may have been intended as a relationship but at the moment it is just a string property because one of the relationship declarators are empty.                                                                  |
+| Error: record id ending with a dot {{entity-name}} id="{{record-id}}"                                                                             | A record id with a trailing dot or period ("`.`") is not supported by Azure and should be avoided (since M23).                                                                                                                         |
+| Inconsistent group-type in {{group-type}}\{{entity}}.1.0.0.xlsx and Group Type cell: {{cell-group-type}}                                          | The folder and the main sheet's group-type definition contradict each other.                                                                                                                                                           |
+| Error (critical): {{group_type}} {{entity_type}} in cell {{cell}}: {{cell.value}}.                                                                | The workbook formula to compute the cell value is broken. This is a critical error and must be fixed. Even if the row is marked as "Deferred" or "Rejected" - the errors must be fixed.                                                |
+| Error: Creating SchemaToIndexSchema.json failed.                                                                                                  | This resource is dedicated to indexer service consumption. Either the DependencyAndRelationships.json is faulty and/or no `reference-data--ReferenceDataIndexTemplate` schema was found.                                               |
 
 Back to the [TOC](#TOC)
 
 # Schema Composition Sequence
+
+This sequence diagram is describing just the initial step of the schema generation.
+
 ![Successful sequence diagram for the script](_illustrations/OsduSchemaComposer.png) 
  
 Back to the [TOC](#TOC)

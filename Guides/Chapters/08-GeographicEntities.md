@@ -37,7 +37,7 @@ these objects to have a geographic polygon for mapping.
 ## 8.2 Geographic Reference Data
 
 Many of the geographic entities have a property type to categorize them.
-The [`reference-data--GeoPoliticalEntityType`](../../E-R/reference-data/GeoPoliticalEntityType.1.0.0.md#reference-values-for-geopoliticalentitytype100)
+The [`reference-data--GeoPoliticalEntityType`](../../E-R/reference-data/GeoPoliticalEntityType.1.0.0.md#reference-values-for-geopoliticalentitytype)
 offers a number of codes. The governance is OPEN, meaning that operators can extend the list.
 
 ## 8.3 GeoContexts
@@ -46,6 +46,18 @@ When an area name is referenced by an object, it will usually be through the `da
 references an object in one of the geographic master data entities. A wellbore, for instance, may be identified as
 located in a certain prospect, concession, play, basin, country, county, and so on. No rules have been established about
 what this list should include, though most would agree that it should minimally include a country.
+
+[AbstractMaster](../../E-R/abstract/AbstractMaster.1.2.0.md)
+and [AbstractWorkProductComponent](../../E-R/abstract/AbstractWorkProductComponent.1.1.0.md) both include an array
+of [AbstractGeoContext](../../E-R/abstract/AbstractGeoContext.1.0.0.md), which means that alle master-data and
+work-product-component group-type records can be associated with geographic contexts.
+
+Some pitfalls, described in [Appendix E 1.3 GeoContexts](94-KnownIssues.md#appendix-e13-geocontexts), are present. The
+recommendation to treat the discriminator property `GeoTypeID` and one of
+the `GeoPoliticalEntityID`, `BasinID`, `FieldID`, `PlayID` or `ProspectID` as mandatory properties can avoid schema
+validation errors and enable the expected search use cases by specific `GeoTypeID` values and/or geographic master-data
+like, e.g., a country.
+
 
 ---
 

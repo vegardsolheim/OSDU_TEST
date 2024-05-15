@@ -1,5 +1,6 @@
 import contextlib
 import os
+import re
 import copy
 from typing import Tuple, Union
 
@@ -20,10 +21,13 @@ class Constants(object):
     ALL_OF = 'allOf'
     ONE_OF = 'oneOf'
     ANY_OF = 'anyOf'
+    ALL_ONE_ANY_OF = [ALL_OF, ONE_OF, ANY_OF]
     TYPE = 'type'
     OBJECT = 'object'
     ARRAY = 'array'
     BASE_TYPES = [STRING, INTEGER, NUMBER, BOOLEAN]
+    # Keep below up to date with Schema Usage Guide Appendix "Reserved Property Names":
+    RESERVED_PROPERTY_NAMES = ['VirtualProperties', 'AssociatedIdentities']
     FORMAT = 'format'
     EXAMPLE = 'example'
     PROPERTIES = 'properties'
@@ -46,26 +50,33 @@ class Constants(object):
     SCRIPTS_TEMPLATES_FOLDER = ['Templates', '_TemplatesUsedByScripts']
     GENERATED_FOLDER = ['Generated']
     AUTHORING_FOLDER = ['Authoring']
+    PUBLISHED_FOLDER = ['Published']
     PROPOSALS_FOLDER = ['Proposals']
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
+    # Reference Value Workbook Cell Tags:
+    UNPACK_JSON = 'UNPACK_JSON:'
+    UNPACK_LOOK_UP_JSON = 'UNPACK_LOOKUP_JSON:'
     SCRIPTS = 'Scripts'
     REFERENCE_VALUES = 'ReferenceValues'
     REFERENCE_VALUES_REPO = os.path.join(SCHEMA_ROOT, REFERENCE_VALUES)
     REFERENCE_VALUES_RESOURCES = 'Resources'
+    REFERENCE_DATA_WITHOUT_VALUES = ['IndexPropertyPathConfiguration', 'QualityDataRuleSet']
     WORKED_EXAMPLES_FOLDER = ['Examples', 'WorkedExamples']
     WORKED_EXAMPLES_GUIDE_FOLDER = [*WORKED_EXAMPLES_FOLDER, '_Guide']
     MIGRATION_FOLDER = ['Guides', 'MigrationGuides']
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
+    FRAGMENT_RELATIONS = 'FragmentRelations'
     CHANGE_REPORTS_FOLDER = '_ChangeReports'
     CHANGE_REPORT_PREFIX = 'ChangeReport'
     GEO_JSON_FEATURES = 'features'
     GEO_JSON_OSDU_PROPERTIES = 'GeoJsonWithOsduProperties'
     ANY_CRS_GEO_JSON_OSDU_PROPERTIES = 'AnyCrsGeoJsonWithOsduProperties'
     RESOURCES = 'AbstractSystemProperties.1.0.0.json'
-    COMMON_RESOURCES = {D_REF: '../abstract/AbstractCommonResources.1.0.0.json'}
+    COMMON_RESOURCES_NAME = 'AbstractCommonResources.1.0.0'
+    COMMON_RESOURCES = {D_REF: f'../abstract/{COMMON_RESOURCES_NAME}.json'}
     LICENSE_TEXT = 'License.txt'
     SLIM_MASTER_TYPES = ['ReferencePoint', 'ChainedReferencePoint']
     LICENSE_KEY = 'x-osdu-license'
@@ -122,17 +133,22 @@ class Constants(object):
     SUPERSEDED_BY = 'superseded_by'
     SUPERSEDED_BY_LATEST = 'superseded_by_latest'
     SCHEMA_STATUS_SETTINGS = 'SchemaStatus.json'
+    SCHEMA_TO_INDEX_SCHEMA = 'SchemaToIndexSchema.json'
+    PROPOSAL_TEMPLATE_JSON = 'Proposals_Template.json'
+    TO_SKIP_IN_GENERATED = [SCHEMA_STATUS_SETTINGS, SCHEMA_TO_INDEX_SCHEMA, PROPOSAL_TEMPLATE_JSON]
     TYPE_MANIFESTS = '{}.Manifests.json'
     REFERENCE_VALUES_FOLDER = ['Generated', 'reference-values']
     DICTIONARY_EXT = '.dictionary'
     DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
     DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
     SPELLING_ERROR_REPORT = 'osdu-spelling-error-report.txt'
+    INDIVIDUAL_PROPERTIES = 'IndividualProperties'
     EXTENSION_PROPERTIES = 'ExtensionProperties'
     STRING_FORMATS = ['date-time', 'date', 'time', 'email', 'idn-email', 'hostname', 'idn-hostname', 'ipv4', 'ipv6',
                       'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
                       'relative-json-pointer', 'regex']
     HASH_DEFINITIONS = '#/definitions/'
+    DEFINITIONS = 'definitions'
     SRN_NAMESPACE_PREFIX = 'namespace'
     SRN_NAMESPACE_PREFIX_P = '^[\\w\\-\\.]+'
     SLASH_SEPARATOR = '\\-\\-'
@@ -147,11 +163,15 @@ class Constants(object):
     ANY_KIND_PATTERN_OPT_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$'
     ANY_KIND_PATTERN_MAJ_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.$'
     ANY_REFERENCE_DATA_KIND = '^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:([0-9]+)?(.[0-9]+)?(.[0-9]+)?$'
+    ANY_REFERENCE_DATA_RECORD_ID = '^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$'
+    __KIND_PATTERN_RE = re.compile(r'^([\w\-\.]+):([\w\-\.]+):([\w\-\.]+):([0-9]+)\.([0-9]+)\.([0-9]+)$')
+    __FILE_PATTERN_RE = re.compile(r'^([\w\-\.]+).([0-9]+)\.([0-9]+)\.([0-9]+)$')
     WILDCARD = '*'
     CARDINALITY_MANY = WILDCARD
     SURROGATE_KEY = '(surrogate-key:.+|'
     ANY_NUMBER_PATTERN = '^[0-9]+$'
     ANY_RECORD_ID_PATTERN = ':'.join([SRN_NAMESPACE_PREFIX_P, ANY_ENTITY_PATTERN, ANY_PATTERN, ANY_VERSION_OR_NONE])
+    ANY_RECORD_ID_COMPILED = re.compile(ANY_RECORD_ID_PATTERN)
     GROUP_TYPE_LABEL = 'GroupType'
     ENTITY_TYPE_LABEL = 'EntityType'
     SIDE_CAR_TO_REF = 'SideCarToPropertyName'
@@ -173,6 +193,7 @@ class Constants(object):
         '{{ISO_3166_ALPHA_2_CODE}}']  # same as in reference-values repository (ManifestGenerator.py)
     MANIFEST_NAMESPACE = 'osdu'  # Namespace or authority
     WKS = 'wks'
+    OSDU_WKS = f'{MANIFEST_NAMESPACE}:{WKS}:'
     MANIFEST_SRN_NAMESPACE = '{{NAMESPACE}}'  # same as in reference-values repository (ManifestGenerator.py)
     DEFAULT_AUTHORITY = ['OSDU']
     DEFAULT_SRN_NAMESPACE = 'namespace'
@@ -230,6 +251,10 @@ class Constants(object):
     # exceptional reference-value workbook
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     ALL_REFERENCE_VALUES_WB = 'AllReferenceValues.xlsx'
+    ALL_REFERENCE_VALUES_WB_PATH = str(os.path.join(SCHEMA_ROOT, REFERENCE_VALUES, *MANIFESTS_FOLDER,
+                                                    ALL_REFERENCE_VALUES_WB))
+    ALL_ENTITIES_PROPERTIES_WB = 'AllEntitiesProperties.xlsx'
+    ALL_ENTITIES_PROPERTIES_WB_PATH = str(os.path.join(SCHEMA_ROOT, *ER_FOLDER, ALL_ENTITIES_PROPERTIES_WB))
     # Exception property names
     JOLT_CONFIGURATIONS = 'JoltConfigurations'
     EXPECTED = 'ExpectedResults'
@@ -246,7 +271,13 @@ class Constants(object):
     LOAD_SEQUENCE = 'load_sequence.1.0.0.json'  # schema registration resource file - containing all schemas
     REPORT_COLUMNS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description', 'Pattern',
                       'Format', 'Frame of Reference', 'Indexing hint', 'Derived', 'Natural key', 'Example']
-
+    # Milestone related constants
+    MILESTONE_STATE_FILE = os.path.join(SCHEMA_ROOT, '_doc','_MilestoneSettings.json')
+    MILESTONE_TYPES = ['Incremental Milestone', 'Platform Milestone']
+    MILESTONE_STATE = {}
+    MILESTONE_NEXT_NAME = ''
+    MILESTONE_NEXT_TAG = ''
+    MILESTONE_LAST_DATE = ''
 
     @staticmethod
     def create_virtual_property_structure(p_type: str, priority: list) -> dict:
@@ -262,7 +293,8 @@ class Constants(object):
 
     @staticmethod
     def skip_this(entity: str) -> bool:
-        return entity.startswith('ProposalTest') or entity in {'SchemaStatus', 'Proposals_Template'}
+        return (entity.startswith('ProposalTest') or
+                f'{entity}{Constants.JSON_EXTENSION}' in Constants.TO_SKIP_IN_GENERATED)
 
     @staticmethod
     def create_pattern(group_type: str, entity_type: str) -> str:
@@ -284,7 +316,18 @@ class Constants(object):
         return fmt.format(type_expression)
 
     @staticmethod
-    def unpack_pattern(in_pattern: str) -> Tuple[list, list]:
+    def unpack_pattern_to_type_list(in_pattern: Union[str, None]) -> list[str]:
+        """Given a regex pattern string or None :return a list of group-type--EntityType list"""
+        group_types, entity_types = Constants.unpack_pattern(in_pattern)
+        result = []
+        for i, gt in enumerate(group_types):
+            result.append(f'{gt}{Constants.SEPARATOR_UNESCAPED}{entity_types[i]}')
+        return result
+
+    @staticmethod
+    def unpack_pattern(in_pattern: Union[str, None]) -> Tuple[list, list]:
+        """in_patter None or pattern
+        :returns Tuple[group_types[], entity_types[]] or empty lists"""
         group_types = []
         entity_types = []
         if in_pattern is None or in_pattern in [Constants.ANY_KIND_PATTERN,
@@ -497,35 +540,82 @@ class Constants(object):
 
     @staticmethod
     def entity_name_from_entity_version(entity_version: str) -> str:
-        parts = entity_version.split('.')
+        parts = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1].split('.')
         return '.'.join(parts[:-3]) if len(parts) > 3 else entity_version
 
     @staticmethod
+    def kind_to_entity_name(kind: str) -> str:
+        if matches := Constants.__KIND_PATTERN_RE.findall(kind):
+            if len(matches[0]) == 6:
+                return matches[0][2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        return ''
+
+    @staticmethod
+    def kind_to_entity_dependency_key(kind: str) -> str:
+        if matches := Constants.__KIND_PATTERN_RE.findall(kind):
+            et = matches[0][2]
+            gt = '' if Constants.SEPARATOR_UNESCAPED in et else f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}'
+            rest = '.'.join(matches[0][2:])
+            return f'{gt}{rest}'
+        return ''
+
+    @staticmethod
+    def kind_from_entity_version(entity_version: str) -> str:
+        """given a key into the EntityDependencies dictionary :return the corresponding schema kind or '' on error"""
+        evp = entity_version.split(Constants.SEPARATOR_UNESCAPED, maxsplit=1)
+        path = os.path.sep.join(evp)
+        if not path.endswith(Constants.JSON_EXTENSION):
+            path += Constants.JSON_EXTENSION
+        return Constants.__entity_or_kind(path, 'kind')
+
+    @staticmethod
     def entity_version_from_kind(kind: str) -> str:
+        """given a kind, return the semantic versioned entity-name (without group-type) in file name notation
+        (: replaced by .)"""
+        if matches := Constants.__KIND_PATTERN_RE.findall(kind):
+            if len(matches[0]) == 6:
+                return '.'.join(matches[0][2:]).split(Constants.SEPARATOR_UNESCAPED)[-1]
         entity_type = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         version = kind.split(':')[3]
         return f'{entity_type}.{version}'
 
     @staticmethod
-    def kind_from_file_path(path: str) -> str:
+    def kind_to_parts(kind: str) -> Tuple[str, str, str, str, str, str]:
+        """split a kind into schema-authority, schema-kind, group-type--EntityType, major, minor, patch.
+        If the kind is not recognized 6 empty strings are returned"""
+        if matches := Constants.__KIND_PATTERN_RE.findall(kind):
+            if len(matches[0]) == 6:
+                return matches[0][0], matches[0][1], matches[0][2], matches[0][3], matches[0][4], matches[0][5]
+        return '', '', '', '', '', ''
+
+    @staticmethod
+    def path_to_kind(path: str) -> str:
+        """kind means 'osdu:wks:group-type--EntityType:SemVersion';
+         path must have a file extension and at least have the next directory included in the path.
+         On error, an empty string is returned"""
         return Constants.__entity_or_kind(path, 'kind')
 
     @staticmethod
-    def entity_from_file_path(path: str) -> str:
-        """entity means group-type--EntityType.SemVersion path must have a file extension"""
+    def path_to_entity_dependency_key(path: str) -> str:
+        """entity_dependency_key means 'group-type--EntityType.SemVersion';
+         path must have a file extension and at least have the next directory included in the path.
+         On error, an empty string is returned"""
         return Constants.__entity_or_kind(path, 'entity')
 
     @staticmethod
     def __entity_or_kind(path: str, what: str) -> str:
         sep = ':' if what == 'kind' else '.'
-        pfx = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:' if what == 'kind' else ''
+        pfx = f'{Constants.OSDU_WKS}' if what == 'kind' else ''
         base_name = os.path.splitext(os.path.basename(path))[0]
-        en = '.'.join(base_name.split('.')[:-3])
-        sv = '.'.join(base_name.split('.')[-3:])
-        gt = os.path.basename(os.path.dirname(path))
-        gt = gt if gt in [*Constants.GROUP_TYPES, Constants.ABSTRACT] else Constants.REFERENCE_DATA_GROUP_TYPE  # for reference-value manifests
-        et = en if gt == Constants.ABSTRACT and what == 'kind' else f'{gt}{Constants.SEPARATOR_UNESCAPED}{en}'
-        return f'{pfx}{et}{sep}{sv}'
+        if matches := Constants.__FILE_PATTERN_RE.findall(base_name):
+            if len(matches[0]) == 4:
+                en = matches[0][0]
+                sv = '.'.join(matches[0][1:])
+                gt = os.path.basename(os.path.dirname(path))
+                if gt in [*Constants.GROUP_TYPES, Constants.ABSTRACT, Constants.MANIFEST]:
+                    et = en if gt == Constants.ABSTRACT and what == 'kind' else f'{gt}{Constants.SEPARATOR_UNESCAPED}{en}'
+                    return f'{pfx}{et}{sep}{sv}'
+        return ''
 
     @staticmethod
     def major_version_from_kind(kind: str) -> str:
@@ -537,6 +627,8 @@ class Constants(object):
     def doc_abstractions() -> dict:
         abstractions = copy.deepcopy(Constants.ABSTRACTIONS)
         abstractions['AbstractMaster'] = 'MasterData'
+        abstractions['AbstractWorkProductComponent'] = 'WorkProductComponent'
+        abstractions['AbstractCommonResources'] = 'CommonResources'
         return abstractions
 
     @staticmethod
@@ -545,7 +637,7 @@ class Constants(object):
         return Constants.GENERIC + name
 
     @staticmethod
-    def     generic_group_type_entity_names() -> list[str]:
+    def generic_group_type_entity_names() -> list[str]:
         return [Constants.make_generic_group_type_entity_name(gt) for gt in [Constants.MASTER_DATA_GROUP_TYPE,
                                                                              Constants.DATASET_DATA_GROUP_TYPE,
                                                                              Constants.REFERENCE_DATA_GROUP_TYPE,
@@ -553,11 +645,40 @@ class Constants(object):
                                                                              Constants.WPC_GROUP_TYPE]]
 
     @staticmethod
+    def is_generic_entity_type(kind_or_entity_name: str) -> bool:
+        if ':' in kind_or_entity_name:
+            entity_name = Constants.kind_to_entity_name(kind_or_entity_name)
+        else:
+            entity_name = Constants.entity_name_from_entity_version(kind_or_entity_name)
+        return entity_name in Constants.generic_group_type_entity_names()
+
+    @staticmethod
     def get_proposal_path(path: str) -> Union[str, None]:
         if path.endswith(Constants.EXCEL_EXTENSION):
             return path  # we are done
         base_name = os.path.splitext(os.path.basename(path))[0]
         group_type = os.path.basename(os.path.dirname(path))
-        xls_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, group_type,
-                                f'{base_name}{Constants.EXCEL_EXTENSION}')
+        xls_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, group_type,
+                                    f'{base_name}{Constants.EXCEL_EXTENSION}'))
         return xls_path if os.path.isfile(xls_path) else None
+
+    @staticmethod
+    def extract_side_car_info(schema: dict) -> list:
+        sc = schema.get(Constants.X_SIDE_CAR)
+        if isinstance(sc, list):
+            for sci in sc:
+                if Constants.GROUP_TYPE_LABEL not in sci:
+                    sci[Constants.GROUP_TYPE_LABEL] = Constants.ANY_GROUP
+                if Constants.ENTITY_TYPE_LABEL not in sci:
+                    sci[Constants.ENTITY_TYPE_LABEL] = Constants.ANY_OBJECT
+            return sc
+        elif isinstance(sc, str) and sc.count(':') >= 3:
+            side_car_type = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            side_car_gty = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+            element = {Constants.GROUP_TYPE_LABEL: side_car_gty}
+            if side_car_type != Constants.ANY_OBJECT:
+                element[Constants.ENTITY_TYPE_LABEL] = side_car_type
+            return [element]
+
+
+

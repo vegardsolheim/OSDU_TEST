@@ -1,0 +1,136 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
+    packageStyle rectangle
+}
+package "StimulationStage Outgoing Relationships View" <<rectangle>>
+{
+class "<size:48>StimulationStage</size>" as StimulationStage <<work-product-component>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "LineageAssertions[]" <<nested array>>
+"StimulationStage" *-- "*" "LineageAssertions[]"
+"LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
+class "AnyDataset" <<dataset>>
+abstract "Artefacts[]" <<nested array>>
+"StimulationStage" *-- "*" "Artefacts[]"
+"Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
+"StimulationStage" --> "*" "AnyDataset" : "Datasets[]"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"StimulationStage" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "HoleSection" <<master-data>>
+"StimulationStage" --> "1" "HoleSection" : "HoleSectionID"
+class "Organisation" <<master-data>>
+abstract "JobStep[]" <<nested array>>
+"StimulationStage" *-- "*" "JobStep[]"
+abstract "Fluid" <<nested>>
+"JobStep[]" *-- "1" "Fluid"
+"Fluid" --> "1" "Organisation" : "SupplierID"
+abstract "NameAliases[]" <<nested array>>
+"StimulationStage" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"StimulationStage" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+class "PerforationInterval" <<master-data>>
+"StimulationStage" --> "*" "PerforationInterval" : "PerforationSet[]"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Reservoir" <<master-data>>
+"StimulationStage" --> "1" "Reservoir" : "ReservoirID"
+class "ReservoirSegment" <<master-data>>
+"StimulationStage" --> "1" "ReservoirSegment" : "ReservoirSegmentID"
+class "WellActivity" <<master-data>>
+"StimulationStage" --> "1" "WellActivity" : "WellActivityID"
+class "Wellbore" <<master-data>>
+"StimulationStage" --> "1" "Wellbore" : "WellboreID"
+class "DataQuality" <<work-product-component>>
+abstract "AcceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
+"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+abstract "UnacceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
+"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "StimulationJob" <<work-product-component>>
+"StimulationStage" --> "1" "StimulationJob" : "StimulationJobID"
+class "WellFluidsReport" <<work-product-component>>
+"JobStep[]" --> "1" "WellFluidsReport" : "FluidReportID"
+class "WellLog" <<work-product-component>>
+"StimulationStage" --> "*" "WellLog" : "WellLog[]"
+class "WellboreMarkerSet" <<work-product-component>>
+"StimulationStage" --> "1" "WellboreMarkerSet" : "WellboreMarketSetID"
+
+class "Reference Data Relationships" <<reference-data>> {
+"data.Diversion.DiversionMethodID" → StimJobDiversionMethod
+==
+"data.FlowPath.FlowPathTypeID" → StimFlowPathType
+==
+"data.JobStep[].BHMaterialUsedRateAvg[].MaterialKindID" → StimMaterialType
+==
+"data.JobStep[].BHMaterialUsedRateEnd[].MaterialKindID" → StimMaterialType
+==
+"data.JobStep[].BHMaterialUsedRateStart[].MaterialKindID" → StimMaterialType
+==
+"data.JobStep[].Fluid.AdditiveConcentration[].MaterialKindID" → StimMaterialType
+==
+"data.JobStep[].Fluid.FluidTypeID" → StimJobFluidType
+==
+"data.JobStep[].JobStepTypeID" → StimJobStepType
+==
+"data.JobStep[].MaterialUsedRateAvg[].MaterialKindID" → StimMaterialType
+==
+"data.JobStep[].MaterialUsedRateEnd[].MaterialKindID" → StimMaterialType
+==
+"data.JobStep[].MaterialUsedRateMax[].MaterialKindID" → StimMaterialType
+==
+"data.JobStep[].MaterialUsedRateStart[].MaterialKindID" → StimMaterialType
+==
+"data.JobStep[].MaterialUsed[].MaterialKindID" → StimMaterialType
+==
+"data.LithostratigraphicID" → LithoStratigraphy
+==
+"data.MaterialUsageRateMax[].MaterialKindID" → StimMaterialType
+==
+"data.MaterialUsage[].MaterialKindID" → StimMaterialType
+==
+"data.PumpDiagnosticSession[].FluidEfficiencyTest[].AnalysisMethodID" → StimFETestAnalysisMethod
+}
+"StimulationStage" .up.> "Reference Data Relationships"
+abstract "AbstractCommonResources" <<Abstraction>>
+"StimulationStage" -right-|>  "AbstractCommonResources"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"StimulationStage" -right-|>  "AbstractWPCGroupType"
+abstract "AbstractWorkProductComponent" <<Abstraction>>
+"StimulationStage" -right-|>  "AbstractWorkProductComponent"
+}
+@enduml

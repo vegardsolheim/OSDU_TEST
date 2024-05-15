@@ -77,12 +77,15 @@ A list of alternative names for an object.  The preferred name is in a separate,
 | Included by | [Basin.1.2.0](../master-data/Basin.1.2.0.md) | BasinNameAliases[] | many (as array) | Deprecated |
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | FieldNameAliases[] | many (as array) | Deprecated |
 | Included by | [Field.1.1.0](../master-data/Field.1.1.0.md) | FieldNameAliases[] | many (as array) | Deprecated |
+| Included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | data.NameAliases[] | many (as array) |  |
+| Included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | data.NameAlias[] | many (as array) |  |
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | GeoPoliticalEntityNameAliases[] | many (as array) | Deprecated |
 | Included by | [GeoPoliticalEntity.1.1.0](../master-data/GeoPoliticalEntity.1.1.0.md) | GeoPoliticalEntityNameAliases[] | many (as array) | Deprecated |
 | Included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | OrganisationNameAliases[] | many (as array) | Deprecated |
 | Included by | [Organisation.1.1.0](../master-data/Organisation.1.1.0.md) | OrganisationNameAliases[] | many (as array) | Deprecated |
 | Included by | [Organisation.1.2.0](../master-data/Organisation.1.2.0.md) | OrganisationNameAliases[] | many (as array) | Deprecated |
-| Included by | [PhysicalMedia.1.0.0](../dataset/PhysicalMedia.1.0.0.md) | NameAliases[] | many (as array) |  |
+| Included by | [PhysicalMedia.1.0.0](../dataset/PhysicalMedia.1.0.0.md) | DatasetProperties.NameAliases[] | many (as array) |  |
+| Included by | [PhysicalMedia.1.0.1](../dataset/PhysicalMedia.1.0.1.md) | DatasetProperties.NameAliases[] | many (as array) |  |
 | Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayNameAliases[] | many (as array) | Deprecated |
 | Included by | [Play.1.1.0](../master-data/Play.1.1.0.md) | PlayNameAliases[] | many (as array) | Deprecated |
 | Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectNameAliases[] | many (as array) | Deprecated |

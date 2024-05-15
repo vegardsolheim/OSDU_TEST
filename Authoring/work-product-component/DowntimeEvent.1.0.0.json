@@ -1,0 +1,144 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/DowntimeEvent.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Downtime Event",
+  "description": "A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name of this downtime event."
+        },
+        "ReportingEntityID": {
+          "type": "string",
+          "title": "Reporting Entity",
+          "description": "Reporting entity which provides the reference to the master entity the downtime event occurred at.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-Field|master-data\\-\\-Reservoir|master-data\\-\\-ReservoirSegment|master-data\\-\\-Well|master-data\\-\\-Wellbore|master-data\\-\\-IsolatedInterval|master-data\\-\\-WellboreOpening):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "EventStartTime": {
+          "type": "string",
+          "title": "Event Start Time",
+          "description": "The date and time the downtime event began",
+          "format": "date",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "EventEndTime": {
+          "type": "string",
+          "title": "Event End Time",
+          "description": "The date and time the downtime event ended",
+          "format": "date",
+          "x-osdu-frame-of-reference": "DateTime",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "DowntimeComponentID": {
+          "type": "string",
+          "title": "Downtime Component",
+          "description": "Identifies the \"Where\" condition of the downtime event; i.e. which component of the system was affected? The downtime component values are further sorted into Surface and Subsurface components",
+          "example": "namespace:reference-data--DowntimeComponentType:S_COMP_GAS:",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DowntimeComponentType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "DowntimeReasonID": {
+          "type": "string",
+          "title": "Downtime Reason",
+          "description": "Identifies the \"What\" condition of the downtime event; i.e. what general type of activity or issue was involved? The downtime reason codes are grouped into Planned and Unplanned categories",
+          "example": "namespace:reference-data--DowntimeReasonType:10_OPTIMIZE:",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DowntimeReasonType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "DowntimeReasonDetailID": {
+          "type": "string",
+          "title": "Downtime Reason Detail",
+          "description": "Identifies the \"Why\" condition of the downtime event; i.e. why did it occur? These are the basic reasons for, or causes of the event",
+          "example": "namespace:reference-data--DowntimeReasonDetailType:CAPACITY:",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DowntimeReasonDetailType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "EquipmentIdentifier": {
+          "type": "string",
+          "title": "Equipment Identifier",
+          "description": "The identifier of the piece of equipment that caused the downtime. This is an identifier to an external system, not an OSDU resource.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "WorkOrderIdentifier": {
+          "type": "string",
+          "title": "Work Order Identifier",
+          "description": "The identifier of a work order which is associated with an event caused by a piece of equipment. This is an identifier to an external system, not an OSDU resource.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
+        "ParentDowntimeEventID": {
+          "type": "string",
+          "title": "Parent Downtime Event",
+          "description": "If there is a parent downtime event which has caused this event (e.g. a production processing facility is down, causing downtime for connected wells), then this attribute specifies the unique identifier of the entity associated with the parent event. If there is no parent event then this value is null",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "OSDU data platform",
+          "x-osdu-attribution-revision": "Evergreen",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-DowntimeEvent:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "DownTimeTypeID": {
+          "type": "string",
+          "title": "Down Time Type ID",
+          "description": "Identifier of the record that specifies the loss caused by this event, or the type of the down time event is Planned, Unplanned or External.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DownTimeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "EventStatusID": {
+          "type": "string",
+          "title": "Event Status ID",
+          "description": "Identifier of the record that specifies the event status, such as is suspended'' or complete''.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DowntimeEventStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      },
+      "required": [
+        "ReportingEntityID",
+        "EventStartTime"
+      ]
+    }
+  ]
+}

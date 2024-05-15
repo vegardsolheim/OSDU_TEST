@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 37 reference-value lists provide migration configurations:
+In total 41 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -13,6 +13,8 @@ In total 37 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--ConventionalCoreType](Configurations/ConventionalCoreType.json) | 2 |
 | [osdu:wks:reference-data--CorePreservationType](Configurations/CorePreservationType.json) | 7 |
 | [osdu:wks:reference-data--DrillingReasonType](Configurations/DrillingReasonType.json) | 8 |
+| [osdu:wks:reference-data--FacetRole](Configurations/FacetRole.json) | 16 |
+| [osdu:wks:reference-data--FluidContactType](Configurations/FluidContactType.json) | 1 |
 | [osdu:wks:reference-data--FluidRole](Configurations/FluidRole.json) | 11 |
 | [osdu:wks:reference-data--FluidType](Configurations/FluidType.json) | 27 |
 | [osdu:wks:reference-data--GeoPoliticalEntityType](Configurations/GeoPoliticalEntityType.json) | 1 |
@@ -26,6 +28,7 @@ In total 37 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--ResourceCurationStatus](Configurations/ResourceCurationStatus.json) | 3 |
 | [osdu:wks:reference-data--ResourceLifecycleStatus](Configurations/ResourceLifecycleStatus.json) | 5 |
 | [osdu:wks:reference-data--ResourceSecurityClassification](Configurations/ResourceSecurityClassification.json) | 2 |
+| [osdu:wks:reference-data--SampleAnalysisType](Configurations/SampleAnalysisType.json) | 1 |
 | [osdu:wks:reference-data--SampleOrientationType](Configurations/SampleOrientationType.json) | 1 |
 | [osdu:wks:reference-data--SeismicEnergySourceType](Configurations/SeismicEnergySourceType.json) | 4 |
 | [osdu:wks:reference-data--SeismicFaultType](Configurations/SeismicFaultType.json) | 1 |
@@ -34,10 +37,11 @@ In total 37 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--SeismicPickingType](Configurations/SeismicPickingType.json) | 3 |
 | [osdu:wks:reference-data--SeismicWaveType](Configurations/SeismicWaveType.json) | 5 |
 | [osdu:wks:reference-data--SidewallCoreType](Configurations/SidewallCoreType.json) | 2 |
-| [osdu:wks:reference-data--StandardsOrganisation](Configurations/StandardsOrganisation.json) | 1 |
+| [osdu:wks:reference-data--StratigraphicColumnRankUnitType](Configurations/StratigraphicColumnRankUnitType.json) | 4 |
 | [osdu:wks:reference-data--VelocityAnalysisMethod](Configurations/VelocityAnalysisMethod.json) | 1 |
 | [osdu:wks:reference-data--VelocityType](Configurations/VelocityType.json) | 2 |
 | [osdu:wks:reference-data--VerticalMeasurementPath](Configurations/VerticalMeasurementPath.json) | 3 |
 | [osdu:wks:reference-data--VerticalMeasurementType](Configurations/VerticalMeasurementType.json) | 25 |
+| [osdu:wks:reference-data--WellboreOpeningType](Configurations/WellboreOpeningType.json) | 3 |
 | [osdu:wks:reference-data--WellboreTrajectoryType](Configurations/WellboreTrajectoryType.json) | 1 |
 | [osdu:wks:reference-data--WellProductType](Configurations/WellProductType.json) | 7 |

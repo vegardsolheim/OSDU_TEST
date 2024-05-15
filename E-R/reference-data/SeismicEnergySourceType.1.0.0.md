@@ -26,6 +26,16 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 
 ## Outgoing Relationships for SeismicEnergySourceType
 
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
+
 ![SeismicEnergySourceType](../_diagrams/reference-data/SeismicEnergySourceType.1.0.0.png)
 
 
@@ -119,41 +129,40 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for SeismicEnergySourceType.1.0.1
+# Reference Values for SeismicEnergySourceType
 
-* **Note:** The example records refer to a newer schema version SeismicEnergySourceType.1.0.1.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`.
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Energy Source Type**", PPDM Table Name "**R_SEIS_ENERGY_TYPE**"
-  * [PPDM Association "Seismic_Energy_Source_Type" URL _(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Energy_Source_Type)
 * The table below shows all 23 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [SeismicEnergySourceType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicEnergySourceType.1.0.1.json).
+* Link to the full reference value manifest for &rarr; [SeismicEnergySourceType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicEnergySourceType.1.json).
 
 |`id` with prefix `namespace:reference-data--SeismicEnergySourceType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|NameAlias|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AirGun.Cage|AirGun.Cage|Cage|-|An air gun in a perforated steel cage to reduce the bubble effect.|https://wiki.seg.org/wiki/Dictionary:Cage|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|AirGun.GasGun|AirGun.GasGun|Gas gun|-|A seismic energy source in which a mixture of propane or butane with oxygen or air is exploded under the water.|https://wiki.seg.org/wiki/Dictionary:Gas_exploder|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Gas&nbsp;exploder",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
-|AirGun.MiniShallowAirGun|AirGun.MiniShallowAirGun|Mini-shallow air gun|-|An air gun designed for shallow exploration.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|AirGun|AirGun|Air gun|-|Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology.|https://wiki.seg.org/wiki/Air_Gun|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|Airgun|~~Airgun~~|~~Air gun~~|~~-~~|~~DEPRECATED: Please use Code=&quot;AirGun&quot; with Name=&quot;Air gun&quot; instead. Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T14:00:34+00:00~~|~~-~~|~~True~~|
-|Dynamite|~~Dynamite~~|~~Dynamite~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Explosion.Dynamite&quot; with Name=&quot;Dynamite&quot; instead. A high energy chemical explosive.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T14:00:34+00:00~~|~~-~~|~~True~~|
-|Explosion.Cord|Explosion.Cord|Cord|-|An explosive rope. A detonation at one end starts an explosion wave traveling down the cord, detonating other explosives that may be attached to the cord.|https://wiki.seg.org/wiki/Dictionary:Detonating_cord|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Detonating&nbsp;cord",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
-|Explosion.Dynamite|Explosion.Dynamite|Dynamite|-|A high energy chemical explosive.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|Explosion|Explosion|Explosion|-|-|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|Implosion.WaterGun|Implosion.WaterGun|Water gun|-|A seismic source that propels a slug of water into the water mass, producing an implosive effect.|https://wiki.seg.org/wiki/Dictionary:Watergun|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|Implosion|Implosion|Implosion|-|-|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|PlasmaSound.Sparker|PlasmaSound.Sparker|Sparker|-|The discharge between two electrodes in salt water generates heat to vaporize the water (to plasma) which then condenses to create an implosion.|https://wiki.seg.org/wiki/Dictionary:Sparker|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|PlasmaSound|PlasmaSound|Plasma Sound|-|-|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|Vibrator.Electromagnetic|Vibrator.Electromagnetic|Electromagnetic|-|Vibrations are created by a electromagnetic linear motor.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|Vibrator.Electromechanical|Vibrator.Electromechanical|Electromechanical|-|Vibrations are created by a electromechanical device.|https://seismic-mechatronics.com/seismic-sources/|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|Vibrator.Vibroseis|Vibrator.Vibroseis|Vibroseis|-|A seismic method in which a vibrator is used as an energy source to generate a controlled wave train. Developed by Conoco, but the term Vibroseis is no longer a trademark.|https://wiki.seg.org/wiki/Dictionary:Vibroseis_or_vibroseis|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|Vibrator|Vibrator|Vibrator|-|A seismic method in which a vibrator is used as an energy source to generate a controlled wave train|https://wiki.seg.org/wiki/Dictionary:Vibroseis_or_vibroseis|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|Vibroseis|~~Vibroseis~~|~~Vibroseis~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Vibrator.Vibroseis&quot; with Name=&quot;Vibroseis&quot; instead. Uses oscillating mass coupled to Earth&#x27;s surface onshore.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T14:00:34+00:00~~|~~-~~|~~True~~|
-|Watergun|~~Watergun~~|~~Water gun~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Implosion.WaterGun&quot; with Name=&quot;Water gun&quot; instead. A seismic source that propels a slug of water into the water mass, producing an implosive effect.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T14:00:34+00:00~~|~~-~~|~~True~~|
-|WeightDrop.InclinedImpactor|WeightDrop.InclinedImpactor|Inclined impactor|-|A vehicle-transported surface seismic source wherein an impact mass is propelled along the shooting path to strike an earth-contacting base plate at a predetermined angle.|https://www.osti.gov/biblio/6264161-control-system-inclined-impact-type-surface-seismic-source|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|WeightDrop.PShooter|WeightDrop.PShooter|P shooter|-|A weight-drop system with additional acceleration provided by a spring and designed to work at a very fast rate.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Shooter",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
-|WeightDrop.Whacker|WeightDrop.Whacker|Whacker|-|An earth impactor used as a seismic source for shallow-penetration studies.|https://wiki.seg.org/wiki/Dictionary:Whacker|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
-|WeightDrop|WeightDrop|Weight drop|-|-|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T14:00:34+00:00|-|-|
+|AirGun.Cage|AirGun.Cage|Cage|-|An air gun in a perforated steel cage to reduce the bubble effect.|https://wiki.seg.org/wiki/Dictionary:Cage|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|AirGun.GasGun|AirGun.GasGun|Gas gun|-|A seismic energy source in which a mixture of propane or butane with oxygen or air is exploded under the water.|https://wiki.seg.org/wiki/Dictionary:Gas_exploder|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Gas&nbsp;exploder",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|AirGun.MiniShallowAirGun|AirGun.MiniShallowAirGun|Mini-shallow air gun|-|An air gun designed for shallow exploration.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|AirGun|AirGun|Air gun|-|Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology.|https://wiki.seg.org/wiki/Air_Gun|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|Airgun|~~Airgun~~|~~Air gun~~|~~-~~|~~DEPRECATED: Please use Code=&quot;AirGun&quot; with Name=&quot;Air gun&quot; instead. Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T22:00:34+00:00~~|~~-~~|~~True~~|
+|Dynamite|~~Dynamite~~|~~Dynamite~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Explosion.Dynamite&quot; with Name=&quot;Dynamite&quot; instead. A high energy chemical explosive.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T22:00:34+00:00~~|~~-~~|~~True~~|
+|Explosion.Cord|Explosion.Cord|Cord|-|An explosive rope. A detonation at one end starts an explosion wave traveling down the cord, detonating other explosives that may be attached to the cord.|https://wiki.seg.org/wiki/Dictionary:Detonating_cord|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Detonating&nbsp;cord",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|Explosion.Dynamite|Explosion.Dynamite|Dynamite|-|A high energy chemical explosive.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|Explosion|Explosion|Explosion|-|-|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|Implosion.WaterGun|Implosion.WaterGun|Water gun|-|A seismic source that propels a slug of water into the water mass, producing an implosive effect.|https://wiki.seg.org/wiki/Dictionary:Watergun|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|Implosion|Implosion|Implosion|-|-|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|PlasmaSound.Sparker|PlasmaSound.Sparker|Sparker|-|The discharge between two electrodes in salt water generates heat to vaporize the water (to plasma) which then condenses to create an implosion.|https://wiki.seg.org/wiki/Dictionary:Sparker|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|PlasmaSound|PlasmaSound|Plasma Sound|-|-|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|Vibrator.Electromagnetic|Vibrator.Electromagnetic|Electromagnetic|-|Vibrations are created by a electromagnetic linear motor.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|Vibrator.Electromechanical|Vibrator.Electromechanical|Electromechanical|-|Vibrations are created by a electromechanical device.|https://seismic-mechatronics.com/seismic-sources/|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|Vibrator.Vibroseis|Vibrator.Vibroseis|Vibroseis|-|A seismic method in which a vibrator is used as an energy source to generate a controlled wave train. Developed by Conoco, but the term Vibroseis is no longer a trademark.|https://wiki.seg.org/wiki/Dictionary:Vibroseis_or_vibroseis|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|Vibrator|Vibrator|Vibrator|-|A seismic method in which a vibrator is used as an energy source to generate a controlled wave train|https://wiki.seg.org/wiki/Dictionary:Vibroseis_or_vibroseis|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|Vibroseis|~~Vibroseis~~|~~Vibroseis~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Vibrator.Vibroseis&quot; with Name=&quot;Vibroseis&quot; instead. Uses oscillating mass coupled to Earth&#x27;s surface onshore.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T22:00:34+00:00~~|~~-~~|~~True~~|
+|Watergun|~~Watergun~~|~~Water gun~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Implosion.WaterGun&quot; with Name=&quot;Water gun&quot; instead. A seismic source that propels a slug of water into the water mass, producing an implosive effect.~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T22:00:34+00:00~~|~~-~~|~~True~~|
+|WeightDrop.InclinedImpactor|WeightDrop.InclinedImpactor|Inclined impactor|-|A vehicle-transported surface seismic source wherein an impact mass is propelled along the shooting path to strike an earth-contacting base plate at a predetermined angle.|https://www.osti.gov/biblio/6264161-control-system-inclined-impact-type-surface-seismic-source|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|WeightDrop.PShooter|WeightDrop.PShooter|P shooter|-|A weight-drop system with additional acceleration provided by a spring and designed to work at a very fast rate.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Shooter",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|WeightDrop.Whacker|WeightDrop.Whacker|Whacker|-|An earth impactor used as a seismic source for shallow-penetration studies.|https://wiki.seg.org/wiki/Dictionary:Whacker|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
+|WeightDrop|WeightDrop|Weight drop|-|-|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T22:00:34+00:00|-|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -163,12 +172,30 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | EnergySourceTypeID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | EnergySourceTypeID | one | Deprecated |
+| Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | SourceConfigurations[].EnergySourceTypeID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | EnergySourceTypeID | one | Deprecated |
+| Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | SourceConfigurations[].EnergySourceTypeID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.3.0](../master-data/SeismicAcquisitionSurvey.1.3.0.md) | EnergySourceTypeID | one | Deprecated |
+| Referred to by | [SeismicAcquisitionSurvey.1.3.0](../master-data/SeismicAcquisitionSurvey.1.3.0.md) | SourceConfigurations[].EnergySourceTypeID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.4.0](../master-data/SeismicAcquisitionSurvey.1.4.0.md) | EnergySourceTypeID | one | Deprecated |
+| Referred to by | [SeismicAcquisitionSurvey.1.4.0](../master-data/SeismicAcquisitionSurvey.1.4.0.md) | SourceConfigurations[].EnergySourceTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# SeismicEnergySourceType.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -176,15 +203,6 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | EnergySourceTypeID | one |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | EnergySourceTypeID | one |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | SourceConfigurations[].EnergySourceTypeID | many (as array) |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | EnergySourceTypeID | one |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | SourceConfigurations[].EnergySourceTypeID | many (as array) |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.3.0](../master-data/SeismicAcquisitionSurvey.1.3.0.md) | EnergySourceTypeID | one |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.3.0](../master-data/SeismicAcquisitionSurvey.1.3.0.md) | SourceConfigurations[].EnergySourceTypeID | many (as array) |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.4.0](../master-data/SeismicAcquisitionSurvey.1.4.0.md) | EnergySourceTypeID | one |  |
-| Referred to by | [SeismicAcquisitionSurvey.1.4.0](../master-data/SeismicAcquisitionSurvey.1.4.0.md) | SourceConfigurations[].EnergySourceTypeID | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

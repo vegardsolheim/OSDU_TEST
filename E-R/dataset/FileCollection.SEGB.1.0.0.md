@@ -11,6 +11,8 @@ A representation for a SEG Format B dataset represented as a set of files or tap
 * First deployed with milestone M18, tag v0.21.0
 * Governance Authorities: SEG
 * Supported formats: `SEGB`
+* **Superseded by** &rarr; [`osdu:wks:dataset--FileCollection.SEGB:1.1.0`](FileCollection.SEGB.1.1.0.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.SEGB:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.SEGB:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.SEGB.1.0.0.md)
 * Link to &rarr; Proposal workbook [FileCollection.SEGB.1.0.0.xlsx](../../Proposals/dataset/FileCollection.SEGB.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.SEGB.1.0.0.json](../../Authoring/dataset/FileCollection.SEGB.1.0.0.json)
 * Link to &rarr; [Generated Schema FileCollection.SEGB.1.0.0.json](../../Generated/dataset/FileCollection.SEGB.1.0.0.json)
@@ -24,6 +26,17 @@ A representation for a SEG Format B dataset represented as a set of files or tap
 
 
 ## Outgoing Relationships for FileCollection.SEGB
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+| ![AbstractFileCollection](../_diagrams/FragmentRelations/AbstractFileCollection.1.0.0.png) |
+
+</details>
 
 ![FileCollection.SEGB](../_diagrams/dataset/FileCollection.SEGB.1.0.0.png)
 
@@ -166,16 +179,16 @@ A representation for a SEG Format B dataset represented as a set of files or tap
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# FileCollection.SEGB.1.0.0 Usage
+# FileCollection.SEGB.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

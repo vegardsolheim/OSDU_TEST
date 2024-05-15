@@ -108,3 +108,94 @@
 |Vertical|2023-11-27|Suggestion to use the superseded values|VerticalToBedding|VerticalToBorehole|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--ProspectType:1.0.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Structural.Duplex|2024-01-26|New value added| |
+|Structural.Horst|2024-01-26|New value added| |
+|Structural.NormalFault|2024-01-26|New value added| |
+|Structural.SaltWall|2024-01-26|New value added| |
+|Structural.StrikeSlipFault|2024-01-26|New value added| |
+|Structural.Syncline|2024-01-26|New value added| |
+|Structural.ThrustFault|2024-01-26|New value added| |
+|Structural.ThrustSheet|2024-01-26|New value added| |
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--ProspectType:1.1.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Structural.Duplex|2024-01-26|New value added| |
+|Structural.Horst|2024-01-26|New value added| |
+|Structural.NormalFault|2024-01-26|New value added| |
+|Structural.SaltWall|2024-01-26|New value added| |
+|Structural.StrikeSlipFault|2024-01-26|New value added| |
+|Structural.Syncline|2024-01-26|New value added| |
+|Structural.ThrustFault|2024-01-26|New value added| |
+|Structural.ThrustSheet|2024-01-26|New value added| |
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--WellboreOpeningType:1.0.0`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|OpenHole|2024-01-29|Revised the definition| |
+|Perforation|2024-01-29|New value| |
+|Preperforated|2024-01-29|New value| |
+|Punch|2024-01-29|New value| |
+|Perforated|2024-01-29|-|Perforation|
+|Screen|2024-01-29|Does not create the reservoir contact| |
+|SlidingSleeve|2024-01-29|Does not create the reservoir contact| |
+|Slotted|2024-01-29|Use superseded value and values in alias.|Preperforated|
+|TubingPunch|2024-01-19|Use superseded value|Punch|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--WellboreOpeningType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|OpenHole|2024-01-29|Revised the definition| |
+|Perforation|2024-01-29|New value| |
+|Preperforated|2024-01-29|New value| |
+|Punch|2024-01-29|New value| |
+|Perforated|2024-01-29|-|Perforation|
+|Screen|2024-01-29|Does not create the reservoir contact| |
+|SlidingSleeve|2024-01-29|Does not create the reservoir contact| |
+|Slotted|2024-01-29|Use superseded value and values in alias.|Preperforated|
+|TubingPunch|2024-01-19|Use superseded value|Punch|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--PressureMeasurementType:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|NetConfiningStress|2024-03-22|New value|
+|Saturation|2024-03-22|New value|
+|Reservoir|2024-03-22|New value|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--PressureMeasurementType:1.0.1`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|NetConfiningStress|2024-03-22|New value|
+|Saturation|2024-03-22|New value|
+|Reservoir|2024-03-22|New value|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--CompressionMethodType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Lossy.DimensionalPatternMatching|2023-12-12|Another variant earlier in use by OSDU|Lossy.2DimensionalPatternMatching|
+|Lossy.SubbandCoding|2023-12-12|Another variant earlier in use by OSDU|Lossy.SubBandCoding|
+
+[Back to TOC](#TOC)

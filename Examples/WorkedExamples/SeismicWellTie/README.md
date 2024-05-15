@@ -587,7 +587,7 @@ These are:
       {
         "Title": "Wavelet Number of Samples",
         "Selection": "Default from ActivityTemplate",
-        "DataQuantityParameter": 256,
+        "IntegerQuantityParameter": 256,
         "ParameterKindID": "partition-id:reference-data--ParameterKind:Integer:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
@@ -595,7 +595,7 @@ These are:
         "Title": "Wavelet Sample Interval",
         "Selection": "Selected by end-user",
         "DataQuantityParameter": 0.5,
-        "ParameterKindID": "partition-id:reference-data--ParameterKind:Integer:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:",
         "DataQuantityParameterUOMID": "partition-id:reference-data--UnitOfMeasure:ms:"
       },
@@ -631,14 +631,14 @@ The example assumes that the wavelet is persisted as a `work-product-component--
   "data": {
     "Parameters": [
       {
-        "Title": "Output Wavelet",
+        "Title": "Output Ricker Wavelet WellLog",
         "Selection": "Selected by end-user",
         "DataObjectParameter": "partition-id:work-product-component--WellLog:Ricker40:",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
       },
       {
-        "Title": "Output Wavelet Curve Name",
+        "Title": "Output Ricker Wavelet Curve Name",
         "Selection": "Selected by end-user",
         "StringParameter": "Ricker40:",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
@@ -763,7 +763,7 @@ which includes defaults:
         "DefaultValue": {
           "Title": "Wavelet Number of Samples",
           "Selection": "Default from ActivityTemplate",
-          "DataQuantityParameter": 256,
+          "IntegerQuantityParameter": 256,
           "ParameterKindID": "partition-id:reference-data--ParameterKind:Integer:",
           "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
         }
@@ -800,7 +800,7 @@ which includes defaults:
         }
       },
       {
-        "Title": "WellLog with Wavelet",
+        "Title": "Output Ricker Wavelet WellLog",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:DataObject:",
         "IsInput": false,
         "IsOutput": true,
@@ -811,7 +811,7 @@ which includes defaults:
         "MinOccurs": 1
       },
       {
-        "Title": "Wavelet Curve Name",
+        "Title": "Output Ricker Wavelet Curve Name",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:String:",
         "IsInput": false,
         "IsOutput": true,
@@ -929,14 +929,14 @@ reusable in multiple synthetic generation activities.
   "data": {
     "Parameters": [
       {
-        "Title": "Log with Reflection Coefficients Curve",
+        "Title": "Input Reflection Coefficients WellLog",
         "Selection": "Selected by end-user",
         "DataObjectParameter": "partition-id:work-product-component--WellLog:Impedance--RC:",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
-        "Title": "Reflection Coefficients Curve Name",
+        "Title": "Input Reflection Coefficients Curve Name",
         "Selection": "Selected by end-user",
         "StringParameter": "RC",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
@@ -959,14 +959,14 @@ reusable in multiple synthetic generation activities.
   "data": {
     "Parameters": [
       {
-        "Title": "Ricker Wavelet",
+        "Title": "Input Ricker Wavelet WellLog",
         "Selection": "Selected by end-user",
         "DataObjectParameter": "partition-id:work-product-component--WellLog:Ricker40:",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
-        "Title": "Ricker Wavelet Curve Name",
+        "Title": "Input Ricker Wavelet Curve Name",
         "Selection": "Selected by end-user",
         "StringParameter": "Ricker40",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
@@ -998,14 +998,14 @@ With these parameters the convolution operation can succeed.
   "data": {
     "Parameters": [
       {
-        "Title": "Log with Synthetic Curve",
+        "Title": "Output Synthetic Seismogram WellLog",
         "Selection": "Selected by end-user",
         "DataObjectParameter": "partition-id:work-product-component--WellLog:Synthetic:",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Output:"
       },
       {
-        "Title": "Synthetics Curve Name",
+        "Title": "Output Synthetic Seismogram Curve Name",
         "Selection": "Default from ActivityTemplate",
         "StringParameter": "Synthetic Seismogram",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
@@ -1091,7 +1091,7 @@ and outputs as ActivityTemplate.
   "data": {
     "Parameters": [
       {
-        "Title": "WellLog with Reflection Coefficients Curve",
+        "Title": "Input Reflection Coefficients WellLog",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:DataObject:",
         "IsInput": true,
         "IsOutput": false,
@@ -1102,7 +1102,7 @@ and outputs as ActivityTemplate.
         "MinOccurs": 1
       },
       {
-        "Title": "Reflection Coefficients Curve Name",
+        "Title": "Input Reflection Coefficients Curve Name",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:String:",
         "IsInput": true,
         "IsOutput": false,
@@ -1110,7 +1110,7 @@ and outputs as ActivityTemplate.
         "MinOccurs": 1
       },
       {
-        "Title": "WellLog with Wavelet",
+        "Title": "Input Ricker Wavelet WellLog",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:DataObject:",
         "IsInput": true,
         "IsOutput": false,
@@ -1121,7 +1121,7 @@ and outputs as ActivityTemplate.
         "MinOccurs": 1
       },
       {
-        "Title": "Wavelet Curve Name",
+        "Title": "Input Ricker Wavelet Curve Name",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:String:",
         "IsInput": true,
         "IsOutput": false,
@@ -1129,7 +1129,7 @@ and outputs as ActivityTemplate.
         "MinOccurs": 1
       },
       {
-        "Title": "WellLog with Synthetic Seismogram Curve",
+        "Title": "Output Synthetic Seismogram WellLog",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:DataObject:",
         "IsInput": false,
         "IsOutput": true,
@@ -1140,7 +1140,7 @@ and outputs as ActivityTemplate.
         "MinOccurs": 1
       },
       {
-        "Title": "Synthetic Seismogram Curve Name",
+        "Title": "Output Synthetic Seismogram Curve Name",
         "AllowedParameterKind": "partition-id:reference-data--ParameterKind:String:",
         "IsInput": false,
         "IsOutput": true,

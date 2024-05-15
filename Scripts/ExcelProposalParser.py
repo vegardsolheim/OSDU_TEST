@@ -7,6 +7,7 @@ import warnings
 from typing import Union, Tuple
 
 from Scripts.Constants import Constants
+from Scripts.CommunityRepo import CommunityRepo
 from Scripts.Logger import Logger
 from Scripts.Utility import Utility
 from Scripts.LocalRepo import LocalRepo
@@ -21,6 +22,7 @@ from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 
 class ExcelProposalParser(object):
+    CONST_TYPE = 0.26  # add explicit "type" keyword for const properties
 
     def __init__(self, spell_checker: OsduSpellChecker, parse_all=False):
         Logger.stage_info_push('Parsing Proposal')
@@ -77,9 +79,11 @@ class ExcelProposalParser(object):
             return
         main_entities = []
         self.named_objects = {}
+        has_errors = False
         sheets = self.__get_sheets_to_process(wb)
         for sheet in sheets:
             pps = ProposalSheet(wb[sheet], sheet, self.group_type)
+            has_errors = has_errors or pps.has_errors
             if pps.sem_version == ProposalSheet.NO_VERSION:
                 self.named_objects[pps.entity_type] = pps
             else:
@@ -90,7 +94,10 @@ class ExcelProposalParser(object):
             self.pps = pps
             self.spell.context = self.current_xlsx
             self.__create_main_entity()
-            ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
+            if not has_errors:
+                ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
+            else:
+                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
         wb.close()
 
     def __get_sheets_to_process(self, wb):
@@ -122,9 +129,10 @@ class ExcelProposalParser(object):
         self.major = versions[0]
         self.minor = versions[1]
         self.patch = versions[2]
-        self.context = (f'workbook {self.current_workbook}; sheet {self.pps.sheet.title}')
+        self.context = f'workbook {self.current_workbook}; sheet {self.pps.sheet.title}'
         if self.__create_schema():
             self.__validate_name_consistency(self.pps.authoring)
+            self.__milestone_specific_corrections(self.pps.authoring)
             if Utility.save_json(self.schema, self.pps.authoring):
                 ItemsRequiringUpdates.schema_changed(self.pps.authoring)
         else:
@@ -132,6 +140,35 @@ class ExcelProposalParser(object):
                 f'Error: workbook {self.current_workbook} has not been saved with computed cells.'
             )
             ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
+
+    def __milestone_specific_corrections(self, path: str):
+        kind = Constants.path_to_kind(path)
+        if milestone_tag := CommunityRepo.milestone_for_kind(kind):
+            tag_as_float = CommunityRepo.milestone_tag_as_float(milestone_tag)
+            if tag_as_float > self.CONST_TYPE:
+                self.__set_const_type_explicitly(self.schema)
+
+    @staticmethod
+    def __set_const_type_explicitly(schema: Union[dict, list]):
+        if isinstance(schema, dict):
+            if Constants.CONST in schema:
+                ExcelProposalParser.__set_const_type(schema)
+            else:
+                for key, value in schema.items():
+                    ExcelProposalParser.__set_const_type_explicitly(value)
+        elif isinstance(schema, list):
+            for element in schema:
+                ExcelProposalParser.__set_const_type_explicitly(element)
+
+    @staticmethod
+    def __set_const_type(schema: dict):
+        value = schema[Constants.CONST]
+        if type(value) is float or type(value) is int:
+            schema[Constants.TYPE] = Constants.NUMBER
+        elif type(value) is bool:
+            schema[Constants.TYPE] = Constants.BOOLEAN
+        else:
+            schema[Constants.TYPE] = Constants.STRING
 
     def __validate_name_consistency(self, authoring_path: str):
         e_xls = os.path.basename(self.current_xlsx)[:-5].replace(Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX, '')
@@ -467,7 +504,7 @@ class ExcelProposalParser(object):
         for value in self.pps.properties:
             target = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_RFO], None)
             g_type = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP], None)
-            is_set, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
+            _, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
             if value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '') == Constants.ALL_OF \
                     and target and version:
                 one = {
@@ -493,7 +530,7 @@ class ExcelProposalParser(object):
         for value in self.pps.properties:
             target = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_RFO], None)
             g_type = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP], None)
-            is_set, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
+            _, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
             if value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ONE_OF):
                 if target == Constants.ABSTRACT and version:
                     one = {Constants.D_REF: f'../abstract/{target}.{version}{Constants.JSON_EXTENSION}'}
@@ -521,7 +558,7 @@ class ExcelProposalParser(object):
         for value in properties:
             target = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_RFO], None)
             g_type = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP], None)
-            is_set, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
+            _, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
             if value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ONE_OF):
                 if target == Constants.ABSTRACT and version:
                     one = {Constants.D_REF: f'../abstract/{target}.{version}{Constants.JSON_EXTENSION}'}
@@ -538,8 +575,8 @@ class ExcelProposalParser(object):
         if not one_of:
             return None
         if properties:
-            Logger.log_error_or_warning(f'Error: {self.current_workbook} additional properties in a "oneOf" schema fragment are not permitted.')
-
+            Logger.log_error_or_warning(f'Error: {self.current_workbook} '
+                                        f'additional properties in a "oneOf" schema fragment are not permitted.')
         return one_of
 
 
@@ -554,11 +591,7 @@ class ProposalRecord(object):
         self.prp = prp
         self.title = self.__set_string(ProposalConstants.HDR_PRP_TIT)
         self.name = self.__set_string(ProposalConstants.HDR_PRP_NAM)
-        if self.name is None or not isinstance(self.name, str):
-            if self.name == 0:
-                Logger.error_abort('Error: workbook with unevaluated formulas: open in Excel and save the file.')
-            else:
-                Logger.error_abort('Error: empty property name.')
+        self.__validate_property_name(self.name)
         self.type = self.__set_string(ProposalConstants.HDR_PRP_TYP, 'none').lower()
         if self.type == 'none':
             Logger.log_error_or_warning(f'Error: {context} missing type for property {self.name}')
@@ -589,6 +622,16 @@ class ProposalRecord(object):
             self.required = []
         self.__check_spelling()
 
+    @staticmethod
+    def __validate_property_name(name):
+        if name is None or not isinstance(name, str):
+            if name == 0:
+                Logger.error_abort('Error: workbook with unevaluated formulas: open in Excel and save the file.')
+            else:
+                Logger.error_abort('Error: empty property name.')
+        elif name in Constants.RESERVED_PROPERTY_NAMES:
+            Logger.error_abort(f'Error: {name} is a reserved name and cannot be used as property name.')
+
     def is_valid(self):
         end = 'End'
         return self.description != end and self.type != end
@@ -603,7 +646,7 @@ class ProposalRecord(object):
                 self.additional_properties = js.get(Constants.ADDITIONAL_PROPERTIES)
                 self.default = js.get(Constants.DEFAULT)
                 if self.pattern is not None or self.default is not None or \
-                            self.additional_properties is not None:  # only then change example
+                        self.additional_properties is not None:  # only then change example
                     self.example = js.get(Constants.EXAMPLE)
                 elif self.type != Constants.STRING:  # else if target is a string, leave it untouched as string
                     self.example = js
@@ -798,7 +841,7 @@ class ProposalRecord(object):
             p = self.prp
         is_rfo_set, ref_obj = self.is_defined(p, ProposalConstants.HDR_PRP_RFO)
         is_gty_set, ref_gty = self.is_defined(p, ProposalConstants.HDR_PRP_GRP)
-        is_rov_set, ref_ver = self.is_defined(p, ProposalConstants.HDR_PRP_ROV)
+        _, ref_ver = self.is_defined(p, ProposalConstants.HDR_PRP_ROV)
         if is_rfo_set and is_gty_set:
             if ref_gty.lower() == Constants.ABSTRACT:
                 if is_rfo_set:

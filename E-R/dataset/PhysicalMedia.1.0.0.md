@@ -10,6 +10,8 @@ A dataset record representing physical (non-digital) media, for example tape ree
 * Schema status: PUBLISHED
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:dataset--PhysicalMedia:1.0.1`](PhysicalMedia.1.0.1.md)
+* **Migration Guide (M23.1)** [`osdu:wks:dataset--PhysicalMedia:1.0.0` &rarr; `osdu:wks:dataset--PhysicalMedia:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--PhysicalMedia.1.0.0.md)
 * Link to &rarr; Proposal workbook [PhysicalMedia.1.0.0.xlsx](../../Proposals/dataset/PhysicalMedia.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PhysicalMedia.1.0.0.json](../../Authoring/dataset/PhysicalMedia.1.0.0.json)
 * Link to &rarr; [Generated Schema PhysicalMedia.1.0.0.json](../../Generated/dataset/PhysicalMedia.1.0.0.json)
@@ -23,6 +25,16 @@ A dataset record representing physical (non-digital) media, for example tape ree
 
 
 ## Outgoing Relationships for PhysicalMedia
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.0.png) |
+
+</details>
 
 ![PhysicalMedia](../_diagrams/dataset/PhysicalMedia.1.0.0.png)
 
@@ -121,8 +133,8 @@ A dataset record representing physical (non-digital) media, for example tape ree
 |data.DatasetProperties.PreviousStorageLocations[].EffectiveDateTime|[AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md)|string|optional|Effective Date Time|The date the item arrived at the storage location.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DatasetProperties.PreviousStorageLocations[].TerminationDateTime|[AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md)|string|optional|Termination Date Time|The date and time at which the item is  no longer stored in the given location.  If the item is still in this storage, the 'TerminationDateTime' is left absent.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DatasetProperties.PreviousStorageLocations[].SampleIdentifier|[AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md)|string|optional|Sample Identifier|The item (sample, tape)  identifier, for example a barcode, which identifies the item in the StorageFacility.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.DatasetProperties.NextPhysicalMediaID<br> &rarr; [PhysicalMedia](PhysicalMedia.1.0.0.md)| |string|optional|Next Physical Media ID|In case the object (e.g., file) did not fit into a single storage medium, this relationship to another PhysicalMedia record identifies the continuation PhysicalMedia record.|<code>^[\w\-\.]+:dataset\-\-PhysicalMedia:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PhysicalMedia](PhysicalMedia.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.DatasetProperties.Previews[]<br> &rarr; [File.Image.JPEG](File.Image.JPEG.1.0.0.md)<br> &rarr; [File.Image.PNG](File.Image.PNG.1.0.0.md)<br> &rarr; [File.Image.TIFF](File.Image.TIFF.1.0.0.md)| |string|optional|Previews|Typically one or more pictures of, e.g., tape labels, title pages of prints/hard copies containing information, which aid the creation of minimal metadata for 'business objects'  (work-product-component records like WellLog, SeismicTraceData, Document).|<code>^[\w\-\.]+:(dataset\-\-File.Image.JPEG&#124;dataset\-\-File.Image.PNG&#124;dataset\-\-File.Image.TIFF):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [File.Image.JPEG](File.Image.JPEG.1.0.0.md) &rarr; [File.Image.PNG](File.Image.PNG.1.0.0.md) &rarr; [File.Image.TIFF](File.Image.TIFF.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DatasetProperties.NextPhysicalMediaID<br> &rarr; [PhysicalMedia](PhysicalMedia.1.0.1.md)| |string|optional|Next Physical Media ID|In case the object (e.g., file) did not fit into a single storage medium, this relationship to another PhysicalMedia record identifies the continuation PhysicalMedia record.|<code>^[\w\-\.]+:dataset\-\-PhysicalMedia:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PhysicalMedia](PhysicalMedia.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DatasetProperties.Previews[]<br> &rarr; [File.Image.JPEG](File.Image.JPEG.1.1.0.md)<br> &rarr; [File.Image.PNG](File.Image.PNG.1.1.0.md)<br> &rarr; [File.Image.TIFF](File.Image.TIFF.1.1.0.md)| |string|optional|Previews|Typically one or more pictures of, e.g., tape labels, title pages of prints/hard copies containing information, which aid the creation of minimal metadata for 'business objects'  (work-product-component records like WellLog, SeismicTraceData, Document).|<code>^[\w\-\.]+:(dataset\-\-File.Image.JPEG&#124;dataset\-\-File.Image.PNG&#124;dataset\-\-File.Image.TIFF):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [File.Image.JPEG](File.Image.JPEG.1.1.0.md) &rarr; [File.Image.PNG](File.Image.PNG.1.1.0.md) &rarr; [File.Image.TIFF](File.Image.TIFF.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.DatasetProperties.NameAliases[]_|_[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Optional identifiers or names for this PhysicalMedia as used in the platform. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.DatasetProperties.NameAliases[].AliasName|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DatasetProperties.NameAliases[].AliasNameTypeID<br> &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)|[AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](../reference-data/AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -146,12 +158,21 @@ A dataset record representing physical (non-digital) media, for example tape ree
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [PhysicalMedia.1.0.1](PhysicalMedia.1.0.1.md) | DatasetProperties.NextPhysicalMediaID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# PhysicalMedia.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.1.0](../abstract/AbstractWPCGroupType.1.1.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Datasets[] | many (as array) | Untyped relationship |
-| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
+| Referred to by | [AbstractWPCGroupType.1.2.0](../abstract/AbstractWPCGroupType.1.2.0.md) | Artefacts[].ResourceID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |

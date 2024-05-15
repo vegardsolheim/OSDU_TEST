@@ -31,6 +31,47 @@ editor.
 | `{{ISO_3166_ALPHA_2_CODE}}` | `ISO_3166_ALPHA_2_CODE`   | `US`                              | Used in the `otherRelevantDataCountries` property in the `legal` structure.                                     |
 | `{{LEGAL_TAG}}`             | `LEGAL_TAG`               | `SomeLegalTag`                    | The legal tag associates the settings for legal compliance, see Compliance system service.                      |
 
+
+### Environment variables for the GeoRepository
+
+The `EpsgManifestGenerator` has functionality for requesting an access token from the GeoRepository. To configure the application to interact with the GeoRepository, you need to set the following environment variables:
+
+- `GEOREPOSITORY_URL`: The base URL of the GeoRepository API. This is the endpoint that the application will use to make requests to the GeoRepository.
+- `GEOREPOSITORY_CLIENT_ID`: The client ID provided to you by the GeoRepository. This is used to authenticate the application with the GeoRepository API.
+- `GEOREPOSITORY_CLIENT_SECRET`: The client secret associated with your client ID. It is used in conjunction with the client ID to authenticate requests.
+
+#### Setting Environment Variables
+
+You can set these variables in your environment before running the application. The way to set environment variables may depend on your operating system. Here are some examples: 
+
+**Add the enivornment variables to a ".env" file**
+```sh
+GEOREPOSITORY_URL=https://your-georepository-api-url
+GEOREPOSITORY_CLIENT_ID=your-client-id
+GEOREPOSITORY_CLIENT_SECRET=your-client-secret
+```
+This file should be placed in the same folder from which the `EpsgManifestGenerator` is running. Python will then be able to pick it up. 
+
+**For Unix-based systems (Linux/macOS)**:
+
+You can set the environment variables temporarily in your current terminal session by using the export command:
+
+```sh
+export GEOREPOSITORY_URL='https://your-georepository-api-url'
+export GEOREPOSITORY_CLIENT_ID='your-client-id'
+export GEOREPOSITORY_CLIENT_SECRET='your-client-secret'
+```
+**For Windows**:
+```sh
+set GEOREPOSITORY_URL=https://your-georepository-api-url
+set GEOREPOSITORY_CLIENT_ID=your-client-id
+set GEOREPOSITORY_CLIENT_SECRET=your-client-secret
+```
+
+or manually defined them in your operating system. 
+
+
+
 ## EPSG Repository
 
 By default, the script makes requests to the EPSG GeoRepository URL `https://apps.epsg.org/api/v1/`, but requests can be
@@ -41,14 +82,14 @@ The script chases dependencies, i.e. a projected CRS will refer to a BaseCRS, wh
 will be added to the catalog automatically. To avoid unnecessary requests, the script will save the responses per
 request `id` and requested type in the .http_cache folder.
 
-> **Note:** When EPSG publishes a new version, the cache must be deleted so that the requests go directly to the EPSG 
+> **Note:** When EPSG publishes a new version, the cache must be deleted so that the requests go directly to the EPSG
 > GeoRepository on the first request.
 
 The OSDU convention is to use well-known text (WKT) in Esri dialect (aka. WKT1 or Esri WKT). This is done to stay
 backwards compatible to legacy systems. EPSG Codes are currently explicitly translated into Esri WKT using the mappings
 in the following JSON dictionaries:
 
-* [Geographic CRSs](EPSG/WKT_LookUp/gcs_pdf_10.9.json) 
+* [Geographic CRSs](EPSG/WKT_LookUp/gcs_pdf_10.9.json)
 * [Projected CRSs](EPSG/WKT_LookUp/pcs_pdf_10.9.json)
 * [Transformations](EPSG/WKT_LookUp/gtf_pdf_10.9.json)
 * [Vertical CRSs](EPSG/WKT_LookUp/vcs_pdf_10.9.json)
@@ -70,13 +111,13 @@ The following command provides the help:
 
 ```shell
 python EpsgManifestGenerator.py -h
-usage: EpsgManifestGenerator.py [-h] [-url URL] [-token TOKEN] [-doAnyCRSs DOANYCRSS] [-doWgs84CRSs DOWGS84CRSS] [-doCTs DOCTS]
-                                [-doBoundCRSs DOBOUNDCRSS] [-doDynamicWKT] [-crs CRS] [-trf TRF] [-ebcrsname EBCRSNAME]
+usage: EpsgManifestGenerator.py [-h] [-url URL] [-token TOKEN] [-doRequestToken] [-doAnyCRSs DOANYCRSS] [-doWgs84CRSs DOWGS84CRSS] [-doCTs DOCTS]
+                                [-doBoundCRSs DOBOUNDCRSS] [-doDynamicWKT] [-noMerge] [-lfn LOGFILE_PATH] [-lfl FILE_LOG_LEVEL] [-lsl SCREEN_LOG_LEVEL] [-crs CRS] [-trf TRF] [-ebcrsname EBCRSNAME]
                                 [-code_space CODE_SPACE] [-source SOURCE] [-start_from START_FROM]
                                 [-save_after SAVE_AFTER] [-check] [-workbook]
 
 The EpsgManifestGenerator creates or augments OSDU reference data manifests for CoordinatedReferenceSystem (CRS)
-and CoordinateTransformation (CT) while retrieving from an EPSG standard GeoRepository service. If the GeoRepository is 
+and CoordinateTransformation (CT) while retrieving from an EPSG standard GeoRepository service. If the GeoRepository is
 hosted in the cloud or off-site, an authentication token may be needed in order to authorize requests. Different
 operational modes are available: 1) via keyword queries against CRSs, BoundCRSs and CTs; 2) via a workbook
 containing the CRS, CT and BoundCRS specifications for the 'desired catalog'; or 3) given individual EPSG code
@@ -86,8 +127,10 @@ bound CRS, binding -trf to -crs.The GeoRepository url is defaulted to https://ap
 optional arguments:
   -h, --help            show this help message and exit
   -url URL              The url to the GeoRepository API (including a trailing "/").
-  -token TOKEN          Authentication token generated for the GeoRepository API using a client ID 
+  -token TOKEN          Authentication token generated for the GeoRepository API using a client ID
                         and client secret.
+  -doRequestToken       If enabled, EpsgManifestGenerator will request an access token from the GeoRepository using an authentication class.
+                        Requires "GEOREPOSITORY_URL", "GEOREPOSITORY_CLIENT_ID", and "GEOREPOSITORY_CLIENT_SECRET" to be set as environment variables.
   -doAnyCRSs DOANYCRSS  Create any CRSs as defined in the GeoRepository - requires a value "*" for all or a
                         keyword search query value. Caution: this option creates a large number of records
                         unless, e.g., a narrow code range is specified via the keyword query. An absent
@@ -103,11 +146,19 @@ optional arguments:
                         Create BoundCRSs as defined in the GeoRepository - requires a value "*" for "all" or a
                         keyword search query value. An absent -doBoundCRSs argument does not alter the catalog
                         result.
-  -doDynamicWKT         By default the EpsgManifestGenerator will use lookup tables to extract ESRI WKT for CRSs and CTs
-                        By adding the argument "-doDynamicWKT", Esri WKT gets generated dynamically for every CRS and CT with no use of lookup tables. No trailing argument is necessary.                        
+  -doDynamicWKT         By default the EpsgManifestGenerator will use lookup tables to extract ESRI WKT for CRSs and CTs.
+                        By adding the argument "-doDynamicWKT", Esri WKT gets generated dynamically for every CRS and CT
+                        with no use of lookup tables. No trailing argument is necessary.
+  -noMerge              By default, the EpsgManifestGenerator will sort and merge the CRS and CT manifests into a single file.
+                        It sorts it in such a way that the base CRSs are ingested first, followed by the transformations, and finally the bound CRSs. 
+                        This ensures referential integrity. The file is named "CRS_CT.json" and is placed in "IOGP/Manifests/reference-data/".
+                        By adding the "-noMerge" argument, merging will not happen.
+  -lfn LOGFILE_PATH     Set the path/file name of a logging file. If defined, a log file will be created.
+  -lfl FILE_LOG_LEVEL   Set the logging level of the logfile. Default is "DEBUG". Supported levels: ['DEBUG', 'INFO', 'WARNING', 'ERROR', 'CRITICAL']
+  -lsl SCREEN_LOG_LEVEL Set the logging level of the screen. Default is "INFO". Supported levels: ['DEBUG', 'INFO', 'WARNING', 'ERROR', 'CRITICAL']
   -crs CRS              Single CRS catalog augmentation; the EPSG code of the CRS
   -trf TRF              Single CT catalog augmentation; the EPSG Code of the Transformation
-  -ebcrsname EBCRSNAME  Only meaningful with bot -crs and -trf defined. The name of the BoundCRS. Only
+  -ebcrsname EBCRSNAME  Only meaningful with both -crs and -trf defined. The name of the BoundCRS. Only
                         meaningful if both -crs and -trf are set. Default: BoundCRS name is set according to
                         EPSG recommendation.
   -code_space CODE_SPACE
@@ -153,8 +204,8 @@ located [OSDU/CRS_CT_EBCRS_list_OSDU.xlsx](OSDU/CRS_CT_EBCRS_list_OSDU.xlsx). Th
 
 The default workbook can be overridden by specifying the `-source` with the path to the desired workbook.
 
-> **Note:** Running this option will creat a large number of requests to the GeoRepository during the first execution 
-> or after `.http_cache` deletion. The script is **_not error tolerant_**. If any request times out, the script will 
+> **Note:** Running this option will creat a large number of requests to the GeoRepository during the first execution
+> or after `.http_cache` deletion. The script is **_not error tolerant_**. If any request times out, the script will
 > exit with an error and will have to restart. This is usually harmless as the cache will be built up again and the requests reduce over time.
 
 The `-save_after` and `-start_from` reduce the number of times the results are saved to the catalog file(s). Generally
@@ -164,7 +215,7 @@ the defaults don't have to be changed.
 
 ## GeoRepository based Population
 
-Other useful ways to populate the CoordinateReferenceSystem and CoordinateReferenceSystem catalogs is to rely on the 
+Other useful ways to populate the CoordinateReferenceSystem and CoordinateReferenceSystem catalogs is to rely on the
 RESTful GeoRepository service API. The following options are available
 
 ### -doAnyCRSs (with keyword query)
@@ -176,7 +227,7 @@ This argument transfers any CRSs in the `CoordRefSystem` category matching the k
 
 ### -doWgs84CRSs (with keyword query)
 
-This argument transfers any CRSs in the `CoordRefSystem` category, which have WGS 84 in their name and are either 
+This argument transfers any CRSs in the `CoordRefSystem` category, which have WGS 84 in their name and are either
 EPSG 4326 or use EPSG 4326 as BaseCRS.
 
 > 1. Example: `-doWgs84CRSs "[code]>32600+[code]<32661"` for a code range query - but any keyword queries are permitted.
@@ -184,7 +235,7 @@ EPSG 4326 or use EPSG 4326 as BaseCRS.
 
 ### -doCTs (with keyword query)
 
-This argument transfers `Transformations` and `ConcatenatedOperations` into the catalog. The same keyword search is 
+This argument transfers `Transformations` and `ConcatenatedOperations` into the catalog. The same keyword search is
 applied to both transformation categories.
 
 > 1. Example: `-doCTs "[code]>1611+[code]<1614"` for a code range query - but any keyword queries are permitted.
@@ -192,7 +243,7 @@ applied to both transformation categories.
 
 ### -doBoundCRSs (with keyword query)
 
-This is perhaps the most useful of the keyword based query options in context of custom GeoRepository instances. The 
+This is perhaps the most useful of the keyword based query options in context of custom GeoRepository instances. The
 public GeoRepository does not have any `BoundCoordRefSystem` defined and will not alter the catalog content.
 
 > 1. Example: `-doBoundCRSs "[code]>400000000"` for a code range query - but any keyword queries are permitted.
@@ -209,8 +260,8 @@ By default, EpsgManifestGenerator will use lookup tables to extract Esri Well Kn
 ## Output
 
 The resulting items are added to the manifest files:
-* [`CoordinateReferenceSystem.1.1.0.json`](Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json)
-* [`CoordinateTransformation.1.1.0.json`](Manifests/reference-data/CoordinateTransformation.1.1.0.json)
+* [`CoordinateReferenceSystem.1.json`](Manifests/reference-data/CoordinateReferenceSystem.1.json)
+* [`CoordinateTransformation.1.json`](Manifests/reference-data/CoordinateTransformation.1.json)
 
 Note that there are interdependencies between the manifests above. The OSDU reference-value `ManifestGenerator.py` on the
 root level of this repository runs a merging and sorting process such that the base CRSs are created/ingested first,
@@ -221,7 +272,7 @@ in [CRS_CT.json](../../Manifests/reference-data/LOCAL/CRS_CT.json)
 
 # Notes
 
-This section describes the heuristics how `PreferredUsage` and `Extent`s are determined, in particular for BoundCRSs. 
+This section describes the heuristics how `PreferredUsage` and `Extent`s are determined, in particular for BoundCRSs.
 
 ## PreferredUsage for items with multiple Usage records
 
@@ -424,8 +475,8 @@ note the fact in the PreferredUsage name: `(from coordinate reference system, no
 
 ## Support Spatial Discovery
 
-The `CoordinateReferenceSystem` and `CoordinateTransformation` schema have been further extended with a 
-`data.Wgs84Coordinates` property containing GeoJSON FeatureCollections of type Polygon for normal bounding boxes and 
+The `CoordinateReferenceSystem` and `CoordinateTransformation` schema have been further extended with a
+`data.Wgs84Coordinates` property containing GeoJSON FeatureCollections of type Polygon for normal bounding boxes and
 MultiPolygon for extents crossing the
 anti-meridian.
 

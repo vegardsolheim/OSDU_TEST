@@ -8,10 +8,10 @@
 DepositionalSubEnvironment describes a DepositionalEnvironment or a subset thereof in more detail, such that specific features and related geobodies of relevance can be discriminated.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DepositionalSubEnvironment:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone Initial R3, tag v0.5.0
+* First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [DepositionalSubEnvironment.1.0.0.xlsx](../../ReferenceValues/Published/DepositionalSubEnvironment.1.0.0.xlsx)
+* Reference value workbook [DepositionalSubEnvironment.1.xlsx](../../ReferenceValues/Published/DepositionalSubEnvironment.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-DepositionalSubEnvironment.1.0.0.xlsx](../../Proposals/reference-data/schema-DepositionalSubEnvironment.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DepositionalSubEnvironment.1.0.0.json](../../Authoring/reference-data/DepositionalSubEnvironment.1.0.0.json)
 * Link to &rarr; [Generated Schema DepositionalSubEnvironment.1.0.0.json](../../Generated/reference-data/DepositionalSubEnvironment.1.0.0.json)
@@ -25,6 +25,16 @@ DepositionalSubEnvironment describes a DepositionalEnvironment or a subset there
 
 
 ## Outgoing Relationships for DepositionalSubEnvironment
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![DepositionalSubEnvironment](../_diagrams/reference-data/DepositionalSubEnvironment.1.0.0.png)
 
@@ -129,13 +139,13 @@ DepositionalSubEnvironment describes a DepositionalEnvironment or a subset there
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for DepositionalSubEnvironment.1.0.0
+# Reference Values for DepositionalSubEnvironment
 
 * Status: Published
 * Governance: OPEN
 * The table below **is truncated** and shows only 100 of total 111 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [DepositionalSubEnvironment](../../ReferenceValues/Manifests/reference-data/OPEN/DepositionalSubEnvironment.1.0.0.json).
-* Link to the reference value workbook for &rarr; [DepositionalSubEnvironment.1.0.0.xlsx](../../ReferenceValues/Published/DepositionalSubEnvironment.1.0.0.xlsx).
+* Link to the full reference value manifest for &rarr; [DepositionalSubEnvironment](../../ReferenceValues/Manifests/reference-data/OPEN/DepositionalSubEnvironment.1.json).
+* Link to the reference value workbook for &rarr; [DepositionalSubEnvironment.1.xlsx](../../ReferenceValues/Published/DepositionalSubEnvironment.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DepositionalSubEnvironment:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|DepositionalGrossEnvironmentID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -252,12 +262,21 @@ DepositionalSubEnvironment describes a DepositionalEnvironment or a subset there
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractGeologicUnitInterpretation.1.1.0](../abstract/AbstractGeologicUnitInterpretation.1.1.0.md) | DepositionalSubEnvironmentID | one |  |
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# DepositionalSubEnvironment.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
