@@ -130,19 +130,20 @@ Used to describe the type of logs.
 
 # Reference Values for LogType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--LogType:1.0.1`.
 * Status: Published
-* Governance: LOCAL
+* Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LogType](../../ReferenceValues/Manifests/reference-data/LOCAL/LogType.1.json).
+* Link to the full reference value manifest for &rarr; [LogType](../../ReferenceValues/Manifests/reference-data/OPEN/LogType.1.json).
 * Link to the reference value workbook for &rarr; [LogType.1.xlsx](../../ReferenceValues/Published/LogType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--LogType:`|Code|Name|Alias|Description|Source|CommitDate|(COMPANY: insert comment)|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Composite|Composite|Composite|-|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Corrected|Corrected|Corrected|-|A log, which has been environmentally corrected.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Edited|Edited|Edited|-|Logs, which have undergone depth shift, merge and other operations.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Interpreted|Interpreted|Interpreted|-|An interpreted log.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|Removed the synonymous &quot;Evaluated&quot;.|
-|Raw|Raw|Raw|-|As acquired from Field.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
+|Composite|Composite|Composite|-|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.|Workbook ReferenceValues/Published/LogType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|-|
+|Corrected|Corrected|Corrected|-|A log, which has been environmentally corrected.|Workbook ReferenceValues/Published/LogType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|-|
+|Edited|Edited|Edited|-|Logs, which have undergone depth shift, merge and other operations.|Workbook ReferenceValues/Published/LogType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|-|
+|Interpreted|Interpreted|Interpreted|-|An interpreted log.|Workbook ReferenceValues/Published/LogType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|Removed the synonymous &quot;Evaluated&quot;.|
+|Raw|Raw|Raw|-|As acquired from Field.|Workbook ReferenceValues/Published/LogType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

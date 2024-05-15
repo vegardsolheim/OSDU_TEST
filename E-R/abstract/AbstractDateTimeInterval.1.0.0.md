@@ -8,7 +8,7 @@
 A schema fragment holding the start and end date-time of a time interval.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractDateTimeInterval:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M24.1, tag v0.27.1
 * Link to &rarr; Proposal workbook [AbstractDateTimeInterval.1.0.0.xlsx](../../Proposals/abstract/AbstractDateTimeInterval.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractDateTimeInterval.1.0.0.json](../../Authoring/abstract/AbstractDateTimeInterval.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractDateTimeInterval.1.0.0.json](../../Generated/abstract/AbstractDateTimeInterval.1.0.0.json)

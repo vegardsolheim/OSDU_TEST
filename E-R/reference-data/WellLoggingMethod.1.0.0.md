@@ -8,10 +8,9 @@
 A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLoggingMethod:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M24.1, tag v0.27.1
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellLoggingMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLoggingMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLoggingMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLoggingMethod.1.0.0.json](../../Authoring/reference-data/WellLoggingMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLoggingMethod.1.0.0.json](../../Generated/reference-data/WellLoggingMethod.1.0.0.json)
@@ -25,6 +24,16 @@ A reference value list for well logging methods as defined by the Energistics Pr
 
 
 ## Outgoing Relationships for WellLoggingMethod
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![WellLoggingMethod](../_diagrams/reference-data/WellLoggingMethod.1.0.0.png)
 
@@ -128,37 +137,26 @@ A reference value list for well logging methods as defined by the Energistics Pr
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellLoggingMethod.1.0.0
-
-* Status: Authoring
-* Governance: OPEN
-* The table below shows all 6 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellLoggingMethod](../../ReferenceValues/Manifests/reference-data/OPEN/WellLoggingMethod.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellLoggingMethod.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx).
-
-|`id` with prefix `namespace:reference-data--WellLoggingMethod:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CoiledTubing|CoiledTubing|Coiled Tubing|-|A logging method during workover/intervention|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Coiled_Tubing",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics:"<br>&nbsp;&nbsp;}<br>]|Energistics/OSDU|PWLS-3|2021-02-25|Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|DistributedMeasurement|DistributedMeasurement|Distributed Measurement|-|Any measurement continuously taken along the wellbore|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Distributed_Measurement",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics:"<br>&nbsp;&nbsp;}<br>]|Energistics/OSDU|PWLS-3|2021-02-25|Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|LoggingWhileDrilling|LoggingWhileDrilling|Logging While Drilling|-|The measurement of formation properties during the excavation of the hole, or shortly thereafter, through the use of tools integrated into the bottomhole assembly.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LWD",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MWD",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Measurement&nbsp;While&nbsp;Drilling",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:"<br>&nbsp;&nbsp;}<br>]|Energistics/OSDU|PWLS-3|2021-02-25|Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|SubseaSensor|SubseaSensor|Subsea Sensor|-|Any data collected from subsea sensors|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Subsea_Sensor",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics:"<br>&nbsp;&nbsp;}<br>]|Energistics/OSDU|PWLS-3|2021-02-25|Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|SurfaceSensor|SurfaceSensor|Surface Sensor|-|Any data collected from sensors at the surface|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Surface_Sensor",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryCode:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:Energistics:"<br>&nbsp;&nbsp;}<br>]|Energistics/OSDU|PWLS-3|2021-02-25|Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|Wireline|Wireline|Wireline|-|Related to any aspect of logging that employs an electrical cable to lower tools into the borehole and to transmit data. Wireline logging is distinct from measurements-while-drilling (MWD) and mud logging.|-|Energistics/OSDU|PWLS-3|2021-02-25|Workbook ReferenceValues/Authoring/WellLoggingMethod.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
 # WellLoggingMethod.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [WellLoggingToolType.1.0.0](WellLoggingToolType.1.0.0.md) | MethodID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WellLoggingMethod.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -166,7 +164,6 @@ A reference value list for well logging methods as defined by the Energistics Pr
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellLoggingToolType.1.0.0](WellLoggingToolType.1.0.0.md) | MethodID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

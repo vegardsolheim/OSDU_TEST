@@ -8,11 +8,10 @@
 Used to describe the type of logs, like raw acquired, processed or interpreted.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LogType:1.0.1`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M24.1, tag v0.27.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [LogType.1.0.1.xlsx](../../ReferenceValues/Published/LogType.1.0.1.xlsx)
-* **Migration Guide (M23)** [`osdu:wks:reference-data--LogType:1.0.0` &rarr; `osdu:wks:reference-data--LogType:1.0.1`](../../Guides/MigrationGuides/M23/reference-data--LogType.1.0.0.md)
+* Reference value workbook [LogType.1.xlsx](../../ReferenceValues/Published/LogType.1.xlsx)
 * Link to &rarr; [Authoring Schema LogType.1.0.1.json](../../Authoring/reference-data/LogType.1.0.1.json)
 * Link to &rarr; [Generated Schema LogType.1.0.1.json](../../Generated/reference-data/LogType.1.0.1.json)
 * Link to &rarr; [Community Schema Registration Resource LogType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LogType.1.0.1.json)
@@ -25,6 +24,16 @@ Used to describe the type of logs, like raw acquired, processed or interpreted.
 
 
 ## Outgoing Relationships for LogType
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![LogType](../_diagrams/reference-data/LogType.1.0.1.png)
 
@@ -119,23 +128,21 @@ Used to describe the type of logs, like raw acquired, processed or interpreted.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for LogType.1.0.1
+# Reference Values for LogType
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 7 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [LogType](../../ReferenceValues/Manifests/reference-data/OPEN/LogType.1.0.1.json).
-* Link to the reference value workbook for &rarr; [LogType.1.0.1.xlsx](../../ReferenceValues/Published/LogType.1.0.1.xlsx).
+* The table below shows all 5 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [LogType](../../ReferenceValues/Manifests/reference-data/OPEN/LogType.1.json).
+* Link to the reference value workbook for &rarr; [LogType.1.xlsx](../../ReferenceValues/Published/LogType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--LogType:`|Code|Name|Alias|Description|Source|CommitDate|(COMPANY: insert comment)|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Acquired|Acquired|Acquired|-|A  log, sometimes referred to as &#x27;raw&#x27;, which has been acquired and not processed yet. Such WellLogs are typically associated with a WellLogAcquisitionActivity.|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|-|
-|Composite|Composite|Composite|-|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time. This log type is a kind of interpreted log.|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|-|
-|Corrected|Corrected|Corrected|-|A log, which has been environmentally corrected.|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|-|
-|Edited|Edited|Edited|-|Logs, which have undergone depth shift, merge and other operations, a kind of processed log.|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|-|
-|Interpreted|Interpreted|Interpreted|-|An interpreted log. Such WellLogs are typically associated with a WellLogInterpretationActivity|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|Removed the synonymous &quot;Evaluated&quot;.|
-|Processed|Processed|Processed|-|A WellLog, which has undergone some sort of editing and/or corrections. Such WellLogs are typically associated with a WellLogProcessingActivity.|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|-|
-|Raw|Raw|Raw|-|As acquired from Field.|Workbook ReferenceValues/Published/LogType.1.0.1.xlsx; commit SHA c01d2dbf.|2023-10-25T09:47:46+00:00|-|
+|Composite|Composite|Composite|-|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.|Workbook ReferenceValues/Published/LogType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|-|
+|Corrected|Corrected|Corrected|-|A log, which has been environmentally corrected.|Workbook ReferenceValues/Published/LogType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|-|
+|Edited|Edited|Edited|-|Logs, which have undergone depth shift, merge and other operations.|Workbook ReferenceValues/Published/LogType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|-|
+|Interpreted|Interpreted|Interpreted|-|An interpreted log.|Workbook ReferenceValues/Published/LogType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|Removed the synonymous &quot;Evaluated&quot;.|
+|Raw|Raw|Raw|-|As acquired from Field.|Workbook ReferenceValues/Published/LogType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -145,12 +152,27 @@ Used to describe the type of logs, like raw acquired, processed or interpreted.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellLogTypeID | one |  |
+| Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | WellLogTypeID | one |  |
+| Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | WellLogTypeID | one |  |
+| Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | WellLogTypeID | one |  |
+| Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | WellLogTypeID | one |  |
+| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | WellLogTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# LogType.1.0.1 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -158,11 +180,6 @@ Used to describe the type of logs, like raw acquired, processed or interpreted.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellLogTypeID | one |  |
-| Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | WellLogTypeID | one |  |
-| Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | WellLogTypeID | one |  |
-| Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | WellLogTypeID | one |  |
-| Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | WellLogTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

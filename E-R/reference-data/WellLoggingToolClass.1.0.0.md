@@ -8,10 +8,9 @@
 A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLoggingToolClass:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M23, tag v0.25.0
+* First deployed with milestone M24.1, tag v0.27.1
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellLoggingToolClass.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLoggingToolClass.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLoggingToolClass.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLoggingToolClass.1.0.0.json](../../Authoring/reference-data/WellLoggingToolClass.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLoggingToolClass.1.0.0.json](../../Generated/reference-data/WellLoggingToolClass.1.0.0.json)
@@ -25,6 +24,16 @@ A list of well log tool class codes and a description of each code. It is used f
 
 
 ## Outgoing Relationships for WellLoggingToolClass
+
+<details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
+
+| Outgoing reference-data Relationships for included Fragments |
+|:----:|
+| ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
+| ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
+| ![AbstractReferenceType](../_diagrams/FragmentRelations/AbstractReferenceType.1.0.0.png) |
+
+</details>
 
 ![WellLoggingToolClass](../_diagrams/reference-data/WellLoggingToolClass.1.0.0.png)
 
@@ -128,58 +137,26 @@ A list of well log tool class codes and a description of each code. It is used f
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# Reference Values for WellLoggingToolClass.1.0.0
-
-* Status: Authoring
-* Governance: OPEN
-* The table below shows all 27 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellLoggingToolClass](../../ReferenceValues/Manifests/reference-data/OPEN/WellLoggingToolClass.1.0.0.json).
-* Link to the reference value workbook for &rarr; [WellLoggingToolClass.1.0.0.xlsx](../../ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx).
-
-|`id` with prefix `namespace:reference-data--WellLoggingToolClass:`|Code|Name|Alias|Description|AttributionAuthority|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AAC|AAC|AAC|-|Array Acoustic|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|AC|AC|AC|-|Acoustic|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|ADEN|ADEN|ADEN|-|Measures an array of density measurements around the wellbore|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|AGR|AGR|AGR|-|Array gamma ray tool. Measures array of gamma ray measurements around the wellbore|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|ARIN|ARIN|ARIN|-|Array Induction Resistivity|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|ARLL|ARLL|ARLL|-|Array Laterolog Resistivity|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|AUX|AUX|AUX|-|Auxiliary|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|DEN|DEN|DEN|-|Density|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|DIP|DIP|DIP|-|Dipmeter|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|DIR|DIR|DIR|-|Directional measurements, including gravity, magnetic and gyro tools|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|DYN|DYN|DYN|-|Drill string dynamics measurements. Includes downhole WOB, Torque, bending and various vibration modes|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|FPR|FPR|FPR|-|Formation Pressure|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|GR|GR|GR|-|Gamma Ray|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|HDIA|HDIA|HDIA|-|Hole Diameter (Caliper)|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|INTERP|INTERP|INTERP|-|Petrophysical Well Log Interpretation|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|JOINED_GEOPH|JOINED_GEOPH|JOINED_GEOPH|-|Joined Geophysical Well Logs|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|JOINED_PETRO|JOINED_PETRO|JOINED_PETRO|-|Joined Petrophysical Well Logs|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|NEU|NEU|NEU|-|Neutron|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|NMR|NMR|NMR|-|Nuclear Magnetic Resonance|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|REMP|REMP|REMP|-|Electromagnetic Propagation Resistivity|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|RIN|RIN|RIN|-|Induction Resistivity|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|RLL|RLL|RLL|-|Laterolog Resistivity|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|RMIC|RMIC|RMIC|-|Micro Resistivity|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|SAMP|SAMP|SAMP|-|Formation sampling tool. Could be wireline or LWD. Measures flows, and fluid composition|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|SGR|SGR|SGR|-|Spectral Gamma Ray|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|SP|SP|SP|-|Spontaneous Potential|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-|SURF|SURF|SURF|-|Measurements made from surface sensors. Could be split out into many different sub-categories (Rig, Gas, BOP, Environmental) but probably not worth it.|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Authoring/WellLoggingToolClass.1.0.0.xlsx; commit SHA 7f6020d2.|2024-01-04T09:55:17+00:00|
-
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
 # WellLoggingToolClass.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [WellLoggingToolType.1.0.0](WellLoggingToolType.1.0.0.md) | ToolClassID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WellLoggingToolClass.1.0.0 Usage (Untyped References)
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractReferenceValueUpgrade.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractReferenceValueUpgrade.2.0.0](../abstract/AbstractReferenceValueUpgrade.2.0.0.md) | LookUp.AnyReferenceDataRecordID.SupersededBy | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.3.0](../work-product-component/DataQuality.1.3.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ReferenceValueID | one | Untyped relationship |
-| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | many (as array) | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | SimpleMap.ReferenceValueID | one | Untyped relationship |
+| Referred to by | [ExternalReferenceValueMapping.1.0.0](ExternalReferenceValueMapping.1.0.0.md) | ComplexMappings[].ReferenceValueID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.1.0](../work-product-component/GenericImage.1.1.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.2.0](../work-product-component/GenericImage.1.2.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -187,7 +164,6 @@ A list of well log tool class codes and a description of each code. It is used f
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [WellLoggingToolType.1.0.0](WellLoggingToolType.1.0.0.md) | ToolClassID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

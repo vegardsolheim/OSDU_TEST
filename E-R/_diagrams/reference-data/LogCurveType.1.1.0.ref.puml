@@ -34,6 +34,9 @@ package "reference-data Entities" as ReferenceData <<frame>>
 class "WellLogToolCode" <<reference-data>> {
 LogCurveTypeIDs[]
 }
+class "WellLoggingToolType" <<reference-data>> {
+LogCurveTypeIDs[]
+}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {

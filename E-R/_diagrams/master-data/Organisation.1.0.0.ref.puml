@@ -228,6 +228,18 @@ class "WellLog" <<work-product-component>> {
 CompanyID
 ServiceCompanyID
 }
+class "WellLogAcquisitionActivity" <<work-product-component>> {
+CompanyID
+ServiceCompanyID
+}
+class "WellLogInterpretationActivity" <<work-product-component>> {
+CompanyID
+ServiceCompanyID
+}
+class "WellLogProcessingActivity" <<work-product-component>> {
+CompanyID
+ServiceCompanyID
+}
 class "WellOperationsReport" <<work-product-component>> {
 CustomerId
 DrillActivity[].OperatorID

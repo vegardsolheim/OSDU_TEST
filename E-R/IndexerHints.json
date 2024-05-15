@@ -2999,6 +2999,9 @@
   "osdu:wks:reference-data--LogType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--LogType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--MarkerPropertyType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3847,6 +3850,15 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellLogToolCode:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLoggingMethod:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLoggingToolClass:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLoggingToolType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellProductType:1.0.0": {
@@ -6360,7 +6372,49 @@
     "data.LineageAssertions[]": "flattened",
     "data.Curves[]": "nested"
   },
+  "osdu:wks:work-product-component--WellLogAcquisitionActivity:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.SoftwareSpecifications[]": "flattened",
+    "data.ActivityStates[]": "flattened"
+  },
+  "osdu:wks:work-product-component--WellLogInterpretationActivity:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.SoftwareSpecifications[]": "flattened",
+    "data.ActivityStates[]": "flattened"
+  },
   "osdu:wks:work-product-component--WellLogProcessing:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.SoftwareSpecifications[]": "flattened",
+    "data.ActivityStates[]": "flattened"
+  },
+  "osdu:wks:work-product-component--WellLogProcessingActivity:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",

@@ -293,6 +293,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [LogCurveType.1.0.0](../reference-data/LogCurveType.1.0.0.md) | allOf | one |  |
 | Included by | [LogCurveType.1.1.0](../reference-data/LogCurveType.1.1.0.md) | allOf | one |  |
 | Included by | [LogType.1.0.0](../reference-data/LogType.1.0.0.md) | allOf | one |  |
+| Included by | [LogType.1.0.1](../reference-data/LogType.1.0.1.md) | allOf | one |  |
 | Included by | [MarkerPropertyType.1.0.0](../reference-data/MarkerPropertyType.1.0.0.md) | allOf | one |  |
 | Included by | [MarkerType.1.0.0](../reference-data/MarkerType.1.0.0.md) | allOf | one |  |
 | Included by | [MarkerType.1.0.1](../reference-data/MarkerType.1.0.1.md) | allOf | one |  |
@@ -572,6 +573,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellLogClass.1.0.0](../reference-data/WellLogClass.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogDirection.1.0.0](../reference-data/WellLogDirection.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogFlowingCondition.1.0.0](../reference-data/WellLogFlowingCondition.1.0.0.md) | allOf | one |  |
+| Included by | [WellLoggingMethod.1.0.0](../reference-data/WellLoggingMethod.1.0.0.md) | allOf | one |  |
+| Included by | [WellLoggingToolClass.1.0.0](../reference-data/WellLoggingToolClass.1.0.0.md) | allOf | one |  |
+| Included by | [WellLoggingToolType.1.0.0](../reference-data/WellLoggingToolType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogHoleType.1.0.0](../reference-data/WellLogHoleType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogMethod.1.0.0](../reference-data/WellLogMethod.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogPassType.1.0.0](../reference-data/WellLogPassType.1.0.0.md) | allOf | one |  |

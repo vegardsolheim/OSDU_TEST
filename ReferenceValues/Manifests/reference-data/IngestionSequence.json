@@ -3,7 +3,7 @@
     "kind": "Multiple kinds merged in this file",
     "Key": "ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json",
-    "LastCommitDate": "2023-11-22T11:20:38+00:00"
+    "LastCommitDate": "2024-01-02T16:10:43+00:00"
   },
   {
     "kind": "reference-data--ActivityLevel:1.0.0",
@@ -1158,10 +1158,28 @@
     "LastCommitDate": "2024-03-24T15:11:07+00:00"
   },
   {
-    "kind": "reference-data--LogType:1.0.0",
+    "kind": "reference-data--LogType:1.0.1",
     "Key": "LogType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/LogType.1.json",
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
+  },
+  {
+    "kind": "reference-data--LogType:1.0.1",
+    "Key": "LogType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/LogType.1.0.1.json",
+    "LastCommitDate": "2023-10-25T09:47:46+00:00"
+  },
+  {
+    "kind": "reference-data--LogType:1.0.1",
+    "Key": "LogType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/LogType.1.json",
+    "LastCommitDate": "2021-03-16T11:23:02+01:00"
+  },
+  {
+    "kind": "reference-data--LogType:1.0.1",
+    "Key": "LogType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/LogType.1.0.1.json",
+    "LastCommitDate": "2023-10-25T09:47:46+00:00"
   },
   {
     "kind": "reference-data--MarkerPropertyType:1.0.0",
@@ -2476,6 +2494,24 @@
     "Key": "WellLogToolCode.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/WellLogToolCode.1.json",
     "LastCommitDate": "2024-03-24T16:12:57+00:00"
+  },
+  {
+    "kind": "reference-data--WellLoggingMethod:1.0.0",
+    "Key": "WellLoggingMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLoggingMethod.1.0.0.json",
+    "LastCommitDate": "2024-01-04T09:55:17+00:00"
+  },
+  {
+    "kind": "reference-data--WellLoggingToolClass:1.0.0",
+    "Key": "WellLoggingToolClass.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLoggingToolClass.1.0.0.json",
+    "LastCommitDate": "2024-01-04T09:55:17+00:00"
+  },
+  {
+    "kind": "reference-data--WellLoggingToolType:1.0.0",
+    "Key": "WellLoggingToolType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/WellLoggingToolType.1.0.0.json",
+    "LastCommitDate": "2024-01-06T14:07:19+00:00"
   },
   {
     "kind": "reference-data--WellProductType:1.0.0",

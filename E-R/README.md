@@ -37,7 +37,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 82
+Total number of schemas in this group-type: 83
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -54,6 +54,7 @@ Total number of schemas in this group-type: 82
 * [AbstractContent.1.0.0](abstract/AbstractContent.1.0.0.md) &mdash; _The common properties used in content schemas._
 * [AbstractCoordinates.1.0.0](abstract/AbstractCoordinates.1.0.0.md) &mdash; _A geographic position on the surface of the earth._
 * [AbstractDataset.1.0.1](abstract/AbstractDataset.1.0.1.md) &mdash; _Schema fragment holding properties common for all datasets._
+* [AbstractDateTimeInterval.1.0.0](abstract/AbstractDateTimeInterval.1.0.0.md) &mdash; _A schema fragment holding the start and end date-time of a time interval._
 * [AbstractDecisionQualityElement.1.0.0](abstract/AbstractDecisionQualityElement.1.0.0.md) &mdash; _The context for a decision quality element according to https://www.decisionprofessionals.com, i.e., one of AppropriateFrame, DoableAlternatives, InformationReliability, TradeOffAnalysis, ReasoningCorrectness, CommitmentToAction._
 * [AbstractDowntimeContext.1.0.0](abstract/AbstractDowntimeContext.1.0.0.md) &mdash; _A single, typed downtime event reference, which is 'abstracted' to AbstractProductionValueContext and then aggregated by ValueContexts properties._
 * [AbstractFacet.1.0.0](abstract/AbstractFacet.1.0.0.md) &mdash; _A tuple FacetType, FacetRole, both calling specific referencesFacetType: Enumeration of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). FacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as "maximum", "minimum" which apply to a lot of different property types._
@@ -275,7 +276,7 @@ Total number of schemas in this group-type: 64
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 439
+Total number of schemas in this group-type: 443
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -471,6 +472,7 @@ Total number of schemas in this group-type: 439
 * [LogCurveMainFamily.1.0.0](reference-data/LogCurveMainFamily.1.0.0.md) &mdash; _LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosity _
 * [LogCurveType.1.1.0](reference-data/LogCurveType.1.1.0.md) &mdash; _LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list._
 * [LogType.1.0.0](reference-data/LogType.1.0.0.md) &mdash; _Used to describe the type of logs._
+* [LogType.1.0.1](reference-data/LogType.1.0.1.md) &mdash; _Used to describe the type of logs, like raw acquired, processed or interpreted._
 * [MarkerPropertyType.1.0.0](reference-data/MarkerPropertyType.1.0.0.md) &mdash; _The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMarkerProperties. Similar to LogCurveType and the TrajectoryStationPropertyType which describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services._
 * [MarkerType.1.0.1](reference-data/MarkerType.1.0.1.md) &mdash; _Type of stratigraphic body for which a geologist picks a wellbore intersection depth._ **(PPDM governed)**
 * [MaterialType.1.0.0](reference-data/MaterialType.1.0.0.md) &mdash; _~~DEPRECATED: Used to describe the type of materials. This catalog contains a mixture of very different materials and has been replaced by TubularMaterialType and WellProductType.~~_
@@ -704,6 +706,9 @@ Total number of schemas in this group-type: 439
 * [WellLogClass.1.0.0](reference-data/WellLogClass.1.0.0.md) &mdash; _Enter a meaningful description for WellLogClass._
 * [WellLogDirection.1.0.0](reference-data/WellLogDirection.1.0.0.md) &mdash; _Enter a meaningful description for WellLogDirection._
 * [WellLogFlowingCondition.1.0.0](reference-data/WellLogFlowingCondition.1.0.0.md) &mdash; _Enter a meaningful description for WellLogFlowingCondition._
+* [WellLoggingMethod.1.0.0](reference-data/WellLoggingMethod.1.0.0.md) &mdash; _A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool._
+* [WellLoggingToolClass.1.0.0](reference-data/WellLoggingToolClass.1.0.0.md) &mdash; _A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS)._
+* [WellLoggingToolType.1.0.0](reference-data/WellLoggingToolType.1.0.0.md) &mdash; _A reference value list of well logging tool codes and associated information, including LogCurveType references typically expected to be present._
 * [WellLogHoleType.1.0.0](reference-data/WellLogHoleType.1.0.0.md) &mdash; _Enter a meaningful description for WellLogHoleType._
 * [WellLogMethod.1.0.0](reference-data/WellLogMethod.1.0.0.md) &mdash; _A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool._
 * [WellLogPassType.1.0.0](reference-data/WellLogPassType.1.0.0.md) &mdash; _Enter a meaningful description for WellLogPassType._
@@ -734,7 +739,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 77
+Total number of schemas in this group-type: 80
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -812,7 +817,10 @@ Total number of schemas in this group-type: 77
 * [WellboreTrajectory.1.3.0](work-product-component/WellboreTrajectory.1.3.0.md) &mdash; _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._
 * [WellFluidsReport.2.0.0](work-product-component/WellFluidsReport.2.0.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured via data.Artefacts[]._
 * [WellLog.1.5.0](work-product-component/WellLog.1.5.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
+* [WellLogAcquisitionActivity.1.0.0](work-product-component/WellLogAcquisitionActivity.1.0.0.md) &mdash; _Acquisition related context to a WellLog providing details about the conditions under which the well log curves were acquired._
+* [WellLogInterpretationActivity.1.0.0](work-product-component/WellLogInterpretationActivity.1.0.0.md) &mdash; _Interpretation related context to a WellLog providing details about the conditions under which the well log curves were composed and/or interpreted._
 * [WellLogProcessing.1.0.0](work-product-component/WellLogProcessing.1.0.0.md) &mdash; _The well log processing object captures the input and output parameters of a well log processing workflow.Inputs typically consist of direct well log measurements and the outputs derived or interpreted data, for example, neutron and density well log inputs with the output of a porosity well log._
+* [WellLogProcessingActivity.1.0.0](work-product-component/WellLogProcessingActivity.1.0.0.md) &mdash; _Processing related context to a WellLog providing details about the conditions under which the well log curves were corrected and or edited._
 * [WellMAASP.1.0.0](work-product-component/WellMAASP.1.0.0.md) &mdash; _Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._
 * [WellOperationsReport.2.0.0](work-product-component/WellOperationsReport.2.0.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._
 

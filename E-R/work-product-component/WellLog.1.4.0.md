@@ -22,7 +22,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 * Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Well Tie](../../Examples/WorkedExamples/SeismicWellTie/README.md)
 * Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
+* Link to worked examples in context &rarr; [Topic: WellLogs, Acquisition, Processing and Interpretation](../../Examples/WorkedExamples/WellLog/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -233,7 +233,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellboreID<br> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)| |string|optional|Wellbore Id|The Wellbore where the Well Log Work Product Component was recorded|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellLogTypeID<br> &rarr; [LogType](../reference-data/LogType.1.0.0.md)| |string|optional|Well Log Type Id|Well Log Type short Description such as Raw; Evaluated; Composite;....|<code>^[\w\-\.]+:reference-data\-\-LogType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LogType](../reference-data/LogType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellLogTypeID<br> &rarr; [LogType](../reference-data/LogType.1.0.1.md)| |string|optional|Well Log Type Id|Well Log Type short Description such as Raw; Evaluated; Composite;....|<code>^[\w\-\.]+:reference-data\-\-LogType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LogType](../reference-data/LogType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TopMeasuredDepth| |number|optional|Top Measured Depth|Informational Top Measured Depth of the Well Log. Always populate SamplingStart and SamplingStop, which represents the real sampling of the WellLog, including  non-depth sampling.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BottomMeasuredDepth| |number|optional|Bottom Measured Depth|Informational Bottom Measured Depth of the Well Log. Always populate SamplingStart and SamplingStop, which represents the real sampling of the WellLog, including  non-depth sampling.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ServiceCompanyID<br> &rarr; [Organisation](../master-data/Organisation.1.2.0.md)| |string|optional|Service Company Id|The relationship to a Service Company, typically the producer or logging contractor.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -349,6 +349,9 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [SampleImage.1.0.0](SampleImage.1.0.0.md) | DepthShiftID | one |  |
 | Referred to by | [StimulationJob.1.0.0](StimulationJob.1.0.0.md) | WellLog[] | many (as array) |  |
 | Referred to by | [StimulationStage.1.0.0](StimulationStage.1.0.0.md) | WellLog[] | many (as array) |  |
+| Referred to by | [WellLogAcquisitionActivity.1.0.0](WellLogAcquisitionActivity.1.0.0.md) | WellLogID | one |  |
+| Referred to by | [WellLogInterpretationActivity.1.0.0](WellLogInterpretationActivity.1.0.0.md) | WellLogID | one |  |
+| Referred to by | [WellLogProcessingActivity.1.0.0](WellLogProcessingActivity.1.0.0.md) | WellLogID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

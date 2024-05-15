@@ -499,6 +499,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [LogCurveType.1.0.0](../reference-data/LogCurveType.1.0.0.md) | allOf | one |  |
 | Included by | [LogCurveType.1.1.0](../reference-data/LogCurveType.1.1.0.md) | allOf | one |  |
 | Included by | [LogType.1.0.0](../reference-data/LogType.1.0.0.md) | allOf | one |  |
+| Included by | [LogType.1.0.1](../reference-data/LogType.1.0.1.md) | allOf | one |  |
 | Included by | [MarkerPropertyType.1.0.0](../reference-data/MarkerPropertyType.1.0.0.md) | allOf | one |  |
 | Included by | [MarkerType.1.0.0](../reference-data/MarkerType.1.0.0.md) | allOf | one |  |
 | Included by | [MarkerType.1.0.1](../reference-data/MarkerType.1.0.1.md) | allOf | one |  |
@@ -1028,13 +1029,19 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | allOf | one |  |
 | Included by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | allOf | one |  |
 | Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogAcquisitionActivity.1.0.0](../work-product-component/WellLogAcquisitionActivity.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogClass.1.0.0](../reference-data/WellLogClass.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogDirection.1.0.0](../reference-data/WellLogDirection.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogFlowingCondition.1.0.0](../reference-data/WellLogFlowingCondition.1.0.0.md) | allOf | one |  |
+| Included by | [WellLoggingMethod.1.0.0](../reference-data/WellLoggingMethod.1.0.0.md) | allOf | one |  |
+| Included by | [WellLoggingToolClass.1.0.0](../reference-data/WellLoggingToolClass.1.0.0.md) | allOf | one |  |
+| Included by | [WellLoggingToolType.1.0.0](../reference-data/WellLoggingToolType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogHoleType.1.0.0](../reference-data/WellLogHoleType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogInterpretationActivity.1.0.0](../work-product-component/WellLogInterpretationActivity.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogMethod.1.0.0](../reference-data/WellLogMethod.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogPassType.1.0.0](../reference-data/WellLogPassType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogProcessing.1.0.0](../work-product-component/WellLogProcessing.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogProcessingActivity.1.0.0](../work-product-component/WellLogProcessingActivity.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogSamplingDomainType.1.0.0](../reference-data/WellLogSamplingDomainType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogToolClass.1.0.0](../reference-data/WellLogToolClass.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogToolCode.1.0.0](../reference-data/WellLogToolCode.1.0.0.md) | allOf | one |  |
