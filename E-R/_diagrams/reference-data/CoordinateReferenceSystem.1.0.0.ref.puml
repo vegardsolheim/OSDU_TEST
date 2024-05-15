@@ -51,6 +51,7 @@ RockImage  →  VerticalMeasurement.VerticalCRSID
 RockSample  →  VerticalMeasurement.VerticalCRSID
 RockSampleAnalysis  →  VerticalMeasurement.VerticalCRSID
 Sample  →  SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalCRSID
+SampleImage  →  VerticalMeasurement.VerticalCRSID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
 SurveyProgram  →  VerticalMeasurement.VerticalCRSID
 TubularAssembly  →  VerticalMeasurement.VerticalCRSID

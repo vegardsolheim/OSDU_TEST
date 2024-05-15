@@ -113,6 +113,7 @@ class MainExampleGenerator(object):
                 Logger.log_error_or_warning('Error: no schema found.')
             if arguments.auto_generate_examples:
                 self.__auto_generate_entities(arguments, entities)
+        ExampleValidator.validate_all_activity_templates()
         AllSchemaProperties.report()
         Logger.report(report_spelling=False)
 

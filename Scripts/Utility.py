@@ -9,6 +9,13 @@ import ssl
 from urllib import request
 from typing import Union, Tuple
 
+import openpyxl
+from openpyxl.workbook import Workbook
+from openpyxl.worksheet.worksheet import Worksheet
+from openpyxl.worksheet.table import Table, TableStyleInfo
+from openpyxl.styles import Alignment
+from openpyxl.utils import get_column_letter
+
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
 
@@ -60,6 +67,17 @@ class Utility(object):
             found.extend(str(os.path.join(root, one_file)) for one_file in fnmatch.filter(files, search_expression))
 
         return found
+
+    @staticmethod
+    def find_directories(directory_parts=None, root=os.path.dirname(os.path.abspath(__file__))) -> list[str]:
+        """Find all directories in optional sub-path components and root"""
+        if directory_parts is None:
+            directory_parts = []
+        path = Utility.__get_root_path(root)
+        for part in directory_parts:
+            path = os.path.join(path, part)
+        directories = next(os.walk(path))[1]
+        return directories
 
     @staticmethod
     def __get_root_path(root):
@@ -302,7 +320,8 @@ class Utility(object):
         return ok
 
     @staticmethod
-    def save_milestone_status(m_type: str, next_name: str, next_tag: str, last_name: str, last_tag: str, last_date: str):
+    def save_milestone_status(m_type: str, next_name: str, next_tag: str,
+                              last_name: str, last_tag: str, last_date: str):
         state = {}
         if isinstance(m_type, str) and m_type:
             state[Utility.__MILESTONE_NEXT_TYPE] = m_type
@@ -330,7 +349,7 @@ class Utility(object):
         ssl._create_default_https_context = ssl._create_unverified_context
         while n < 3:
             try:
-                request.urlretrieve(url, target_file_path) #, context=ctx, timeout=10)
+                request.urlretrieve(url, target_file_path)  #, context=ctx, timeout=10)
                 return
             except Exception as err:
                 msg = str(err)
@@ -393,3 +412,72 @@ class Utility(object):
                 return label
         return ''
 
+    @staticmethod
+    def save_workbook_string_table(parent_class, xls_path: str,
+                                   records: list[list[str]], write_file=True) -> Tuple[bool, str]:
+        """Create a Workbook and fill it with a table; some constants are required from the parent_class,
+        like SHEET_NAME, etc. The future content is compared with a potentially existing workbook.
+        If there are no changes, the workbook is not updated to avoid git noise."""
+        write = False
+        alignment, message, old_wb, old_ws, wb, ws = Utility.__load_old_create_new_workbook(xls_path,
+                                                                                            parent_class.SHEET_NAME)
+        row = 1
+        for i, hdr in enumerate(parent_class.DEFAULT_HDR):
+            ws.cell(row, i + 1, parent_class.DEFAULT_HDR[i])
+        for record in records:
+            row += 1
+            for i, cell_value in enumerate(record, 1):  # ,1 to start at 1
+                old_cell_value = old_ws.cell(row, i).value if old_ws else cell_value
+                if old_cell_value is None:  # we compare with empty ''
+                    old_cell_value = ''
+                write = write or old_cell_value != cell_value
+                ws.cell(row, i, cell_value).alignment = alignment
+        if old_wb:
+            old_wb.close()
+        if not write or not write_file:
+            return write, message
+        message = Utility.__save_workbook_table(parent_class, wb, ws, xls_path)
+        return write, message
+
+    @staticmethod
+    def __save_workbook_table(parent_class, wb: Workbook, ws: Worksheet, xls_path: str):
+        """Internal method to create a workbook table for the data range and add it to the Worksheet."""
+        rng = f'A1:{get_column_letter(ws.max_column)}{str(ws.max_row)}'
+        table = Table(displayName=parent_class.SHEET_NAME, ref=rng)
+        style = TableStyleInfo(name="TableStyleMedium16", showFirstColumn=False,
+                               showLastColumn=False, showRowStripes=True, showColumnStripes=False)
+        table.tableStyleInfo = style
+        for i, column_width in enumerate(parent_class.COL_WIDTH, 1):  # ,1 to start at 1
+            ws.column_dimensions[get_column_letter(i)].width = column_width
+        ws.add_table(table)
+        try:
+            wb.save(xls_path)
+            wb.close()
+            msg = f'Saved {os.path.basename(xls_path)} successfully.'
+        except PermissionError:
+            msg = f'Error: no permission to write {xls_path} - file opened in Excel?'
+            Logger.log_error_or_warning(msg)
+        return msg
+
+    @staticmethod
+    def __load_old_create_new_workbook(xls_path: str, sheet_name: str) -> Tuple[Alignment, str,
+                                                                                Workbook, Worksheet,
+                                                                                Workbook, Worksheet]:
+        """Internal method create a new workbook and open the previous version for comparison.
+        If it doesn't exist, None is returned for the old_wb Workbook and old_ws Worksheet"""
+        message = ''
+        wb = Workbook()
+        active = wb.sheetnames[0]
+        ws = wb.create_sheet(sheet_name, 0)
+        wb.remove(wb[active])
+        ws.freeze_panes = 'B2'
+        old_ws = None
+        old_wb = None
+        if os.path.isfile(xls_path):
+            old_wb = openpyxl.load_workbook(filename=xls_path, data_only=True)
+            if sheet_name in old_wb:
+                old_ws = old_wb[sheet_name]
+            else:
+                message = f'Error: {sheet_name} not found in {os.path.basename(xls_path)}.'
+        alignment = Alignment(wrapText=True, vertical='center')
+        return alignment, message, old_wb, old_ws, wb, ws

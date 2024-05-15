@@ -78,41 +78,41 @@ Using the business decision schema, we can capture the common set of metadata fo
     "Name": "DHICOV_NorthAmericaGOM_InitialCase",
     "DecisionOwners": [
       {
-        "UserProfileID": "namespace:master-data--UserProfile:MikeTheManager:"
+        "UserProfileID": "partition-id:master-data--UserProfile:MikeTheManager:"
       }
     ],
     "DecisionMakers": [
       {
         "EmailAddress": "decisionmaker@company.com",
         "PhoneNumber": "1-555-281-5555",
-        "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
-        "DataGovernanceRoleTypeID": "namespace:reference-data--DataGovernanceRoleType:ExecutiveSponsor:",
-        "WorkflowPersonaTypeID": "namespace:reference-data--WorkflowPersonaType:All:",
+        "RoleTypeID": "partition-id:reference-data--ContactRoleType:AccountOwner:",
+        "DataGovernanceRoleTypeID": "partition-id:reference-data--DataGovernanceRoleType:ExecutiveSponsor:",
+        "WorkflowPersonaTypeID": "partition-id:reference-data--WorkflowPersonaType:All:",
         "Comment": "I make the best decisions because they are data driven!",
-        "OrganisationID": "namespace:master-data--Organisation:SomeAmazingOrganisationID:",
+        "OrganisationID": "partition-id:master-data--Organisation:SomeAmazingOrganisationID:",
         "Name": "Example Name",
-        "UserProfileID": "namespace:master-data--UserProfile:EricaExecutiveSponsor:"
+        "UserProfileID": "partition-id:master-data--UserProfile:EricaExecutiveSponsor:"
       }
     ],
     "Contributors": [
       {
-        "UserProfileID": "namespace:master-data--UserProfile:JohnyPrincipal:"
+        "UserProfileID": "partition-id:master-data--UserProfile:JohnyPrincipal:"
       },
       {
-        "UserProfileID": "namespace:master-data--UserProfile:PattyChief:"
+        "UserProfileID": "partition-id:master-data--UserProfile:PattyChief:"
       },
       {
-        "UserProfileID": "namespace:master-data--UserProfile:LindaSeniorPrincipal:"
+        "UserProfileID": "partition-id:master-data--UserProfile:LindaSeniorPrincipal:"
       },
       {
-        "UserProfileID": "namespace:master-data--UserProfile:GaryGeophysicsSME:"
+        "UserProfileID": "partition-id:master-data--UserProfile:GaryGeophysicsSME:"
       }
     ],
     "DecisionQualities": {
       "AppropriateFrame": {
         "EvidenceAsText": "The most up to date trusted Seismic Volumes for Country X that should be used for DHI Analysis",
-        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDocumentID": "partition-id:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "partition-id:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "Remarks": [
           {
             "RemarkSequenceNumber": 1,
@@ -121,7 +121,7 @@ Using the business decision schema, we can capture the common set of metadata fo
             "RemarkDate": "2020-02-13"
           }
         ],
-        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+        "AssessmentID": "partition-id:reference-data--AssessedDecisionQuality:Sufficient:"
       },
       "DoableAlternatives": [
         {
@@ -138,13 +138,13 @@ Using the business decision schema, we can capture the common set of metadata fo
                 }
               ],
               "WorkflowIDs": [
-                "namespace:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:"
+                "partition-id:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:"
               ]
             }
           ],
           "EvidenceAsText": "Example Evidence as Text",
-          "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-          "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+          "EvidenceDocumentID": "partition-id:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+          "EvidenceDataCollectionID": "partition-id:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
           "Remarks": [
             {
               "RemarkSequenceNumber": 1,
@@ -153,13 +153,13 @@ Using the business decision schema, we can capture the common set of metadata fo
               "RemarkDate": "2020-02-13"
             }
           ],
-          "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+          "AssessmentID": "partition-id:reference-data--AssessedDecisionQuality:Sufficient:"
         }
       ],
       "InformationReliability": {
         "EvidenceAsText": "Example Evidence as Text",
-        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDocumentID": "partition-id:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "partition-id:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "Remarks": [
           {
             "RemarkSequenceNumber": 1,
@@ -168,12 +168,12 @@ Using the business decision schema, we can capture the common set of metadata fo
             "RemarkDate": "2020-02-13"
           }
         ],
-        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+        "AssessmentID": "partition-id:reference-data--AssessedDecisionQuality:Sufficient:"
       },
       "TradeOffAnalysis": {
         "EvidenceAsText": "Example Evidence as Text",
-        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDocumentID": "partition-id:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "partition-id:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "Remarks": [
           {
             "RemarkSequenceNumber": 1,
@@ -182,12 +182,12 @@ Using the business decision schema, we can capture the common set of metadata fo
             "RemarkDate": "2020-02-13"
           }
         ],
-        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+        "AssessmentID": "partition-id:reference-data--AssessedDecisionQuality:Sufficient:"
       },
       "ReasoningCorrectness": {
         "EvidenceAsText": "Criteria as TEXT (FILL ME OUT)",
-        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDocumentID": "partition-id:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "partition-id:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "Remarks": [
           {
             "RemarkSequenceNumber": 1,
@@ -196,12 +196,12 @@ Using the business decision schema, we can capture the common set of metadata fo
             "RemarkDate": "2020-02-13"
           }
         ],
-        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+        "AssessmentID": "partition-id:reference-data--AssessedDecisionQuality:Sufficient:"
       },
       "CommitmentToAction": {
         "EvidenceAsText": "Example Evidence as Text",
-        "EvidenceDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-        "EvidenceDataCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDocumentID": "partition-id:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "EvidenceDataCollectionID": "partition-id:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "Remarks": [
           {
             "RemarkSequenceNumber": 1,
@@ -210,10 +210,10 @@ Using the business decision schema, we can capture the common set of metadata fo
             "RemarkDate": "2020-02-13"
           }
         ],
-        "AssessmentID": "namespace:reference-data--AssessedDecisionQuality:Sufficient:"
+        "AssessmentID": "partition-id:reference-data--AssessedDecisionQuality:Sufficient:"
       }
     },
-    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:DHICOV_InitialCase_Template:"
+    "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:DHICOV_InitialCase_Template:"
   }
 }
 ```
@@ -233,8 +233,8 @@ Using the business decision schema, we can capture the common set of metadata fo
       {
         "Title": "Seismic Volumes",
         "Selection": "Required Project Activity Element for DHICOV",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
-        "DataObjectParameter": "namespace:work-product-component--PersistedCollection:28d3f85c-164d-428d-8686-2ea1e984f0dc:"
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "DataObjectParameter": "partition-id:work-product-component--PersistedCollection:28d3f85c-164d-428d-8686-2ea1e984f0dc:"
       }
     ]
   }
@@ -285,13 +285,13 @@ In the expandable section below, you can see what the Predicted Reservoir Age lo
 ```json
 {
   "data": {
-    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:DHICOV_InitialCase_Template:",
+    "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:DHICOV_InitialCase_Template:",
     "Parameters": [
       {
         "Title": "Predicted Reservoir Age",
         "Selection": "Required Project Activity Element for DHICOV",
-        "DataObjectParameter": "namespace:reference-data-ChronoStratigraphy:GTS2020.Phanerozoic.Mesozoic.Cretaceous.LateCretaceous:",
-        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:"
+        "DataObjectParameter": "partition-id:reference-data-ChronoStratigraphy:GTS2020.Phanerozoic.Mesozoic.Cretaceous.LateCretaceous:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:"
       }
     ]
   }

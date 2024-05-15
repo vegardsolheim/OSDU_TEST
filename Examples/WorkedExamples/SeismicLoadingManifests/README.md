@@ -462,7 +462,7 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
     "Datasets": [
       {
         "id": "surrogate-key:file-1",
-        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.1",
+        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.3.0",
         "acl": {
           "owners": [
             "someone@company.com"
@@ -1014,7 +1014,7 @@ Outcome (WorkProduct instance is omitted):
 ```json
 {
   "id": "partition-id:dataset--FileCollection.SEGY:eba9adc4-f274-4cea-9df8-abc9916bb4fd",
-  "kind": "osdu:wks:dataset--FileCollection.SEGY:1.2.1",
+  "kind": "osdu:wks:dataset--FileCollection.SEGY:1.3.0",
   "version": 1605860768554777,
   "acl": {
     "owners": [
@@ -1182,7 +1182,7 @@ Applications may want to derive additional content in the form of artefacts. One
 trace data and the generation of a histogram. The histogram is recorded as an artefact in the SeismicTraceData record.
 
 To foster interoperability, OSDU has defined a context schema for a histogram and seismic summary statistics:
-1. [dataset--File.SeismicHistogram](../../../E-R/dataset/File.SeismicHistogram.1.0.1.md), the dataset schema
+1. [dataset--File.SeismicHistogram](../../../E-R/dataset/File.SeismicHistogram.1.1.0.md), the dataset schema
 2. [content-SeismicHistogram](../../../E-R/content/SeismicHistogram.1.0.0.md) for the content JSON schema.
 
 ![SeismicHistogram.png](Examples/Illustrations/SeismicHistogram.png)
@@ -1325,9 +1325,9 @@ Example records:
 Here the schemas involved in this exercise:
 * [Manifest](../../../E-R/manifest/Manifest.1.0.0.md)
 * [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.5.1.md)
-* [FileCollection.SEGY](../../../E-R/dataset/FileCollection.SEGY.1.2.1.md)
-* [FileCollection.Bluware.OVDS](../../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.1.1.md)
-* [FileCollection.Slb.OpenZGY](../../../E-R/dataset/FileCollection.Slb.OpenZGY.1.1.1.md)
+* [FileCollection.SEGY](../../../E-R/dataset/FileCollection.SEGY.1.3.0.md)
+* [FileCollection.Bluware.OVDS](../../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.2.0.md)
+* [FileCollection.Slb.OpenZGY](../../../E-R/dataset/FileCollection.Slb.OpenZGY.1.2.0.md)
 
 ## Schema Usage Guide
 

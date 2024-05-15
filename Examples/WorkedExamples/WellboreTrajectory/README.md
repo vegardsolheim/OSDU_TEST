@@ -13,7 +13,7 @@ consumable by downstream, high level apps.
 ## Context, Data Source
 
 The example data sets are inspired by a TNO trajectory manifest content taken from
-[here](https://gitlab.opengroup.org/osdu/r3-data-loading/-/blob/master/4-instances/TNO/work-products/trajectories/load_path_8816_csv.json)
+[here](https://community.opengroup.org/osdu/data/open-test-data/-/blob/master/rc--3.0.0/4-instances/TNO/work-products/trajectories/load_path_1.0.0_8816_csv.json)
 . The example records are invented to demonstrate the new capabilities in WellboreTrajectory:1.1.0 replicating a simple
 fictive workflow from raw data to processed data using platform services.
 

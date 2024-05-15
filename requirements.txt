@@ -10,3 +10,4 @@ tzlocal
 pytz
 python-dateutil
 xlrd
+requests

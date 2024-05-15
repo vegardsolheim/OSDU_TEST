@@ -74,6 +74,8 @@ A schema fragment to describe file source information.
 | Included by | [AbstractFileCollection.1.0.1](AbstractFileCollection.1.0.1.md) | DatasetProperties.FileSourceInfos[] | many (as array) |  |
 | Included by | [FileCollection.EPC.1.0.1](../dataset/FileCollection.EPC.1.0.1.md) | DatasetProperties.EPCFile | one |  |
 | Included by | [FileCollection.EPC.1.0.1](../dataset/FileCollection.EPC.1.0.1.md) | DatasetProperties.EPCExternalParts[] | many (as array) |  |
+| Included by | [FileCollection.EPC.1.0.2](../dataset/FileCollection.EPC.1.0.2.md) | DatasetProperties.EPCFile | one |  |
+| Included by | [FileCollection.EPC.1.0.2](../dataset/FileCollection.EPC.1.0.2.md) | DatasetProperties.EPCExternalParts[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

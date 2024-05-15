@@ -211,7 +211,7 @@ to the Rank 2 column tops are:
 7. [Top Sleipner](HorizonInterpretation/6-Top-Sleipner.json)
 8. [Top Smith Bank](HorizonInterpretation/7-Top-Skagerrak.json)
 
-For the wellbore 15/3-7 the [NPD fact pages](https://factpages.npd.no/en/wellbore/PageView/Exploration/All/4055) publish
+For the wellbore 15/3-7 the [Norwegian Offshore Directorate fact pages](https://factpages.sodir.no/en/wellbore/PageView/Exploration/All/4055) publish
 the following set of markers, which relate to the stratigraphic column above:
 
 | MeasuredDepth [m] | SubSeaVerticalDepth [m] | Formation    | Rank |

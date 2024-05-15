@@ -7,7 +7,7 @@
 The following documents are referenced in this Guide.
 (Please note that the links below are good at the time of writing but cannot be guaranteed for the future.)
 
-- **Energistics RESQML Knowledge Hierarchy**; refer to http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-133-0-C-sv2010.html.
+- **Energistics RESQML Knowledge Hierarchy**; refer to https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-133-0-C-sv2010.html.
 - **EPSG Geodetic Parameter Set**; refer to https://epsg.org/home.html
 - **ISO 19111:2019 OGC Abstract Specification Topic 2: Referencing by coordinates**; refer to http://docs.opengeospatial.org/as/18-005r4/18-005r4.html
 - **IOGP P6/11** Seismic Bin Grid Format; refer
@@ -21,7 +21,7 @@ The following documents are referenced in this Guide.
 ## Appendix A.2 OSDU System Services
 
 - Compliance Service ("Legal
-  Tags") <br> https://community.opengroup.org/osdu/platform/security-and-compliance/legal/-/blob/master/docs/tutorial/ComplianceService.md
+  Tags") <br> https://community.opengroup.org/osdu/platform/security-and-compliance/legal/-/blob/master/docs/docs/api.md
 - CRS Conversion
   - API specification:<br>
     https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v3/api_spec/crs_converter_openapi.json
@@ -29,12 +29,12 @@ The following documents are referenced in this Guide.
   - API specification:<br>
     https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/api/schema_openapi.yaml
   - Tutorial:<br>
-    https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/SchemaService-OSDU.md
+    https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/docs/index.md
 - Search Service
-  - Tutorial <br> https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md
-  - About Searching in Arrays <br> https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md
+  - Tutorial <br> https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/api.md
+  - About Searching in Arrays <br> https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md
 - Storage
-  Service <br> https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md
+  Service <br> https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/docs/api.md
 
 ---
 

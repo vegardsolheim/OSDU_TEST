@@ -36,6 +36,7 @@ Installation seems OK. File generation OK
 Back to the [TOC](#TOC)
 
 ## GitLab Authorization
+
 1. Navigate to the User setting in the top-right corner of the GitLab repo window.</br>
    ![GitLabUserSettings](_illustrations/GitLabUserSettings1.png)
 1. Open the Personal Access Token page</br>
@@ -48,7 +49,7 @@ Back to the [TOC](#TOC)
    ![GitCloneURL](_illustrations/GitCloneURL.png)
 1. Create the clone command:
 ```shell
-git clone https://oauth2:<access-token>@gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git <target_dir>
+git clone https://<username>:<personal-access-token>@gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git <target_dir>
 cd <target_dir>
 git fetch
 ```
@@ -57,6 +58,15 @@ interaction with git can be done either
 * via the IDE's menu options</br>
   ![GitSourceControlsPyCharm](_illustrations/GitSourceControlsPyCharm.png)
 * or via the command line (or in the IDE's terminal window).  
+
+### GitLab Personal Access Token (PAT) Update
+
+If the personal access token needs to be updated, the following command (in a terminal window) can update and restore
+GitLab access:
+
+```shell
+git remote set-url origin https://<username>:<personal-access-token>@gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git
+```
 
 Back to the [TOC](#TOC)
 

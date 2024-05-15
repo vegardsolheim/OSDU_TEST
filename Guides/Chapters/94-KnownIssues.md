@@ -13,7 +13,7 @@ declared as optional (OSDU default).
 
 > * **_Issue_**: The schema must permit the `null` explicitly. Generally OSDU does not permit `null` as value.
     Records with null values will fail schema validation.<br>
-> * **_Pitfall/Potential Confusion_**: [Search service responses](https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md?ref_type=heads)
+> * **_Pitfall/Potential Confusion_**: [Search service responses](https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/api.md)
     never conform to OSDU Storage record schemas: absent values come
     as `null` value. Property names are typically concatenated with `.` as separator like `RootName.NestedName`.
 
@@ -90,7 +90,7 @@ and/or the specific relationship to, e.g. a given country, are desired. For succ
 ### Appendix E.1.4 `const`
 
 The JSON schema keyword `const`, which enables the definition of constant values in schemas, is ignored by the
-[indexer](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md).
+[indexer](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/api.md).
 `const` properties in OSDU **_must_** be accompanied by a `type` declaration. If this is not provided the Indexer will
 fail and not index anything for that particular kind. Examples for such failures are CementJob:1.0.0 and
 CementJob:1.1.0.
@@ -121,7 +121,7 @@ colon `:` symbol, i.e.:
 > * **_Issue_**: When navigating relationships, the value must be split by the last colon `:` to extract
     the `{{record-id}}` for Search queries or Storage GET records requests. If a version is specified, a retrieval of
     that record version requires a different Storage Service endpoint,
-    see [Storage Tutorial](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md?ref_type=heads#get-record-version)
+    see [Storage Tutorial](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/docs/api.md#get-record-version)
 
 Consequently:
 
@@ -186,10 +186,10 @@ There are four services playing a role,
    identified by their `kind`.
 2. [Storage Service](https://community.opengroup.org/osdu/platform/system/schema-service/-/tree/master/docs/docs),
    which receives the PUT requests for records, where `kind` is mandatory.
-3. [Indexer Service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/tutorial/IndexerService.md),
+3. [Indexer Service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/api.md),
    which responds to Storage change events. It transforms the records into searchable index records and performs
    potentially dynamic index extensions, see [Appendix D.6.2 Index Extensibility](./93-OSDU-Schemas.md#appendix-d62-index-extensibility).
-4. [Search](https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md),
+4. [Search](https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/api.md),
    finally, uses the index to respond to queries.
 
 * Search only returns what has been indexed.

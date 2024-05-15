@@ -1896,7 +1896,7 @@ Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-20
        constant value. [osdu:wks:work-product-component--CementJob:1.2.0](./work-product-component/CementJob.1.2.0.md)
        was created for this purpose. The schema is identical except for the addition `type` declarations. Record updates
        can be done with the
-       [Storage PATCH API](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md?ref_type=heads#records-patch-api).
+       [Storage PATCH API](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/docs/api.md#metadata-update-api).
     2. Dataset size values failed to index if they exceeded the capacity of 32-bit integers. This is recorded as
        [Indexer issue #153](https://community.opengroup.org/osdu/platform/system/indexer-service/-/issues/153). The
        problem is addressed by changing the format from integer to int64 (not JSON schema standard but accepted by the
@@ -1944,3 +1944,26 @@ Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-20
 # Milestone M24.0 Tag v0.27.0
 
 Detailed report of changes _after_ [2024-03-29](./_ChangeReports/ChangeReport-2024-03-29.md).
+
+1. **Rock and Fluids**
+    1. [reference-data--SampleAnalysisFamily](./reference-data/SampleAnalysisFamily.1.0.0.md): CoreDescription was added
+    2. [reference-data--SampleAnalysisType](./reference-data/SampleAnalysisType.1.0.0.md):
+        1. CoreDescription was added
+        2. Stratigraphy.CoreDescription was deprecated, superseded by CoreDescription
+    3. [work-product-component--SampleImage](./work-product-component/SampleImage.1.0.0.md) is intended to supersede
+       work-product-component--RockSample, however, still in development mode without schema upgrade support. It
+       associates to unified Sample(s) covering the needs of rock **and** fluid samples.
+2. **Minor Changes**
+    1. correct broken hyperlinks in schema documentation for
+       [FileCollection.EPC](../Guides/MigrationGuides/M24.0/dataset--FileCollection.EPC.1.0.1.md) by creating a new
+       patch version `osdu:wks:dataset--FileCollection.EPC:1.0.2`.
+    2. Similarly, in
+       [reference-data--EncodingFormatType](../Guides/MigrationGuides/M24.0/reference-data--EncodingFormatType.1.0.0.md)
+       correct the description of `reference-data--EncodingFormatType:application%2Fx-epc%2Bzip`.
+    3. Correction of URL references to OSDU platform services. This includes the update of the descriptions in
+       [DiscoverabilityBySearch](../Guides/MigrationGuides/M24.0/reference-data--DiscoverabilityBySearch.1.0.0.md).
+
+
+# Milestone M24.1 Tag v0.27.1
+
+Detailed report of changes _after_ [2024-05-10](./_ChangeReports/ChangeReport-2024-05-10.md).
