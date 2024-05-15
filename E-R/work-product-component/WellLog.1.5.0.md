@@ -8,7 +8,7 @@
 A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellLog:1.5.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M24.0, tag v0.27.0
+* First deployed with milestone M24.1, tag v0.27.1
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `DLIS`, `LIS`, `LAS2`, `LAS3`, `csv`
 * **Migration Guide (M23.1)** [`osdu:wks:work-product-component--WellLog:1.4.0` &rarr; `osdu:wks:work-product-component--WellLog:1.5.0`](../../Guides/MigrationGuides/M23.1/work-product-component--WellLog.1.4.0.md)
@@ -342,6 +342,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [RockSampleAnalysis.1.1.0](RockSampleAnalysis.1.1.0.md) | DepthShiftsID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](RockSampleAnalysis.1.2.0.md) | DepthShiftsID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](RockSampleAnalysis.1.3.0.md) | DepthShiftsID | one |  |
+| Referred to by | [SampleImage.1.0.0](SampleImage.1.0.0.md) | DepthShiftID | one |  |
 | Referred to by | [StimulationJob.1.0.0](StimulationJob.1.0.0.md) | WellLog[] | many (as array) |  |
 | Referred to by | [StimulationStage.1.0.0](StimulationStage.1.0.0.md) | WellLog[] | many (as array) |  |
 

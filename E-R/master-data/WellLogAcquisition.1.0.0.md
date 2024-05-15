@@ -8,7 +8,7 @@
 A well log acquisition project includes the mobilization of resources i.e. financial, equipment and people, to the well site to conduct a well logging activity and acquisition of well log information. May be referred to as a Logging Job.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellLogAcquisition:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M24.0, tag v0.27.0
+* First deployed with milestone M24.1, tag v0.27.1
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [WellLogAcquisition.1.0.0.xlsx](../../Proposals/master-data/WellLogAcquisition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogAcquisition.1.0.0.json](../../Authoring/master-data/WellLogAcquisition.1.0.0.json)

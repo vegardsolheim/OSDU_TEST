@@ -9,7 +9,7 @@ The well log processing object captures the input and output parameters of a wel
 Inputs typically consist of direct well log measurements and the outputs derived or interpreted data, for example, neutron and density well log inputs with the output of a porosity well log.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellLogProcessing:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M24.0, tag v0.27.0
+* First deployed with milestone M24.1, tag v0.27.1
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [WellLogProcessing.1.0.0.xlsx](../../Proposals/work-product-component/WellLogProcessing.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogProcessing.1.0.0.json](../../Authoring/work-product-component/WellLogProcessing.1.0.0.json)

@@ -3353,9 +3353,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogPassType](../../E-R/reference-data/WellLogPassType.1.0.0.md)
 <a name="Well-Log-Processing"></a>
 * **Well Log Processing**<br>
-  (OSDU entity type **WellLogProcessing** in group-type work-product-component) Description: _The well log processing object captures the inputs, outputs and parameters of a well log processing workflow.<br>
-  Inputs typically consist of direct well log measurements and the outputs derived or interpreted data.<br>
-  For example, neutron and density log inputs with the output of a porosity log._<br>
+  (OSDU entity type **WellLogProcessing** in group-type work-product-component) Description: _The well log processing object captures the input and output parameters of a well log processing workflow.<br>
+  Inputs typically consist of direct well log measurements and the outputs derived or interpreted data, for example, neutron and density well log inputs with the output of a porosity well log._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--WellLogProcessing](../../E-R/work-product-component/WellLogProcessing.1.0.0.md)
 <a name="Well-Log-Sampling-Domain-Type"></a>
 * **Well Log Sampling Domain Type**<br>
