@@ -320,7 +320,7 @@
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
     "LogClassIDs": [
-      "namespace:reference-data--WellLogClass:SomeUniqueWellLogClassID:"
+      "namespace:reference-data--WellLogClass:Petrophysical:"
     ],
     "LogRuns": [
       {
