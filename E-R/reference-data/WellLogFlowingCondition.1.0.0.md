@@ -8,7 +8,7 @@
 Enter a meaningful description for WellLogFlowingCondition.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogFlowingCondition:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M24.0, tag v0.27.0
+* First deployed with milestone M24.1, tag v0.27.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [WellLogFlowingCondition.1.xlsx](../../ReferenceValues/Authoring/WellLogFlowingCondition.1.xlsx)
