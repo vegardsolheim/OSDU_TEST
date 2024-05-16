@@ -88,7 +88,7 @@ Array of objects which define the meaning and format of a tabular structure used
 | Included by | [FileCollection.SEGB.1.1.0](../dataset/FileCollection.SEGB.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGD.1.2.0](../dataset/FileCollection.SEGD.1.2.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGY.1.2.0](../dataset/FileCollection.SEGY.1.2.0.md) | allOf | one |  |
-| Included by | [FileCollection.SEGY.1.2.1](../dataset/FileCollection.SEGY.1.2.1.md) | allOf | one |  |
+| Included by | [FileCollection.SEGY.1.3.0](../dataset/FileCollection.SEGY.1.3.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

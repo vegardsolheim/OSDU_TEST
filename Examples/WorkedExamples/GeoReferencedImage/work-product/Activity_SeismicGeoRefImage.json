@@ -37,7 +37,7 @@
     "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:SeismicGeoRefImage-0001:",
     "Parameters": [
       {
-        "Title": "Seismic Volume",
+        "Title": "Input SeismicTraceData",
         "Index": 0,
         "Selection": "Selected by end-user",
         "DataObjectParameter": "partition-id:work-product-component--SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1:",
@@ -45,7 +45,7 @@
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
       },
       {
-        "Title": "Geo-Referenced Image",
+        "Title": "Extracted sections as geo-referenced Images",
         "Index": 0,
         "Selection": "Selected by end-user",
         "DataObjectParameter": "partition-id:work-product-component--GeoReferencedImage:d1ab7738-7535-56ca-b726-2f95e0e2e522:",

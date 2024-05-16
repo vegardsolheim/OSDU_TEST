@@ -1,6 +1,6 @@
 # Usage of `work-product-component--UnstructuredGridRepresentation:1.0.0`
 
-An IJK Grid is a collection of polyhedra which are not organized in any dimension.
+An unstructured grid is a collection of polyhedra which are not organized in any dimension.
 
 # Unstructured tetrahedral Grid 
 			

@@ -717,7 +717,7 @@
     "kind": "reference-data--EncodingFormatType:1.0.0",
     "Key": "EncodingFormatType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/EncodingFormatType.1.json",
-    "LastCommitDate": "2023-04-04T16:53:19+00:00"
+    "LastCommitDate": "2024-04-07T11:34:40+00:00"
   },
   {
     "kind": "reference-data--ExternalCatalogNamespace:1.0.0",
@@ -1467,7 +1467,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2024-03-29T11:05:13+00:00"
+    "LastCommitDate": "2024-05-09T14:26:12+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1725,7 +1725,7 @@
     "kind": "reference-data--SampleAnalysisFamily:1.0.0",
     "Key": "SampleAnalysisFamily.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.json",
-    "LastCommitDate": "2023-11-24T16:45:22+00:00"
+    "LastCommitDate": "2024-04-03T06:53:16+00:00"
   },
   {
     "kind": "reference-data--SampleAnalysisSubFamily:1.0.0",
@@ -1737,7 +1737,7 @@
     "kind": "reference-data--SampleAnalysisType:1.0.0",
     "Key": "SampleAnalysisType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisType.1.json",
-    "LastCommitDate": "2023-11-24T16:45:22+00:00"
+    "LastCommitDate": "2024-04-03T06:53:16+00:00"
   },
   {
     "kind": "reference-data--SampleCompositionComponent:1.0.0",
@@ -1827,13 +1827,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2024-03-28T15:28:36+00:00"
+    "LastCommitDate": "2024-04-24T05:51:47+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2024-03-28T15:28:36+00:00"
+    "LastCommitDate": "2024-04-10T07:52:26+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2565,12 +2565,12 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json",
-    "LastCommitDate": "2024-03-28T15:28:36+00:00"
+    "LastCommitDate": "2024-05-09T13:16:52+00:00"
   },
   {
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-03-28T15:28:36+00:00"
+    "LastCommitDate": "2024-05-09T13:16:52+00:00"
   }
 ]

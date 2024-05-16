@@ -939,19 +939,19 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="File-Collection-Bluware-Open-VDS"></a>
 * **File Collection Bluware Open VDS**<br>
   (OSDU entity type **FileCollection.Bluware.OpenVDS** in group-type dataset) Description: _The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Bluware.OpenVDS](../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.1.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Bluware.OpenVDS](../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.2.0.md)
 <a name="File-Collection-EPC"></a>
 * **File Collection EPC**<br>
   (OSDU entity type **FileCollection.EPC** in group-type dataset) Description: _Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.EPC](../../E-R/dataset/FileCollection.EPC.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.EPC](../../E-R/dataset/FileCollection.EPC.1.0.2.md)
 <a name="File-Collection-Esri-Shape"></a>
 * **File Collection Esri Shape**<br>
   (OSDU entity type **FileCollection.Esri.Shape** in group-type dataset) Description: _A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Esri.Shape](../../E-R/dataset/FileCollection.Esri.Shape.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Esri.Shape](../../E-R/dataset/FileCollection.Esri.Shape.1.1.0.md)
 <a name="File-Collection-Generic"></a>
 * **File Collection Generic**<br>
   (OSDU entity type **FileCollection.Generic** in group-type dataset) Description: _The generic file collection template._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Generic](../../E-R/dataset/FileCollection.Generic.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Generic](../../E-R/dataset/FileCollection.Generic.1.1.0.md)
 <a name="File-Collection-SEGA"></a>
 * **File Collection SEGA**<br>
   (OSDU entity type **FileCollection.SEGA** in group-type dataset) Description: _A representation for a SEG Format A dataset represented as a set of files or tape reels containing seismic field trace recordings or processed traces. The format description is provided by the 1967 paper  https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_a_b_ex.pdf._<br>
@@ -967,11 +967,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="File-Collection-SEGY"></a>
 * **File Collection SEGY**<br>
   (OSDU entity type **FileCollection.SEGY** in group-type dataset) Description: _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.2.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.3.0.md)
 <a name="File-Collection-Slb-Open-ZGY"></a>
 * **File Collection Slb Open ZGY**<br>
   (OSDU entity type **FileCollection.Slb.OpenZGY** in group-type dataset) Description: _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Slb.OpenZGY](../../E-R/dataset/FileCollection.Slb.OpenZGY.1.1.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Slb.OpenZGY](../../E-R/dataset/FileCollection.Slb.OpenZGY.1.2.0.md)
 <a name="File-Compressed-Vector-Headers"></a>
 * **File Compressed Vector Headers**<br>
   (OSDU entity type **File.CompressedVectorHeaders** in group-type dataset) Description: _A File type carrying compression and vector header mapping information._<br>
@@ -979,55 +979,55 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="File-EML"></a>
 * **File EML**<br>
   (OSDU entity type **File.EML** in group-type dataset) Description: _An EML file is the XML expression of an EML Entity : EnergyML Common Technical Architecture (CTA) Entity like Activity Template, Activity, Graphical Attributes (Energistics industry-specific standard)._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.EML](../../E-R/dataset/File.EML.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.EML](../../E-R/dataset/File.EML.1.1.0.md)
 <a name="File-Generic"></a>
 * **File Generic**<br>
   (OSDU entity type **File.Generic** in group-type dataset) Description: _The Generic File template._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.Generic](../../E-R/dataset/File.Generic.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.Generic](../../E-R/dataset/File.Generic.1.1.0.md)
 <a name="File-Geo-JSON"></a>
 * **File Geo JSON**<br>
   (OSDU entity type **File.GeoJSON** in group-type dataset) Description: _GeoJSON is an open standard format designed for representing simple geographical features, optionally along with their non-spatial attributes. It is based on the JSON format; the schema is available via https://geojson.org/schema/FeatureCollection.json. The features include points, line strings, polygons, and multi-part collections of these types. Coordinates are exclusively expressed in EPSG::4326._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.GeoJSON](../../E-R/dataset/File.GeoJSON.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.GeoJSON](../../E-R/dataset/File.GeoJSON.1.1.0.md)
 <a name="File-HDF5"></a>
 * **File HDF5**<br>
   (OSDU entity type **File.HDF5** in group-type dataset) Description: _The Hierarchical Data Format version 5 (HDF5), is an open source file format that supports large, complex, heterogeneous data. HDF5 uses a "file directory" like structure that allows you to organize data within the file in many different structured ways, as you might do with files on your computer. The HDF5 format also allows for embedding of metadata making it self-describing. If this File.HDF5 file is part of an EPC+HDF5 combo, this dataset should **not** be used but the FileCollection.EPC must be used instead._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.HDF5](../../E-R/dataset/File.HDF5.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.HDF5](../../E-R/dataset/File.HDF5.1.1.0.md)
 <a name="File-Image-JPEG"></a>
 * **File Image JPEG**<br>
   (OSDU entity type **File.Image.JPEG** in group-type dataset) Description: _An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.Image.JPEG](../../E-R/dataset/File.Image.JPEG.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.Image.JPEG](../../E-R/dataset/File.Image.JPEG.1.1.0.md)
 <a name="File-Image-PNG"></a>
 * **File Image PNG**<br>
   (OSDU entity type **File.Image.PNG** in group-type dataset) Description: _An image file in Portable Network Graphics (PNG) format, https://en.wikipedia.org/wiki/Portable_Network_Graphics._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.Image.PNG](../../E-R/dataset/File.Image.PNG.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.Image.PNG](../../E-R/dataset/File.Image.PNG.1.1.0.md)
 <a name="File-Image-TIFF"></a>
 * **File Image TIFF**<br>
   (OSDU entity type **File.Image.TIFF** in group-type dataset) Description: _An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/TIFF._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.Image.TIFF](../../E-R/dataset/File.Image.TIFF.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.Image.TIFF](../../E-R/dataset/File.Image.TIFF.1.1.0.md)
 <a name="File-Image-World-File"></a>
 * **File Image World File**<br>
   (OSDU entity type **File.Image.WorldFile** in group-type dataset) Description: _A file accompanying a File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.Image.WorldFile](../../E-R/dataset/File.Image.WorldFile.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.Image.WorldFile](../../E-R/dataset/File.Image.WorldFile.1.1.0.md)
 <a name="File-OGC-Geo-TIFF"></a>
 * **File OGC Geo TIFF**<br>
   (OSDU entity type **File.OGC.GeoTIFF** in group-type dataset) Description: _File.OGC.GeoTIFF represents a standard, tagged image file format defined by the Open Geospatial Consortium. The geospatial metadata are included or 'inlined' in the file. The geospatial information includes map projection, coordinate systems, ellipsoids, datums, and everything else necessary to establish the exact spatial reference for the file._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.OGC.GeoTIFF](../../E-R/dataset/File.OGC.GeoTIFF.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.OGC.GeoTIFF](../../E-R/dataset/File.OGC.GeoTIFF.1.1.0.md)
 <a name="File-PRODML"></a>
 * **File PRODML**<br>
   (OSDU entity type **File.PRODML** in group-type dataset) Description: _A PRODML file is the expression of a PRODML Entity (Energistics industry-specific standard). PRODML is a set of standards for optimizing producing oil and gas wells, with a focus on data from the reservoir-wellbore boundary to the custody transfer point. PRODML files follow xml conventions._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.PRODML](../../E-R/dataset/File.PRODML.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.PRODML](../../E-R/dataset/File.PRODML.1.1.0.md)
 <a name="File-Seismic-Histogram"></a>
 * **File Seismic Histogram**<br>
   (OSDU entity type **File.SeismicHistogram** in group-type dataset) Description: _Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.SeismicHistogram](../../E-R/dataset/File.SeismicHistogram.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.SeismicHistogram](../../E-R/dataset/File.SeismicHistogram.1.1.0.md)
 <a name="File-Seismic-Line-Geometry"></a>
 * **File Seismic Line Geometry**<br>
   (OSDU entity type **File.SeismicLineGeometry** in group-type dataset) Description: _A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.SeismicLineGeometry](../../E-R/dataset/File.SeismicLineGeometry.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.SeismicLineGeometry](../../E-R/dataset/File.SeismicLineGeometry.1.1.0.md)
 <a name="File-WITSML"></a>
 * **File WITSML**<br>
   (OSDU entity type **File.WITSML** in group-type dataset) Description: _Schema describing a WITSML file resource._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.WITSML](../../E-R/dataset/File.WITSML.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [dataset--File.WITSML](../../E-R/dataset/File.WITSML.1.1.0.md)
 <a name="FIT"></a>
 * **FIT**<br>
   (OSDU FormationIntegrityTest) Abbreviation for Formation Integrity Test<br>
@@ -1400,6 +1400,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Indexable Element**<br>
   (OSDU entity type **IndexableElement** in group-type reference-data) Description: _IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--IndexableElement](../../E-R/reference-data/IndexableElement.1.0.0.md)
+<a name="Indexer-Schema-Optimization"></a>
+* **Indexer Schema Optimization**<br>
+  (OSDU) An optimization for the [indexer service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/tree/master/docs/docs) providing a look-up table for `kind`s to find the appropriate indexing schema. The optimization resource is provided in [Generated/SchemaToIndexSchema.json](../../Generated/SchemaToIndexSchema.json).<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.7 Reusable Schemas for Indexing](93-OSDU-Schemas.md#appendix-d7-reusable-schemas-for-indexing)   <br>&rarr; _OSDU types/schemas:_ [reference-data--ReferenceDataIndexTemplate](../../E-R/reference-data/ReferenceDataIndexTemplate.1.0.0.md)
 <a name="Indexing"></a>
 * **Indexing**<br>
   (OSDU) Indexing is a core platform system service, which is driven by the schema definitions. Arrays of objects challenge the indexer; a number of options are available to guide the indexer to deliver good enough support for the expected queries.<br>
@@ -2147,6 +2151,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Reference-Context"></a>
 * **Reference (Context)**<br>
   (PPDM) Reference (Context): A reference list containing terms that are used to provide context to other information in a data object. For examples, depth readings in a storage tank may be based on tank strapping markers installed on the side of the tank.
+<a name="Reference-Data-Index-Template"></a>
+* **Reference Data Index Template**<br>
+  (OSDU entity type **ReferenceDataIndexTemplate** in group-type reference-data) Description: _The formal indexing schema for all reference-data entities, which do not contain any individual properties. ReferenceDataIndexTemplate is not supposed to be populated with reference values. No manifest is provided by OSDU._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReferenceDataIndexTemplate](../../E-R/reference-data/ReferenceDataIndexTemplate.1.0.0.md)
 <a name="Reference-Level"></a>
 * **Reference Level**<br>
   (OSDU entity type **ReferenceLevel** in group-type master-data) Description: _A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._<br>
@@ -2438,6 +2446,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Sample Container Type**<br>
   (OSDU entity type **SampleContainerType** in group-type reference-data) Description: _The type or kind of the sample container used._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SampleContainerType](../../E-R/reference-data/SampleContainerType.1.0.0.md)
+<a name="Sample-Image"></a>
+* **Sample Image**<br>
+  (OSDU entity type **SampleImage** in group-type work-product-component) Description: _An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample_<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--SampleImage](../../E-R/work-product-component/SampleImage.1.0.0.md)
 <a name="Sample-Orientation-Type"></a>
 * **Sample Orientation Type**<br>
   (OSDU entity type **SampleOrientationType** in group-type reference-data) Description: _The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path._<br>
@@ -2501,6 +2513,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Schema Format Type**<br>
   (OSDU entity type **SchemaFormatType** in group-type reference-data) Description: _Used to describe the type of schema formats._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SchemaFormatType](../../E-R/reference-data/SchemaFormatType.1.0.0.md)
+<a name="Schema-To-Index-Schema"></a>
+* **Schema To Index Schema**<br>
+  (OSDU) An optimization for the [indexer service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/tree/master/docs/docs) providing a look-up table for `kind`s to find the appropriate indexing schema. The optimization resource is provided in [Generated/SchemaToIndexSchema.json](../../Generated/SchemaToIndexSchema.json).<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.7 Reusable Schemas for Indexing](93-OSDU-Schemas.md#appendix-d7-reusable-schemas-for-indexing)   <br>&rarr; _OSDU types/schemas:_ [reference-data--ReferenceDataIndexTemplate](../../E-R/reference-data/ReferenceDataIndexTemplate.1.0.0.md)
 <a name="Schema-Upgrade"></a>
 * **Schema Upgrade**<br>
   (OSDU Platform, OSDU Data Definition) OSDU schemas and reference-data lists evolve. This requires maintenance of Storage records, which need to be upgraded to newer schema versions and superseded reference-data values. The [Schema Upgrade Service](https://community.opengroup.org/osdu/platform/system/reference/schema-upgrade) is serving that purpose.<br>
@@ -3337,9 +3353,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogPassType](../../E-R/reference-data/WellLogPassType.1.0.0.md)
 <a name="Well-Log-Processing"></a>
 * **Well Log Processing**<br>
-  (OSDU entity type **WellLogProcessing** in group-type work-product-component) Description: _The well log processing object captures the inputs, outputs and parameters of a well log processing workflow.<br>
-  Inputs typically consist of direct well log measurements and the outputs derived or interpreted data.<br>
-  For example, neutron and density log inputs with the output of a porosity log._<br>
+  (OSDU entity type **WellLogProcessing** in group-type work-product-component) Description: _The well log processing object captures the input and output parameters of a well log processing workflow.<br>
+  Inputs typically consist of direct well log measurements and the outputs derived or interpreted data, for example, neutron and density well log inputs with the output of a porosity well log._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--WellLogProcessing](../../E-R/work-product-component/WellLogProcessing.1.0.0.md)
 <a name="Well-Log-Sampling-Domain-Type"></a>
 * **Well Log Sampling Domain Type**<br>

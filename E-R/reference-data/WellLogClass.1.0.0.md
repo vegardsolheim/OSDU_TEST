@@ -8,7 +8,7 @@
 Enter a meaningful description for WellLogClass.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogClass:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M24.0, tag v0.27.0
+* First deployed with milestone M24.1, tag v0.27.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLogClass.1.xlsx](../../ReferenceValues/Authoring/WellLogClass.1.xlsx)
@@ -134,6 +134,27 @@ Enter a meaningful description for WellLogClass.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# Reference Values for WellLogClass
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [WellLogClass](../../ReferenceValues/Manifests/reference-data/OPEN/WellLogClass.1.json).
+* Link to the reference value workbook for &rarr; [WellLogClass.1.xlsx](../../ReferenceValues/Authoring/WellLogClass.1.xlsx).
+
+|`id` with prefix `namespace:reference-data--WellLogClass:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Acoustic|Acoustic|Acoustic|-|**DO WE NEED THIS A SEPARATE CLASS?** Utilizing sound waves to measure properties of surrounding formations, such as rock stiffness and mechanics, aiding in reservoir characterization, geomechanical analysis, and wellbore stability assessments.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SonicLog"<br>&nbsp;&nbsp;}<br>]|Acoustic|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8397eb20.|2024-05-03T02:47:54+00:00|
+|Image|Image|Image|-|Visual representations of the borehole wall and geological formations encountered during drilling, aiding in reservoir characterization, wellbore stability analysis, and management.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BoreholeImage"<br>&nbsp;&nbsp;}<br>]|Image|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8397eb20.|2024-05-03T02:47:54+00:00|
+|Mud|Mud|Mud|-|The analysis of drilling mud and cuttings to provide information on lithology, hydrocarbon shows, formation pressures, and drilling hazards, aiding in decisions related to wellbore stability and safety.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MudLogging"<br>&nbsp;&nbsp;}<br>]|Mud|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8397eb20.|2024-05-03T02:47:54+00:00|
+|Petrophysical|Petrophysical|Petrophysical|-|Provides information on rock and fluid properties in a wellbore, aiding in reservoir characterization. Examples include porosity, resistivity, density, neutron, and sonic velocity logs.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PetrophysicalEvaluation"<br>&nbsp;&nbsp;}<br>]|Petrophysical|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8397eb20.|2024-05-03T02:47:54+00:00|
+|Pressure|Pressure|Pressure|-|The measurement of pressure profiles in surrounding formations, providing information supporting well planning, drilling fluid design, casing design, and well control operations.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FormationPressure"<br>&nbsp;&nbsp;}<br>]|Pressure|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8397eb20.|2024-05-03T02:47:54+00:00|
+|Production|Production|Production|-|Monitoring and analysis of well performance during production, offering data on flow rates, pressure differentials, fluid properties, and temperature profiles to optimize production strategies.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ProductionLog"<br>&nbsp;&nbsp;}<br>]|Production|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8397eb20.|2024-05-03T02:47:54+00:00|
+
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

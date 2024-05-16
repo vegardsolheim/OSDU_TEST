@@ -74,19 +74,19 @@ The schema fragment representing single files
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [File.CompressedVectorHeaders.1.1.0](../dataset/File.CompressedVectorHeaders.1.1.0.md) | allOf | one |  |
-| Included by | [File.EML.1.0.1](../dataset/File.EML.1.0.1.md) | allOf | one |  |
-| Included by | [File.Generic.1.0.1](../dataset/File.Generic.1.0.1.md) | allOf | one |  |
-| Included by | [File.GeoJSON.1.0.1](../dataset/File.GeoJSON.1.0.1.md) | allOf | one |  |
-| Included by | [File.HDF5.1.0.1](../dataset/File.HDF5.1.0.1.md) | allOf | one |  |
-| Included by | [File.Image.JPEG.1.0.1](../dataset/File.Image.JPEG.1.0.1.md) | allOf | one |  |
-| Included by | [File.Image.PNG.1.0.1](../dataset/File.Image.PNG.1.0.1.md) | allOf | one |  |
-| Included by | [File.Image.TIFF.1.0.1](../dataset/File.Image.TIFF.1.0.1.md) | allOf | one |  |
-| Included by | [File.Image.WorldFile.1.0.1](../dataset/File.Image.WorldFile.1.0.1.md) | allOf | one |  |
-| Included by | [File.OGC.GeoTIFF.1.0.1](../dataset/File.OGC.GeoTIFF.1.0.1.md) | allOf | one |  |
-| Included by | [File.PRODML.1.0.1](../dataset/File.PRODML.1.0.1.md) | allOf | one |  |
-| Included by | [File.SeismicHistogram.1.0.1](../dataset/File.SeismicHistogram.1.0.1.md) | allOf | one |  |
-| Included by | [File.SeismicLineGeometry.1.0.1](../dataset/File.SeismicLineGeometry.1.0.1.md) | allOf | one |  |
-| Included by | [File.WITSML.1.0.1](../dataset/File.WITSML.1.0.1.md) | allOf | one |  |
+| Included by | [File.EML.1.1.0](../dataset/File.EML.1.1.0.md) | allOf | one |  |
+| Included by | [File.Generic.1.1.0](../dataset/File.Generic.1.1.0.md) | allOf | one |  |
+| Included by | [File.GeoJSON.1.1.0](../dataset/File.GeoJSON.1.1.0.md) | allOf | one |  |
+| Included by | [File.HDF5.1.1.0](../dataset/File.HDF5.1.1.0.md) | allOf | one |  |
+| Included by | [File.Image.JPEG.1.1.0](../dataset/File.Image.JPEG.1.1.0.md) | allOf | one |  |
+| Included by | [File.Image.PNG.1.1.0](../dataset/File.Image.PNG.1.1.0.md) | allOf | one |  |
+| Included by | [File.Image.TIFF.1.1.0](../dataset/File.Image.TIFF.1.1.0.md) | allOf | one |  |
+| Included by | [File.Image.WorldFile.1.1.0](../dataset/File.Image.WorldFile.1.1.0.md) | allOf | one |  |
+| Included by | [File.OGC.GeoTIFF.1.1.0](../dataset/File.OGC.GeoTIFF.1.1.0.md) | allOf | one |  |
+| Included by | [File.PRODML.1.1.0](../dataset/File.PRODML.1.1.0.md) | allOf | one |  |
+| Included by | [File.SeismicHistogram.1.1.0](../dataset/File.SeismicHistogram.1.1.0.md) | allOf | one |  |
+| Included by | [File.SeismicLineGeometry.1.1.0](../dataset/File.SeismicLineGeometry.1.1.0.md) | allOf | one |  |
+| Included by | [File.WITSML.1.1.0](../dataset/File.WITSML.1.1.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

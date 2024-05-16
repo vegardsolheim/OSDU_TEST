@@ -2,6 +2,7 @@ import os
 import pathlib
 import argparse
 import functools
+import shutil
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -17,7 +18,7 @@ class SchemaServiceBootstrapper(object):
     INCREMENTAL_SEQUENCES = [*Constants.LOAD_PATH, '_IncrementalLoadSequences']
     SKIP = ['abstract--AbstractSystemProperties.1.0.0.json',
             'AbstractSystemProperties.1.0.0.json',
-            'SchemaStatus.json',
+            *Constants.TO_SKIP_IN_GENERATED,
             'Proposal_Template.1.0.0.json']
 
     def __init__(self, arguments=None):
@@ -39,6 +40,9 @@ class SchemaServiceBootstrapper(object):
         if not self.community_repo.ok:
             Logger.error_abort(f'Fatal error: {self.community_repo.url}')
         self.custom_wks = f'{arguments.a}:wks:'
+        root = os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH)
+        if os.path.isdir(root):
+            shutil.rmtree(root)  # this folder is not tracked, clean all files before re-creating
         self.load_seq_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH,
                                           f'load_sequence.{arguments.l}.json')
 
@@ -94,15 +98,16 @@ class SchemaServiceBootstrapper(object):
         return SchemaInfo(kind).get_info()
 
     def __build_dependency_list(self):
-        Logger.stage_info_push('Compute Registration Sequence')
+        Logger.stage_info_push('Compute Registration Sequence', flush=True)
         done = []
         for key, dep_info in self.dependencies.items():
             if '*' not in key:  # no wildcard abstract types
                 self.__insert_one_schema(dep_info, key, done)
         done = self.__restore_old_order(done)
         done = self.__re_order_dependencies(done)  # coarse order by dependencies
-        done = self.__reverse_order_incremental_schemas(done)  # have higher versions first, breaking dependency again
-        done = self.__re_order_dependencies(done)  # reorder by dependencies, this time higher versions are early.
+        done = self.__order_incremental_schemas(done)  # have lower versions first, potentially breaking dependency
+        done = self.__re_order_dependencies(done)  # reorder by dependencies, this time higher versions may be early.
+        # --- up to M23, the sequence was reversed, higher versions first; changed with M23 patch (DD M23.1.1)
         self.__validate_incremental_sequence(done)
         load_sequence = self.__make_load_sequence(done)
         Utility.save_json(load_sequence, self.load_seq_path)
@@ -161,12 +166,12 @@ class SchemaServiceBootstrapper(object):
                     i1 = value[i - 1]
                     i2 = value[i]
                     compare = SemanticVersionComparison.compare(i1, i2)
-                    if compare <= 0:
-                        Logger.log_error_or_warning(f"Error: higher incremental versions should go first {i1}, {i2}")
+                    if compare >= 0:
+                        Logger.log_error_or_warning(f"Error: lower incremental versions should go first {i1}, {i2}")
                     ok = ok and compare > 0
 
     @staticmethod
-    def __reverse_order_incremental_schemas(sequence: list) -> list:
+    def __order_incremental_schemas(sequence: list) -> list:
         majors = SchemaServiceBootstrapper.__create_dictionary_by_major_versions(sequence)
         result = []
         for key, value in majors.items():
@@ -184,7 +189,6 @@ class SchemaServiceBootstrapper(object):
             if len(incremental_versions) > 1:
                 incremental_versions = sorted(incremental_versions,
                                               key=functools.cmp_to_key(SemanticVersionComparison.compare))
-                incremental_versions = list(reversed(incremental_versions))
             majors[major] = incremental_versions
         return majors
 

@@ -162,7 +162,8 @@ class LocalRepo(object):
     @staticmethod
     def remove_credentials(git_url: str) -> str:
         result = git_url
-        if result.startswith('https://oauth2'):
+        if '@' in result:  # this is to filter username:personal_access_token:
+            # https://username:personal_access_token@gitlab.opengroup...
             result = f"https://{'@'.join(result.split('@')[1:])}"
         return result
 

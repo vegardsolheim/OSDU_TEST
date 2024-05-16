@@ -206,6 +206,9 @@ ServiceCompanyID
 class "RockSampleAnalysis" <<work-product-component>> {
 AnalysisOrganisationID
 }
+class "SampleImage" <<work-product-component>> {
+ServiceCompanyID
+}
 class "SamplesAnalysesReport" <<work-product-component>> {
 LaboratoryIDs[]
 }
