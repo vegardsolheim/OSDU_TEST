@@ -28,11 +28,11 @@
           }
         ],
         "ID": "Petrophysical",
-        "Description": "Provides information on rock and fluid properties in a wellbore, aiding in reservoir characterization. Examples include porosity, resistivity, density, neutron, and sonic velocity logs.",
+        "Description": "Provides information on rock and fluid properties in a wellbore, aiding in reservoir characterization. Examples include resistivity, density, neutron, acoustic and image logs ",
         "Code": "Petrophysical",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8397eb20.",
-        "CommitDate": "2024-05-03T02:47:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8b7c592c.",
+        "CommitDate": "2024-05-16T12:30:32+00:00"
       }
     },
     {
@@ -58,15 +58,15 @@
         "Name": "Production",
         "NameAlias": [
           {
-            "AliasName": "ProductionLog"
+            "AliasName": "ProductionLogs"
           }
         ],
         "ID": "Production",
         "Description": "Monitoring and analysis of well performance during production, offering data on flow rates, pressure differentials, fluid properties, and temperature profiles to optimize production strategies.",
         "Code": "Production",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8397eb20.",
-        "CommitDate": "2024-05-03T02:47:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8b7c592c.",
+        "CommitDate": "2024-05-16T12:30:32+00:00"
       }
     },
     {
@@ -126,19 +126,19 @@
         "Name": "Pressure",
         "NameAlias": [
           {
-            "AliasName": "FormationPressure"
+            "AliasName": "FormationPressures"
           }
         ],
         "ID": "Pressure",
         "Description": "The measurement of pressure profiles in surrounding formations, providing information supporting well planning, drilling fluid design, casing design, and well control operations.",
         "Code": "Pressure",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8397eb20.",
-        "CommitDate": "2024-05-03T02:47:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8b7c592c.",
+        "CommitDate": "2024-05-16T12:30:32+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellLogClass:Image",
+      "id": "{{NAMESPACE}}:reference-data--WellLogClass:Drilling",
       "kind": "osdu:wks:reference-data--WellLogClass:1.0.0",
       "acl": {
         "owners": [
@@ -157,52 +157,18 @@
         ]
       },
       "data": {
-        "Name": "Image",
+        "Name": "Drilling",
         "NameAlias": [
           {
-            "AliasName": "BoreholeImage"
+            "AliasName": "DrillingLogs"
           }
         ],
-        "ID": "Image",
-        "Description": "Visual representations of the borehole wall and geological formations encountered during drilling, aiding in reservoir characterization, wellbore stability analysis, and management.",
-        "Code": "Image",
+        "ID": "Drilling",
+        "Description": "Logs obtained to monitor parameters such as rate of penetration, weight on bit, and drilling fluid properties. Including drilling dynamic and vibrations.",
+        "Code": "Drilling",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8397eb20.",
-        "CommitDate": "2024-05-03T02:47:54+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--WellLogClass:Acoustic",
-      "kind": "osdu:wks:reference-data--WellLogClass:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Acoustic ",
-        "NameAlias": [
-          {
-            "AliasName": "SonicLog"
-          }
-        ],
-        "ID": "Acoustic ",
-        "Description": "**DO WE NEED THIS A SEPARATE CLASS?** Utilizing sound waves to measure properties of surrounding formations, such as rock stiffness and mechanics, aiding in reservoir characterization, geomechanical analysis, and wellbore stability assessments.",
-        "Code": "Acoustic ",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8397eb20.",
-        "CommitDate": "2024-05-03T02:47:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8b7c592c.",
+        "CommitDate": "2024-05-16T12:30:32+00:00"
       }
     }
   ]

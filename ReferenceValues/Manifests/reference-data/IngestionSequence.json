@@ -2430,6 +2430,12 @@
     "LastCommitDate": "2023-10-22T14:10:59+00:00"
   },
   {
+    "kind": "reference-data--WellLogClass:1.0.0",
+    "Key": "WellLogClass.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLogClass.1.json",
+    "LastCommitDate": "2024-05-16T12:30:32+00:00"
+  },
+  {
     "kind": "reference-data--WellLogDirection:1.0.0",
     "Key": "WellLogDirection.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogDirection.1.json",
