@@ -189,10 +189,12 @@
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellStatusSummary:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "LocationUncertainty": {
-          "$ref": "../abstract/AbstractLocationUncertainty.1.0.0.json"
+          "$ref": "../abstract/AbstractLocationUncertainty.1.0.0.json",
+          "description": "Uncertainty for well location"
         },
         "PPLSLocationIdentifiers": {
-          "$ref": "../abstract/AbstractPPLSLocationIdentifiers.1.0.0.json"
+          "$ref": "../abstract/AbstractPPLSLocationIdentifiers.1.0.0.json",
+          "description": "Assosiated PPLS location"
         }
       }
     }

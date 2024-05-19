@@ -317,7 +317,8 @@
           }
         },
         "PPLSLocationIdentifiers": {
-          "$ref": "../abstract/AbstractPPLSLocationIdentifiers.1.0.0.json"
+          "$ref": "../abstract/AbstractPPLSLocationIdentifiers.1.0.0.json",
+          "description": "Assosiated PPLS location"
         }
       }
     }
