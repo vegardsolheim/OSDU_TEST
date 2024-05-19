@@ -10,7 +10,7 @@ The origin of a set of wellbores.
 * Schema status: PUBLISHED
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--Well:1.1.0`](Well.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--Well:1.3.0`](Well.1.3.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--Well:1.1.0`](Well.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--Well:1.4.0`](Well.1.4.0.md)
 * **Migration Guide (M12)** [`osdu:wks:master-data--Well:1.0.0` &rarr; `osdu:wks:master-data--Well:1.1.0`](../../Guides/MigrationGuides/M12/Well.1.0.0.md)
 * Link to &rarr; [Authoring Schema Well.1.0.0.json](../../Authoring/master-data/Well.1.0.0.json)
 * Link to &rarr; [Generated Schema Well.1.0.0.json](../../Generated/master-data/Well.1.0.0.json)

@@ -10,17 +10,19 @@
   "properties": {
     "HorizontalRadiusOfUncertainty": {
       "type": "number",
+      "description": "Horizontal radius of uncertainty. Same number for easting and northing.",
       "example": "1.5 m",
       "x-osdu-frame-of-reference": "UOM:length"
     },
     "VerticalUncertainty": {
       "type": "number",
+      "description": "Vertical uncertainty.",
       "example": "2.0 m",
       "x-osdu-frame-of-reference": "UOM:length"
     },
     "Confidence": {
       "type": "integer",
-      "description": "number of standard deviations",
+      "description": "Confidence expressed as standard deviations",
       "example": 2
     }
   },

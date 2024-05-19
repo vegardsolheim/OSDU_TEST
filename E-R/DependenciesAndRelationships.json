@@ -19839,7 +19839,7 @@
       }
     ],
     "superseded_by": "master-data--Well.1.1.0",
-    "superseded_by_latest": "master-data--Well.1.3.0"
+    "superseded_by_latest": "master-data--Well.1.4.0"
   },
   "master-data--Well.1.1.0": {
     "dependencies": [
@@ -19946,7 +19946,7 @@
       }
     ],
     "superseded_by": "master-data--Well.1.2.0",
-    "superseded_by_latest": "master-data--Well.1.3.0"
+    "superseded_by_latest": "master-data--Well.1.4.0"
   },
   "master-data--Well.1.2.0": {
     "dependencies": [
@@ -20053,7 +20053,7 @@
       }
     ],
     "superseded_by": "master-data--Well.1.3.0",
-    "superseded_by_latest": "master-data--Well.1.3.0"
+    "superseded_by_latest": "master-data--Well.1.4.0"
   },
   "master-data--Well.1.3.0": {
     "dependencies": [
@@ -20158,7 +20158,9 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "master-data--Well.1.4.0",
+    "superseded_by_latest": "master-data--Well.1.4.0"
   },
   "master-data--Well.1.4.0": {
     "dependencies": [

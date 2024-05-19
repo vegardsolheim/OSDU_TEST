@@ -8,8 +8,9 @@
 The origin of a set of wellbores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Well:1.4.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M24.0, tag v0.27.0
+* First deployed with milestone M24.1, tag v0.27.1
 * Governance Authorities: OSDU
+* **Migration Guide (M24.0)** [`osdu:wks:master-data--Well:1.3.0` &rarr; `osdu:wks:master-data--Well:1.4.0`](../../Guides/MigrationGuides/M24.0/master-data--Well.1.3.0.md)
 * Link to &rarr; Proposal workbook [Well.1.4.0.xlsx](../../Proposals/master-data/Well.1.4.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Well.1.4.0.json](../../Authoring/master-data/Well.1.4.0.json)
 * Link to &rarr; [Generated Schema Well.1.4.0.json](../../Generated/master-data/Well.1.4.0.json)
@@ -283,9 +284,9 @@ The origin of a set of wellbores.
 |data.OutcomeID<br> &rarr; [WellBusinessIntentionOutcome](../reference-data/WellBusinessIntentionOutcome.1.0.0.md)| |string|optional|OutcomeID|Outcome [Well Drilling Outcome] is the result of attempting to accomplish the Business Intention [Well Business Intention].|<code>^[\w\-\.]+:reference-data\-\-WellBusinessIntentionOutcome:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellBusinessIntentionOutcome](../reference-data/WellBusinessIntentionOutcome.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StatusSummaryID<br> &rarr; [WellStatusSummary](../reference-data/WellStatusSummary.1.0.0.md)| |string|optional|StatusSummaryID|Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition.|<code>^[\w\-\.]+:reference-data\-\-WellStatusSummary:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellStatusSummary](../reference-data/WellStatusSummary.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.LocationUncertainty_|_[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)_|_object_|_optional_|_AbstractLocationUncertainty_|_Enter a meaningful description for AbstractLocationUncertainty._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.LocationUncertainty.HorizontalRadiusOfUncertainty|[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)|number|optional|Horizontal Radius Of Uncertainty|(No description)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|1.5 m|
-|data.LocationUncertainty.VerticalUncertainty|[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)|number|optional|Vertical Uncertainty|(No description)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|2.0 m|
-|data.LocationUncertainty.Confidence|[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)|integer|optional|Confidence|number of standard deviations|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2|
+|data.LocationUncertainty.HorizontalRadiusOfUncertainty|[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)|number|optional|Horizontal Radius Of Uncertainty|Horizontal radius of uncertainty. Same number for easting and northing.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|1.5 m|
+|data.LocationUncertainty.VerticalUncertainty|[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)|number|optional|Vertical Uncertainty|Vertical uncertainty.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|2.0 m|
+|data.LocationUncertainty.Confidence|[AbstractLocationUncertainty.1.0.0](../abstract/AbstractLocationUncertainty.1.0.0.md)|integer|optional|Confidence|Confidence expressed as standard deviations|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

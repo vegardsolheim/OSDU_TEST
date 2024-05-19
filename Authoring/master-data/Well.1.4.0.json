@@ -190,6 +190,9 @@
         },
         "LocationUncertainty": {
           "$ref": "../abstract/AbstractLocationUncertainty.1.0.0.json"
+        },
+        "PPLSLocationIdentifiers": {
+          "$ref": "../abstract/AbstractPPLSLocationIdentifiers.1.0.0.json"
         }
       }
     }

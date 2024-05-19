@@ -8,7 +8,7 @@
 Enter a meaningful description for AbstractLocationUncertainty.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractLocationUncertainty:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M24.0, tag v0.27.0
+* First deployed with milestone M24.1, tag v0.27.1
 * Link to &rarr; Proposal workbook [AbstractLocationUncertainty.1.0.0.xlsx](../../Proposals/abstract/AbstractLocationUncertainty.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractLocationUncertainty.1.0.0.json](../../Authoring/abstract/AbstractLocationUncertainty.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractLocationUncertainty.1.0.0.json](../../Generated/abstract/AbstractLocationUncertainty.1.0.0.json)
@@ -50,9 +50,9 @@ Enter a meaningful description for AbstractLocationUncertainty.
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|HorizontalRadiusOfUncertainty| |number|optional|Horizontal Radius Of Uncertainty|(No description)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|1.5 m|
-|VerticalUncertainty| |number|optional|Vertical Uncertainty|(No description)|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|2.0 m|
-|Confidence| |integer|optional|Confidence|number of standard deviations|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2|
+|HorizontalRadiusOfUncertainty| |number|optional|Horizontal Radius Of Uncertainty|Horizontal radius of uncertainty. Same number for easting and northing.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|1.5 m|
+|VerticalUncertainty| |number|optional|Vertical Uncertainty|Vertical uncertainty.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|2.0 m|
+|Confidence| |integer|optional|Confidence|Confidence expressed as standard deviations|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
