@@ -112,6 +112,7 @@ The schema fragment included by facilities. A facility is a grouping of equipmen
 | Included by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | allOf | one |  |
+| Included by | [Wellbore.1.6.0](../master-data/Wellbore.1.6.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

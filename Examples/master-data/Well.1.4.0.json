@@ -297,6 +297,13 @@
       "VerticalUncertainty": 2.0,
       "Confidence": 2
     },
+    "PLSSLocationIdentifiers": {
+      "Principal Meridian": "Washington Meridian",
+      "Township": "T16N",
+      "Section": "S19",
+      "Range": "93W",
+      "Aliquot part": "SW1/4 NW1/4 S19, T16NR93W"
+    },
     "ExtensionProperties": {}
   }
 }

@@ -168,6 +168,7 @@ Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead str
 | Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | FluidDirectionID | one |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | FluidDirectionID | one |  |
 | Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | FluidDirectionID | one |  |
+| Referred to by | [Wellbore.1.6.0](../master-data/Wellbore.1.6.0.md) | FluidDirectionID | one |  |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | FluidDirectionID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -2121,6 +2121,14 @@
       }
     ]
   },
+  "abstract--AbstractPLSSLocationIdentifiers.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractPLSSLocationIdentifiers",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractPLSSLocationIdentifiers:1.0.0",
+    "relations": []
+  },
   "abstract--AbstractPTCondition.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractPTCondition",
@@ -20168,7 +20176,8 @@
       "AbstractMaster.1.2.0",
       "AbstractFacility.1.1.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
-      "AbstractLocationUncertainty.1.0.0"
+      "AbstractLocationUncertainty.1.0.0",
+      "AbstractPLSSLocationIdentifiers.1.0.0"
     ],
     "entity_name": "Well",
     "group": "master-data",
@@ -20270,6 +20279,13 @@
         "cardinality": "1",
         "name": "LocationUncertainty",
         "targetEntity": "AbstractLocationUncertainty.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PLSSLocationIdentifiers",
+        "targetEntity": "AbstractPLSSLocationIdentifiers.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -23155,6 +23171,242 @@
         "targetEntity": "WellActivityType",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ]
+  },
+  "master-data--Wellbore.1.6.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0",
+      "AbstractFacility.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractWellboreDrillingReason.1.1.1",
+      "AbstractSpatialLocation.1.1.0",
+      "AbstractPLSSLocationIdentifiers.1.0.0"
+    ],
+    "entity_name": "Wellbore",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Wellbore:1.6.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurements[].RigID",
+        "targetEntity": "Rig",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "VerticalMeasurements[]",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DrillingReasons[]",
+        "targetEntity": "AbstractWellboreDrillingReason.1.1.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreReasonID",
+        "targetEntity": "WellboreReason",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "KickOffWellbore",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TrajectoryTypeID",
+        "targetEntity": "WellboreTrajectoryType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DefinitiveTrajectoryID",
+        "targetEntity": "WellboreTrajectory",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TargetFormation",
+        "targetEntity": "GeologicalFormation",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "PrimaryMaterialID",
+        "targetEntity": "MaterialType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProjectedBottomHoleLocation",
+        "targetEntity": "AbstractSpatialLocation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "GeographicBottomHoleLocation",
+        "targetEntity": "AbstractSpatialLocation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BusinessIntentionID",
+        "targetEntity": "WellBusinessIntention",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RoleID",
+        "targetEntity": "WellRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterestTypeID",
+        "targetEntity": "WellInterestType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "HistoricalInterests[].InterestTypeID",
+        "targetEntity": "WellInterestType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "WellboreTrajectoryTypeID",
+        "targetEntity": "WellboreTrajectoryType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrimaryProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SecondaryProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TertiaryProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ShowProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConditionID",
+        "targetEntity": "WellCondition",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FluidDirectionID",
+        "targetEntity": "WellFluidDirection",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OutcomeID",
+        "targetEntity": "WellBusinessIntentionOutcome",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StatusSummaryID",
+        "targetEntity": "WellStatusSummary",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreCosts[].ActivityTypeID",
+        "targetEntity": "WellActivityPhaseType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreCosts[].ActivityTypeID",
+        "targetEntity": "WellActivityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PLSSLocationIdentifiers",
+        "targetEntity": "AbstractPLSSLocationIdentifiers.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

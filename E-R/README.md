@@ -37,7 +37,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 83
+Total number of schemas in this group-type: 84
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -89,6 +89,7 @@ Total number of schemas in this group-type: 83
 * [AbstractMaster.1.2.0](abstract/AbstractMaster.1.2.0.md) &mdash; _Properties shared with all master-data schema instances._
 * [AbstractMetaItem.1.0.0](abstract/AbstractMetaItem.1.0.0.md) &mdash; _A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._
 * [AbstractPersistableReference.1.0.0](abstract/AbstractPersistableReference.1.0.0.md) &mdash; _So-called persistable reference strings carry a serialized JSON structure simply for convenience of transport; the carrier does not need to understand the internal details. This schema declares the structure of this self-contained reference value payload. PersistableReferences come in various specializations. All variants contain a property "type", which can be used to parse into a specific class. The JSON string-serialized structures are used e.g. in abstract/AbstractMetaItem and in some reference-data entities._
+* [AbstractPLSSLocationIdentifiers.1.0.0](abstract/AbstractPLSSLocationIdentifiers.1.0.0.md) &mdash; _Enter a meaningful description for AbstractPLSSLocationIdentifiers._
 * [AbstractProject.1.0.0](abstract/AbstractProject.1.0.0.md) &mdash; _A Project is a business activity that consumes financial and human resources and produces (digital) work products._
 * [AbstractProjectActivity.1.2.0](abstract/AbstractProjectActivity.1.2.0.md) &mdash; _The activity abstraction for projects and surveys (master-data)._
 * [AbstractPropertyType.1.0.0](abstract/AbstractPropertyType.1.0.0.md) &mdash; _A nested object holding the relationship to a PropertyType by id (uuid) and a derived, human-readable name._
@@ -201,7 +202,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 63
+Total number of schemas in this group-type: 64
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -263,6 +264,7 @@ Total number of schemas in this group-type: 63
 * [WellActivityProgram.1.1.0](master-data/WellActivityProgram.1.1.0.md) &mdash; _A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)_
 * [WellBarrierElementTest.1.2.0](master-data/WellBarrierElementTest.1.2.0.md) &mdash; _Describes a complete sequence to test for the Well Integrity_
 * [Wellbore.1.5.1](master-data/Wellbore.1.5.1.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
+* [Wellbore.1.6.0](master-data/Wellbore.1.6.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.2.0](master-data/WellboreArchitecture.1.2.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.2.0](master-data/WellboreOpening.1.2.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellLicense.1.0.0](master-data/WellLicense.1.0.0.md) &mdash; _The relationship between a well license and the geographic or geopolitical areas that contain this license provides useful insight into which legislation may be relevant, what environmental controls may be in place, what citizens require notification and more.  This subset primarily provides a place to describe the intersections between the license and areas._

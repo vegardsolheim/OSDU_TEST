@@ -178,6 +178,7 @@ The reason why a Wellbore has been drilled.
 | Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | WellboreReasonID | one |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | WellboreReasonID | one |  |
 | Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | WellboreReasonID | one |  |
+| Referred to by | [Wellbore.1.6.0](../master-data/Wellbore.1.6.0.md) | WellboreReasonID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

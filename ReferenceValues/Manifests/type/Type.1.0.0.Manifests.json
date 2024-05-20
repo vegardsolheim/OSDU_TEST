@@ -6386,8 +6386,8 @@
         "Name": "Wellbore",
         "Description": "A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Wellbore.1.5.1.json",
-        "SchemaKind": "osdu:wks:master-data--Wellbore:1.5.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Wellbore.1.6.0.json",
+        "SchemaKind": "osdu:wks:master-data--Wellbore:1.6.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -6418,8 +6418,8 @@
         "Name": "Wellbore.1",
         "Description": "A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Wellbore.1.5.1.json",
-        "SchemaKind": "osdu:wks:master-data--Wellbore:1.5.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Wellbore.1.6.0.json",
+        "SchemaKind": "osdu:wks:master-data--Wellbore:1.6.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

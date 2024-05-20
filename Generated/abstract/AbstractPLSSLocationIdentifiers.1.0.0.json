@@ -7,6 +7,32 @@
   "title": "AbstractPLSSLocationIdentifiers",
   "description": "Enter a meaningful description for AbstractPLSSLocationIdentifiers.",
   "type": "object",
-  "properties": {},
+  "properties": {
+    "Principal Meridian": {
+      "type": "string",
+      "description": "A principal meridian is a meridian used for survey control in a large region.",
+      "example": "Washington Meridian"
+    },
+    "Township": {
+      "type": "string",
+      "description": "A square parcel of land of 36 square miles, or a measure of the distance north or south from a referenced baseline, in units of six miles.",
+      "example": "T16N"
+    },
+    "Section": {
+      "type": "string",
+      "description": "An approximately one-square-mile block of land. There are 36 sections in a survey township.",
+      "example": "S19"
+    },
+    "Range": {
+      "type": "string",
+      "description": "A measure of the distance east or west from a referenced principal meridian, in units of six miles.",
+      "example": "93W"
+    },
+    "Aliquot part": {
+      "type": "string",
+      "description": "A\u00a0terse, hierarchical reference to a piece of land, in which successive subdivisions of some larger area are appended to the beginning of the reference. For example, SW1/4 NW1/4 S19, T16NR93W refers to the southwest quarter of the northwest quarter of section 19 of Township 16 North Range 93 West (a 40-acre parcel).",
+      "example": "SW1/4 NW1/4 S19, T16NR93W"
+    }
+  },
   "x-osdu-inheriting-from-kind": []
 }

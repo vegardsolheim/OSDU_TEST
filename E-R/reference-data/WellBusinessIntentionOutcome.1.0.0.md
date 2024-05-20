@@ -170,6 +170,7 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 | Referred to by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | OutcomeID | one |  |
 | Referred to by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | OutcomeID | one |  |
 | Referred to by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | OutcomeID | one |  |
+| Referred to by | [Wellbore.1.6.0](../master-data/Wellbore.1.6.0.md) | OutcomeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

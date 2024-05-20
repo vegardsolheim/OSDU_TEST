@@ -192,9 +192,9 @@
           "$ref": "../abstract/AbstractLocationUncertainty.1.0.0.json",
           "description": "Uncertainty for well location"
         },
-        "PPLSLocationIdentifiers": {
-          "$ref": "../abstract/AbstractPPLSLocationIdentifiers.1.0.0.json",
-          "description": "Assosiated PPLS location"
+        "PLSSLocationIdentifiers": {
+          "$ref": "../abstract/AbstractPLSSLocationIdentifiers.1.0.0.json",
+          "description": "Associated PLSS location"
         }
       }
     }
