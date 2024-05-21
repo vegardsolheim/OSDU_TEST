@@ -79,17 +79,28 @@
             {
               "Authority": "Energistics RESQML",
               "Description": "RESQML 2.0.1",
-              "ContentTypes": [
-                "resqml20.obj_Activity",
-                "resqml20.obj_ActivityTemplate"
+              "AuthorityURL": "https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html",
+              "ContentTypeURLs": [
+                {
+                  "ContentType": "resqml20.obj_Activity",
+                  "URL": "https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-292-0-R-sv2010.html"
+                },
+                {
+                  "ContentType": "resqml20.obj_ActivityTemplate",
+                  "URL": "https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-293-0-R-sv2010.html"
+                }
               ]
             },
             {
               "Authority": "Energistics EML",
-              "Description": "EML 2.3",
-              "ContentTypes": [
-                "eml23.Activity",
-                "eml23.ActivityTemplate"
+              "Description": "EML 2.3, not published yet",
+              "ContentTypeURLs": [
+                {
+                  "ContentType": "eml23.Activity"
+                },
+                {
+                  "ContentType": "eml23.ActivityTemplate"
+                }
               ]
             }
           ],
@@ -111,15 +122,36 @@
                   "type": "flattened"
                 }
               },
-              "ContentTypes": {
+              "AuthorityURL": {
+                "type": "string",
+                "title": "Authority URL",
+                "description": "An optional URL providing additional information or context about the authority.",
+                "format": "uri"
+              },
+              "ContentTypeURLs": {
                 "type": "array",
-                "title": "Content Types",
+                "title": "Content Type URLs",
                 "description": "The content types or schemas served by the DDMS, which are associated with the OSDU WKS.",
-                "x-osdu-indexing": {
-                  "type": "flattened"
-                },
                 "items": {
-                  "type": "string"
+                  "type": "object",
+                  "title": "ContentTypeURL",
+                  "description": "A DDMS content type paired with a URL to further documentation.",
+                  "properties": {
+                    "ContentType": {
+                      "type": "string",
+                      "title": "Content Type",
+                      "description": "The content type or schema served by the DDMS."
+                    },
+                    "URL": {
+                      "type": "string",
+                      "title": "URL",
+                      "description": "An optional URL to provide more documentation about the content type.",
+                      "format": "uri"
+                    }
+                  },
+                  "required": [
+                    "ContentType"
+                  ]
                 }
               }
             },
