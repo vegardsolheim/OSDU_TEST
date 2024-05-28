@@ -200,6 +200,7 @@ Properties shared with all master-data schema instances.
 | Included by | [TubularUmbilical.2.0.0](../master-data/TubularUmbilical.2.0.0.md) | allOf | one |  |
 | Included by | [UserProfile.1.0.0](../master-data/UserProfile.1.0.0.md) | allOf | one |  |
 | Included by | [Well.1.3.0](../master-data/Well.1.3.0.md) | allOf | one |  |
+| Included by | [Well.1.4.0](../master-data/Well.1.4.0.md) | allOf | one |  |
 | Included by | [WellActivity.1.2.0](../master-data/WellActivity.1.2.0.md) | allOf | one |  |
 | Included by | [WellActivityProgram.1.1.0](../master-data/WellActivityProgram.1.1.0.md) | allOf | one |  |
 | Included by | [WellBarrierElementTest.1.1.0](../master-data/WellBarrierElementTest.1.1.0.md) | allOf | one |  |

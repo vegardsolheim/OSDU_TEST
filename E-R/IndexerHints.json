@@ -1991,6 +1991,21 @@
     "data.VerticalMeasurements[]": "nested",
     "data.HistoricalInterests[]": "object"
   },
+  "osdu:wks:master-data--Well:1.4.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.FacilityOperators[]": "nested",
+    "data.FacilityNameAliases[]": "object",
+    "data.FacilityStates[]": "nested",
+    "data.FacilityEvents[]": "nested",
+    "data.FacilitySpecifications[]": "flattened",
+    "data.VerticalMeasurements[]": "nested",
+    "data.HistoricalInterests[]": "object"
+  },
   "osdu:wks:master-data--WellActivity:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
