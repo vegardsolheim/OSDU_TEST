@@ -1,6 +1,9 @@
 {
   "x-osdu-license": "Copyright 2024, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
   "x-osdu-review-status": "Pending",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
   "$id": "https://schema.osdu.opengroup.org/json/content/DdmsFootPrint.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:content--DdmsFootPrint:1.0.0",
@@ -54,12 +57,12 @@
               "WKS": {
                 "type": "string",
                 "title": "Well-Known-Schema",
-                "description": "The well-known schema expressed as group-type--EntityType, which is handled by the DDMS instance."
+                "description": "The well-known schema expressed as group-type--EntityType, which is handled by the DDMS instance. The WKS value may contain the major schema version if the DDMS is sensitive to parallel major schema versions."
               },
               "ContentTypes": {
                 "type": "array",
                 "title": "Content Types",
-                "description": "The content types or schemas served by the DDMS, which are associated with the OSDU WKS.",
+                "description": "The content types or schemas served by the DDMS, which are associated with the OSDU well-known schema WKS.",
                 "x-osdu-indexing": {
                   "type": "flattened"
                 },
@@ -109,7 +112,7 @@
           "items": {
             "type": "object",
             "title": "AuthorityItem",
-            "description": "One group-type--EntityType 'catalog' item handled by the DDMS",
+            "description": "Additional documentation based on the schema authority for the DDMS content.",
             "properties": {
               "Authority": {
                 "type": "string",
@@ -133,11 +136,11 @@
               "ContentTypeURLs": {
                 "type": "array",
                 "title": "Content Type URLs",
-                "description": "The content types or schemas served by the DDMS, which are associated with the OSDU WKS.",
+                "description": "The array of content type-documentation URL pairs for schemas served by the DDMS, governed by the Authority. The association to OSDU well-known schemas WKS is done via CoveredItems[].",
                 "items": {
                   "type": "object",
                   "title": "ContentTypeURL",
-                  "description": "A DDMS content type paired with a URL to further documentation.",
+                  "description": "A DDMS content type paired with a URL for further documentation.",
                   "properties": {
                     "ContentType": {
                       "type": "string",

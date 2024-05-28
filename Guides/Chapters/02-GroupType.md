@@ -464,6 +464,37 @@ More examples of work-product-component usages can be found in
   * [Wellbore and WellboreTrajectory](../../Examples/WorkedExamples/WellboreTrajectory/README.md#main-entities)
   * [WellboreMarkerSet](../../Examples/WorkedExamples/WellboreMarkerSet/README.md#overview-simplified-model)
 
+### 2.4.3 Relationships to DDMS Capabilities
+
+As explained in the previous chapters 2.4.1 Content References](#241-content-references)
+and [2.4.2 Content and Content Transformations](#242-content-and-content-transformations), Domain Data Management
+Services (DDMS) play an increasingly important role in providing efficient, and domain driven access to content, which
+is beyond the governance of OSDU Data Definition. DDMSs should keep their autonomy in provided data access capabilities,
+yet describe and publish the capabilities independently of the published OSDU 'catalog' schemas.
+
+For this purpose a content schema [content--DdmsFootPrint](../../E-R/content/DdmsFootPrint.1.0.0.md) has been created,
+which is used as contract for the definition of DDMS capabilities related to OSDU 'content' schemas. The possible
+relationships and associations are demonstrated in the illustration below:
+
+|       ![DdmsFootPrint](./Illustrations/02/DdmsFootprint.drawio.png)      |
+|:------------------------------------------------------------------------:|
+| **DdmsFootPrint as contract linking 'catalog' schemas to DDMS content**  |
+
+Similar to the API specification, DDMSs publish their DdmsFootPrint at a well-defined location in GitLab. The
+capabilities are described via the [DdmsFootPrint](../../E-R/content/DdmsFootPrint.1.0.0.md) schema. Name, description
+and version are part of the record.
+
+The core information is captured in the array of `CoveredItems[]`, where the well-known schema `WKS` is linked to one or
+more DDMS internal content types.
+
+DDMS internal types can be based on
+1. Standards external to OSDU, e.g., Energistics
+2. Internal standards, e.g., OSDU Bluware.OpenVDS or SLB.OpenZGY
+3. Internally defined types, only known to the DDMS itself
+4. Back-published content schemas, available via OSDU content schemas
+
+This optional documentation is provided in the array `AuthorityToContentTypes[]`.
+
 ## 2.5 Work Product
 
 A work product is a set of work product components brought together to the data platform for ingestion. This set may
