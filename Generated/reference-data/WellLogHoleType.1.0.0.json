@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--WellLogHoleType:1.0.0",
   "title": "WellLogHoleType",
-  "description": "Enter a meaningful description for WellLogHoleType.",
+  "description": "Specifies the type of hole being logged in the wellbore.",
   "type": "object",
   "properties": {
     "id": {
@@ -119,7 +119,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "FIXED",
   "x-osdu-governance-authorities": [
     "OSDU"

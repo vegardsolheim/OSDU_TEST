@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--WellLogHoleType:Openhole",
+      "id": "{{NAMESPACE}}:reference-data--WellLogHoleType:OpenHole",
       "kind": "osdu:wks:reference-data--WellLogHoleType:1.0.0",
       "acl": {
         "owners": [
@@ -21,16 +21,16 @@
         ]
       },
       "data": {
-        "Name": "Openhole",
-        "Description": "The un-cased section of a borehole, exposed to the surrounding rock formation ",
-        "Code": "Openhole",
+        "Name": "OpenHole",
+        "Description": "The un-cased section of the wellbore, exposed to the surrounding rock formation. ",
+        "Code": "OpenHole",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA cce6c89c.",
-        "CommitDate": "2024-03-18T10:36:29+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA df8f4cc6.",
+        "CommitDate": "2024-05-28T02:40:10+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellLogHoleType:Casedhole",
+      "id": "{{NAMESPACE}}:reference-data--WellLogHoleType:CasedHole",
       "kind": "osdu:wks:reference-data--WellLogHoleType:1.0.0",
       "acl": {
         "owners": [
@@ -49,12 +49,12 @@
         ]
       },
       "data": {
-        "Name": "Casedhole",
-        "Description": "The section of the borehole that was been lined with casing and cemented",
-        "Code": "Casedhole",
+        "Name": "CasedHole",
+        "Description": "The section of the wellbore that was been lined with casing and cemented.",
+        "Code": "CasedHole",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA cce6c89c.",
-        "CommitDate": "2024-03-18T10:36:29+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA df8f4cc6.",
+        "CommitDate": "2024-05-28T02:40:10+00:00"
       }
     },
     {
@@ -78,11 +78,11 @@
       },
       "data": {
         "Name": "CementedHole",
-        "Description": "A previously drilled section that has been filled with cement slurry",
+        "Description": "A previously drilled section that has been filled with cement slurry.",
         "Code": "CementedHole",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA cce6c89c.",
-        "CommitDate": "2024-03-18T10:36:29+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA df8f4cc6.",
+        "CommitDate": "2024-05-28T02:40:10+00:00"
       }
     }
   ]

@@ -104,7 +104,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellLogClass:Pressure",
+      "id": "{{NAMESPACE}}:reference-data--WellLogClass:FormationPressure",
       "kind": "osdu:wks:reference-data--WellLogClass:1.0.0",
       "acl": {
         "owners": [
@@ -123,18 +123,18 @@
         ]
       },
       "data": {
-        "Name": "Pressure",
+        "Name": "FormationPressure",
         "NameAlias": [
           {
             "AliasName": "FormationPressures"
           }
         ],
-        "ID": "Pressure",
-        "Description": "The measurement of pressure profiles in surrounding formations, providing information supporting well planning, drilling fluid design, casing design, and well control operations.",
+        "ID": "FormationPressure",
+        "Description": "**To do",
         "Code": "Pressure",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8b7c592c.",
-        "CommitDate": "2024-05-16T12:30:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA df8f4cc6.",
+        "CommitDate": "2024-05-28T02:40:10+00:00"
       }
     },
     {

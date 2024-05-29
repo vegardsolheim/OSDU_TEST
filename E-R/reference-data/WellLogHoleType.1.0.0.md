@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# WellLogHoleType [Status: Pending]
-Enter a meaningful description for WellLogHoleType.
+# WellLogHoleType [Status: Accepted]
+Specifies the type of hole being logged in the wellbore.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogHoleType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M24.1, tag v0.27.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
@@ -148,9 +148,9 @@ Enter a meaningful description for WellLogHoleType.
 
 |`id` with prefix `namespace:reference-data--WellLogHoleType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Casedhole|Casedhole|Casedhole|-|The section of the borehole that was been lined with casing and cemented|OSDU|Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
-|CementedHole|CementedHole|CementedHole|-|A previously drilled section that has been filled with cement slurry|OSDU|Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
-|Openhole|Openhole|Openhole|-|The un-cased section of a borehole, exposed to the surrounding rock formation|OSDU|Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|CasedHole|CasedHole|CasedHole|-|The section of the wellbore that was been lined with casing and cemented.|OSDU|Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA df8f4cc6.|2024-05-28T02:40:10+00:00|
+|CementedHole|CementedHole|CementedHole|-|A previously drilled section that has been filled with cement slurry.|OSDU|Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA df8f4cc6.|2024-05-28T02:40:10+00:00|
+|OpenHole|OpenHole|OpenHole|-|The un-cased section of the wellbore, exposed to the surrounding rock formation.|OSDU|Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA df8f4cc6.|2024-05-28T02:40:10+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

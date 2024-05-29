@@ -889,11 +889,11 @@
 |&rarr; [`osdu:wks:reference-data--WellLicenseViolationResolutionMethodType:1.0.0`](../reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellLicenseViolationType:1.0.0`](../reference-data/WellLicenseViolationType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellLogClass:1.0.0`](../reference-data/WellLogClass.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--WellLogDirection:1.0.0`](../reference-data/WellLogDirection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--WellLogFlowingCondition:1.0.0`](../reference-data/WellLogFlowingCondition.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--WellLogHoleType:1.0.0`](../reference-data/WellLogHoleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLogDirection:1.0.0`](../reference-data/WellLogDirection.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--WellLogFlowingCondition:1.0.0`](../reference-data/WellLogFlowingCondition.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--WellLogHoleType:1.0.0`](../reference-data/WellLogHoleType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellLogMethod:1.0.0`](../reference-data/WellLogMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogPassType:1.0.0`](../reference-data/WellLogPassType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLogPassType:1.0.0`](../reference-data/WellLogPassType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../reference-data/WellLogSamplingDomainType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellLogToolClass:1.0.0`](../reference-data/WellLogToolClass.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellLogToolCode:1.0.0`](../reference-data/WellLogToolCode.1.0.0.md)|**New schema**|PUBLISHED|-|
@@ -1180,11 +1180,11 @@
 |----|----|----|----|
 |&rarr; [`osdu:wks:master-data--WellLogAcquisition:1.0.0`](../master-data/WellLogAcquisition.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellLogClass:1.0.0`](../reference-data/WellLogClass.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--WellLogDirection:1.0.0`](../reference-data/WellLogDirection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--WellLogFlowingCondition:1.0.0`](../reference-data/WellLogFlowingCondition.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--WellLogHoleType:1.0.0`](../reference-data/WellLogHoleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLogDirection:1.0.0`](../reference-data/WellLogDirection.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--WellLogFlowingCondition:1.0.0`](../reference-data/WellLogFlowingCondition.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--WellLogHoleType:1.0.0`](../reference-data/WellLogHoleType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellLogMethod:1.0.0`](../reference-data/WellLogMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogPassType:1.0.0`](../reference-data/WellLogPassType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellLogPassType:1.0.0`](../reference-data/WellLogPassType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellLogToolClass:1.0.0`](../reference-data/WellLogToolClass.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellLogToolCode:1.0.0`](../reference-data/WellLogToolCode.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.5.0`](../work-product-component/WellLog.1.5.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|

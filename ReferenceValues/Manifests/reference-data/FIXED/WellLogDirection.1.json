@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--WellLogDirection:Upward",
+      "id": "{{NAMESPACE}}:reference-data--WellLogDirection:Ascending",
       "kind": "osdu:wks:reference-data--WellLogDirection:1.0.0",
       "acl": {
         "owners": [
@@ -21,16 +21,21 @@
         ]
       },
       "data": {
-        "Name": "Upward",
-        "Description": "Upward logging direction",
-        "Code": "Upward",
+        "Name": "Ascending",
+        "NameAlias": [
+          {
+            "AliasName": "Upward"
+          }
+        ],
+        "Description": "The well log is recorded while the logging tool is moving upwards.",
+        "Code": "Ascending",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA cce6c89c.",
-        "CommitDate": "2024-03-18T10:36:29+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA df8f4cc6.",
+        "CommitDate": "2024-05-28T02:40:10+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellLogDirection:Downward",
+      "id": "{{NAMESPACE}}:reference-data--WellLogDirection:Descending",
       "kind": "osdu:wks:reference-data--WellLogDirection:1.0.0",
       "acl": {
         "owners": [
@@ -49,12 +54,17 @@
         ]
       },
       "data": {
-        "Name": "Downward",
-        "Description": "Downward logging direction",
-        "Code": "Downward",
+        "Name": "Descending",
+        "NameAlias": [
+          {
+            "AliasName": "Downward"
+          }
+        ],
+        "Description": "The well log is recorded while the logging tool is moving downwards.",
+        "Code": "Descending",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA cce6c89c.",
-        "CommitDate": "2024-03-18T10:36:29+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA df8f4cc6.",
+        "CommitDate": "2024-05-28T02:40:10+00:00"
       }
     },
     {
@@ -78,11 +88,11 @@
       },
       "data": {
         "Name": "Stationary",
-        "Description": "Stationary logging ",
+        "Description": "The well log is recorded without any movement of the logging tool.",
         "Code": "Stationary",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA cce6c89c.",
-        "CommitDate": "2024-03-18T10:36:29+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA df8f4cc6.",
+        "CommitDate": "2024-05-28T02:40:10+00:00"
       }
     }
   ]

@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# WellLogDirection [Status: Pending]
-Enter a meaningful description for WellLogDirection.
+# WellLogDirection [Status: Accepted]
+Indicates the direction in which the well logging operation is performed.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogDirection:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M24.1, tag v0.27.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
@@ -146,11 +146,11 @@ Enter a meaningful description for WellLogDirection.
 * Link to the full reference value manifest for &rarr; [WellLogDirection](../../ReferenceValues/Manifests/reference-data/FIXED/WellLogDirection.1.json).
 * Link to the reference value workbook for &rarr; [WellLogDirection.1.xlsx](../../ReferenceValues/Authoring/WellLogDirection.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellLogDirection:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Downward|Downward|Downward|-|Downward logging direction|OSDU|Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
-|Stationary|Stationary|Stationary|-|Stationary logging|OSDU|Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
-|Upward|Upward|Upward|-|Upward logging direction|OSDU|Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA cce6c89c.|2024-03-18T10:36:29+00:00|
+|`id` with prefix `namespace:reference-data--WellLogDirection:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Ascending|Ascending|Ascending|-|The well log is recorded while the logging tool is moving upwards.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Upward"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA df8f4cc6.|2024-05-28T02:40:10+00:00|
+|Descending|Descending|Descending|-|The well log is recorded while the logging tool is moving downwards.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Downward"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA df8f4cc6.|2024-05-28T02:40:10+00:00|
+|Stationary|Stationary|Stationary|-|The well log is recorded without any movement of the logging tool.|-|OSDU|Workbook ReferenceValues/Authoring/WellLogDirection.1.xlsx; commit SHA df8f4cc6.|2024-05-28T02:40:10+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

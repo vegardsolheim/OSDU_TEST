@@ -702,11 +702,11 @@ Total number of schemas in this group-type: 439
 * [WellLicenseViolationResolutionMethodType.1.0.0](reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md) &mdash; _The method by which a license violation has been resolved._
 * [WellLicenseViolationType.1.0.0](reference-data/WellLicenseViolationType.1.0.0.md) &mdash; _The type of violation of a license that is being recorded. Can be as simple as failure to submit necessary reports or something more difficult such as improper procedures._
 * [WellLogClass.1.0.0](reference-data/WellLogClass.1.0.0.md) &mdash; _Enter a meaningful description for WellLogClass._
-* [WellLogDirection.1.0.0](reference-data/WellLogDirection.1.0.0.md) &mdash; _Enter a meaningful description for WellLogDirection._
-* [WellLogFlowingCondition.1.0.0](reference-data/WellLogFlowingCondition.1.0.0.md) &mdash; _Enter a meaningful description for WellLogFlowingCondition._
-* [WellLogHoleType.1.0.0](reference-data/WellLogHoleType.1.0.0.md) &mdash; _Enter a meaningful description for WellLogHoleType._
+* [WellLogDirection.1.0.0](reference-data/WellLogDirection.1.0.0.md) &mdash; _Indicates the direction in which the well logging operation is performed._
+* [WellLogFlowingCondition.1.0.0](reference-data/WellLogFlowingCondition.1.0.0.md) &mdash; _Describes the state of the well in terms of fluid flow during the logging operation._
+* [WellLogHoleType.1.0.0](reference-data/WellLogHoleType.1.0.0.md) &mdash; _Specifies the type of hole being logged in the wellbore._
 * [WellLogMethod.1.0.0](reference-data/WellLogMethod.1.0.0.md) &mdash; _A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool._
-* [WellLogPassType.1.0.0](reference-data/WellLogPassType.1.0.0.md) &mdash; _Enter a meaningful description for WellLogPassType._
+* [WellLogPassType.1.0.0](reference-data/WellLogPassType.1.0.0.md) &mdash; _Defines the type of pass made by the logging tool during the well logging operation._
 * [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md) &mdash; _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._
 * [WellLogToolClass.1.0.0](reference-data/WellLogToolClass.1.0.0.md) &mdash; _A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS)._
 * [WellLogToolCode.1.0.0](reference-data/WellLogToolCode.1.0.0.md) &mdash; _A reference value list of well log tool codes and associated information, including LogCurveType references typically expected to be present._

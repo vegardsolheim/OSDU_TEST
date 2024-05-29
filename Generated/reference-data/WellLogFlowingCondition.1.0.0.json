@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--WellLogFlowingCondition:1.0.0",
   "title": "WellLogFlowingCondition",
-  "description": "Enter a meaningful description for WellLogFlowingCondition.",
+  "description": "Describes the state of the well in terms of fluid flow during the logging operation.",
   "type": "object",
   "properties": {
     "id": {
@@ -119,8 +119,8 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
-  "x-osdu-governance-model": "FIXED",
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "OSDU"
   ],

@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "FIXED",
   "x-osdu-governance-authorities": [
     "OSDU"
@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/WellLogDirection.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "WellLogDirection",
-  "description": "Enter a meaningful description for WellLogDirection.",
+  "description": "Indicates the direction in which the well logging operation is performed.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

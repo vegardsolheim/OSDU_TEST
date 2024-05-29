@@ -37587,7 +37587,7 @@
       },
       "data": {
         "Name": "WellLogDirection",
-        "Description": "Enter a meaningful description for WellLogDirection.",
+        "Description": "Indicates the direction in which the well logging operation is performed.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogDirection.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellLogDirection:1.0.0",
@@ -37624,7 +37624,7 @@
       },
       "data": {
         "Name": "WellLogDirection.1",
-        "Description": "Enter a meaningful description for WellLogDirection.",
+        "Description": "Indicates the direction in which the well logging operation is performed.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogDirection.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellLogDirection:1.0.0",
@@ -37661,7 +37661,7 @@
       },
       "data": {
         "Name": "WellLogFlowingCondition",
-        "Description": "Enter a meaningful description for WellLogFlowingCondition.",
+        "Description": "Describes the state of the well in terms of fluid flow during the logging operation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogFlowingCondition.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellLogFlowingCondition:1.0.0",
@@ -37674,7 +37674,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -37698,7 +37698,7 @@
       },
       "data": {
         "Name": "WellLogFlowingCondition.1",
-        "Description": "Enter a meaningful description for WellLogFlowingCondition.",
+        "Description": "Describes the state of the well in terms of fluid flow during the logging operation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogFlowingCondition.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellLogFlowingCondition:1.0.0",
@@ -37711,7 +37711,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -37735,7 +37735,7 @@
       },
       "data": {
         "Name": "WellLogHoleType",
-        "Description": "Enter a meaningful description for WellLogHoleType.",
+        "Description": "Specifies the type of hole being logged in the wellbore.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogHoleType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellLogHoleType:1.0.0",
@@ -37772,7 +37772,7 @@
       },
       "data": {
         "Name": "WellLogHoleType.1",
-        "Description": "Enter a meaningful description for WellLogHoleType.",
+        "Description": "Specifies the type of hole being logged in the wellbore.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogHoleType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellLogHoleType:1.0.0",
@@ -37883,7 +37883,7 @@
       },
       "data": {
         "Name": "WellLogPassType",
-        "Description": "Enter a meaningful description for WellLogPassType.",
+        "Description": "Defines the type of pass made by the logging tool during the well logging operation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogPassType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellLogPassType:1.0.0",
@@ -37920,7 +37920,7 @@
       },
       "data": {
         "Name": "WellLogPassType.1",
-        "Description": "Enter a meaningful description for WellLogPassType.",
+        "Description": "Defines the type of pass made by the logging tool during the well logging operation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogPassType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellLogPassType:1.0.0",

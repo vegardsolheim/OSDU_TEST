@@ -2433,25 +2433,19 @@
     "kind": "reference-data--WellLogClass:1.0.0",
     "Key": "WellLogClass.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLogClass.1.json",
-    "LastCommitDate": "2024-05-16T12:30:32+00:00"
+    "LastCommitDate": "2024-05-28T02:40:10+00:00"
   },
   {
     "kind": "reference-data--WellLogDirection:1.0.0",
     "Key": "WellLogDirection.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogDirection.1.json",
-    "LastCommitDate": "2024-03-18T10:36:29+00:00"
-  },
-  {
-    "kind": "reference-data--WellLogFlowingCondition:1.0.0",
-    "Key": "WellLogFlowingCondition.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogFlowingCondition.1.json",
-    "LastCommitDate": "2024-03-18T10:36:29+00:00"
+    "LastCommitDate": "2024-05-28T02:40:10+00:00"
   },
   {
     "kind": "reference-data--WellLogHoleType:1.0.0",
     "Key": "WellLogHoleType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogHoleType.1.json",
-    "LastCommitDate": "2024-03-18T10:36:29+00:00"
+    "LastCommitDate": "2024-05-28T02:40:10+00:00"
   },
   {
     "kind": "reference-data--WellLogMethod:1.0.0",
