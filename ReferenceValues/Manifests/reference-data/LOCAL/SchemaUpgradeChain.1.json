@@ -2824,13 +2824,14 @@
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:master-data--ReservoirSegment:1.0.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:master-data--ReservoirSegment:1.0.0",
         "SchemaUpgradeSpecificationIDs": [
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:1.1.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:1.1.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:1.2.0:"
         ],
         "SourceKinds": [
           "osdu:wks:master-data--ReservoirSegment:0.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 2f3c9f31.",
-        "CommitDate": "2023-09-06T16:26:40+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 2f489ca2.",
+        "CommitDate": "2024-05-29T13:50:15+00:00"
       }
     },
     {
@@ -2856,13 +2857,48 @@
         "Name": "osdu:wks:master-data--ReservoirSegment:1.1.0",
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:master-data--ReservoirSegment:1.1.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:master-data--ReservoirSegment:1.1.0",
-        "SchemaUpgradeSpecificationIDs": [],
+        "SchemaUpgradeSpecificationIDs": [
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:1.2.0:"
+        ],
         "SourceKinds": [
           "osdu:wks:master-data--ReservoirSegment:0.0.0",
           "osdu:wks:master-data--ReservoirSegment:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 2f3c9f31.",
-        "CommitDate": "2023-09-06T16:26:40+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 2f489ca2.",
+        "CommitDate": "2024-05-29T13:50:15+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:master-data--ReservoirSegment:1.2.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--ReservoirSegment:1.2.0",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:master-data--ReservoirSegment:1.2.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:master-data--ReservoirSegment:1.2.0",
+        "SchemaUpgradeSpecificationIDs": [],
+        "SourceKinds": [
+          "osdu:wks:master-data--ReservoirSegment:0.0.0",
+          "osdu:wks:master-data--ReservoirSegment:1.0.0",
+          "osdu:wks:master-data--ReservoirSegment:1.1.0"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 2f489ca2.",
+        "CommitDate": "2024-05-29T13:50:15+00:00"
       }
     },
     {
@@ -5956,6 +5992,37 @@
         ],
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 0d5c31ce.",
         "CommitDate": "2024-03-19T07:19:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:reference-data--ReservoirSegmentType:1.0.1. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
+        "SchemaUpgradeSpecificationIDs": [],
+        "SourceKinds": [
+          "osdu:wks:reference-data--ReservoirSegmentType:1.0.0"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 2f489ca2.",
+        "CommitDate": "2024-05-29T13:50:15+00:00"
       }
     },
     {
@@ -13980,10 +14047,11 @@
         "Code": "osdu:wks:master-data--ReservoirSegment:0.0.0",
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:1.0.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:1.1.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:1.1.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:1.2.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 2f3c9f31.",
-        "CommitDate": "2023-09-06T16:26:40+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 2f489ca2.",
+        "CommitDate": "2024-05-29T13:50:15+00:00"
       }
     },
     {
@@ -15944,6 +16012,36 @@
         ],
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 0d5c31ce.",
         "CommitDate": "2024-03-19T07:19:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:reference-data--ReservoirSegmentType:1.0.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+        "SchemaUpgradeSpecificationIDs": [
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--ReservoirSegmentType:1.0.1:"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 2f489ca2.",
+        "CommitDate": "2024-05-29T13:50:15+00:00"
       }
     },
     {

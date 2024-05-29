@@ -15762,7 +15762,7 @@
       }
     ],
     "superseded_by": "master-data--ReservoirSegment.1.0.0",
-    "superseded_by_latest": "master-data--ReservoirSegment.1.1.0"
+    "superseded_by_latest": "master-data--ReservoirSegment.1.2.0"
   },
   "master-data--ReservoirSegment.1.0.0": {
     "dependencies": [
@@ -15812,7 +15812,7 @@
       }
     ],
     "superseded_by": "master-data--ReservoirSegment.1.1.0",
-    "superseded_by_latest": "master-data--ReservoirSegment.1.1.0"
+    "superseded_by_latest": "master-data--ReservoirSegment.1.2.0"
   },
   "master-data--ReservoirSegment.1.1.0": {
     "dependencies": [
@@ -15883,6 +15883,85 @@
       },
       {
         "cardinality": "1",
+        "name": "ReservoirSegmentTypeID",
+        "targetEntity": "ReservoirSegmentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "master-data--ReservoirSegment.1.2.0",
+    "superseded_by_latest": "master-data--ReservoirSegment.1.2.0"
+  },
+  "master-data--ReservoirSegment.1.2.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0",
+      "AbstractGenericReservoirUnit.1.1.0"
+    ],
+    "entity_name": "ReservoirSegment",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ReservoirSegment:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractGenericReservoirUnit.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentReservoirEntityID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentReservoirEntityID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CompartmentInterpretationID",
+        "targetEntity": "ReservoirCompartmentInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectorID",
+        "targetEntity": "PersistedCollection",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StructuralOrganizationInterpretationID",
+        "targetEntity": "StructuralOrganizationInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
         "name": "ReservoirSegmentTypeID",
         "targetEntity": "ReservoirSegmentType",
         "targetGroup": "reference-data",
@@ -33977,6 +34056,41 @@
       },
       {
         "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "reference-data--ReservoirSegmentType.1.0.1",
+    "superseded_by_latest": "reference-data--ReservoirSegmentType.1.0.1"
+  },
+  "reference-data--ReservoirSegmentType.1.0.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ReservoirSegmentType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
