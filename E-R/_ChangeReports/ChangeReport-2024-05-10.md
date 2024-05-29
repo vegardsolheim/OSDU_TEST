@@ -318,7 +318,7 @@
 |&rarr; [`osdu:wks:master-data--ReservoirSegment:0.0.0`](../master-data/ReservoirSegment.0.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--ReservoirSegment:1.0.0`](../master-data/ReservoirSegment.1.0.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ReservoirSegment:1.1.0`](../master-data/ReservoirSegment.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--ReservoirSegment:1.2.0`](../master-data/ReservoirSegment.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--ReservoirSegment:1.2.0`](../master-data/ReservoirSegment.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Rig:1.0.0`](../master-data/Rig.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Rig:1.1.0`](../master-data/Rig.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Rig:1.2.0`](../master-data/Rig.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1169,5 +1169,5 @@
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|&rarr; [`osdu:wks:master-data--ReservoirSegment:1.2.0`](../master-data/ReservoirSegment.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--ReservoirSegment:1.2.0`](../master-data/ReservoirSegment.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ReservoirSegmentType:1.0.1`](../reference-data/ReservoirSegmentType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

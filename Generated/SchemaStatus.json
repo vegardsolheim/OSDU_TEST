@@ -275,7 +275,7 @@
   "osdu:wks:master-data--ReservoirSegment:0.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--ReservoirSegment:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--ReservoirSegment:1.1.0": "PUBLISHED",
-  "osdu:wks:master-data--ReservoirSegment:1.2.0": "DEVELOPMENT",
+  "osdu:wks:master-data--ReservoirSegment:1.2.0": "PUBLISHED",
   "osdu:wks:master-data--Rig:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--Rig:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--Rig:1.2.0": "PUBLISHED",
