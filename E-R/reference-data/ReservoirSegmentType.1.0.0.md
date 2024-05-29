@@ -19,7 +19,6 @@ List of brief reservoir segment description such as intent/purpose/use
 * Link to &rarr; [Generated Schema ReservoirSegmentType.1.0.0.json](../../Generated/reference-data/ReservoirSegmentType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ReservoirSegmentType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirSegmentType.1.0.0.json)
 * Link to &rarr; [Example Record ReservoirSegmentType.1.0.0.json](../../Examples/reference-data/ReservoirSegmentType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

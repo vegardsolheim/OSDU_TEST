@@ -17,6 +17,7 @@ A comprehensive set of Segments can be built with a PersistedCollection.
 * Link to &rarr; [Generated Schema ReservoirSegment.1.2.0.json](../../Generated/master-data/ReservoirSegment.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource ReservoirSegment.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ReservoirSegment.1.2.0.json)
 * Link to &rarr; [Example Record ReservoirSegment.1.2.0.json](../../Examples/master-data/ReservoirSegment.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
