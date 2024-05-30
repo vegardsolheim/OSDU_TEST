@@ -311,6 +311,11 @@
     "osdu:wks:master-data--ReservoirSegment:0.0.0",
     "osdu:wks:master-data--ReservoirSegment:1.0.0"
   ],
+  "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+    "osdu:wks:master-data--ReservoirSegment:0.0.0",
+    "osdu:wks:master-data--ReservoirSegment:1.0.0",
+    "osdu:wks:master-data--ReservoirSegment:1.1.0"
+  ],
   "osdu:wks:master-data--Rig:1.1.0": [
     "osdu:wks:master-data--Rig:1.0.0"
   ],
@@ -661,6 +666,9 @@
   ],
   "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0": [
     "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0"
+  ],
+  "osdu:wks:reference-data--ReservoirSegmentType:1.0.1": [
+    "osdu:wks:reference-data--ReservoirSegmentType:1.0.0"
   ],
   "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1": [
     "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0"

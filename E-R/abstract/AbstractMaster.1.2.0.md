@@ -174,6 +174,7 @@ Properties shared with all master-data schema instances.
 | Included by | [ReservoirSegment.0.0.0](../master-data/ReservoirSegment.0.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.1.0.0](../master-data/ReservoirSegment.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | allOf | one |  |
+| Included by | [ReservoirSegment.1.2.0](../master-data/ReservoirSegment.1.2.0.md) | allOf | one |  |
 | Included by | [Rig.1.2.0](../master-data/Rig.1.2.0.md) | allOf | one |  |
 | Included by | [RigUtilization.1.1.0](../master-data/RigUtilization.1.1.0.md) | allOf | one |  |
 | Included by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | allOf | one |  |

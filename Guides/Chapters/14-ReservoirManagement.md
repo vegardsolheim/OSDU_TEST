@@ -31,7 +31,7 @@ more specific details relevant to Reservoir Management:
 |:-------------------------------------------------------------------------------------------------:|
 |                  Overview over Reservoir and ReservoirSegment with Relationships                  |
 
-[Reservoir](../../E-R/master-data/Reservoir.1.2.0.md) and [ReservoirSegment](../../E-R/master-data/ReservoirSegment.1.1.0.md)
+[Reservoir](../../E-R/master-data/Reservoir.1.2.0.md) and [ReservoirSegment](../../E-R/master-data/ReservoirSegment.1.2.0.md)
 belong to the [2.1 Master Data](02-GroupType.md#21-master-data). These objects represent the reservoir as
 tangible business objects, to which more interpretive or opinionated work-product-components refer.
 
