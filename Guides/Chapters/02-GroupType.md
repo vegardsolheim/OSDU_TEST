@@ -466,7 +466,7 @@ More examples of work-product-component usages can be found in
 
 ### 2.4.3 Relationships to DDMS Capabilities
 
-As explained in the previous chapters 2.4.1 Content References](#241-content-references)
+As explained in the previous chapters [2.4.1 Content References](#241-content-references)
 and [2.4.2 Content and Content Transformations](#242-content-and-content-transformations), Domain Data Management
 Services (DDMS) play an increasingly important role in providing efficient, and domain driven access to content, which
 is beyond the governance of OSDU Data Definition. DDMSs should keep their autonomy in provided data access capabilities,
