@@ -2009,11 +2009,11 @@
         "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:master-data--ReservoirSegment:1\".",
         "Code": "osdu:wks:master-data--ReservoirSegment:1",
         "MinimumKindVersion": "osdu:wks:master-data--ReservoirSegment:1.0.0",
-        "PreferredKindVersion": "osdu:wks:master-data--ReservoirSegment:1.1.0",
-        "MaximumKindVersion": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "PreferredKindVersion": "osdu:wks:master-data--ReservoirSegment:1.2.0",
+        "MaximumKindVersion": "osdu:wks:master-data--ReservoirSegment:1.2.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA bf8ec23b.",
-        "CommitDate": "2024-01-25T15:20:00+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 6f580618.",
+        "CommitDate": "2024-05-29T13:53:25+00:00"
       }
     },
     {
@@ -11464,11 +11464,11 @@
         "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--ReservoirSegmentType:1\".",
         "Code": "osdu:wks:reference-data--ReservoirSegmentType:1",
         "MinimumKindVersion": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
-        "PreferredKindVersion": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
-        "MaximumKindVersion": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
+        "MaximumKindVersion": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.0.0.xlsx; commit SHA bf8ec23b.",
-        "CommitDate": "2024-01-25T15:20:00+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 6f580618.",
+        "CommitDate": "2024-05-29T13:53:25+00:00"
       }
     },
     {

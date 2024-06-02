@@ -4562,8 +4562,8 @@
         "Name": "ReservoirSegment",
         "Description": "A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.\nA comprehensive set of Segments can be built with a PersistedCollection.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -4594,8 +4594,8 @@
         "Name": "ReservoirSegment.1",
         "Description": "A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.\nA comprehensive set of Segments can be built with a PersistedCollection.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -26771,10 +26771,10 @@
       },
       "data": {
         "Name": "ReservoirSegmentType",
-        "Description": "List of brief reservoir segment description such as intent/purpose/use",
+        "Description": "DEPRECATED: No longer recommended for use due to a mixture of concepts. Superseded by a free-text property on master-data--ReservoirSegment. Previously: List of brief reservoir segment description. such as intent/purpose/use",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -26808,10 +26808,10 @@
       },
       "data": {
         "Name": "ReservoirSegmentType.1",
-        "Description": "List of brief reservoir segment description such as intent/purpose/use",
+        "Description": "DEPRECATED: No longer recommended for use due to a mixture of concepts. Superseded by a free-text property on master-data--ReservoirSegment. Previously: List of brief reservoir segment description. such as intent/purpose/use",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [

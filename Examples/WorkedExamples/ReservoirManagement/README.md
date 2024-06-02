@@ -9,10 +9,10 @@
 ![OverviewER.png](Illustrations/OverviewER.png)
 
 * [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.2.0.md)
-  and/or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.1.0.md) are referred to by the
+  and/or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.2.0.md) are referred to by the
   well domain from [`master-data--WellboreOpening`](../../../E-R/master-data/WellboreOpening.1.2.0.md). The wellbore opening links to perforated interval or isolated
   intervals.
-  * [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.1.0.md) is subdividing the
+  * [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.2.0.md) is subdividing the
     [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.2.0.md) and permits relationships to earth modeling
     entities supported by
     the [Reservoir DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md).
@@ -22,7 +22,7 @@
   * See also a worked example of a segmented reservoir in this dedicated section [**Model by Compartments**](./ModelByCompartments/README.md).
 * The [`work-product-component--ReservoirEstimatedVolumes`](../../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md)
   link to the [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.2.0.md)
-  or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.1.0.md) and are comprised of original
+  or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.2.0.md) and are comprised of original
   in-place volumes and technical recoverables.
 * The [`work-product-component--ReservoirModelScenario`](../../../E-R/work-product-component/ReservoirModelScenario.1.0.0.md)
   represents a specific model hypothesis from a real studied reservoir context. Using multiple instances of reservoir
@@ -30,7 +30,7 @@
   static/dynamic models.
 * [`reference-data--ReservoirType`](../../../E-R/reference-data/ReservoirType.1.0.0.md) was added to describe whether
   the reservoir is conventional, or administrative, geological or oil sand deposit.
-* The [`reference-data--ReservoirSegmentType`](../../../E-R/reference-data/ReservoirSegmentType.1.0.0.md) is an
+* The [`reference-data--ReservoirSegmentType`](../../../E-R/reference-data/ReservoirSegmentType.1.0.1.md) is an
   attribute to elaborate on the intent, purpose for which it is being segmented or to be used.
 * Both `master-data--Reservoir` and `master-data--ReservoirSegment` include
   [`AbstractGenericReservoirUnit`](../../../E-R/abstract/AbstractGenericReservoirUnit.1.1.0.md) containing
@@ -55,7 +55,7 @@ a [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.2.0.md) `"IsSe
 
 Segmented reservoirs start with a '
 parent' [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.2.0.md) with  `"IsSegmented": true` and an arbitrarily deep
-hierarchy of [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.1.0.md).
+hierarchy of [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.2.0.md).
 
 Further grouping across the hierarchy of segments can be achieved by
 defining [`work-product-component--PersistedCollections`](../../../E-R/work-product-component/PersistedCollection.1.2.0.md) via a `SectorID`.
@@ -67,7 +67,7 @@ defining [`work-product-component--PersistedCollections`](../../../E-R/work-prod
 ## Reservoir Segmentation with Reference to Earth Models
 
 When a static or dynamic reservoir model has been built, the [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.2.0.md)
-and [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.1.0.md) can be tied to earth model compartments
+and [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.2.0.md) can be tied to earth model compartments
 managed and created by the [Reservoir DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md).
 
 A scenario for a hypothetical faulted and segmented reservoir is demonstrated in the

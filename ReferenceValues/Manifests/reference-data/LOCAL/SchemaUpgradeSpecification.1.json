@@ -4138,6 +4138,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:1.2.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--ReservoirSegment:1.2.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--ReservoirSegment:1.1.0 to osdu:wks:master-data--ReservoirSegment:1.2.0",
+        "Code": "osdu:wks:master-data--ReservoirSegment:1.2.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--ReservoirSegment:1.2.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--ReservoirSegment:1\\.2\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "TargetKind": "osdu:wks:master-data--ReservoirSegment:1.2.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 2f489ca2.",
+        "CommitDate": "2024-05-29T13:50:15+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--Rig:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
@@ -8676,6 +8723,53 @@
         "TargetKind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 0d5c31ce.",
         "CommitDate": "2024-03-19T07:19:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--ReservoirSegmentType:1.0.0 to osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
+        "Code": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--ReservoirSegmentType:1\\.0\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+        "TargetKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 2f489ca2.",
+        "CommitDate": "2024-05-29T13:50:15+00:00"
       }
     },
     {
