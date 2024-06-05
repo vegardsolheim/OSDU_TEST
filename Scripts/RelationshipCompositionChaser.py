@@ -138,6 +138,8 @@ class RelationshipCompositionChaser(object):
                 self.__process_schema_of(cumulative_path, schema, deprecated)
             elif Constants.D_REF in schema:
                 self.__process_schema_d_ref(cumulative_path, schema, deprecated)
+            else:
+                print(cumulative_path)
 
     def __process_schema_d_ref(self, cumulative_path, schema, deprecated: bool):
         current_schema = self.__current_entity_name
@@ -177,6 +179,9 @@ class RelationshipCompositionChaser(object):
             self.__process_schema_of(cumulative_path, schema, deprecated)
         elif typ == Constants.OBJECT:
             self.__process_schema_object(cumulative_path, schema, deprecated)
+        elif typ == Constants.NONE_TYPE:
+            Logger.log_error_or_warning(f'Error: {self.__entity_name} missing type for property cumulative path '
+                                        f'{cumulative_path.split(".")[-1]}')
 
     def __process_schema_object(self, cumulative_path: str, schema: dict, deprecated: bool):
         if Constants.PATTERN_PROPERTIES in schema:

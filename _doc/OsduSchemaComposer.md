@@ -368,6 +368,7 @@ Back to the [TOC](#TOC)
 | Inconsistent group-type in {{group-type}}\{{entity}}.1.0.0.xlsx and Group Type cell: {{cell-group-type}}                                          | The folder and the main sheet's group-type definition contradict each other.                                                                                                                                                           |
 | Error (critical): {{group_type}} {{entity_type}} in cell {{cell}}: {{cell.value}}.                                                                | The workbook formula to compute the cell value is broken. This is a critical error and must be fixed. Even if the row is marked as "Deferred" or "Rejected" - the errors must be fixed.                                                |
 | Error: Creating SchemaToIndexSchema.json failed.                                                                                                  | This resource is dedicated to indexer service consumption. Either the DependencyAndRelationships.json is faulty and/or no `reference-data--ReferenceDataIndexTemplate` schema was found.                                               |
+| Error: {{entity-name}} missing type for property cumulative path {{property-name}}                                                                | The JSON schema property is missing (blank cell in proposal?), the generated schema is invalid.  |
 
 Back to the [TOC](#TOC)
 
