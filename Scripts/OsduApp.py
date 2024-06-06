@@ -12,7 +12,7 @@ from typing import Union
 
 from Scripts.ProposalGenerator import ProposalGenerator, Arguments
 from Scripts.Constants import Constants
-from Scripts.LocalRepo import LocalRepo, BranchStatusReport
+from Scripts.LocalRepo import LocalRepo, BranchStatusReport, GitRepoClone
 from Scripts.OsduSchemaComposer import OsduSchemaComposer
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorArguments
@@ -38,6 +38,30 @@ from Scripts.ReferenceValueExamples import ReferenceValueExamples
 from Scripts.RelationshipCompositionChaser import AllEntitiesProperties
 
 
+class LocalRepoSetup(object):
+    DD_SCHEMA = 'Local DD Repo'
+    SYS_SCHEMA = 'System Schema Service'
+    DD_MIRROR_MASTER = 'Community DD Master'
+    DD_MIRROR_BRANCH = 'Community DD Milestone Branch'
+
+    def __init__(self, clones: dict[str, GitRepoClone]):
+        if len(clones) > 0:
+            self.__clones = clones
+        else:
+            self.__clones = {
+                self.DD_SCHEMA: GitRepoClone(self.DD_SCHEMA, Constants.SCHEMA_ROOT),
+                self.SYS_SCHEMA: GitRepoClone(self.SYS_SCHEMA),
+                self.DD_MIRROR_MASTER: GitRepoClone(self.DD_MIRROR_MASTER),
+                self.DD_MIRROR_BRANCH: GitRepoClone(self.DD_MIRROR_BRANCH)
+            }
+            if community := os.getenv('COMMUNITY_SCHEMA_REPO'):
+                self.__clones[self.DD_MIRROR_MASTER].set_path(community)
+
+    @property
+    def clones(self) -> dict[str, GitRepoClone]:
+        return self.__clones
+
+
 class PairedRepos(object):
     PR_SETUP = '.PairedRepositories.json'
     PATH = None
@@ -45,6 +69,7 @@ class PairedRepos(object):
     BRANCH_PAIRS = 'BranchPairs'
     COMMUNITY = 'CommunityMirror'
     SYNC_COMMUNITY = 'CommunitySyncMirror'
+    LOCAL_REPO_SETUP = 'LocalClonedRepos'
 
     def __init__(self):
         self.PATH = os.path.join(Constants.SCHEMA_ROOT, self.PR_SETUP)
@@ -82,6 +107,19 @@ class PairedRepos(object):
         if sync_community is not None:
             self.setup[self.SYNC_COMMUNITY] = sync_community
             self.save()
+
+    def get_local_repo_setup(self) -> LocalRepoSetup:
+        result = LocalRepoSetup({})
+        for key, path in self.setup.get(self.LOCAL_REPO_SETUP, {}).items():
+            if key in result.clones:
+                result.clones[key].set_path(path)
+        return result
+
+    def set_local_repo_setup(self, clones_setup: LocalRepoSetup):
+        self.setup[self.LOCAL_REPO_SETUP] = {}
+        for name, clone in clones_setup.clones.items():
+            self.setup[self.LOCAL_REPO_SETUP][name] = clone.path
+        self.save()
 
     def save(self):
         Utility.save_json(self.setup, self.PATH, True)
@@ -161,6 +199,102 @@ class HintsDialog(wx.Dialog):
     def update_actions():
         for key in HintsDialog.ACTIONS.keys():
             HintsDialog.ACTIONS[key] = ItemsRequiringUpdates.get_action_state(key)
+
+
+class LocalRepoSelector(wx.Dialog):
+    def __init__(self, parent: wx.Panel, clones: dict[str, GitRepoClone]):
+        self.__clones = clones
+        title = 'Local git Repos required to create a Milestone'
+        size = wx.Size(800, 500)
+        super().__init__(parent=parent, title=title,
+                         size=size,
+                         style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
+        self.SetMinSize(size)
+        self.panel = wx.Panel(self)
+        self.buttonOk = wx.Button(self, wx.ID_OK)
+        s = self.buttonOk.GetSize()
+        s.SetWidth(250)
+        self.buttonCancel = wx.Button(self, wx.ID_CANCEL)
+        self.sizerB = wx.StdDialogButtonSizer()
+        self.sizerB.AddButton(self.buttonOk)
+        self.sizerB.AddButton(self.buttonCancel)
+        self.sizerB.Realize()
+        self.sizer = wx.BoxSizer(wx.VERTICAL)
+        panel_sizer = wx.BoxSizer(wx.VERTICAL)
+        self.buttons = []
+        self.texts = []
+        fixed = [LocalRepoSetup.DD_SCHEMA, LocalRepoSetup.DD_MIRROR_MASTER]
+        for name, clone in clones.items():
+            bs = wx.BoxSizer(wx.HORIZONTAL)
+            button = wx.Button(self.panel, label=name)
+            self.buttons.append(button)
+            button.Bind(wx.EVT_BUTTON, self.__on_select)
+            if name in fixed:
+                button.Disable()
+            bs.Add(button, 1, wx.EXPAND | wx.ALL, 5)
+            text_ctrl = wx.TextCtrl(self.panel, id=-1, value=clone.label, pos=wx.DefaultPosition,
+                                    style=wx.SUNKEN_BORDER | wx.TE_READONLY | wx.HSCROLL | wx.TE_MULTILINE)
+            self.texts.append(text_ctrl)
+            bs.Add(text_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+            panel_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
+        self.panel.SetSizer(panel_sizer)
+        self.sizer.Add(self.sizerB, border=5, flag=wx.ALIGN_RIGHT | wx.ALL)
+        self.SetSizer(self.sizer)
+
+    def __on_select(self, event):
+        for i, btn in enumerate(self.buttons):
+            if event.EventObject == btn:
+                self.__repo_path_selector(event.EventObject.LabelText)
+
+    def __repo_path_selector(self, clone_name: str):
+        with wx.DirDialog(self, f'Select Path for {clone_name}') as fileDialog:
+            if fileDialog.ShowModal() == wx.ID_CANCEL:
+                return
+            msg = ''
+            # Proceed loading the repo chosen by the user
+            pathname = fileDialog.GetPath()
+            if os.path.exists(pathname):
+                try:
+                    msg = self.__initialize_clone_repo(clone_name, pathname)
+                except git.InvalidGitRepositoryError as err:
+                    msg = f'GitLab error:\n{str(err)}'
+            if msg:
+                with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
+                    message.ShowModal()
+
+    def __initialize_clone_repo(self, clone_name: str, pathname: str) -> str:
+        repo = LocalRepo(path=pathname)
+        if clone_name == LocalRepoSetup.SYS_SCHEMA:
+            test_file = os.path.join('deployments', 'shared-schemas', 'osdu', 'load_sequence.1.0.0.json')
+        else:
+            test_file = os.path.join(Constants.ER_FOLDER[0], Constants.README_MD)
+        sha, _ = repo.last_commit(str(test_file))
+        if sha is None:
+            msg = "The repository doesn't seem to be correct. Try again, please."
+        else:
+            msg = self.__validate(clone_name, pathname)
+            if msg == '':
+                self.__clones[clone_name].set_path(pathname)
+                self.__refresh()
+        return msg
+
+    def __validate(self, clone_name: str, pathname: str) -> str:
+        msg = ''
+        if clone_name == LocalRepoSetup.DD_MIRROR_BRANCH:
+            if pathname == self.__clones[LocalRepoSetup.DD_MIRROR_MASTER].path:
+                msg = (f'Error: {LocalRepoSetup.DD_MIRROR_MASTER} and {LocalRepoSetup.DD_MIRROR_BRANCH} '
+                       f'must refer to separate clones.\nSelect a different local git repository or run\n'
+                       f'"git clone {self.__clones[LocalRepoSetup.DD_MIRROR_MASTER].remote_git} local_path".')
+        return msg
+
+    def __refresh(self):
+        for i, name in enumerate(self.__clones.keys()):
+            self.texts[i].SetValue(self.__clones[name].label)
+
+    @property
+    def get_local_repo_setup(self) -> LocalRepoSetup:
+        return LocalRepoSetup(self.__clones)
 
 
 class NewMilestone(wx.Dialog):
@@ -1193,6 +1327,16 @@ class OsduApp(wx.Frame):
         SchemaServiceBootstrapper(arguments)
 
     def __create_milestone(self, mid):
+        paired_repo = PairedRepos()
+        clones = paired_repo.get_local_repo_setup().clones
+        with LocalRepoSelector(self.panel, clones) as dlg:
+            if dlg.ShowModal() != wx.ID_OK:
+                return  # give up
+            else:
+                stuff = dlg.get_local_repo_setup
+                paired_repo.set_local_repo_setup(stuff)
+                return
+
         if not self.paired_repos.get_community_sync_mirror():
             self.__on_community_sync_select(event=None)
         else:
