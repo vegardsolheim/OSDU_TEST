@@ -201,15 +201,17 @@ class LocalRepoSelector(wx.Dialog):
         self.buttons = []
         self.texts = []
         fixed = [LocalRepoSetup.DD_SCHEMA, LocalRepoSetup.DD_MIRROR_MASTER]
+        tb_size = wx.Size(300, 80)
         for name, clone in self.__clones.items():
             bs = wx.BoxSizer(wx.HORIZONTAL)
-            button = wx.Button(self.panel, label=name)
-            self.buttons.append(button)
-            button.Bind(wx.EVT_BUTTON, self.__on_select)
             if name in fixed:
-                button.Disable()
+                button = wx.StaticText(self.panel, label=clone.name, style=wx.ALIGN_CENTER, size=s)
+            else:
+                button = wx.Button(self.panel, label=name, size=s)
+                button.Bind(wx.EVT_BUTTON, self.__on_select)
+            self.buttons.append(button)
             bs.Add(button, 1, wx.EXPAND | wx.ALL, 5)
-            text_ctrl = wx.TextCtrl(self.panel, id=-1, value=clone.label, pos=wx.DefaultPosition,
+            text_ctrl = wx.TextCtrl(self.panel, id=-1, value=clone.label, pos=wx.DefaultPosition, size=tb_size,
                                     style=wx.SUNKEN_BORDER | wx.TE_READONLY | wx.HSCROLL | wx.TE_MULTILINE)
             self.texts.append(text_ctrl)
             bs.Add(text_ctrl, 2, wx.EXPAND | wx.ALL, 5)
@@ -1046,20 +1048,18 @@ class OsduApp(wx.Frame):
         return msg
 
     def __on_start(self, event):
-        self.__generate_all()
+        self.__generate_all(True)
         if HintsDialog.launch(self.panel):
             self.__update_action_checkboxes()
 
-    def __generate_all(self):
-        OsduSpellChecker.reset()  # clear the word list
-        Progress.reset()
-        Logger.reset()
+    def __generate_all(self, start: bool):
         Utility.milestone_status()
         self.__update_branch_name()
-        self.__start_and_finish_logging(start=True)
-        if isinstance(Logger.WIDGET, wx.TextCtrl):
-            Logger.WIDGET.Clear()
-            Logger.WIDGET.AppendText(f'Started {self.__start_date.isoformat()}\n')
+        if start:
+            self.__reset_and_start()
+            if isinstance(Logger.WIDGET, wx.TextCtrl):
+                Logger.WIDGET.Clear()
+                Logger.WIDGET.AppendText(f'Started {self.__start_date.isoformat()}\n')
         try:
             self.__execute_selected_steps()
         except FatalOsduComposerException as err:
@@ -1331,7 +1331,7 @@ class OsduApp(wx.Frame):
             return
         self.__bootstrap(mid)
         branch = self.milestone_sync_repo.branch.name
-        Logger.stage_info_push(f'Synchronizing to Community branch "{branch}".')
+        Logger.stage_info_push(f'Synchronizing to {LocalRepoSetup.SYS_SCHEMA} branch "{branch}".')
         self.milestone_sync_repo.synchronize_all()
         Logger.stage_info_pop()
 
@@ -1352,14 +1352,21 @@ class OsduApp(wx.Frame):
         if self.__preferred_schema_version_update_required():
             self.milestone_sync_repo.checkout_previous_local_branch(local_repo)
             return
+        self.__reset_and_start()
 
         self.__bootstrap(mid)
         self.__set_generate_all_options()
-        self.__generate_all()
+        self.__generate_all(False)
         branch = self.milestone_sync_repo.branch.name
-        Logger.stage_info_push(f'Synchronizing to Community branch "{branch}".')
+        Logger.stage_info_push(f'Synchronizing to {LocalRepoSetup.DD_MIRROR_BRANCH} branch "{branch}".')
         self.milestone_sync_repo.synchronize_all()
         Logger.stage_info_pop()
+
+    def __reset_and_start(self):
+        OsduSpellChecker.reset()  # clear the word list
+        Progress.reset()
+        Logger.reset()
+        self.__start_and_finish_logging(start=True)
 
     def __preferred_schema_version_update_required(self) -> bool:
         psv = PreferredSchemaVersion(write=False)
