@@ -7,9 +7,33 @@ from git import Repo, IndexFile, Remote, Commit, GitCommandError, Head
 from typing import Tuple, Union
 
 from Scripts.Logger import Logger
-from Scripts.LocalRepo import LocalRepo
+from Scripts.LocalRepo import LocalRepo, GitRepoClone
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+
+
+class LocalRepoSetup(object):
+    DD_SCHEMA = 'Local DD Repo'
+    SYS_SCHEMA = 'System Schema Service'
+    DD_MIRROR_MASTER = 'Community DD Master'
+    DD_MIRROR_BRANCH = 'Community DD Milestone Branch'
+
+    def __init__(self, clones: dict[str, GitRepoClone]):
+        if len(clones) > 0:
+            self.__clones = clones
+        else:
+            self.__clones = {
+                self.DD_SCHEMA: GitRepoClone(self.DD_SCHEMA, Constants.SCHEMA_ROOT),
+                self.SYS_SCHEMA: GitRepoClone(self.SYS_SCHEMA),
+                self.DD_MIRROR_MASTER: GitRepoClone(self.DD_MIRROR_MASTER),
+                self.DD_MIRROR_BRANCH: GitRepoClone(self.DD_MIRROR_BRANCH)
+            }
+            if community := os.getenv('COMMUNITY_SCHEMA_REPO'):
+                self.__clones[self.DD_MIRROR_MASTER].set_path(community)
+
+    @property
+    def clones(self) -> dict[str, GitRepoClone]:
+        return self.__clones
 
 
 class TagInfo(object):
@@ -371,10 +395,12 @@ class TagComparator(object):
 
 
 class MilestoneSyncRepo(object):
+    SCHEMA_REG_RESOURCES = 'Schema Registration Resources'
 
-    def __init__(self, dir_path: str, branch_name: str):
+    def __init__(self, repo_name: str, dir_path: str, branch_name: str):
         """Initialize the milestone synchronization, connect to a git repo and create a branch."""
         Utility.milestone_status()
+        self.__is_schema_service = repo_name == LocalRepoSetup.SYS_SCHEMA
         self.__dir_path = dir_path
         self.url = None
         self.repo = None
@@ -391,8 +417,7 @@ class MilestoneSyncRepo(object):
         else:
             Logger.error_abort(f'Fatal error: {dir_path} is not connected to git.')
 
-    @staticmethod
-    def __all_actions() -> dict[str, list[list[str]]]:
+    def __all_actions(self) -> dict[str, list[list[str]]]:
         """The constant dictionary of 'what' with folder groups - all the items to synchronize."""
         actions = {'Schema Registration Resources':  [['SchemaRegistrationResources', 'shared-schemas', 'osdu']],
                    'Authoring Schemas':[['Authoring']],
@@ -423,8 +448,23 @@ class MilestoneSyncRepo(object):
         if self.previous_local_branch_name:
             self.__activate_branch(local_repo.repo, self.previous_local_branch_name)
 
-
     def synchronize_all(self):
+        if self.__is_schema_service:
+            self.__synchronize_all_schema_service()
+        else:
+            self.__synchronize_all_dd_mirror()
+
+    def __synchronize_all_schema_service(self):
+        """Perform a milestone synchronization from local schema (master) to schema service branch with 1 commit."""
+        local_repo = self.checkout_master_locally()
+        commit_id = local_repo.repo.active_branch.commit.hexsha
+        commit_msg = f'{self.SCHEMA_REG_RESOURCES} {Constants.MILESTONE_NEXT_NAME} DD schema repo commit {commit_id}'
+        src_path_set = self.__all_actions().get(self.SCHEMA_REG_RESOURCES, [[]])[0]
+        trg_path_set = ['deployments', 'shared-schemas', 'osdu']
+        self.__synchronize(src_path_set, trg_path_set)
+        self.repo.git.commit(m=commit_msg)
+
+    def __synchronize_all_dd_mirror(self):
         """Perform a milestone synchronization from local schema (master) to community branch with 7 commits."""
         local_repo = self.checkout_master_locally()
         all_actions = self.__all_actions()
@@ -433,27 +473,30 @@ class MilestoneSyncRepo(object):
             commit_msg = f'{label} {Constants.MILESTONE_NEXT_NAME} DD schema repo commit {commit_id}'
             print(commit_msg)
             for path_set in path_sets:
-                self.synchronize(path_set)
+                self.__synchronize(path_set)
             self.repo.git.commit(m=commit_msg)
 
-    def synchronize(self, dir_parts: list[str]) -> Tuple[int, int]:
+    def __synchronize(self, src_dir_parts: list[str], trg_parts=None) -> Tuple[int, int]:
         n_added = 0
         n_removed = 0
         to_commit = []
-        local_files = Utility.find_files(dir_parts, Constants.SCHEMA_ROOT, '*')
-        community_files = Utility.find_files(dir_parts, self.__dir_path, '*')
+        trg_dir_parts = trg_parts if isinstance(trg_parts, list) else src_dir_parts
+        src_root = str(os.path.join(Constants.SCHEMA_ROOT, *src_dir_parts))
+        trg_root = str(os.path.join(self.__dir_path, *trg_dir_parts))
+        local_files = Utility.find_files(src_dir_parts, Constants.SCHEMA_ROOT, '*')
+        community_files = Utility.find_files(trg_dir_parts, self.__dir_path, '*')
         for file in local_files:
-            if self.__copy_a_file(file, to_commit):
+            if self.__copy_a_file(file, src_root, trg_root, to_commit):
                 n_added += 1
         for file in community_files:
-            if self.__check_if_needs_removing(file):
+            if self.__check_if_needs_removing(file, src_root, trg_root):
                 n_removed += 1
         self.repo.index.add(to_commit)
         return n_added, n_removed
 
-    def __copy_a_file(self, path: str, to_commit: list[str]) -> bool:
-        rel_path = Utility.get_relative_path(path, Constants.SCHEMA_ROOT)
-        target_path = os.path.join(self.__dir_path, rel_path)
+    def __copy_a_file(self, path: str, src_root: str, trg_root: str, to_commit: list[str]) -> bool:
+        rel_path = Utility.get_relative_path(path, src_root)
+        target_path = os.path.join(trg_root, rel_path)
         if self.__is_ignored(target_path):
             return False
         add = not os.path.isfile(target_path)
@@ -474,9 +517,9 @@ class MilestoneSyncRepo(object):
             print(f'Milestone {Constants.MILESTONE_NEXT_NAME}: {what} {rel_path}')
         return add
 
-    def __check_if_needs_removing(self, community_path: str) -> bool:
-        rel_path = Utility.get_relative_path(community_path, self.__dir_path)
-        target_path = os.path.join(Constants.SCHEMA_ROOT, rel_path)
+    def __check_if_needs_removing(self, community_path: str, src_root: str, trg_root: str) -> bool:
+        rel_path = Utility.get_relative_path(community_path, trg_root)
+        target_path = os.path.join(src_root, rel_path)
         if target_path.endswith('.DS_Store'):  # MacOS artefact
             return False
         remove = not os.path.isfile(target_path)
@@ -495,7 +538,7 @@ class MilestoneSyncRepo(object):
         branch = None
         print(f'On {repo.working_dir}: Checking out "{branch_name}", previously: "{repo.active_branch.name}"')
         for b in repo.branches:
-            if b.name == branch_name:
+            if b.name.endswith(branch_name):
                 branch = b
                 break
         if not branch and branch_name != CommunityRepo.MASTER_BRANCH_NAME:
