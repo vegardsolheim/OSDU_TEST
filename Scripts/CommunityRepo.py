@@ -462,7 +462,8 @@ class MilestoneSyncRepo(object):
         src_path_set = self.__all_actions().get(self.SCHEMA_REG_RESOURCES, [[]])[0]
         trg_path_set = ['deployments', 'shared-schemas', 'osdu']
         self.__synchronize(src_path_set, trg_path_set)
-        self.repo.git.commit(m=commit_msg)
+        if self.repo.is_dirty():
+            self.repo.git.commit(m=commit_msg)
 
     def __synchronize_all_dd_mirror(self):
         """Perform a milestone synchronization from local schema (master) to community branch with 7 commits."""
@@ -474,7 +475,8 @@ class MilestoneSyncRepo(object):
             print(commit_msg)
             for path_set in path_sets:
                 self.__synchronize(path_set)
-            self.repo.git.commit(m=commit_msg)
+            if self.repo.is_dirty():
+                self.repo.git.commit(m=commit_msg)
 
     def __synchronize(self, src_dir_parts: list[str], trg_parts=None) -> Tuple[int, int]:
         n_added = 0
