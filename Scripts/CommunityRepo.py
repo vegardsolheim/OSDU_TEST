@@ -538,13 +538,17 @@ class MilestoneSyncRepo(object):
     @staticmethod
     def __activate_branch(repo: Repo, branch_name: str) -> Union[Head, None]:
         branch = None
-        print(f'On {repo.working_dir}: Checking out "{branch_name}", previously: "{repo.active_branch.name}"')
         for b in repo.branches:
-            if b.name.endswith(branch_name):
+            if (branch_name == CommunityRepo.MASTER_BRANCH_NAME and b.name == branch_name) or (
+                    branch_name != CommunityRepo.MASTER_BRANCH_NAME and b.name.endswith(branch_name)):
                 branch = b
                 break
+        b_name = f'existing "{branch}"' if branch is not None else f'new "{branch_name}"'
+        msg = f'On {repo.working_dir}: Checking out {b_name}, previously: "{repo.active_branch.name}"'
+        Logger.log_error_or_warning(msg, immediate=True)
         if not branch and branch_name != CommunityRepo.MASTER_BRANCH_NAME:
-            print(f'Created new branch "{branch_name}"')
+            msg = f'Created new branch "{branch_name}"'
+            Logger.log_error_or_warning(msg, immediate=True)
             branch = repo.create_head(branch_name)
         elif repo.is_dirty() and repo.active_branch.name != branch_name:
             Logger.error_abort(f'Error: The branch "{repo.active_branch.name}" has uncommitted changes.\n'
