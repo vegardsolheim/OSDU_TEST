@@ -89,8 +89,8 @@ class AllSchemaProperties(object):
                     '.tags.' in prefix or \
                     'data.ExpectedResults' in prefix or \
                     'data.JoltConfigurations' in prefix or \
-                    'data.ExtensionProperties' in prefix or \
-                    prefix.startswith('.ExtensionProperties') or \
+                    f'data.{Constants.EXTENSION_PROPERTIES}' in prefix or \
+                    prefix.startswith(f'.{Constants.EXTENSION_PROPERTIES}') or \
                     'Wgs84Coordinates.features[].properties' in prefix or \
                     'AsIngestedCoordinates.features[].properties' in prefix:
                 return
@@ -104,7 +104,7 @@ class AllSchemaProperties(object):
         array_sub = '\[([\d]*?)\]'
         for meta in self.meta:
             for name in meta.get('propertyNames', []):
-                if name.startswith('ExtensionProperties.'):
+                if name.startswith(f'{Constants.EXTENSION_PROPERTIES}.'):
                     continue
                 look_for = f'.{Constants.SYS_DATA}.{re.sub(array_sub, "[]", name)}'
                 if look_for not in self.all_properties:

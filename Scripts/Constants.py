@@ -18,6 +18,7 @@ class Constants(object):
     INTEGER = 'integer'
     NUMBER = 'number'
     BOOLEAN = 'boolean'
+    NONE_TYPE = 'none'
     ALL_OF = 'allOf'
     ONE_OF = 'oneOf'
     ANY_OF = 'anyOf'

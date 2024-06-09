@@ -37,10 +37,8 @@ class SchemaToIndexSchema(object):
 
     @staticmethod
     def __initialize_constants() -> bool:
-        if not SchemaToIndexSchema.__ENTITY_DEPENDENCIES:
-            SchemaToIndexSchema.__ENTITY_DEPENDENCIES = EntityDependencies().ENTITY_DEPENDENCIES
-        if not SchemaToIndexSchema.__REFERENCE_DATA_INDEX_SCHEMA:
-            SchemaToIndexSchema.__REFERENCE_DATA_INDEX_SCHEMA = SchemaToIndexSchema.__get_latest_reference_data_schema()
+        SchemaToIndexSchema.__ENTITY_DEPENDENCIES = EntityDependencies().ENTITY_DEPENDENCIES
+        SchemaToIndexSchema.__REFERENCE_DATA_INDEX_SCHEMA = SchemaToIndexSchema.__get_latest_reference_data_schema()
         if not SchemaToIndexSchema.__REFERENCE_DATA_INDEX_SCHEMA:
             Logger.log_error_or_warning(f'Error creating {os.path.basename(SchemaToIndexSchema.JSON_PATH)}. '
                                         f'No {SchemaToIndexSchema.__INDEX_SCHEMA} found.')
