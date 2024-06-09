@@ -229,7 +229,7 @@
               ]
             },
             "ColumnBasedTableTemplateID": {
-              "type": "object",
+              "type": "string",
               "title": "ID of the column based table template used",
               "description": "Description of column based table template usage",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ColumnBasedTableTemplate:[\\w\\-\\.\\:\\%]+:[0-9]*$",

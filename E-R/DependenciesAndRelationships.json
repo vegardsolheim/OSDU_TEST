@@ -450,6 +450,13 @@
         "targetEntity": "ColumnBasedTableType",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnBasedTableTemplateID",
+        "targetEntity": "ColumnBasedTableTemplate",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },
@@ -1986,6 +1993,14 @@
     "group": "abstract",
     "inherited_from": [],
     "kind": "osdu:wks:AbstractLegalTags:1.0.0",
+    "relations": []
+  },
+  "abstract--AbstractLocationUncertainty.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractLocationUncertainty",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractLocationUncertainty:1.0.0",
     "relations": []
   },
   "abstract--AbstractMaster.1.0.0": {
@@ -42413,6 +42428,13 @@
         "name": "ColumnBasedTableType",
         "targetEntity": "ColumnBasedTableType",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnBasedTableTemplateID",
+        "targetEntity": "ColumnBasedTableTemplate",
+        "targetGroup": "master-data",
         "type": "relation"
       }
     ]

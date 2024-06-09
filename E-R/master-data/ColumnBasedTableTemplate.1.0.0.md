@@ -210,6 +210,16 @@ Enter a meaningful description for ColumnBasedTableTemplate.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# ColumnBasedTableTemplate.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractColumnBasedTable.1.2.0](../abstract/AbstractColumnBasedTable.1.2.0.md) | ColumnBasedTableTemplateID | one |  |
+| Referred to by | [ColumnBasedTable.1.3.0](../work-product-component/ColumnBasedTable.1.3.0.md) | ColumnBasedTableTemplateID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # ColumnBasedTableTemplate.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

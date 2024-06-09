@@ -13,7 +13,7 @@ Changes between [osdu:wks:AbstractColumnBasedTable:1.1.0](../../../E-R/abstract/
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|ColumnBasedTableTemplateID<br> &rarr; [ColumnBasedTableTemplate](../../../E-R/master-data/ColumnBasedTableTemplate.1.0.0.md)|object|Column Based Table Template Id|(No description)|Added property|
+|ColumnBasedTableTemplateID<br> &rarr; [ColumnBasedTableTemplate](../../../E-R/master-data/ColumnBasedTableTemplate.1.0.0.md)|string|ID of the column based table template used|Description of column based table template usage|Added property|
 
 [Back to TOC](#TOC)
 

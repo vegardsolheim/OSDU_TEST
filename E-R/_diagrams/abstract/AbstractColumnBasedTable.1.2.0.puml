@@ -27,6 +27,8 @@ skinparam class {
 package "AbstractColumnBasedTable Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractColumnBasedTable</size>" as AbstractColumnBasedTable <<abstract>>
+class "ColumnBasedTableTemplate" <<master-data>>
+"AbstractColumnBasedTable" --> "1" "ColumnBasedTableTemplate" : "ColumnBasedTableTemplateID"
 
 class "Reference Data Relationships" <<reference-data>> {
 "ColumnBasedTableType" → ColumnBasedTableType

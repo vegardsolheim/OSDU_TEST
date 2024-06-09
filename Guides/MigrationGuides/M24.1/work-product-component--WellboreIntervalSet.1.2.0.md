@@ -13,7 +13,7 @@ Changes between [osdu:wks:work-product-component--WellboreIntervalSet:1.2.0](../
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.IntervalProperties.ColumnBasedTableTemplateID<br> &rarr; [ColumnBasedTableTemplate](../../../E-R/master-data/ColumnBasedTableTemplate.1.0.0.md)|object|Column Based Table Template Id|(No description)|Added property|
+|data.IntervalProperties.ColumnBasedTableTemplateID<br> &rarr; [ColumnBasedTableTemplate](../../../E-R/master-data/ColumnBasedTableTemplate.1.0.0.md)|string|ID of the column based table template used|Description of column based table template usage|Added property|
 
 [Back to TOC](#TOC)
 

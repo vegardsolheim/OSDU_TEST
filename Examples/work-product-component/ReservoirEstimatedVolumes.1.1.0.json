@@ -407,7 +407,7 @@
         }
       ],
       "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:Facies:",
-      "ColumnBasedTableTemplateID": {}
+      "ColumnBasedTableTemplateID": "namespace:master-data--ColumnBasedTableTemplate:SomeUniqueColumnBasedTableTemplateID:"
     },
     "ExtensionProperties": {}
   }
