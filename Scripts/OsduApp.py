@@ -9,6 +9,7 @@ import datetime
 from tzlocal import get_localzone
 from git import GitCommandError
 from typing import Union
+import webbrowser
 
 from Scripts.ProposalGenerator import ProposalGenerator, Arguments
 from Scripts.Constants import Constants
@@ -1301,6 +1302,9 @@ class OsduApp(wx.Frame):
         SchemaServiceBootstrapper(arguments)
 
     def __create_milestone(self, mid):
+        doc_url = ('https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/'
+                   '705-milestone-automation/_doc/MilestonePublishProcedure.md?ref_type=heads#milestone-instructions')
+        webbrowser.open(doc_url, new=0, autoraise=True)
         paired_repo = PairedRepos()
         local_repo_setup = paired_repo.get_local_repo_setup()
         with LocalRepoSelector(self.panel, local_repo_setup) as dlg:
