@@ -561,6 +561,7 @@ class MilestoneSyncRepo(object):
 
     @staticmethod
     def __activate_branch(repo: Repo, branch_name: str) -> Union[Head, None]:
+        remote_branch = False
         branch = None
         print(f'...Looking for branch with "{branch_name}" as part of the name...')
         for b in repo.branches:
@@ -569,7 +570,19 @@ class MilestoneSyncRepo(object):
                     branch_name != CommunityRepo.MASTER_BRANCH_NAME and b.name.endswith(branch_name)):
                 branch = b
                 break
-        b_name = f'existing "{branch}"' if branch is not None else f'new "{branch_name}"'
+        if not branch:
+            for remote in repo.remotes:
+                for b in remote.refs:
+                    if (branch_name == CommunityRepo.MASTER_BRANCH_NAME and b.name == branch_name) or (
+                            branch_name != CommunityRepo.MASTER_BRANCH_NAME and b.name.endswith(branch_name)):
+                        branch = b
+                        branch_name = b.name.split('/')[-1]
+                        remote_branch = True
+                        break
+                if branch:
+                    break
+        local_or_remote = 'remote' if remote_branch else 'local'
+        b_name = f'existing {local_or_remote} "{branch_name}"' if branch is not None else f'new "{branch_name}"'
         msg = f'On {repo.working_dir}: Checking out {b_name}, previously: "{repo.active_branch.name}"'
         Logger.log_error_or_warning(msg, immediate=True)
         if not branch and branch_name != CommunityRepo.MASTER_BRANCH_NAME:
@@ -581,5 +594,9 @@ class MilestoneSyncRepo(object):
                                f'Please commit or shelve the changes.')
             return None
         if branch:
-            branch.checkout()
+            if remote_branch:
+                repo.git.checkout('-b', branch_name, branch.name)  # local branch didn't exist, checkout remote
+                branch = repo.active_branch  # take the local one
+            else:
+                branch.checkout()  # local branch, just checkout
         return branch
