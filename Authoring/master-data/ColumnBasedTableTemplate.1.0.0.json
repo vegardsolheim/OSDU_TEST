@@ -1,0 +1,55 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/ColumnBasedTableTemplate.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ColumnBasedTableTemplate",
+  "description": "Enter a meaningful description for ColumnBasedTableTemplate.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string"
+        },
+        "KeyColumns": {
+          "type": "array",
+          "title": "Key columns",
+          "description": "A column whose values are considered as keys/indices. Do not use this attribute if you want to follow a given ColumnBasedTableType.",
+          "items": {
+            "$ref": "../abstract/AbstractReferencePropertyType.1.1.0.json"
+          }
+        },
+        "Columns": {
+          "type": "array",
+          "title": "Common columns",
+          "description": "A common column storing values of a particular property kind. Do not use this attribute if you want to follow a given ColumnBasedTableType.",
+          "items": {
+            "$ref": "../abstract/AbstractReferencePropertyType.1.1.0.json"
+          }
+        }
+      }
+    }
+  ]
+}

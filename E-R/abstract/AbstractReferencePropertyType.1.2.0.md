@@ -73,8 +73,12 @@ The purpose of this schema is best understood in the context of a columnar datas
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractColumnBasedTable.1.1.0](AbstractColumnBasedTable.1.1.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [AbstractColumnBasedTable.1.1.0](AbstractColumnBasedTable.1.1.0.md) | Columns[] | many (as array) |  |
+| Included by | [AbstractColumnBasedTable.1.2.0](AbstractColumnBasedTable.1.2.0.md) | KeyColumns[] | many (as array) |  |
+| Included by | [AbstractColumnBasedTable.1.2.0](AbstractColumnBasedTable.1.2.0.md) | Columns[] | many (as array) |  |
 | Included by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | Columns[] | many (as array) |  |
+| Included by | [ColumnBasedTable.1.3.0](../work-product-component/ColumnBasedTable.1.3.0.md) | KeyColumns[] | many (as array) |  |
+| Included by | [ColumnBasedTable.1.3.0](../work-product-component/ColumnBasedTable.1.3.0.md) | Columns[] | many (as array) |  |
 | Included by | [ColumnBasedTableType.1.1.0](../reference-data/ColumnBasedTableType.1.1.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [ColumnBasedTableType.1.1.0](../reference-data/ColumnBasedTableType.1.1.0.md) | Columns[] | many (as array) |  |
 | Included by | [GeoLabelType.1.0.0](../reference-data/GeoLabelType.1.0.0.md) | allOf | one |  |
