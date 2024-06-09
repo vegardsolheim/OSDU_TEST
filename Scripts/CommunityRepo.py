@@ -35,6 +35,23 @@ class LocalRepoSetup(object):
     def clones(self) -> dict[str, GitRepoClone]:
         return self.__clones
 
+    @staticmethod
+    def issue_and_branch_name(repo_name: str) -> Tuple[str, str, str]:
+        Utility.milestone_status()
+        m_name = Constants.MILESTONE_NEXT_NAME.replace('.', '-').lower()
+        m_tag = Constants.MILESTONE_NEXT_TAG.replace('.', '-').lower()
+        if repo_name == LocalRepoSetup.SYS_SCHEMA:
+            branch_name = f'osdu-dd-delivery-{m_name}-{m_tag}'
+            issue_name = f'OSDU-DD-Delivery-{Constants.MILESTONE_NEXT_NAME} ({Constants.MILESTONE_NEXT_TAG})'
+            issue_description = (f'- [ ] Update to the {Constants.MILESTONE_NEXT_NAME}'
+                                 f' deliverables from OSDU Data Definitions.')
+        else:
+            branch_name = f'publish-dd-{m_name}-{m_tag}'
+            issue_name = f'Publish DD-{Constants.MILESTONE_NEXT_NAME} ({Constants.MILESTONE_NEXT_TAG})'
+            issue_description = (f'- [ ] publish the {Constants.MILESTONE_NEXT_NAME}'
+                                 f' content delivered by OSDU Data Definition.')
+        return issue_name, issue_description, branch_name
+
 
 class TagInfo(object):
     __TAG_PATTERN_RE = re.compile('^v([0-9]+)\\.([0-9]+)\\.([0-9]+\\.?[0-9]?)$')
@@ -410,6 +427,12 @@ class MilestoneSyncRepo(object):
         if self.ok:
             self.repo = Repo(dir_path)
             remote = Remote(self.repo, 'origin')
+            try:
+                Logger.log_error_or_warning(f'Fetching {dir_path}', immediate=True)
+                remote.fetch()
+                Logger.log_error_or_warning(f'Fetching {dir_path} finished.', immediate=True)
+            except GitCommandError as err:
+                print(err)
             for item in remote.urls:
                 self.url = LocalRepo.remove_credentials(item)
                 break
@@ -417,7 +440,8 @@ class MilestoneSyncRepo(object):
         else:
             Logger.error_abort(f'Fatal error: {dir_path} is not connected to git.')
 
-    def __all_actions(self) -> dict[str, list[list[str]]]:
+    @staticmethod
+    def __all_actions() -> dict[str, list[list[str]]]:
         """The constant dictionary of 'what' with folder groups - all the items to synchronize."""
         actions = {'Schema Registration Resources':  [['SchemaRegistrationResources', 'shared-schemas', 'osdu']],
                    'Authoring Schemas':[['Authoring']],
@@ -538,7 +562,9 @@ class MilestoneSyncRepo(object):
     @staticmethod
     def __activate_branch(repo: Repo, branch_name: str) -> Union[Head, None]:
         branch = None
+        print(f'...Looking for branch with "{branch_name}" as part of the name...')
         for b in repo.branches:
+            print(f'...Checking branch {b.name}')
             if (branch_name == CommunityRepo.MASTER_BRANCH_NAME and b.name == branch_name) or (
                     branch_name != CommunityRepo.MASTER_BRANCH_NAME and b.name.endswith(branch_name)):
                 branch = b

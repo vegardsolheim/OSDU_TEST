@@ -183,7 +183,7 @@ class LocalRepoSelector(wx.Dialog):
     def __init__(self, parent: wx.Panel, local_clone_setup: LocalRepoSetup):
         self.__clones = local_clone_setup.clones
         title = 'Local git Repos required to create a Milestone'
-        size = wx.Size(800, 500)
+        size = wx.Size(900, 600)
         super().__init__(parent=parent, title=title,
                          size=size,
                          style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
@@ -203,6 +203,7 @@ class LocalRepoSelector(wx.Dialog):
         self.texts = []
         fixed = [LocalRepoSetup.DD_SCHEMA, LocalRepoSetup.DD_MIRROR_MASTER]
         tb_size = wx.Size(300, 80)
+        ib_size = wx.Size(300, 40)
         for name, clone in self.__clones.items():
             bs = wx.BoxSizer(wx.HORIZONTAL)
             if name in fixed:
@@ -217,6 +218,20 @@ class LocalRepoSelector(wx.Dialog):
             self.texts.append(text_ctrl)
             bs.Add(text_ctrl, 2, wx.EXPAND | wx.ALL, 5)
             panel_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        for name in [LocalRepoSetup.SYS_SCHEMA, LocalRepoSetup.DD_MIRROR_BRANCH]:
+            issue_name, issue_description, _ = LocalRepoSetup.issue_and_branch_name(name)
+            text = f'Issue name: {issue_name}\nIssue Description: {issue_description}'
+            bs = wx.BoxSizer(wx.HORIZONTAL)
+            label = name if name == LocalRepoSetup.SYS_SCHEMA else name.replace(' Milestone Branch', '')
+            button = wx.Button(self.panel, label=f'Create Issue {label}', size=s)
+            button.Bind(wx.EVT_BUTTON, self.__on_issue_select)
+            bs.Add(button, 1, wx.EXPAND | wx.ALL, 5)
+            text_ctrl = wx.TextCtrl(self.panel, id=-1, value=text, pos=wx.DefaultPosition, size=ib_size,
+                                    style=wx.SUNKEN_BORDER | wx.TE_READONLY | wx.TE_MULTILINE)
+            self.texts.append(text_ctrl)
+            bs.Add(text_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+            panel_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
         self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
         self.panel.SetSizer(panel_sizer)
         self.sizer.Add(self.sizerB, border=5, flag=wx.ALIGN_RIGHT | wx.ALL)
@@ -226,6 +241,14 @@ class LocalRepoSelector(wx.Dialog):
         for i, btn in enumerate(self.buttons):
             if event.EventObject == btn:
                 self.__repo_path_selector(event.EventObject.LabelText)
+
+    def __on_issue_select(self, event):
+        name = event.EventObject.LabelText
+        if name.endswith(LocalRepoSetup.SYS_SCHEMA):
+            url = 'https://community.opengroup.org/osdu/platform/system/schema-service/-/issues/new'
+        else:
+            url = 'https://community.opengroup.org/osdu/data/data-definitions/-/issues/new'
+        webbrowser.open(url, new=0, autoraise=True)
 
     def __repo_path_selector(self, clone_name: str):
         with wx.DirDialog(self, f'Select Path for {clone_name}') as fileDialog:
@@ -1037,12 +1060,7 @@ class OsduApp(wx.Frame):
         repo_ok = LocalRepoSelector.validate_named_repo(repo_name, repo)
         if repo_ok:
             msg = ''
-            m_name = Constants.MILESTONE_NEXT_NAME.replace('.', '-').lower()
-            m_tag = Constants.MILESTONE_NEXT_TAG.replace('.', '-').lower()
-            if repo_name == LocalRepoSetup.SYS_SCHEMA:
-                branch_name = f'osdu-dd-delivery-{m_name}-{m_tag}'
-            else:
-                branch_name = f'publish-dd-{m_name}-{m_tag}'
+            _, _, branch_name = LocalRepoSetup.issue_and_branch_name(repo_name)
             self.milestone_sync_repo = MilestoneSyncRepo(repo_name, pathname, branch_name)
         else:
             msg = f"The repository {LocalRepoSetup.DD_MIRROR_BRANCH} doesn't seem to be correct."
