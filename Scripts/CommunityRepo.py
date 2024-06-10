@@ -565,7 +565,6 @@ class MilestoneSyncRepo(object):
         branch = None
         print(f'...Looking for branch with "{branch_name}" as part of the name...')
         for b in repo.branches:
-            print(f'...Checking branch {b.name}')
             if (branch_name == CommunityRepo.MASTER_BRANCH_NAME and b.name == branch_name) or (
                     branch_name != CommunityRepo.MASTER_BRANCH_NAME and b.name.endswith(branch_name)):
                 branch = b
@@ -588,16 +587,27 @@ class MilestoneSyncRepo(object):
         if not branch and branch_name != CommunityRepo.MASTER_BRANCH_NAME:
             msg = f'Created new branch "{branch_name}"'
             Logger.log_error_or_warning(msg, immediate=True)
-            repo.git.checkout('-b', branch_name, 'origin/master')  # local branch didn't exist, checkout remote master
-            branch = repo.active_branch  # take the local one
+            # local branch didn't exist, checkout remote master
+            branch = MilestoneSyncRepo.__checkout_a_named_branch(repo, branch_name, 'origin/master')
         elif repo.is_dirty() and repo.active_branch.name != branch_name:
             Logger.error_abort(f'Error: The branch "{repo.active_branch.name}" has uncommitted changes.\n'
                                f'Please commit or shelve the changes.')
             return None
         if branch:
             if remote_branch:
-                repo.git.checkout('-b', branch_name, branch.name)  # local branch didn't exist, checkout remote
-                branch = repo.active_branch  # take the local one
+                # local branch didn't exist, checkout remote
+                branch = MilestoneSyncRepo.__checkout_a_named_branch(repo, branch_name, branch.name)
             else:
                 branch.checkout()  # local branch, just checkout
         return branch
+
+    @staticmethod
+    def __checkout_a_named_branch(repo: Repo, new_branch_name: str, source_branch_name: str) -> Union[Head, None]:
+        try:
+            repo.git.checkout('-b', new_branch_name, source_branch_name)
+            branch = repo.active_branch  # take the local one
+            return branch
+        except GitCommandError as err:
+            Logger.error_abort(f'Error: The branch checkout "{new_branch_name}" failed.\n'
+                               f'{str(err)}')
+            return None

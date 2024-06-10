@@ -220,7 +220,7 @@ class LocalRepoSelector(wx.Dialog):
             panel_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
         for name in [LocalRepoSetup.SYS_SCHEMA, LocalRepoSetup.DD_MIRROR_BRANCH]:
             issue_name, issue_description, _ = LocalRepoSetup.issue_and_branch_name(name)
-            text = f'Issue name: {issue_name}\nIssue Description: {issue_description}'
+            text = f'Issue Title: {issue_name}\nIssue Description: {issue_description}'
             bs = wx.BoxSizer(wx.HORIZONTAL)
             label = name if name == LocalRepoSetup.SYS_SCHEMA else name.replace(' Milestone Branch', '')
             button = wx.Button(self.panel, label=f'Create Issue {label}', size=s)
@@ -1320,8 +1320,8 @@ class OsduApp(wx.Frame):
         SchemaServiceBootstrapper(arguments)
 
     def __create_milestone(self, mid):
-        doc_url = ('https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/'
-                   '705-milestone-automation/_doc/MilestonePublishProcedure.md?ref_type=heads#milestone-instructions')
+        doc_url = ('https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/'
+                   '_doc/MilestonePublishProcedure.md#milestone-instructions')
         webbrowser.open(doc_url, new=0, autoraise=True)
         paired_repo = PairedRepos()
         local_repo_setup = paired_repo.get_local_repo_setup()
