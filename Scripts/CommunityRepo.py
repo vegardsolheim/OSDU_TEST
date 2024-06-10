@@ -588,7 +588,8 @@ class MilestoneSyncRepo(object):
         if not branch and branch_name != CommunityRepo.MASTER_BRANCH_NAME:
             msg = f'Created new branch "{branch_name}"'
             Logger.log_error_or_warning(msg, immediate=True)
-            branch = repo.create_head(branch_name)
+            repo.git.checkout('-b', branch_name, 'origin/master')  # local branch didn't exist, checkout remote master
+            branch = repo.active_branch  # take the local one
         elif repo.is_dirty() and repo.active_branch.name != branch_name:
             Logger.error_abort(f'Error: The branch "{repo.active_branch.name}" has uncommitted changes.\n'
                                f'Please commit or shelve the changes.')
