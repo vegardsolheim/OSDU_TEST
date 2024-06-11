@@ -106,7 +106,7 @@ used in the subsequent commits to the 'System Schema Service' repo and 'Communit
 
 ## OK the Local Git Repo selector. 
 
-1. This will start the process
+1. This will start the process (M24.1 is just the Milestone example)
     1. 'System Schema Service'
         1. Activate the selected milestone branch for the 'System Schema Service'.
         2. Synchronize content to `deployments/shared-schemas/osdu`.
