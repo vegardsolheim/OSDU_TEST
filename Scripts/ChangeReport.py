@@ -730,7 +730,8 @@ class ChangeReport(object):
         load_seq = Utility.load_json(path)
         for item in load_seq:
             kind = item.get(Constants.SYS_KIND).replace(self.AUTHORITY_VARIABLE, Constants.DEFAULT_KIND_AUTHORITY)
-            path = str(os.path.join(ChangeReport.COMMUNITY, Constants.LOAD_PATH[0], item.get('relativePath')))
+            path = str(os.path.join(ChangeReport.COMMUNITY, Constants.LOAD_PATH[0],
+                                    item.get(Constants.LOAD_RELATIVE_PATH)))
             if os.path.isfile(path):
                 self.baseline_schemas[kind] = path
 

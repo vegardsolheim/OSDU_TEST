@@ -2,139 +2,167 @@
 
 [[_TOC_]]
 
-# Milestone Instructions
-
-Publish a Data Definitions Milestone 
-
-## 1. Create a Schema service issue (Community GitLab, Schema Service)
-
-The Schema service repository is located at https://community.opengroup.org/osdu/platform/system/schema-service/-/tree/master.
-
-1. The standard title for the issue is `OSDU-DD-Delivery-M{{n}} (v0.{{n+3}}.0)`, where n is the milestone number (example for M22: `OSDU-DD-Delivery-M22 (v0.25.0`)). Create the issue here, by pressing New issue (top right).
-    1. The issue description is standard "`- [ ] Update to the M{{n}} deliverables from OSDU Data Definitions`", which is checked, when the resources are pushed to the branch.
-2. Once created, "Create merge request" on the issue page.
-
-[Back to TOC](#TOC)
-
-## 2. Create a data-definitions Community Mirror issue (Community GitLab)
-
-The Data Definitions community mirror repository is located at https://community.opengroup.org/osdu/data/data-definitions.
-
-1. The standard title for the issue is `Publish DD M{{n}} v0.{{n+3}}.0` where n is the milestone number (example for M22: `Publish DD M22 v0.25.0`). Create the issue here, by pressing New issue (top right).
-    1. The issue description is "`- [ ] publish the M{{n}} content delivered by OSDU Data Definition`", which is checked, when the resources are pushed to the branch.
-2. Once created, "Create merge request" on the issue page.
-
-[Back to TOC](#TOC)
-
-## 3. Preparations (Member GitLab)
+# Preparations (Member GitLab)
 
 The member GitLab is located at https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master.
 
 Typically, after the latest schema/reference value list change, create and checkout a new branch from master:
 
-1. In the OsduSchemaComposer, run Functions → Update PreferredSchemaVersions.1.0.0 with defaults. This updates the
-   reference value list osdu:wks:reference-data—PreferredSchemaVersions:1.0.0 - setting all to the latest version.
-    1. commit this workbook and
-    2. re-generate Reference Values and Documentation; add potentially new files
-    3. commit/push
-    4. merge with master branch
-2. Checkout master branch (**_but don't commit the changes_**)
-    1. Run OsduSchemaComposer Run Schema Generation,  full suite. 
-       1. documentation pages refer to absolute URLs to the proposal workbooks on the member GitLab.
-       2. The links to proposal workbooks are changed to absolute URLs to the Member GitLab (instead of relative file paths).
-       3. The links to schema deployment resources SchemaRegistrationResources are changed to relative file paths.
-       4. The latest `E-R/_ChangeReports/ChangeReport-yyyy-mm-dd.md` is updated with the commit SHA and the committer.
-          Use the commit SHA in the commit descriptions to the Schema service and data-definitions community repo; example for M23.0:<br>
-          > |Reference Information|Community Repository|Branch|
-          > |----|----|----|
-          > |Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-          > |Last updated|2023-11-24 19:11:02+00:00|2024-02-02 13:51:20+00:00|
-          > |Last changed by|Thomas Gehrmann [slb]|Thomas Gehrmann [slb]|
-          > |Commit SHA|45bc5bea03e7c15b0afa71f7ab635bc141e05974|7fbdebb7ffcfb7afdd9d98d1d20ac13fde182fb6|
-    2. Clear the folder/sub-folders in the local schema repo `./SchemaRegistrationResources` .
-    3. In the OsduSchemaComposer run Functions → Create Bootstrap Resources. This updates the bootstrap resources needed for
-       updating the Schema service.
-    4. After this the repo content is ready to be published.
+1. Prepare a thorough re-generation (as it would be enforced during the milestone generation).
+   1. Enable the 'Re-parse ProposalWorkbooks' checkbox.
+   2. Disable the 'Proposal parsing is speculative' checkbox; this will remove any Pending properties (review mistakes).
+      Re-creating the schemas should not cause any schemas to change under [Authoring](../Authoring)
+      and [Generated](../Generated) folders.
+   3. Enable 'Validate WorkedExamples' and 'Create auto-generated examples' checkboxes.
+   4. Enable 'Run Integrity Tests on Reference Value Manifests'
+   5. Disable 'Skip E-R diagram' and 'Only md new in milestone' checkboxes
+   6. Enable all 6 Generation steps
+      1. Run Schema Generation
+      2. Reference Values
+      3. Examples
+      4. Documentation
+      5. Guides/JSON Injection
+      6. Schema Upgrades
+   7. There should be no Errors or warnings. If there are, address them and re-run step 6. 
+2. Are all master-data and work-product-component entities included in the domain assignment?
+   1. During the Schema Generation, no reports like this should occur:<br>
+      Warning: Missing Domain Assignment in __doc/_Domain/Domains-and-datatypes-Registry.csv for...
+   2. In such cases, please review the [procedure to complete the domain assignment](./_Domain/README.md).
+   3. Commit the changed resources.
+3. In the OsduSchemaComposer, run
+    1. Functions → Update AllReferenceValues.xlsx and AllEntitiesProperties.xlsx.
+    2. Functions → Update PreferredSchemaVersions.1 with defaults. This updates the
+       reference value list manifest for osdu:wks:reference-data—PreferredSchemaVersions:1.0.0 - setting all records to
+       the latest version.
+    3. If any of the workbooks
+       [AllEntitiesProperties.xlsx](../E-R/AllEntitiesProperties.xlsx), [AllReferenceValues.xlsx](../ReferenceValues/Manifests/AllReferenceValues.xlsx)
+       and [PreferredSchemaVersions.1.xlsx](../ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx) changed, commit
+       them and
+    4. using OsduSchemaComposer.py, re-generate Reference Values and Documentation; add potentially new files
+    5. commit/push
+    6. merge with master branch
+4. All worked examples and Schema Usage Guide should refer to the highest schema version for any entities.
+    1. Invoke Functions &rarr; Rework WorkedExample JSON and markdown using superseded entities
+       * Check the changed files after running this function to avoid unwanted changes.  
+    2. using OsduSchemaComposer.py, re-run the 
+       1. Documentation generation step
+       2. Guides/JSON Injection
+5. Update upgrade resources
+    1. This can update resources, which in turn require an update of the reference values. 
+    2. If so, repeat
+       1. using OsduSchemaComposer.py, re-generate Reference Values and Documentation; add potentially new files
+       2. commit/push
+       3. merge with master branch
 
 [Back to TOC](#TOC)
 
-## 4. Copy to Schema Service Bootstrap Resources
+# Milestone Instructions
 
-It is important to execute this step before publishing the full schema definition (step 5.) because the incremental
-schema registration resources need to be computed against the latest published milestone. The target location in the 
-Schema Service repo ([repository URL](https://community.opengroup.org/osdu/platform/system/schema-service)) is 
-[this folder](https://community.opengroup.org/osdu/platform/system/schema-service/-/tree/master/deployments/shared-schemas): 
+To publish a Data Definitions Milestone, invoke Functions &rarr; Prepare Milestone Publishing. This opens a modal selector:
 
-1. Checkout the branch created in step 1.
-2. Copy from the schema repo ./SchemaRegistrationResources/shared-schemas/osdu to the Schema service repo
-   ./deployments/shared-schemas and select ‘overwrite all’.
-    1. The majority of files should stay unchanged, only schemas previously in DEVELOPMENT can be overwritten/changed. 
-    2. The complete load sequence ./deployments/shared-schemas/osdu/load_sequence.1.0.0.json is changed.
-    3. Add the new files to the repository (new schemas and one new incremental load sequence).
-3. Commit and push.
-4. Create a Merge request for the Schema Service branch. Note that the build is immediately failing on the branch - a
-   trusted branch has to be created by a privileged role.
-5. Notify reviewers. 
+![LocalGitRepoSelector](./_illustrations/LocalGitRepoSelector.png)
 
-[Back to TOC](#TOC)
+Some controls repeat the basic OsduSchemaComposer settings, others allow the selection of local git repository clones:
 
-## 5. Copy to Community data-definitions Repo
+|            Button/Label            | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+|:----------------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|           Local DD Repo            | The current working repository for the OsduSchemaComposer. This repo is connected to the [Data Definitions Member GitLab](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git).                                                                                                                                                                                                                                                                                   |
+|       System Schema Service        | The button opens a directory selector; select the location of the Schema Service clone.<br>If this is not available yet, run the following command:<br>`git clone https://community.opengroup.org/osdu/platform/system/schema-service.git <target_dir>`<br>`cd <target_dir>`<br>(when using a personal access token) `git remote set-url origin https://<username>:<personal-access-token>@community.opengroup.org/osdu/platform/system/schema-service.git` <br>`git fetch`                     |
+|        Community DD Master         | This repo should already be defined in the main OsduSchemaComposer window. It **_must_** be set to the master branch and **_must_** be updated to the latest state of the remote.                                                                                                                                                                                                                                                                                                               |                                                                                                                                                                                                                                                                                                                    |
+|   Community DD Milestone Branch    | The button opens a directory selector; select the location of the Schema Service clone.<br>If this is not available yet, run the following command:<br>`git clone https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git <target_dir>`<br>`cd <target_dir>`<br>(when using a personal access token) `git remote set-url origin https://<username>:<personal-access-token>@gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git` <br>`git fetch` |
+| Create Issue System Schema Service | The button launches the [create 'New Issue'](https://community.opengroup.org/osdu/platform/system/schema-service/-/issues/new) window for the Schema service repo. Issue Title and Issue Description are prepared for copy/paste. <br>Once an issue is created, select "Create merge request" with option "Create branch", which creates a branch associated to the issue, automatically closing the issue on merge.                                                                            |
+|     Create Issue Community DD      | The button launches the [create 'New Issue'](https://community.opengroup.org/osdu/data/data-definitions/-/issues/new) window for the Community DD Mirror site. Issue Title and Issue Description are prepared for copy/paste. <br>Once an issue is created, select "Create merge request" with option "Create branch", which creates a branch associated to the issue, automatically closing the issue on merge.                                                                                 
 
-Always copy from the member GitLab schema repo to the community data-definitions repo.
-It is good practice to chunk the copy operations in multiple commits. I use the following commit descriptions:
+## Local Repository Notes
 
-`<item>: M{{n}} DD schema repo commit {{commit-SHA}}` 
-
-with item of the list below, `{{n}}` as milestone number and `{{commit-SHA}}` from the member GitLab schema repo, see
-above. This lets us refer back to the exact state of the schema repo source. The list of items with schema repo folders
-in parentheses, target same relative location:
-
-1. "Schema Registration Resources" (`SchemaRegistrationResources`)
-2. "Authoring schemas" (`Authoring` )
-3. "Generated schemas" (`Generated`)
-4. "Examples, WorkedExamples" (`Examples`)
-5. "E-R and Documentation" (`E-R`)
-6. More selective copy for "Reference Data" <br>**Note:** _from M23.1 v0.26.1 on only the major version is encoded in the
-   reference value workbooks and manifests. It is important to remove stale files, which are not/no longer in used. This
-   can happen when reference value lists are taken over by PPDM. Then such reference value lists become downloadable
-   from PPDM and are no longer kept with OSDU. This requires manual file removal._
-    1. `ReferenceValues/Authoring` 
-    2. `ReferenceValues/ChangeLogs` 
-    3. `ReferenceValues/Manifests` 
-    4. `ReferenceValues/Published` 
-    5. in `ReferenceValues/Resources`  only the ReferenceValues/Resources/IOGP/OSDU/CRS_CT_EBCRS_list_OSDU.xlsx if it was
-       changed
-
-For pushing it is required to use this command:
-
-```shell
-git push -o ignoreSecrets 
-```
-
-Reason: there are example checksums in the JSON files, which are mistaken as secrets - there are no secrets in the schemas, examples or documentation.
+* Both, the 'System Schema Service' and the 'Community DD Milestone Branch' must refer to locally cloned git
+  repositories.
+* 'Community DD Milestone Branch' and 'Community DD Master' **_must not_** refer to the same directory.
+    * 'Community DD Master' serves as the official reference for earlier milestones.
+    * 'Community DD Milestone Branch' will be used to stage the new milestone snapshot.
+* The 'System Schema Service' repo uses the 'Community DD Master' SchemaRegistrationResources/shared-schemas/osdu as
+  earlier milestone reference (content is the same).
 
 [Back to TOC](#TOC)
 
-## 6. Merge the milestone branch (Community GitLab)
+## Steps after Repo Selection prior to OK
 
+This will be executed automatically. The last commit of the Local DD Repo is determined as variable {{commit-SHA}} and
+used in the subsequent commits to the 'System Schema Service' repo and 'Community DD Milestone Branch' repo.
+
+1. Create a [Schema service issue](https://community.opengroup.org/osdu/platform/system/schema-service/-/issues/new) (
+   Community GitLab, Schema Service)
+    1. Copy the proposed Title and paste it into the required Title field.
+    2. Copy the proposed Description and paste it into the required Description field.
+    3. Once created, "Create merge request" on the issue page, "Create branch" as proposed.
+2. Create a
+   data-definitions [Community Mirror issue](https://community.opengroup.org/osdu/data/data-definitions/-/issues/new) (
+   Community GitLab)
+    1. Copy the proposed Title and paste it into the required Title field.
+    2. Copy the proposed Description and paste it into the required Description field.
+    3. Once created, "Create merge request" on the issue page, "Create branch" as proposed.
+
+[Back to TOC](#TOC)
+
+## OK the Local Git Repo selector. 
+
+1. This will start the process (M24.1 is just the Milestone example)
+    1. 'System Schema Service'
+        1. Activate the selected milestone branch for the 'System Schema Service'.
+        2. Synchronize content to `deployments/shared-schemas/osdu`.
+        3. Commit 'Schema Registration Resources M24.1 DD schema repo commit {{commit-SHA}}'
+    2. 'Community DD Milestone Branch'
+        1. Activate the selected milestone branch for the 'Community DD Milestone Branch'.
+        2. Checkout 'master' on the 'Local DD Repo'.
+            1. If the previously active branch had uncommitted changes, this will fail. Commit or shelve the changes.
+        3. The script will preset the checkboxes for full regeneration and
+        4. Automatically 'Run Schema Generation'.
+        5. If there are changed reference value workbooks, the milestone generation will abort.
+            1. In such a case, open a new branch on the working 'Local DD Repo' and re-run 'Run Schema Generation' there
+               until no more local changes occur.
+            2. Follow the [Preparations (Member GitLab)](#preparations-member-gitlab)
+        6. If all succeeds, the synchronisation starts. 7 commits are created:
+            1. Schema Registration Resources M24.1 DD schema repo commit {{commit-SHA}}
+            2. Authoring Schemas M24.1 DD schema repo commit {{commit-SHA}}
+            3. Generated Schemas M24.1 DD schema repo commit {{commit-SHA}}
+            4. Examples, WorkedExamples M24.1 DD schema repo commit {{commit-SHA}}
+            5. E-R and Documentation M24.1 DD schema repo commit {{commit-SHA}}
+            6. Reference Data M24.1 DD schema repo commit {{commit-SHA}}
+            7. Usage Guide M24.1 DD schema repo commit {{commit-SHA}}
+2. On success
+    1. Open the local 'System Schema Service' repo and inspect the changes in the commit compared to the master branch.
+       The IDE will typically offer a view of the changed files. Look out for unexpected changes.
+    2. Open the local 'Community DD Milestone Branch' repo and inspect the changes in the 6 commits compared to the
+       master branch. The IDE will typically offer a view of the changed files. Look out for unexpected changes.
+    3. If no suspicious changes are detected, push the local commits to the remote branches.
+    4. Create merge requests on the remote repositories
+        1. In the
+           [System Schema Service branch view](https://community.opengroup.org/osdu/platform/system/schema-service/-/branches)
+           find the milestone branch (issue number with branch name) and select the New (merge request) button. Assign
+           reviewer(s). **_Notify the Schema Service maintainer to create a trusted branch to test the bootstrapping._**
+        2. In the
+           [Community DD Mirror branch view](https://community.opengroup.org/osdu/data/data-definitions/-/branches)
+           find the milestone branch (issue number with branch name) and select the New (merge request) button. Assign
+           reviewer(s).
+3. Rollback all changes on Local DD Repo master. The changes should be limited to the E-R folder. This is because the
+   Community DD Mirror documentation uses relative links for schema registration resources and absolute URLs for the
+   proposal workbooks in the member GitLab. **_Never commit any files directly to the master branch — ever!_**
+
+[Back to TOC](#TOC)
+
+## Merge Milestone branch on Community DD Mirror
+
+When there is confidence that all is ok and the trusted branch build for the System Schema Service succeeded, then the Community DD Mirror merge request can be approved and merged.
 * Merge the milestone branch into master.
 * Create a new Tag v0.{{n+3}}.0 with n as milestone number, e.g. M22 has tag v0.25.0.
 
 [Back to TOC](#TOC)
 
-## 7. Rollback all changes on Member GitLab master
-
-Roll back all changes made in [step 3 above](#3-preparations-member-gitlab). The master branch should never be
-manipulated directly and should not contain explicit links to itself or relative links to content only deployed on the
-Community GitLab.
-
-[Back to TOC](#TOC)
-
-## 8. Prepare the Schema Repository (Member GitLab)
+## Prepare the Schema Repository (Member GitLab) for the next Milestone
 
 1. Create a new housekeeping issue on the Member GitLab to prepare the next milestone. 
 2. Create a new branch.
-3. On the local clone of the Community GitLab data-definitions mirror, run the command<br>
+3. On the local clone of the Community GitLab data-definitions mirror 'Community DD Master', run the command<br>
    ```shell
    {{path-to-the-local-clone-of-the-community-mirror}}> git fetch
    remote: Enumerating objects: 59, done.
@@ -147,17 +175,17 @@ Community GitLab.
     * [new tag]           v0.26.0    -> v0.26.0
    ```
    <br>This command takes a while to complete - depending on the total changes to the Community GitLab repository.
-4. Launch the OsduSchemaComposer - The new tag, see [step 6.](#6-merge-the-milestone-branch-community-gitlab) will be
+4. Launch the OsduSchemaComposer - The new tag, see [Merge Milestone...](#merge-milestone-branch-on-community-dd-mirror) will be
    detected and a decision is to be made about the next milestone:
     * Will it be an incremental milestone, then select **_Incremental Milestone_**
-     > | ![NewIncrementalMilestone](./_illustrations/NewIncrementalMilestone.png) |
-     > |:------------------------------------------------------------------------:|
-     > |           Incremental Next Milestone<br>Example: M23.1 v0.26.1           |
+      > | ![NewIncrementalMilestone](./_illustrations/NewIncrementalMilestone.png) |
+      > |:------------------------------------------------------------------------:|
+      > |           Incremental Next Milestone<br>Example: M23.1 v0.26.1           |
    * Was the just published milestone a Platform-synchronized milestone, then the milestone number needs to be 
-     incremented. Select **_Platform Milestone_**
-     > | ![NewPlatformMilestone](./_illustrations/NewPlatformMilestone.png) |
-     > |:------------------------------------------------------------------:|
-     > |          New Platform Milestone<br>Example: M24.0 v0.27.0          |
+     incremented. Select **_Platform Milestone_** 
+      > | ![NewPlatformMilestone](./_illustrations/NewPlatformMilestone.png) |
+      > |:------------------------------------------------------------------:|
+      > |          New Platform Milestone<br>Example: M24.0 v0.27.0          |
    * In both cases, the decision is recorded in the local repository configuration
      [_doc/_MilestoneSettings.json](_MilestoneSettings.json). Should the decision have to be changed after the fact, the
      doc/_MilestoneSettings.json file can be deleted. This will force a new milestone type decision.
