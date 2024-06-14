@@ -1995,14 +1995,6 @@
     "kind": "osdu:wks:AbstractLegalTags:1.0.0",
     "relations": []
   },
-  "abstract--AbstractLocationUncertainty.1.0.0": {
-    "dependencies": [],
-    "entity_name": "AbstractLocationUncertainty",
-    "group": "abstract",
-    "inherited_from": [],
-    "kind": "osdu:wks:AbstractLocationUncertainty:1.0.0",
-    "relations": []
-  },
   "abstract--AbstractMaster.1.0.0": {
     "dependencies": [
       "AbstractAliasNames.1.0.0",
@@ -10133,7 +10125,7 @@
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractMaster.1.2.0",
-      "AbstractReferencePropertyType.1.1.0"
+      "AbstractReferencePropertyType.1.2.0"
     ],
     "entity_name": "ColumnBasedTableTemplate",
     "group": "master-data",
@@ -10157,14 +10149,14 @@
       {
         "cardinality": "*",
         "name": "KeyColumns[]",
-        "targetEntity": "AbstractReferencePropertyType.1.1.0",
+        "targetEntity": "AbstractReferencePropertyType.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "*",
         "name": "Columns[]",
-        "targetEntity": "AbstractReferencePropertyType.1.1.0",
+        "targetEntity": "AbstractReferencePropertyType.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

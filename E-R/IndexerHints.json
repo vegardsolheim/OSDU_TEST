@@ -744,9 +744,9 @@
     "data.TechnicalAssurances[].Reviewers[]": "flattened",
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
-    "data.KeyColumns[]": "object",
+    "data.KeyColumns[]": "nested",
     "data.KeyColumns[].FacetIDs[]": "object",
-    "data.Columns[]": "object",
+    "data.Columns[]": "nested",
     "data.Columns[].FacetIDs[]": "object"
   },
   "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0": {

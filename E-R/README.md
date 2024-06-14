@@ -37,7 +37,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 83
+Total number of schemas in this group-type: 82
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -85,7 +85,6 @@ Total number of schemas in this group-type: 83
 * [AbstractLabelAndValue.1.0.0](abstract/AbstractLabelAndValue.1.0.0.md) &mdash; _One LabelType, e.g., GeoLabelType, associated with a value. The value type (number, integer, boolean, string, relationship) is implied by the label type (related via LabelTypeID). If the label type's ValueCount is greater than 1, then arrays of number, integer, boolean, string or relationships are expected to be populated._
 * [AbstractLegalParentList.1.0.0](abstract/AbstractLegalParentList.1.0.0.md) &mdash; _A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._
 * [AbstractLegalTags.1.0.0](abstract/AbstractLegalTags.1.0.0.md) &mdash; _Legal meta data like legal tags, relevant other countries, legal status. This structure is included by the SystemProperties "legal", which is part of all OSDU records. Not extensible._
-* [AbstractLocationUncertainty.1.0.0](abstract/AbstractLocationUncertainty.1.0.0.md) &mdash; _Enter a meaningful description for AbstractLocationUncertainty._
 * [AbstractMaster.1.2.0](abstract/AbstractMaster.1.2.0.md) &mdash; _Properties shared with all master-data schema instances._
 * [AbstractMetaItem.1.0.0](abstract/AbstractMetaItem.1.0.0.md) &mdash; _A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._
 * [AbstractPersistableReference.1.0.0](abstract/AbstractPersistableReference.1.0.0.md) &mdash; _So-called persistable reference strings carry a serialized JSON structure simply for convenience of transport; the carrier does not need to understand the internal details. This schema declares the structure of this self-contained reference value payload. PersistableReferences come in various specializations. All variants contain a property "type", which can be used to parse into a specific class. The JSON string-serialized structures are used e.g. in abstract/AbstractMetaItem and in some reference-data entities._
@@ -215,7 +214,7 @@ Total number of schemas in this group-type: 64
 * [BusinessAssociate.1.0.0](master-data/BusinessAssociate.1.0.0.md) &mdash; _A legal or administrative body, person, institution, or company, or any of its divisions._
 * [BusinessDecision.1.0.0](master-data/BusinessDecision.1.0.0.md) &mdash; _The record of a technical or business decision capturing the context of the decision._
 * [CasingDesign.1.2.0](master-data/CasingDesign.1.2.0.md) &mdash; _The design of the Casing in a wellbore_
-* [ColumnBasedTableTemplate.1.0.0](master-data/ColumnBasedTableTemplate.1.0.0.md) &mdash; _Enter a meaningful description for ColumnBasedTableTemplate._
+* [ColumnBasedTableTemplate.1.0.0](master-data/ColumnBasedTableTemplate.1.0.0.md) &mdash; _An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself._
 * [ConnectedSourceDataJob.1.5.0](master-data/ConnectedSourceDataJob.1.5.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [Coring.1.1.0](master-data/Coring.1.1.0.md) &mdash; _The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling._

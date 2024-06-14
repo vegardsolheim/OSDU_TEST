@@ -143,7 +143,7 @@
     "ColumnBasedTableTemplateID": {
       "type": "string",
       "title": "ID of the column based table template used",
-      "description": "Description of column based table template usage",
+      "description": "Optional relationship to a ColumnBasedTableTemplate record, which defines the KeyColumn and Column definitions. Some columns defined in the template may be omitted if not contained in the ColumnValues, but the ones used must be exactly identical to the template's column definitions. If the ColumnBasedTableTemplateID is populated, the ColumnBasedTableType is expected to be ColumnBasedTableTemplateControlled.",
       "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ColumnBasedTableTemplate:[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
         {

@@ -62,6 +62,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Columns[].PropertyType.PropertyTypeID" → PropertyType
 ==
+"data.Columns[].UnitOfMeasureID" → UnitOfMeasure
 "data.Columns[].UnitQuantityID" → UnitQuantity
 ==
 "data.KeyColumns[].FacetIDs[].FacetRoleID" → FacetRole
@@ -69,6 +70,7 @@ class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.KeyColumns[].PropertyType.PropertyTypeID" → PropertyType
 ==
+"data.KeyColumns[].UnitOfMeasureID" → UnitOfMeasure
 "data.KeyColumns[].UnitQuantityID" → UnitQuantity
 }
 "ColumnBasedTableTemplate" .up.> "Reference Data Relationships"
