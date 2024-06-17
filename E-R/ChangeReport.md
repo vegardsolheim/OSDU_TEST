@@ -1984,3 +1984,8 @@ Detailed report of changes _after_ [2024-05-10](./_ChangeReports/ChangeReport-20
         2. [AbstractPTCondition.1.1.0](./abstract/AbstractPTCondition.1.1.0.md)
         3. [AbstractSampleProperties.1.0.0](./abstract/AbstractSampleProperties.1.0.0.md) already superseded by
            Accepted/`PUBLISHED` [AbstractSampleProperties.1.1.0](./abstract/AbstractSampleProperties.1.1.0.md).
+
+
+# Milestone M24.2 Tag v0.27.2
+
+Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-2024-06-17.md).
