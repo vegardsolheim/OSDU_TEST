@@ -131,10 +131,13 @@ used in the subsequent commits to the 'System Schema Service' repo and 'Communit
             7. Usage Guide M24.1 DD schema repo commit {{commit-SHA}}
 2. On success
     1. Open the local 'System Schema Service' repo and inspect the changes in the commit compared to the master branch.
-       The IDE will typically offer a view of the changed files. Look out for unexpected changes.
+       The IDE will typically offer a view of the changed files. Look out for unexpected changes.<br>If all looks great,
+       push the commit to the remote Schema Service repository.
     2. Open the local 'Community DD Milestone Branch' repo and inspect the changes in the 6 commits compared to the
        master branch. The IDE will typically offer a view of the changed files. Look out for unexpected changes.
-    3. If no suspicious changes are detected, push the local commits to the remote branches.
+    3. If no suspicious changes are detected, push the local commits to the remote branches. <br>**_Important:_** use a
+       terminal/command line window and invoke the following git command:<br>`git push -o ignoreSecrets`.<br>The changes
+       may contain strings, which are mistaken as secrets by GitLab.
     4. Create merge requests on the remote repositories
         1. In the
            [System Schema Service branch view](https://community.opengroup.org/osdu/platform/system/schema-service/-/branches)
