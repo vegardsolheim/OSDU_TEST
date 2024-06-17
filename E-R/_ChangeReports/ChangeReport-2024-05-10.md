@@ -4,10 +4,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 704-accept-pending-abstracts</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2024-05-10T12:02:17+00:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
-|Commit SHA|a3671b80ee14663da8cdd22248c5b88bde3c0c1e|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2024-05-10T12:02:17+00:00|2024-06-14T05:42:54+00:00|
+|Last changed by|Thomas Gehrmann [slb]|Chris Hough [BP]|
+|Commit SHA|a3671b80ee14663da8cdd22248c5b88bde3c0c1e|b0eb001266dce88ed93f80de685aaf59fb07ff81|
 
 
 # `abstract` Schemas
