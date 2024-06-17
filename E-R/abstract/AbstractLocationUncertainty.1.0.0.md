@@ -8,7 +8,7 @@
 Enter a meaningful description for AbstractLocationUncertainty.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractLocationUncertainty:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M24.1, tag v0.27.1
+* First deployed with milestone M24.2, tag v0.27.2
 * Link to &rarr; Proposal workbook [AbstractLocationUncertainty.1.0.0.xlsx](../../Proposals/abstract/AbstractLocationUncertainty.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractLocationUncertainty.1.0.0.json](../../Authoring/abstract/AbstractLocationUncertainty.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractLocationUncertainty.1.0.0.json](../../Generated/abstract/AbstractLocationUncertainty.1.0.0.json)
@@ -50,9 +50,6 @@ Enter a meaningful description for AbstractLocationUncertainty.
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|HorizontalUncertainty| |number|optional|Horizontal Uncertainty|The radius about a given horizontal position that will contain the true value of the measurement at the indicated confidence level. For example, if horizontal uncertainty is 1.5, the horizontal unit is meter and confidence level is 95, this is indicating that the actual horizontal position is expected to fall within a radius of 1.5 meters of the reported horizontal position 95% of the time.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|1.5|
-|VerticalUncertainty| |number|optional|Vertical Uncertainty|The vertical interval about a given depth that will contain the true value of the measurement at the indicated confidence level. For example, if vertical uncertainty is 2, the vertical unit is meter and the confidence level is 95, this is indicating that the actual depth is expected to fall within 2 meters above or below the reported value 95% of the time.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|2|
-|ConfidenceLevel| |integer|optional|Confidence Level|Confidence level expressed as percentage and indicates the degree of confidence that the prediction will hold. For example, if horizontal uncertainty is 1.5, the horizontal unit is meter and confidence level is 95, this is indicating that the actual horizontal position is expected to fall within a radius of 1.5 meters of the reported horizontal position 95% of the time.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|95|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

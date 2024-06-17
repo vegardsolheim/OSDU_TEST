@@ -1964,3 +1964,8 @@ Detailed report of changes _after_ [2024-03-29](./_ChangeReports/ChangeReport-20
 # Milestone M24.1 Tag v0.27.1
 
 Detailed report of changes _after_ [2024-05-10](./_ChangeReports/ChangeReport-2024-05-10.md).
+
+
+# Milestone M24.2 Tag v0.27.2
+
+Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-2024-06-17.md).
