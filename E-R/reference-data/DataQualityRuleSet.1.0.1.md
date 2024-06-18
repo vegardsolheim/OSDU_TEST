@@ -12,7 +12,8 @@ A set of data quality rules to assess specific aspects of the trustworthiness of
 * Governance Authorities: SomeAuthority
 * Reference value type, governance model: LOCAL
 * Reference value workbook [DataQualityRuleSet.1.xlsx](../../ReferenceValues/Published/DataQualityRuleSet.1.xlsx)
-* **Migration Guide (M23.1)** [`osdu:wks:reference-data--DataQualityRuleSet:1.0.1`](../../Guides/MigrationGuides/M23.1/reference-data--DataQualityRuleSet.1.0.1.md)
+* **Migration Guide (M24.2)** [`osdu:wks:reference-data--DataQualityRuleSet:1.0.1`](../../Guides/MigrationGuides/M24.2/reference-data--DataQualityRuleSet.1.0.1.md)
+* **Migration Guide (M24.0)** [`osdu:wks:reference-data--DataQualityRuleSet:1.0.1`](../../Guides/MigrationGuides/M24.0/reference-data--DataQualityRuleSet.1.0.1.md)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--DataQualityRuleSet:1.0.0` &rarr; `osdu:wks:reference-data--DataQualityRuleSet:1.0.1`](../../Guides/MigrationGuides/M23.0/reference-data--DataQualityRuleSet.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DataQualityRuleSet.1.0.1.xlsx](../../Proposals/reference-data/schema-DataQualityRuleSet.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataQualityRuleSet.1.0.1.json](../../Authoring/reference-data/DataQualityRuleSet.1.0.1.json)
