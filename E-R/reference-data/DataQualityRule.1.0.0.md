@@ -12,7 +12,7 @@ A reference value describing a data quality rule.
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [DataQualityRule.1.xlsx](../../ReferenceValues/Published/DataQualityRule.1.xlsx)
-* **Migration Guide (M23.1)** [`osdu:wks:reference-data--DataQualityRule:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--DataQualityRule.1.0.0.md)
+* **Migration Guide (M24.2)** [`osdu:wks:reference-data--DataQualityRule:1.0.0`](../../Guides/MigrationGuides/M24.2/reference-data--DataQualityRule.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DataQualityRule.1.0.0.xlsx](../../Proposals/reference-data/schema-DataQualityRule.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataQualityRule.1.0.0.json](../../Authoring/reference-data/DataQualityRule.1.0.0.json)
 * Link to &rarr; [Generated Schema DataQualityRule.1.0.0.json](../../Generated/reference-data/DataQualityRule.1.0.0.json)
