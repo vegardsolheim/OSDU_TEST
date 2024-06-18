@@ -12,11 +12,13 @@ A reference value describing a data quality rule.
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [DataQualityRule.1.xlsx](../../ReferenceValues/Published/DataQualityRule.1.xlsx)
+* **Migration Guide (M23.1)** [`osdu:wks:reference-data--DataQualityRule:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--DataQualityRule.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DataQualityRule.1.0.0.xlsx](../../Proposals/reference-data/schema-DataQualityRule.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataQualityRule.1.0.0.json](../../Authoring/reference-data/DataQualityRule.1.0.0.json)
 * Link to &rarr; [Generated Schema DataQualityRule.1.0.0.json](../../Generated/reference-data/DataQualityRule.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DataQualityRule.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/DataQualityRule.1.0.0.json)
 * Link to &rarr; [Example Record DataQualityRule.1.0.0.json](../../Examples/reference-data/DataQualityRule.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Minimum Data Requirements](../../Examples/WorkedExamples/DataQuality2/MDR/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality2/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -152,12 +154,14 @@ A reference value describing a data quality rule.
 
 * Status: Published
 * Governance: LOCAL
-* The table below shows all 32 values in the reference-values repository's manifest.
+* The table below shows all 34 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [DataQualityRule](../../ReferenceValues/Manifests/reference-data/LOCAL/DataQualityRule.1.json).
 * Link to the reference value workbook for &rarr; [DataQualityRule.1.xlsx](../../ReferenceValues/Published/DataQualityRule.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--DataQualityRule:`|Code|Name|Alias|Description|AttributionAuthority|DataRuleCreatedBy|DataRuleDimensionTypeID|DataRuleRevision|DataRuleStatement|DataRuleStatus|Source|CommitDate|AttributionPublication|ExternalRuleID|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginI|OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginI|P6BinGridOriginI|-|P6BinGridOriginI must be populated and  must not be absent or null.|XOM|-|DataRuleDimensionType:Completeness:|-|P6BinGridOriginI != null|-|Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.|2024-03-26T08:10:58+00:00|Example via Slack Proposal|-|
+|OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginJ|OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginJ|P6BinGridOriginJ|-|P6BinGridOriginJ must be populated and  must not be absent or null.|XOM|-|DataRuleDimensionType:Completeness:|-|P6BinGridOriginJ != null|-|Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.|2024-03-26T08:10:58+00:00|Example via Slack Proposal|-|
 |PPDM.BinGridRotationRange|PPDM.BinGridRotationRange|A seismic bin grid angle of rotation is less than 360 degrees.|-|The bin grid orientation can be related to the map grid North by the clockwise rotation of the J axis.|PPDM|-|DataRuleDimensionType:Conformance:|-|SeismicBinGrid.P6MapGridBearingOfBinGridJAxis &gt;=0 and SeismicBinGrid.P6MapGridBearingOfBinGridJAxis &lt; 360|Preliminary|Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.|2023-06-15T08:05:50+00:00|PPDM Rules Library|3052|
 |PPDM.FacilityGeoPoliticalContextDefined|PPDM.FacilityGeoPoliticalContextDefined|The geopolitical context for a facility must not be null.|-|The name or code for administrative (country), licensing, surveying, or operating area must be populated for any facility.|PPDM|-|DataRuleDimensionType:Conformance:|-|GeoPoliticalContext must not be NULL.|Preliminary|Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.|2023-06-15T08:05:50+00:00|PPDM Rules Library|60|
 |PPDM.SeismicAcquisitionClientCompanyDefined|PPDM.SeismicAcquisitionClientCompanyDefined|The seismic survey client company should not be null|-|The company that contracted for the seismic survey is valuable information|PPDM|-|DataRuleDimensionType:Conformance:|-|SeismicAcquisitionProject.Operator is not null|Preliminary|Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.|2023-06-15T08:05:50+00:00|PPDM Rules Library|28|

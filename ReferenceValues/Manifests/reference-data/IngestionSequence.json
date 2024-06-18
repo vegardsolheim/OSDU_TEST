@@ -573,7 +573,7 @@
     "kind": "reference-data--DataQualityRule:1.0.0",
     "Key": "DataQualityRule.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DataQualityRule.1.json",
-    "LastCommitDate": "2023-06-15T08:05:50+00:00"
+    "LastCommitDate": "2024-03-26T08:10:58+00:00"
   },
   {
     "kind": "reference-data--DataRulePurposeType:1.0.0",
@@ -585,7 +585,7 @@
     "kind": "reference-data--DataQualityRuleSet:1.0.1",
     "Key": "DataQualityRuleSet.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DataQualityRuleSet.1.json",
-    "LastCommitDate": "2023-12-17T15:25:10+00:00"
+    "LastCommitDate": "2024-03-26T08:10:58+00:00"
   },
   {
     "kind": "reference-data--DataQualityRuleStatus:1.0.0",
