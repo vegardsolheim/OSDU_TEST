@@ -16,6 +16,7 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 * Link to &rarr; [Generated Schema ConnectedSourceDataJob.1.6.0.json](../../Generated/master-data/ConnectedSourceDataJob.1.6.0.json)
 * Link to &rarr; [Community Schema Registration Resource ConnectedSourceDataJob.1.6.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ConnectedSourceDataJob.1.6.0.json)
 * Link to &rarr; [Example Record ConnectedSourceDataJob.1.6.0.json](../../Examples/master-data/ConnectedSourceDataJob.1.6.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
