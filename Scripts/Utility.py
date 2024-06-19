@@ -372,7 +372,8 @@ class Utility(object):
         """Given a workbook lookup cell label, unpack it, load the referenced file, lookup the keyed object and return
         it (dictionary, list or string). Return an empty dictionary on error"""
         if matches := Utility.__UNPACK_LOOK_UP_JSON_RE.findall(cell_label):
-            path = str(os.path.join(Constants.SCHEMA_ROOT, matches[0][0]))
+            rel_path = matches[0][0].replace('\\', '/').split('/')  # Unix/GitLab standard for relative paths
+            path = str(os.path.join(Constants.SCHEMA_ROOT, *rel_path))
             entity_key = matches[0][1]
             key = matches[0][2]
             if os.path.isfile(path):
@@ -413,7 +414,8 @@ class Utility(object):
         return ''
 
     @staticmethod
-    def save_workbook_string_table(parent_class, xls_path: str, records: list[list[str]]) -> Tuple[bool, str]:
+    def save_workbook_string_table(parent_class, xls_path: str,
+                                   records: list[list[str]], write_file=True) -> Tuple[bool, str]:
         """Create a Workbook and fill it with a table; some constants are required from the parent_class,
         like SHEET_NAME, etc. The future content is compared with a potentially existing workbook.
         If there are no changes, the workbook is not updated to avoid git noise."""
@@ -433,7 +435,7 @@ class Utility(object):
                 ws.cell(row, i, cell_value).alignment = alignment
         if old_wb:
             old_wb.close()
-        if not write:
+        if not write or not write_file:
             return write, message
         message = Utility.__save_workbook_table(parent_class, wb, ws, xls_path)
         return write, message

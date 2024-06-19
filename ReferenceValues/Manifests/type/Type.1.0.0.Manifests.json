@@ -2942,8 +2942,8 @@
         "Name": "ConnectedSourceDataJob",
         "Description": "Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.5.0.json",
-        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.6.0.json",
+        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -2977,8 +2977,8 @@
         "Name": "ConnectedSourceDataJob.1",
         "Description": "Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.5.0.json",
-        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.6.0.json",
+        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -4502,8 +4502,8 @@
         "Name": "ReservoirSegment",
         "Description": "A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.\nA comprehensive set of Segments can be built with a PersistedCollection.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -4534,8 +4534,8 @@
         "Name": "ReservoirSegment.1",
         "Description": "A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.\nA comprehensive set of Segments can be built with a PersistedCollection.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -26711,10 +26711,10 @@
       },
       "data": {
         "Name": "ReservoirSegmentType",
-        "Description": "List of brief reservoir segment description such as intent/purpose/use",
+        "Description": "DEPRECATED: No longer recommended for use due to a mixture of concepts. Superseded by a free-text property on master-data--ReservoirSegment. Previously: List of brief reservoir segment description. such as intent/purpose/use",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -26748,10 +26748,10 @@
       },
       "data": {
         "Name": "ReservoirSegmentType.1",
-        "Description": "List of brief reservoir segment description such as intent/purpose/use",
+        "Description": "DEPRECATED: No longer recommended for use due to a mixture of concepts. Superseded by a free-text property on master-data--ReservoirSegment. Previously: List of brief reservoir segment description. such as intent/purpose/use",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -41381,6 +41381,70 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockSampleAnalysis.1.3.0.json",
         "SchemaKind": "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SampleImage",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleImage",
+        "Description": "An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SampleImage.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SampleImage:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SampleImage.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleImage.1",
+        "Description": "An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SampleImage.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SampleImage:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

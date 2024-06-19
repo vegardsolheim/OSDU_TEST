@@ -795,6 +795,25 @@
     "data.Workflows[]": "object",
     "data.Workflows[].Parameters[]": "object"
   },
+  "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
+    "data.Workflows[]": "object",
+    "data.Workflows[].Parameters[]": "object"
+  },
   "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -1412,6 +1431,15 @@
     "data.Status[]": "object"
   },
   "osdu:wks:master-data--ReservoirSegment:1.1.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.Status[]": "object"
+  },
+  "osdu:wks:master-data--ReservoirSegment:1.2.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",
@@ -3297,6 +3325,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ReservoirSegmentType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ReservoirSegmentType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ReservoirStatusType:1.0.0": {
@@ -5293,6 +5324,16 @@
     "data.RoutineCoreAnalysis.RCAMeasurements[].OtherMeasurements[]": "flattened",
     "data.RoutineCoreAnalysis.RCAMeasurements[].Remarks[]": "flattened",
     "data.Remarks[]": "flattened"
+  },
+  "osdu:wks:work-product-component--SampleImage:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened"
   },
   "osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0": {
     "data.Artefacts[]": "flattened",

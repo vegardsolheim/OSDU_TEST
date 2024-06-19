@@ -58,7 +58,7 @@ class ReferenceValueExamples(object):
                         ReferenceValueExamples.MERGED_LISTS.append(ml)
 
     @staticmethod
-    def reference_value_inventory() -> bool:
+    def reference_value_inventory(write=True) -> bool:
         ReferenceValueExamples.MESSAGE = ''
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
@@ -73,7 +73,7 @@ class ReferenceValueExamples(object):
                 continue
             if records := ReferenceValueExamples.__scan_one_file(file):
                 all_records.extend(records)
-        write = ReferenceValueExamples.__save_workbook(all_records)
+        write = ReferenceValueExamples.__save_workbook(all_records, write)
         if write:
             Logger.log_error_or_warning(ReferenceValueExamples.MESSAGE)
         return write
@@ -108,11 +108,12 @@ class ReferenceValueExamples(object):
         return records
 
     @staticmethod
-    def __save_workbook(records: list[list[str]]) -> bool:
+    def __save_workbook(records: list[list[str]], write_file: bool) -> bool:
         xls_path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
                                     Constants.ALL_REFERENCE_VALUES_WB))
         write, ReferenceValueExamples.MESSAGE = Utility.save_workbook_string_table(ReferenceValueExamples,
-                                                                                   xls_path, records)
+                                                                                   xls_path, records,
+                                                                                   write_file=write_file)
         return write
 
     @staticmethod

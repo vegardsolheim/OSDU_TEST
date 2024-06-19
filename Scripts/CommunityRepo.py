@@ -2,13 +2,55 @@ import contextlib
 import json
 import os
 import re
-from git import Repo, IndexFile, Remote, Commit, GitCommandError
+import shutil
+from git import Repo, IndexFile, Remote, Commit, GitCommandError, Head
 from typing import Tuple, Union
 
 from Scripts.Logger import Logger
-from Scripts.LocalRepo import LocalRepo
+from Scripts.LocalRepo import LocalRepo, GitRepoClone
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+
+
+class LocalRepoSetup(object):
+    DD_SCHEMA = 'Local DD Repo'
+    SYS_SCHEMA = 'System Schema Service'
+    DD_MIRROR_MASTER = 'Community DD Master'
+    DD_MIRROR_BRANCH = 'Community DD Milestone Branch'
+
+    def __init__(self, clones: dict[str, GitRepoClone]):
+        if len(clones) > 0:
+            self.__clones = clones
+        else:
+            self.__clones = {
+                self.DD_SCHEMA: GitRepoClone(self.DD_SCHEMA, Constants.SCHEMA_ROOT),
+                self.SYS_SCHEMA: GitRepoClone(self.SYS_SCHEMA),
+                self.DD_MIRROR_MASTER: GitRepoClone(self.DD_MIRROR_MASTER),
+                self.DD_MIRROR_BRANCH: GitRepoClone(self.DD_MIRROR_BRANCH)
+            }
+            if community := os.getenv('COMMUNITY_SCHEMA_REPO'):
+                self.__clones[self.DD_MIRROR_MASTER].set_path(community)
+
+    @property
+    def clones(self) -> dict[str, GitRepoClone]:
+        return self.__clones
+
+    @staticmethod
+    def issue_and_branch_name(repo_name: str) -> Tuple[str, str, str]:
+        Utility.milestone_status()
+        m_name = Constants.MILESTONE_NEXT_NAME.replace('.', '-').lower()
+        m_tag = Constants.MILESTONE_NEXT_TAG.replace('.', '-').lower()
+        if repo_name == LocalRepoSetup.SYS_SCHEMA:
+            branch_name = f'osdu-dd-delivery-{m_name}-{m_tag}'
+            issue_name = f'OSDU-DD-Delivery-{Constants.MILESTONE_NEXT_NAME} ({Constants.MILESTONE_NEXT_TAG})'
+            issue_description = (f'- [ ] Update to the {Constants.MILESTONE_NEXT_NAME}'
+                                 f' deliverables from OSDU Data Definitions.')
+        else:
+            branch_name = f'publish-dd-{m_name}-{m_tag}'
+            issue_name = f'Publish DD-{Constants.MILESTONE_NEXT_NAME} ({Constants.MILESTONE_NEXT_TAG})'
+            issue_description = (f'- [ ] publish the {Constants.MILESTONE_NEXT_NAME}'
+                                 f' content delivered by OSDU Data Definition.')
+        return issue_name, issue_description, branch_name
 
 
 class TagInfo(object):
@@ -88,6 +130,7 @@ class CommunityRepo(object):
     __COMMUNITY_LOAD_SEQUENCE_PATH = 'SchemaRegistrationResources/shared-schemas/osdu/load_sequence.1.0.0.json'
     __INCREMENTAL_LOAD_SEQUENCES = 'SchemaRegistrationResources/shared-schemas/osdu/_IncrementalLoadSequences'
     __KIND_TO_MILESTONE = {}
+    MASTER_BRANCH_NAME = 'master'
 
     def __init__(self, path=None):
         self.__m_tags = {}
@@ -98,13 +141,14 @@ class CommunityRepo(object):
         if self.path is None:
             self.path = os.getenv('COMMUNITY_SCHEMA_REPO')
         if self.path is not None:
-            Logger.stage_info_push('Fetching Community GitLab Repo - this can take a long time, please be patient!')
+            msg = 'Fetching Community GitLab Repo master branch - this can take a long time, please be patient!'
+            Logger.stage_info_push(msg)
             self.community_repo = Repo(self.path)
             self.master = self.community_repo.heads.master
             self.index = IndexFile(self.community_repo)
             self.master.checkout(force=True)
             self.remote = Remote(self.community_repo, 'origin')
-            print('Fetching Community GitLab Repo - this can take a long time, please be patient!')
+            print(msg)
             try:
                 self.remote.pull()
             except GitCommandError as err:
@@ -176,7 +220,7 @@ class CommunityRepo(object):
     @staticmethod
     def __local_repo_info() -> Tuple[str, str, str]:
         repo = LocalRepo()
-        if repo.branch_name == 'master':
+        if repo.branch_name == CommunityRepo.MASTER_BRANCH_NAME:
             return repo.repo.active_branch.commit.committed_datetime.isoformat(), \
                 repo.repo.active_branch.commit.committer.name, \
                 repo.repo.active_branch.commit.hexsha
@@ -365,3 +409,205 @@ class TagComparator(object):
         for i, sv in enumerate(sv2):
             sv2[i] = int(sv)
         return Utility.compare_sem_ver_arrays(sv1, sv2)
+
+
+class MilestoneSyncRepo(object):
+    SCHEMA_REG_RESOURCES = 'Schema Registration Resources'
+
+    def __init__(self, repo_name: str, dir_path: str, branch_name: str):
+        """Initialize the milestone synchronization, connect to a git repo and create a branch."""
+        Utility.milestone_status()
+        self.__is_schema_service = repo_name == LocalRepoSetup.SYS_SCHEMA
+        self.__dir_path = dir_path
+        self.url = None
+        self.repo = None
+        self.ok = os.path.isdir(dir_path)
+        self.branch = None
+        self.previous_local_branch_name = ''
+        if self.ok:
+            self.repo = Repo(dir_path)
+            remote = Remote(self.repo, 'origin')
+            try:
+                Logger.log_error_or_warning(f'Fetching {dir_path}', immediate=True)
+                remote.fetch()
+                Logger.log_error_or_warning(f'Fetching {dir_path} finished.', immediate=True)
+            except GitCommandError as err:
+                print(err)
+            for item in remote.urls:
+                self.url = LocalRepo.remove_credentials(item)
+                break
+            self.branch = self.__activate_branch(self.repo, branch_name)
+        else:
+            Logger.error_abort(f'Fatal error: {dir_path} is not connected to git.')
+
+    @staticmethod
+    def __all_actions() -> dict[str, list[list[str]]]:
+        """The constant dictionary of 'what' with folder groups - all the items to synchronize."""
+        actions = {'Schema Registration Resources':  [['SchemaRegistrationResources', 'shared-schemas', 'osdu']],
+                   'Authoring Schemas':[['Authoring']],
+                   'Generated Schemas':[['Generated']],
+                   'Examples, WorkedExamples': [['Examples']],
+                   'E-R and Documentation': [['E-R']],
+                   'Reference Data': [['ReferenceValues', 'Authoring'],
+                                      ['ReferenceValues', 'ChangeLogs'],
+                                      ['ReferenceValues', 'Manifests'],
+                                      ['ReferenceValues', 'Published']],
+                   'Usage Guide': [['Guides']]
+                   }
+        return actions
+
+    def checkout_master_locally(self) -> Union[LocalRepo, None]:
+        local_repo = LocalRepo()
+        if local_repo.repo.active_branch.name != CommunityRepo.MASTER_BRANCH_NAME and self.repo.is_dirty():
+            Logger.log_error_or_warning(f'Error: the milestone publish branch must be prepared on the schema repo '
+                                        f'master branch. The current branch {local_repo.repo.active_branch.name} '
+                                        f'contains uncommitted changes')
+            return None
+        elif local_repo.repo.active_branch.name != CommunityRepo.MASTER_BRANCH_NAME:
+            self.previous_local_branch_name = local_repo.repo.active_branch.name
+            self.__activate_branch(local_repo.repo, CommunityRepo.MASTER_BRANCH_NAME)
+        return local_repo
+
+    def checkout_previous_local_branch(self, local_repo: LocalRepo):
+        if self.previous_local_branch_name:
+            self.__activate_branch(local_repo.repo, self.previous_local_branch_name)
+
+    def synchronize_all(self):
+        if self.__is_schema_service:
+            self.__synchronize_all_schema_service()
+        else:
+            self.__synchronize_all_dd_mirror()
+
+    def __synchronize_all_schema_service(self):
+        """Perform a milestone synchronization from local schema (master) to schema service branch with 1 commit."""
+        local_repo = self.checkout_master_locally()
+        commit_id = local_repo.repo.active_branch.commit.hexsha
+        commit_msg = f'{self.SCHEMA_REG_RESOURCES} {Constants.MILESTONE_NEXT_NAME} DD schema repo commit {commit_id}'
+        src_path_set = self.__all_actions().get(self.SCHEMA_REG_RESOURCES, [[]])[0]
+        trg_path_set = ['deployments', 'shared-schemas', 'osdu']
+        self.__synchronize(src_path_set, trg_path_set)
+        if self.repo.is_dirty():
+            self.repo.git.commit(m=commit_msg)
+
+    def __synchronize_all_dd_mirror(self):
+        """Perform a milestone synchronization from local schema (master) to community branch with 7 commits."""
+        local_repo = self.checkout_master_locally()
+        all_actions = self.__all_actions()
+        commit_id = local_repo.repo.active_branch.commit.hexsha
+        for label, path_sets in all_actions.items():
+            commit_msg = f'{label} {Constants.MILESTONE_NEXT_NAME} DD schema repo commit {commit_id}'
+            print(commit_msg)
+            for path_set in path_sets:
+                self.__synchronize(path_set)
+            if self.repo.is_dirty():
+                self.repo.git.commit(m=commit_msg)
+
+    def __synchronize(self, src_dir_parts: list[str], trg_parts=None) -> Tuple[int, int]:
+        n_added = 0
+        n_removed = 0
+        to_commit = []
+        trg_dir_parts = trg_parts if isinstance(trg_parts, list) else src_dir_parts
+        src_root = str(os.path.join(Constants.SCHEMA_ROOT, *src_dir_parts))
+        trg_root = str(os.path.join(self.__dir_path, *trg_dir_parts))
+        local_files = Utility.find_files(src_dir_parts, Constants.SCHEMA_ROOT, '*')
+        community_files = Utility.find_files(trg_dir_parts, self.__dir_path, '*')
+        for file in local_files:
+            if self.__copy_a_file(file, src_root, trg_root, to_commit):
+                n_added += 1
+        for file in community_files:
+            if self.__check_if_needs_removing(file, src_root, trg_root):
+                n_removed += 1
+        self.repo.index.add(to_commit)
+        return n_added, n_removed
+
+    def __copy_a_file(self, path: str, src_root: str, trg_root: str, to_commit: list[str]) -> bool:
+        rel_path = Utility.get_relative_path(path, src_root)
+        target_path = os.path.join(trg_root, rel_path)
+        if self.__is_ignored(target_path):
+            return False
+        add = not os.path.isfile(target_path)
+        what = 'add' if add else 'update'
+        if path.endswith(Constants.JSON_EXTENSION):
+            wrote = Utility.save_json(Utility.load_json(path), target_path)
+            if wrote:
+                to_commit.append(target_path)
+        elif path.endswith('.md') or path.endswith('.puml'):
+            wrote = Utility.save_md(Utility.load_md(path), target_path)
+            if wrote:
+                to_commit.append(target_path)
+        else:
+            shutil.copy2(path, target_path)
+            to_commit.append(target_path)  # add, we don't know whether it changed
+            wrote = True
+        if wrote:
+            print(f'Milestone {Constants.MILESTONE_NEXT_NAME}: {what} {rel_path}')
+        return add
+
+    def __check_if_needs_removing(self, community_path: str, src_root: str, trg_root: str) -> bool:
+        rel_path = Utility.get_relative_path(community_path, trg_root)
+        target_path = os.path.join(src_root, rel_path)
+        if target_path.endswith('.DS_Store'):  # MacOS artefact
+            return False
+        remove = not os.path.isfile(target_path)
+        if remove:
+            self.repo.index.remove(community_path)
+            os.remove(community_path)
+            print(f'removing {community_path}')
+        return remove
+
+    @staticmethod
+    def __is_ignored(path: str) -> bool:
+        return path.endswith('.DS_Store') or path.endswith('.bkp') or os.path.basename(path).startswith('~$')
+
+    @staticmethod
+    def __activate_branch(repo: Repo, branch_name: str) -> Union[Head, None]:
+        remote_branch = False
+        branch = None
+        print(f'...Looking for branch with "{branch_name}" as part of the name...')
+        for b in repo.branches:
+            if (branch_name == CommunityRepo.MASTER_BRANCH_NAME and b.name == branch_name) or (
+                    branch_name != CommunityRepo.MASTER_BRANCH_NAME and b.name.endswith(branch_name)):
+                branch = b
+                break
+        if not branch:
+            for remote in repo.remotes:
+                for b in remote.refs:
+                    if (branch_name == CommunityRepo.MASTER_BRANCH_NAME and b.name == branch_name) or (
+                            branch_name != CommunityRepo.MASTER_BRANCH_NAME and b.name.endswith(branch_name)):
+                        branch = b
+                        branch_name = b.name.split('/')[-1]
+                        remote_branch = True
+                        break
+                if branch:
+                    break
+        local_or_remote = 'remote' if remote_branch else 'local'
+        b_name = f'existing {local_or_remote} "{branch_name}"' if branch is not None else f'new "{branch_name}"'
+        msg = f'On {repo.working_dir}: Checking out {b_name}, previously: "{repo.active_branch.name}"'
+        Logger.log_error_or_warning(msg, immediate=True)
+        if not branch and branch_name != CommunityRepo.MASTER_BRANCH_NAME:
+            msg = f'Created new branch "{branch_name}"'
+            Logger.log_error_or_warning(msg, immediate=True)
+            # local branch didn't exist, checkout remote master
+            branch = MilestoneSyncRepo.__checkout_a_named_branch(repo, branch_name, 'origin/master')
+        elif repo.is_dirty() and repo.active_branch.name != branch_name:
+            Logger.error_abort(f'Error: The branch "{repo.active_branch.name}" has uncommitted changes.\n'
+                               f'Please commit or shelve the changes.')
+            return None
+        if branch:
+            if remote_branch:
+                # local branch didn't exist, checkout remote
+                branch = MilestoneSyncRepo.__checkout_a_named_branch(repo, branch_name, branch.name)
+            else:
+                branch.checkout()  # local branch, just checkout
+        return branch
+
+    @staticmethod
+    def __checkout_a_named_branch(repo: Repo, new_branch_name: str, source_branch_name: str) -> Union[Head, None]:
+        try:
+            repo.git.checkout('-b', new_branch_name, source_branch_name)
+            branch = repo.active_branch  # take the local one
+            return branch
+        except GitCommandError as err:
+            Logger.error_abort(f'Error: The branch checkout "{new_branch_name}" failed.\n'
+                               f'{str(err)}')
+            return None

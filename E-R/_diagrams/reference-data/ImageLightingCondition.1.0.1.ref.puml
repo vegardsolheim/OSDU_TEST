@@ -34,6 +34,9 @@ package "work-product-component Entities" as WorkProductComponent <<frame>>
 class "RockImage" <<work-product-component>> {
 LightingConditionID
 }
+class "SampleImage" <<work-product-component>> {
+LightingConditionID
+}
 }
 "WorkProductComponent" -->  "ImageLightingCondition"
 abstract "AbstractCommonResources" <<Abstraction>>

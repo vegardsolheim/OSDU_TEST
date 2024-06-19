@@ -50,6 +50,9 @@ class MigrationGuide(object):
     BREAKING_CHANGE = '**_Breaking Change: REMOVED_**'
     CURRENT_MILESTONE = ''
     OVERWRITE_MIGRATION_GUIDES = True
+    __MILESTONE_WARNING = ('Warning: The Community DD master contains a file {}, which is not found in the '
+                           'current working branch.\nThis may be due to a published milestone, '
+                           'which is not merged into the current working branch.')
 
     def __init__(self, old_path_or_kind: str, new_path_or_kind: str):
         self.__old_kind = self.__path_to_kind(old_path_or_kind)
@@ -166,6 +169,11 @@ class MigrationGuide(object):
 
     @staticmethod
     def update_guide(new_entity: str, old_md_path: str, force=False):
+        if not os.path.isfile(old_md_path):
+            # old == reference, but for newly published milestones, the reference may
+            # be younger and doesn't exist locally yet (no sync with latest master for a while).
+            Logger.log_error_or_warning(MigrationGuide.__MILESTONE_WARNING.format(os.path.basename(old_md_path)))
+            return
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
         superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(new_entity, {}).get(Constants.SUPERSEDED_BY)
@@ -319,8 +327,11 @@ class MigrationGuide(object):
         info = {}
         if isinstance(path_or_list, list):
             lines = path_or_list
-        else:
+        elif os.path.isfile(path_or_list):
             lines = Utility.load_md(path_or_list)
+        else:  # give up, the reference does not exist in the local branch - new published milestone?
+            Logger.log_error_or_warning(MigrationGuide.__MILESTONE_WARNING.format(os.path.basename(path_or_list)))
+            return result, info
         name = MigrationGuide.__entity_name_from_md(er_path)
         description_found = False
         for i, line in enumerate(lines):
@@ -730,7 +741,8 @@ class ChangeReport(object):
         load_seq = Utility.load_json(path)
         for item in load_seq:
             kind = item.get(Constants.SYS_KIND).replace(self.AUTHORITY_VARIABLE, Constants.DEFAULT_KIND_AUTHORITY)
-            path = str(os.path.join(ChangeReport.COMMUNITY, Constants.LOAD_PATH[0], item.get('relativePath')))
+            path = str(os.path.join(ChangeReport.COMMUNITY, Constants.LOAD_PATH[0],
+                                    item.get(Constants.LOAD_RELATIVE_PATH)))
             if os.path.isfile(path):
                 self.baseline_schemas[kind] = path
 

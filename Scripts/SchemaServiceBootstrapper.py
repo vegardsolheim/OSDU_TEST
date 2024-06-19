@@ -2,6 +2,7 @@ import os
 import pathlib
 import argparse
 import functools
+import shutil
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -19,6 +20,8 @@ class SchemaServiceBootstrapper(object):
             'AbstractSystemProperties.1.0.0.json',
             *Constants.TO_SKIP_IN_GENERATED,
             'Proposal_Template.1.0.0.json']
+    __LOCAL_RESOURCES = str(os.path.join(Constants.SCHEMA_ROOT, Constants.LOAD_PATH[0]))
+    __COMMUNITY_RESOURCES = ''
 
     def __init__(self, arguments=None):
         if arguments is None:
@@ -38,7 +41,12 @@ class SchemaServiceBootstrapper(object):
         self.community_repo = CommunityRepo()
         if not self.community_repo.ok:
             Logger.error_abort(f'Fatal error: {self.community_repo.url}')
+        SchemaServiceBootstrapper.__COMMUNITY_RESOURCES = str(
+            os.path.join(self.community_repo.path, Constants.LOAD_PATH[0]))
         self.custom_wks = f'{arguments.a}:wks:'
+        root = os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH)
+        if os.path.isdir(root):
+            shutil.rmtree(root)  # this folder is not tracked, clean all files before re-creating
         self.load_seq_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.LOAD_PATH,
                                           f'load_sequence.{arguments.l}.json')
 
@@ -128,19 +136,20 @@ class SchemaServiceBootstrapper(object):
     def __save_incremental_sequence(self, pre_file: str, nex_file: str, next_milestone=''):
         pre_path = str(os.path.join(Constants.SCHEMA_ROOT,
                                     *SchemaServiceBootstrapper.PUBLISHED_SEQUENCES, pre_file))
+        check_for_inplace_changes = next_milestone != ''
         fn = next_milestone or nex_file
         nex_path = str(os.path.join(Constants.SCHEMA_ROOT,
                                     *SchemaServiceBootstrapper.PUBLISHED_SEQUENCES, nex_file))
         if os.path.isfile(pre_path) and os.path.isfile(nex_path):
             pre_seq_list = Utility.load_json(pre_path)
             nex_seq_list = Utility.load_json(nex_path)
-            if incremental_list := self.__remove_legacy_items(pre_seq_list, nex_seq_list):
+            if incremental_list := self.__remove_legacy_items(pre_seq_list, nex_seq_list, check_for_inplace_changes):
                 inc_path = os.path.join(Constants.SCHEMA_ROOT,
                                         *SchemaServiceBootstrapper.INCREMENTAL_SEQUENCES, fn)
                 Utility.save_json(incremental_list, inc_path)
 
     @staticmethod
-    def __remove_legacy_items(pre_seq: list[dict], nex_seq: list[dict]) -> list[dict]:
+    def __remove_legacy_items(pre_seq: list[dict], nex_seq: list[dict], check_for_inplace_changes: bool) -> list[dict]:
         result = []
         pre_kinds = []
         for pre in pre_seq:
@@ -150,7 +159,21 @@ class SchemaServiceBootstrapper(object):
             if kind := item.get(Constants.SYS_KIND):
                 if kind not in pre_kinds:
                     result.append(item)
+                elif check_for_inplace_changes:
+                    if SchemaServiceBootstrapper.__deep_compare_resources_are_different(
+                            item.get(Constants.LOAD_RELATIVE_PATH, '')):
+                        result.append(item)  # content has changed, e.g. DEVELOPMENT to PUBLISHED
         return result
+
+    @staticmethod
+    def __deep_compare_resources_are_different(rel_path: str) -> bool:
+        cmt = str(os.path.join(SchemaServiceBootstrapper.__COMMUNITY_RESOURCES, rel_path))
+        loc = str(os.path.join(SchemaServiceBootstrapper.__LOCAL_RESOURCES, rel_path))
+        if os.path.isfile(cmt) and os.path.isfile(loc):
+            cmt_lines = '\n'.join(Utility.load_md(cmt))  # load as text
+            loc_lines = '\n'.join(Utility.load_md(loc))  # load as text
+            return cmt_lines != loc_lines
+        return False  # ignore
 
     @staticmethod
     def __validate_incremental_sequence(sequence: list):
@@ -229,7 +252,7 @@ class SchemaServiceBootstrapper(object):
                 schema = Utility.load_json(path)
                 kind = schema['schemaInfo']['schemaIdentity']['id']
                 rel_path = pathlib.Path(Utility.get_relative_path(path, top)).as_posix()
-                load_sequence.append({Constants.SYS_KIND: kind, "relativePath": rel_path})
+                load_sequence.append({Constants.SYS_KIND: kind, Constants.LOAD_RELATIVE_PATH: rel_path})
         return load_sequence
 
     def __re_order_dependencies(self, done: list) -> list:
