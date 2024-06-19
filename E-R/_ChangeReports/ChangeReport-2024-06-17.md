@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 707-m24-2-maintenance</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 703-eds-naturalization-flag</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2024-06-17T11:01:36+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
 |Commit SHA|599f2f61def4a6a36a229b10b030876f0b7b0408|_To be updated manually when publishing to the community repository._|
@@ -255,6 +255,7 @@
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.3.0`](../master-data/ConnectedSourceDataJob.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.4.0`](../master-data/ConnectedSourceDataJob.1.4.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.5.0`](../master-data/ConnectedSourceDataJob.1.5.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.6.0`](../master-data/ConnectedSourceDataJob.1.6.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`](../master-data/ConnectedSourceRegistryEntry.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](../master-data/ConnectedSourceRegistryEntry.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0`](../master-data/ConnectedSourceRegistryEntry.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1163,3 +1164,10 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+
+# Summary of New Schemas
+**Number of new Schemas: 1**
+
+|Kind|Status|Status Local|Status Community|
+|----|----|----|----|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.6.0`](../master-data/ConnectedSourceDataJob.1.6.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
