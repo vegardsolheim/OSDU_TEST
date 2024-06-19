@@ -37,7 +37,8 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "FacilitySpecifications[0].FacilitySpecificationQuantity",
-        "VerticalMeasurements[0].VerticalMeasurement"
+        "VerticalMeasurements[0].VerticalMeasurement",
+        "LocationUncertainty.LocationUncertainty"
       ]
     }
   ],
@@ -290,6 +291,10 @@
     "ConditionID": "namespace:reference-data--WellCondition:Active:",
     "OutcomeID": "namespace:reference-data--WellBusinessIntentionOutcome:Achieved:",
     "StatusSummaryID": "namespace:reference-data--WellStatusSummary:Planning:",
+    "LocationUncertainty": {
+      "LocationUncertainty": 1.5,
+      "ConfidenceLevel": 1.0
+    },
     "ExtensionProperties": {}
   }
 }
