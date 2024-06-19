@@ -884,7 +884,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Facility"></a>
 * **Facility**<br>
   (OSDU) In current OSDU definitions Well, Wellbore and Rig are "facilities". Surface facilities like, e.g., compressors, pumps, pipelines, are currently not modelled.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.1.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.2.0.md), [master-data--Well](../../E-R/master-data/Well.1.3.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.1.md)
+    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.1.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.2.0.md), [master-data--Well](../../E-R/master-data/Well.1.4.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.1.md)
 <a name="Facility-Event-Type"></a>
 * **Facility Event Type**<br>
   (OSDU entity type **FacilityEventType** in group-type reference-data) Description: _Used to describe the type of facility events._<br>
@@ -3206,7 +3206,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Well"></a>
 * **Well**<br>
   (OSDU entity type **Well** in group-type master-data) Description: _The origin of a set of wellbores._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Well](../../E-R/master-data/Well.1.3.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Well](../../E-R/master-data/Well.1.4.0.md)
 <a name="Well-Activity"></a>
 * **Well Activity**<br>
   (OSDU entity type **WellActivity** in group-type master-data) Description: _A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._<br>
