@@ -372,7 +372,8 @@ class Utility(object):
         """Given a workbook lookup cell label, unpack it, load the referenced file, lookup the keyed object and return
         it (dictionary, list or string). Return an empty dictionary on error"""
         if matches := Utility.__UNPACK_LOOK_UP_JSON_RE.findall(cell_label):
-            path = str(os.path.join(Constants.SCHEMA_ROOT, matches[0][0]))
+            rel_path = matches[0][0].replace('\\', '/').split('/')  # Unix/GitLab standard for relative paths
+            path = str(os.path.join(Constants.SCHEMA_ROOT, *rel_path))
             entity_key = matches[0][1]
             key = matches[0][2]
             if os.path.isfile(path):

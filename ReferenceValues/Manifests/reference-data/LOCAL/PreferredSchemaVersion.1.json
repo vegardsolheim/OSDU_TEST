@@ -1203,11 +1203,11 @@
         "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:master-data--ConnectedSourceDataJob:1\".",
         "Code": "osdu:wks:master-data--ConnectedSourceDataJob:1",
         "MinimumKindVersion": "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
-        "PreferredKindVersion": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
-        "MaximumKindVersion": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
+        "PreferredKindVersion": "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0",
+        "MaximumKindVersion": "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 6fe1ab55.",
-        "CommitDate": "2024-03-11T15:07:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA a2ac9847.",
+        "CommitDate": "2024-06-18T15:43:06+00:00"
       }
     },
     {

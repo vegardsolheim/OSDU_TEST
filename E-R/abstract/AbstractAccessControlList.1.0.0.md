@@ -66,6 +66,7 @@ The access control tags associated with this entity. This structure is included 
 | Included by | [ConnectedSourceDataJob.1.3.0](../master-data/ConnectedSourceDataJob.1.3.0.md) | OnIngestionAcl | one |  |
 | Included by | [ConnectedSourceDataJob.1.4.0](../master-data/ConnectedSourceDataJob.1.4.0.md) | OnIngestionAcl | one |  |
 | Included by | [ConnectedSourceDataJob.1.5.0](../master-data/ConnectedSourceDataJob.1.5.0.md) | OnIngestionAcl | one |  |
+| Included by | [ConnectedSourceDataJob.1.6.0](../master-data/ConnectedSourceDataJob.1.6.0.md) | OnIngestionAcl | one |  |
 | Included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | acl | one |  |
 | Included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | acl | one |  |
 | Included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | acl | one |  |

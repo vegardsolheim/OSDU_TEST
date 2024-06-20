@@ -814,6 +814,25 @@
     "data.Workflows[]": "object",
     "data.Workflows[].Parameters[]": "object"
   },
+  "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
+    "data.Workflows[]": "object",
+    "data.Workflows[].Parameters[]": "object"
+  },
   "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
