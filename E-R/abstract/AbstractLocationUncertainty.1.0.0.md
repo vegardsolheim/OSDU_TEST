@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # AbstractLocationUncertainty [Status: Pending]
-Enter a meaningful description for AbstractLocationUncertainty.
+A simple uncertainty quantification for a point location.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractLocationUncertainty:1.0.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M24.2, tag v0.27.2
@@ -50,8 +50,8 @@ Enter a meaningful description for AbstractLocationUncertainty.
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|LocationUncertainty| |number|optional|Location Uncertainty|Position uncertainty refers to the radius around a given location that is likely to contain the true value of the measurement with a specified confidence level. The position is defined in three-dimensional space with x, y, and z coordinates. For instance, if the location uncertainty is 1.5 meters and the confidence level is 1 sigma (approximately 61%), it means that the actual location is expected to be within a sphere of 1.5 meters radius from the reported position 61% of the time.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|1.5|
-|ConfidenceLevel| |number|optional|Confidence Level|The confidence level, expressed as a three-dimensional sigma, indicates the degree of certainty that the predicted three-dimensional location is accurate. For example, if the location uncertainty is 1.5 meters and the confidence level is 1 sigma, it means that the actual position is expected to fall within a sphere with a radius of 1.5 meters from the reported position 61% of the time. The radius represents the extent of this sphere, defined by the location uncertainty. For a three-dimensional position given in x, y, and z coordinates, the rule of thumb for sigma levels is as follows: 1 sigma corresponds to a 61% confidence level, 2 sigma corresponds to a 99% confidence level and 3 sigma corresponds to nearly a 100% confidence level. In comparison, for a one-dimensional case, these sigma levels represent: 1 sigma corresponds to a 68% confidence level, 2 sigma corresponds to a 95% confidence level and 3 sigma corresponds to a 99.7% confidence level.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
+|Radius3D| |number|optional|Radius3D|Position uncertainty refers to the radius around a given location that is likely to contain the true value of the measurement with a specified confidence level. The position is defined in three-dimensional space with x, y, and z coordinates. For instance, if the location uncertainty is 1.5 meters and the confidence level is 1 sigma (approximately 61% assuming Rayleigh distribution), it means that the actual location is expected to be within a sphere of 1.5 meters radius from the reported position 61% of the time.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|1.5|
+|ConfidenceLevel| |number|optional|ConfidenceLevel|The confidence level, expressed as sigma and assuming Rayleigh distribution, indicates the degree of certainty that the predicted three-dimensional location is accurate. For example, if the location uncertainty is 1.5 meters and the confidence level is 1 sigma, it means that the actual position is expected to fall within a sphere with a radius of 1.5 meters from the reported position 61% of the time. The radius represents the extent of this sphere, defined by the location uncertainty. For a three-dimensional position given in x, y, and z coordinates, the rule of thumb for sigma levels is as follows when assuming Rayleigh distribution: 1 sigma corresponds to a 61% confidence level, 2 sigma corresponds to a 99% confidence level and 3 sigma corresponds to nearly a 100% confidence level. In comparison, for a one-dimensional case assuming Gaussian distribution, these sigma levels represent: 1 sigma corresponds to a 68% confidence level, 2 sigma corresponds to a 95% confidence level and 3 sigma corresponds to a 99.7% confidence level.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -60,6 +60,7 @@ Enter a meaningful description for AbstractLocationUncertainty.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [GenericSite.1.1.0](../master-data/GenericSite.1.1.0.md) | LocationUncertainty | one |  |
 | Included by | [Well.1.4.0](../master-data/Well.1.4.0.md) | LocationUncertainty | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

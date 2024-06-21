@@ -128,7 +128,7 @@ Total number of schemas in this group-type: 32
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 106
+Total number of schemas in this group-type: 107
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -161,6 +161,7 @@ Total number of schemas in this group-type: 106
 * [FluidsReport.1.0.0](master-data/FluidsReport.1.0.0.md) &mdash; _Used to capture an analysis of the drilling mud._
 * [FluidsReport.1.1.0](master-data/FluidsReport.1.1.0.md) &mdash; _Used to capture an analysis of the drilling mud._
 * [FluidsReport.1.2.0](master-data/FluidsReport.1.2.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured as work-product-component--Document, which relate via data.LineageAssertions._
+* [GenericSite.1.0.0](master-data/GenericSite.1.0.0.md) &mdash; _A location of interest classified by a site type, for example an outcrop, where a sample has been acquired._
 * [GeometricTargetSet.1.0.0](master-data/GeometricTargetSet.1.0.0.md) &mdash; _Targets (in the geometrical point of view) for a drilling plan_
 * [GeoPoliticalEntity.1.0.0](master-data/GeoPoliticalEntity.1.0.0.md) &mdash; _A named geographical area which is defined and administered by an official entity._
 * [HoleSection.1.0.0](master-data/HoleSection.1.0.0.md) &mdash; _A section of a wellbore of a constant diameter_

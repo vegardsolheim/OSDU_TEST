@@ -3472,8 +3472,8 @@
         "Name": "GenericSite",
         "Description": "A location of interest classified by a site type, for example an outcrop, where a sample has been acquired.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--GenericSite:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--GenericSite:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3504,8 +3504,8 @@
         "Name": "GenericSite.1",
         "Description": "A location of interest classified by a site type, for example an outcrop, where a sample has been acquired.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--GenericSite:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--GenericSite:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

@@ -232,6 +232,7 @@
   "osdu:wks:master-data--GenericFacility:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--GenericMasterData:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--GenericSite:1.0.0": "PUBLISHED",
+  "osdu:wks:master-data--GenericSite:1.1.0": "DEVELOPMENT",
   "osdu:wks:master-data--GeoPoliticalEntity:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--GeoPoliticalEntity:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--GeometricTargetSet:1.0.0": "PUBLISHED",

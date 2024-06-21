@@ -150,6 +150,7 @@ Properties shared with all master-data schema instances.
 | Included by | [FluidsReport.1.2.0](../master-data/FluidsReport.1.2.0.md) | allOf | one |  |
 | Included by | [GenericFacility.1.0.0](../master-data/GenericFacility.1.0.0.md) | allOf | one |  |
 | Included by | [GenericSite.1.0.0](../master-data/GenericSite.1.0.0.md) | allOf | one |  |
+| Included by | [GenericSite.1.1.0](../master-data/GenericSite.1.1.0.md) | allOf | one |  |
 | Included by | [GeometricTargetSet.1.1.0](../master-data/GeometricTargetSet.1.1.0.md) | allOf | one |  |
 | Included by | [GeoPoliticalEntity.1.1.0](../master-data/GeoPoliticalEntity.1.1.0.md) | allOf | one |  |
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | allOf | one |  |
