@@ -12,6 +12,7 @@ Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to whic
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [SchemaUpgradeChain.1.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx)
+* **Migration Guide (M24.2)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M24.2/reference-data--SchemaUpgradeChain.1.0.0.md)
 * **Migration Guide (M24.1)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M24.1/reference-data--SchemaUpgradeChain.1.0.0.md)
 * **Migration Guide (M24.0)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M24.0/reference-data--SchemaUpgradeChain.1.0.0.md)
 * **Migration Guide (M23.1)** [`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--SchemaUpgradeChain.1.0.0.md)
