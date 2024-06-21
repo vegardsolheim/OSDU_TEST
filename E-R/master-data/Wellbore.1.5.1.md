@@ -10,7 +10,6 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * Schema status: PUBLISHED
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
-* **Migration Guide (M24.1)** [`osdu:wks:master-data--Wellbore:1.5.1` &rarr; `osdu:wks:master-data--Wellbore:1.6.0`](../../Guides/MigrationGuides/M24.1/master-data--Wellbore.1.5.1.md)
 * **Migration Guide (M23.0)** [`osdu:wks:master-data--Wellbore:1.5.0` &rarr; `osdu:wks:master-data--Wellbore:1.5.1`](../../Guides/MigrationGuides/M23.0/master-data--Wellbore.1.5.0.md)
 * Link to &rarr; Proposal workbook [Wellbore.1.5.1.xlsx](../../Proposals/master-data/Wellbore.1.5.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Wellbore.1.5.1.json](../../Authoring/master-data/Wellbore.1.5.1.json)
@@ -431,6 +430,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | WellboreID | one |  |
 | Referred to by | [Sample.2.0.0](Sample.2.0.0.md) | SampleAcquisition.SampleAcquisitionDetail.WellboreID | one |  |
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | SampleAcquisition.SampleAcquisitionDetail.WellboreID | one |  |
+| Referred to by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | SourceConfigurations[].SourceWellboreID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | ReceiverConfigurations[].WellboreID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.3.0](SeismicAcquisitionSurvey.1.3.0.md) | SourceConfigurations[].SourceWellboreID | one |  |

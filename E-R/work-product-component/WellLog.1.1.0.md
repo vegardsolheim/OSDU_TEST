@@ -316,6 +316,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [RockSampleAnalysis.1.1.0](RockSampleAnalysis.1.1.0.md) | DepthShiftsID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](RockSampleAnalysis.1.2.0.md) | DepthShiftsID | one |  |
 | Referred to by | [RockSampleAnalysis.1.3.0](RockSampleAnalysis.1.3.0.md) | DepthShiftsID | one |  |
+| Referred to by | [SampleImage.1.0.0](SampleImage.1.0.0.md) | DepthShiftID | one |  |
 | Referred to by | [StimulationJob.1.0.0](StimulationJob.1.0.0.md) | WellLog[] | many (as array) |  |
 | Referred to by | [StimulationStage.1.0.0](StimulationStage.1.0.0.md) | WellLog[] | many (as array) |  |
 

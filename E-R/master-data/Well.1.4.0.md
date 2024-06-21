@@ -10,7 +10,7 @@ The origin of a set of wellbores.
 * Schema status: DEVELOPMENT
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
-* **Migration Guide (M24.1)** [`osdu:wks:master-data--Well:1.3.0` &rarr; `osdu:wks:master-data--Well:1.4.0`](../../Guides/MigrationGuides/M24.1/master-data--Well.1.3.0.md)
+* **Migration Guide (M24.2)** [`osdu:wks:master-data--Well:1.3.0` &rarr; `osdu:wks:master-data--Well:1.4.0`](../../Guides/MigrationGuides/M24.2/master-data--Well.1.3.0.md)
 * Link to &rarr; Proposal workbook [Well.1.4.0.xlsx](../../Proposals/master-data/Well.1.4.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Well.1.4.0.json](../../Authoring/master-data/Well.1.4.0.json)
 * Link to &rarr; [Generated Schema Well.1.4.0.json](../../Generated/master-data/Well.1.4.0.json)

@@ -19,11 +19,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PreferredSchemaVers
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
-| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:dataset--FileCollection.EPC:1 | dataset--FileCollection.EPC major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:dataset--FileCollection.EPC:1". | Changes in PreferredKindVersion, MaximumKindVersion |
-| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:master-data--ReservoirSegment:1 | master-data--ReservoirSegment major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:master-data--ReservoirSegment:1". | Changes in PreferredKindVersion, MaximumKindVersion |
-| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ReferenceDataIndexTemplate:1 | ~~reference-data--ReferenceDataIndexTemplate major version 1~~ | ~~Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--ReferenceDataIndexTemplate:1".~~ | **_Removed_** |
-| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ReservoirSegmentType:1 | reference-data--ReservoirSegmentType major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--ReservoirSegmentType:1". | Changes in PreferredKindVersion, MaximumKindVersion |
-| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--SampleImage:1 | ~~work-product-component--SampleImage major version 1~~ | ~~Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:work-product-component--SampleImage:1".~~ | **_Removed_** |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:master-data--ConnectedSourceDataJob:1 | master-data--ConnectedSourceDataJob major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:master-data--ConnectedSourceDataJob:1". | Changes in PreferredKindVersion, MaximumKindVersion |
 
 # Value Spreadsheet and Manifest
 

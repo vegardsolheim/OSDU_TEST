@@ -127,6 +127,63 @@ class ProgressInterface(object):
         return ProgressInterface.WIDGET.WasCancelled()
 
 
+class GitRepoClone(object):
+    """A data object, which holds a local git repo clone path, and returns the active branch, remote git."""
+    def __init__(self, name: str, path=''):
+        """Create an instance with name and optional path."""
+        self.__name = name
+        self.__repo = None
+        self.__path = path
+        self.__branch = ''
+        if self.__path:
+            self.__repo = Repo(path)
+            self.__branch = self.__repo.active_branch.name
+
+    def set_path(self, path: str):
+        if path and isinstance(path, str):
+            self.__path = path
+            self.__repo = Repo(path)
+            self.__branch = self.__repo.active_branch.name
+
+    @property
+    def label(self) -> str:
+        if self.defined:
+            return f'Local path: "{self.path}"\nCurrent active branch: {self.active_branch}\nRemote url: {self.remote_git}.'
+        else:
+            return 'Unspecified, select a local clone of the repo.'
+
+    @property
+    def path(self) -> str:
+        return self.__path
+
+    @property
+    def name(self) -> str:
+        return self.__name
+
+    @property
+    def repo(self) -> Repo:
+        return self.__repo
+
+    @property
+    def active_branch(self) -> str:
+        return self.__branch
+
+    @property
+    def defined(self) -> bool:
+        return self.__repo is not None
+
+    @property
+    def remote_git(self) -> str:
+        if self.defined:
+            for remote in self.repo.remotes:
+                for url in remote.urls:
+                    return LocalRepo.remove_credentials(url)
+        return ''
+
+    def __str__(self) -> str:
+        return f'{self.__name}: {self.__path}, branch {self.__branch}'
+
+
 class LocalRepo(object):
     QUICK = False
 
@@ -162,7 +219,8 @@ class LocalRepo(object):
     @staticmethod
     def remove_credentials(git_url: str) -> str:
         result = git_url
-        if result.startswith('https://oauth2'):
+        if '@' in result:  # this is to filter username:personal_access_token:
+            # https://username:personal_access_token@gitlab.opengroup...
             result = f"https://{'@'.join(result.split('@')[1:])}"
         return result
 
