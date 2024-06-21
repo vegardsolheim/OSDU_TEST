@@ -278,6 +278,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 | Referred to by | [FaultSystem.1.2.0](FaultSystem.1.2.0.md) | SeismicLineGeometries[] | many (as array) |  |
 | Referred to by | [FaultSystem.1.3.0](FaultSystem.1.3.0.md) | SeismicLineGeometries[] | many (as array) |  |
 | Referred to by | [FaultSystem.1.4.0](FaultSystem.1.4.0.md) | SeismicLineGeometries[] | many (as array) |  |
+| Referred to by | [FaultSystem.1.4.1](FaultSystem.1.4.1.md) | SeismicLineGeometries[] | many (as array) | Deprecated |
 | Referred to by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | SeismicLineGeometries[].SeismicLineGeometryID | one |  |
 | Referred to by | [Seismic2DInterpretationSet.1.1.0](../master-data/Seismic2DInterpretationSet.1.1.0.md) | SeismicLineGeometries[].SeismicLineGeometryID | one |  |
 | Referred to by | [Seismic2DInterpretationSet.1.2.0](../master-data/Seismic2DInterpretationSet.1.2.0.md) | SeismicLineGeometries[].SeismicLineGeometryID | one |  |

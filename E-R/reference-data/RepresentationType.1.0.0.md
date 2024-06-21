@@ -172,6 +172,7 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
 | Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | Faults[].Type | one |  |
 | Referred to by | [FaultSystem.1.3.0](../work-product-component/FaultSystem.1.3.0.md) | Faults[].Type | one |  |
 | Referred to by | [FaultSystem.1.4.0](../work-product-component/FaultSystem.1.4.0.md) | Faults[].Type | one |  |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | Faults[].Type | one | Deprecated |
 | Referred to by | [GenericRepresentation.1.0.0](../work-product-component/GenericRepresentation.1.0.0.md) | Type | one |  |
 | Referred to by | [GenericRepresentation.1.1.0](../work-product-component/GenericRepresentation.1.1.0.md) | Type | one |  |
 | Referred to by | [GenericRepresentation.1.2.0](../work-product-component/GenericRepresentation.1.2.0.md) | Type | one |  |

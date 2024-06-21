@@ -333,7 +333,7 @@ Total number of schemas in this group-type: 76
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 162
+Total number of schemas in this group-type: 164
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -361,6 +361,7 @@ Total number of schemas in this group-type: 162
 * [FaultSystem.1.1.0](work-product-component/FaultSystem.1.1.0.md) &mdash; _A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items._
 * [FaultSystem.1.2.0](work-product-component/FaultSystem.1.2.0.md) &mdash; _A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items._
 * [FaultSystem.1.3.0](work-product-component/FaultSystem.1.3.0.md) &mdash; _A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items._
+* [FaultSystem.1.4.0](work-product-component/FaultSystem.1.4.0.md) &mdash; _A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items._
 * [FluidBoundaryInterpretation.1.0.0](work-product-component/FluidBoundaryInterpretation.1.0.0.md) &mdash; _FluidBoundary information  associated to Fluid boundary-related objects  (planes, triangulated surfaces)_
 * [FluidBoundaryInterpretation.1.1.0](work-product-component/FluidBoundaryInterpretation.1.1.0.md) &mdash; _FluidBoundary information  associated to Fluid boundary-related objects  (planes, triangulated surfaces)_
 * [FormationIntegrityTest.1.0.0](work-product-component/FormationIntegrityTest.1.0.0.md) &mdash; _A downhole pressure test performed in open hole to measure formation strength._
@@ -476,6 +477,7 @@ Total number of schemas in this group-type: 162
 * [UnsealedSurfaceFramework.1.0.0](work-product-component/UnsealedSurfaceFramework.1.0.0.md) &mdash; _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [UnsealedSurfaceFramework.1.1.0](work-product-component/UnsealedSurfaceFramework.1.1.0.md) &mdash; _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [UnsealedSurfaceFramework.1.2.0](work-product-component/UnsealedSurfaceFramework.1.2.0.md) &mdash; _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
+* [UnsealedSurfaceFramework.1.3.0](work-product-component/UnsealedSurfaceFramework.1.3.0.md) &mdash; _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [UnstructuredColumnLayerGridRepresentation.1.0.0](work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are only organized by column._
 * [UnstructuredColumnLayerGridRepresentation.1.1.0](work-product-component/UnstructuredColumnLayerGridRepresentation.1.1.0.md) &mdash; _Definition of a collection of polyhedra which are only organized by column._
 * [UnstructuredGridRepresentation.1.0.0](work-product-component/UnstructuredGridRepresentation.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are not organized in any dimension._

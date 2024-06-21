@@ -450,6 +450,13 @@ Used to describe the unit of measures.
 | Referred to by | [FaultSystem.1.4.0](../work-product-component/FaultSystem.1.4.0.md) | Faults[].FaultHeaveNumberUOM | one |  |
 | Referred to by | [FaultSystem.1.4.0](../work-product-component/FaultSystem.1.4.0.md) | Faults[].FaultNetSlipNumberUOM | one |  |
 | Referred to by | [FaultSystem.1.4.0](../work-product-component/FaultSystem.1.4.0.md) | Faults[].StratigraphicFaultOffsetUOM | one |  |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | SeismicDomainUOM | one | Deprecated |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | Faults[].SeismicFaultLengthUOM | one | Deprecated |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | Faults[].SeismicFaultSurfaceAreaUOM | one | Deprecated |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | Faults[].VerticalFaultDipAngleUOM | one | Deprecated |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | Faults[].FaultHeaveNumberUOM | one | Deprecated |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | Faults[].FaultNetSlipNumberUOM | one | Deprecated |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | Faults[].StratigraphicFaultOffsetUOM | one | Deprecated |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyUnit | one |  |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.BarrelFormulation[].ConcentrationUnitOfMeasure | one |  |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.BarrelFormulation[].ProductUnitOfMeasure | one |  |

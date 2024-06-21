@@ -10,7 +10,7 @@ A set of picked faults. In the earth modeling domain this entity corresponds to 
 * Schema status: PUBLISHED
 * First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultSystem:1.3.0`](FaultSystem.1.3.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--FaultSystem:1.4.0`](FaultSystem.1.4.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultSystem:1.3.0`](FaultSystem.1.3.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--FaultSystem:1.4.1`](FaultSystem.1.4.1.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--FaultSystem:1.2.0` &rarr; `osdu:wks:work-product-component--FaultSystem:1.3.0`](../../Guides/MigrationGuides/M17/FaultSystem.1.2.0.md)
 * **Migration Guide (M13)** [`osdu:wks:work-product-component--FaultSystem:1.1.0` &rarr; `osdu:wks:work-product-component--FaultSystem:1.2.0`](../../Guides/MigrationGuides/M13/FaultSystem.1.1.0.md)
 * Link to &rarr; Proposal workbook [FaultSystem.1.2.0.xlsx](../../Proposals/work-product-component/FaultSystem.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -256,6 +256,7 @@ A set of picked faults. In the earth modeling domain this entity corresponds to 
 | Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | FaultSystemID | one |  |
 | Referred to by | [UnsealedSurfaceFramework.1.2.0](UnsealedSurfaceFramework.1.2.0.md) | FaultSystemID | one |  |
 | Referred to by | [UnsealedSurfaceFramework.1.3.0](UnsealedSurfaceFramework.1.3.0.md) | FaultSystemID | one |  |
+| Referred to by | [UnsealedSurfaceFramework.1.3.1](UnsealedSurfaceFramework.1.3.1.md) | FaultSystemID | one | Deprecated |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
