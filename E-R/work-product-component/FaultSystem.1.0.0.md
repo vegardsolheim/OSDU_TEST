@@ -11,7 +11,7 @@ A set of picked faults.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Supported formats:
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultSystem:1.1.0`](FaultSystem.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--FaultSystem:1.4.0`](FaultSystem.1.4.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultSystem:1.1.0`](FaultSystem.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--FaultSystem:1.4.1`](FaultSystem.1.4.1.md)
 * **Migration Guide (M11)** [`osdu:wks:work-product-component--FaultSystem:1.0.0` &rarr; `osdu:wks:work-product-component--FaultSystem:1.1.0`](../../Guides/MigrationGuides/M11/FaultSystem.1.0.0.md)
 * Link to &rarr; [Authoring Schema FaultSystem.1.0.0.json](../../Authoring/work-product-component/FaultSystem.1.0.0.json)
 * Link to &rarr; [Generated Schema FaultSystem.1.0.0.json](../../Generated/work-product-component/FaultSystem.1.0.0.json)
@@ -251,6 +251,7 @@ A set of picked faults.
 | Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | FaultSystemID | one |  |
 | Referred to by | [UnsealedSurfaceFramework.1.2.0](UnsealedSurfaceFramework.1.2.0.md) | FaultSystemID | one |  |
 | Referred to by | [UnsealedSurfaceFramework.1.3.0](UnsealedSurfaceFramework.1.3.0.md) | FaultSystemID | one |  |
+| Referred to by | [UnsealedSurfaceFramework.1.3.1](UnsealedSurfaceFramework.1.3.1.md) | FaultSystemID | one | Deprecated |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

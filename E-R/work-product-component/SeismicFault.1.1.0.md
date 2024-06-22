@@ -279,6 +279,7 @@ A representation of a single fault picked on the basis of seismic data. The reco
 | Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | SeismicFaultIDs[] | many (as array) |  |
 | Referred to by | [UnsealedSurfaceFramework.1.2.0](UnsealedSurfaceFramework.1.2.0.md) | SeismicFaultIDs[] | many (as array) |  |
 | Referred to by | [UnsealedSurfaceFramework.1.3.0](UnsealedSurfaceFramework.1.3.0.md) | SeismicFaultIDs[] | many (as array) |  |
+| Referred to by | [UnsealedSurfaceFramework.1.3.1](UnsealedSurfaceFramework.1.3.1.md) | SeismicFaultIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

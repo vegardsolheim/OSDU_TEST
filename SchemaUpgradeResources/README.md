@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 376 configurations defined.
+There are 379 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -56,6 +56,7 @@ There are 376 configurations defined.
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.3.0](master-data/ConnectedSourceDataJob.1.3.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.4.0](master-data/ConnectedSourceDataJob.1.4.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceDataJob:1.5.0](master-data/ConnectedSourceDataJob.1.5.0.json)|_Default_|
+|[osdu:wks:master-data--ConnectedSourceDataJob:1.6.0](master-data/ConnectedSourceDataJob.1.6.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0](master-data/ConnectedSourceRegistryEntry.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0](master-data/ConnectedSourceRegistryEntry.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0](master-data/ConnectedSourceRegistryEntry.1.3.0.json)|_Default_|
@@ -247,6 +248,7 @@ There are 376 configurations defined.
 |[osdu:wks:work-product-component--FaultSystem:1.2.0](work-product-component/FaultSystem.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultSystem:1.3.0](work-product-component/FaultSystem.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultSystem:1.4.0](work-product-component/FaultSystem.1.4.0.json)|_Default_|
+|[osdu:wks:work-product-component--FaultSystem:1.4.1](work-product-component/FaultSystem.1.4.1.json)|_Default_|
 |[osdu:wks:work-product-component--FluidBoundaryInterpretation:1.1.0](work-product-component/FluidBoundaryInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--FluidBoundaryInterpretation:1.2.0](work-product-component/FluidBoundaryInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--FormationIntegrityTest:1.1.0](work-product-component/FormationIntegrityTest.1.1.0.json)|_Default_|
@@ -358,6 +360,7 @@ There are 376 configurations defined.
 |[osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0](work-product-component/UnsealedSurfaceFramework.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0](work-product-component/UnsealedSurfaceFramework.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0](work-product-component/UnsealedSurfaceFramework.1.3.0.json)|_Default_|
+|[osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1](work-product-component/UnsealedSurfaceFramework.1.3.1.json)|_Default_|
 |[osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.1.0](work-product-component/UnstructuredColumnLayerGridRepresentation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.2.0](work-product-component/UnstructuredColumnLayerGridRepresentation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--UnstructuredGridRepresentation:1.1.0](work-product-component/UnstructuredGridRepresentation.1.1.0.json)|_Default_|
