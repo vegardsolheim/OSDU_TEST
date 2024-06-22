@@ -1991,6 +1991,14 @@ Detailed report of changes _after_ [2024-05-10](./_ChangeReports/ChangeReport-20
 Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-2024-06-17.md).
 
 1. **Connected Source/External Data Services**
-    1. [master-data--ConnectedSourceDataJob](./master-data/ConnectedSourceDataJob.1.6.0.md) is 
+    1. [master-data--ConnectedSourceDataJob](./master-data/ConnectedSourceDataJob.1.6.0.md) is
        [augmented with a flag](../Guides/MigrationGuides/M24.2/master-data--ConnectedSourceDataJob.1.5.0.md) to
        control naturalization (creating content copies) in the target platform.
+2. **Geophysics Domain**
+    1. The legacy FaultSystem is deprecated in favour of the already
+       existing [UnsealedSurfaceFramework](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
+       or [PersistedCollection](./work-product-component/PersistedCollection.1.2.0.md)
+       aggregating [SeismicFaults](./work-product-component/SeismicFault.1.3.0.md).
+    2. As a consequence, [UnsealedSurfaceFramework](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
+       is [updated](../Guides/MigrationGuides/M24.2/work-product-component--UnsealedSurfaceFramework.1.3.0.md) to
+       discourage the use of FaultSystem (via `FaultSystemID`).
