@@ -689,6 +689,7 @@ class ChangeReport(object):
     FIXED = '`{}`'
     __MISSING_LINK = '|`'
     __FIXED_TAG = '`'
+    __BR = '<br />'
 
     @staticmethod
     def get_change_report_path() -> str:
@@ -825,10 +826,15 @@ class ChangeReport(object):
 
     @staticmethod
     def __check_semantic_version(older: str, younger: str, force: bool) -> str:
+        kind = Constants.path_to_kind(younger)
+        if published_schema_changes := ChangeReport.__catch_changes_of_published_schemas(kind, younger):
+            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS,
+                                                      ChangeReport.__trace_to_source_schema(younger))
+            Logger.log_error_or_warning(published_schema_changes)
+            return ChangeReport.__BR + published_schema_changes.replace('\n', ChangeReport.__BR)
         result = ''
         comparer = SemanticVersionComparison(older, younger)
         if older != '' and comparer.is_versioned():
-            kind = Constants.path_to_kind(younger)
             skip = (SchemaInfo.is_in_remote(kind) or os.path.dirname(older) != os.path.dirname(younger)) and not force
             msg = '; group-type migration' if os.path.dirname(older) != os.path.dirname(younger) else ''
             action = 'Skipping' if skip else 'Checking'
@@ -842,11 +848,36 @@ class ChangeReport(object):
                 Logger.log_error_or_warning(all_errors)
                 file_path = ChangeReport.__trace_to_source_schema(younger)
                 ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, file_path)
-                result = '; {}<br />{}'.format(result.replace('->', '&rarr;'), all_errors.replace('\n', '<br />'))
+                result = '; {}<br />{}'.format(result.replace('->', '&rarr;'), all_errors.replace('\n', ChangeReport.__BR))
             else:
                 result = msg or '; Conformal with semantic versioning'
             MigrationGuide(older, younger)
             Logger.stage_info_pop()
+        return result
+
+    @staticmethod
+    def __catch_changes_of_published_schemas(kind: str, younger: str) -> str:
+        result = ''
+        if SchemaInfo.is_in_remote(kind) and SchemaInfo.get_remote_schema_status(kind) in [SchemaInfo.PUBLISHED,
+                                                                                           SchemaInfo.OBSOLETE]:
+            remote = SchemaInfo.get_remote_generated_schema_path(younger)
+            local_schema = Utility.load_md(younger)  # read as text
+            remote_schema = Utility.load_md(remote)  # read as text
+            n_remote = len(remote_schema)
+            if ''.join(local_schema) != ''.join(remote_schema):
+                for i, local_line in enumerate(local_schema):
+                    if Constants.LICENSE_KEY in local_line:  # if this changed it is a side effect, skip
+                        continue
+                    if i < n_remote and local_line != remote_schema[i]:
+                        source = ChangeReport.__trace_to_source_schema(younger)
+                        fn = os.path.join(os.path.basename(os.path.dirname(os.path.dirname(source))),
+                                          os.path.basename(os.path.dirname(source)),
+                                          os.path.basename(source))
+                        result = (f'\n**Error**: An already published schema changed: {kind}\n'
+                                  f'   First change in line {i + 1}: {local_line.strip()} published: '
+                                  f'{remote_schema[i].strip()}.\n'
+                                  f'   _Please rollback changes to {fn}._')
+                        break
         return result
 
     @staticmethod
