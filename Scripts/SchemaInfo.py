@@ -8,10 +8,12 @@ from Scripts.ProposalSheet import ProposalSheet
 class SchemaInfo(object):
     DEVELOPMENT = 'DEVELOPMENT'
     PUBLISHED = 'PUBLISHED'
+    OBSOLETE = 'OBSOLETE'
     __SCHEMA_AUTHORITY = 'osdu'
     __INTERNAL_AUTHORITY = 'osdu'
     __STATUS_DICT = {}
     __REVIEW_LUT = {ProposalSheet.ACCEPTED: PUBLISHED, ProposalSheet.PENDING: DEVELOPMENT}
+    __REMOTE_PATH = ''
     __COMMUNITY_SCHEMA_STATUS = {}
     __GENERICS = Constants.generic_group_type_entity_names()
 
@@ -53,6 +55,10 @@ class SchemaInfo(object):
         return SchemaInfo.__STATUS_DICT.get(kind, SchemaInfo.DEVELOPMENT)
 
     @staticmethod
+    def get_remote_schema_status(kind: str) -> str:
+        return SchemaInfo.__COMMUNITY_SCHEMA_STATUS.get(kind, '')
+
+    @staticmethod
     def load_schema_status_dictionary():
         if not SchemaInfo.__STATUS_DICT:
             SchemaInfo.__STATUS_DICT = SchemaInfo.__load_schema_status_settings()
@@ -65,8 +71,8 @@ class SchemaInfo(object):
 
     @staticmethod
     def __load_schema_status_settings() -> dict:
-        settings = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER,
-                                Constants.SCHEMA_STATUS_SETTINGS)
+        settings = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER,
+                                    Constants.SCHEMA_STATUS_SETTINGS))
         return Utility.load_json(settings)
 
     def get_info(self) -> dict:
@@ -110,10 +116,18 @@ class SchemaInfo(object):
     @staticmethod
     def load_remote_schema_status(remote_path: str):
         SchemaInfo.__COMMUNITY_SCHEMA_STATUS = {}
+        SchemaInfo.__REMOTE_PATH = remote_path
         if not remote_path:
             return
-        path = os.path.join(remote_path, *Constants.GENERATED_FOLDER,
-                            Constants.SCHEMA_STATUS_SETTINGS)
+        path = str(os.path.join(remote_path, *Constants.GENERATED_FOLDER,
+                                Constants.SCHEMA_STATUS_SETTINGS))
         if os.path.isfile(path):
             SchemaInfo.__COMMUNITY_SCHEMA_STATUS = Utility.load_json(path)
 
+    @staticmethod
+    def get_remote_generated_schema_path(local_path: str) -> str:
+        if os.path.isfile(local_path) and SchemaInfo.__REMOTE_PATH:
+            fn = os.path.basename(local_path)
+            gt = os.path.basename(os.path.dirname(local_path))
+            return str(os.path.join(SchemaInfo.__REMOTE_PATH, *Constants.GENERATED_FOLDER, gt, fn))
+        return ''

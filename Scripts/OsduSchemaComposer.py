@@ -109,7 +109,8 @@ class OsduSchemaComposer(object):
             target = Utility.get_target_path(path, Constants.GENERATED_FOLDER[0])
             print(f'Processing {Utility.get_relative_path(target)}')
             kind = Constants.path_to_kind(target)
-            skip = SchemaInfo.is_in_remote(kind) and not self.__force  # force means not skipping
+            changed = ItemsRequiringUpdates.is_update_required(ItemsRequiringUpdates.SCHEMAS, target)
+            skip = SchemaInfo.is_in_remote(kind) and not changed and not self.__force  # force means not skipping
             if not self.entity_info.is_ok():
                 Logger.error_abort(f'Essential properties are missing in the schema: {path}')
             if skip:
@@ -138,6 +139,8 @@ class OsduSchemaComposer(object):
                     status = 'Generated '
                     if Utility.save_json(self.schema, target):
                         ItemsRequiringUpdates.schema_changed(target)
+                    else:
+                        ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.SCHEMAS, target)
                     dep_entry = self.entity_dependencies.get(self.entity_info.entity_version(), {})
                     register = len(dep_entry) > 0
                     sc = self.schema.get(Constants.X_SIDE_CAR)
