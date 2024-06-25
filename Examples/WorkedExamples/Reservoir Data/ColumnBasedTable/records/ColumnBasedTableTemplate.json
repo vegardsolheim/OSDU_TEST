@@ -41,20 +41,20 @@
         "ValueCount": 1,
         "PropertyType": {
           "PropertyTypeID": "namespace:reference-data--PropertyType:323df361-784e-4062-a346-ff4ba80a78f0:",
-          "Name": "Sample ID"
+          "Name": "ordinal number"
         },
-        "ColumnName": "Index"
+        "ColumnName": "Sample ID"
       }
     ],
     "Columns": [
       {
-        "ValueType": "double",
+        "ValueType": "number",
         "ValueCount": 1,
         "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:%25:",
         "UnitQuantityID": "namespace:reference-data--UnitQuantity:dimensionless:",
         "PropertyType": {
-          "PropertyTypeID": "namespace:reference-data--PropertyType:8e3c5579-7efd-40d0-ab03-bc79452dd2db:",
-          "Name": "Salinity"
+          "PropertyTypeID": "namespace:reference-data--PropertyType:3b02c4fe-1e66-4e51-bc53-81855e72d147:",
+          "Name": "salinity"
         },
         "FacetIDs": [
           {
@@ -62,61 +62,63 @@
             "FacetRoleID": "namespace:reference-data--FacetRole:Water:"
           }
         ],
-        "ColumnName": "Sample salinity"
+        "ColumnName": "Sample Salinity"
       },
       {
-        "ValueType": "double",
+        "ValueType": "number",
         "ValueCount": 1,
         "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:g%2Fcm3:",
         "UnitQuantityID": "namespace:reference-data--UnitQuantity:mass%20per%20volume:",
         "PropertyType": {
-          "PropertyTypeID": "namespace:reference-data--PropertyType:8e3c5579-7efd-40d0-ab03-bc79452dd2db:",
-          "Name": "Sample Density"
-        }
+          "PropertyTypeID": "namespace:reference-data--PropertyType:8cf38da3-e98e-4134-a186-1c6f562d6430:",
+          "Name": "bulk density"
+        },
+        "ColumnName": "Sample Density"
       },
       {
-        "ValueType": "double",
+        "ValueType": "number",
         "ValueCount": 1,
         "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:ohm:",
         "UnitQuantityID": "namespace:reference-data--UnitQuantity:electric%20resistance:",
         "PropertyType": {
-          "PropertyTypeID": "namespace:reference-data--PropertyType:8e3c5579-7efd-40d0-ab03-bc79452dd2db:",
-          "Name": "sample Resistivity"
-        }
+          "PropertyTypeID": "namespace:reference-data--PropertyType:7c0d1a5d-483e-4d77-81f3-9883527838d2:",
+          "Name": "resistivity"
+        },
+        "ColumnName": "Sample Resistivity"
       },
       {
-        "ValueType": "double",
+        "ValueType": "number",
         "ValueCount": 1,
         "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:%25:",
         "UnitQuantityID": "namespace:reference-data--UnitQuantity:dimensionless:",
         "PropertyType": {
-          "PropertyTypeID": "namespace:reference-data--PropertyType:a816a113-1544-4f58-bc6d-7c030b65627b:",
-          "Name": "Dissolved C02"
+          "PropertyTypeID": "namespace:reference-data--PropertyType:3dbec38b-a205-4e0d-a4cb-70f9af7572e5:",
+          "Name": "concentration"
         },
         "FacetIDs": [
           {
             "FacetTypeID": "namespace:reference-data--FacetType:what:",
-            "FacetRoleID": "namespace:reference-data--FacetRole:C02:"
+            "FacetRoleID": "namespace:reference-data--FacetRole:CO2:"
           }
         ],
         "ColumnName": "Dissolved CO2"
       },
       {
-        "ValueType": "Double",
+        "ValueType": "number",
         "ValueCount": 1,
         "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:%25:",
         "UnitQuantityID": "namespace:reference-data--UnitQuantity:dimensionless:",
         "PropertyType": {
-          "PropertyTypeID": "namespace:reference-data--PropertyType:a816a113-1544-4f58-bc6d-7c030b65627b:",
-          "Name": "Dissolved H25"
+          "PropertyTypeID": "namespace:reference-data--PropertyType:3dbec38b-a205-4e0d-a4cb-70f9af7572e5:",
+          "Name": "concentration"
         },
         "FacetIDs": [
           {
             "FacetTypeID": "namespace:reference-data--FacetType:what:",
-            "FacetRoleID": "namespace:reference-data--FacetRole:H25:"
+            "FacetRoleID": "namespace:reference-data--FacetRole:H2S:"
           }
         ],
-        "ColumnName": "Dissolved H25"
+        "ColumnName": "Dissolved H2S"
       },
       {
         "ValueType": "number",
@@ -124,8 +126,8 @@
         "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
         "UnitQuantityID": "namespace:reference-data--UnitQuantity:length%20per%20time:",
         "PropertyType": {
-          "PropertyTypeID": "namespace:reference-data--PropertyType:a816a113-1544-4f58-bc6d-7c030b65627b:",
-          "Name": "Turbidity"
+          "PropertyTypeID": "namespace:reference-data--PropertyType:7f0817ad-46d7-44b4-8b72-6841932b3bfa:",
+          "Name": "turbidity"
         },
         "ColumnName": "Turbidity"
       }

@@ -1970,7 +1970,7 @@ Detailed report of changes _after_ [2024-05-10](./_ChangeReports/ChangeReport-20
 
 1. **Reservoir Management**
     1. [master-data--ReservoirSegment](./master-data/ReservoirSegment.1.2.0.md) has
-       been [updated](../Guides/MigrationGuides/M24.2/master-data--ReservoirSegment.1.1.0.md). The use of the reference
+       been [updated](../Guides/MigrationGuides/M24.1/master-data--ReservoirSegment.1.1.0.md). The use of the reference
        value controlled property `ReservoirSegmentTypeID` has been deprecated in favour of a free
        text `IntentPurposeUseDescription` property.
     2. The use of [reference-data--ReservoirSegmentType](./reference-data/ReservoirSegmentType.1.0.1.md) (used
