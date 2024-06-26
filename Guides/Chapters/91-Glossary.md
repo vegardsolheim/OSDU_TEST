@@ -311,7 +311,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="CDS"></a>
 * **CDS**<br>
   (OSDU Connected Data Source) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.5.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.6.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
 <a name="Cell-Shape-Type"></a>
 * **Cell Shape Type**<br>
   (OSDU entity type **CellShapeType** in group-type reference-data) Description: _An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral._<br>
@@ -495,11 +495,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Connected-Data-Source"></a>
 * **Connected Data Source**<br>
   (OSDU) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.5.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.6.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
 <a name="Connected-Source-Data-Job"></a>
 * **Connected Source Data Job**<br>
   (OSDU entity type **ConnectedSourceDataJob** in group-type master-data) Description: _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.5.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.6.0.md)
 <a name="Connected-Source-Generic"></a>
 * **Connected Source Generic**<br>
   (OSDU entity type **ConnectedSource.Generic** in group-type dataset) Description: _The dataset linked to a connected source._<br>
@@ -802,7 +802,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="EDS"></a>
 * **EDS**<br>
   (OSDU Connected Data Source) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.5.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.6.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
 <a name="Empire"></a>
 * **Empire**<br>
   (GeoPoliticalEntityType) Area governed by a Empire-like related system. Empire is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -855,7 +855,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="External-Data-Source"></a>
 * **External Data Source**<br>
   (OSDU) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.5.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.6.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
 <a name="External-Reference-Value-Mapping"></a>
 * **External Reference Value Mapping**<br>
   (OSDU entity type **ExternalReferenceValueMapping** in group-type reference-data) Description: _This entity is used to provide a mapping of external reference values to the current platform instance reference values. The scope can be global or specific to an external entity type. It can provide simple mappings or complex mappings, which maps the source value to multiple property values — well status and classification is an example for such complex mappings._<br>
@@ -909,10 +909,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fault Plane**<br>
   (ProspectType) Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault. Fault Plane is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.1.0.md)
-<a name="Fault-System"></a>
-* **Fault System**<br>
-  (OSDU entity type **FaultSystem** in group-type work-product-component) Description: _A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--FaultSystem](../../E-R/work-product-component/FaultSystem.1.4.0.md)
 <a name="Fault-Throw-Type"></a>
 * **Fault Throw Type**<br>
   (OSDU entity type **FaultThrowType** in group-type reference-data) Description: _Classification of the fault throw type, e.g. reverse, normal etc._<br>
@@ -3114,7 +3110,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Unsealed-Surface-Framework"></a>
 * **Unsealed Surface Framework**<br>
   (OSDU entity type **UnsealedSurfaceFramework** in group-type work-product-component) Description: _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.3.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.3.1.md)
 <a name="Unstructured-Column-Layer-Grid-Representation"></a>
 * **Unstructured Column Layer Grid Representation**<br>
   (OSDU entity type **UnstructuredColumnLayerGridRepresentation** in group-type work-product-component) Description: _Definition of a collection of polyhedra which are only organized by column._<br>

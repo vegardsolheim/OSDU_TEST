@@ -98,6 +98,7 @@ The group of properties shared by all different kinds of representations.
 | Included by | [UnsealedSurfaceFramework.1.1.0](../work-product-component/UnsealedSurfaceFramework.1.1.0.md) | allOf | one |  |
 | Included by | [UnsealedSurfaceFramework.1.2.0](../work-product-component/UnsealedSurfaceFramework.1.2.0.md) | allOf | one |  |
 | Included by | [UnsealedSurfaceFramework.1.3.0](../work-product-component/UnsealedSurfaceFramework.1.3.0.md) | allOf | one |  |
+| Included by | [UnsealedSurfaceFramework.1.3.1](../work-product-component/UnsealedSurfaceFramework.1.3.1.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

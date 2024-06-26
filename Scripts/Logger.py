@@ -58,11 +58,11 @@ class Logger(object):
             print('No spelling errors found.')
         if len(Logger.ERRORS) > 0:
             if Logger.WIDGET is not None:
-                Logger.WIDGET.AppendText('\nErrors and warnings (summary):\n')
+                Logger.WIDGET.AppendText('\nErrors, warnings or infos (summary):\n')
                 Logger.WIDGET.AppendText('\n'.join(Logger.ERRORS))
                 wx.Yield()
             else:
-                print('\nErrors and warnings (summary):')
+                print('\nErrors, warnings or infos (summary):')
                 print('\n'.join(Logger.ERRORS))
         else:
             print('Success: No Errors or Warnings.')

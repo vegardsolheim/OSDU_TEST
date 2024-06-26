@@ -1922,6 +1922,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -3318,6 +3326,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--FaultSystem:1.4.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--FlowTest:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -4678,6 +4694,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -4951,8 +4975,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA dcd059da.",
-        "CommitDate": "2024-05-29T13:44:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -5436,6 +5460,14 @@
             }
           ],
           "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -6847,6 +6879,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--FaultSystem:1.4.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--FlowTest:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -8207,6 +8247,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -8480,8 +8528,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA dcd059da.",
-        "CommitDate": "2024-05-29T13:44:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -8734,6 +8782,14 @@
             }
           ],
           "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeIDs": [
@@ -10137,6 +10193,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--FaultSystem:1.4.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--FlowTest:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -11497,6 +11561,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -11770,8 +11842,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA dcd059da.",
-        "CommitDate": "2024-05-29T13:44:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -12242,6 +12314,14 @@
             }
           ],
           "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeIDs": [
@@ -13973,6 +14053,20 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--FaultSystem:1.4.1": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--FlowTest:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -16491,6 +16585,20 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -16968,8 +17076,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA dcd059da.",
-        "CommitDate": "2024-05-29T13:44:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -17689,6 +17797,14 @@
             }
           ],
           "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -23128,6 +23244,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--FaultSystem:1.4.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--FlowTest:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -24488,6 +24612,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -24761,8 +24893,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA dcd059da.",
-        "CommitDate": "2024-05-29T13:44:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -25495,6 +25627,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -30927,6 +31067,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--FaultSystem:1.4.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--FlowTest:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -32287,6 +32435,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -32560,8 +32716,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA dcd059da.",
-        "CommitDate": "2024-05-29T13:44:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -33285,6 +33441,14 @@
               ]
             }
           ],
+          "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -38717,6 +38881,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--FaultSystem:1.4.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--FlowTest:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -40077,6 +40249,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -40350,8 +40530,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA dcd059da.",
-        "CommitDate": "2024-05-29T13:44:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -40674,6 +40854,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--FaultSystem:1.4.1": [
+            {
+              "Path": "data.Faults[].SeismicFaultTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--SeismicFault:1.0.0": [
             {
               "Path": "data.SeismicFaultTypeID",
@@ -40707,8 +40895,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 8e339011.",
-        "CommitDate": "2024-04-24T04:56:27+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -40996,6 +41184,20 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--FaultSystem:1.4.1": [
+            {
+              "Path": "data.SeismicPickingTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            },
+            {
+              "Path": "data.Faults[].SeismicPickingTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--SeismicFault:1.0.0": [
             {
               "Path": "data.SeismicPickingTypeID",
@@ -41061,8 +41263,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 8e339011.",
-        "CommitDate": "2024-04-24T04:56:27+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -42754,6 +42956,14 @@
               ]
             }
           ],
+          "osdu:wks:work-product-component--FaultSystem:1.4.1": [
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:work-product-component--FormationIntegrityTest:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
@@ -43243,8 +43453,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f0242cc4.",
-        "CommitDate": "2024-05-09T13:16:52+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {

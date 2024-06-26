@@ -250,6 +250,7 @@
 | Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | GenericRepresentationIDs[] | many (as array) |  |
 | Referred to by | [UnsealedSurfaceFramework.1.2.0](UnsealedSurfaceFramework.1.2.0.md) | GenericRepresentationIDs[] | many (as array) |  |
 | Referred to by | [UnsealedSurfaceFramework.1.3.0](UnsealedSurfaceFramework.1.3.0.md) | GenericRepresentationIDs[] | many (as array) |  |
+| Referred to by | [UnsealedSurfaceFramework.1.3.1](UnsealedSurfaceFramework.1.3.1.md) | GenericRepresentationIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

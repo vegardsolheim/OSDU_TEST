@@ -264,6 +264,7 @@ Geologic information associated to fault-related objects  (marker, fault sticks,
 | Referred to by | [FaultSystem.1.2.0](FaultSystem.1.2.0.md) | Faults[].FaultInterpretationID | one |  |
 | Referred to by | [FaultSystem.1.3.0](FaultSystem.1.3.0.md) | Faults[].FaultInterpretationID | one |  |
 | Referred to by | [FaultSystem.1.4.0](FaultSystem.1.4.0.md) | Faults[].FaultInterpretationID | one |  |
+| Referred to by | [FaultSystem.1.4.1](FaultSystem.1.4.1.md) | Faults[].FaultInterpretationID | one | Deprecated |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |  |
 | Referred to by | [GridConnectionSetRepresentation.1.1.0](GridConnectionSetRepresentation.1.1.0.md) | InterpretationIDs[] | many (as array) |  |
 | Referred to by | [GridConnectionSetRepresentation.1.2.0](GridConnectionSetRepresentation.1.2.0.md) | InterpretationIDs[] | many (as array) |  |
