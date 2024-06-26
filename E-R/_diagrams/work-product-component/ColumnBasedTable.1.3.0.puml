@@ -40,8 +40,6 @@ class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "ColumnBasedTable" *-- "*" "GeoContexts[]"
 "GeoContexts[]" --> "1" "Basin" : "BasinID"
-class "ColumnBasedTableTemplate" <<master-data>>
-"ColumnBasedTable" --> "1" "ColumnBasedTableTemplate" : "ColumnBasedTableTemplateID"
 class "Field" <<master-data>>
 "GeoContexts[]" --> "1" "Field" : "FieldID"
 class "GeoPoliticalEntity" <<master-data>>

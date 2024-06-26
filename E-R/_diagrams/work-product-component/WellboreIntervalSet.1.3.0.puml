@@ -40,10 +40,6 @@ class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "WellboreIntervalSet" *-- "*" "GeoContexts[]"
 "GeoContexts[]" --> "1" "Basin" : "BasinID"
-class "ColumnBasedTableTemplate" <<master-data>>
-abstract "IntervalProperties" <<nested>>
-"WellboreIntervalSet" *-- "1" "IntervalProperties"
-"IntervalProperties" --> "1" "ColumnBasedTableTemplate" : "ColumnBasedTableTemplateID"
 class "Field" <<master-data>>
 "GeoContexts[]" --> "1" "Field" : "FieldID"
 class "GeoPoliticalEntity" <<master-data>>

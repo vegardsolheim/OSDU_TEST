@@ -40,10 +40,6 @@ class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "ReservoirEstimatedVolumes" *-- "*" "GeoContexts[]"
 "GeoContexts[]" --> "1" "Basin" : "BasinID"
-class "ColumnBasedTableTemplate" <<master-data>>
-abstract "Volumes" <<nested>>
-"ReservoirEstimatedVolumes" *-- "1" "Volumes"
-"Volumes" --> "1" "ColumnBasedTableTemplate" : "ColumnBasedTableTemplateID"
 class "Field" <<master-data>>
 "GeoContexts[]" --> "1" "Field" : "FieldID"
 "ReservoirEstimatedVolumes" --> "1" "Field" : "ParentObjectID"

@@ -29,22 +29,6 @@ package "ColumnBasedTableTemplate Referenced-by View" <<rectangle>>
 class "<size:16>ColumnBasedTableTemplate</size>" as ColumnBasedTableTemplate <<master-data>>
 left to right direction
 class "ColumnBasedTableTemplate" <<master-data>>
-package "abstract Entities" as Abstract <<frame>>
-{
-abstract "AbstractColumnBasedTable" <<abstract>> {
-ProductionValues  →  ProductionValuesObservationDescription.ColumnBasedTableTemplateID
-ReservoirEstimatedVolumes  →  Volumes.ColumnBasedTableTemplateID
-WellboreIntervalSet  →  IntervalProperties.ColumnBasedTableTemplateID
-}
-}
-package "work-product-component Entities" as WorkProductComponent <<frame>>
-{
-class "ColumnBasedTable" <<work-product-component>> {
-ColumnBasedTableTemplateID
-}
-}
-"Abstract" -->  "ColumnBasedTableTemplate"
-"WorkProductComponent" -->  "ColumnBasedTableTemplate"
 abstract "AbstractCommonResources" <<Abstraction>>
 "ColumnBasedTableTemplate" -right-|>  "AbstractCommonResources"
 abstract "AbstractMaster" <<Abstraction>>

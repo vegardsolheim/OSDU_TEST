@@ -450,13 +450,6 @@
         "targetEntity": "ColumnBasedTableType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ColumnBasedTableTemplateID",
-        "targetEntity": "ColumnBasedTableTemplate",
-        "targetGroup": "master-data",
-        "type": "relation"
       }
     ]
   },
@@ -42496,13 +42489,6 @@
         "name": "ColumnBasedTableType",
         "targetEntity": "ColumnBasedTableType",
         "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ColumnBasedTableTemplateID",
-        "targetEntity": "ColumnBasedTableTemplate",
-        "targetGroup": "master-data",
         "type": "relation"
       }
     ]
