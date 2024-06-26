@@ -11,7 +11,7 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.3.0`](ColumnBasedTable.1.3.0.md)
-* **Migration Guide (M24.1)** [`osdu:wks:work-product-component--ColumnBasedTable:1.2.0` &rarr; `osdu:wks:work-product-component--ColumnBasedTable:1.3.0`](../../Guides/MigrationGuides/M24.1/work-product-component--ColumnBasedTable.1.2.0.md)
+* **Migration Guide (M24.2)** [`osdu:wks:work-product-component--ColumnBasedTable:1.2.0` &rarr; `osdu:wks:work-product-component--ColumnBasedTable:1.3.0`](../../Guides/MigrationGuides/M24.2/work-product-component--ColumnBasedTable.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--ColumnBasedTable:1.1.0` &rarr; `osdu:wks:work-product-component--ColumnBasedTable:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--ColumnBasedTable.1.1.0.md)
 * Link to &rarr; Proposal workbook [ColumnBasedTable.1.2.0.xlsx](../../Proposals/work-product-component/ColumnBasedTable.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnBasedTable.1.2.0.json](../../Authoring/work-product-component/ColumnBasedTable.1.2.0.json)

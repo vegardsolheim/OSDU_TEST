@@ -10,7 +10,7 @@ Define the geologic unit (including stratigraphic units) or fluid intervals alon
 * Schema status: PUBLISHED
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
-* **Migration Guide (M24.1)** [`osdu:wks:work-product-component--WellboreIntervalSet:1.2.0` &rarr; `osdu:wks:work-product-component--WellboreIntervalSet:1.3.0`](../../Guides/MigrationGuides/M24.1/work-product-component--WellboreIntervalSet.1.2.0.md)
+* **Migration Guide (M24.2)** [`osdu:wks:work-product-component--WellboreIntervalSet:1.2.0` &rarr; `osdu:wks:work-product-component--WellboreIntervalSet:1.3.0`](../../Guides/MigrationGuides/M24.2/work-product-component--WellboreIntervalSet.1.2.0.md)
 * Link to &rarr; Proposal workbook [WellboreIntervalSet.1.3.0.xlsx](../../Proposals/work-product-component/WellboreIntervalSet.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreIntervalSet.1.3.0.json](../../Authoring/work-product-component/WellboreIntervalSet.1.3.0.json)
 * Link to &rarr; [Generated Schema WellboreIntervalSet.1.3.0.json](../../Generated/work-product-component/WellboreIntervalSet.1.3.0.json)

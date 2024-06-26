@@ -10,7 +10,7 @@ The result of activities or events that result in production metric values, the 
 * Schema status: PUBLISHED
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
-* **Migration Guide (M24.1)** [`osdu:wks:work-product-component--ProductionValues:1.0.0` &rarr; `osdu:wks:work-product-component--ProductionValues:1.1.0`](../../Guides/MigrationGuides/M24.1/work-product-component--ProductionValues.1.0.0.md)
+* **Migration Guide (M24.2)** [`osdu:wks:work-product-component--ProductionValues:1.0.0` &rarr; `osdu:wks:work-product-component--ProductionValues:1.1.0`](../../Guides/MigrationGuides/M24.2/work-product-component--ProductionValues.1.0.0.md)
 * Link to &rarr; Proposal workbook [ProductionValues.1.1.0.xlsx](../../Proposals/work-product-component/ProductionValues.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ProductionValues.1.1.0.json](../../Authoring/work-product-component/ProductionValues.1.1.0.json)
 * Link to &rarr; [Generated Schema ProductionValues.1.1.0.json](../../Generated/work-product-component/ProductionValues.1.1.0.json)

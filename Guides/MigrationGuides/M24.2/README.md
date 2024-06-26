@@ -4,6 +4,14 @@
 
 # Milestone M24.2 Migration
 
+## abstract Group Type
+
+* [Migration from osdu:wks:AbstractColumnBasedTable:1.1.0 &rarr; osdu:wks:AbstractColumnBasedTable:1.2.0](abstract--AbstractColumnBasedTable.1.1.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ## master-data Group Type
 
 * [Migration from osdu:wks:master-data--ConnectedSourceDataJob:1.5.0 &rarr; osdu:wks:master-data--ConnectedSourceDataJob:1.6.0](master-data--ConnectedSourceDataJob.1.5.0.md)
@@ -30,6 +38,17 @@
 
 * [Migration from osdu:wks:work-product-component--FaultSystem:1.4.0 &rarr; osdu:wks:work-product-component--FaultSystem:1.4.1](work-product-component--FaultSystem.1.4.0.md)
 * [Migration from osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0 &rarr; osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1](work-product-component--UnsealedSurfaceFramework.1.3.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
+## work-product-component Group Type
+
+* [Migration from osdu:wks:work-product-component--ColumnBasedTable:1.2.0 &rarr; osdu:wks:work-product-component--ColumnBasedTable:1.3.0](work-product-component--ColumnBasedTable.1.2.0.md)
+* [Migration from osdu:wks:work-product-component--ProductionValues:1.0.0 &rarr; osdu:wks:work-product-component--ProductionValues:1.1.0](work-product-component--ProductionValues.1.0.0.md)
+* [Migration from osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0 &rarr; osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0](work-product-component--ReservoirEstimatedVolumes.1.0.0.md)
+* [Migration from osdu:wks:work-product-component--WellboreIntervalSet:1.2.0 &rarr; osdu:wks:work-product-component--WellboreIntervalSet:1.3.0](work-product-component--WellboreIntervalSet.1.2.0.md)
 
 ---
 

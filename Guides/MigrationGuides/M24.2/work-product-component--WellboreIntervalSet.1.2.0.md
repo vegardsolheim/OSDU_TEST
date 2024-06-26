@@ -24,6 +24,6 @@ Changes between [osdu:wks:work-product-component--WellboreIntervalSet:1.2.0](../
 
 # Links
 
-* [Back to Milestone](README.md)
+* [Back to Milestone](../M24.1/README.md)
 * [Back to Migration Guides](../README.md)
 * [Back to Guides](../../README.md)
