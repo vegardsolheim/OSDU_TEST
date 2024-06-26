@@ -2745,6 +2745,11 @@
     "data.NameAlias[]": "nested",
     "data.ComplexMappings[]": "flattened"
   },
+  "osdu:wks:reference-data--ExternalReferenceValueMappingSet:1.0.0": {
+    "data.NameAlias[]": "nested",
+    "data.Mappings[]": "object",
+    "data.Mappings[].ComplexMappings[]": "object"
+  },
   "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0": {
     "data.NameAlias[]": "nested"
   },

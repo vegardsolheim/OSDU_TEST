@@ -26,13 +26,16 @@ skinparam class {
 }
 package "ExternalCatalogNamespace Referenced-by View" <<rectangle>>
 {
-class "<size:16>ExternalCatalogNamespace</size>" as ExternalCatalogNamespace <<reference-data>>
+class "<size:24>ExternalCatalogNamespace</size>" as ExternalCatalogNamespace <<reference-data>>
 left to right direction
 class "ExternalCatalogNamespace" <<reference-data>>
 package "reference-data Entities" as ReferenceData <<frame>>
 {
 class "ExternalReferenceValueMapping" <<reference-data>> {
 NamespaceID
+}
+class "ExternalReferenceValueMappingSet" <<reference-data>> {
+Mappings[].NamespaceID
 }
 class "ExternalUnitOfMeasure" <<reference-data>> {
 NamespaceID

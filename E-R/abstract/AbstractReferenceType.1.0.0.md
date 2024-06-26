@@ -207,6 +207,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ExistenceKind.1.0.0](../reference-data/ExistenceKind.1.0.0.md) | allOf | one |  |
 | Included by | [ExternalCatalogNamespace.1.0.0](../reference-data/ExternalCatalogNamespace.1.0.0.md) | allOf | one |  |
 | Included by | [ExternalReferenceValueMapping.1.0.0](../reference-data/ExternalReferenceValueMapping.1.0.0.md) | allOf | one |  |
+| Included by | [ExternalReferenceValueMappingSet.1.0.0](../reference-data/ExternalReferenceValueMappingSet.1.0.0.md) | allOf | one |  |
 | Included by | [ExternalUnitOfMeasure.1.0.0](../reference-data/ExternalUnitOfMeasure.1.0.0.md) | allOf | one |  |
 | Included by | [ExternalUnitQuantity.1.0.0](../reference-data/ExternalUnitQuantity.1.0.0.md) | allOf | one |  |
 | Included by | [FacetRole.1.0.0](../reference-data/FacetRole.1.0.0.md) | allOf | one |  |
