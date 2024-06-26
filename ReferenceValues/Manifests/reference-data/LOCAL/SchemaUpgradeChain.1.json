@@ -1424,13 +1424,14 @@
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.2.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.3.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.4.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.5.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.5.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.6.0:"
         ],
         "SourceKinds": [
           "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 0d5c31ce.",
-        "CommitDate": "2024-03-19T07:19:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -1459,14 +1460,15 @@
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.3.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.4.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.5.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.5.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.6.0:"
         ],
         "SourceKinds": [
           "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
           "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 0d5c31ce.",
-        "CommitDate": "2024-03-19T07:19:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -1494,15 +1496,16 @@
         "Code": "osdu:wks:master-data--ConnectedSourceDataJob:1.3.0",
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.4.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.5.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.5.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.6.0:"
         ],
         "SourceKinds": [
           "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
           "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0",
           "osdu:wks:master-data--ConnectedSourceDataJob:1.2.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 0d5c31ce.",
-        "CommitDate": "2024-03-19T07:19:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -1529,7 +1532,8 @@
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:master-data--ConnectedSourceDataJob:1.4.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0",
         "SchemaUpgradeSpecificationIDs": [
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.5.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.5.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.6.0:"
         ],
         "SourceKinds": [
           "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
@@ -1537,8 +1541,8 @@
           "osdu:wks:master-data--ConnectedSourceDataJob:1.2.0",
           "osdu:wks:master-data--ConnectedSourceDataJob:1.3.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 0d5c31ce.",
-        "CommitDate": "2024-03-19T07:19:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -1564,7 +1568,9 @@
         "Name": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:master-data--ConnectedSourceDataJob:1.5.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
-        "SchemaUpgradeSpecificationIDs": [],
+        "SchemaUpgradeSpecificationIDs": [
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.6.0:"
+        ],
         "SourceKinds": [
           "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
           "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0",
@@ -1572,8 +1578,44 @@
           "osdu:wks:master-data--ConnectedSourceDataJob:1.3.0",
           "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 0d5c31ce.",
-        "CommitDate": "2024-03-19T07:19:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:master-data--ConnectedSourceDataJob:1.6.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:master-data--ConnectedSourceDataJob:1.6.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0",
+        "SchemaUpgradeSpecificationIDs": [],
+        "SourceKinds": [
+          "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
+          "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0",
+          "osdu:wks:master-data--ConnectedSourceDataJob:1.2.0",
+          "osdu:wks:master-data--ConnectedSourceDataJob:1.3.0",
+          "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0",
+          "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -7686,13 +7728,14 @@
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.2.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.3.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.4.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.4.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.4.1:"
         ],
         "SourceKinds": [
           "osdu:wks:work-product-component--FaultSystem:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA faa1058d.",
-        "CommitDate": "2023-05-31T14:58:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -7720,14 +7763,15 @@
         "Code": "osdu:wks:work-product-component--FaultSystem:1.2.0",
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.3.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.4.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.4.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.4.1:"
         ],
         "SourceKinds": [
           "osdu:wks:work-product-component--FaultSystem:1.0.0",
           "osdu:wks:work-product-component--FaultSystem:1.1.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA faa1058d.",
-        "CommitDate": "2023-05-31T14:58:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -7754,15 +7798,16 @@
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--FaultSystem:1.3.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:work-product-component--FaultSystem:1.3.0",
         "SchemaUpgradeSpecificationIDs": [
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.4.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.4.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.4.1:"
         ],
         "SourceKinds": [
           "osdu:wks:work-product-component--FaultSystem:1.0.0",
           "osdu:wks:work-product-component--FaultSystem:1.1.0",
           "osdu:wks:work-product-component--FaultSystem:1.2.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA faa1058d.",
-        "CommitDate": "2023-05-31T14:58:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -7788,15 +7833,52 @@
         "Name": "osdu:wks:work-product-component--FaultSystem:1.4.0",
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--FaultSystem:1.4.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:work-product-component--FaultSystem:1.4.0",
-        "SchemaUpgradeSpecificationIDs": [],
+        "SchemaUpgradeSpecificationIDs": [
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.4.1:"
+        ],
         "SourceKinds": [
           "osdu:wks:work-product-component--FaultSystem:1.0.0",
           "osdu:wks:work-product-component--FaultSystem:1.1.0",
           "osdu:wks:work-product-component--FaultSystem:1.2.0",
           "osdu:wks:work-product-component--FaultSystem:1.3.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 9a9199fb.",
-        "CommitDate": "2023-07-17T15:09:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:work-product-component--FaultSystem:1.4.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--FaultSystem:1.4.1",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--FaultSystem:1.4.1. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:work-product-component--FaultSystem:1.4.1",
+        "SchemaUpgradeSpecificationIDs": [],
+        "SourceKinds": [
+          "osdu:wks:work-product-component--FaultSystem:1.0.0",
+          "osdu:wks:work-product-component--FaultSystem:1.1.0",
+          "osdu:wks:work-product-component--FaultSystem:1.2.0",
+          "osdu:wks:work-product-component--FaultSystem:1.3.0",
+          "osdu:wks:work-product-component--FaultSystem:1.4.0"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -11415,13 +11497,14 @@
         "Code": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0",
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1:"
         ],
         "SourceKinds": [
           "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA faa1058d.",
-        "CommitDate": "2023-05-31T14:58:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -11448,14 +11531,15 @@
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0",
         "SchemaUpgradeSpecificationIDs": [
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1:"
         ],
         "SourceKinds": [
           "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0",
           "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA faa1058d.",
-        "CommitDate": "2023-05-31T14:58:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -11481,14 +11565,50 @@
         "Name": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0",
         "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
         "Code": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0",
-        "SchemaUpgradeSpecificationIDs": [],
+        "SchemaUpgradeSpecificationIDs": [
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1:"
+        ],
         "SourceKinds": [
           "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0",
           "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0",
           "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA 9a9199fb.",
-        "CommitDate": "2023-07-17T15:09:28+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1",
+        "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
+        "Code": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1",
+        "SchemaUpgradeSpecificationIDs": [],
+        "SourceKinds": [
+          "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0",
+          "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0",
+          "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0",
+          "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0"
+        ],
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -13397,10 +13517,11 @@
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.2.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.3.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.4.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.5.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.5.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.6.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 0d5c31ce.",
-        "CommitDate": "2024-03-19T07:19:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -17195,10 +17316,11 @@
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.1.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.2.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.3.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.4.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.4.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--FaultSystem:1.4.1:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA faa1058d.",
-        "CommitDate": "2023-05-31T14:58:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {
@@ -18602,10 +18724,11 @@
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0:",
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0:",
-          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0:"
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0:",
+          "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA faa1058d.",
-        "CommitDate": "2023-05-31T14:58:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 083386cc.",
+        "CommitDate": "2024-06-21T16:37:17+00:00"
       }
     },
     {

@@ -418,6 +418,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [FaultSystem.1.3.0](../work-product-component/FaultSystem.1.3.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [FaultSystem.1.4.0](../work-product-component/FaultSystem.1.4.0.md) | HorizontalCRSID | one |  |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | HorizontalCRSID | one | Deprecated |
 | Referred to by | [File.OGC.GeoTIFF.1.0.0](../dataset/File.OGC.GeoTIFF.1.0.0.md) | CoordinateReferenceSystemID | one |  |
 | Referred to by | [File.OGC.GeoTIFF.1.0.0](../dataset/File.OGC.GeoTIFF.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |  |
 | Referred to by | [File.OGC.GeoTIFF.1.1.0](../dataset/File.OGC.GeoTIFF.1.1.0.md) | CoordinateReferenceSystemID | one |  |

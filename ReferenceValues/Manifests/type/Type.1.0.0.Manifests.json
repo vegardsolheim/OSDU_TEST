@@ -39231,10 +39231,10 @@
       },
       "data": {
         "Name": "FaultSystem",
-        "Description": "A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.",
+        "Description": "DEPRECATED: use the SeismicFault or GenericRepresentation WPCs instead. These are representations of an individual fault. The grouping of individual faults can be achieved through the UnsealedSurfaceFramework or Persisted Collection WPCs. ~~A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.~~",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.4.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.4.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.4.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.4.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -39263,10 +39263,10 @@
       },
       "data": {
         "Name": "FaultSystem.1",
-        "Description": "A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.",
+        "Description": "DEPRECATED: use the SeismicFault or GenericRepresentation WPCs instead. These are representations of an individual fault. The grouping of individual faults can be achieved through the UnsealedSurfaceFramework or Persisted Collection WPCs. ~~A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.~~",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.4.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.4.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.4.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.4.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -42883,8 +42883,8 @@
         "Name": "UnsealedSurfaceFramework",
         "Description": "Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.3.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -42915,8 +42915,8 @@
         "Name": "UnsealedSurfaceFramework.1",
         "Description": "Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.3.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

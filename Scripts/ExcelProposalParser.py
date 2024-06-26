@@ -96,6 +96,8 @@ class ExcelProposalParser(object):
             self.__create_main_entity()
             if not has_errors:
                 ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
+                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS,
+                                                          Constants.get_generated_path(self.current_xlsx))
             else:
                 ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
         wb.close()
