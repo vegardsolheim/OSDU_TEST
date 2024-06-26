@@ -276,13 +276,13 @@ definition [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.3.
 and [SeismicFault](../../E-R/work-product-component/SeismicFault.1.3.0.md) are representations. They include the
 properties of [AbstractRepresentation](../../E-R/abstract/AbstractRepresentation.1.0.0.md) The seismic interpretation
 representations can be aggregated in
-an [UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.3.0.md).
+an [UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.3.1.md).
 
 ![SeismicFaultRepresentations.png](Illustrations/09/SeismicFaultRepresentations.png)
 
-For fault interpretation representations OSDU offers two ways of aggregation into a [UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.3.0.md).
+For fault interpretation representations OSDU offers two ways of aggregation into a [UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.3.1.md).
 1. One alternative is the usage of a collection of faults in
-   a [FaultSystem](../../E-R/work-product-component/FaultSystem.1.4.0.md), which may contain different representations
+   a [FaultSystem](../../E-R/work-product-component/FaultSystem.1.4.1.md), which may contain different representations
    of faults in one dataset. Each member of the `data.Faults[]` array is described by representation role and type.
 2. The reference of individual fault interpretation
    representations [SeismicFault](../../E-R/work-product-component/SeismicFault.1.3.0.md) is the other alternative,

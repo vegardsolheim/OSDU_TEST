@@ -17,6 +17,7 @@ DEPRECATED: use the SeismicFault or GenericRepresentation WPCs instead. These ar
 * Link to &rarr; [Generated Schema FaultSystem.1.4.1.json](../../Generated/work-product-component/FaultSystem.1.4.1.json)
 * Link to &rarr; [Community Schema Registration Resource FaultSystem.1.4.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/FaultSystem.1.4.1.json)
 * Link to &rarr; [Example Record FaultSystem.1.4.1.json](../../Examples/work-product-component/FaultSystem.1.4.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
