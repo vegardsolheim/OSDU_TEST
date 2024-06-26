@@ -564,6 +564,7 @@
     "WorkflowPersonaType.1",
     "WorkflowUsageType.1",
     "ExternalReferenceValueMapping.1",
+    "ExternalReferenceValueMappingSet.1",
     "ReferenceValueUpgradeLookUp.1",
     "ReferenceValueUpgradeLookUp.2"
   ],

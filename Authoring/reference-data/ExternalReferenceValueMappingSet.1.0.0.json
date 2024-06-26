@@ -1,0 +1,136 @@
+{
+  "x-osdu-review-status": "Pending",
+  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/ExternalReferenceValueMappingSet.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ExternalReferenceValueMappingSet",
+  "description": "ExternalReferenceValueMappingSet aggregates individual reference value mappings of external reference values to the current platform instance reference values. The scope can be global or specific to an external entity type. It can provide simple mappings or complex mappings, which maps the source value to multiple property values \u2014 well status and classification is an example for such complex mappings. The set should not contain duplicates and does not support queries by Search (the array of objects is not individually indexed).",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Mappings": {
+          "type": "array",
+          "title": "Mappings",
+          "description": "The array of individual reference value mappings.",
+          "items": {
+            "type": "object",
+            "title": "Mapping",
+            "description": "One individual mapping definition, which can correspond to an ExternalReferenceValueMapping record.",
+            "properties": {
+              "ExternalReferenceValueMappingID": {
+                "type": "string",
+                "title": "External Reference Value Mapping ID",
+                "description": "Optional relationship to an individual ExternalReferenceValueMapping record, from which the mapping is copied.",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ExternalReferenceValueMapping:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "NamespaceID": {
+                "type": "string",
+                "title": "Catalog Namespace ID",
+                "description": "A namespace reference grouping a list of records with the goal of providing unique look-ups by Name/Code. It is strongly recommended to make the NamespaceID's code part of the system property id.",
+                "example": "namespace:reference-data--ExternalCatalogNamespace:ExternalSystemXYZ:",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ExternalCatalogNamespace:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "MapStateID": {
+                "type": "string",
+                "title": "Map State ID",
+                "description": "The mapping status declaring whether the mapping is straight forward, direct (identical) or whether special treatment is required (corrected). Items, which are known not to be mappable are declared as unsupported.",
+                "example": "namespace:reference-data--CatalogMapStateType:identical:",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CatalogMapStateType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "HasGlobalScope": {
+                "type": "boolean",
+                "title": "Has Global Scope",
+                "description": "A flag \u2014 if true \u2014 indicating that this mapping has global scope and does not apply to specific external entity types only. If false, the Scope is required. Scope should be made part of the Code and id",
+                "example": false
+              },
+              "Scope": {
+                "type": "string",
+                "title": "Scope",
+                "description": "The scope of the mapping \u2014 Global if HasGlobalScope is true, or the external entity type name, to which this mapping is exclusively assigned."
+              },
+              "SimpleMap": {
+                "type": "object",
+                "title": "Simple Map",
+                "description": "The external reference value is mapped to a single OSDU reference value in the target OSDU platform instance.",
+                "properties": {
+                  "TargetKind": {
+                    "type": "string",
+                    "title": "Target Kind",
+                    "description": "Optional, needed if the Scope is not Global: TargetKind defines the record kind in which the PropertyValue is assigned to the PropertyName. The kind does not require the specification of the full semantic version number. If specified, it denotes the first and implicitly higher versions, which are required, typically the version the PropertyValue was added.",
+                    "example": "osdu:wks:master-data--Wellbore:",
+                    "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$"
+                  },
+                  "PropertyName": {
+                    "type": "string",
+                    "title": "Property Name",
+                    "description": "Optional, needed if the Scope is not Global: PropertyName defines the cumulative path (dot-separated for nested structures, [] denoting arrays), to which the PropertyValue is to be assigned in the target record of kind TargetKind."
+                  },
+                  "ReferenceValueID": {
+                    "type": "string",
+                    "title": "Reference Value ID",
+                    "description": "Mandatory: the mapped value (reference-data relationship) in the OSDU target platform instance.",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                  }
+                },
+                "required": [
+                  "ReferenceValueID"
+                ]
+              },
+              "ComplexMappings": {
+                "type": "array",
+                "title": "Complex Mappings",
+                "description": "One external reference value translates into setting multiple reference values (higher normalization in target OSDU platform instance).",
+                "items": {
+                  "type": "object",
+                  "title": "Map",
+                  "description": "This entity is used to provide a mapping of external reference values to the current platform instance reference values. The scope can be global or specific to an external entity type. It can provide simple mappings or complex mappings, which maps the source value to multiple property values \u2014 well status and classification is an example for such complex mappings.",
+                  "properties": {
+                    "TargetKind": {
+                      "type": "string",
+                      "title": "Target Kind",
+                      "description": "Optional, needed if the Scope is not Global: TargetKind defines the record kind in which the PropertyValue is assigned to the PropertyName. The kind does not require the specification of the full semantic version number. If specified, it denotes the first and implicitly higher versions, which are required, typically the version the PropertyValue was added.",
+                      "example": "osdu:wks:master-data--Wellbore:",
+                      "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$"
+                    },
+                    "PropertyName": {
+                      "type": "string",
+                      "title": "Property Name",
+                      "description": "Optional, needed if the Scope is not Global: PropertyName defines the cumulative path (dot-separated for nested structures, [] denoting arrays), to which the PropertyValue is to be assigned in the target record of kind TargetKind."
+                    },
+                    "ReferenceValueID": {
+                      "type": "string",
+                      "title": "Reference Value ID",
+                      "description": "Mandatory: the mapped value (reference-data relationship) in the OSDU target platform instance.",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    }
+                  },
+                  "required": [
+                    "ReferenceValueID"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

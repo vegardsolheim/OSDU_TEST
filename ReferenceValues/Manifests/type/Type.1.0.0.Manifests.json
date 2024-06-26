@@ -15144,6 +15144,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ExternalReferenceValueMappingSet",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ExternalReferenceValueMappingSet",
+        "Description": "ExternalReferenceValueMappingSet aggregates individual reference value mappings of external reference values to the current platform instance reference values. The scope can be global or specific to an external entity type. It can provide simple mappings or complex mappings, which maps the source value to multiple property values \u2014 well status and classification is an example for such complex mappings. The set should not contain duplicates and does not support queries by Search (the array of objects is not individually indexed).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ExternalReferenceValueMappingSet.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ExternalReferenceValueMappingSet:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ExternalReferenceValueMappingSet.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ExternalReferenceValueMappingSet.1",
+        "Description": "ExternalReferenceValueMappingSet aggregates individual reference value mappings of external reference values to the current platform instance reference values. The scope can be global or specific to an external entity type. It can provide simple mappings or complex mappings, which maps the source value to multiple property values \u2014 well status and classification is an example for such complex mappings. The set should not contain duplicates and does not support queries by Search (the array of objects is not individually indexed).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ExternalReferenceValueMappingSet.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ExternalReferenceValueMappingSet:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ExternalUnitOfMeasure",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {

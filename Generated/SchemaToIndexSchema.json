@@ -359,6 +359,7 @@
   "osdu:wks:reference-data--ExistenceKind:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+  "osdu:wks:reference-data--ExternalReferenceValueMappingSet:1.0.0": "osdu:wks:reference-data--ExternalReferenceValueMappingSet:1.0.0",
   "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
   "osdu:wks:reference-data--ExternalUnitQuantity:1.0.0": "osdu:wks:reference-data--ExternalUnitQuantity:1.0.0",
   "osdu:wks:reference-data--FacetRole:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
