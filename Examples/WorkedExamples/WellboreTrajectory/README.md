@@ -55,7 +55,7 @@ Then
 * The [request](./crs_operations/wrp_23031001_to_4326_request.json) is passed to the CRS converter, which returns this
 * [response](./crs_operations/wrp_23031001_to_4326_response.json).
 * The resulting GeoJSON can be inserted in the Well's `data.SpatialLocation.Wgs84Coordinates`
-  ([here](./master-data/Well.8816.2.json#L66)) (after some cleaning of null properties).
+  ([here](./master-data/Well.8816.2.json#L67)) (after some cleaning of null properties).
 * The individual coordinate operations performed are recorded in the converter's 
   [response](./crs_operations/wrp_23031001_to_23095001_response.json#L26) and copied into the 
   Well record [here](./master-data/Well.8816.2.json#L82)
@@ -115,7 +115,7 @@ demonstrated ([here](work-product-component/WellboreTrajectory.8816.raw.1.json#L
    in `data.SpatialLocation.AsIngestedCoordinates`.
 4. Convert the surface location into the CRS context of the CSV document. For this operation
    the source CRS is taken from the `AbstractAnyCrsFeatureCollection` in Well 
-   `data.SpatialLocation.AsIngestedCoordinates` ([here](./master-data/Well.8816.2.json#L35)).
+   `data.SpatialLocation.AsIngestedCoordinates` ([here](./master-data/Well.8816.2.json#L48)).
    The `toCRS` is derived from 
    [WellboreTrajectory](./work-product-component/WellboreTrajectory.8816.raw.2.json#L31), which leads to 
    [BoundProjected:EPSG::23095_EPSG::1133](./geomatics/BoundProjected.EPSG..23095_EPSG..1133.json) to produce
@@ -132,7 +132,12 @@ demonstrated ([here](work-product-component/WellboreTrajectory.8816.raw.1.json#L
 `    "y": 5909154.619253226,` </br>
 `    "z": 42.51` </br>
 `  }` </br>
-   The type of trajectory input, CRS context, unit contexts are added as well as the parsed 
+   Optionally, the position uncertainty can be defined
+   using [data.LocationUncertainty](./master-data/Well.8816.2.json#L122-125). This uncertainty estimate can later be
+   used in determining the overall trajectory uncertainty in conjunction with anti-collision computations. The data
+   structure is declared in the reusable
+   fragment [AbstractLocationUncertainty](../../../E-R/abstract/AbstractLocationUncertainty.1.0.0.md) <br>
+   The type of trajectory input, CRS context, unit contexts are added as well as the parsed
    'trajectory stations' are composed into the 
    [request to the CRS converter](./crs_operations/convert_trajectory_request.json) 
    `crs-converter/v1/convertTrajectory`    
