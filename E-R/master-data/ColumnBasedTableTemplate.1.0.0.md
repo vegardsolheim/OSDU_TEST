@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# ColumnBasedTableTemplate [Status: Pending]
+# ColumnBasedTableTemplate [Status: Accepted]
 An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [ColumnBasedTableTemplate.1.0.0.xlsx](../../Proposals/master-data/ColumnBasedTableTemplate.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

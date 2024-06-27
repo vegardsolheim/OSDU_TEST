@@ -206,7 +206,7 @@
   "osdu:wks:master-data--CasingDesign:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--CasingDesign:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--CasingDesign:1.2.0": "PUBLISHED",
-  "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0": "DEVELOPMENT",
+  "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--ConnectedSourceDataJob:1.2.0": "PUBLISHED",
