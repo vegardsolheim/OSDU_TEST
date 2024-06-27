@@ -263,6 +263,7 @@ Definition of a drilling rig.
 | Referred to by | [Well.1.1.0](Well.1.1.0.md) | VerticalMeasurements[].RigID | one |  |
 | Referred to by | [Well.1.2.0](Well.1.2.0.md) | VerticalMeasurements[].RigID | one |  |
 | Referred to by | [Well.1.3.0](Well.1.3.0.md) | VerticalMeasurements[].RigID | one |  |
+| Referred to by | [Well.1.4.0](Well.1.4.0.md) | VerticalMeasurements[].RigID | one |  |
 | Referred to by | [WellActivity.1.1.0](WellActivity.1.1.0.md) | RigAssignments[].RigID | one |  |
 | Referred to by | [WellActivity.1.2.0](WellActivity.1.2.0.md) | RigAssignments[].RigID | one |  |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | RigID | one |  |

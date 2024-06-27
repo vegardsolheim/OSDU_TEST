@@ -28,6 +28,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceSecurityClassification | ResourceSecurityClassification | Reference value upgrade look-up table and usage references for ResourceSecurityClassification. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SeismicFaultType | SeismicFaultType | Reference value upgrade look-up table and usage references for SeismicFaultType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SeismicPickingType | SeismicPickingType | Reference value upgrade look-up table and usage references for SeismicPickingType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementPath | VerticalMeasurementPath | Reference value upgrade look-up table and usage references for VerticalMeasurementPath. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementType | VerticalMeasurementType | Reference value upgrade look-up table and usage references for VerticalMeasurementType. | Changes in UsingKinds |
 
 # Value Spreadsheet and Manifest
