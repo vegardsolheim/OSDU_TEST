@@ -2869,6 +2869,53 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--GenericSite:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--GenericSite:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--GenericSite:1.0.0 to osdu:wks:master-data--GenericSite:1.1.0",
+        "Code": "osdu:wks:master-data--GenericSite:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--GenericSite:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--GenericSite:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--GenericSite:1.0.0",
+        "TargetKind": "osdu:wks:master-data--GenericSite:1.1.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA e7095bd4.",
+        "CommitDate": "2024-06-26T10:31:21+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--GeoPoliticalEntity:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
@@ -5853,6 +5900,53 @@
         "TargetKind": "osdu:wks:master-data--Well:1.3.0",
         "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA bf357b15.",
         "CommitDate": "2023-05-15T06:45:30+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--Well:1.4.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--Well:1.4.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--Well:1.3.0 to osdu:wks:master-data--Well:1.4.0",
+        "Code": "osdu:wks:master-data--Well:1.4.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--Well:1.4.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--Well:1\\.4\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--Well:1.3.0",
+        "TargetKind": "osdu:wks:master-data--Well:1.4.0",
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA e7095bd4.",
+        "CommitDate": "2024-06-26T10:31:21+00:00"
       }
     },
     {

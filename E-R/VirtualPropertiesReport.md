@@ -126,6 +126,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--FluidsReport:1.2.0](master-data/FluidsReport.1.2.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--GenericFacility:1.0.0](master-data/GenericFacility.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--GenericSite:1.0.0](master-data/GenericSite.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--GenericSite:1.1.0](master-data/GenericSite.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--GeoPoliticalEntity:1.0.0](master-data/GeoPoliticalEntity.1.0.0.md) |  data.SpatialLocation | data.GeoPoliticalEntityName | |
 |&rarr; [osdu:wks:master-data--GeoPoliticalEntity:1.1.0](master-data/GeoPoliticalEntity.1.1.0.md) |  data.SpatialLocation | data.GeoPoliticalEntityName | |
 |&rarr; [osdu:wks:master-data--GeometricTargetSet:1.0.0](master-data/GeometricTargetSet.1.0.0.md) | 1: data.SpatialLocation<br>2: data.Targets[].Location<br>3: data.Targets[].Geometry.GeometrySections[].Location | data.Name | Spatial priority as per schema<br>Not in list<br>Not in list|
@@ -221,6 +222,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--Well:1.2.0](master-data/Well.1.2.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--Well:1.3.0](master-data/Well.1.3.0.md) |  data.SpatialLocation | data.FacilityName | |
+|&rarr; [osdu:wks:master-data--Well:1.4.0](master-data/Well.1.4.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--WellActivity:1.0.0](master-data/WellActivity.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellActivity:1.1.0](master-data/WellActivity.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--WellActivity:1.2.0](master-data/WellActivity.1.2.0.md) |  data.SpatialLocation | data.Name | |

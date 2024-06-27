@@ -1990,11 +1990,20 @@ Detailed report of changes _after_ [2024-05-10](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-2024-06-17.md).
 
-1. **Connected Source/External Data Services**
+1. **General**
+    1. A new fragment, [AbstractLocationUncertainty](./abstract/AbstractLocationUncertainty.1.0.0.md), has been added as
+       a simple, spherical 3D position uncertainty. It is intended to be used in conjunction with single point spatial
+       locations.
+    2. [master-data--Well](./master-data/Well.1.4.0.md) is augmented by including the new fragment, adding
+       a `LocationUncertainty` object. The changes are
+       documented [here](../Guides/MigrationGuides/M24.2/master-data--Well.1.3.0.md).
+    3. A [similar change](../Guides/MigrationGuides/M24.2/master-data--GenericSite.1.0.0.md) is applied
+       to [master-data--GenericSite](./master-data/GenericSite.1.1.0.md).
+2. **Connected Source/External Data Services**
     1. [master-data--ConnectedSourceDataJob](./master-data/ConnectedSourceDataJob.1.6.0.md) is
        [augmented with a flag](../Guides/MigrationGuides/M24.2/master-data--ConnectedSourceDataJob.1.5.0.md) to
        control naturalization (creating content copies) in the target platform.
-2. **Geophysics Domain**
+3. **Geophysics Domain**
     1. The legacy FaultSystem is deprecated in favour of the already
        existing [UnsealedSurfaceFramework](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
        or [PersistedCollection](./work-product-component/PersistedCollection.1.2.0.md)

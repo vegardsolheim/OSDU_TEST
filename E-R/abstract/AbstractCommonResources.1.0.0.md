@@ -399,6 +399,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [GenericRepresentation.1.1.0](../work-product-component/GenericRepresentation.1.1.0.md) | allOf | one |  |
 | Included by | [GenericRepresentation.1.2.0](../work-product-component/GenericRepresentation.1.2.0.md) | allOf | one |  |
 | Included by | [GenericSite.1.0.0](../master-data/GenericSite.1.0.0.md) | allOf | one |  |
+| Included by | [GenericSite.1.1.0](../master-data/GenericSite.1.1.0.md) | allOf | one |  |
 | Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | data | one |  |
 | Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | data | one |  |
 | Included by | [GeobodyBoundaryInterpretation.1.0.0](../work-product-component/GeobodyBoundaryInterpretation.1.0.0.md) | allOf | one |  |
@@ -963,6 +964,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [Well.1.1.0](../master-data/Well.1.1.0.md) | allOf | one |  |
 | Included by | [Well.1.2.0](../master-data/Well.1.2.0.md) | allOf | one |  |
 | Included by | [Well.1.3.0](../master-data/Well.1.3.0.md) | allOf | one |  |
+| Included by | [Well.1.4.0](../master-data/Well.1.4.0.md) | allOf | one |  |
 | Included by | [WellActivity.1.0.0](../master-data/WellActivity.1.0.0.md) | allOf | one |  |
 | Included by | [WellActivity.1.1.0](../master-data/WellActivity.1.1.0.md) | allOf | one |  |
 | Included by | [WellActivity.1.2.0](../master-data/WellActivity.1.2.0.md) | allOf | one |  |

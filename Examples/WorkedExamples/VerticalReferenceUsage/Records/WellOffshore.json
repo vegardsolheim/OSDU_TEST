@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--Well:WellOffshore-1",
-  "kind": "osdu:wks:master-data--Well:1.3.0",
+  "kind": "osdu:wks:master-data--Well:1.4.0",
   "data": {
     "FacilityTypeID": "partition-id:reference-data--FacilityType:Well:",
     "VerticalMeasurements": [
