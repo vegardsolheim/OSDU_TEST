@@ -10,13 +10,13 @@ The GeoLabelSet acts as an object for collecting consolidated geological propert
 * Schema status: PUBLISHED
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--GeoLabelSet:1.1.0`](GeoLabelSet.1.1.0.md)
+* **Migration Guide (M24.2)** [`osdu:wks:work-product-component--GeoLabelSet:1.0.0` &rarr; `osdu:wks:work-product-component--GeoLabelSet:1.1.0`](../../Guides/MigrationGuides/M24.2/work-product-component--GeoLabelSet.1.0.0.md)
 * Link to &rarr; Proposal workbook [GeoLabelSet.1.0.0.xlsx](../../Proposals/work-product-component/GeoLabelSet.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GeoLabelSet.1.0.0.json](../../Authoring/work-product-component/GeoLabelSet.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoLabelSet.1.0.0.json](../../Generated/work-product-component/GeoLabelSet.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource GeoLabelSet.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/GeoLabelSet.1.0.0.json)
 * Link to &rarr; [Example Record GeoLabelSet.1.0.0.json](../../Examples/work-product-component/GeoLabelSet.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Farm-In](../../Examples/WorkedExamples/BusinessDecisions/FarmIn/README.md)
-* Link to worked examples in context &rarr; [Topic: GeoLabelSet Usage](../../Examples/WorkedExamples/ReservoirManagement/GeoLabels/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

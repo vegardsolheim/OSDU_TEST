@@ -128,6 +128,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [GeobodyInterpretation.1.2.0](../work-product-component/GeobodyInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [GeobodyInterpretation.1.3.0](../work-product-component/GeobodyInterpretation.1.3.0.md) | allOf | one |  |
 | Included by | [GeoLabelSet.1.0.0](../work-product-component/GeoLabelSet.1.0.0.md) | allOf | one |  |
+| Included by | [GeoLabelSet.1.1.0](../work-product-component/GeoLabelSet.1.1.0.md) | allOf | one |  |
 | Included by | [GeologicUnitOccurrenceInterpretation.1.2.0](../work-product-component/GeologicUnitOccurrenceInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [GeoReferencedImage.1.3.0](../work-product-component/GeoReferencedImage.1.3.0.md) | allOf | one |  |
 | Included by | [GpGridRepresentation.1.2.0](../work-product-component/GpGridRepresentation.1.2.0.md) | allOf | one |  |

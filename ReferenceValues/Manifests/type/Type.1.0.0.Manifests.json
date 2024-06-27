@@ -39681,8 +39681,8 @@
         "Name": "GeoLabelSet",
         "Description": "The GeoLabelSet acts as an object for collecting consolidated geological properties or information related to a labelled master entity, which could be a Reservoir, Reservoir Segment, Field, Prospect, etc. Individual labels are name-value pairs categorised by a GeoLabelType which allows for specifying characteristics such as: the average porosity of a Reservoir as 20%, the average initial reservoir pressure for Reservoir Segment as at 8000 psi, or identifying the predominant depositional environment of a Field as \u201cmarine shallow\u201d. The content may have been identified through various methods, including measurement, interpretation, estimation, data collection from reports, delivered data packages, data mining etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoLabelSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--GeoLabelSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoLabelSet.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GeoLabelSet:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -39713,8 +39713,8 @@
         "Name": "GeoLabelSet.1",
         "Description": "The GeoLabelSet acts as an object for collecting consolidated geological properties or information related to a labelled master entity, which could be a Reservoir, Reservoir Segment, Field, Prospect, etc. Individual labels are name-value pairs categorised by a GeoLabelType which allows for specifying characteristics such as: the average porosity of a Reservoir as 20%, the average initial reservoir pressure for Reservoir Segment as at 8000 psi, or identifying the predominant depositional environment of a Field as \u201cmarine shallow\u201d. The content may have been identified through various methods, including measurement, interpretation, estimation, data collection from reports, delivered data packages, data mining etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoLabelSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--GeoLabelSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoLabelSet.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GeoLabelSet:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

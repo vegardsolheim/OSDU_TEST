@@ -7,7 +7,7 @@
 # GeoLabelSet Usage
 
 The following diagram shows the main relationships specific to
-[GeoLabelSet](../../../../E-R/work-product-component/GeoLabelSet.1.0.0.md):
+[GeoLabelSet](../../../../E-R/work-product-component/GeoLabelSet.1.1.0.md):
 
 | ![](./Illustrations/GeoLabelSet.drawio.png) |
 |:-------------------------------------------:|
@@ -303,7 +303,7 @@ demonstrated below.
 
 The OSDU GeoLabelSets [record BLOK-F-SAND-1](./records/GeoLabelSet-BLOK-F-SAND-1.json) and
 [BLOK-F-234-2](./records/GeoLabelSet-BLOK-F-234-2.json) don't easily explain all the features and
-interplay between [work-product-component--GeoLabelSet](../../../../E-R/work-product-component/GeoLabelSet.1.0.0.md)
+interplay between [work-product-component--GeoLabelSet](../../../../E-R/work-product-component/GeoLabelSet.1.1.0.md)
 and [reference-data--GeoLabelType](../../../../E-R/reference-data/GeoLabelType.1.0.0.md). The following sections
 highlight some of the important details.
 

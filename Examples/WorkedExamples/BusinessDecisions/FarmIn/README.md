@@ -28,7 +28,7 @@ evaluating it.
 * Includes a review and assurance (by a TA1) to decide which OIIP scenario should be used, the Operator Blue’s or
   Operator Green’s
 
-The basis for the decision is provided by [GeoLabelSets](../../../../E-R/work-product-component/GeoLabelSet.1.0.0.md)
+The basis for the decision is provided by [GeoLabelSets](../../../../E-R/work-product-component/GeoLabelSet.1.1.0.md)
 (see also [WorkedExamples for GeoLabelSets](../../ReservoirManagement/GeoLabels/README.md)).
 
 ![BasisOfDecision.png](images/BasisOfDecision.png)

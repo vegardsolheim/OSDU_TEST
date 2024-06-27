@@ -32,6 +32,7 @@
 ## work-product-component Group Type
 
 * [Migration from osdu:wks:work-product-component--FaultSystem:1.4.0 &rarr; osdu:wks:work-product-component--FaultSystem:1.4.1](work-product-component--FaultSystem.1.4.0.md)
+* [Migration from osdu:wks:work-product-component--GeoLabelSet:1.0.0 &rarr; osdu:wks:work-product-component--GeoLabelSet:1.1.0](work-product-component--GeoLabelSet.1.0.0.md)
 * [Migration from osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0 &rarr; osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1](work-product-component--UnsealedSurfaceFramework.1.3.0.md)
 
 ---
