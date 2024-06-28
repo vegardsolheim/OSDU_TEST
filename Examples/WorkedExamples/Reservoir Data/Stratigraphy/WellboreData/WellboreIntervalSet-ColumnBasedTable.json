@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--WellboreIntervalSet:15-3-7-Intervals-",
-  "kind": "osdu:wks:work-product-component--WellboreIntervalSet:1.2.0",
+  "kind": "osdu:wks:work-product-component--WellboreIntervalSet:1.3.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -69,7 +69,7 @@
     "VerticalMeasurement": {
       "VerticalReferenceID": "KB Aug 2001",
       "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:NPD-4055:"
-     },
+    },
     "StratigraphicColumnRankInterpretationID": "partition-id:work-product-component--StratigraphicColumnRankInterpretation:Gudrun-Rank2-:",
     "Intervals": [
       {

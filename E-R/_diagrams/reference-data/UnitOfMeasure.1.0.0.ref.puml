@@ -45,6 +45,8 @@ ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.Columns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitOfMeasureID
+WellboreMarkerSet  →  MarkerProperties.Columns[].UnitOfMeasureID
+WellboreMarkerSet  →  MarkerProperties.KeyColumns[].UnitOfMeasureID
 }
 abstract "AbstractFacility" <<abstract>> {
 GenericFacility  →  FacilitySpecifications[].UnitOfMeasureID

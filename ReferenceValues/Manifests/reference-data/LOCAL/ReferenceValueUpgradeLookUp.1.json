@@ -1111,10 +1111,20 @@
               "Path": "data.IntervalProperties.Columns[].FacetIDs[].FacetRoleID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
+          ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+            {
+              "Path": "data.MarkerProperties.KeyColumns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            },
+            {
+              "Path": "data.MarkerProperties.Columns[].FacetIDs[].FacetRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 3719c082.",
-        "CommitDate": "2024-06-28T05:38:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 42b2d95d.",
+        "CommitDate": "2024-06-28T11:13:42+00:00"
       }
     },
     {
@@ -4004,6 +4014,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -4029,8 +4045,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 36e551d1.",
-        "CommitDate": "2024-06-28T09:30:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 42b2d95d.",
+        "CommitDate": "2024-06-28T11:13:42+00:00"
       }
     },
     {
@@ -4110,10 +4126,16 @@
               "Path": "data.Markers[].MarkerTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
+          ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+            {
+              "Path": "data.Markers[].MarkerTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 8e339011.",
-        "CommitDate": "2024-04-24T04:56:27+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 42b2d95d.",
+        "CommitDate": "2024-06-28T11:13:42+00:00"
       }
     },
     {
@@ -6759,6 +6781,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -6784,8 +6812,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 36e551d1.",
-        "CommitDate": "2024-06-28T09:30:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 42b2d95d.",
+        "CommitDate": "2024-06-28T11:13:42+00:00"
       }
     },
     {
@@ -9301,6 +9329,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -9326,8 +9360,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 36e551d1.",
-        "CommitDate": "2024-06-28T09:30:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 42b2d95d.",
+        "CommitDate": "2024-06-28T11:13:42+00:00"
       }
     },
     {
@@ -13183,6 +13217,16 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -13224,8 +13268,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 36e551d1.",
-        "CommitDate": "2024-06-28T09:30:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 42b2d95d.",
+        "CommitDate": "2024-06-28T11:13:42+00:00"
       }
     },
     {
@@ -19120,6 +19164,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -19145,8 +19195,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 36e551d1.",
-        "CommitDate": "2024-06-28T09:30:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 42b2d95d.",
+        "CommitDate": "2024-06-28T11:13:42+00:00"
       }
     },
     {
@@ -25047,6 +25097,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -25072,8 +25128,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 36e551d1.",
-        "CommitDate": "2024-06-28T09:30:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 42b2d95d.",
+        "CommitDate": "2024-06-28T11:13:42+00:00"
       }
     },
     {
@@ -30965,6 +31021,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -30990,8 +31052,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 36e551d1.",
-        "CommitDate": "2024-06-28T09:30:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 42b2d95d.",
+        "CommitDate": "2024-06-28T11:13:42+00:00"
       }
     },
     {
@@ -32529,6 +32591,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -32554,8 +32622,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 3719c082.",
-        "CommitDate": "2024-06-28T05:38:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 42b2d95d.",
+        "CommitDate": "2024-06-28T11:13:42+00:00"
       }
     },
     {
@@ -33330,6 +33398,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
@@ -33355,8 +33429,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 3719c082.",
-        "CommitDate": "2024-06-28T05:38:37+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 42b2d95d.",
+        "CommitDate": "2024-06-28T11:13:42+00:00"
       }
     },
     {

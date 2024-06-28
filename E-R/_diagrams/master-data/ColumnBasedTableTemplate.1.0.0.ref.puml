@@ -35,6 +35,7 @@ abstract "AbstractColumnBasedTable" <<abstract>> {
 ProductionValues  →  ProductionValuesObservationDescription.ColumnBasedTableTemplateID
 ReservoirEstimatedVolumes  →  Volumes.ColumnBasedTableTemplateID
 WellboreIntervalSet  →  IntervalProperties.ColumnBasedTableTemplateID
+WellboreMarkerSet  →  MarkerProperties.ColumnBasedTableTemplateID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>

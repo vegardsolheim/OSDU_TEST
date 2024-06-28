@@ -11,7 +11,7 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 * First deployed with milestone M11, tag v0.14.0
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `RESQML`, `csv`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](WellboreMarkerSet.1.2.1.md); **latest version**  &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.4.0`](WellboreMarkerSet.1.4.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](WellboreMarkerSet.1.2.1.md); **latest version**  &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.0`](WellboreMarkerSet.1.5.0.md)
 * **Migration Guide (M14)** [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0` &rarr; `osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](../../Guides/MigrationGuides/M14/WellboreMarkerSet.1.2.0.md)
 * **Migration Guide (M11)** [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0` &rarr; `osdu:wks:work-product-component--WellboreMarkerSet:1.2.0`](../../Guides/MigrationGuides/M11/WellboreMarkerSet.1.1.0.md)
 * Link to &rarr; Proposal workbook [WellboreMarkerSet.1.2.0.xlsx](../../Proposals/work-product-component/WellboreMarkerSet.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

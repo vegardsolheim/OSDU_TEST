@@ -1201,6 +1201,22 @@
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
           ]
         }
+      ],
+      "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+        {
+          "Path": "data.MarkerProperties.KeyColumns[].FacetIDs[].FacetRoleID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.MarkerProperties.Columns[].FacetIDs[].FacetRoleID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
       ]
     }
   },
@@ -4884,6 +4900,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -5030,6 +5054,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellboreMarkerSet:1.4.0": [
+        {
+          "Path": "data.Markers[].MarkerTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
         {
           "Path": "data.Markers[].MarkerTypeID",
           "SearchModeIDs": [
@@ -8461,6 +8493,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -11810,6 +11850,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellboreMarkerSet:1.4.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -17064,6 +17112,20 @@
         }
       ],
       "osdu:wks:work-product-component--WellboreMarkerSet:1.4.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -24960,6 +25022,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -32825,6 +32895,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -40681,6 +40759,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -42347,6 +42433,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -43353,6 +43447,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellboreMarkerSet:1.4.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
           "SearchModeIDs": [

@@ -85,7 +85,7 @@ To make this dataset discoverable, it needs to be referred to by a
 
 * `work-product-component--WellboreMarkerSet` [record](dataset_and_wpc/MarkerSet-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json).
   This record follows the
-  schema [WellboreMarkerSet](../../../E-R/work-product-component/WellboreMarkerSet.1.4.0.md) or higher.
+  schema [WellboreMarkerSet](../../../E-R/work-product-component/WellboreMarkerSet.1.5.0.md) or higher.
 
 <details>
 
