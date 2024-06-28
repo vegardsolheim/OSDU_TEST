@@ -1423,6 +1423,14 @@
     "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1",
     "osdu:wks:work-product-component--WellboreMarkerSet:1.3.0"
   ],
+  "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+    "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0",
+    "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
+    "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0",
+    "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1",
+    "osdu:wks:work-product-component--WellboreMarkerSet:1.3.0",
+    "osdu:wks:work-product-component--WellboreMarkerSet:1.4.0"
+  ],
   "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": [
     "osdu:wks:work-product-component--WellboreTrajectory:1.0.0"
   ],
