@@ -373,6 +373,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [PPFGDataset.1.2.0](../work-product-component/PPFGDataset.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.2.0](../work-product-component/PPFGDataset.1.2.0.md) | OffsetWellboreIDs[] | many (as array) |  |
 | Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | ReportingEntityID | one |  |
+| Referred to by | [ProductionValues.1.1.0](../work-product-component/ProductionValues.1.1.0.md) | ReportingEntityID | one |  |
 | Referred to by | [Risk.1.0.0](Risk.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [Risk.1.1.0](Risk.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [Risk.1.2.0](Risk.1.2.0.md) | WellboreID | one |  |
@@ -438,6 +439,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreIntervalSet.1.1.0](../work-product-component/WellboreIntervalSet.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreIntervalSet.1.2.0](../work-product-component/WellboreIntervalSet.1.2.0.md) | WellboreID | one |  |
+| Referred to by | [WellboreIntervalSet.1.3.0](../work-product-component/WellboreIntervalSet.1.3.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreMarkerSet.1.2.0](../work-product-component/WellboreMarkerSet.1.2.0.md) | WellboreID | one |  |

@@ -42,6 +42,8 @@ WellboreIntervalSet  →  IntervalProperties.KeyColumns[].FacetIDs[].FacetTypeID
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].FacetIDs[].FacetTypeID
 ColumnBasedTable  →  KeyColumns[].FacetIDs[].FacetTypeID
+ColumnBasedTableTemplate  →  Columns[].FacetIDs[].FacetTypeID
+ColumnBasedTableTemplate  →  KeyColumns[].FacetIDs[].FacetTypeID
 ColumnBasedTableType  →  Columns[].FacetIDs[].FacetTypeID
 ColumnBasedTableType  →  KeyColumns[].FacetIDs[].FacetTypeID
 GenericProperty  →  FacetIDs[].FacetTypeID

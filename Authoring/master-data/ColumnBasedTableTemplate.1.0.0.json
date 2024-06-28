@@ -1,0 +1,69 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/ColumnBasedTableTemplate.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ColumnBasedTableTemplate",
+  "description": "An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string",
+          "title": "name",
+          "description": "The user facing name of this ColumnBasedTable template."
+        },
+        "KeyColumns": {
+          "type": "array",
+          "title": "Key columns",
+          "description": "An optional list of column metadata whose values are considered as keys/indices.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractReferencePropertyType.1.2.0.json"
+          }
+        },
+        "Columns": {
+          "type": "array",
+          "title": "Common columns",
+          "description": "A common column storing values of a particular property kind. For the ColumnBasedTableTemplate the data.Columns[].ColumnName is *mandatory* although it is defined as optional in the schema. Instances of column based table records will use their data.Columns[].ColumnName as reference (matching key) into the Columns[] array of the template.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractReferencePropertyType.1.2.0.json"
+          }
+        },
+        "Description": {
+          "type": "string",
+          "title": "description",
+          "description": "A text explaining what the ColumnBasedTableTemplate is expected to be used for.",
+          "example": "\"Salinity, Density, Resistivity, DissolvedC02, DissolvedH25, Turbidity table.\""
+        }
+      }
+    }
+  ]
+}
