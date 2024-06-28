@@ -294,6 +294,7 @@ One of potentially many boundary interpretations as a single consistent descript
 | Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
+| Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | ProjectedStratigraphicUnitID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

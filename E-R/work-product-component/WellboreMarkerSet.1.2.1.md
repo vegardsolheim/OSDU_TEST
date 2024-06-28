@@ -273,6 +273,8 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 | Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | Intervals[].StopMarkerSetID | one |  |
 | Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].StartMarkerSetID | one |  |
 | Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | Intervals[].StopMarkerSetID | one |  |
+| Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | Intervals[].StartMarkerSetID | one |  |
+| Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | Intervals[].StopMarkerSetID | one |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | WellboreMarkerSetID | one |  |
 | Referred to by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | WellboreMarkerSetID | one |  |
 

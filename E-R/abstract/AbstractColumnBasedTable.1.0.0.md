@@ -9,7 +9,7 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractColumnBasedTable:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M11, tag v0.14.0
-* **Superseded by** &rarr; [`osdu:wks:AbstractColumnBasedTable:1.1.0`](AbstractColumnBasedTable.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:AbstractColumnBasedTable:1.1.0`](AbstractColumnBasedTable.1.1.0.md); **latest version**  &rarr; [`osdu:wks:AbstractColumnBasedTable:1.2.0`](AbstractColumnBasedTable.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:AbstractColumnBasedTable:1.0.0` &rarr; `osdu:wks:AbstractColumnBasedTable:1.0.1`](../../Guides/MigrationGuides/M19/abstract--AbstractColumnBasedTable.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractColumnBasedTable.1.0.0.xlsx](../../Proposals/abstract/AbstractColumnBasedTable.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractColumnBasedTable.1.0.0.json](../../Authoring/abstract/AbstractColumnBasedTable.1.0.0.json)

@@ -262,6 +262,7 @@ The origin of a set of wellbores.
 | Referred to by | [PPFGDataset.1.1.0](../work-product-component/PPFGDataset.1.1.0.md) | WellID | one |  |
 | Referred to by | [PPFGDataset.1.2.0](../work-product-component/PPFGDataset.1.2.0.md) | WellID | one |  |
 | Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | ReportingEntityID | one |  |
+| Referred to by | [ProductionValues.1.1.0](../work-product-component/ProductionValues.1.1.0.md) | ReportingEntityID | one |  |
 | Referred to by | [WellActivity.1.0.0](WellActivity.1.0.0.md) | WellID | one |  |
 | Referred to by | [WellActivity.1.1.0](WellActivity.1.1.0.md) | WellID | one |  |
 | Referred to by | [WellActivity.1.2.0](WellActivity.1.2.0.md) | WellID | one |  |
