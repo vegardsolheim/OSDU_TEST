@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# AbstractColumnBasedTable [Status: Pending]
+# AbstractColumnBasedTable [Status: Accepted]
 The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize) included by types carrying embedded table properties. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractColumnBasedTable:1.2.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M24.2, tag v0.27.2
 * **Migration Guide (M24.2)** [`osdu:wks:AbstractColumnBasedTable:1.1.0` &rarr; `osdu:wks:AbstractColumnBasedTable:1.2.0`](../../Guides/MigrationGuides/M24.2/abstract--AbstractColumnBasedTable.1.1.0.md)
 * Link to &rarr; Proposal workbook [AbstractColumnBasedTable.1.2.0.xlsx](../../Proposals/abstract/AbstractColumnBasedTable.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
