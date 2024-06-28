@@ -398,6 +398,7 @@
       }
     ],
     "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:Facies:",
+    "ColumnBasedTableTemplateID": "namespace:master-data--ColumnBasedTableTemplate:SomeUniqueColumnBasedTableTemplateID:",
     "ExtensionProperties": {}
   }
 }
