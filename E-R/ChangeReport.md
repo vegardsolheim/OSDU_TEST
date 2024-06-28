@@ -2043,6 +2043,9 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
         2. As a consequence, [UnsealedSurfaceFramework](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
            is [updated](../Guides/MigrationGuides/M24.2/work-product-component--UnsealedSurfaceFramework.1.3.0.md) to
            discourage the use of FaultSystem (via `FaultSystemID`).
+    6. [work-product-component--GeoLabelSet](./work-product-component/GeoLabelSet.1.1.0.md) got extended by an optional
+       time interval/period of validity. Changes are
+       listed [here](../Guides/MigrationGuides/M24.2/work-product-component--GeoLabelSet.1.0.0.md).
 5. **Well**
     1. [master-data--Well](./master-data/Well.1.4.0.md) is augmented by including the new
        fragment, [AbstractLocationUncertainty](./abstract/AbstractLocationUncertainty.1.0.0.md), adding

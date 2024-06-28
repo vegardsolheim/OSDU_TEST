@@ -924,6 +924,7 @@
   "osdu:wks:work-product-component--GenericRepresentation:1.2.0": "PUBLISHED",
   "osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0": "PUBLISHED",
   "osdu:wks:work-product-component--GeoLabelSet:1.0.0": "PUBLISHED",
+  "osdu:wks:work-product-component--GeoLabelSet:1.1.0": "PUBLISHED",
   "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": "PUBLISHED",
   "osdu:wks:work-product-component--GeoReferencedImage:1.1.0": "PUBLISHED",
   "osdu:wks:work-product-component--GeoReferencedImage:1.2.0": "PUBLISHED",

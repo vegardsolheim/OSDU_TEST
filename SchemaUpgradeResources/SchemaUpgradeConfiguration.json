@@ -925,6 +925,9 @@
     "osdu:wks:work-product-component--GenericRepresentation:1.0.0",
     "osdu:wks:work-product-component--GenericRepresentation:1.1.0"
   ],
+  "osdu:wks:work-product-component--GeoLabelSet:1.1.0": [
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0"
+  ],
   "osdu:wks:work-product-component--GeoReferencedImage:1.1.0": [
     "osdu:wks:work-product-component--GeoReferencedImage:1.0.0"
   ],

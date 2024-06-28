@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product-component--GeoLabelSet:22de97d5-9b9e-415f-9392-0b17cc9eaf2f",
-  "kind": "osdu:wks:work-product-component--GeoLabelSet:1.0.0",
+  "kind": "osdu:wks:work-product-component--GeoLabelSet:1.1.0",
   "acl": {
     "owners": [
       "{{DATA_OWNERS_GROUP}}"
@@ -88,19 +88,19 @@
       },
       {
         "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Average:",
-        "ValueAsNumber": 25.00
+        "ValueAsNumber": 25.0
       },
       {
         "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Minimum:",
-        "ValueAsNumber": 12.00
+        "ValueAsNumber": 12.0
       },
       {
         "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Porosity.Maximum:",
-        "ValueAsNumber": 30.00
+        "ValueAsNumber": 30.0
       },
       {
         "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.ApiGravity:",
-        "ValueAsNumber": 9.00
+        "ValueAsNumber": 9.0
       },
       {
         "LabelTypeID": "{{NAMESPACE}}:reference-data--GeoLabelType:Oil.Saturation.Initial:",
@@ -129,49 +129,49 @@
     ],
     "SpatialArea": {
       "Wgs84Coordinates": {
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {},
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -75.03249772035784,
-              36.06610913491761
-            ],
-            [
-              -75.03249772035784,
-              35.84984299286968
-            ],
-            [
-              -74.72846795239404,
-              35.844242050990516
-            ],
-            [
-              -74.72846795239404,
-              35.980419282101565
-            ],
-            [
-              -74.91963818528026,
-              35.98414686537339
-            ],
-            [
-              -74.92424469691656,
-              36.06610913491761
-            ],
-            [
-              -75.03249772035784,
-              36.06610913491761
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      }
-    }
-  ]
-},
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {},
+            "geometry": {
+              "coordinates": [
+                [
+                  [
+                    -75.03249772035784,
+                    36.06610913491761
+                  ],
+                  [
+                    -75.03249772035784,
+                    35.84984299286968
+                  ],
+                  [
+                    -74.72846795239404,
+                    35.844242050990516
+                  ],
+                  [
+                    -74.72846795239404,
+                    35.980419282101565
+                  ],
+                  [
+                    -74.91963818528026,
+                    35.98414686537339
+                  ],
+                  [
+                    -74.92424469691656,
+                    36.06610913491761
+                  ],
+                  [
+                    -75.03249772035784,
+                    36.06610913491761
+                  ]
+                ]
+              ],
+              "type": "Polygon"
+            }
+          }
+        ]
+      },
       "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Polygon:"
     }
