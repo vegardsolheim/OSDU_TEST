@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2024-06-28T11:13:42+00:00 UTC**
+**Youngest commit date for all manifests: 2024-06-29T15:07:19+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -83,7 +83,7 @@ There are some interdependencies between different reference value types, which 
 |ChronoStratigraphicScheme:1.0.0|OPEN|Published|6|`56f7c736`|Committed|&rarr; [ChronoStratigraphicScheme.1.xlsx](../Published/ChronoStratigraphicScheme.1.xlsx)|&rarr; [ChronoStratigraphicScheme.1.json](reference-data/OPEN/ChronoStratigraphicScheme.1.json) [29]|<tt>2023&#8209;07&#8209;28T15:16:38</tt>|
 |ChronoStratigraphy:1.1.0|OPEN|Published|1370|`56f7c736`|Committed|&rarr; [ChronoStratigraphy.1.xlsx](../Published/ChronoStratigraphy.1.xlsx)|&rarr; [ChronoStratigraphy.1.json](reference-data/OPEN/ChronoStratigraphy.1.json) [71]|<tt>2023&#8209;07&#8209;31T09:37:12</tt>|
 |CollectionPurpose:1.0.0|OPEN|Published|5|`56f7c736`|Committed|&rarr; [CollectionPurpose.1.xlsx](../Published/CollectionPurpose.1.xlsx)|&rarr; [CollectionPurpose.1.json](reference-data/OPEN/CollectionPurpose.1.json) [72]|<tt>2021&#8209;07&#8209;06T16:02:04</tt>|
-|ColumnBasedTableType:1.1.0|LOCAL|Published|2|`56f7c736`|Committed|&rarr; [ColumnBasedTableType.1.xlsx](../Published/ColumnBasedTableType.1.xlsx)|&rarr; [ColumnBasedTableType.1.json](reference-data/LOCAL/ColumnBasedTableType.1.json) [80]|<tt>2024&#8209;01&#8209;24T12:21:56</tt>|
+|ColumnBasedTableType:1.1.0|LOCAL|Published|4|`ff93a83d`|Committed|&rarr; [ColumnBasedTableType.1.xlsx](../Published/ColumnBasedTableType.1.xlsx)|&rarr; [ColumnBasedTableType.1.json](reference-data/LOCAL/ColumnBasedTableType.1.json) [80]|<tt>2024&#8209;06&#8209;29T15:07:19</tt>|
 |ColumnShapeType:1.0.0|FIXED|Published|3|`56f7c736`|Committed|&rarr; [ColumnShapeType.1.xlsx](../Published/ColumnShapeType.1.xlsx)|&rarr; [ColumnShapeType.1.json](reference-data/FIXED/ColumnShapeType.1.json) [81]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |CompressionMethodType:1.0.1|OPEN|-|47|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Compression_Method)|&rarr; [CompressionMethodType.1.json](reference-data/OPEN/CompressionMethodType.1.json) [82]|<tt>2023&#8209;12&#8209;16T06:25:43</tt>|
 |ContactRoleType:1.0.0|OPEN|Published|7|`56f7c736`|Committed|&rarr; [ContactRoleType.1.xlsx](../Published/ContactRoleType.1.xlsx)|&rarr; [ContactRoleType.1.json](reference-data/OPEN/ContactRoleType.1.json) [83]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|

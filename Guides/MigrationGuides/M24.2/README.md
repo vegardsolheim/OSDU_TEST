@@ -24,6 +24,7 @@
 
 ## reference-data Group Type
 
+* [Content change in osdu:wks:reference-data--ColumnBasedTableType:1.1.0](reference-data--ColumnBasedTableType.1.1.0.md)
 * [Content change in osdu:wks:reference-data--DataQualityRule:1.0.0](reference-data--DataQualityRule.1.0.0.md)
 * [Content change in osdu:wks:reference-data--DataQualityRuleSet:1.0.1](reference-data--DataQualityRuleSet.1.0.1.md)
 * [Content change in osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data--PreferredSchemaVersion.1.0.0.md)
