@@ -462,7 +462,7 @@ More examples of work-product-component usages can be found in
 * [9.5 Seismic Project Relationships](./09-SeismicProjectsAndRelatedData.md#95-seismic-project-relationships)
 * in the [WorkedExamples](../../Examples/WorkedExamples) area, specifically:
   * [Wellbore and WellboreTrajectory](../../Examples/WorkedExamples/WellboreTrajectory/README.md#main-entities)
-  * [WellboreMarkerSet](../../Examples/WorkedExamples/WellboreMarkerSet/README.md#overview-simplified-model)
+  * [WellboreMarkerSet](../../Examples/WorkedExamples/WellboreMarkerSet/README.md#overview-wellboremarkerset-using-dataset)
 
 ## 2.5 Work Product
 

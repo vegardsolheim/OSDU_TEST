@@ -407,6 +407,7 @@
     ],
     "Markers": [
       {
+        "MarkerID": "4bbfe8fd-fcab-53ec-8e0a-0ae68bf64949",
         "MarkerName": "TopBoneSpring",
         "MarkerMeasuredDepth": 10220.0,
         "MarkerSubSeaVerticalDepth": 9800.0,
@@ -423,6 +424,7 @@
         "GeologicalAge": "Leonardian"
       },
       {
+        "MarkerID": "ae684765-65ba-509e-ac57-65ab84b5315e",
         "MarkerName": "TopWolfcamp",
         "MarkerMeasuredDepth": 10430.0,
         "MarkerSubSeaVerticalDepth": 10000,

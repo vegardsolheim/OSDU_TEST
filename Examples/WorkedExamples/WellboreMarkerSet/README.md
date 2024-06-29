@@ -1,10 +1,14 @@
+<a name="TOC"></a>
+
+**Table of Contents**
+
 [[_TOC_]]
 
 # Usage of `work-product-component--WellboreMarkerSet`
 
-## Overview, simplified Model
+## Overview, WellboreMarkerSet using Dataset
 
-![WellboreMarkerSetER.png](illustrations/WellboreMarkerSetER.png)
+![WellboreMarkerSetER-dataset](illustrations/WellboreMarkerSetER-dataset.drawio.png)
 
 The starting point is a CSV file, which was used during the OSDU CSV template standardization:
 [OSDU_WellboreMarkerSet_CSV_template_2021-Feb-19.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/wikis/uploads/1562efed22aa56faa743238faceb073f/OSDU_WellboreMarkerSet_CSV_template_2021-Feb-19.xlsx)
@@ -96,7 +100,7 @@ To make this dataset discoverable, it needs to be referred to by a
 ```json
 {
   "id": "partition-id:work-product-component--WellboreMarkerSet:d5303b79-7904-5bfe-9c44-9a3ff41b6d6c",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.4.0",
+  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -503,6 +507,7 @@ To make this dataset discoverable, it needs to be referred to by a
     ],
     "Markers": [
       {
+        "MarkerID": "4bbfe8fd-fcab-53ec-8e0a-0ae68bf64949",
         "MarkerName": "TopBoneSpring",
         "MarkerMeasuredDepth": 10220.0,
         "MarkerSubSeaVerticalDepth": 9800.0,
@@ -519,6 +524,7 @@ To make this dataset discoverable, it needs to be referred to by a
         "GeologicalAge": "Leonardian"
       },
       {
+        "MarkerID": "ae684765-65ba-509e-ac57-65ab84b5315e",
         "MarkerName": "TopWolfcamp",
         "MarkerMeasuredDepth": 10430.0,
         "MarkerSubSeaVerticalDepth": 10000,
@@ -543,6 +549,10 @@ To make this dataset discoverable, it needs to be referred to by a
 
 </details>
 
+---
+
+[Back to TOC](#TOC)
+
 ## Wellbore Context
 
 Due to the laziness of the author the `master-data--Wellbore` record is omitted, however, for completeness the record is
@@ -566,6 +576,10 @@ assumed to have the following id and data properties
   }
 }
 ```
+
+---
+
+[Back to TOC](#TOC)
 
 ## Vertical References
 
@@ -703,3 +717,312 @@ structures. The map location appears to be here:
 </details>
 
 ![NewMexicoLocation.png](illustrations/NewMexicoLocation.png)
+
+---
+
+[Back to TOC](#TOC)
+
+## Overview WellboreMarkerSet with Embedded Properties
+
+![WellboreMarkerSetER-embedded](./illustrations/WellboreMarkerSetER-embedded.drawio.png)
+
+Starting
+with [M24.2](../../../Guides/MigrationGuides/M24.2), [WellboreMarkerSet](../../../E-R/work-product-component/WellboreMarkerSet.1.5.0.md)
+has been extended to match the capabilities
+of [WellboreIntervalSet](../../../E-R/work-product-component/WellboreIntervalSet.1.3.0.md), which supports an embedded
+column based table for `data.MarkerProperties`. In the diagram above the newly added elements are marked with a red star. Both elements are implemented as schema fragments, i.e., [AbstractColumnBasedTable](../../../E-R/abstract/AbstractColumnBasedTable.1.2.0.md) and [AbstractTimeSeriesLink](../../../E-R/abstract/AbstractTimeSeriesLink.1.0.0.md).
+
+Following the example [above](#overview-wellboremarkerset-using-dataset), some selected columns are transferred from the dataset to the `data.MarkerProperties`.
+We use the following column metadata (demonstrating the different value types):
+
+* `data.MarkerProperties.KeyColumns[]`
+  * MarkerID
+* `data.MarkerProperties.Columns[]`
+  * TrueVerticalDepth (numeric property with unit context and facets in use)
+  * IsOverturned (boolean property example)
+  * Quality (string property referring to reference-data values)
+  * MarkerPickRemark (string property, free text)
+
+---
+
+[Back to TOC](#TOC)
+
+### MarkerID KeyColumn
+
+<details>
+
+<summary markdown="span">MarkerID KeyColumns metadata</summary>
+
+<OsduImportJSON>[Full WellboreMarkerSet record](./dataset_and_wpc/MarkerSet-MarkerProperties-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json#only.data.MarkerProperties.KeyColumns[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "MarkerProperties": {
+      "KeyColumns": [
+        {
+          "ValueType": "string",
+          "ValueCount": 1,
+          "ColumnName": "MarkerID"
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+<details>
+
+<summary markdown="span">MarkerID KeyColumns values</summary>
+
+<OsduImportJSON>[Full WellboreMarkerSet record](./dataset_and_wpc/MarkerSet-MarkerProperties-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json#only.data.MarkerProperties.ColumnValues[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "MarkerProperties": {
+      "ColumnValues": [
+        {
+          "StringColumn": [
+            "4bbfe8fd-fcab-53ec-8e0a-0ae68bf64949",
+            "ae684765-65ba-509e-ac57-65ab84b5315e"
+          ],
+          "UndefinedValueRows": []
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+
+### TrueVerticalDepth Column
+
+Example demonstrating a numeric property with unit context and facets.
+
+<details>
+
+<summary markdown="span">TrueVerticalDepth Columns metadata</summary>
+
+<OsduImportJSON>[Full WellboreMarkerSet record](./dataset_and_wpc/MarkerSet-MarkerProperties-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json#only.data.MarkerProperties.Columns[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "MarkerProperties": {
+      "Columns": [
+        {
+          "ValueType": "number",
+          "ValueCount": 1,
+          "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft%5BUS%5D:",
+          "UnitQuantityID": "partition-id:reference-data--UnitQuantity:length:",
+          "PropertyType": {
+            "PropertyTypeID": "partition-id:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf:",
+            "Name": "depth"
+          },
+          "FacetIDs": [
+            {
+              "FacetTypeID": "partition-id:reference-data--FacetType:direction:",
+              "FacetRoleID": "partition-id:reference-data--FacetRole:TrueVertical:"
+            }
+          ],
+          "ColumnName": "TrueVerticalDepth"
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+<details>
+
+<summary markdown="span">TrueVerticalDepth Columns values</summary>
+
+<OsduImportJSON>[Full WellboreMarkerSet record](./dataset_and_wpc/MarkerSet-MarkerProperties-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json#only.data.MarkerProperties.ColumnValues[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "MarkerProperties": {
+      "ColumnValues": [
+        {
+          "NumberColumn": [
+            10000.0,
+            10200.0
+          ],
+          "UndefinedValueRows": []
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+
+### IsOverturned Column
+
+Example demonstrating a boolean property.
+
+<details>
+
+<summary markdown="span">IsOverturned Columns metadata</summary>
+
+<OsduImportJSON>[Full WellboreMarkerSet record](./dataset_and_wpc/MarkerSet-MarkerProperties-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json#only.data.MarkerProperties.Columns[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "MarkerProperties": {
+      "Columns": [
+        {
+          "ValueType": "boolean",
+          "ValueCount": 1,
+          "ColumnName": "IsOverturned"
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+<details>
+
+<summary markdown="span">IsOverturned Columns values</summary>
+
+<OsduImportJSON>[Full WellboreMarkerSet record](./dataset_and_wpc/MarkerSet-MarkerProperties-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json#only.data.MarkerProperties.ColumnValues[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "MarkerProperties": {
+      "ColumnValues": [
+        {
+          "BooleanColumn": [
+            false,
+            false
+          ],
+          "UndefinedValueRows": []
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+
+### Quality Column
+
+Example demonstrating a string property referring to reference-data values.
+
+<details>
+
+<summary markdown="span">Quality Columns metadata</summary>
+
+<OsduImportJSON>[Full WellboreMarkerSet record](./dataset_and_wpc/MarkerSet-MarkerProperties-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json#only.data.MarkerProperties.Columns[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "MarkerProperties": {
+      "Columns": [
+        {
+          "ValueType": "string",
+          "ValueCount": 1,
+          "RelationshipTargetKind": "osdu:wks:reference-data--SubjectiveClassificationRating:",
+          "ColumnName": "Quality"
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+<details>
+
+<summary markdown="span">Quality Columns values</summary>
+
+<OsduImportJSON>[Full WellboreMarkerSet record](./dataset_and_wpc/MarkerSet-MarkerProperties-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json#only.data.MarkerProperties.ColumnValues[3])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "MarkerProperties": {
+      "ColumnValues": [
+        {
+          "StringColumn": [
+            "partition-id:reference-data--SubjectiveClassificationRating:Quality.Good:",
+            "partition-id:reference-data--SubjectiveClassificationRating:Quality.Good:"
+          ],
+          "UndefinedValueRows": []
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+
+### MarkerPickRemark Column
+
+Example demonstrating a free text string property.
+
+<details>
+
+<summary markdown="span">MarkerPickRemark Columns metadata</summary>
+
+<OsduImportJSON>[Full WellboreMarkerSet record](./dataset_and_wpc/MarkerSet-MarkerProperties-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json#only.data.MarkerProperties.Columns[3])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "MarkerProperties": {
+      "Columns": [
+        {
+          "ValueType": "string",
+          "ValueCount": 1,
+          "ColumnName": "MarkerPickRemark"
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+<details>
+
+<summary markdown="span">MarkerPickRemark Columns values</summary>
+
+<OsduImportJSON>[Full WellboreMarkerSet record](./dataset_and_wpc/MarkerSet-MarkerProperties-d5303b79-7904-5bfe-9c44-9a3ff41b6d6c.json#only.data.MarkerProperties.ColumnValues[4])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "MarkerProperties": {
+      "ColumnValues": [
+        {
+          "StringColumn": [
+            "Took into account custom petrophysical analyses",
+            "Took into account custom petrophysical analyses"
+          ],
+          "UndefinedValueRows": []
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+
+---
+
+[Back to TOC](#TOC)
