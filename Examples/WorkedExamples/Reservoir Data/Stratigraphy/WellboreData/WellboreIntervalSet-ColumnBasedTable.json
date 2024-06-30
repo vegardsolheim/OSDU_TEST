@@ -200,6 +200,13 @@
       }
     ],
     "IntervalProperties": {
+      "KeyColumns": [
+        {
+          "ValueType": "string",
+          "ValueCount": 1,
+          "ColumnName": "IntervalID"
+        }
+      ],
       "Columns": [
         {
           "ValueType": "number",
@@ -222,6 +229,17 @@
       ],
       "ColumnSize": 7,
       "ColumnValues": [
+        {
+          "StringColumn": [
+            "1a6ee381-05ad-4147-b910-0e73afcae5a6",
+            "d361dc55-6ffd-4f11-a6f7-b4c922a9d352",
+            "9ce31454-3866-4fb1-afba-0bb8c0bb00d2",
+            "ba829e6d-30e0-4375-906c-4e7c62c9f7ec",
+            "f9bed729-3500-4663-97aa-2e23e575bf6f",
+            "980d7eea-51fc-42ea-b4c0-c6a29724f08a",
+            "5d2c2c5a-00bd-4ca7-961d-e4b3844cceef"
+          ]
+        },
         {
           "NumberColumn": [
             115.0,
