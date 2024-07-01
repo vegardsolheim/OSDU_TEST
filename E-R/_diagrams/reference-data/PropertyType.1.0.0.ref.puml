@@ -50,6 +50,8 @@ UnitOfMeasureConfiguration  →  Configurations[].PropertyType.PropertyTypeID
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].PropertyType.PropertyTypeID
 ColumnBasedTable  →  KeyColumns[].PropertyType.PropertyTypeID
+ColumnBasedTableTemplate  →  Columns[].PropertyType.PropertyTypeID
+ColumnBasedTableTemplate  →  KeyColumns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  Columns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  KeyColumns[].PropertyType.PropertyTypeID
 GenericProperty  →  PropertyType.PropertyTypeID

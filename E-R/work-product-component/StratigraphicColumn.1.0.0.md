@@ -232,6 +232,7 @@ Representation describing the vertical location of rock units in a particular ar
 | Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreIntervalSet.1.1.0](WellboreIntervalSet.1.1.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreIntervalSet.1.2.0](WellboreIntervalSet.1.2.0.md) | StratigraphicColumnID | one |  |
+| Referred to by | [WellboreIntervalSet.1.3.0](WellboreIntervalSet.1.3.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.2.1](WellboreMarkerSet.1.2.1.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.3.0](WellboreMarkerSet.1.3.0.md) | StratigraphicColumnID | one |  |

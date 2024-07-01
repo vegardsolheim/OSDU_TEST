@@ -108,6 +108,8 @@ All Entities including AbstractProjectActivity  →  Parameters[].DataQuantityPa
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].UnitOfMeasureID
 ColumnBasedTable  →  KeyColumns[].UnitOfMeasureID
+ColumnBasedTableTemplate  →  Columns[].UnitOfMeasureID
+ColumnBasedTableTemplate  →  KeyColumns[].UnitOfMeasureID
 ColumnBasedTableType  →  Columns[].UnitOfMeasureID
 ColumnBasedTableType  →  KeyColumns[].UnitOfMeasureID
 GeoLabelType  →  UnitOfMeasureID

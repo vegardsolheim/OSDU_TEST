@@ -2920,6 +2920,70 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ColumnBasedTableTemplate",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ColumnBasedTableTemplate",
+        "Description": "An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ColumnBasedTableTemplate.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ColumnBasedTableTemplate.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ColumnBasedTableTemplate.1",
+        "Description": "An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ColumnBasedTableTemplate.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ConnectedSourceDataJob",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -2942,8 +3006,8 @@
         "Name": "ConnectedSourceDataJob",
         "Description": "Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.5.0.json",
-        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.6.0.json",
+        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -2977,8 +3041,8 @@
         "Name": "ConnectedSourceDataJob.1",
         "Description": "Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.5.0.json",
-        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.6.0.json",
+        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3472,8 +3536,8 @@
         "Name": "GenericSite",
         "Description": "A location of interest classified by a site type, for example an outcrop, where a sample has been acquired.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--GenericSite:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--GenericSite:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3504,8 +3568,8 @@
         "Name": "GenericSite.1",
         "Description": "A location of interest classified by a site type, for example an outcrop, where a sample has been acquired.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--GenericSite:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--GenericSite:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -4502,8 +4566,8 @@
         "Name": "ReservoirSegment",
         "Description": "A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.\nA comprehensive set of Segments can be built with a PersistedCollection.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -4534,8 +4598,8 @@
         "Name": "ReservoirSegment.1",
         "Description": "A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.\nA comprehensive set of Segments can be built with a PersistedCollection.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -5920,8 +5984,8 @@
         "Name": "Well",
         "Description": "The origin of a set of wellbores.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Well.1.3.0.json",
-        "SchemaKind": "osdu:wks:master-data--Well:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Well.1.4.0.json",
+        "SchemaKind": "osdu:wks:master-data--Well:1.4.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -5952,8 +6016,8 @@
         "Name": "Well.1",
         "Description": "The origin of a set of wellbores.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Well.1.3.0.json",
-        "SchemaKind": "osdu:wks:master-data--Well:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Well.1.4.0.json",
+        "SchemaKind": "osdu:wks:master-data--Well:1.4.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -26781,10 +26845,10 @@
       },
       "data": {
         "Name": "ReservoirSegmentType",
-        "Description": "List of brief reservoir segment description such as intent/purpose/use",
+        "Description": "DEPRECATED: No longer recommended for use due to a mixture of concepts. Superseded by a free-text property on master-data--ReservoirSegment. Previously: List of brief reservoir segment description. such as intent/purpose/use",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -26818,10 +26882,10 @@
       },
       "data": {
         "Name": "ReservoirSegmentType.1",
-        "Description": "List of brief reservoir segment description such as intent/purpose/use",
+        "Description": "DEPRECATED: No longer recommended for use due to a mixture of concepts. Superseded by a free-text property on master-data--ReservoirSegment. Previously: List of brief reservoir segment description. such as intent/purpose/use",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -39479,8 +39543,8 @@
         "Name": "ColumnBasedTable",
         "Description": "A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.2.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.3.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.3.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -39511,8 +39575,8 @@
         "Name": "ColumnBasedTable.1",
         "Description": "A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.2.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.3.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.3.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -39893,10 +39957,10 @@
       },
       "data": {
         "Name": "FaultSystem",
-        "Description": "A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.",
+        "Description": "DEPRECATED: use the SeismicFault or GenericRepresentation WPCs instead. These are representations of an individual fault. The grouping of individual faults can be achieved through the UnsealedSurfaceFramework or Persisted Collection WPCs. ~~A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.~~",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.4.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.4.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.4.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.4.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -39925,10 +39989,10 @@
       },
       "data": {
         "Name": "FaultSystem.1",
-        "Description": "A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.",
+        "Description": "DEPRECATED: use the SeismicFault or GenericRepresentation WPCs instead. These are representations of an individual fault. The grouping of individual faults can be achieved through the UnsealedSurfaceFramework or Persisted Collection WPCs. ~~A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.~~",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.4.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.4.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.4.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.4.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -40343,8 +40407,8 @@
         "Name": "GeoLabelSet",
         "Description": "The GeoLabelSet acts as an object for collecting consolidated geological properties or information related to a labelled master entity, which could be a Reservoir, Reservoir Segment, Field, Prospect, etc. Individual labels are name-value pairs categorised by a GeoLabelType which allows for specifying characteristics such as: the average porosity of a Reservoir as 20%, the average initial reservoir pressure for Reservoir Segment as at 8000 psi, or identifying the predominant depositional environment of a Field as \u201cmarine shallow\u201d. The content may have been identified through various methods, including measurement, interpretation, estimation, data collection from reports, delivered data packages, data mining etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoLabelSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--GeoLabelSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoLabelSet.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GeoLabelSet:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -40375,8 +40439,8 @@
         "Name": "GeoLabelSet.1",
         "Description": "The GeoLabelSet acts as an object for collecting consolidated geological properties or information related to a labelled master entity, which could be a Reservoir, Reservoir Segment, Field, Prospect, etc. Individual labels are name-value pairs categorised by a GeoLabelType which allows for specifying characteristics such as: the average porosity of a Reservoir as 20%, the average initial reservoir pressure for Reservoir Segment as at 8000 psi, or identifying the predominant depositional environment of a Field as \u201cmarine shallow\u201d. The content may have been identified through various methods, including measurement, interpretation, estimation, data collection from reports, delivered data packages, data mining etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoLabelSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--GeoLabelSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoLabelSet.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GeoLabelSet:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -41559,8 +41623,8 @@
         "Name": "ProductionValues",
         "Description": "The result of activities or events that result in production metric values, the distinct instances of which reside within the DDMS and/or dataset itself.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ProductionValues.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ProductionValues:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ProductionValues.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ProductionValues:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -41591,8 +41655,8 @@
         "Name": "ProductionValues.1",
         "Description": "The result of activities or events that result in production metric values, the distinct instances of which reside within the DDMS and/or dataset itself.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ProductionValues.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ProductionValues:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ProductionValues.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ProductionValues:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -41687,8 +41751,8 @@
         "Name": "ReservoirEstimatedVolumes",
         "Description": "Details on hydrocarbons estimated in place or estimated ultimate technical recoverables at some reservoir entity level. The scope is given by the related ParentObjectID, which is either a Field, Reservoir or ReservoirSegment.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirEstimatedVolumes.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirEstimatedVolumes.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -41719,8 +41783,8 @@
         "Name": "ReservoirEstimatedVolumes.1",
         "Description": "Details on hydrocarbons estimated in place or estimated ultimate technical recoverables at some reservoir entity level. The scope is given by the related ParentObjectID, which is either a Field, Reservoir or ReservoirSegment.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirEstimatedVolumes.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirEstimatedVolumes.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -43545,8 +43609,8 @@
         "Name": "UnsealedSurfaceFramework",
         "Description": "Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.3.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -43577,8 +43641,8 @@
         "Name": "UnsealedSurfaceFramework.1",
         "Description": "Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.3.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -44185,8 +44249,8 @@
         "Name": "WellboreIntervalSet",
         "Description": "Define the geologic unit (including stratigraphic units) or fluid intervals along the wellbore, independent or based on markers  (defined in one or several WellboreMarkerSets).",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.2.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreIntervalSet:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.3.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreIntervalSet:1.3.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -44217,8 +44281,8 @@
         "Name": "WellboreIntervalSet.1",
         "Description": "Define the geologic unit (including stratigraphic units) or fluid intervals along the wellbore, independent or based on markers  (defined in one or several WellboreMarkerSets).",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.2.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreIntervalSet:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.3.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreIntervalSet:1.3.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

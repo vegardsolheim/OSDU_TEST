@@ -50,8 +50,8 @@ are via - for example:
 * [`AbstractSpatialLocation.CoordinateReferenceSystemID`](../../../E-R/abstract/AbstractSpatialLocation.1.0.0.md)
 * [`AbstractMetaItem.CoordinateReferenceSystemID`](../../../E-R/abstract/AbstractMetaItem.1.0.0.md)
 * [`AbstractFacilityVerticalMeasurement.VerticalCRSID`](../../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)
-* [`Well data.DefaultVerticalCRSID`](../../../E-R/master-data/Well.1.3.0.md)
-* [`FaultSystem data.HorizontalCRSID`](../../../E-R/work-product-component/FaultSystem.1.4.0.md)
+* [`Well data.DefaultVerticalCRSID`](../../../E-R/master-data/Well.1.4.0.md)
+* [`FaultSystem data.HorizontalCRSID`](../../../E-R/work-product-component/FaultSystem.1.4.1.md)
 * [`SeismicLineGeometry data.HorizontalCRSID`](../../../E-R/work-product-component/SeismicLineGeometry.1.2.0.md)
 * [`SeismicTraceData data.HorizontalCRSID`](../../../E-R/work-product-component/SeismicTraceData.1.5.1.md)
 * [`VelocityModeling data.HorizontalCRSID`](../../../E-R/work-product-component/VelocityModeling.1.3.0.md)
@@ -82,7 +82,7 @@ record `id`s do however follow an OSDU standard, which is defined in the Schema 
 # Geospatial Representation
 
 OSDU's standard representation of geospatial data is
-[`AbstractSpatialLocation`](../../../E-R/abstract/AbstractSpatialLocation.1.0.0.md). It relies on 
+[`AbstractSpatialLocation`](../../../E-R/abstract/AbstractSpatialLocation.1.0.0.md). It relies on
 [**GeoJSON (IETF RFC 7946 The GeoJSON Format)**](https://www.rfc-editor.org/info/rfc7946) and
 GeoJSON-like schemas capable of holding
 
@@ -123,14 +123,14 @@ The additional properties, critical to the CRS converter are:
    CRS description. It is a sibling to `CoordinateReferenceSystemID` If both properties are populated,
    `CoordinateReferenceSystemID` is preferred by the CRS converter. For historical reasons `persistableReferenceCRS` is
    mandatory, i.e., the property **_must_** be present in the record. If the optional `CoordinateReferenceSystemID` is
-   populated, the `persistableReferenceCRS` can be supplied as an empty string `""` to satisfy the schema requirements. 
+   populated, the `persistableReferenceCRS` can be supplied as an empty string `""` to satisfy the schema requirements.
    However, see also [Limitations](#limitations) for known issues in earlier deployments.
 3. optional `VerticalCoordinateReferenceSystemID`, strongly recommended for 3D coordinates, a reference to a VerticalCRS
    in the CRS catalog.
 4. optional `persistableReferenceVerticalCRS` referring to an explicit, self-contained vertical CRS description. It is a
    sibling to `VerticalCoordinateReferenceSystemID`.
-5. optional `persistableReferenceUnitZ` for an optional definition of the third coordinate's unit. It is required for 
-   3D coordinates **not** associated with a vertical CRS. In that case the vertical reference is assumed to be mean sea 
+5. optional `persistableReferenceUnitZ` for an optional definition of the third coordinate's unit. It is required for
+   3D coordinates **not** associated with a vertical CRS. In that case the vertical reference is assumed to be mean sea
    level (MSL).
 6. Disambiguated values for the geometry types:
     * `AnyCrsPoint`
@@ -144,7 +144,7 @@ The additional properties, critical to the CRS converter are:
 
 # CRS Conversion API (Engine)
 
-The CRS Conversion API (powered by [Apache SIS](https://sis.apache.org/)) accepts coordinate reference system 
+The CRS Conversion API (powered by [Apache SIS](https://sis.apache.org/)) accepts coordinate reference system
 definitions as either
 
 1. references to records of the CoordinateReferenceSystem catalog (by value of a related, un-versioned CRS record `id`,
@@ -166,7 +166,7 @@ The [CRS Conversion Service](https://community.opengroup.org/osdu/platform/syste
 * [v3 spec](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v3/api_spec/crs_converter_openapi.json)
 * [v4 spec](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v4/api_spec/crs_converter_openapi.json) (enhanced convertTrajectory)
 
-The CRS Converter API links are provided for convenience. Please check the latest published version in the 
+The CRS Converter API links are provided for convenience. Please check the latest published version in the
 [CRS Conversion repository](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service).
 
 1. Point conversion `/convert` (v3)

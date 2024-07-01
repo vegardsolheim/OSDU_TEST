@@ -4,10 +4,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 613-revised-well-log-acquisition</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2024-05-10T12:02:17+00:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Thomas Gehrmann [slb]|_To be updated manually when publishing to the community repository._|
-|Commit SHA|a3671b80ee14663da8cdd22248c5b88bde3c0c1e|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2024-05-10T12:02:17+00:00|2024-06-14T05:42:54+00:00|
+|Last changed by|Thomas Gehrmann [slb]|Chris Hough [BP]|
+|Commit SHA|a3671b80ee14663da8cdd22248c5b88bde3c0c1e|b0eb001266dce88ed93f80de685aaf59fb07ff81|
 
 
 # `abstract` Schemas
@@ -83,8 +83,8 @@
 |&rarr; [`osdu:wks:AbstractMaster:1.1.0`](../abstract/AbstractMaster.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractMaster:1.2.0`](../abstract/AbstractMaster.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractMetaItem:1.0.0`](../abstract/AbstractMetaItem.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:AbstractPTCondition:1.0.0`](../abstract/AbstractPTCondition.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:AbstractPTCondition:1.1.0`](../abstract/AbstractPTCondition.1.1.0.md)|No Changes; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractPTCondition:1.0.0`](../abstract/AbstractPTCondition.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractPTCondition:1.1.0`](../abstract/AbstractPTCondition.1.1.0.md)|Changes: Differences: Different values for x-osdu-review-status; Conformal with semantic versioning|PUBLISHED|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractPersistableReference:1.0.0`](../abstract/AbstractPersistableReference.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractProject:1.0.0`](../abstract/AbstractProject.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractProjectActivity:1.0.0`](../abstract/AbstractProjectActivity.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -103,7 +103,7 @@
 |&rarr; [`osdu:wks:AbstractReferenceValueUpgrade:2.0.0`](../abstract/AbstractReferenceValueUpgrade.2.0.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractRemark:1.0.0`](../abstract/AbstractRemark.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractRepresentation:1.0.0`](../abstract/AbstractRepresentation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:AbstractSampleProperties:1.0.0`](../abstract/AbstractSampleProperties.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractSampleProperties:1.0.0`](../abstract/AbstractSampleProperties.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractSampleProperties:1.1.0`](../abstract/AbstractSampleProperties.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractSeismicPrecision:1.0.0`](../abstract/AbstractSeismicPrecision.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractSpatialLocation:1.0.0`](../abstract/AbstractSpatialLocation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -318,6 +318,7 @@
 |&rarr; [`osdu:wks:master-data--ReservoirSegment:0.0.0`](../master-data/ReservoirSegment.0.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--ReservoirSegment:1.0.0`](../master-data/ReservoirSegment.1.0.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ReservoirSegment:1.1.0`](../master-data/ReservoirSegment.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--ReservoirSegment:1.2.0`](../master-data/ReservoirSegment.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Rig:1.0.0`](../master-data/Rig.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Rig:1.1.0`](../master-data/Rig.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Rig:1.2.0`](../master-data/Rig.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -377,7 +378,6 @@
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.1.0`](../master-data/WellBarrierElementTest.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.2.0`](../master-data/WellBarrierElementTest.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellLicense:1.0.0`](../master-data/WellLicense.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--WellLogAcquisition:1.0.0`](../master-data/WellLogAcquisition.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.0`](../master-data/WellPlanningWell.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellPlanningWell:1.1.0`](../master-data/WellPlanningWell.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](../master-data/WellPlanningWellbore.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -717,6 +717,7 @@
 |&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0`](../reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0`](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ReservoirSegmentType:1.0.0`](../reference-data/ReservoirSegmentType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--ReservoirSegmentType:1.0.1`](../reference-data/ReservoirSegmentType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--ReservoirStatusType:1.0.0`](../reference-data/ReservoirStatusType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ReservoirTrappingMechanismType:1.0.0`](../reference-data/ReservoirTrappingMechanismType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ReservoirType:1.0.0`](../reference-data/ReservoirType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -888,15 +889,7 @@
 |&rarr; [`osdu:wks:reference-data--WellLicenseViolationResolutionMethodClass:1.0.0`](../reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellLicenseViolationResolutionMethodType:1.0.0`](../reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellLicenseViolationType:1.0.0`](../reference-data/WellLicenseViolationType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--WellLogClass:1.0.0`](../reference-data/WellLogClass.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--WellLogDirection:1.0.0`](../reference-data/WellLogDirection.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogFlowingCondition:1.0.0`](../reference-data/WellLogFlowingCondition.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogHoleType:1.0.0`](../reference-data/WellLogHoleType.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogMethod:1.0.0`](../reference-data/WellLogMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogPassType:1.0.0`](../reference-data/WellLogPassType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../reference-data/WellLogSamplingDomainType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--WellLogToolClass:1.0.0`](../reference-data/WellLogToolClass.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogToolCode:1.0.0`](../reference-data/WellLogToolCode.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellProductType:1.0.0`](../reference-data/WellProductType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellRole:1.0.0`](../reference-data/WellRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellSiteProductType:1.0.0`](../reference-data/WellSiteProductType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1149,8 +1142,6 @@
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.2.0`](../work-product-component/WellLog.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.3.0`](../work-product-component/WellLog.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.4.0`](../work-product-component/WellLog.1.4.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--WellLog:1.5.0`](../work-product-component/WellLog.1.5.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:work-product-component--WellLogProcessing:1.0.0`](../work-product-component/WellLogProcessing.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--WellMAASP:1.0.0`](../work-product-component/WellMAASP.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.0.0`](../work-product-component/WellOperationsReport.2.0.0.md)|No Changes; group-type migration|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.0.0`](../work-product-component/WellboreIntervalSet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1173,19 +1164,19 @@
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
-# Summary of New Schemas
-**Number of new Schemas: 11**
+# Summary of Changed Schemas
+**Number of changed Schemas: 3**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|&rarr; [`osdu:wks:master-data--WellLogAcquisition:1.0.0`](../master-data/WellLogAcquisition.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogClass:1.0.0`](../reference-data/WellLogClass.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--WellLogDirection:1.0.0`](../reference-data/WellLogDirection.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogFlowingCondition:1.0.0`](../reference-data/WellLogFlowingCondition.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogHoleType:1.0.0`](../reference-data/WellLogHoleType.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogMethod:1.0.0`](../reference-data/WellLogMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogPassType:1.0.0`](../reference-data/WellLogPassType.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogToolClass:1.0.0`](../reference-data/WellLogToolClass.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellLogToolCode:1.0.0`](../reference-data/WellLogToolCode.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:work-product-component--WellLog:1.5.0`](../work-product-component/WellLog.1.5.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:work-product-component--WellLogProcessing:1.0.0`](../work-product-component/WellLogProcessing.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractPTCondition:1.0.0`](../abstract/AbstractPTCondition.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractPTCondition:1.1.0`](../abstract/AbstractPTCondition.1.1.0.md)|Changes: Differences: Different values for x-osdu-review-status; Conformal with semantic versioning|PUBLISHED|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractSampleProperties:1.0.0`](../abstract/AbstractSampleProperties.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for x-osdu-review-status|PUBLISHED|DEVELOPMENT|
+
+# Summary of New Schemas
+**Number of new Schemas: 2**
+
+|Kind|Status|Status Local|Status Community|
+|----|----|----|----|
+|&rarr; [`osdu:wks:master-data--ReservoirSegment:1.2.0`](../master-data/ReservoirSegment.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--ReservoirSegmentType:1.0.1`](../reference-data/ReservoirSegmentType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

@@ -12,12 +12,14 @@ List of brief reservoir segment description such as intent/purpose/use
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirSegmentType.1.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ReservoirSegmentType:1.0.1`](ReservoirSegmentType.1.0.1.md)
+* **Migration Guide (M24.2)** [`osdu:wks:reference-data--ReservoirSegmentType:1.0.1` &rarr; `osdu:wks:reference-data--ReservoirSegmentType:1.0.0`](../../Guides/MigrationGuides/M24.2/reference-data--ReservoirSegmentType.1.0.1.md)
+* **Migration Guide (M24.1)** [`osdu:wks:reference-data--ReservoirSegmentType:1.0.0` &rarr; `osdu:wks:reference-data--ReservoirSegmentType:1.0.1`](../../Guides/MigrationGuides/M24.1/reference-data--ReservoirSegmentType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ReservoirSegmentType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirSegmentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirSegmentType.1.0.0.json](../../Authoring/reference-data/ReservoirSegmentType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirSegmentType.1.0.0.json](../../Generated/reference-data/ReservoirSegmentType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ReservoirSegmentType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirSegmentType.1.0.0.json)
 * Link to &rarr; [Example Record ReservoirSegmentType.1.0.0.json](../../Examples/reference-data/ReservoirSegmentType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -141,17 +143,18 @@ List of brief reservoir segment description such as intent/purpose/use
 
 # Reference Values for ReservoirSegmentType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ReservoirSegmentType:1.0.1`.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ReservoirSegmentType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirSegmentType.1.json).
 * Link to the reference value workbook for &rarr; [ReservoirSegmentType.1.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ReservoirSegmentType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Intent|Intent|Intent|-|Segmentation created for Intent|OSDU|Workbook ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx; commit SHA 937b9929.|2023-05-03T05:42:04+00:00|
-|Purpose|Purpose|Purpose|-|Segmentation created for purpose|OSDU|Workbook ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx; commit SHA 937b9929.|2023-05-03T05:42:04+00:00|
-|Use|Use|Use|-|Segmentation created for use|OSDU|Workbook ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx; commit SHA 937b9929.|2023-05-03T05:42:04+00:00|
+|`id` with prefix `namespace:reference-data--ReservoirSegmentType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Intent|~~Intent~~|~~Intent~~|~~-~~|~~DEPRECATED: Use free-text IntentPurposeUseDescription in ReservoirSegment instead. Previously: Segmentation created for Intent~~|~~True~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ReservoirSegmentType.1.xlsx; commit SHA 993ad92b.~~|~~2024-05-29T13:36:27+00:00~~|
+|Purpose|~~Purpose~~|~~Purpose~~|~~-~~|~~DEPRECATED: Use free-text IntentPurposeUseDescription in ReservoirSegment instead. Previously: Segmentation created for purpose~~|~~True~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ReservoirSegmentType.1.xlsx; commit SHA 993ad92b.~~|~~2024-05-29T13:36:27+00:00~~|
+|Use|~~Use~~|~~Use~~|~~-~~|~~DEPRECATED: Use free-text IntentPurposeUseDescription in ReservoirSegment instead. Previously: Segmentation created for use~~|~~True~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ReservoirSegmentType.1.xlsx; commit SHA 993ad92b.~~|~~2024-05-29T13:36:27+00:00~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -163,6 +166,7 @@ List of brief reservoir segment description such as intent/purpose/use
 |-----|-----|-----|-----|-----|
 | Referred to by | [ReservoirSegment.1.0.0](../master-data/ReservoirSegment.1.0.0.md) | ReservoirSegmentTypeID | one |  |
 | Referred to by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | ReservoirSegmentTypeID | one |  |
+| Referred to by | [ReservoirSegment.1.2.0](../master-data/ReservoirSegment.1.2.0.md) | ReservoirSegmentTypeID | one | Deprecated |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -9,6 +9,7 @@ master-data,BoundaryFeature,,,,,,,,,,,P,,,P,,,,,,,,,,,,,,,,,Ok,,Remove from Gene
 master-data,BusinessAssociate,P,C,,,,,P,,,,,,,,,,,,,,,,,,,,,,,,Ok,,,,,
 master-data,BusinessDecision,P,,,,,,,,P,,,,,,,,,,,,,,,,,,,,,,Ok,,,,,
 master-data,CasingDesign,,,,,,,,,,,,,,,P,,,,P,,,,,,,,,,,,Ok,,,,,
+master-data,ColumnBasedTableTemplate,,,,,,,,,,,P,C,,P,,,,,,,,,,,,,C,C,,,Ok,,,,,
 master-data,ConnectedSourceDataJob,P,,,C,,,,,P,,,,,,,,,,,,,,,,,,,,,,Ok,,,,,
 master-data,ConnectedSourceRegistryEntry,P,,,C,,,,,P,,,,,,,,,,,,,,,,,,,,,,Ok,,,,,
 master-data,Coring,,,,,,,,,,,C,C,,,P,,,,,C,,,,,,,,,,,Ok,,,,,

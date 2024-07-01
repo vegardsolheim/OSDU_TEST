@@ -154,6 +154,7 @@ Nature of the vertical axis in the trace data set, usually Depth or Time.  Indic
 | Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | SeismicDomainTypeID | one |  |
 | Referred to by | [FaultSystem.1.3.0](../work-product-component/FaultSystem.1.3.0.md) | SeismicDomainTypeID | one |  |
 | Referred to by | [FaultSystem.1.4.0](../work-product-component/FaultSystem.1.4.0.md) | SeismicDomainTypeID | one |  |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | SeismicDomainTypeID | one | Deprecated |
 | Referred to by | [SeismicFault.1.0.0](../work-product-component/SeismicFault.1.0.0.md) | SeismicDomainTypeID | one |  |
 | Referred to by | [SeismicFault.1.1.0](../work-product-component/SeismicFault.1.1.0.md) | SeismicDomainTypeID | one |  |
 | Referred to by | [SeismicFault.1.2.0](../work-product-component/SeismicFault.1.2.0.md) | SeismicDomainTypeID | one |  |

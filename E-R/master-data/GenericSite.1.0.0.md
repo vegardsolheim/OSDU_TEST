@@ -10,6 +10,8 @@ A location of interest classified by a site type, for example an outcrop, where 
 * Schema status: PUBLISHED
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--GenericSite:1.1.0`](GenericSite.1.1.0.md)
+* **Migration Guide (M24.2)** [`osdu:wks:master-data--GenericSite:1.0.0` &rarr; `osdu:wks:master-data--GenericSite:1.1.0`](../../Guides/MigrationGuides/M24.2/master-data--GenericSite.1.0.0.md)
 * Link to &rarr; Proposal workbook [GenericSite.1.0.0.xlsx](../../Proposals/master-data/GenericSite.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GenericSite.1.0.0.json](../../Authoring/master-data/GenericSite.1.0.0.json)
 * Link to &rarr; [Generated Schema GenericSite.1.0.0.json](../../Generated/master-data/GenericSite.1.0.0.json)

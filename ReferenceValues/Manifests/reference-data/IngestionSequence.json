@@ -573,7 +573,7 @@
     "kind": "reference-data--DataQualityRule:1.0.0",
     "Key": "DataQualityRule.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DataQualityRule.1.json",
-    "LastCommitDate": "2023-06-15T08:05:50+00:00"
+    "LastCommitDate": "2024-03-26T08:10:58+00:00"
   },
   {
     "kind": "reference-data--DataRulePurposeType:1.0.0",
@@ -585,7 +585,7 @@
     "kind": "reference-data--DataQualityRuleSet:1.0.1",
     "Key": "DataQualityRuleSet.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/DataQualityRuleSet.1.json",
-    "LastCommitDate": "2023-12-17T15:25:10+00:00"
+    "LastCommitDate": "2024-03-26T08:10:58+00:00"
   },
   {
     "kind": "reference-data--DataQualityRuleStatus:1.0.0",
@@ -1467,7 +1467,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2024-05-09T14:26:12+00:00"
+    "LastCommitDate": "2024-06-18T15:43:06+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1608,10 +1608,10 @@
     "LastCommitDate": "2023-06-29T05:47:19+00:00"
   },
   {
-    "kind": "reference-data--ReservoirSegmentType:1.0.0",
+    "kind": "reference-data--ReservoirSegmentType:1.0.1",
     "Key": "ReservoirSegmentType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirSegmentType.1.json",
-    "LastCommitDate": "2023-05-03T05:42:04+00:00"
+    "LastCommitDate": "2024-05-29T13:36:27+00:00"
   },
   {
     "kind": "reference-data--ReservoirStatusType:1.0.0",
@@ -1827,13 +1827,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2024-04-24T05:51:47+00:00"
+    "LastCommitDate": "2024-06-28T09:30:26+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2024-04-10T07:52:26+00:00"
+    "LastCommitDate": "2024-06-28T09:30:26+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2565,12 +2565,12 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json",
-    "LastCommitDate": "2024-05-09T13:16:52+00:00"
+    "LastCommitDate": "2024-06-28T09:30:26+00:00"
   },
   {
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-05-09T13:16:52+00:00"
+    "LastCommitDate": "2024-06-28T09:30:26+00:00"
   }
 ]

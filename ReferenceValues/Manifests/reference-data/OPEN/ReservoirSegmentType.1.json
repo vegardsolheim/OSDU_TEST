@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--ReservoirSegmentType:Intent",
-      "kind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+      "kind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -22,16 +22,17 @@
       },
       "data": {
         "Name": "Intent",
-        "Description": "Segmentation created for Intent",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Use free-text IntentPurposeUseDescription in ReservoirSegment instead. Previously: Segmentation created for Intent",
         "Code": "Intent",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx; commit SHA 937b9929.",
-        "CommitDate": "2023-05-03T05:42:04+00:00"
+        "Source": "Workbook ReferenceValues/Published/ReservoirSegmentType.1.xlsx; commit SHA 993ad92b.",
+        "CommitDate": "2024-05-29T13:36:27+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ReservoirSegmentType:Purpose",
-      "kind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+      "kind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -50,16 +51,17 @@
       },
       "data": {
         "Name": "Purpose",
-        "Description": "Segmentation created for purpose",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Use free-text IntentPurposeUseDescription in ReservoirSegment instead. Previously: Segmentation created for purpose",
         "Code": "Purpose",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx; commit SHA 937b9929.",
-        "CommitDate": "2023-05-03T05:42:04+00:00"
+        "Source": "Workbook ReferenceValues/Published/ReservoirSegmentType.1.xlsx; commit SHA 993ad92b.",
+        "CommitDate": "2024-05-29T13:36:27+00:00"
       }
     },
     {
       "id": "{{NAMESPACE}}:reference-data--ReservoirSegmentType:Use",
-      "kind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+      "kind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -78,11 +80,12 @@
       },
       "data": {
         "Name": "Use",
-        "Description": "Segmentation created for use",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Use free-text IntentPurposeUseDescription in ReservoirSegment instead. Previously: Segmentation created for use",
         "Code": "Use",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ReservoirSegmentType.1.0.0.xlsx; commit SHA 937b9929.",
-        "CommitDate": "2023-05-03T05:42:04+00:00"
+        "Source": "Workbook ReferenceValues/Published/ReservoirSegmentType.1.xlsx; commit SHA 993ad92b.",
+        "CommitDate": "2024-05-29T13:36:27+00:00"
       }
     }
   ]

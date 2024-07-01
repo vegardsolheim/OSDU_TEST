@@ -222,6 +222,7 @@ A named area or location, likely containing commercial deposits of a mineral, th
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractGeoProspectContext.1.0.0](../abstract/AbstractGeoProspectContext.1.0.0.md) | ProspectID | one |  |
 | Referred to by | [GeoLabelSet.1.0.0](../work-product-component/GeoLabelSet.1.0.0.md) | LabelledEntityID | one |  |
+| Referred to by | [GeoLabelSet.1.1.0](../work-product-component/GeoLabelSet.1.1.0.md) | LabelledEntityID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

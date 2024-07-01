@@ -10,13 +10,14 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 * Schema status: PUBLISHED
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.6.0`](ConnectedSourceDataJob.1.6.0.md)
+* **Migration Guide (M24.2)** [`osdu:wks:master-data--ConnectedSourceDataJob:1.5.0` &rarr; `osdu:wks:master-data--ConnectedSourceDataJob:1.6.0`](../../Guides/MigrationGuides/M24.2/master-data--ConnectedSourceDataJob.1.5.0.md)
 * **Migration Guide (M23.1)** [`osdu:wks:master-data--ConnectedSourceDataJob:1.4.0` &rarr; `osdu:wks:master-data--ConnectedSourceDataJob:1.5.0`](../../Guides/MigrationGuides/M23.1/master-data--ConnectedSourceDataJob.1.4.0.md)
 * Link to &rarr; Proposal workbook [ConnectedSourceDataJob.1.5.0.xlsx](../../Proposals/master-data/ConnectedSourceDataJob.1.5.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSourceDataJob.1.5.0.json](../../Authoring/master-data/ConnectedSourceDataJob.1.5.0.json)
 * Link to &rarr; [Generated Schema ConnectedSourceDataJob.1.5.0.json](../../Generated/master-data/ConnectedSourceDataJob.1.5.0.json)
 * Link to &rarr; [Community Schema Registration Resource ConnectedSourceDataJob.1.5.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ConnectedSourceDataJob.1.5.0.json)
 * Link to &rarr; [Example Record ConnectedSourceDataJob.1.5.0.json](../../Examples/master-data/ConnectedSourceDataJob.1.5.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

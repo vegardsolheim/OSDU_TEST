@@ -42,6 +42,8 @@ WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitQuantityID
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].UnitQuantityID
 ColumnBasedTable  →  KeyColumns[].UnitQuantityID
+ColumnBasedTableTemplate  →  Columns[].UnitQuantityID
+ColumnBasedTableTemplate  →  KeyColumns[].UnitQuantityID
 ColumnBasedTableType  →  Columns[].UnitQuantityID
 ColumnBasedTableType  →  KeyColumns[].UnitQuantityID
 GenericProperty  →  UnitQuantityID

@@ -267,6 +267,7 @@ A portion of a reservoir rock which is differentiated laterally from other porti
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | CompartmentInterpretationID | one |  |
+| Referred to by | [ReservoirSegment.1.2.0](../master-data/ReservoirSegment.1.2.0.md) | CompartmentInterpretationID | one |  |
 | Referred to by | [VoidageGroupInterpretation.1.0.0](VoidageGroupInterpretation.1.0.0.md) | MemberIDs[] | many (as array) |  |
 | Referred to by | [VoidageGroupInterpretation.1.1.0](VoidageGroupInterpretation.1.1.0.md) | MemberIDs[] | many (as array) |  |
 | Referred to by | [VoidageGroupInterpretation.1.2.0](VoidageGroupInterpretation.1.2.0.md) | MemberIDs[] | many (as array) |  |

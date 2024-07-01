@@ -32,15 +32,26 @@ class ItemsRequiringUpdates(object):
         ItemsRequiringUpdates.__REQUIRING_UPDATES[key] = current_list
 
     @staticmethod
+    def is_update_required(key: str, the_item: str) -> bool:
+        if key not in ItemsRequiringUpdates.__KEYS:
+            return False
+        current_list = ItemsRequiringUpdates.get_required_updates(key)
+        return the_item in current_list
+
+    @staticmethod
     def schema_changed(path: str):
         bn = os.path.splitext(os.path.basename(path))[0]
         gt = os.path.basename(os.path.dirname(path))
+        if path.endswith(Constants.EXCEL_EXTENSION):
+            json_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER,
+                                         gt, f'{bn}{Constants.JSON_EXTENSION}'))
+            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, json_path)
         if gt != Constants.ABSTRACT:
-            path = os.path.join(Constants.SCHEMA_ROOT, *Constants.EXAMPLES_FOLDER,
-                                gt, f'{bn}{Constants.JSON_EXTENSION}')
+            path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.EXAMPLES_FOLDER,
+                                    gt, f'{bn}{Constants.JSON_EXTENSION}'))
             ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES, path)
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER,
-                            gt, f'{bn}.md')
+        path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER,
+                                gt, f'{bn}.md'))
         ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.DOCUMENTATION_MDS, path)
 
     @staticmethod
@@ -82,7 +93,6 @@ class ItemsRequiringUpdates(object):
         branch_states = ItemsRequiringUpdates.__branch_states()
         branch_states[ItemsRequiringUpdates.CURRENT_BRANCH] = ItemsRequiringUpdates.__REQUIRING_UPDATES
         Utility.save_json(branch_states, ItemsRequiringUpdates.__REQUIRING_UPDATES_PATH, True)
-
 
     @staticmethod
     def reset_state(key: str):
