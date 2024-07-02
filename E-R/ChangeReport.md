@@ -1945,17 +1945,17 @@ Detailed report of changes _after_ [2024-02-02](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2024-03-29](./_ChangeReports/ChangeReport-2024-03-29.md).
 
-1. **Rock and Fluids**
+1. **Subsurface**
     1. [reference-data--SampleAnalysisFamily](./reference-data/SampleAnalysisFamily.1.0.0.md): CoreDescription was added
     2. [reference-data--SampleAnalysisType](./reference-data/SampleAnalysisType.1.0.0.md):
         1. CoreDescription was added
         2. Stratigraphy.CoreDescription was deprecated, superseded by CoreDescription
-    3. [work-product-component--SampleImage](./work-product-component/SampleImage.1.0.0.md) is intended to supersede
+    3. [work-product-component--SampleImage:1.0.0](./work-product-component/SampleImage.1.0.0.md) is intended to supersede
        work-product-component--RockSample, however, still in development mode without schema upgrade support. It
        associates to unified Sample(s) covering the needs of rock **and** fluid samples.
 2. **Minor Changes**
     1. correct broken hyperlinks in schema documentation for
-       [FileCollection.EPC](../Guides/MigrationGuides/M24.0/dataset--FileCollection.EPC.1.0.1.md) by creating a new
+       [FileCollection.EPC:1.0.1](../Guides/MigrationGuides/M24.0/dataset--FileCollection.EPC.1.0.1.md) by creating a new
        patch version `osdu:wks:dataset--FileCollection.EPC:1.0.2`.
     2. Similarly, in
        [reference-data--EncodingFormatType](../Guides/MigrationGuides/M24.0/reference-data--EncodingFormatType.1.0.0.md)
@@ -1968,8 +1968,8 @@ Detailed report of changes _after_ [2024-03-29](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2024-05-10](./_ChangeReports/ChangeReport-2024-05-10.md).
 
-1. **Reservoir Management**
-    1. [master-data--ReservoirSegment](./master-data/ReservoirSegment.1.2.0.md) has
+1. **Subsurface**
+    1. [master-data--ReservoirSegment:1.2.0](./master-data/ReservoirSegment.1.2.0.md) has
        been [updated](../Guides/MigrationGuides/M24.1/master-data--ReservoirSegment.1.1.0.md). The use of the reference
        value controlled property `ReservoirSegmentTypeID` has been deprecated in favour of a free
        text `IntentPurposeUseDescription` property.
@@ -1992,62 +1992,71 @@ Detailed report of changes _after_ [2024-05-10](./_ChangeReports/ChangeReport-20
 Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-2024-06-17.md).
 
 1. **Generic**
-    1. A new fragment, [AbstractLocationUncertainty](./abstract/AbstractLocationUncertainty.1.0.0.md), has been added as
+    1. A new fragment, [AbstractLocationUncertainty:1.0.0](./abstract/AbstractLocationUncertainty.1.0.0.md), has been added as
        a simple, spherical 3D position uncertainty. It is intended to be used in conjunction with single point spatial
        locations, like genericSite and Well.
-    2. The [AbstractColumnBasedTable](./abstract/AbstractColumnBasedTable.1.2.0.md) is extended with an optional
+    2. The [AbstractColumnBasedTable:1.0.0](./abstract/AbstractColumnBasedTable.1.2.0.md) is extended with an optional
        reference to
-       a [master-data--ColumnBasedTableTemplate](./master-data/ColumnBasedTableTemplate.1.0.0.md), keeping it
+       a [master-data--ColumnBasedTableTemplate:1.0.0](./master-data/ColumnBasedTableTemplate.1.0.0.md), keeping it
        functionally equivalent
-       to [work-product-component--ColumnBasedTable](./work-product-component/ColumnBasedTable.1.3.0.md), see Subsurface
+       to [work-product-component--ColumnBasedTable:1.3.0](./work-product-component/ColumnBasedTable.1.3.0.md), see Subsurface
        below.
-    3. [master-data--GenericSite](./master-data/GenericSite.1.1.0.md) is extended to include the
+    3. [master-data--GenericSite:1.1.0](./master-data/GenericSite.1.1.0.md) is extended to include the
        new [AbstractLocationUncertainty](./abstract/AbstractLocationUncertainty.1.0.0.md), [see changes in detail](../Guides/MigrationGuides/M24.2/master-data--GenericSite.1.0.0.md).
 2. **Connected Source/External Data Services**
-    1. [master-data--ConnectedSourceDataJob](./master-data/ConnectedSourceDataJob.1.6.0.md) is
+    1. [master-data--ConnectedSourceDataJob:1.6.0](./master-data/ConnectedSourceDataJob.1.6.0.md) is
        [augmented with a flag](../Guides/MigrationGuides/M24.2/master-data--ConnectedSourceDataJob.1.5.0.md) to
        control naturalization (creating content copies) in the target platform.
 3. **Production**
-    1. [work-product-component--ProductionValues](./work-product-component/ProductionValues.1.1.0.md)
+    1. [work-product-component--ProductionValues:1.1.0](./work-product-component/ProductionValues.1.1.0.md)
        is [updated](../Guides/MigrationGuides/M24.2/work-product-component--ProductionValues.1.0.0.md).
-       to include the revised [AbstractColumnBasedTable](./abstract/AbstractColumnBasedTable.1.2.0.md) and enable shared
+       to include the revised [AbstractColumnBasedTable:1.2.0](./abstract/AbstractColumnBasedTable.1.2.0.md) and enable shared
        column metadata like ColumnBasedTable above. The usage will
        be [similar to the example for ColumnBasedTable](../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md#governance-via-columnbasedtabletemplate).
 4. **Subsurface**
-    1. A new [master-data--ColumnBasedTableTemplate](./master-data/ColumnBasedTableTemplate.1.0.0.md) has been added,
+    1. A new [master-data--ColumnBasedTableTemplate:1.0.0](./master-data/ColumnBasedTableTemplate.1.0.0.md) has been added,
        which offers some governance
-       to [work-product-component--ColumnBasedTable](./work-product-component/ColumnBasedTable.1.3.0.md). The template
+       over [work-product-component--ColumnBasedTable:1.3.0](./work-product-component/ColumnBasedTable.1.3.0.md) and entities
+       including [AbstractColumnBasedTable:1.2.0](./abstract/AbstractColumnBasedTable.1.2.0.md). The template
        defines the metadata for columns without the column values.
-    2. [work-product-component--ColumnBasedTable](./work-product-component/ColumnBasedTable.1.1.0.md) is extended with
+    2. [work-product-component--ColumnBasedTable:1.3.0](./work-product-component/ColumnBasedTable.1.3.0.md) is extended with
        an optional relationship to
        a [master-data--ColumnBasedTableTemplate](./master-data/ColumnBasedTableTemplate.1.0.0.md), `ColumnBasedTableTemplateID`.
        If populated, the table is expected to contain columns matching the template column by `ColumnName`. The change
        is
        indicated [here](../Guides/MigrationGuides/M24.2/work-product-component--ColumnBasedTable.1.2.0.md). [Worked examples are available](../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md#governance-via-columnbasedtabletemplate),
        which explain the mechanics in detail.
-    3. [work-product-component--ReservoirEstimatedVolumes](./work-product-component/ReservoirEstimatedVolumes.1.1.0.md)
+    3. [work-product-component--ReservoirEstimatedVolumes:1.1.0](./work-product-component/ReservoirEstimatedVolumes.1.1.0.md)
        is [updated](../Guides/MigrationGuides/M24.2/work-product-component--ReservoirEstimatedVolumes.1.0.0.md).
-       to include the revised [AbstractColumnBasedTable](./abstract/AbstractColumnBasedTable.1.2.0.md) and enable shared
+       to include the revised [AbstractColumnBasedTable:1.2.0](./abstract/AbstractColumnBasedTable.1.2.0.md) and enable shared
        column metadata like ColumnBasedTable above. The usage will
        be [similar to the example for ColumnBasedTable](../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md#governance-via-columnbasedtabletemplate).
-    4. [work-product-component--WellboreIntervalSet](./work-product-component/WellboreIntervalSet.1.3.0.md)
+    4. [work-product-component--WellboreIntervalSet:1.3.0](./work-product-component/WellboreIntervalSet.1.3.0.md)
        is [updated](../Guides/MigrationGuides/M24.2/work-product-component--WellboreIntervalSet.1.2.0.md).
-       to include the revised [AbstractColumnBasedTable](./abstract/AbstractColumnBasedTable.1.2.0.md) and enable shared
+       to include the revised [AbstractColumnBasedTable:1.2.0](./abstract/AbstractColumnBasedTable.1.2.0.md) and enable shared
        column metadata like ColumnBasedTable above. The usage will
        be [similar to the example for ColumnBasedTable](../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md#governance-via-columnbasedtabletemplate).
-    5. **Geophysics**
+    5. [work-product-component--WellboreMarkerSet:1.5.0](./work-product-component/WellboreMarkerSet.1.5.0.md) has undergone a
+       larger extension to align with the capabilities
+       of [WellboreIntervalSet:1.3.0](./work-product-component/WellboreIntervalSet.1.3.0.md), notably the inclusion of
+       the [AbstractColumnBasedTable:1.2.0](./abstract/AbstractColumnBasedTable.1.2.0.md) as `MarkerProperties`
+       and [AbstractTimeSeriesLink:1.0.0](./abstract/AbstractTimeSeriesLink.1.0.0.md). The changes are summarized in
+       the [migration guide](../Guides/MigrationGuides/M24.2/work-product-component--WellboreMarkerSet.1.4.0.md).
+       A [worked example](../Examples/WorkedExamples/WellboreMarkerSet/README.md#overview-wellboremarkerset-with-embedded-properties)
+       is made available.
+     6. **Geophysics**
         1. The legacy FaultSystem is deprecated in favour of the already
-           existing [UnsealedSurfaceFramework](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
-           or [PersistedCollection](./work-product-component/PersistedCollection.1.2.0.md)
-           aggregating [SeismicFaults](./work-product-component/SeismicFault.1.3.0.md).
-        2. As a consequence, [UnsealedSurfaceFramework](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
+           existing [UnsealedSurfaceFramework:1.3.1](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
+           or [PersistedCollection:1.2.0](./work-product-component/PersistedCollection.1.2.0.md)
+           aggregating [SeismicFaults:1.3.0](./work-product-component/SeismicFault.1.3.0.md).
+        2. As a consequence, [UnsealedSurfaceFramework:1.3.1](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
            is [updated](../Guides/MigrationGuides/M24.2/work-product-component--UnsealedSurfaceFramework.1.3.0.md) to
            discourage the use of FaultSystem (via `FaultSystemID`).
-    6. [work-product-component--GeoLabelSet](./work-product-component/GeoLabelSet.1.1.0.md) got extended by an optional
+    7. [work-product-component--GeoLabelSet:1.1.0](./work-product-component/GeoLabelSet.1.1.0.md) got extended by an optional
        time interval/period of validity. Changes are
        listed [here](../Guides/MigrationGuides/M24.2/work-product-component--GeoLabelSet.1.0.0.md).
 5. **Well**
-    1. [master-data--Well](./master-data/Well.1.4.0.md) is augmented by including the new
-       fragment, [AbstractLocationUncertainty](./abstract/AbstractLocationUncertainty.1.0.0.md), adding
+    1. [master-data--Well:1.4.0](./master-data/Well.1.4.0.md) is augmented by including the new
+       fragment, [AbstractLocationUncertainty:1.0.0](./abstract/AbstractLocationUncertainty.1.0.0.md), adding
        a `LocationUncertainty` object. The changes are
        documented [here](../Guides/MigrationGuides/M24.2/master-data--Well.1.3.0.md).
