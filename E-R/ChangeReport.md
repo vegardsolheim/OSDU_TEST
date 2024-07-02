@@ -2036,12 +2036,18 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
        to include the revised [AbstractColumnBasedTable:1.2.0](./abstract/AbstractColumnBasedTable.1.2.0.md) and enable shared
        column metadata like ColumnBasedTable above. The usage will
        be [similar to the example for ColumnBasedTable](../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md#governance-via-columnbasedtabletemplate).
+       **_Note:_** the association between Intervals and IntervalProperties are done via `IntervalID` in a single key
+       column `data.IntervalProperties.ColumnValues[0].StringColumn[]`. The same rule applies to WellboreMarkerSet, see
+       below.
     5. [work-product-component--WellboreMarkerSet:1.5.0](./work-product-component/WellboreMarkerSet.1.5.0.md) has undergone a
        larger extension to align with the capabilities
        of [WellboreIntervalSet:1.3.0](./work-product-component/WellboreIntervalSet.1.3.0.md), notably the inclusion of
        the [AbstractColumnBasedTable:1.2.0](./abstract/AbstractColumnBasedTable.1.2.0.md) as `MarkerProperties`
        and [AbstractTimeSeriesLink:1.0.0](./abstract/AbstractTimeSeriesLink.1.0.0.md). The changes are summarized in
        the [migration guide](../Guides/MigrationGuides/M24.2/work-product-component--WellboreMarkerSet.1.4.0.md).
+       **_Note:_** the association between Markers and MarkerProperties are done via `MarkerID` in a single key
+       column `data.MarkerProperties.ColumnValues[0].StringColumn[]`. The same rule applies to WellboreIntervalSet, see
+       above.
        A [worked example](../Examples/WorkedExamples/WellboreMarkerSet/README.md#overview-wellboremarkerset-with-embedded-properties)
        is made available.
      6. **Geophysics**
