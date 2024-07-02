@@ -160,7 +160,7 @@
                   "IntervalID": {
                     "type": "string",
                     "title": "Interval ID",
-                    "description": "The unique identifier of the interval array member in the data.Intervals[] array. Ideally a UUID.",
+                    "description": "The unique identifier of the interval array member in the data.Intervals[] array. Ideally a UUID. IntervalID is also used to associate IntervalProperties via the key column data.IntervalProperties.ColumnValues[0].StringColumn[].",
                     "example": "ba829e6d-30e0-4375-906c-4e7c62c9f7ec"
                   },
                   "GeologicUnitInterpretationIDs": {

@@ -185,7 +185,7 @@
                   "MarkerID": {
                     "type": "string",
                     "title": "Marker ID",
-                    "description": "A unique identifier of the marker in the list of data.Markers[], ideally a UUID. If unpopulated, the string-converted element index number is used. The first index is \"0\"."
+                    "description": "A unique identifier of the marker in the list of data.Markers[], ideally a UUID. If unpopulated, the string-converted element index number is used. The first index is \"0\". MarkerID is also used to associate MarkerProperties via the key column data.MarkerProperties.ColumnValues[0].StringColumn[]."
                   },
                   "InterpretationID": {
                     "type": "string",
