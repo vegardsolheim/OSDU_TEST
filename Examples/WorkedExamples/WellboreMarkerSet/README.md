@@ -732,6 +732,14 @@ has been extended to match the capabilities
 of [WellboreIntervalSet](../../../E-R/work-product-component/WellboreIntervalSet.1.3.0.md), which supports an embedded
 column based table for `data.MarkerProperties`. In the diagram above the newly added elements are marked with a red star. Both elements are implemented as schema fragments, i.e., [AbstractColumnBasedTable](../../../E-R/abstract/AbstractColumnBasedTable.1.2.0.md) and [AbstractTimeSeriesLink](../../../E-R/abstract/AbstractTimeSeriesLink.1.0.0.md).
 
+### Important Usage Rule for `MarkerID`
+
+* `data.MarkerProperties.KeyColumns` are expected to contain one key column of type string.
+* `data.MarkerProperties.ColumnValues[0].StringColumn[]` contain the `data.Markers[].MarkerID` to enable the
+  association of Markers and MarkerProperties array members.
+
+### KeyColumns/Columns/ColumnValues Examples
+
 Following the example [above](#overview-wellboremarkerset-using-dataset), some selected columns are transferred from the dataset to the `data.MarkerProperties`.
 We use the following column metadata (demonstrating the different value types):
 

@@ -355,12 +355,11 @@ A compact property representation is achieved by embedding the structure of a
 that the `AbstractColumnBasedTable` indexing hint for the `Columns[]` array is set to "nested", which allows for query
 for particular property specifications.
 
-**Important:**
+#### Important Usage Rule for `IntervalID`
 
-1. The length of the data.Intervals[] array is expected to be identical to `data.IntervalProperties.ColumnSize`.
-2. if `data.IntervalProperties.KeyColumns` are **_not defined_** then `data.Intervals[]` members
-   and `data.IntervalProperties[]` column members **must be** associated by array index. When using `KeyColumns`,
-   the `data.Intervals[].IntervalID` values are used to match intervals and their properties.
+* `data.IntervalProperties.KeyColumns` are expected to contain one key column of type string.
+* `data.IntervalProperties.ColumnValues[0].StringColumn[]` contain the `data.Intervals[].IntervalID` to enable the
+  association of Intervals and IntervalProperties array members.
 
 <details>
 <summary markdown="span"><code>WellboreIntervalSet</code> with embedded <code>AbstractColumnBasedTable</code>; Interval structure.</summary>
