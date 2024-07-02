@@ -116,7 +116,7 @@
 |&rarr; [`osdu:wks:AbstractTechnicalAssurance:1.0.0`](../abstract/AbstractTechnicalAssurance.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractTechnicalAssurance:1.1.0`](../abstract/AbstractTechnicalAssurance.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractTechnicalAssurance:1.2.0`](../abstract/AbstractTechnicalAssurance.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:AbstractTimeSeriesLink:1.0.0`](../abstract/AbstractTimeSeriesLink.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractTimeSeriesLink:1.0.0`](../abstract/AbstractTimeSeriesLink.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractTrigger:1.0.0`](../abstract/AbstractTrigger.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractUnstructuredColumnLayerGridPatch:1.0.0`](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:AbstractUnstructuredGridPatch:1.0.0`](../abstract/AbstractUnstructuredGridPatch.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1167,7 +1167,7 @@
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](../work-product-component/WellboreMarkerSet.1.2.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.3.0`](../work-product-component/WellboreMarkerSet.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.4.0`](../work-product-component/WellboreMarkerSet.1.4.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.0`](../work-product-component/WellboreMarkerSet.1.5.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.0`](../work-product-component/WellboreMarkerSet.1.5.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.0.0`](../work-product-component/WellboreTrajectory.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.1.0`](../work-product-component/WellboreTrajectory.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.2.0`](../work-product-component/WellboreTrajectory.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1186,7 +1186,7 @@
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractColumnBasedTable:1.2.0`](../abstract/AbstractColumnBasedTable.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:AbstractLocationUncertainty:1.0.0`](../abstract/AbstractLocationUncertainty.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:AbstractTimeSeriesLink:1.0.0`](../abstract/AbstractTimeSeriesLink.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractTimeSeriesLink:1.0.0`](../abstract/AbstractTimeSeriesLink.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0`](../master-data/ColumnBasedTableTemplate.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.6.0`](../master-data/ConnectedSourceDataJob.1.6.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--GenericSite:1.1.0`](../master-data/GenericSite.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
@@ -1198,4 +1198,4 @@
 |&rarr; [`osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0`](../work-product-component/ReservoirEstimatedVolumes.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1`](../work-product-component/UnsealedSurfaceFramework.1.3.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.3.0`](../work-product-component/WellboreIntervalSet.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.0`](../work-product-component/WellboreMarkerSet.1.5.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.0`](../work-product-component/WellboreMarkerSet.1.5.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
