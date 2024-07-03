@@ -6625,6 +6625,23 @@
     "data.AvailableMarkerProperties[]": "flattened",
     "data.Markers[]": "nested"
   },
+  "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.AvailableMarkerProperties[]": "flattened",
+    "data.Markers[]": "nested",
+    "data.MarkerProperties.KeyColumns[]": "nested",
+    "data.MarkerProperties.KeyColumns[].FacetIDs[]": "object",
+    "data.MarkerProperties.Columns[]": "nested",
+    "data.MarkerProperties.Columns[].FacetIDs[]": "object",
+    "data.MarkerProperties.ColumnValues[]": "object"
+  },
   "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",

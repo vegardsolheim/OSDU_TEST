@@ -38,6 +38,8 @@ ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitQuantityID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitQuantityID
 WellboreIntervalSet  →  IntervalProperties.Columns[].UnitQuantityID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitQuantityID
+WellboreMarkerSet  →  MarkerProperties.Columns[].UnitQuantityID
+WellboreMarkerSet  →  MarkerProperties.KeyColumns[].UnitQuantityID
 }
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].UnitQuantityID

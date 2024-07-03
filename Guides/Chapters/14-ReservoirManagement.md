@@ -40,7 +40,7 @@ worked examples.
 
 ## 14.2 Estimated Volumes
 
-[ReservoirEstimatedVolume](../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md) work-product-component
+[ReservoirEstimatedVolume](../../E-R/work-product-component/ReservoirEstimatedVolumes.1.1.0.md) work-product-component
 records carry a discriminator
 property [`EstimatedVolumeTypeID`](../../E-R/reference-data/ReservoirEstimatedVolumeType.1.0.0.md),
 either `EstimatedInPlaceVolumes` or `EstimatedUltimateRecoverableVolumes`. It carries details on hydrocarbons estimated

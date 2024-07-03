@@ -95,6 +95,10 @@ class "StratigraphicColumnRankInterpretation" <<work-product-component>>
 "WellboreIntervalSet" --> "1" "StratigraphicColumnRankInterpretation" : "StratigraphicColumnRankInterpretationID"
 class "StratigraphicUnitInterpretation" <<work-product-component>>
 "Intervals[]" --> "*" "StratigraphicUnitInterpretation" : "GeologicUnitInterpretationIDs[]"
+class "TimeSeries" <<work-product-component>>
+abstract "TimeSeries" <<nested>>
+"WellboreIntervalSet" *-- "1" "TimeSeries"
+"TimeSeries" --> "1" "TimeSeries" : "TimeSeriesID"
 class "WellboreMarkerSet" <<work-product-component>>
 "Intervals[]" --> "1" "WellboreMarkerSet" : "StartMarkerSetID\nStopMarkerSetID"
 class "WellboreTrajectory" <<work-product-component>>

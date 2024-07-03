@@ -452,6 +452,10 @@
       "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:Facies:",
       "ColumnBasedTableTemplateID": "namespace:master-data--ColumnBasedTableTemplate:SomeUniqueColumnBasedTableTemplateID:"
     },
+    "TimeSeries": {
+      "TimeIndex": 3,
+      "TimeSeriesID": "namespace:work-product-component--TimeSeries:85348741-3433-406B-9189-22B298C3E2D2:"
+    },
     "ExtensionProperties": {}
   }
 }

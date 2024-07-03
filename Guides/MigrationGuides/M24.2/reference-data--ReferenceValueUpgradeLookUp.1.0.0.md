@@ -29,6 +29,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | ----- | ----- | ----- | ----- |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:FacetRole | FacetRole | Reference value upgrade look-up table and usage references for FacetRole. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:GeoPoliticalEntityType | GeoPoliticalEntityType | Reference value upgrade look-up table and usage references for GeoPoliticalEntityType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:MarkerType | MarkerType | Reference value upgrade look-up table and usage references for MarkerType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:PlayType | PlayType | Reference value upgrade look-up table and usage references for PlayType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ProspectType | ProspectType | Reference value upgrade look-up table and usage references for ProspectType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:QuantitativeAccuracyBand | QuantitativeAccuracyBand | Reference value upgrade look-up table and usage references for QuantitativeAccuracyBand. | Changes in UsingKinds |

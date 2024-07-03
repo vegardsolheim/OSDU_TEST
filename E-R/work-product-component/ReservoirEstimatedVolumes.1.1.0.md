@@ -16,6 +16,7 @@ Details on hydrocarbons estimated in place or estimated ultimate technical recov
 * Link to &rarr; [Generated Schema ReservoirEstimatedVolumes.1.1.0.json](../../Generated/work-product-component/ReservoirEstimatedVolumes.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource ReservoirEstimatedVolumes.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ReservoirEstimatedVolumes.1.1.0.json)
 * Link to &rarr; [Example Record ReservoirEstimatedVolumes.1.1.0.json](../../Examples/work-product-component/ReservoirEstimatedVolumes.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

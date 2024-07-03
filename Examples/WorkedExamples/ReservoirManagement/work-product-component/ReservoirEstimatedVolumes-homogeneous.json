@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product-component--ReservoirEstimatedVolumes:ChampionSand-1bc4f584-fa89-5587-bfe0-4e986f017527-h",
-  "kind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0",
+  "kind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -287,42 +287,54 @@
             1064.1,
             0
           ],
-          "UndefinedValueRows": [1]
+          "UndefinedValueRows": [
+            1
+          ]
         },
         {
           "NumberColumn": [
             0,
             1753.0
           ],
-          "UndefinedValueRows": [0]
+          "UndefinedValueRows": [
+            0
+          ]
         },
         {
           "NumberColumn": [
             699.0,
             0
           ],
-          "UndefinedValueRows": [1]
+          "UndefinedValueRows": [
+            1
+          ]
         },
         {
           "NumberColumn": [
             0,
             1271.0
           ],
-          "UndefinedValueRows": [0]
+          "UndefinedValueRows": [
+            0
+          ]
         },
         {
           "NumberColumn": [
             424.1,
             0
           ],
-          "UndefinedValueRows": [1]
+          "UndefinedValueRows": [
+            1
+          ]
         },
         {
           "NumberColumn": [
             0,
             773.2
           ],
-          "UndefinedValueRows": [0]
+          "UndefinedValueRows": [
+            0
+          ]
         }
       ]
     },

@@ -76,7 +76,7 @@
               "IntervalID": {
                 "type": "string",
                 "title": "Interval ID",
-                "description": "The unique identifier of the interval array member in the data.Intervals[] array. Ideally a UUID.",
+                "description": "The unique identifier of the interval array member in the data.Intervals[] array. Ideally a UUID. IntervalID is also used to associate IntervalProperties via the key column data.IntervalProperties.ColumnValues[0].StringColumn[].",
                 "example": "ba829e6d-30e0-4375-906c-4e7c62c9f7ec"
               },
               "GeologicUnitInterpretationIDs": {
@@ -178,6 +178,11 @@
           "$ref": "../abstract/AbstractColumnBasedTable.1.2.0.json",
           "title": "Interval Property Values",
           "description": "An embedded ColumnBasedTable with the properties including their values associated to the intervals in data.Intervals[]. The association is done by array index."
+        },
+        "TimeSeries": {
+          "$ref": "../abstract/AbstractTimeSeriesLink.1.0.0.json",
+          "title": "Time Series",
+          "description": "Allows to link the geometry of the WellboreMarkerSet to a particular index of a time series. This is particularly useful for intervals referring to fluid contacts where the topology and geometry varies against the time."
         }
       }
     }

@@ -24,6 +24,7 @@
 
 ## reference-data Group Type
 
+* [Content change in osdu:wks:reference-data--ColumnBasedTableType:1.1.0](reference-data--ColumnBasedTableType.1.1.0.md)
 * [Content change in osdu:wks:reference-data--DataQualityRule:1.0.0](reference-data--DataQualityRule.1.0.0.md)
 * [Content change in osdu:wks:reference-data--DataQualityRuleSet:1.0.1](reference-data--DataQualityRuleSet.1.0.1.md)
 * [Content change in osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data--PreferredSchemaVersion.1.0.0.md)
@@ -46,6 +47,7 @@
 * [Migration from osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0 &rarr; osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0](work-product-component--ReservoirEstimatedVolumes.1.0.0.md)
 * [Migration from osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0 &rarr; osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1](work-product-component--UnsealedSurfaceFramework.1.3.0.md)
 * [Migration from osdu:wks:work-product-component--WellboreIntervalSet:1.2.0 &rarr; osdu:wks:work-product-component--WellboreIntervalSet:1.3.0](work-product-component--WellboreIntervalSet.1.2.0.md)
+* [Migration from osdu:wks:work-product-component--WellboreMarkerSet:1.4.0 &rarr; osdu:wks:work-product-component--WellboreMarkerSet:1.5.0](work-product-component--WellboreMarkerSet.1.4.0.md)
 
 ---
 

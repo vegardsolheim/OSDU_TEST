@@ -187,14 +187,17 @@ Wellbore markers typically identify interfaces between stratigraphic units, i.e.
 associated with [HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.2.0.md),
 [FaultInterpretation](../../../../E-R/work-product-component/FaultInterpretation.1.2.0.md) or
 [GeobodyBoundaryInterpretation](../../../../E-R/work-product-component/GeobodyBoundaryInterpretation.1.2.0.md). Since
-[WellboreMarkerSet](../../../../E-R/work-product-component/WellboreMarkerSet.1.4.0.md) this relationship can be
+[WellboreMarkerSet](../../../../E-R/work-product-component/WellboreMarkerSet.1.5.0.md) this relationship can be
 established.
 
 The relationship to a [StratigraphicColumn](../../../../E-R/work-product-component/StratigraphicColumn.1.2.0.md) or
 [StratigraphicColumnRankInterpretation](../../../../E-R/work-product-component/StratigraphicColumnRankInterpretation.1.3.0.md)
 may provide the stratigraphic order, which is of critical importance to understand absent stratigraphic units.
 
-![](Illustrations/E-R-Stratigraphy-MarkerSet.png)
+![](../../WellboreMarkerSet/illustrations/WellboreMarkerSetER-embedded.drawio.png)
+
+The red stars mark the latest changes with [milestone M24.2](../../../../Guides/MigrationGuides/M24.2/README.md).
+With this milestone WellboreMarkerSet offers embedded MarkerProperties similar to WellboreIntervalSet's IntervalProperties.
 
 [Back to TOC](#TOC)
 
@@ -305,6 +308,14 @@ shown [&rarr; here](WellboreData/MarkerSet-Rank2.json).
 ```
 </details>
 
+### Marker Properties
+
+This section does not demonstrate the use of marker properties. Please rever to
+the [worked examples for WellboreMarkerSet](../../WellboreMarkerSet/README.md#overview-wellboremarkerset-with-embedded-properties)
+for this detail. It should be noted that
+with [milestone M24.2](../../../../Guides/MigrationGuides/M24.2/work-product-component--WellboreMarkerSet.1.4.0.md) the
+capabilities to carry properties has been aligned between WellboreMarkerSet and WellboreIntervalSet.
+
 [Back to TOC](#TOC)
 
 ## WellboreIntervalSet
@@ -325,7 +336,9 @@ Each interval structure in the `data.Intervals[]` may refer to
    2. [FaultInterpretation](../../../../E-R/work-product-component/FaultInterpretation.1.2.0.md) or
    3. [GeobodyBoundaryInterpretation](../../../../E-R/work-product-component/GeobodyBoundaryInterpretation.1.2.0.md).
 
-![Illustrations/E-R-Stratigraphy-IntervalSet.png](Illustrations/E-R-Stratigraphy-IntervalSet.png)
+![Illustrations/E-R-Stratigraphy-IntervalSet.png](Illustrations/WellboreIntervalSetER.drawio.png)
+
+The red star marks an extension with [milestone M24.2](../../../../Guides/MigrationGuides/M24.2/work-product-component--WellboreIntervalSet.1.2.0.md).
 
 The example demonstrates the handling of two interval properties:
 
@@ -342,11 +355,11 @@ A compact property representation is achieved by embedding the structure of a
 that the `AbstractColumnBasedTable` indexing hint for the `Columns[]` array is set to "nested", which allows for query
 for particular property specifications.
 
-**Important:**
+#### Important Usage Rule for `IntervalID`
 
-1. The length of the data.Intervals[] array is expected to be identical to `data.IntervalProperties.ColumnSize`.
-2. data.Intervals[] members and data.IntervalProperties[] column members are associated by array index. The usage of
-   keys in the `data.IntervalProperties.KeyColumns` are **_not_** required.
+* `data.IntervalProperties.KeyColumns` are expected to contain one key column of type string.
+* `data.IntervalProperties.ColumnValues[0].StringColumn[]` contain the `data.Intervals[].IntervalID` to enable the
+  association of Intervals and IntervalProperties array members.
 
 <details>
 <summary markdown="span"><code>WellboreIntervalSet</code> with embedded <code>AbstractColumnBasedTable</code>; Interval structure.</summary>
@@ -384,16 +397,23 @@ This shows one interval object extracted - no properties inside.
 </details>
 
 <details>
-<summary markdown="span"><code>WellboreIntervalSet</code> with embedded <code>AbstractColumnBasedTable</code>; column definition.</summary>
+<summary markdown="span"><code>WellboreIntervalSet</code> with embedded <code>AbstractColumnBasedTable</code>; KeyColumns and Columns metadata.</summary>
 
 This shows the column declaration for the embedded column based table.
 
-<OsduImportJSON>[Open the full example WellboreIntervalSet record.](WellboreData/WellboreIntervalSet-ColumnBasedTable.json#only.data.IntervalProperties.Columns)</OsduImportJSON>
+<OsduImportJSON>[Open the full example WellboreIntervalSet record.](WellboreData/WellboreIntervalSet-ColumnBasedTable.json#only.data.IntervalProperties.KeyColumns|Columns)</OsduImportJSON>
 
 ```json
 {
   "data": {
     "IntervalProperties": {
+      "KeyColumns": [
+        {
+          "ValueType": "string",
+          "ValueCount": 1,
+          "ColumnName": "IntervalID"
+        }
+      ],
       "Columns": [
         {
           "ValueType": "number",
@@ -423,7 +443,7 @@ This shows the column declaration for the embedded column based table.
 <details>
 <summary markdown="span"><code>WellboreIntervalSet</code> with embedded <code>AbstractColumnBasedTable</code>; property values in <code>ColumnValues</code>.</summary>
 
-This shows the column values for the embedded column based table. The `data.Intervals[]` array must be ordered the same
+This shows the column values for the embedded column based table. The `data.Intervals[]` array should be ordered the same
 way as `data.IntervalProperties.ColumnValues[].NumberColumn[]` and the length must be identical
 (matching `data.IntervalProperties.ColumnSize`).
 
@@ -435,6 +455,17 @@ way as `data.IntervalProperties.ColumnValues[].NumberColumn[]` and the length mu
     "IntervalProperties": {
       "ColumnSize": 7,
       "ColumnValues": [
+        {
+          "StringColumn": [
+            "1a6ee381-05ad-4147-b910-0e73afcae5a6",
+            "d361dc55-6ffd-4f11-a6f7-b4c922a9d352",
+            "9ce31454-3866-4fb1-afba-0bb8c0bb00d2",
+            "ba829e6d-30e0-4375-906c-4e7c62c9f7ec",
+            "f9bed729-3500-4663-97aa-2e23e575bf6f",
+            "980d7eea-51fc-42ea-b4c0-c6a29724f08a",
+            "5d2c2c5a-00bd-4ca7-961d-e4b3844cceef"
+          ]
+        },
         {
           "NumberColumn": [
             115.0,

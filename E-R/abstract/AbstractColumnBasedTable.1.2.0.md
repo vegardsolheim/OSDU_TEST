@@ -15,6 +15,7 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
 * Link to &rarr; [Generated Schema AbstractColumnBasedTable.1.2.0.json](../../Generated/abstract/AbstractColumnBasedTable.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractColumnBasedTable.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractColumnBasedTable.1.2.0.json)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--ColumnBasedTable:1.*`](../../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md)
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet`](../../Examples/WorkedExamples/WellboreMarkerSet/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -98,6 +99,7 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
 | Included by | [ProductionValues.1.1.0](../work-product-component/ProductionValues.1.1.0.md) | ProductionValuesObservationDescription | one |  |
 | Included by | [ReservoirEstimatedVolumes.1.1.0](../work-product-component/ReservoirEstimatedVolumes.1.1.0.md) | Volumes | one |  |
 | Included by | [WellboreIntervalSet.1.3.0](../work-product-component/WellboreIntervalSet.1.3.0.md) | IntervalProperties | one |  |
+| Included by | [WellboreMarkerSet.1.5.0](../work-product-component/WellboreMarkerSet.1.5.0.md) | MarkerProperties | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
