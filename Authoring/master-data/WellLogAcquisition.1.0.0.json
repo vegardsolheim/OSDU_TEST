@@ -47,19 +47,13 @@
           "title": "Vertical Measurement",
           "description": "The vertical measurement reference for this well logging acquisition activity. This object defines the vertical reference datum for the measured depths."
         },
-        "LogClassIDs": {
-          "type": "array",
-          "title": "Log Class IDs",
-          "description": "The classification of the acquired well log e.g.  petrophysical evaluation logs (includes gamma, resistivity, density), production logs, mud logs, cement logs and intervention logs\n\nOther example can include; pressure, borehole image, and core measurements.",
-          "items": {
-            "type": "string",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogClass:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-          }
-        },
         "LogRuns": {
           "type": "array",
           "title": "Log Runs",
           "description": "The tools run in the hole for the purpose of acquiring well log measurements. Defined as a single tool string run below the reference datum e.g. KB, RT. A log run may consist of one or many Log Passes.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
           "items": {
             "type": "object",
             "title": "LogRuns",
@@ -69,10 +63,19 @@
                 "type": "string",
                 "description": "A unique identifier for a specific log run. This can be a number or alphanumeric."
               },
-              "ToolCodeIDs": {
+              "GenericToolTypeIDs": {
                 "type": "array",
-                "title": "Tool Code  IDs",
-                "description": "An array of reference values containing the tool type + the tool code or tool model from PWLS. For example, DEN.UltraHighPressureDensity or NEU.PulsedNeutronDensityTool.",
+                "title": "Generic Tool Type IDs",
+                "description": "An array of well log generic tool types used in this Log Run.",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogToolClass:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                }
+              },
+              "ToolMnemonicIDs": {
+                "type": "array",
+                "title": "Tool Mnemonics IDs",
+                "description": "An array of PWLS tool mnemonics used in this Log Run.",
                 "items": {
                   "type": "string",
                   "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogToolCode:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -122,10 +125,19 @@
                 "description": "A relationship to the document record within the OSDU Platform containing the tool sensor offsets, for example a tool string diagram or report.",
                 "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-Document:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
+              "ContractorCompanyID": {
+                "type": "string",
+                "title": "ContractorCompanyID",
+                "description": "The relationship to a service or contractor organisation, typically the producer or logging contractor for this particular and identifiable Log Run. \nOnly populate this property if a particular and identifiable Log Run has a different or specifically identifiable service or contracting company to the Well Log Acquisition project activity as a whole. \nThe overall contracting company is captured under the `Project.Contractors[]` array. This `Project.Contractors[]` array can capture all Contractors associated with the overall Well Log Acquisition project activity, but can not be associated to a specific Log Run.",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
               "Remarks": {
                 "type": "array",
                 "title": "Remarks",
                 "description": "Remarks specific to this log run.",
+                "x-osdu-indexing": {
+                  "type": "flattened"
+                },
                 "items": {
                   "$ref": "../abstract/AbstractRemark.1.0.0.json"
                 }
@@ -134,6 +146,9 @@
                 "type": "array",
                 "title": "LogPasses",
                 "description": "The logging passes within this single logging run.",
+                "x-osdu-indexing": {
+                  "type": "nested"
+                },
                 "items": {
                   "type": "object",
                   "title": "LogPasses",
@@ -159,6 +174,17 @@
                       "title": "Index Type ID",
                       "description": "The index reference type for this log pass e.g. depth, time, counter, calendar time.\nIndexTypeID corresponds to WellLog data.SamplingDomainTypeID.",
                       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogSamplingDomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                    },
+                    "SamplingInterval": {
+                      "type": "number",
+                      "title": "Sampling Interval",
+                      "description": "For regularly sampled curves this property holds the sampling interval for this Log Pass. \nFor a non regular sampling interval this property is not set. The IsRegularSamplingInterval flag indicates whether the SamplingInterval is required.",
+                      "example": 0.0254
+                    },
+                    "IsRegularSamplingInterval": {
+                      "type": "boolean",
+                      "title": "Is Regular Sample Interval Flag",
+                      "description": "A boolean property indicating the sampling mode of the index or reference curve for this Log Pass. \n\nTrue means all reference curve values are regularly spaced (see SamplingInterval). False means irregular or discrete sample spacing."
                     },
                     "FlowingConditionID": {
                       "type": "string",
@@ -209,6 +235,9 @@
                       "type": "array",
                       "title": "Remarks",
                       "description": "Remarks specific to this log pass.",
+                      "x-osdu-indexing": {
+                        "type": "flattened"
+                      },
                       "items": {
                         "$ref": "../abstract/AbstractRemark.1.0.0.json"
                       }

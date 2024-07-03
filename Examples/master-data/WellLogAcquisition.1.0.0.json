@@ -319,13 +319,13 @@
       "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
-    "LogClassIDs": [
-      "namespace:reference-data--WellLogClass:Petrophysical:"
-    ],
     "LogRuns": [
       {
         "LogRunID": "Example LogRunID",
-        "ToolCodeIDs": [
+        "GenericToolTypeIDs": [
+          "namespace:reference-data--WellLogToolClass:Acoustic:"
+        ],
+        "ToolMnemonicIDs": [
           "namespace:reference-data--WellLogToolCode:BakerHughesInteq:3DEX:"
         ],
         "MinimumDepth": 12345.6,
@@ -335,6 +335,7 @@
         "WellboreFluidTypeID": "namespace:reference-data--WellboreFluidType:Oil:",
         "ConveyanceMethodID": "namespace:reference-data--ConveyanceMethod:ElectricWirelineConveyed:",
         "SensorOffsetDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "ContractorCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "Remarks": [
           {
             "RemarkSequenceNumber": 1,
@@ -349,6 +350,8 @@
             "PassTypeID": "namespace:reference-data--WellLogPassType:Main:",
             "LoggingDirectionID": "namespace:reference-data--WellLogDirection:Ascending:",
             "IndexTypeID": "namespace:reference-data--WellLogSamplingDomainType:Depth:",
+            "SamplingInterval": 0.0254,
+            "IsRegularSamplingInterval": true,
             "FlowingConditionID": "namespace:reference-data--WellLogFlowingCondition:NoFLow:",
             "MinimumDepth": 12345.6,
             "MaximumDepth": 12345.6,

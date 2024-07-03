@@ -29,13 +29,13 @@ package "WellLogToolClass Referenced-by View" <<rectangle>>
 class "<size:16>WellLogToolClass</size>" as WellLogToolClass <<reference-data>>
 left to right direction
 class "WellLogToolClass" <<reference-data>>
-package "reference-data Entities" as ReferenceData <<frame>>
+package "master-data Entities" as MasterData <<frame>>
 {
-class "WellLogToolCode" <<reference-data>> {
-ToolClassID
+class "WellLogAcquisition" <<master-data>> {
+LogRuns[].GenericToolTypeIDs[]
 }
 }
-"ReferenceData" -->  "WellLogToolClass"
+"MasterData" -->  "WellLogToolClass"
 abstract "AbstractCommonResources" <<Abstraction>>
 "WellLogToolClass" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

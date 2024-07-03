@@ -99,39 +99,10 @@
         {
           "type": "object",
           "properties": {
-            "ToolClassID": {
-              "type": "string",
-              "title": "Tool Class ID",
-              "description": "The PWLS tool classification via WellLoggingToolClass relationship.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogToolClass:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "WellLogToolClass"
-                }
-              ]
-            },
-            "ToolGroupName": {
-              "type": "string",
-              "title": "Tool Group Name",
-              "description": "The name of the tool group or tool series."
-            },
             "MarketingName": {
               "type": "string",
               "title": "Marketing Name",
               "description": "An optional tool name used in marketing."
-            },
-            "MethodID": {
-              "type": "string",
-              "title": "Method ID",
-              "description": "The relationship to the WellLoggingMethod reference value list.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "WellLogMethod"
-                }
-              ]
             },
             "LogCurveTypeIDs": {
               "type": "array",

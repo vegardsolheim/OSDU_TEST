@@ -8,10 +8,10 @@
 Specifies the type of hole being logged in the wellbore.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogHoleType:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M24.1, tag v0.27.1
+* First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Reference value workbook [WellLogHoleType.1.xlsx](../../ReferenceValues/Authoring/WellLogHoleType.1.xlsx)
+* Reference value workbook [WellLogHoleType.1.xlsx](../../ReferenceValues/Published/WellLogHoleType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLogHoleType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLogHoleType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogHoleType.1.0.0.json](../../Authoring/reference-data/WellLogHoleType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogHoleType.1.0.0.json](../../Generated/reference-data/WellLogHoleType.1.0.0.json)
@@ -140,17 +140,17 @@ Specifies the type of hole being logged in the wellbore.
 
 # Reference Values for WellLogHoleType
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellLogHoleType](../../ReferenceValues/Manifests/reference-data/FIXED/WellLogHoleType.1.json).
-* Link to the reference value workbook for &rarr; [WellLogHoleType.1.xlsx](../../ReferenceValues/Authoring/WellLogHoleType.1.xlsx).
+* Link to the reference value workbook for &rarr; [WellLogHoleType.1.xlsx](../../ReferenceValues/Published/WellLogHoleType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellLogHoleType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CasedHole|CasedHole|CasedHole|-|The section of the wellbore that was been lined with casing and cemented.|OSDU|Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA df8f4cc6.|2024-05-28T02:40:10+00:00|
-|CementedHole|CementedHole|CementedHole|-|A previously drilled section that has been filled with cement slurry.|OSDU|Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA df8f4cc6.|2024-05-28T02:40:10+00:00|
-|OpenHole|OpenHole|OpenHole|-|The un-cased section of the wellbore, exposed to the surrounding rock formation.|OSDU|Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA df8f4cc6.|2024-05-28T02:40:10+00:00|
+|CasedHole|CasedHole|CasedHole|-|The section of the wellbore that was been lined with casing and cemented.|OSDU|Workbook Published/WellLogHoleType.1.xlsx; commit SHA ef2eeedb.|2024-07-01T13:36:12+00:00|
+|CementedHole|CementedHole|CementedHole|-|A previously drilled section that has been filled with cement slurry.|OSDU|Workbook Published/WellLogHoleType.1.xlsx; commit SHA ef2eeedb.|2024-07-01T13:36:12+00:00|
+|OpenHole|OpenHole|OpenHole|-|The un-cased section of the wellbore, exposed to the surrounding rock formation.|OSDU|Workbook Published/WellLogHoleType.1.xlsx; commit SHA ef2eeedb.|2024-07-01T13:36:12+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -29,13 +29,6 @@ package "WellLogClass Referenced-by View" <<rectangle>>
 class "<size:16>WellLogClass</size>" as WellLogClass <<reference-data>>
 left to right direction
 class "WellLogClass" <<reference-data>>
-package "master-data Entities" as MasterData <<frame>>
-{
-class "WellLogAcquisition" <<master-data>> {
-LogClassIDs[]
-}
-}
-"MasterData" -->  "WellLogClass"
 abstract "AbstractCommonResources" <<Abstraction>>
 "WellLogClass" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

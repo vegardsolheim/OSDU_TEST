@@ -25,8 +25,8 @@
         "Description": "The un-cased section of the wellbore, exposed to the surrounding rock formation. ",
         "Code": "OpenHole",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA df8f4cc6.",
-        "CommitDate": "2024-05-28T02:40:10+00:00"
+        "Source": "Workbook Published/WellLogHoleType.1.xlsx; commit SHA ef2eeedb.",
+        "CommitDate": "2024-07-01T13:36:12+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "The section of the wellbore that was been lined with casing and cemented.",
         "Code": "CasedHole",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA df8f4cc6.",
-        "CommitDate": "2024-05-28T02:40:10+00:00"
+        "Source": "Workbook Published/WellLogHoleType.1.xlsx; commit SHA ef2eeedb.",
+        "CommitDate": "2024-07-01T13:36:12+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "A previously drilled section that has been filled with cement slurry.",
         "Code": "CementedHole",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogHoleType.1.xlsx; commit SHA df8f4cc6.",
-        "CommitDate": "2024-05-28T02:40:10+00:00"
+        "Source": "Workbook Published/WellLogHoleType.1.xlsx; commit SHA ef2eeedb.",
+        "CommitDate": "2024-07-01T13:36:12+00:00"
       }
     }
   ]

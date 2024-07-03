@@ -2035,19 +2035,23 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
        to include the revised [AbstractColumnBasedTable](./abstract/AbstractColumnBasedTable.1.2.0.md) and enable shared
        column metadata like ColumnBasedTable above. The usage will
        be [similar to the example for ColumnBasedTable](../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md#governance-via-columnbasedtabletemplate).
-    5. **Geophysics**
-        1. The legacy FaultSystem is deprecated in favour of the already
-           existing [UnsealedSurfaceFramework](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
-           or [PersistedCollection](./work-product-component/PersistedCollection.1.2.0.md)
-           aggregating [SeismicFaults](./work-product-component/SeismicFault.1.3.0.md).
-        2. As a consequence, [UnsealedSurfaceFramework](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
-           is [updated](../Guides/MigrationGuides/M24.2/work-product-component--UnsealedSurfaceFramework.1.3.0.md) to
-           discourage the use of FaultSystem (via `FaultSystemID`).
-    6. [work-product-component--GeoLabelSet](./work-product-component/GeoLabelSet.1.1.0.md) got extended by an optional
-       time interval/period of validity. Changes are
-       listed [here](../Guides/MigrationGuides/M24.2/work-product-component--GeoLabelSet.1.0.0.md).
+5. **Geophysics**
+    1. The legacy FaultSystem is deprecated in favour of the already
+       existing [UnsealedSurfaceFramework](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
+       or [PersistedCollection](./work-product-component/PersistedCollection.1.2.0.md)
+       aggregating [SeismicFaults](./work-product-component/SeismicFault.1.3.0.md).
+    2. As a consequence, [UnsealedSurfaceFramework](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
+       is [updated](../Guides/MigrationGuides/M24.2/work-product-component--UnsealedSurfaceFramework.1.3.0.md) to
+       discourage the use of FaultSystem (via `FaultSystemID`).
+   6. [work-product-component--GeoLabelSet](./work-product-component/GeoLabelSet.1.1.0.md) got extended by an optional
+      time interval/period of validity. Changes are
+      listed [here](../Guides/MigrationGuides/M24.2/work-product-component--GeoLabelSet.1.0.0.md).
 5. **Well**
     1. [master-data--Well](./master-data/Well.1.4.0.md) is augmented by including the new
        fragment, [AbstractLocationUncertainty](./abstract/AbstractLocationUncertainty.1.0.0.md), adding
        a `LocationUncertainty` object. The changes are
        documented [here](../Guides/MigrationGuides/M24.2/master-data--Well.1.3.0.md).
+7. **Well Log Acquisition**
+   1.   A new [WellogAcquisition](./master-data/WellLogAcquisition.1.0.0.md) master-data schema has been developed. The purpose of this schema is capture the information related to a well logging activity or project conducted at the well site. This schema carries fragments of [AbstractMaster](./abstract/AbstractMaster.1.2.0.md) to capture the group-type master data properties, [AbstractProject](./abstract/AbstractProject.1.0.0.md) to capture the project related properties and information and [AbstractProjectActivity](./abstract/AbstractProjectActivity.1.2.0.md) to capture information related to the Activity model, such as parameters and a relationship to an Activity Template. Several new associated reference value schemas and list have been developed. 
+8. **Well Log Revision**
+   1.   The [WellLog](./work-product-component/WellLog.1.5.0.md) schema has been revised. The revision includes references to the new [WellogAcquisition](./master-data/WellLogAcquisition.1.0.0.md) (see above) and a streamlined schema and data model and reference values, removing previously enumerated reference values. 

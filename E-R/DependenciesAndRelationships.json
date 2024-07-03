@@ -21615,14 +21615,14 @@
       },
       {
         "cardinality": "*",
-        "name": "LogClassIDs[]",
-        "targetEntity": "WellLogClass",
+        "name": "LogRuns[].GenericToolTypeIDs[]",
+        "targetEntity": "WellLogToolClass",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "LogRuns[].ToolCodeIDs[]",
+        "name": "LogRuns[].ToolMnemonicIDs[]",
         "targetEntity": "WellLogToolCode",
         "targetGroup": "reference-data",
         "type": "relation"
@@ -21646,6 +21646,13 @@
         "name": "LogRuns[].SensorOffsetDocumentID",
         "targetEntity": "Document",
         "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "LogRuns[].ContractorCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
@@ -40394,20 +40401,6 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "ToolClassID",
-        "targetEntity": "WellLogToolClass",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "MethodID",
-        "targetEntity": "WellLogMethod",
-        "targetGroup": "reference-data",
-        "type": "relation"
       },
       {
         "cardinality": "*",

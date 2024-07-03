@@ -1827,13 +1827,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2024-06-28T09:30:26+00:00"
+    "LastCommitDate": "2024-07-03T04:43:26+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2024-06-28T09:30:26+00:00"
+    "LastCommitDate": "2024-07-03T04:43:26+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2433,19 +2433,25 @@
     "kind": "reference-data--WellLogClass:1.0.0",
     "Key": "WellLogClass.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLogClass.1.json",
-    "LastCommitDate": "2024-05-28T02:40:10+00:00"
+    "LastCommitDate": "2024-06-30T03:22:32+00:00"
   },
   {
     "kind": "reference-data--WellLogDirection:1.0.0",
     "Key": "WellLogDirection.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogDirection.1.json",
-    "LastCommitDate": "2024-05-28T02:40:10+00:00"
+    "LastCommitDate": "2024-07-01T13:36:12+00:00"
+  },
+  {
+    "kind": "reference-data--WellLogFlowingCondition:1.0.0",
+    "Key": "WellLogFlowingCondition.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLogFlowingCondition.1.json",
+    "LastCommitDate": "2024-07-01T13:36:12+00:00"
   },
   {
     "kind": "reference-data--WellLogHoleType:1.0.0",
     "Key": "WellLogHoleType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogHoleType.1.json",
-    "LastCommitDate": "2024-05-28T02:40:10+00:00"
+    "LastCommitDate": "2024-07-01T13:36:12+00:00"
   },
   {
     "kind": "reference-data--WellLogMethod:1.0.0",
@@ -2457,7 +2463,7 @@
     "kind": "reference-data--WellLogPassType:1.0.0",
     "Key": "WellLogPassType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogPassType.1.json",
-    "LastCommitDate": "2024-03-18T10:36:29+00:00"
+    "LastCommitDate": "2024-07-01T13:36:12+00:00"
   },
   {
     "kind": "reference-data--WellLogSamplingDomainType:1.0.0",
@@ -2469,13 +2475,13 @@
     "kind": "reference-data--WellLogToolClass:1.0.0",
     "Key": "WellLogToolClass.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLogToolClass.1.json",
-    "LastCommitDate": "2024-03-24T15:11:07+00:00"
+    "LastCommitDate": "2024-07-02T13:19:21+00:00"
   },
   {
     "kind": "reference-data--WellLogToolCode:1.0.0",
     "Key": "WellLogToolCode.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/WellLogToolCode.1.json",
-    "LastCommitDate": "2024-03-24T16:12:57+00:00"
+    "LastCommitDate": "2024-07-03T04:28:12+00:00"
   },
   {
     "kind": "reference-data--WellProductType:1.0.0",
@@ -2565,12 +2571,12 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json",
-    "LastCommitDate": "2024-06-28T09:30:26+00:00"
+    "LastCommitDate": "2024-07-03T04:43:26+00:00"
   },
   {
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-06-28T09:30:26+00:00"
+    "LastCommitDate": "2024-07-03T04:43:26+00:00"
   }
 ]

@@ -58,10 +58,7 @@
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
     "CommitDate": "2021-02-08T21:36:40-05:00",
-    "ToolClassID": "namespace:reference-data--WellLogToolClass:AAC:",
-    "ToolGroupName": "Example Tool Group Name",
     "MarketingName": "Example Marketing Name",
-    "MethodID": "namespace:reference-data--WellLogMethod:MeasurementWhileDrilling:",
     "LogCurveTypeIDs": [
       "namespace:reference-data--LogCurveType:BakerHughesInteq:A08A:"
     ],

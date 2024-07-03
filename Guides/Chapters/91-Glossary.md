@@ -3329,15 +3329,15 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogClass](../../E-R/reference-data/WellLogClass.1.0.0.md)
 <a name="Well-Log-Direction"></a>
 * **Well Log Direction**<br>
-  (OSDU entity type **WellLogDirection** in group-type reference-data) Description: _Enter a meaningful description for WellLogDirection._<br>
+  (OSDU entity type **WellLogDirection** in group-type reference-data) Description: _Indicates the direction in which the well logging operation is performed._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogDirection](../../E-R/reference-data/WellLogDirection.1.0.0.md)
 <a name="Well-Log-Flowing-Condition"></a>
 * **Well Log Flowing Condition**<br>
-  (OSDU entity type **WellLogFlowingCondition** in group-type reference-data) Description: _Enter a meaningful description for WellLogFlowingCondition._<br>
+  (OSDU entity type **WellLogFlowingCondition** in group-type reference-data) Description: _Describes the state of the well in terms of fluid flow during the logging operation._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogFlowingCondition](../../E-R/reference-data/WellLogFlowingCondition.1.0.0.md)
 <a name="Well-Log-Hole-Type"></a>
 * **Well Log Hole Type**<br>
-  (OSDU entity type **WellLogHoleType** in group-type reference-data) Description: _Enter a meaningful description for WellLogHoleType._<br>
+  (OSDU entity type **WellLogHoleType** in group-type reference-data) Description: _Specifies the type of hole being logged in the wellbore._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogHoleType](../../E-R/reference-data/WellLogHoleType.1.0.0.md)
 <a name="Well-Log-Method"></a>
 * **Well Log Method**<br>
@@ -3345,7 +3345,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogMethod](../../E-R/reference-data/WellLogMethod.1.0.0.md)
 <a name="Well-Log-Pass-Type"></a>
 * **Well Log Pass Type**<br>
-  (OSDU entity type **WellLogPassType** in group-type reference-data) Description: _Enter a meaningful description for WellLogPassType._<br>
+  (OSDU entity type **WellLogPassType** in group-type reference-data) Description: _Defines the type of pass made by the logging tool during the well logging operation._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogPassType](../../E-R/reference-data/WellLogPassType.1.0.0.md)
 <a name="Well-Log-Processing"></a>
 * **Well Log Processing**<br>

@@ -2221,10 +2221,10 @@
     "data.Parameters[]": "nested",
     "data.Parameters[].Keys[]": "object",
     "data.ActivityStates[]": "flattened",
-    "data.LogRuns[]": "object",
-    "data.LogRuns[].Remarks[]": "object",
-    "data.LogRuns[].LogPasses[]": "object",
-    "data.LogRuns[].LogPasses[].Remarks[]": "object"
+    "data.LogRuns[]": "nested",
+    "data.LogRuns[].Remarks[]": "flattened",
+    "data.LogRuns[].LogPasses[]": "nested",
+    "data.LogRuns[].LogPasses[].Remarks[]": "flattened"
   },
   "osdu:wks:master-data--WellPlanningWell:1.1.0": {
     "data.NameAliases[]": "nested",

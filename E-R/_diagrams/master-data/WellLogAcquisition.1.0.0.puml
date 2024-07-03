@@ -52,6 +52,9 @@ class "Organisation" <<master-data>>
 abstract "Contractors[]" <<nested array>>
 "WellLogAcquisition" *-- "*" "Contractors[]"
 "Contractors[]" --> "1" "Organisation" : "ContractorOrganisationID"
+abstract "LogRuns[]" <<nested array>>
+"WellLogAcquisition" *-- "*" "LogRuns[]"
+"LogRuns[]" --> "1" "Organisation" : "ContractorCompanyID"
 abstract "NameAliases[]" <<nested array>>
 "WellLogAcquisition" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
@@ -73,8 +76,6 @@ abstract "VerticalMeasurement" <<nested>>
 "WellLogAcquisition" *-- "1" "VerticalMeasurement"
 "VerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
 class "SampleAcquisitionJob" <<master-data>>
-abstract "LogRuns[]" <<nested array>>
-"WellLogAcquisition" *-- "*" "LogRuns[]"
 abstract "LogPasses[]" <<nested array>>
 "LogRuns[]" *-- "*" "LogPasses[]"
 "LogPasses[]" --> "*" "SampleAcquisitionJob" : "SampleAcquisitionJobIDs[]"
@@ -96,9 +97,8 @@ class "WellboreTrajectory" <<work-product-component>>
 "VerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
 
 class "Reference Data Relationships" <<reference-data>> {
-"data.LogClassIDs[]" → WellLogClass
-==
 "data.LogRuns[].ConveyanceMethodID" → ConveyanceMethod
+"data.LogRuns[].GenericToolTypeIDs[]" → WellLogToolClass
 ==
 "data.LogRuns[].LogPasses[].FlowingConditionID" → WellLogFlowingCondition
 "data.LogRuns[].LogPasses[].HoleTypeIDs[]" → WellLogHoleType
@@ -107,7 +107,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.LogRuns[].LogPasses[].PassTypeID" → WellLogPassType
 "data.LogRuns[].LogPasses[].WellboreFluidTypeID" → WellboreFluidType
 ==
-"data.LogRuns[].ToolCodeIDs[]" → WellLogToolCode
+"data.LogRuns[].ToolMnemonicIDs[]" → WellLogToolCode
 "data.LogRuns[].WellboreFluidTypeID" → WellboreFluidType
 ==
 "data.VerticalMeasurement.VerticalCRSID" → CoordinateReferenceSystem

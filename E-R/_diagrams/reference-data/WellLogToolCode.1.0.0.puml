@@ -34,8 +34,6 @@ abstract "NameAlias[]" <<nested array>>
 
 class "Reference Data Relationships" <<reference-data>> {
 "data.LogCurveTypeIDs[]" → LogCurveType
-"data.MethodID" → WellLogMethod
-"data.ToolClassID" → WellLogToolClass
 }
 "WellLogToolCode" .up.> "Reference Data Relationships"
 abstract "AbstractCommonResources" <<Abstraction>>

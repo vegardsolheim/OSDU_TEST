@@ -32,7 +32,7 @@ class "WellLogToolCode" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
 class "WellLogAcquisition" <<master-data>> {
-LogRuns[].ToolCodeIDs[]
+LogRuns[].ToolMnemonicIDs[]
 }
 }
 "MasterData" -->  "WellLogToolCode"

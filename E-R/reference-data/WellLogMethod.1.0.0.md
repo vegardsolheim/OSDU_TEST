@@ -8,7 +8,7 @@
 A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogMethod:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M24.1, tag v0.27.1
+* First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLogMethod.1.xlsx](../../ReferenceValues/Published/WellLogMethod.1.xlsx)
@@ -156,15 +156,6 @@ A reference value list for well logging methods as defined by the Energistics Pr
 |SurfaceSensor|SurfaceSensor|Surface Sensor|-|Any data collected from sensors at the surface.|-|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA c67aa420.|2024-03-24T15:11:07+00:00|
 |Wireline|Wireline|Wireline|-|Measurements taken by wireline.|-|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA c67aa420.|2024-03-24T15:11:07+00:00|
 
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
-# WellLogMethod.1.0.0 Usage
-
-|Usage Kind|Target Entity|Target Property|Cardinality|Note|
-|-----|-----|-----|-----|-----|
-| Referred to by | [WellLogToolCode.1.0.0](WellLogToolCode.1.0.0.md) | MethodID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

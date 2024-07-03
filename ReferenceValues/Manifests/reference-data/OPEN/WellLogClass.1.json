@@ -24,15 +24,15 @@
         "Name": "Petrophysical",
         "NameAlias": [
           {
-            "AliasName": "PetrophysicalEvaluation"
+            "AliasName": "Petrophysical Evaluation"
           }
         ],
         "ID": "Petrophysical",
-        "Description": "Provides information on rock and fluid properties in a wellbore, aiding in reservoir characterization. Examples include resistivity, density, neutron, acoustic and image logs ",
+        "Description": "Petrophysical logs provide information on the rock and fluid properties in the vicinity of the wellbore, supporting reservoir characterization. Examples include resistivity, density, neutron, acoustic and image logs.",
         "Code": "Petrophysical",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8b7c592c.",
-        "CommitDate": "2024-05-16T12:30:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.",
+        "CommitDate": "2024-06-30T03:22:32+00:00"
       }
     },
     {
@@ -56,17 +56,12 @@
       },
       "data": {
         "Name": "Production",
-        "NameAlias": [
-          {
-            "AliasName": "ProductionLogs"
-          }
-        ],
         "ID": "Production",
-        "Description": "Monitoring and analysis of well performance during production, offering data on flow rates, pressure differentials, fluid properties, and temperature profiles to optimize production strategies.",
+        "Description": "Production logs are obtained for monitoring and analyzing well performance during production. They typically include data on flow rates, pressure differentials, fluid properties, and temperature profiles to support and optimize production strategies.",
         "Code": "Production",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8b7c592c.",
-        "CommitDate": "2024-05-16T12:30:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.",
+        "CommitDate": "2024-06-30T03:22:32+00:00"
       }
     },
     {
@@ -92,15 +87,15 @@
         "Name": "Mud",
         "NameAlias": [
           {
-            "AliasName": "MudLogging"
+            "AliasName": "Mud Logging"
           }
         ],
         "ID": "Mud",
-        "Description": "The analysis of drilling mud and cuttings to provide information on lithology, hydrocarbon shows, formation pressures, and drilling hazards, aiding in decisions related to wellbore stability and safety.",
+        "Description": "Mud logs analyze drilling mud and cuttings from the wellbore to provide information on lithology, hydrocarbon shows, formation pressures, and drilling hazards. They typically aid in decisions related to wellbore stability and safety.",
         "Code": "Mud",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8397eb20.",
-        "CommitDate": "2024-05-03T02:47:54+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.",
+        "CommitDate": "2024-06-30T03:22:32+00:00"
       }
     },
     {
@@ -126,15 +121,15 @@
         "Name": "FormationPressure",
         "NameAlias": [
           {
-            "AliasName": "FormationPressures"
+            "AliasName": "Pressures"
           }
         ],
         "ID": "FormationPressure",
-        "Description": "**To do",
+        "Description": "Formation Pressure logs specifically measure downhole formation pressures in the vicinity of the wellbore.",
         "Code": "Pressure",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA df8f4cc6.",
-        "CommitDate": "2024-05-28T02:40:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.",
+        "CommitDate": "2024-06-30T03:22:32+00:00"
       }
     },
     {
@@ -158,17 +153,12 @@
       },
       "data": {
         "Name": "Drilling",
-        "NameAlias": [
-          {
-            "AliasName": "DrillingLogs"
-          }
-        ],
         "ID": "Drilling",
-        "Description": "Logs obtained to monitor parameters such as rate of penetration, weight on bit, and drilling fluid properties. Including drilling dynamic and vibrations.",
+        "Description": "Drilling logs monitor wellbore drilling parameters such as rate of penetration, weight on bit, and drilling fluid properties. They include drilling dynamics and vibrations.",
         "Code": "Drilling",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8b7c592c.",
-        "CommitDate": "2024-05-16T12:30:32+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.",
+        "CommitDate": "2024-06-30T03:22:32+00:00"
       }
     }
   ]

@@ -4,12 +4,12 @@
 
 [[_TOC_]]
 
-# WellLogProcessing [Status: Pending]
-The well log processing object captures the input and output parameters of a well log processing workflow.
-Inputs typically consist of direct well log measurements and the outputs derived or interpreted data, for example, neutron and density well log inputs with the output of a porosity well log.
+# WellLogProcessing [Status: Accepted]
+Well Log Processing is a specialisation of an Activity instance. This schema captures the relationship to an Activity Template, the   parameters of a well log processing activity instance, and relationships to the Well Log Acquisition. The child Well Log record can also refer to a particular Well log processing record.
+For example, inputs could consist of raw well log measurements or derived and interpreted well logs, and the outputs derived or interpreted well logs and parameters.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellLogProcessing:1.0.0`
-* Schema status: DEVELOPMENT
-* First deployed with milestone M24.1, tag v0.27.1
+* Schema status: PUBLISHED
+* First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [WellLogProcessing.1.0.0.xlsx](../../Proposals/work-product-component/WellLogProcessing.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogProcessing.1.0.0.json](../../Authoring/work-product-component/WellLogProcessing.1.0.0.json)

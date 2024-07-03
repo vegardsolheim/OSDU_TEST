@@ -8,7 +8,7 @@
 Enter a meaningful description for WellLogClass.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogClass:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M24.1, tag v0.27.1
+* First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLogClass.1.xlsx](../../ReferenceValues/Authoring/WellLogClass.1.xlsx)
@@ -148,21 +148,12 @@ Enter a meaningful description for WellLogClass.
 
 |`id` with prefix `namespace:reference-data--WellLogClass:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Drilling|Drilling|Drilling|-|Logs obtained to monitor parameters such as rate of penetration, weight on bit, and drilling fluid properties. Including drilling dynamic and vibrations.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"DrillingLogs"<br>&nbsp;&nbsp;}<br>]|Drilling|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8b7c592c.|2024-05-16T12:30:32+00:00|
-|FormationPressure|Pressure|FormationPressure|-|**To do|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FormationPressures"<br>&nbsp;&nbsp;}<br>]|FormationPressure|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA df8f4cc6.|2024-05-28T02:40:10+00:00|
-|Mud|Mud|Mud|-|The analysis of drilling mud and cuttings to provide information on lithology, hydrocarbon shows, formation pressures, and drilling hazards, aiding in decisions related to wellbore stability and safety.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MudLogging"<br>&nbsp;&nbsp;}<br>]|Mud|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8397eb20.|2024-05-03T02:47:54+00:00|
-|Petrophysical|Petrophysical|Petrophysical|-|Provides information on rock and fluid properties in a wellbore, aiding in reservoir characterization. Examples include resistivity, density, neutron, acoustic and image logs|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PetrophysicalEvaluation"<br>&nbsp;&nbsp;}<br>]|Petrophysical|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8b7c592c.|2024-05-16T12:30:32+00:00|
-|Production|Production|Production|-|Monitoring and analysis of well performance during production, offering data on flow rates, pressure differentials, fluid properties, and temperature profiles to optimize production strategies.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ProductionLogs"<br>&nbsp;&nbsp;}<br>]|Production|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA 8b7c592c.|2024-05-16T12:30:32+00:00|
+|Drilling|Drilling|Drilling|-|Drilling logs monitor wellbore drilling parameters such as rate of penetration, weight on bit, and drilling fluid properties. They include drilling dynamics and vibrations.|-|Drilling|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.|2024-06-30T03:22:32+00:00|
+|FormationPressure|Pressure|FormationPressure|-|Formation Pressure logs specifically measure downhole formation pressures in the vicinity of the wellbore.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pressures"<br>&nbsp;&nbsp;}<br>]|FormationPressure|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.|2024-06-30T03:22:32+00:00|
+|Mud|Mud|Mud|-|Mud logs analyze drilling mud and cuttings from the wellbore to provide information on lithology, hydrocarbon shows, formation pressures, and drilling hazards. They typically aid in decisions related to wellbore stability and safety.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Mud&nbsp;Logging"<br>&nbsp;&nbsp;}<br>]|Mud|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.|2024-06-30T03:22:32+00:00|
+|Petrophysical|Petrophysical|Petrophysical|-|Petrophysical logs provide information on the rock and fluid properties in the vicinity of the wellbore, supporting reservoir characterization. Examples include resistivity, density, neutron, acoustic and image logs.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Petrophysical&nbsp;Evaluation"<br>&nbsp;&nbsp;}<br>]|Petrophysical|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.|2024-06-30T03:22:32+00:00|
+|Production|Production|Production|-|Production logs are obtained for monitoring and analyzing well performance during production. They typically include data on flow rates, pressure differentials, fluid properties, and temperature profiles to support and optimize production strategies.|-|Production|OSDU|Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.|2024-06-30T03:22:32+00:00|
 
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
-# WellLogClass.1.0.0 Usage
-
-|Usage Kind|Target Entity|Target Property|Cardinality|Note|
-|-----|-----|-----|-----|-----|
-| Referred to by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogClassIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
