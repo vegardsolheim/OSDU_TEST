@@ -10,6 +10,8 @@ System-level object containing business and technical metadata for an external O
 * Schema status: PUBLISHED
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0`](ConnectedSourceRegistryEntry.1.5.0.md)
+* **Migration Guide (M24.2)** [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0` &rarr; `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0`](../../Guides/MigrationGuides/M24.2/master-data--ConnectedSourceRegistryEntry.1.4.0.md)
 * **Migration Guide (M23.1)** [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0` &rarr; `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0`](../../Guides/MigrationGuides/M23.1/master-data--ConnectedSourceRegistryEntry.1.3.0.md)
 * Link to &rarr; Proposal workbook [ConnectedSourceRegistryEntry.1.4.0.xlsx](../../Proposals/master-data/ConnectedSourceRegistryEntry.1.4.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSourceRegistryEntry.1.4.0.json](../../Authoring/master-data/ConnectedSourceRegistryEntry.1.4.0.json)

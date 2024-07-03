@@ -206,6 +206,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ConnectedSourceRegistryEntry.1.2.0](../master-data/ConnectedSourceRegistryEntry.1.2.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.3.0](../master-data/ConnectedSourceRegistryEntry.1.3.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.4.0](../master-data/ConnectedSourceRegistryEntry.1.4.0.md) | allOf | one |  |
+| Included by | [ConnectedSourceRegistryEntry.1.5.0](../master-data/ConnectedSourceRegistryEntry.1.5.0.md) | allOf | one |  |
 | Included by | [ContactRoleType.1.0.0](../reference-data/ContactRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [ContractorType.1.0.0](../reference-data/ContractorType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreType.1.0.0](../reference-data/ConventionalCoreType.1.0.0.md) | allOf | one |  |

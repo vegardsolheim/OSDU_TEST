@@ -164,6 +164,7 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 | Referred to by | [ConnectedSourceRegistryEntry.1.2.0](../master-data/ConnectedSourceRegistryEntry.1.2.0.md) | SecuritySchemes[].TypeID | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.3.0](../master-data/ConnectedSourceRegistryEntry.1.3.0.md) | SecuritySchemes[].TypeID | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.4.0](../master-data/ConnectedSourceRegistryEntry.1.4.0.md) | SecuritySchemes[].TypeID | one |  |
+| Referred to by | [ConnectedSourceRegistryEntry.1.5.0](../master-data/ConnectedSourceRegistryEntry.1.5.0.md) | SecuritySchemes[].TypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

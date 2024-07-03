@@ -10,7 +10,7 @@ System-level object containing business and technical metadata for an external O
 * Schema status: PUBLISHED
 * First deployed with milestone M16, tag v0.19.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0`](ConnectedSourceRegistryEntry.1.3.0.md); **latest version**  &rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.4.0`](ConnectedSourceRegistryEntry.1.4.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0`](ConnectedSourceRegistryEntry.1.3.0.md); **latest version**  &rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.5.0`](ConnectedSourceRegistryEntry.1.5.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0` &rarr; `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.3.0`](../../Guides/MigrationGuides/M19/master-data--ConnectedSourceRegistryEntry.1.2.0.md)
 * **Migration Guide (M16)** [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0` &rarr; `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0`](../../Guides/MigrationGuides/M16/ConnectedSourceRegistryEntry.1.1.0.md)
 * Link to &rarr; Proposal workbook [ConnectedSourceRegistryEntry.1.2.0.xlsx](../../Proposals/master-data/ConnectedSourceRegistryEntry.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

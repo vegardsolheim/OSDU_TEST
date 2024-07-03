@@ -151,6 +151,15 @@ ExternalReferenceValueMappingSet aggregates individual reference value mappings 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# ExternalReferenceValueMappingSet.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [ConnectedSourceRegistryEntry.1.5.0](../master-data/ConnectedSourceRegistryEntry.1.5.0.md) | ExternalReferenceValueMappingSetIDs[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # ExternalReferenceValueMappingSet.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
