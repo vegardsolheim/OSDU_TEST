@@ -10,12 +10,13 @@ Details on hydrocarbons estimated in place or estimated ultimate technical recov
 * Schema status: PUBLISHED
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0`](ReservoirEstimatedVolumes.1.1.0.md)
+* **Migration Guide (M24.2)** [`osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0` &rarr; `osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0`](../../Guides/MigrationGuides/M24.2/work-product-component--ReservoirEstimatedVolumes.1.0.0.md)
 * Link to &rarr; Proposal workbook [ReservoirEstimatedVolumes.1.0.0.xlsx](../../Proposals/work-product-component/ReservoirEstimatedVolumes.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirEstimatedVolumes.1.0.0.json](../../Authoring/work-product-component/ReservoirEstimatedVolumes.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirEstimatedVolumes.1.0.0.json](../../Generated/work-product-component/ReservoirEstimatedVolumes.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ReservoirEstimatedVolumes.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ReservoirEstimatedVolumes.1.0.0.json)
 * Link to &rarr; [Example Record ReservoirEstimatedVolumes.1.0.0.json](../../Examples/work-product-component/ReservoirEstimatedVolumes.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

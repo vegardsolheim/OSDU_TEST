@@ -45,6 +45,8 @@ ReservoirEstimatedVolumes  →  Volumes.Columns[].UnitOfMeasureID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.Columns[].UnitOfMeasureID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitOfMeasureID
+WellboreMarkerSet  →  MarkerProperties.Columns[].UnitOfMeasureID
+WellboreMarkerSet  →  MarkerProperties.KeyColumns[].UnitOfMeasureID
 }
 abstract "AbstractFacility" <<abstract>> {
 GenericFacility  →  FacilitySpecifications[].UnitOfMeasureID
@@ -107,6 +109,8 @@ All Entities including AbstractProjectActivity  →  Parameters[].DataQuantityPa
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].UnitOfMeasureID
 ColumnBasedTable  →  KeyColumns[].UnitOfMeasureID
+ColumnBasedTableTemplate  →  Columns[].UnitOfMeasureID
+ColumnBasedTableTemplate  →  KeyColumns[].UnitOfMeasureID
 ColumnBasedTableType  →  Columns[].UnitOfMeasureID
 ColumnBasedTableType  →  KeyColumns[].UnitOfMeasureID
 GeoLabelType  →  UnitOfMeasureID

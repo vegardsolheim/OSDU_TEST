@@ -213,6 +213,7 @@ The reference value list containing site classification.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [GenericSite.1.0.0](../master-data/GenericSite.1.0.0.md) | SiteTypeID | one |  |
+| Referred to by | [GenericSite.1.1.0](../master-data/GenericSite.1.1.0.md) | SiteTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

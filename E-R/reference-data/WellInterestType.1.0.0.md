@@ -175,6 +175,8 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 | Referred to by | [Well.1.2.0](../master-data/Well.1.2.0.md) | HistoricalInterests[].InterestTypeID | one |  |
 | Referred to by | [Well.1.3.0](../master-data/Well.1.3.0.md) | InterestTypeID | one |  |
 | Referred to by | [Well.1.3.0](../master-data/Well.1.3.0.md) | HistoricalInterests[].InterestTypeID | one |  |
+| Referred to by | [Well.1.4.0](../master-data/Well.1.4.0.md) | InterestTypeID | one |  |
+| Referred to by | [Well.1.4.0](../master-data/Well.1.4.0.md) | HistoricalInterests[].InterestTypeID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | InterestTypeID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | HistoricalInterests[].InterestTypeID | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | InterestTypeID | one |  |

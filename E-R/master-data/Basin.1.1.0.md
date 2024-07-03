@@ -226,6 +226,7 @@ A natural geographic area covering a single depositional system.
 | Referred to by | [Basin.1.0.0](Basin.1.0.0.md) | ParentBasinID | one |  |
 | Referred to by | [Basin.1.2.0](Basin.1.2.0.md) | ParentBasinID | one |  |
 | Referred to by | [GeoLabelSet.1.0.0](../work-product-component/GeoLabelSet.1.0.0.md) | LabelledEntityID | one |  |
+| Referred to by | [GeoLabelSet.1.1.0](../work-product-component/GeoLabelSet.1.1.0.md) | LabelledEntityID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -243,6 +243,7 @@ Stores an ordered list of times, for example used for time-dependent properties 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md) | TimeSeries.TimeSeriesID | one |  |
+| Referred to by | [AbstractTimeSeriesLink.1.0.0](../abstract/AbstractTimeSeriesLink.1.0.0.md) | TimeSeriesID | one |  |
 | Referred to by | [GenericProperty.1.0.0](GenericProperty.1.0.0.md) | TimeSeriesID | one |  |
 | Referred to by | [GenericProperty.1.1.0](GenericProperty.1.1.0.md) | TimeSeriesID | one |  |
 | Referred to by | [GenericProperty.1.2.0](GenericProperty.1.2.0.md) | TimeSeriesID | one |  |

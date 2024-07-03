@@ -163,6 +163,7 @@ The explicit duration of activity within a nominal reporting period.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | DurationContextIDs[] | many (as array) |  |
+| Referred to by | [ProductionValues.1.1.0](../work-product-component/ProductionValues.1.1.0.md) | DurationContextIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
