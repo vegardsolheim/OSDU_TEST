@@ -12922,6 +12922,37 @@
       ]
     }
   },
+  "ReservoirType": {
+    "Code": "ReservoirType",
+    "Description": "Reference value upgrade look-up table and usage references for ReservoirType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--ReservoirType:Geologic:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirType:Unassessed:"
+      }
+    },
+    "Name": "ReservoirType",
+    "UsingKinds": {
+      "osdu:wks:master-data--Reservoir:1.0.0": [
+        {
+          "Path": "data.ReservoirTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:master-data--Reservoir:1.1.0": [
+        {
+          "Path": "data.ReservoirTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:master-data--Reservoir:1.2.0": [
+        {
+          "Path": "data.ReservoirTypeID",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ]
+    }
+  },
   "ResourceCurationStatus": {
     "Code": "ResourceCurationStatus",
     "Description": "Reference value upgrade look-up table and usage references for ResourceCurationStatus.",
@@ -16222,6 +16253,12 @@
         }
       ],
       "osdu:wks:reference-data--ReservoirType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:reference-data--ReservoirType:1.0.1": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -22138,6 +22175,12 @@
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         }
       ],
+      "osdu:wks:reference-data--ReservoirType:1.0.1": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
       "osdu:wks:reference-data--ResourceCurationStatus:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -28035,6 +28078,12 @@
         }
       ],
       "osdu:wks:reference-data--ReservoirType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        }
+      ],
+      "osdu:wks:reference-data--ReservoirType:1.0.1": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"

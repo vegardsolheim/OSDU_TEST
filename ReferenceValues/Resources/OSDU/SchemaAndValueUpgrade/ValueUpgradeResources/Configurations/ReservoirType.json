@@ -1,0 +1,5 @@
+{
+  "{{NAMESPACE}}:reference-data--ReservoirType:Geologic:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirType:Unassessed:"
+  }
+}
