@@ -3367,6 +3367,9 @@
   "osdu:wks:reference-data--ReservoirType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ReservoirType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--ResourceCurationStatus:1.0.0": {
     "data.NameAlias[]": "nested"
   },

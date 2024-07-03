@@ -154,7 +154,7 @@ Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to whic
 
 * Status: Authoring
 * Governance: LOCAL
-* The table below **is truncated** and shows only 100 of total 603 values in the reference-values repository's manifest.
+* The table below **is truncated** and shows only 100 of total 605 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SchemaUpgradeChain](../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json).
 * Link to the reference value workbook for &rarr; [SchemaUpgradeChain.1.xlsx](../../ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx).
 
