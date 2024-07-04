@@ -175,6 +175,7 @@ The method to calculate a wellbore path from the discrete station measurements o
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | CalculationMethodType | one |  |
 | Referred to by | [WellboreTrajectory.1.2.0](../work-product-component/WellboreTrajectory.1.2.0.md) | CalculationMethodType | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | CalculationMethodType | one |  |
+| Referred to by | [WellboreTrajectory.1.4.0](../work-product-component/WellboreTrajectory.1.4.0.md) | CalculationMethodType | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

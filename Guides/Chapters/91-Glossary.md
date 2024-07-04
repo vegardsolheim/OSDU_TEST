@@ -1211,6 +1211,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Geo Label Type**<br>
   (OSDU entity type **GeoLabelType** in group-type reference-data) Description: _A reference value list to categorize GeoLabels (used by work-product-component--GeoLabelSet). Labels can be numerical, Boolean, textual or relational. Numerical labels can be associated with physical properties (via PWLS3 codes via PropertyType). Labels holding relationships to other reference-data can also be defined. GeoLabels are further classified by facets, which narrow the scope of the labels._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--GeoLabelType](../../E-R/reference-data/GeoLabelType.1.0.0.md)
+<a name="Geo-Magnetic-Model"></a>
+* **Geo Magnetic Model**<br>
+  (OSDU entity type **GeoMagneticModel** in group-type reference-data) Description: _The name of the model used to calculate the geomagnetic field at a given date, location or depth down a wellbore._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GeoMagneticModel](../../E-R/reference-data/GeoMagneticModel.1.0.0.md)
 <a name="Geo-Political-Entity"></a>
 * **Geo Political Entity**<br>
   (OSDU entity type **GeoPoliticalEntity** in group-type master-data) Description: _A named geographical area which is defined and administered by an official entity._<br>
@@ -1301,6 +1305,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **GravityMagneticDataAcquisitionType** in group-type reference-data) Description: _The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.<br>
   This could be one or several acquisition types that were acquired simultaneously in the same survey._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--GravityMagneticDataAcquisitionType](../../E-R/reference-data/GravityMagneticDataAcquisitionType.1.0.0.md)
+<a name="Gravity-Model"></a>
+* **Gravity Model**<br>
+  (OSDU entity type **GravityModel** in group-type reference-data) Description: _The name of the model used to calculate local gravity field for a given location._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GravityModel](../../E-R/reference-data/GravityModel.1.0.0.md)
 <a name="Grid-Connection-Set-Representation"></a>
 * **Grid Connection Set Representation**<br>
   (OSDU entity type **GridConnectionSetRepresentation** in group-type work-product-component) Description: _A list of cell (and optionally local face) connections in a grid._<br>
@@ -3400,8 +3408,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--WellboreReason](../../E-R/reference-data/WellboreReason.1.0.1.md)
 <a name="Wellbore-Trajectory"></a>
 * **Wellbore Trajectory**<br>
-  (OSDU entity type **WellboreTrajectory** in group-type work-product-component) Description: _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.3.0.md)
+  (OSDU entity type **WellboreTrajectory** in group-type work-product-component) Description: _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a directional or deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.4.0.md)
 <a name="Wellbore-Trajectory-Type"></a>
 * **Wellbore Trajectory Type**<br>
   (OSDU entity type **WellboreTrajectoryType** in group-type reference-data) Description: _Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted._<br>
