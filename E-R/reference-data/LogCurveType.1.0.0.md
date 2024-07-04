@@ -258,7 +258,7 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | Curves[].LogCurveTypeID | one |  |
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | Curves[].LogCurveTypeID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | Curves[].LogCurveTypeID | one |  |
-| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | Curves[].LogCurveTypeID | one |  |
+| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | Curves[].LogCurveTypeID | one | Deprecated |
 | Referred to by | [WellLogToolCode.1.0.0](WellLogToolCode.1.0.0.md) | LogCurveTypeIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

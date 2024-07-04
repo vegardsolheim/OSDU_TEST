@@ -36,11 +36,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "TopMeasuredDepth",
-        "BottomMeasuredDepth",
         "VerticalMeasurement.VerticalMeasurement",
-        "Curves[0].TopDepth",
-        "Curves[0].BaseDepth",
         "SeismicReferenceElevation.VerticalMeasurement"
       ]
     }
@@ -336,11 +332,9 @@
       }
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "WellLogClassID": "namespace:reference-data--WellLogClass:Petrophysical:",
     "WellLogTypeID": "namespace:reference-data--LogType:Raw:",
-    "TopMeasuredDepth": 12345.6,
-    "BottomMeasuredDepth": 12345.6,
-    "LogSource": "Example LogSource",
-    "LogVersion": "Example LogVersion",
+    "NullValue": "-999.25",
     "LogServiceDateInterval": {
       "StartDate": "2020-02-13T09:13:15.55Z",
       "EndDate": "2020-02-13T09:13:15.55Z"
@@ -366,15 +360,13 @@
         "CurveVersion": "Example CurveVersion",
         "CurveQuality": "Example CurveQuality",
         "InterpreterName": "Example InterpreterName",
+        "IsRegularlySampled": true,
         "IsProcessed": true,
-        "NullValue": true,
-        "Interpolate": true,
-        "TopDepth": 12345.6,
-        "BaseDepth": 12345.6,
+        "SamplingStart": 12345.6,
+        "SamplingStop": 12345.6,
         "DepthUnit": "namespace:reference-data--UnitOfMeasure:m:",
         "CurveUnit": "namespace:reference-data--UnitOfMeasure:m:",
         "Mnemonic": "PRES_HDRB.BAR",
-        "LogCurveTypeID": "namespace:reference-data--LogCurveType:BakerHughesInteq:A08A:",
         "LogCurveBusinessValueID": "namespace:reference-data--LogCurveBusinessValue:High:",
         "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Acoustic:",
         "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Acoustic%20Amplitude:",
@@ -383,16 +375,13 @@
         "CurveDescription": "CBL Adjustment Factor, Resistivity Inversion Selection, Detector 1 Barite Constant"
       }
     ],
-    "FrameIdentifier": "0",
+    "FrameIdentifier": "2",
+    "LogicalFileIdentifier": "3",
     "SamplingInterval": 0.0254,
     "ReferenceCurveID": "MD",
     "SamplingStart": 2500.0,
     "SamplingStop": 7500.0,
     "SamplingDomainTypeID": "namespace:reference-data--WellLogSamplingDomainType:Depth:",
-    "CompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "CandidateReferenceCurveIDs": [
-      "Example CandidateReferenceCurveIDs"
-    ],
     "ZeroTime": "2020-02-13T09:13:15.55Z",
     "SeismicReferenceElevation": {
       "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
@@ -413,6 +402,14 @@
     "WellLogAcquisitionID": "namespace:master-data--WellLogAcquisition:SomeUniqueWellLogAcquisitionID:",
     "WellLogProcessingIDs": [
       "namespace:work-product-component--WellLogProcessing:WellLogProcessing-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+    ],
+    "Remarks": [
+      {
+        "RemarkSequenceNumber": 1,
+        "Remark": "Example Remark",
+        "RemarkSource": "Example Remark Source",
+        "RemarkDate": "2020-02-13"
+      }
     ],
     "ExtensionProperties": {}
   }

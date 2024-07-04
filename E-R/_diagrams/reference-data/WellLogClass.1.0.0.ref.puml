@@ -29,6 +29,13 @@ package "WellLogClass Referenced-by View" <<rectangle>>
 class "<size:16>WellLogClass</size>" as WellLogClass <<reference-data>>
 left to right direction
 class "WellLogClass" <<reference-data>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellLog" <<work-product-component>> {
+WellLogClassID
+}
+}
+"WorkProductComponent" -->  "WellLogClass"
 abstract "AbstractCommonResources" <<Abstraction>>
 "WellLogClass" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

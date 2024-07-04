@@ -6511,7 +6511,8 @@
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
-    "data.Curves[]": "nested"
+    "data.Curves[]": "nested",
+    "data.Remarks[]": "flattened"
   },
   "osdu:wks:work-product-component--WellLogProcessing:1.0.0": {
     "data.Artefacts[]": "flattened",

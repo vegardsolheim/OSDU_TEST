@@ -38,11 +38,7 @@
       "propertyNames": [
         "ProjectSpecifications[0].ProjectSpecificationQuantity",
         "Parameters[0].DataQuantityParameter",
-        "VerticalMeasurement.VerticalMeasurement",
-        "LogRuns[].MinimumDepth",
-        "LogRuns[].MaximumDepth",
-        "LogRuns[].LogPasses[].MinimumDepth",
-        "LogRuns[].LogPasses[].MaximumDepth"
+        "VerticalMeasurement.VerticalMeasurement"
       ]
     }
   ],
@@ -328,10 +324,8 @@
         "ToolMnemonicIDs": [
           "namespace:reference-data--WellLogToolCode:BakerHughesInteq:3DEX:"
         ],
-        "MinimumDepth": 12345.6,
-        "MaximumDepth": 12345.6,
-        "StartTime": "2020-02-13T09:13:15.55Z",
-        "EndTime": "2020-02-13T09:13:15.55Z",
+        "SamplingStart": 12345.6,
+        "SamplingStop": 12345.6,
         "WellboreFluidTypeID": "namespace:reference-data--WellboreFluidType:Oil:",
         "ConveyanceMethodID": "namespace:reference-data--ConveyanceMethod:ElectricWirelineConveyed:",
         "SensorOffsetDocumentID": "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
@@ -353,10 +347,8 @@
             "SamplingInterval": 0.0254,
             "IsRegularSamplingInterval": true,
             "FlowingConditionID": "namespace:reference-data--WellLogFlowingCondition:NoFLow:",
-            "MinimumDepth": 12345.6,
-            "MaximumDepth": 12345.6,
-            "StartTime": 12345.6,
-            "EndTime": 12345.6,
+            "SamplingStart": 12345.6,
+            "SamplingStop": 12345.6,
             "WellboreFluidTypeID": "namespace:reference-data--WellboreFluidType:Oil:",
             "HoleTypeIDs": [
               "namespace:reference-data--WellLogHoleType:OpenHole:"

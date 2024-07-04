@@ -45,7 +45,6 @@ class "Field" <<master-data>>
 class "GeoPoliticalEntity" <<master-data>>
 "GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
 class "Organisation" <<master-data>>
-"WellLog" --> "1" "Organisation" : "CompanyID"
 abstract "NameAliases[]" <<nested array>>
 "WellLog" *-- "*" "NameAliases[]"
 "NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
@@ -94,7 +93,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.Curves[].LogCurveBusinessValueID" → LogCurveBusinessValue
 "data.Curves[].LogCurveFamilyID" → LogCurveFamily
 "data.Curves[].LogCurveMainFamilyID" → LogCurveMainFamily
-"data.Curves[].LogCurveTypeID" → LogCurveType
 ==
 "data.SamplingDomainTypeID" → WellLogSamplingDomainType
 ==
@@ -110,6 +108,7 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.VerticalMeasurement.VerticalMeasurementTypeID" → VerticalMeasurementType
 "data.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID" → UnitOfMeasure
 ==
+"data.WellLogClassID" → WellLogClass
 "data.WellLogTypeID" → LogType
 }
 "WellLog" .up.> "Reference Data Relationships"

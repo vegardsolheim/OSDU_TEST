@@ -158,6 +158,15 @@ Enter a meaningful description for WellLogClass.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# WellLogClass.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | WellLogClassID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # WellLogClass.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

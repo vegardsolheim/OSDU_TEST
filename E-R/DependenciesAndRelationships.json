@@ -63694,7 +63694,8 @@
       "AbstractCommonResources.1.0.0",
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractFacilityVerticalMeasurement.1.0.0"
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractRemark.1.0.0"
     ],
     "entity_name": "WellLog",
     "group": "work-product-component",
@@ -63732,6 +63733,13 @@
         "name": "WellboreID",
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellLogClassID",
+        "targetEntity": "WellLogClass",
+        "targetGroup": "reference-data",
         "type": "relation"
       },
       {
@@ -63788,6 +63796,7 @@
       },
       {
         "cardinality": "1",
+        "isDeprecated": true,
         "name": "Curves[].LogCurveTypeID",
         "targetEntity": "LogCurveType",
         "targetGroup": "reference-data",
@@ -63830,6 +63839,7 @@
       },
       {
         "cardinality": "1",
+        "isDeprecated": true,
         "name": "CompanyID",
         "targetEntity": "Organisation",
         "targetGroup": "master-data",
@@ -63855,6 +63865,13 @@
         "targetEntity": "WellLogProcessing",
         "targetGroup": "work-product-component",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

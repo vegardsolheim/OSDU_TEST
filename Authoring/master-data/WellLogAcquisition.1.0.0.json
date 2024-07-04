@@ -81,31 +81,17 @@
                   "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogToolCode:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                 }
               },
-              "MinimumDepth": {
+              "SamplingStart": {
                 "type": "number",
-                "title": "Minimum Depth",
-                "description": "The minimum depth of the log run.",
-                "x-osdu-frame-of-reference": "UOM:length"
+                "title": "Sampling Start",
+                "description": "The smallest value/first value of the log index for this log run.",
+                "x-osdu-frame-of-reference": "UOM"
               },
-              "MaximumDepth": {
+              "SamplingStop": {
                 "type": "number",
-                "title": "Maximum Depth",
-                "description": "The maximum depth of the log run.",
-                "x-osdu-frame-of-reference": "UOM:length"
-              },
-              "StartTime": {
-                "type": "string",
-                "title": "Start Time",
-                "description": "The start time of the log run.",
-                "format": "date-time",
-                "x-osdu-frame-of-reference": "DateTime"
-              },
-              "EndTime": {
-                "type": "string",
-                "title": "End Time",
-                "description": "The end time of the log run.",
-                "format": "date-time",
-                "x-osdu-frame-of-reference": "DateTime"
+                "title": "Sampling Stop",
+                "description": "The largest value/last value of the log index for this log run.",
+                "x-osdu-frame-of-reference": "UOM"
               },
               "WellboreFluidTypeID": {
                 "type": "string",
@@ -192,29 +178,17 @@
                       "description": "The flowing condition of the wellbore during the log acquisition e.g. Static or Dynamic",
                       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogFlowingCondition:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                     },
-                    "MinimumDepth": {
+                    "SamplingStart": {
                       "type": "number",
-                      "title": "Minimum Depth",
-                      "description": "The minimum depth of the log pass",
-                      "x-osdu-frame-of-reference": "UOM:length"
+                      "title": "Sampling Start",
+                      "description": "The smallest value/first value of the log index for this log pass.",
+                      "x-osdu-frame-of-reference": "UOM"
                     },
-                    "MaximumDepth": {
+                    "SamplingStop": {
                       "type": "number",
-                      "title": "Maximum Depth",
-                      "description": "The maximum depth of the log pass",
-                      "x-osdu-frame-of-reference": "UOM:length"
-                    },
-                    "StartTime": {
-                      "type": "number",
-                      "title": "Start Time",
-                      "description": "The start time of the log pass",
-                      "x-osdu-frame-of-reference": "DateTime"
-                    },
-                    "EndTime": {
-                      "type": "number",
-                      "title": "End Time",
-                      "description": "The end time of the log pass",
-                      "x-osdu-frame-of-reference": "DateTime"
+                      "title": "Sampling Stop",
+                      "description": "The largest value/last value of the log index for this log pass.",
+                      "x-osdu-frame-of-reference": "UOM"
                     },
                     "WellboreFluidTypeID": {
                       "type": "string",

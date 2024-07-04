@@ -358,7 +358,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | CompanyID | one |  |
 | Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | ServiceCompanyID | one | Deprecated |
-| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | CompanyID | one |  |
+| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | CompanyID | one | Deprecated |
 | Referred to by | [WellLogAcquisition.1.0.0](WellLogAcquisition.1.0.0.md) | LogRuns[].ContractorCompanyID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].OperatorID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].ServiceProviderID | one |  |
