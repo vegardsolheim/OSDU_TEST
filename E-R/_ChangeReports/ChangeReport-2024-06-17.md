@@ -1175,7 +1175,7 @@
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.1.0`](../work-product-component/WellboreTrajectory.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.2.0`](../work-product-component/WellboreTrajectory.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.3.0`](../work-product-component/WellboreTrajectory.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.4.0`](../work-product-component/WellboreTrajectory.1.4.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.4.0`](../work-product-component/WellboreTrajectory.1.4.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 
 # `work-product` Schemas
 
@@ -1206,4 +1206,4 @@
 |&rarr; [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1`](../work-product-component/UnsealedSurfaceFramework.1.3.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.3.0`](../work-product-component/WellboreIntervalSet.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.5.0`](../work-product-component/WellboreMarkerSet.1.5.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.4.0`](../work-product-component/WellboreTrajectory.1.4.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.4.0`](../work-product-component/WellboreTrajectory.1.4.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
