@@ -2,9 +2,11 @@
 
 [[_TOC_]]
 
-# Migration to `osdu:wks:reference-data--ReservoirType:1.0.0`
+# Migration to `osdu:wks:reference-data--ReservoirType:1.0.1`
 
-Content changes (schema unchanged) [osdu:wks:reference-data--ReservoirType:1.0.0](../../../E-R/reference-data/ReservoirType.1.0.0.md) are listed below.
+Changes between [osdu:wks:reference-data--ReservoirType:1.0.0](../../../E-R/reference-data/ReservoirType.1.0.0.md) and [osdu:wks:reference-data--ReservoirType:1.0.1](../../../E-R/reference-data/ReservoirType.1.0.1.md) are listed below.
+
+**_Please note_** that one of the deprecated values, `OilSandsDeposit`, cannot be upgraded automatically as the replacement requires contextual knowledge; the old value can be replaced by one of the following codes: `Conventional`, `Unconventional` or `Mineable`.
 
 [//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): No"
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
