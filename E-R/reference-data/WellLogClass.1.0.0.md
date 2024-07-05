@@ -11,7 +11,7 @@ Enter a meaningful description for WellLogClass.
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [WellLogClass.1.xlsx](../../ReferenceValues/Authoring/WellLogClass.1.xlsx)
+* Reference value workbook [WellLogClass.1.xlsx](../../ReferenceValues/Published/WellLogClass.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellLogClass.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLogClass.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogClass.1.0.0.json](../../Authoring/reference-data/WellLogClass.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogClass.1.0.0.json](../../Generated/reference-data/WellLogClass.1.0.0.json)
@@ -144,7 +144,7 @@ Enter a meaningful description for WellLogClass.
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellLogClass](../../ReferenceValues/Manifests/reference-data/OPEN/WellLogClass.1.json).
-* Link to the reference value workbook for &rarr; [WellLogClass.1.xlsx](../../ReferenceValues/Authoring/WellLogClass.1.xlsx).
+* Link to the reference value workbook for &rarr; [WellLogClass.1.xlsx](../../ReferenceValues/Published/WellLogClass.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellLogClass:`|Code|Name|Alias|Description|NameAlias|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
