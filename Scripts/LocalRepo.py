@@ -342,6 +342,133 @@ class LocalRepo(object):
     def __format_row(elements: list) -> str:
         return f"| {' | '.join(elements)} |"
 
+    def delete_schema(self, entity_version: str):
+        group_type = entity_version.split(Constants.SEPARATOR_UNESCAPED)[0]
+        base_name = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
+        all_items = Utility.find_files(root=Constants.SCHEMA_ROOT, search_expression=f'{base_name}.*')
+        if group_type == Constants.REFERENCE_DATA_GROUP_TYPE:
+            wb_name = '.'.join(base_name.split('.')[:-2])
+            all_items.extend(Utility.find_files(root=Constants.SCHEMA_ROOT,
+                                                search_expression=f'{wb_name}{Constants.EXCEL_EXTENSION}'))
+            all_items.extend(Utility.find_files(root=Constants.SCHEMA_ROOT,
+                                                search_expression=f'{wb_name}{Constants.JSON_EXTENSION}'))
+            s_name = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{base_name}'
+            all_items.extend(Utility.find_files(root=Constants.SCHEMA_ROOT,
+                                                search_expression=f'{s_name}.*'))
+        for item in all_items:
+            self.__remove_from_git_or_delete(item)
+
+    def rename_schema(self, from_entity_version: str, to_entity_version: str):
+        pass
+
+    def __remove_from_git_or_delete(self, path: str):
+        rel_path = Utility.get_relative_path(path, Constants.SCHEMA_ROOT)
+        for item in self.repo.index.entries.values():
+            if item.path == rel_path:
+                print(f'git remove {rel_path}')
+                self.repo.index.remove([rel_path])
+                os.remove(path)
+                return
+        print(f'file deletion: {path}')
+        os.remove(path)
+
+
+    def delete_schema(self, entity_version: str) -> str:
+        all_items, _ = self.__get_all_files_to_delete_or_rename(entity_version)
+        for item in all_items:
+            self.__remove_from_git_or_delete(item)
+        return 'Please re-run the complete schema generation.'
+
+    def __get_all_files_to_delete_or_rename(self, entity_version: str, rename_to='') -> Tuple[list[str], list[str]]:
+        group_type = entity_version.split(Constants.SEPARATOR_UNESCAPED)[0]
+        base_name = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
+        all_items = Utility.find_files(root=Constants.SCHEMA_ROOT, search_expression=f'{base_name}.*')
+        rename_tos = []
+        self.__get_all_from_to_arrays(all_items, rename_to, rename_tos)
+        if group_type == Constants.REFERENCE_DATA_GROUP_TYPE:
+            wb_name = '.'.join(base_name.split('.')[:-2])
+            wb_to = '.'.join((rename_to.split(Constants.SEPARATOR_UNESCAPED)[-1]).split('.')[:-2])
+            wbs = Utility.find_files(root=Constants.SCHEMA_ROOT,
+                                     search_expression=f'{wb_name}{Constants.EXCEL_EXTENSION}')
+            wbs.extend(Utility.find_files(root=Constants.SCHEMA_ROOT,
+                                          search_expression=f'{wb_name}{Constants.JSON_EXTENSION}'))
+            self.__get_all_from_to_arrays(wbs, wb_to, rename_tos)
+            all_items.extend(wbs)
+            s_name = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{base_name}'
+            schemas = Utility.find_files(root=Constants.SCHEMA_ROOT, search_expression=f'{s_name}.*')
+            s_name = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{rename_to.split(Constants.SEPARATOR_UNESCAPED)[-1]}'
+            self.__get_all_from_to_arrays(schemas, s_name, rename_tos)
+            all_items.extend(schemas)
+        return all_items, rename_tos
+
+    def rename_schema(self, from_entity_version: str, to_entity_version: str) -> str:
+        info = ''
+        all_items, all_rename_tos = self.__get_all_files_to_delete_or_rename(from_entity_version, to_entity_version)
+        for i, item in enumerate(all_items):
+            if msg := self.__rename_in_git_or_move(item, all_rename_tos[i]):
+                info += f'\n{msg}'
+        if info:
+            info = (f'Manual adjustments are required.\n\n{info}\n\n'
+                    f'After completion of these tasks, please re-run the complete schema generation.')
+        return info
+
+    @staticmethod
+    def __get_all_from_to_arrays(candidates: list[str], to_entity_name: str, rename_tos: list[str]):
+        if to_entity_name:
+            to_name_version = to_entity_name.split(Constants.SEPARATOR_UNESCAPED)[-1]
+            for candidate in candidates:
+                base_name = os.path.basename(candidate)
+                extension = os.path.splitext(base_name)[1]
+                dir_name = os.path.dirname(candidate)
+                rename_tos.append(str(os.path.join(dir_name, to_name_version + extension)))
+
+    def __remove_from_git_or_delete(self, path: str):
+        rel_path = Utility.get_relative_path(path, Constants.SCHEMA_ROOT)
+        for item in self.repo.index.entries.values():
+            if item.path == rel_path:
+                print(f'git remove {rel_path}')
+                self.repo.index.remove([rel_path])
+                os.remove(path)
+                return
+        print(f'file deletion: {path}')
+        os.remove(path)
+
+    def __rename_in_git_or_move(self, old_path: str, new_path: str) -> str:
+        old_rel_path = Utility.get_relative_path(old_path, Constants.SCHEMA_ROOT)
+        new_rel_path = Utility.get_relative_path(new_path, Constants.SCHEMA_ROOT)
+        for item in self.repo.index.entries.values():
+            if item.path == old_rel_path:
+                print(f'git mv {old_rel_path} to {new_rel_path}')
+                self.repo.index.remove([old_rel_path])
+                os.rename(old_path, new_path)
+                self.repo.index.add([new_path])
+                return self.__create_message(old_rel_path, new_rel_path)
+        print(f'file rename: {old_rel_path} to {new_rel_path}')
+        os.rename(old_path, new_path)
+        return ''
+
+    @staticmethod
+    def __create_message(old_rel_path: str, new_rel_path: str) -> str:
+        msg = ''
+        if new_rel_path.startswith(Constants.PROPOSALS_FOLDER[0]):
+            version = '.'.join(os.path.basename(os.path.splitext(new_rel_path)[0]).split('.')[-3:])
+            name = ('.'.join(os.path.basename(os.path.splitext(new_rel_path)[0]).split('.')[:-3])
+                    .replace(Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX, ''))
+            old_name = ('.'.join(os.path.basename(os.path.splitext(old_rel_path)[0]).split('.')[:-3])
+                    .replace(Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX, ''))
+            msg = (f'Please open the {new_rel_path} workbook and\n'
+                   f'1. update the main sheet with "{version}",\n'
+                   f'2. update cell A2 with "{version}",\n'
+                   f'3. update cell B2 with "{name}",\n'
+                   f'4. update cell C2 with "{Constants.camel_case_split_title(name)}",\n'
+                   f'5. check whether descriptions contain references to the old "{old_name}"')
+        elif new_rel_path.startswith(Constants.REFERENCE_VALUES) and new_rel_path.endswith(Constants.EXCEL_EXTENSION):
+            name = ('.'.join(os.path.basename(os.path.splitext(new_rel_path)[0]).split('.')[:-1])
+                    .replace(Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX, ''))
+            msg = (f'Please open the {new_rel_path} reference value workbook and\n'
+                   f'1. update the main sheet with "{name}"')
+        return msg
+
 
 class BranchStatusReport(object):
     def __init__(self, schema_repo_path: Union[str, None], ref_values_repo_path: str):

@@ -404,17 +404,24 @@ class ProposalSelector(wx.Dialog):
     VERSION_PATTERN = "^[0-9]+.[0-9]+.[0-9]+$"
     NEW_TYPE = 'NewType'
     UPD_TYPE = 'UpdateType'
+    RENAME_TYPE = 'RenameType'
+    DELETE_TYPE = 'DeleteType'
+    __SIZES = {NEW_TYPE: wx.Size(450, 150), DELETE_TYPE: wx.Size(450, 150),
+               UPD_TYPE: wx.Size(450, 180), RENAME_TYPE: wx.Size(450, 210)}
+    __TITLE = {NEW_TYPE: 'New Proposal Workbook Generation',
+               DELETE_TYPE: 'Delete a work-in-progress Proposal/Schema',
+               UPD_TYPE: 'Upgrade Proposal Workbook Generation',
+               RENAME_TYPE: 'Rename a work-in-progress Proposal/Schema'}
 
     def __init__(self, parent, dialog_type: str):
         self.dialog_type = dialog_type
-        title = 'New Proposal Workbook Generation' if dialog_type == self.NEW_TYPE \
-            else 'Upgrade Proposal Workbook Generation'
-        size = wx.Size(450, 150) if dialog_type == self.NEW_TYPE \
-            else wx.Size(450, 180)
+        size = ProposalSelector.__SIZES.get(dialog_type, wx.Size(450, 150))
+        title = ProposalSelector.__TITLE.get(dialog_type, 'Error: wrong dialog_type')
         super().__init__(parent=parent, title=title,
                          size=size,
                          style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
         self.entity_name_version = 'EntityName.1.0.0'
+        self.rename_to = 'RenameToEntityName.1.0.0'
         self.version = '.'.join(self.entity_name_version.split('.')[-3:])
         self.SetMinSize(size)
         self.panel = wx.Panel(self)
@@ -431,6 +438,7 @@ class ProposalSelector(wx.Dialog):
         # Group-type Combo
         bs0 = wx.BoxSizer(wx.HORIZONTAL)
         label_et = wx.StaticText(self.panel, label="Entity Name and Version:", style=wx.ALIGN_RIGHT)
+        self.std_color = label_et.GetForegroundColour()
         l_size = label_et.GetSize()
         label_gt = wx.StaticText(self.panel, label="Group Type:", style=wx.ALIGN_RIGHT, size=l_size)
         bs0.Add(label_gt, 1, wx.EXPAND | wx.ALL, 5)
@@ -462,6 +470,15 @@ class ProposalSelector(wx.Dialog):
             self.ver_txt_ctrl.Bind(wx.EVT_TEXT, self.__on_version_edit)
             bs2.Add(self.ver_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
             panel_sizer.Add(bs2, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        elif dialog_type == self.RENAME_TYPE:
+            label = wx.StaticText(self.panel, label="Rename to Version:", style=wx.ALIGN_RIGHT, size=l_size)
+            bs2 = wx.BoxSizer(wx.HORIZONTAL)
+            bs2.Add(label, 1, wx.EXPAND | wx.ALL, 5)
+            self.mv_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.rename_to, pos=wx.DefaultPosition,
+                                            style=wx.TE_DONTWRAP | wx.SUNKEN_BORDER | wx.TE_RICH)
+            self.mv_txt_ctrl.Bind(wx.EVT_TEXT, self.__on_text_edit)
+            bs2.Add(self.mv_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+            panel_sizer.Add(bs2, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
 
         self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
         self.panel.SetSizer(panel_sizer)
@@ -476,30 +493,63 @@ class ProposalSelector(wx.Dialog):
 
     def __on_text_edit(self, event):
         txt = event.EventObject.GetValue()
-        self.entity_name_version = txt
+        if event.EventObject == self.env_txt_ctrl:
+            self.entity_name_version = txt
+        else:
+            self.rename_to = txt
         self.__validate()
 
     def __validate(self):
         m = re.match(self.PATTERN, self.entity_name_version)
-        color = wx.RED if m is None else wx.BLACK
-        if color == wx.BLACK:
-            if self.dialog_type == self.NEW_TYPE:
-                color = wx.RED if self.__check_existence() else wx.BLACK
+        color = wx.RED if m is None else self.std_color
+        if color == self.std_color:
+            if self.dialog_type in [self.NEW_TYPE, self.DELETE_TYPE]:
+                color = wx.RED if self.__check_existence(self.entity_name_version) else self.std_color
             else:
-                color = wx.BLACK if self.__check_existence() else wx.RED
-        ok = color == wx.BLACK
+                color = self.std_color if self.__check_existence(self.entity_name_version) else wx.RED
+        ok = color == self.std_color
         self.env_txt_ctrl.SetForegroundColour(color)
-        if self.dialog_type == self.UPD_TYPE:
-            m = re.match(self.VERSION_PATTERN, self.version)
-            color = wx.RED if m is None else wx.BLACK
-            if color == wx.BLACK:
-                color = wx.BLACK if self.__validate_version() else wx.RED
-            self.ver_txt_ctrl.SetForegroundColour(color)
-            ok = ok and color == wx.BLACK
+        ok = self.__mode_specific_validate(ok)
         if ok:
             self.buttonOk.Enable()
         else:
             self.buttonOk.Disable()
+
+    def __mode_specific_validate(self, ok):
+        if self.dialog_type == self.UPD_TYPE:
+            m = re.match(self.VERSION_PATTERN, self.version)
+            color = wx.RED if m is None else self.std_color
+            if color == self.std_color:
+                color = self.std_color if self.__validate_version() else wx.RED
+            self.ver_txt_ctrl.SetForegroundColour(color)
+            ok = ok and color == self.std_color
+        elif self.dialog_type in [self.DELETE_TYPE, self.RENAME_TYPE]:
+            what = 'deleted' if self.dialog_type == self.DELETE_TYPE else 'renamed'
+            # check whether the type is work-in-progress
+            path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, self.group_type,
+                                    self.entity_name_version + Constants.JSON_EXTENSION))
+            if kind := Constants.path_to_kind(path):
+                published = SchemaInfo.is_in_remote(kind)
+                if published:
+                    Logger.log_error_or_warning(f'The type {self.entity_name_version} is already published '
+                                                f'and cannot be {what}.', immediate=True)
+                    color = wx.RED
+                else:
+                    color = self.std_color if ok else wx.RED
+                self.env_txt_ctrl.SetForegroundColour(color)
+                ok = ok and not published  # must not be published
+            if self.dialog_type == self.RENAME_TYPE:
+                exists = self.__check_existence(self.rename_to)
+                if exists:
+                    Logger.log_error_or_warning(f'The entity {self.rename_to} already exists and used.',
+                                                immediate=True)
+                    color = wx.RED
+                else:
+                    color = self.std_color
+                self.mv_txt_ctrl.SetForegroundColour(color)
+                ok = ok and not exists  # must not exist at all locally
+                print(f'Validating rename {self.entity_name_version} {self.rename_to}: {ok}')
+        return ok
 
     def __validate_version(self) -> bool:
         old_v = self.entity_name_version.split('.')[-3:]
@@ -524,10 +574,12 @@ class ProposalSelector(wx.Dialog):
         self.version = txt
         self.__validate()
 
-    def __check_existence(self) -> bool:
+    def __check_existence(self, entity_name_version) -> bool:
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
-        key = f'{self.group_type}{Constants.SEPARATOR_UNESCAPED}{self.entity_name_version}'
+        key = f'{self.group_type}{Constants.SEPARATOR_UNESCAPED}{entity_name_version}'
+        if self.dialog_type == self.DELETE_TYPE:
+            return key not in EntityDependencies.ENTITY_DEPENDENCIES.keys()
         return key in EntityDependencies.ENTITY_DEPENDENCIES.keys()
 
 
@@ -584,6 +636,7 @@ class OsduApp(wx.Frame):
             ok = NewMilestone.launch(self.panel, repo)
             if not ok:
                 exit('The next milestone type must be set. Exit')
+            SchemaInfo.load_remote_schema_status(repo.path)
 
     @staticmethod
     def on_windows() -> bool:
@@ -803,6 +856,18 @@ class OsduApp(wx.Frame):
         m_widget = options.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__update_proposal,
                                                f'Proposals menu "{label}"\n{c_hlp}')
+        options.AppendSeparator()
+        label = 'Delete a work-in-progress proposal/schema'
+        c_hlp = 'Delete a not yet published, work-in-progress proposal workbook and or schemas and documentation.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__delete_proposal,
+                                               f'Proposals menu "{label}"\n{c_hlp}')
+        label = 'Rename a work-in-progress proposal/schema'
+        c_hlp = 'Rename a not yet published, work-in-progress proposal workbook and or schemas and documentation.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__rename_proposal,
+                                               f'Proposals menu "{label}"\n{c_hlp}')
+
         menu_bar.Append(options, "&Proposals")
 
     def __setup_manifest_generator_options(self, menu_bar) -> dict:
@@ -1465,7 +1530,26 @@ class OsduApp(wx.Frame):
                        f'and save it before continuing with the schema generation.'
                 self.__error_message_popup(info)
             else:
-                print('Gave up creating a new proposal workbook')
+                Logger.log_error_or_warning('Gave up creating a new proposal workbook', immediate=True)
+
+    def __delete_proposal(self, mid):
+        with ProposalSelector(self.panel, ProposalSelector.DELETE_TYPE) as dlg:
+            if dlg.ShowModal() == wx.ID_OK:
+                entity_version = f'{dlg.group_type}{Constants.SEPARATOR_UNESCAPED}{dlg.entity_name_version}'
+                print(f'Ok selected for deletion: group-type: {entity_version}')
+                path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, dlg.group_type,
+                                        dlg.entity_name_version + Constants.JSON_EXTENSION))
+                kind = Constants.path_to_kind(path)
+                info = f'Preparing deletion of work-in-progress {kind}'
+                Logger.WIDGET.AppendText(info)
+                self.__error_message_popup(info)
+                self.schema_repo.delete_schema(entity_version)
+                if not EntityDependencies.ENTITY_DEPENDENCIES:
+                    EntityDependencies()
+                # the following removes renamed/deleted items
+                EntityDependencies.save_dependencies(EntityDependencies.ENTITY_DEPENDENCIES)
+            else:
+                Logger.log_error_or_warning('Gave up deleting a work-in-progress proposal/schema', immediate=True)
 
     def __update_proposal(self, mid):
         with ProposalSelector(self.panel, ProposalSelector.UPD_TYPE) as dlg:
@@ -1487,7 +1571,26 @@ class OsduApp(wx.Frame):
                        f'and save it before continuing with the schema generation.'
                 self.__error_message_popup(info)
             else:
-                print('Gave up incrementing a schema version')
+                Logger.log_error_or_warning('Gave up incrementing a schema version', immediate=True)
+
+    def __rename_proposal(self, mid):
+        with ProposalSelector(self.panel, ProposalSelector.RENAME_TYPE) as dlg:
+            if dlg.ShowModal() == wx.ID_OK:
+                src_ev = f'{dlg.group_type}{Constants.SEPARATOR_UNESCAPED}{dlg.entity_name_version}'
+                src_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, dlg.group_type,
+                                            dlg.entity_name_version + Constants.JSON_EXTENSION))
+                src_kind = Constants.path_to_kind(src_path)
+                trg_ev = f'{dlg.group_type}{Constants.SEPARATOR_UNESCAPED}{dlg.rename_to}'
+                trg_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, dlg.group_type,
+                                            dlg.rename_to + Constants.JSON_EXTENSION))
+                trg_kind = Constants.path_to_kind(trg_path)
+                print(f'Ok selected for renaming: group-type: {src_kind}  to {trg_path}')
+                info = f'Preparing rename of work-in-progress {src_kind} to {trg_kind}'
+                Logger.WIDGET.AppendText(info)
+                info = self.schema_repo.rename_schema(src_ev, trg_ev)
+                self.__error_message_popup(info)
+            else:
+                Logger.log_error_or_warning('Gave up renaming a work-in-progress proposal/schema', immediate=True)
 
     @staticmethod
     def __dependent_proposals_create_commands(in_args: Arguments):
