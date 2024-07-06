@@ -991,7 +991,7 @@ class ManifestGenerator(object):
         if community_ref_path:  # only if community repo is defined
             community = ReferenceCatalogs(community_ref_path)
             community.scan_and_compare()
-        Logger.report()
+        Logger.report(what='Reference Value Manifest Generation')
         RvConstants.SPELL.export()
         RvConstants.prn('Reference Value Manifest Generation Completed')
 

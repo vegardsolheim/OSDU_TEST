@@ -414,6 +414,7 @@ class ProposalSelector(wx.Dialog):
                RENAME_TYPE: 'Rename a work-in-progress Proposal/Schema'}
 
     def __init__(self, parent, dialog_type: str):
+        EntityDependencies.reset()  # we could see external changes like rollbacks
         self.dialog_type = dialog_type
         size = ProposalSelector.__SIZES.get(dialog_type, wx.Size(450, 150))
         title = ProposalSelector.__TITLE.get(dialog_type, 'Error: wrong dialog_type')
@@ -592,6 +593,7 @@ class OsduApp(wx.Frame):
         self.action_to_checkbox = {}
         self.widget_to_function = {}
         self.schema_repo_branch = None
+        self.__previous_branch = ''
         self.schema_branch_combo = None
         self.community = None
         self.milestone_sync_repo = None
@@ -1084,7 +1086,7 @@ class OsduApp(wx.Frame):
         Logger.reset()
         self.__start_and_finish_logging(start=True, message=message)
         menubar_function(mid)
-        Logger.report(report_spelling=False)
+        Logger.report(report_spelling=False, what=message)
         self.__start_and_finish_logging(start=False)
 
     @staticmethod
@@ -1142,8 +1144,9 @@ class OsduApp(wx.Frame):
         if start:
             self.__reset_and_start()
             if isinstance(Logger.WIDGET, wx.TextCtrl):
-                Logger.WIDGET.Clear()
-                Logger.WIDGET.AppendText(f'Started {self.__start_date.isoformat()}\n')
+                if self.schema_repo_branch != self.__previous_branch:
+                    Logger.WIDGET.Clear()
+                    self.__previous_branch = self.schema_repo_branch
         try:
             self.__execute_selected_steps()
         except FatalOsduComposerException as err:
@@ -1218,7 +1221,7 @@ class OsduApp(wx.Frame):
         #  done
         Progress.increment_guides_examples(finish=True)
         Logger.stage_info_pop()
-        Logger.report(report_spelling=False)
+        Logger.report(report_spelling=False, what='Guides/JSON Injection')
 
     def __run_schema_upgrades(self):
         Logger.stage_info_push('Schema Upgrade Configurations')
@@ -1230,7 +1233,7 @@ class OsduApp(wx.Frame):
         Logger.stage_info_pop()
         Logger.stage_info_push('Schema Upgrade Configuration Testing')
         SchemaUpgradeTester(configuration, not self.skip_md.GetValue() or self.force.GetValue())
-        Logger.report(report_spelling=False)
+        Logger.report(report_spelling=False, what='Schema Upgrade/Reverence Value Look-Up')
         Progress.increment_schema_upgrade(finish=True)
         Logger.stage_info_pop()
 
@@ -1356,8 +1359,10 @@ class OsduApp(wx.Frame):
             return
         if start:
             self.__start_date = datetime.datetime.now(tz=get_localzone())
-            Logger.WIDGET.Clear()
-            text = f'Started {datetime.datetime.now(tz=get_localzone()).isoformat()}\n'
+            if self.schema_repo_branch != self.__previous_branch:
+                Logger.WIDGET.Clear()
+                self.__previous_branch = self.schema_repo_branch
+            text = f'Started {datetime.datetime.now(tz=get_localzone()).isoformat(timespec="seconds")}\n'
             if message:
                 text = f'{text}{message}\n'
             Logger.WIDGET.AppendText(text)
@@ -1365,7 +1370,8 @@ class OsduApp(wx.Frame):
             current = datetime.datetime.now(tz=get_localzone())
             delta = current - self.__start_date
             status = 'Finished'
-            Logger.WIDGET.AppendText(f'\n\n{status} {datetime.datetime.now(tz=get_localzone()).isoformat()}, '
+            Logger.WIDGET.AppendText(f'\n\n{status} '
+                                     f'{current.isoformat(timespec="seconds")}, '
                                      f'runtime: {int(delta.total_seconds())} seconds\n')
 
     @staticmethod
