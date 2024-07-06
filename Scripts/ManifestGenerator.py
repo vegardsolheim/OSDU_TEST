@@ -1774,6 +1774,8 @@ class ManifestGenerator(object):
     @staticmethod
     def __compare_records(new_record, old_record):
         if isinstance(new_record, dict) and isinstance(old_record, dict):
+            if len(new_record) != len(old_record):
+                return False
             for key, value in new_record.items():
                 if key == RvConstants.DATA_SOURCE:
                     o_value = old_record.get(key, '')
