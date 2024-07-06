@@ -146,6 +146,7 @@ class EntityDomainAssignments(object):
         self.__domain_assignments = {}
         self.__header = {}
         self.__columns = {}
+        EntityDependencies.reset()
         self.__active_entities = EntityDependencies.list_active_entities()
         self.__active_entities_list = []
         for g_t in self.__active_entities:
