@@ -68,7 +68,9 @@ class "Well" <<master-data>>
 "SeismicReferenceElevation" --> "1" "Well" : "VerticalReferenceEntityID"
 "VerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
 class "WellLogAcquisition" <<master-data>>
-"WellLog" --> "1" "WellLogAcquisition" : "WellLogAcquisitionID"
+abstract "WellLogAcquisitionDetails" <<nested>>
+"WellLog" *-- "1" "WellLogAcquisitionDetails"
+"WellLogAcquisitionDetails" --> "1" "WellLogAcquisition" : "WellLogAcquisitionID"
 class "Wellbore" <<master-data>>
 "SeismicReferenceElevation" --> "1" "Wellbore" : "VerticalReferenceEntityID"
 "VerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"

@@ -63854,7 +63854,7 @@
       },
       {
         "cardinality": "1",
-        "name": "WellLogAcquisitionID",
+        "name": "WellLogAcquisitionDetails.WellLogAcquisitionID",
         "targetEntity": "WellLogAcquisition",
         "targetGroup": "master-data",
         "type": "relation"

@@ -132,7 +132,7 @@
               "items": {
                 "type": "object",
                 "title": "LogRuns",
-                "description": "LogRuns",
+                "description": "A log run identifies a single series of combinable logging tools that are entered into the wellbore below the reference depth (e.g. KB, the).",
                 "properties": {
                   "LogRunID": {
                     "type": "string",
@@ -219,7 +219,7 @@
                   "ContractorCompanyID": {
                     "type": "string",
                     "title": "ContractorCompanyID",
-                    "description": "The relationship to a service or contractor organisation, typically the producer or logging contractor for this particular and identifiable Log Run. \nOnly populate this property if a particular and identifiable Log Run has a different or specifically identifiable service or contracting company to the Well Log Acquisition project activity as a whole. \nThe overall contracting company is captured under the `Project.Contractors[]` array. This `Project.Contractors[]` array can capture all Contractors associated with the overall Well Log Acquisition project activity, but can not be associated to a specific Log Run.",
+                    "description": "The relationship to a service or contractor organisation, typically the producer or logging contractor for this particular and identifiable Log Run. Typically this is the same as the overall well log acquisition.\nOnly populate this property if a particular and identifiable Log Run has a different or specifically identifiable service or contracting company to the Well Log Acquisition project as a whole. \nThe overall contracting company is captured under the `Project.Contractors[]` array. This `Project.Contractors[]` array can capture all Contractors associated with the overall Well Log Acquisition project activity, but can not be associated to a specific Log Run.",
                     "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
@@ -249,7 +249,7 @@
                     "items": {
                       "type": "object",
                       "title": "LogPasses",
-                      "description": "LogPasses",
+                      "description": "A log pass identifies a single acquisition event or job.  A log run my contain one or multiple log passes.",
                       "properties": {
                         "LogPassID": {
                           "type": "string"
@@ -328,7 +328,7 @@
                         "WellboreFluidTypeID": {
                           "type": "string",
                           "title": "Wellbore Fluid Type ID",
-                          "description": "The type of fluid in the wellbore at time of logging  this log pass e.g. oil based mud, water based mud, water.\nOnly populate this wellbore fluid if it is different to the wellbore fluid identified in the log run.",
+                          "description": "The type of fluid in the wellbore at time of acquisition of the log pass e.g. oil based mud, water based mud, water.\nOnly populate if it is different to the wellbore fluid identified in the log run.",
                           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                           "x-osdu-relationship": [
                             {

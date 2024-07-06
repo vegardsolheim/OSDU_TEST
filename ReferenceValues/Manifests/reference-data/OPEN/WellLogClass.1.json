@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--WellLogClass:Petrophysical",
+      "id": "{{NAMESPACE}}:reference-data--WellLogClass:PetrophysicalLogs",
       "kind": "osdu:wks:reference-data--WellLogClass:1.0.0",
       "acl": {
         "owners": [
@@ -21,22 +21,22 @@
         ]
       },
       "data": {
-        "Name": "Petrophysical",
+        "Name": "PetrophysicalLogs",
         "NameAlias": [
           {
-            "AliasName": "Petrophysical Evaluation"
+            "AliasName": "PetrophysicalEvaluation"
           }
         ],
-        "ID": "Petrophysical",
+        "ID": "PetrophysicalLogs",
         "Description": "Petrophysical logs provide information on the rock and fluid properties in the vicinity of the wellbore, supporting reservoir characterization. Examples include resistivity, density, neutron, acoustic and image logs.",
-        "Code": "Petrophysical",
+        "Code": "PetrophysicalLogs",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.",
-        "CommitDate": "2024-06-30T03:22:32+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellLogClass.1.xlsx; commit SHA 23ca665b.",
+        "CommitDate": "2024-07-05T08:08:28+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellLogClass:Production",
+      "id": "{{NAMESPACE}}:reference-data--WellLogClass:ProductionLogs",
       "kind": "osdu:wks:reference-data--WellLogClass:1.0.0",
       "acl": {
         "owners": [
@@ -55,17 +55,17 @@
         ]
       },
       "data": {
-        "Name": "Production",
-        "ID": "Production",
+        "Name": "ProductionLogs",
+        "ID": "ProductionLogs",
         "Description": "Production logs are obtained for monitoring and analyzing well performance during production. They typically include data on flow rates, pressure differentials, fluid properties, and temperature profiles to support and optimize production strategies.",
-        "Code": "Production",
+        "Code": "ProductionLogs",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.",
-        "CommitDate": "2024-06-30T03:22:32+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellLogClass.1.xlsx; commit SHA 4b29a511.",
+        "CommitDate": "2024-07-05T07:38:16+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellLogClass:Mud",
+      "id": "{{NAMESPACE}}:reference-data--WellLogClass:MudLogs",
       "kind": "osdu:wks:reference-data--WellLogClass:1.0.0",
       "acl": {
         "owners": [
@@ -84,22 +84,17 @@
         ]
       },
       "data": {
-        "Name": "Mud",
-        "NameAlias": [
-          {
-            "AliasName": "Mud Logging"
-          }
-        ],
-        "ID": "Mud",
-        "Description": "Mud logs analyze drilling mud and cuttings from the wellbore to provide information on lithology, hydrocarbon shows, formation pressures, and drilling hazards. They typically aid in decisions related to wellbore stability and safety.",
-        "Code": "Mud",
+        "Name": "MudLogs",
+        "ID": "MudLogs",
+        "Description": "Mud logs analyze drilling mud and cuttings from the wellbore to provide information on lithology, hydrocarbon shows, and drilling hazards. They typically aid in decisions related to wellbore stability and safety.",
+        "Code": "MudLogs",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.",
-        "CommitDate": "2024-06-30T03:22:32+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellLogClass.1.xlsx; commit SHA 4b29a511.",
+        "CommitDate": "2024-07-05T07:38:16+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellLogClass:FormationPressure",
+      "id": "{{NAMESPACE}}:reference-data--WellLogClass:FormationPressures",
       "kind": "osdu:wks:reference-data--WellLogClass:1.0.0",
       "acl": {
         "owners": [
@@ -118,22 +113,22 @@
         ]
       },
       "data": {
-        "Name": "FormationPressure",
+        "Name": "FormationPressures",
         "NameAlias": [
           {
             "AliasName": "Pressures"
           }
         ],
-        "ID": "FormationPressure",
+        "ID": "FormationPressures",
         "Description": "Formation Pressure logs specifically measure downhole formation pressures in the vicinity of the wellbore.",
-        "Code": "Pressure",
+        "Code": "FormationPressures",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.",
-        "CommitDate": "2024-06-30T03:22:32+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellLogClass.1.xlsx; commit SHA 4b29a511.",
+        "CommitDate": "2024-07-05T07:38:16+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellLogClass:Drilling",
+      "id": "{{NAMESPACE}}:reference-data--WellLogClass:DrillingLogs",
       "kind": "osdu:wks:reference-data--WellLogClass:1.0.0",
       "acl": {
         "owners": [
@@ -152,13 +147,13 @@
         ]
       },
       "data": {
-        "Name": "Drilling",
-        "ID": "Drilling",
+        "Name": "DrillingLogs",
+        "ID": "DrillingLogs",
         "Description": "Drilling logs monitor wellbore drilling parameters such as rate of penetration, weight on bit, and drilling fluid properties. They include drilling dynamics and vibrations.",
-        "Code": "Drilling",
+        "Code": "DrillingLogs",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/WellLogClass.1.xlsx; commit SHA a4da72fe.",
-        "CommitDate": "2024-06-30T03:22:32+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellLogClass.1.xlsx; commit SHA 4b29a511.",
+        "CommitDate": "2024-07-05T07:38:16+00:00"
       }
     }
   ]
