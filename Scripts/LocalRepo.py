@@ -414,7 +414,10 @@ class LocalRepo(object):
             to_name_version = to_entity_name.split(Constants.SEPARATOR_UNESCAPED)[-1]
             for candidate in candidates:
                 base_name = os.path.basename(candidate)
-                extension = os.path.splitext(base_name)[1]
+                if candidate.endswith('.ref.png') or candidate.endswith('.ref.puml'):
+                    extension = '.' + '.'.join(candidate.split('.')[-2:])
+                else:
+                    extension = os.path.splitext(base_name)[1]
                 dir_name = os.path.dirname(candidate)
                 rename_tos.append(str(os.path.join(dir_name, to_name_version + extension)))
 
