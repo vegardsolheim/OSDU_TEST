@@ -180,6 +180,7 @@ class HintsDialog(wx.Dialog):
 
 class LocalRepoSelector(wx.Dialog):
     """A selector for local git repos (git clones) for all repos required for milestone publishing."""
+
     def __init__(self, parent: wx.Panel, local_clone_setup: LocalRepoSetup):
         self.__clones = local_clone_setup.clones
         title = 'Local git Repos required to create a Milestone'
@@ -476,7 +477,7 @@ class ProposalSelector(wx.Dialog):
             bs2 = wx.BoxSizer(wx.HORIZONTAL)
             bs2.Add(label, 1, wx.EXPAND | wx.ALL, 5)
             self.mv_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.rename_to, pos=wx.DefaultPosition,
-                                            style=wx.TE_DONTWRAP | wx.SUNKEN_BORDER | wx.TE_RICH)
+                                           style=wx.TE_DONTWRAP | wx.SUNKEN_BORDER | wx.TE_RICH)
             self.mv_txt_ctrl.Bind(wx.EVT_TEXT, self.__on_text_edit)
             bs2.Add(self.mv_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
             panel_sizer.Add(bs2, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
@@ -561,13 +562,13 @@ class ProposalSelector(wx.Dialog):
             if not v.isdigit() or not new_v[i].isdigit():
                 return False
         return (
-            int(old_v[0]) < int(new_v[0])
-            or (int(old_v[0]) == int(new_v[0]) and int(old_v[1]) < int(new_v[1]))
-            or (
-                int(old_v[0]) == int(new_v[0])
-                and int(old_v[1]) == int(new_v[1])
-                and int(old_v[2]) < int(new_v[2])
-            )
+                int(old_v[0]) < int(new_v[0])
+                or (int(old_v[0]) == int(new_v[0]) and int(old_v[1]) < int(new_v[1]))
+                or (
+                        int(old_v[0]) == int(new_v[0])
+                        and int(old_v[1]) == int(new_v[1])
+                        and int(old_v[2]) < int(new_v[2])
+                )
         )
 
     def __on_version_edit(self, event):
@@ -644,10 +645,17 @@ class OsduApp(wx.Frame):
     def on_windows() -> bool:
         return os.name == 'nt'
 
-    def __error_message_popup(self, msg: str):
-        with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
-            message.ShowModal()
+    def __info_error_message_popup(self, msg: str, yes_no=False) -> bool:
+        if msg.strip().endswith('?'):
+            icon = wx.ICON_QUESTION
+        else:
+            icon = wx.ICON_ERROR if msg.startswith('Error') or msg.startswith('Fatal Error') else wx.ICON_INFORMATION
+        ctrl = wx.CANCEL | wx.YES | wx.NO if yes_no else wx.OK
+        with wx.GenericMessageDialog(self, msg, style=icon | ctrl) as message:
+            selected = message.ShowModal()
+            result = selected == wx.ID_OK | wx.ID_YES
         Logger.log_error_or_warning(msg)
+        return result
 
     def __compose_btn(self) -> wx.Size:
         bs = wx.BoxSizer(wx.HORIZONTAL)
@@ -1024,7 +1032,7 @@ class OsduApp(wx.Frame):
     def __branch_dirty_error(self):
         msg = (f'Error:\n\nThe current branch "{self.schema_repo_branch}" contains uncommitted changes.\n'
                f'Please commit or shelve the changes before changing branch.')
-        self.__error_message_popup(msg)
+        self.__info_error_message_popup(msg)
 
     def __set_branch(self, cid: int, branch: str):
         if cid != self._schema_repo_sid:
@@ -1043,13 +1051,13 @@ class OsduApp(wx.Frame):
     def __try_set_branch(self, repo_path: Union[str, None], branch: str) -> bool:
         repo = LocalRepo(repo_path)
         if branch not in repo.repo.heads:
-            self.__error_message_popup(f'Error: Branch {branch} no longer exists')
+            self.__info_error_message_popup(f'Error: Branch {branch} no longer exists')
             return False
         try:
             br = repo.repo.heads[branch]
             br.checkout()
         except GitCommandError as err:
-            self.__error_message_popup(f'Error: GitLab Error\n{str(err)}')
+            self.__info_error_message_popup(f'Error: GitLab Error\n{str(err)}')
             return False
         return True
 
@@ -1065,6 +1073,9 @@ class OsduApp(wx.Frame):
                 lines = self.logs.GetValue().split('\n')
                 with open(pathname, 'w') as file:
                     file.writelines('\n'.join(lines))
+                if self.__info_error_message_popup(msg='Do you want to clear the Error and Warning Message Area?',
+                                                   yes_no=True):
+                    self.logs.Clear()
             except IOError:
                 wx.LogError(f"Cannot open file '{pathname}'.")
 
@@ -1077,7 +1088,7 @@ class OsduApp(wx.Frame):
             try:
                 self.__execute_menubar_function(mid)
             except FatalOsduComposerException as err:
-                self.__error_message_popup(f'Fatal Error\n{str(err)}')
+                self.__info_error_message_popup(f'Fatal Error\n{str(err)}')
         else:
             Logger.log_error_or_warning('Error: Could not figure out which function to execute.')
 
@@ -1119,7 +1130,7 @@ class OsduApp(wx.Frame):
                 except git.InvalidGitRepositoryError as err:
                     msg = f'Error: GitLab error:\n{str(err)}'
             if msg is not None:
-                self.__error_message_popup(msg)
+                self.__info_error_message_popup(msg)
 
     def __initialize_milestone_sync_repo(self, repo_name: str, local_repo_setup: LocalRepoSetup):
         pathname = local_repo_setup.clones[repo_name].path
@@ -1150,7 +1161,7 @@ class OsduApp(wx.Frame):
         try:
             self.__execute_selected_steps()
         except FatalOsduComposerException as err:
-            self.__error_message_popup(f'Fatal Error\n{str(err)}')
+            self.__info_error_message_popup(f'Fatal Error\n{str(err)}')
         self.__start_and_finish_logging(start=False)
 
     def __update_action_checkboxes(self):
@@ -1408,8 +1419,8 @@ class OsduApp(wx.Frame):
                     if not clone.defined:
                         missing.append(f'"{clone.name}"')
                 missing_lst = ', '.join(missing)
-                self.__error_message_popup(f'Error: All local git repositories must be defined.\n'
-                                           f'Please clone the missing repositories {missing_lst}.')
+                self.__info_error_message_popup(f'Error: All local git repositories must be defined.\n'
+                                                f'Please clone the missing repositories {missing_lst}.')
                 return
         self.__sync_schema_service_resources(mid, local_repo_setup)
         self.__sync_dd_mirror_milestone(mid, local_repo_setup)
@@ -1439,7 +1450,7 @@ class OsduApp(wx.Frame):
         if self.__make_all_reference_value_workbook(mid, write_file=False):
             msg = (f'Error: {Constants.ALL_REFERENCE_VALUES_WB} and/or {Constants.ALL_ENTITIES_PROPERTIES_WB} '
                    f'must be regenerated and committed.')
-            self.__error_message_popup(msg)
+            self.__info_error_message_popup(msg)
             self.milestone_sync_repo.checkout_previous_local_branch(local_repo)
             return
         if self.__preferred_schema_version_update_required():
@@ -1466,7 +1477,7 @@ class OsduApp(wx.Frame):
         if psv.update_required:
             msg = (f'Error: The {os.path.basename(psv.PREFERRED_SCHEMA_VERSION_WORKBOOK)} must be updated first, '
                    f'committed, followed by re-generating Reference Value manifests.')
-            self.__error_message_popup(msg)
+            self.__info_error_message_popup(msg)
         return psv.update_required
 
     def __set_generate_all_options(self):
@@ -1534,7 +1545,7 @@ class OsduApp(wx.Frame):
                 gt = os.path.basename(os.path.dirname(pg.workbook_path))
                 info = f'Please open the workbook {fn}\nin folder {gt}\n' \
                        f'and save it before continuing with the schema generation.'
-                self.__error_message_popup(info)
+                self.__info_error_message_popup(info)
             else:
                 Logger.log_error_or_warning('Gave up creating a new proposal workbook', immediate=True)
 
@@ -1549,7 +1560,7 @@ class OsduApp(wx.Frame):
                 info = f'Deletion of work-in-progress {kind}'
                 Logger.log_error_or_warning(info, immediate=True)
                 info = info + '\n' + self.schema_repo.delete_schema(entity_version)
-                self.__error_message_popup(info)
+                self.__info_error_message_popup(info)
                 self.__clean_dependencies()
             else:
                 Logger.log_error_or_warning('Gave up deleting a work-in-progress proposal/schema', immediate=True)
@@ -1572,7 +1583,7 @@ class OsduApp(wx.Frame):
                       f'new version {dlg.version}')
                 info = f'Please open the workbook {fn}\nin folder {gt}\n' \
                        f'and save it before continuing with the schema generation.'
-                self.__error_message_popup(info)
+                self.__info_error_message_popup(info)
             else:
                 Logger.log_error_or_warning('Gave up incrementing a schema version', immediate=True)
 
@@ -1592,7 +1603,7 @@ class OsduApp(wx.Frame):
                 Logger.WIDGET.AppendText(info)
                 info = self.schema_repo.rename_schema(src_ev, trg_ev)
                 self.__clean_dependencies()
-                self.__error_message_popup(info)
+                self.__info_error_message_popup(info)
             else:
                 Logger.log_error_or_warning('Gave up renaming a work-in-progress proposal/schema', immediate=True)
 
