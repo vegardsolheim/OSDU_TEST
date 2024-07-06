@@ -342,24 +342,21 @@ class LocalRepo(object):
     def __format_row(elements: list) -> str:
         return f"| {' | '.join(elements)} |"
 
-    def delete_schema(self, entity_version: str):
-        group_type = entity_version.split(Constants.SEPARATOR_UNESCAPED)[0]
-        base_name = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
-        all_items = Utility.find_files(root=Constants.SCHEMA_ROOT, search_expression=f'{base_name}.*')
-        if group_type == Constants.REFERENCE_DATA_GROUP_TYPE:
-            wb_name = '.'.join(base_name.split('.')[:-2])
-            all_items.extend(Utility.find_files(root=Constants.SCHEMA_ROOT,
-                                                search_expression=f'{wb_name}{Constants.EXCEL_EXTENSION}'))
-            all_items.extend(Utility.find_files(root=Constants.SCHEMA_ROOT,
-                                                search_expression=f'{wb_name}{Constants.JSON_EXTENSION}'))
-            s_name = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{base_name}'
-            all_items.extend(Utility.find_files(root=Constants.SCHEMA_ROOT,
-                                                search_expression=f'{s_name}.*'))
-        for item in all_items:
-            self.__remove_from_git_or_delete(item)
-
-    def rename_schema(self, from_entity_version: str, to_entity_version: str):
-        pass
+    # def delete_schema(self, entity_version: str):
+    #     group_type = entity_version.split(Constants.SEPARATOR_UNESCAPED)[0]
+    #     base_name = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
+    #     all_items = Utility.find_files(root=Constants.SCHEMA_ROOT, search_expression=f'{base_name}.*')
+    #     if group_type == Constants.REFERENCE_DATA_GROUP_TYPE:
+    #         wb_name = '.'.join(base_name.split('.')[:-2])
+    #         all_items.extend(Utility.find_files(root=Constants.SCHEMA_ROOT,
+    #                                             search_expression=f'{wb_name}{Constants.EXCEL_EXTENSION}'))
+    #         all_items.extend(Utility.find_files(root=Constants.SCHEMA_ROOT,
+    #                                             search_expression=f'{wb_name}{Constants.JSON_EXTENSION}'))
+    #         s_name = f'{Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX}{base_name}'
+    #         all_items.extend(Utility.find_files(root=Constants.SCHEMA_ROOT,
+    #                                             search_expression=f'{s_name}.*'))
+    #     for item in all_items:
+    #         self.__remove_from_git_or_delete(item)
 
     def __remove_from_git_or_delete(self, path: str):
         rel_path = Utility.get_relative_path(path, Constants.SCHEMA_ROOT)
@@ -371,7 +368,6 @@ class LocalRepo(object):
                 return
         print(f'file deletion: {path}')
         os.remove(path)
-
 
     def delete_schema(self, entity_version: str) -> str:
         all_items, _ = self.__get_all_files_to_delete_or_rename(entity_version)
@@ -421,17 +417,6 @@ class LocalRepo(object):
                 extension = os.path.splitext(base_name)[1]
                 dir_name = os.path.dirname(candidate)
                 rename_tos.append(str(os.path.join(dir_name, to_name_version + extension)))
-
-    def __remove_from_git_or_delete(self, path: str):
-        rel_path = Utility.get_relative_path(path, Constants.SCHEMA_ROOT)
-        for item in self.repo.index.entries.values():
-            if item.path == rel_path:
-                print(f'git remove {rel_path}')
-                self.repo.index.remove([rel_path])
-                os.remove(path)
-                return
-        print(f'file deletion: {path}')
-        os.remove(path)
 
     def __rename_in_git_or_move(self, old_path: str, new_path: str) -> str:
         old_rel_path = Utility.get_relative_path(old_path, Constants.SCHEMA_ROOT)

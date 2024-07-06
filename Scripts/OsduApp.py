@@ -545,10 +545,10 @@ class ProposalSelector(wx.Dialog):
                                                 immediate=True)
                     color = wx.RED
                 else:
-                    color = self.std_color
+                    m = re.match(self.PATTERN, self.rename_to)
+                    color = wx.RED if m is None else self.std_color
                 self.mv_txt_ctrl.SetForegroundColour(color)
-                ok = ok and not exists  # must not exist at all locally
-                print(f'Validating rename {self.entity_name_version} {self.rename_to}: {ok}')
+                ok = ok and not exists and color != wx.RED  # must not exist at all locally
         return ok
 
     def __validate_version(self) -> bool:
@@ -1540,14 +1540,11 @@ class OsduApp(wx.Frame):
                 path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, dlg.group_type,
                                         dlg.entity_name_version + Constants.JSON_EXTENSION))
                 kind = Constants.path_to_kind(path)
-                info = f'Preparing deletion of work-in-progress {kind}'
-                Logger.WIDGET.AppendText(info)
+                info = f'Deletion of work-in-progress {kind}'
+                Logger.log_error_or_warning(info, immediate=True)
+                info = info + '\n' + self.schema_repo.delete_schema(entity_version)
                 self.__error_message_popup(info)
-                self.schema_repo.delete_schema(entity_version)
-                if not EntityDependencies.ENTITY_DEPENDENCIES:
-                    EntityDependencies()
-                # the following removes renamed/deleted items
-                EntityDependencies.save_dependencies(EntityDependencies.ENTITY_DEPENDENCIES)
+                self.__clean_dependencies()
             else:
                 Logger.log_error_or_warning('Gave up deleting a work-in-progress proposal/schema', immediate=True)
 
@@ -1588,9 +1585,17 @@ class OsduApp(wx.Frame):
                 info = f'Preparing rename of work-in-progress {src_kind} to {trg_kind}'
                 Logger.WIDGET.AppendText(info)
                 info = self.schema_repo.rename_schema(src_ev, trg_ev)
+                self.__clean_dependencies()
                 self.__error_message_popup(info)
             else:
                 Logger.log_error_or_warning('Gave up renaming a work-in-progress proposal/schema', immediate=True)
+
+    @staticmethod
+    def __clean_dependencies():
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        # the following removes renamed/deleted items
+        EntityDependencies.save_dependencies(EntityDependencies.ENTITY_DEPENDENCIES)
 
     @staticmethod
     def __dependent_proposals_create_commands(in_args: Arguments):
