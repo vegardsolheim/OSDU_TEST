@@ -15,6 +15,7 @@ A well log acquisition project includes the mobilization of resources i.e. finan
 * Link to &rarr; [Generated Schema WellLogAcquisition.1.0.0.json](../../Generated/master-data/WellLogAcquisition.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource WellLogAcquisition.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/WellLogAcquisition.1.0.0.json)
 * Link to &rarr; [Example Record WellLogAcquisition.1.0.0.json](../../Examples/master-data/WellLogAcquisition.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
