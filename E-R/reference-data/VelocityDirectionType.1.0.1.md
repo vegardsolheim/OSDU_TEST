@@ -139,9 +139,9 @@ The assumed direction of the stacking geometry in a velocity model.
 
 |`id` with prefix `namespace:reference-data--VelocityDirectionType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|DipAzimuth|DipAzimuth|Dip-Azimuth|-|The velocity follows the Dip-Azimuth direction|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T21:52:33+00:00|
-|Horizontal|Horizontal|Horizontal|-|The velocity follows the horizontal direction|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T21:52:33+00:00|
-|Vertical|Vertical|Vertical|-|The velocity follows the vertical direction|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-18T21:52:33+00:00|
+|DipAzimuth|DipAzimuth|Dip-Azimuth|-|The velocity follows the Dip-Azimuth direction|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-05-14T15:07:57+00:00|
+|Horizontal|Horizontal|Horizontal|-|The velocity follows the horizontal direction|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-05-14T15:07:57+00:00|
+|Vertical|Vertical|Vertical|-|The velocity follows the vertical direction|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-05-14T15:07:57+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

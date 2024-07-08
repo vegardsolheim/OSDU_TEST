@@ -681,6 +681,7 @@
   "osdu:wks:reference-data--ReservoirStatusType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ReservoirTrappingMechanismType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ReservoirType:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--ReservoirType:1.0.1": "PUBLISHED",
   "osdu:wks:reference-data--ResourceCurationStatus:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0": "PUBLISHED",

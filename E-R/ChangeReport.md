@@ -2066,3 +2066,11 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
        fragment, [AbstractLocationUncertainty:1.0.0](./abstract/AbstractLocationUncertainty.1.0.0.md), adding
        a `LocationUncertainty` object. The changes are
        documented [here](../Guides/MigrationGuides/M24.2/master-data--Well.1.3.0.md).
+6. **Reference Data**
+    1. PPDM took over governance of ReservoirType, causing the
+       patch [reference-data--ReservoirType:1.0.1](./reference-data/ReservoirType.1.0.1.md) changing the description and
+       governance organisation.
+    2. The reference value content for ReservoirType is now governed by PPDM
+       with [changes detailed in the migration page](../Guides/MigrationGuides/M24.2/reference-data--ReservoirType.1.0.0.md).
+       PPDM deprecated code `OilSandsDeposit`, however, with ambiguous supersession: Conventional, Unconventional or
+       Mineable.

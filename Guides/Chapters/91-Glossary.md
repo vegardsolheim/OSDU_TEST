@@ -2233,8 +2233,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--ReservoirTrappingMechanismType](../../E-R/reference-data/ReservoirTrappingMechanismType.1.0.0.md)
 <a name="Reservoir-Type"></a>
 * **Reservoir Type**<br>
-  (OSDU entity type **ReservoirType** in group-type reference-data) Description: _The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirType](../../E-R/reference-data/ReservoirType.1.0.0.md)
+  (OSDU entity type **ReservoirType** in group-type reference-data) Description: _A general kind of reservoir based on the business or technical requirement._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirType](../../E-R/reference-data/ReservoirType.1.0.1.md)
 <a name="Resource-Curation-Status"></a>
 * **Resource Curation Status**<br>
   (OSDU entity type **ResourceCurationStatus** in group-type reference-data) Description: _Used to describe the resource curation statuses._<br>

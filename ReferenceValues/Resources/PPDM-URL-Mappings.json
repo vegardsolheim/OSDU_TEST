@@ -93,6 +93,9 @@
   "QuantitativeAccuracyBand.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative_Accuracy_Band"
   ],
+  "ReservoirType.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reservoir_Type"
+  ],
   "SampleOrientationType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Sample_Orientation_Type"
   ],

@@ -687,6 +687,9 @@
   "osdu:wks:reference-data--ReservoirSegmentType:1.0.1": [
     "osdu:wks:reference-data--ReservoirSegmentType:1.0.0"
   ],
+  "osdu:wks:reference-data--ReservoirType:1.0.1": [
+    "osdu:wks:reference-data--ReservoirType:1.0.0"
+  ],
   "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1": [
     "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0"
   ],
