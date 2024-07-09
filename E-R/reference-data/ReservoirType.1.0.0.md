@@ -11,13 +11,13 @@ The type of hydrocarbon reservoir described (Could be conventional or oil sands 
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Reference value workbook [ReservoirType.1.xlsx](../../ReferenceValues/Published/ReservoirType.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ReservoirType:1.0.1`](ReservoirType.1.0.1.md)
+* **Migration Guide (M24.2)** [`osdu:wks:reference-data--ReservoirType:1.0.0` &rarr; `osdu:wks:reference-data--ReservoirType:1.0.1`](../../Guides/MigrationGuides/M24.2/reference-data--ReservoirType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ReservoirType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirType.1.0.0.json](../../Authoring/reference-data/ReservoirType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirType.1.0.0.json](../../Generated/reference-data/ReservoirType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ReservoirType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirType.1.0.0.json)
 * Link to &rarr; [Example Record ReservoirType.1.0.0.json](../../Examples/reference-data/ReservoirType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -141,18 +141,23 @@ The type of hydrocarbon reservoir described (Could be conventional or oil sands 
 
 # Reference Values for ReservoirType
 
-* Status: Published
-* Governance: OPEN
-* The table below shows all 4 values in the reference-values repository's manifest.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ReservoirType:1.0.1`.
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Reservoir Type**"
+* The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ReservoirType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirType.1.json).
-* Link to the reference value workbook for &rarr; [ReservoirType.1.xlsx](../../ReferenceValues/Published/ReservoirType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ReservoirType:`|Code|Name|Alias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Administrative|Administrative|Administrative|-|Reservoir defined per administrative contingencies|Workbook ReferenceValues/Published/ReservoirType.1.0.0.xlsx; commit SHA acc9f5ae.|2023-05-18T15:01:02+00:00|
-|Conventional|Conventional|Conventional|-|Conventional Reservoir|Workbook ReferenceValues/Published/ReservoirType.1.0.0.xlsx; commit SHA 4100d347.|2023-05-03T05:42:31+00:00|
-|Geologic|Geologic|Geologic|-|Reservoir defined per Geological Definition Objective|Workbook ReferenceValues/Published/ReservoirType.1.0.0.xlsx; commit SHA 4100d347.|2023-05-03T05:42:31+00:00|
-|OilSandsDeposit|OilSandsDeposit|Oil Sands Deposit|-|Reservoir characterized by Oil Sands Deposit|Workbook ReferenceValues/Published/ReservoirType.1.0.0.xlsx; commit SHA 4100d347.|2023-05-03T05:42:31+00:00|
+|`id` with prefix `namespace:reference-data--ReservoirType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Administrative|Administrative|Administrative|-|A reservoir delineated by administrative criteria such as lease or royalty conditions.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-06-25T22:08:37+00:00|-|
+|CarbonStorage|CarbonStorage|Carbon Storage|-|A subsurface geological formation suitable for the injection and long-term storage of captured Carbon dioxide.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-06-25T22:08:37+00:00|-|
+|Conventional|Conventional|Conventional|-|A reservoir that can be exploited without complex treatments or production technologies. A reservoir of natural permeability with hydrocarbons constrained by an impermeable caprock.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-06-25T22:08:37+00:00|-|
+|Geologic|~~Geologic~~|~~Geologic~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Unassessed&quot; with Name=&quot;Unassessed&quot; instead. Reservoir defined per Geological Definition Objective~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2024-06-25T22:08:37+00:00~~|~~True~~|
+|Mineable|Mineable|Mineable|-|A reservoir amenable to surface extraction.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-06-25T22:08:37+00:00|-|
+|OilSandsDeposit|~~OilSandsDeposit~~|~~Oil Sands Deposit~~|~~-~~|~~Reject this - could be conventional, unconv or mineable.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2024-06-25T22:08:37+00:00~~|~~True~~|
+|Unassessed|Unassessed|Unassessed|-|A reservoir that has not yet been delineated by geological or technical analysis|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-06-25T22:08:37+00:00|-|
+|Unconventional|Unconventional|Unconventional|-|A reservoir with flow characteristics requiring non-traditional exploitation technologies. The criteria for unconventional evolve over time as technologies and economics change. Unconventional reservoirs typically have extremely low permeability and basin-scale extent.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-06-25T22:08:37+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

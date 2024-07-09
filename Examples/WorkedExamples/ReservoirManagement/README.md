@@ -28,7 +28,7 @@
   represents a specific model hypothesis from a real studied reservoir context. Using multiple instances of reservoir
   model scenarios can relate one Reservoir to different, 'opinionated' earth model interpretations or evolutions of
   static/dynamic models.
-* [`reference-data--ReservoirType`](../../../E-R/reference-data/ReservoirType.1.0.0.md) was added to describe whether
+* [`reference-data--ReservoirType`](../../../E-R/reference-data/ReservoirType.1.0.1.md) was added to describe whether
   the reservoir is conventional, or administrative, geological or oil sand deposit.
 * The [`reference-data--ReservoirSegmentType`](../../../E-R/reference-data/ReservoirSegmentType.1.0.1.md) is an
   attribute to elaborate on the intent, purpose for which it is being segmented or to be used.

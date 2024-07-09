@@ -205,7 +205,7 @@ approach, so some ambiguity and gaps may arise. Here are some examples:
   people who interpreted the object They may be redundant with `AuthorIDs`.
 - `data.ServiceCompanyID` and [PPFGDataset](../../E-R/work-product-component/PPFGDataset.1.2.0.md)
   , [WellLog](../../E-R/work-product-component/WellLog.1.4.0.md)
-  , [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.3.0.md) in WellLog relate to the
+  , [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.4.0.md) in WellLog relate to the
   companies that did the work.
 - `data.Contractors[]` – Seismic projects, these relate to the companies that did the work.
 - `data.ProcessingParameters`, `data.SeismicProcessingStageTypeID`, `data.SeismicMigrationTypeID`, and others –

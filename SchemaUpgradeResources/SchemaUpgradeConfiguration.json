@@ -687,6 +687,9 @@
   "osdu:wks:reference-data--ReservoirSegmentType:1.0.1": [
     "osdu:wks:reference-data--ReservoirSegmentType:1.0.0"
   ],
+  "osdu:wks:reference-data--ReservoirType:1.0.1": [
+    "osdu:wks:reference-data--ReservoirType:1.0.0"
+  ],
   "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1": [
     "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0"
   ],
@@ -1442,5 +1445,11 @@
     "osdu:wks:work-product-component--WellboreTrajectory:1.0.0",
     "osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
     "osdu:wks:work-product-component--WellboreTrajectory:1.2.0"
+  ],
+  "osdu:wks:work-product-component--WellboreTrajectory:1.4.0": [
+    "osdu:wks:work-product-component--WellboreTrajectory:1.0.0",
+    "osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
+    "osdu:wks:work-product-component--WellboreTrajectory:1.2.0",
+    "osdu:wks:work-product-component--WellboreTrajectory:1.3.0"
   ]
 }

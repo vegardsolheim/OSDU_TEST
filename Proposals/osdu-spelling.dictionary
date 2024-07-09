@@ -1205,6 +1205,7 @@ bgic
 bgis
 bgn
 bgr
+bgs
 bgt
 bgtx
 bh
@@ -1616,6 +1617,7 @@ capc
 capitanian
 capla
 caplacanada
+caprock
 capwell
 caradoc
 carbonates
@@ -1800,6 +1802,7 @@ cdbu
 cdcl
 cdcr
 cdcx
+cddis
 cdds
 cde
 cdeb
@@ -2352,6 +2355,7 @@ codsc
 coef
 coeff
 coeffiecient
+coeffs
 coefs
 cofrac
 cogr
@@ -3427,6 +3431,7 @@ dipr
 dipro
 dipshape
 diptype
+directionaldrilling
 dirlwd
 disambiguate
 disambiguates
@@ -4219,6 +4224,8 @@ efsi
 egauss
 egcf
 egd
+egf
+egm
 egp
 egrc
 ehbk
@@ -4256,6 +4263,7 @@ electromotive
 electronvolt
 elev
 ellipsoid
+ellipsoidal
 ellipsoids
 ellipticity
 elma
@@ -5552,8 +5560,10 @@ galloway
 galperbbl
 galpersk
 gambia
+gand
 gaod
 gapi
+garm
 gasa
 gasbi
 gasc
@@ -5858,6 +5868,7 @@ grav
 gravelpack
 gravelpackinstallationrunotheractivities
 gravimeter
+gravitymod
 grax
 grba
 grbc
@@ -5969,6 +5980,7 @@ gs
 gscl
 gscs
 gser
+gsfc
 gsfn
 gsi
 gsin
@@ -6681,6 +6693,7 @@ h₃c
 iaab
 iact
 iadc
+iaga
 iamp
 iana
 ians
@@ -6791,6 +6804,7 @@ ifx
 igaa
 igai
 igav
+igf
 igfl
 iggt
 ighs
@@ -6798,6 +6812,7 @@ igls
 igmt
 igne
 igrf
+igrfgen
 igrh
 igrs
 igsumlist
@@ -9128,6 +9143,7 @@ ncapac
 ncbi
 ncbl
 ncca
+ncei
 ncf
 ncfe
 ncfv
@@ -9240,6 +9256,7 @@ ng
 ngain
 ngaok
 ngauss
+ngdc
 ngn
 ngpt
 ngt
@@ -9329,6 +9346,7 @@ nnos
 nnth
 nnv
 nnvo
+noaa
 noair
 nocem
 noff
@@ -10776,6 +10794,7 @@ pretests
 prev
 preventions
 previsional
+prevmodels
 prew
 prewc
 prfl
@@ -13545,6 +13564,7 @@ shkrate
 shkrsk
 shkt
 shktot
+shl
 shll
 shmd
 shmin
@@ -15229,6 +15249,7 @@ trt
 trti
 truncation
 truncations
+trwmm
 trx
 trxgn
 trxst
@@ -15429,6 +15450,7 @@ txmw
 txnc
 txsg
 txsp
+txt
 txtemp
 txtmp
 txu
@@ -15613,6 +15635,7 @@ umud
 umv
 umvl
 unachieved
+unassessed
 unaveraged
 unbedded
 unbinned
@@ -15629,6 +15652,7 @@ unconformable
 unconformities
 unconformity
 unconsolidated
+unconv
 uncor
 uncorr
 undelayed
@@ -15983,6 +16007,7 @@ vmat
 vmet
 vmh
 vmhy
+vmod
 vmon
 vmp
 vms
