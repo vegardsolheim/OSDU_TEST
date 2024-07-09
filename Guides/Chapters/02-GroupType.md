@@ -299,7 +299,7 @@ marked relationships (1), (2), (3).
        For example, [MarkerPropertyType](../../E-R/reference-data/MarkerPropertyType.1.0.0.md) for the CSV columns
        in [WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.5.0.md)
        in [TrajectoryStationPropertyType](../../E-R/reference-data/TrajectoryStationPropertyType.1.0.0.md)
-       for [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.3.0.md). The
+       for [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.4.0.md). The
        work-product-component records hold then a searchable inventory of the available CSV columns.
     2. Forum-and-system-registered JSON schemas as "content" Group Type: See section [2.6.4 Content](#264-content)
        for more on this.

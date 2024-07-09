@@ -27,6 +27,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:CalculationMethodType | CalculationMethodType | Reference value upgrade look-up table and usage references for CalculationMethodType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:FacetRole | FacetRole | Reference value upgrade look-up table and usage references for FacetRole. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:GeoPoliticalEntityType | GeoPoliticalEntityType | Reference value upgrade look-up table and usage references for GeoPoliticalEntityType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:MarkerType | MarkerType | Reference value upgrade look-up table and usage references for MarkerType. | Changes in UsingKinds |

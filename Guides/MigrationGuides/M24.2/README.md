@@ -31,9 +31,10 @@
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0](reference-data--ReferenceValueUpgradeLookUp.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * [Content change in osdu:wks:reference-data--ReservoirSegmentType:1.0.0](reference-data--ReservoirSegmentType.1.0.1.md)
-* [Content change in osdu:wks:reference-data--ReservoirType:1.0.0](reference-data--ReservoirType.1.0.0.md)
+* [Migration from osdu:wks:reference-data--ReservoirType:1.0.0 &rarr; osdu:wks:reference-data--ReservoirType:1.0.1](reference-data--ReservoirType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeChain:1.0.0](reference-data--SchemaUpgradeChain.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](reference-data--SchemaUpgradeSpecification.1.0.0.md)
+* [Content change in osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0](reference-data--TrajectoryStationPropertyType.1.0.0.md)
 
 ---
 
@@ -49,6 +50,7 @@
 * [Migration from osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0 &rarr; osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1](work-product-component--UnsealedSurfaceFramework.1.3.0.md)
 * [Migration from osdu:wks:work-product-component--WellboreIntervalSet:1.2.0 &rarr; osdu:wks:work-product-component--WellboreIntervalSet:1.3.0](work-product-component--WellboreIntervalSet.1.2.0.md)
 * [Migration from osdu:wks:work-product-component--WellboreMarkerSet:1.4.0 &rarr; osdu:wks:work-product-component--WellboreMarkerSet:1.5.0](work-product-component--WellboreMarkerSet.1.4.0.md)
+* [Migration from osdu:wks:work-product-component--WellboreTrajectory:1.3.0 &rarr; osdu:wks:work-product-component--WellboreTrajectory:1.4.0](work-product-component--WellboreTrajectory.1.3.0.md)
 
 ---
 

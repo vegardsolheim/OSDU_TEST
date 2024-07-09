@@ -401,6 +401,7 @@
   "osdu:wks:reference-data--FossilRecovery:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--GasReadingType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--GeoLabelType:1.0.0": "osdu:wks:reference-data--GeoLabelType:1.0.0",
+  "osdu:wks:reference-data--GeoMagneticModel:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--GeoReferencedImageType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--GeologicUnitShapeType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
@@ -412,6 +413,7 @@
   "osdu:wks:reference-data--GrainSizeClassificationScheme:1.0.0": "osdu:wks:reference-data--GrainSizeClassificationScheme:1.0.0",
   "osdu:wks:reference-data--GravityMagneticAcquisitionPlatform:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
+  "osdu:wks:reference-data--GravityModel:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--HeaderKeyName:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--HydrocarbonSealType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--IjkCellFace:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
@@ -981,8 +983,9 @@
   "osdu:wks:work-product-component--WellboreMarkerSet:1.3.0": "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0",
   "osdu:wks:work-product-component--WellboreMarkerSet:1.4.0": "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0",
   "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0",
-  "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": "osdu:wks:work-product-component--WellboreTrajectory:1.3.0",
-  "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": "osdu:wks:work-product-component--WellboreTrajectory:1.3.0",
-  "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": "osdu:wks:work-product-component--WellboreTrajectory:1.3.0",
-  "osdu:wks:work-product-component--WellboreTrajectory:1.3.0": "osdu:wks:work-product-component--WellboreTrajectory:1.3.0"
+  "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": "osdu:wks:work-product-component--WellboreTrajectory:1.4.0",
+  "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": "osdu:wks:work-product-component--WellboreTrajectory:1.4.0",
+  "osdu:wks:work-product-component--WellboreTrajectory:1.2.0": "osdu:wks:work-product-component--WellboreTrajectory:1.4.0",
+  "osdu:wks:work-product-component--WellboreTrajectory:1.3.0": "osdu:wks:work-product-component--WellboreTrajectory:1.4.0",
+  "osdu:wks:work-product-component--WellboreTrajectory:1.4.0": "osdu:wks:work-product-component--WellboreTrajectory:1.4.0"
 }

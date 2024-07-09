@@ -12,7 +12,7 @@ The type of hydrocarbon reservoir described (Could be conventional or oil sands 
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ReservoirType:1.0.1`](ReservoirType.1.0.1.md)
-* **Migration Guide (M24.2)** [`osdu:wks:reference-data--ReservoirType:1.0.0`](../../Guides/MigrationGuides/M24.2/reference-data--ReservoirType.1.0.0.md)
+* **Migration Guide (M24.2)** [`osdu:wks:reference-data--ReservoirType:1.0.0` &rarr; `osdu:wks:reference-data--ReservoirType:1.0.1`](../../Guides/MigrationGuides/M24.2/reference-data--ReservoirType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ReservoirType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirType.1.0.0.json](../../Authoring/reference-data/ReservoirType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirType.1.0.0.json](../../Generated/reference-data/ReservoirType.1.0.0.json)
