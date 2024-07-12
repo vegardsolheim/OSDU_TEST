@@ -64,7 +64,7 @@ class SchemaServiceBootstrapper(object):
         Logger.stage_info_push('Creating incremental Schema Bootstrap Registration Resources')
         self.__build_incremental_bootstrap_sequences()
         Logger.stage_info_pop()
-        Logger.report(False)
+        Logger.report(False, what='Schema Service Bootstrap Resource Generation')
 
     def __process_one_generated_schema(self, path):
         """Process one generated schema given as path; special handling of Generic types,

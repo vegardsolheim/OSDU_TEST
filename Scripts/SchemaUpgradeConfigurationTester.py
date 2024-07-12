@@ -129,7 +129,7 @@ class SchemaUpgradeConfigurationTesterWrapper(object):
         arguments = parser.parse_args()
         if entity_version := arguments.e:
             SchemaUpgradeConfigurationTester(entity_version)
-            Logger.report(report_spelling=False)
+            Logger.report(report_spelling=False, what='Schema Upgrade Configuration Testing')
         else:
             print('No target entity-name.version supplied, example: RockSampleAnalysis.1.1.0')
 

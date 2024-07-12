@@ -115,7 +115,7 @@ class MainExampleGenerator(object):
                 self.__auto_generate_entities(arguments, entities)
         ExampleValidator.validate_all_activity_templates()
         AllSchemaProperties.report()
-        Logger.report(report_spelling=False)
+        Logger.report(report_spelling=False, what='Example Generation')
 
     def __auto_generate_entities(self, arguments, entities):
         Logger.stage_info_push('Auto-generated example')

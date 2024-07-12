@@ -690,3 +690,7 @@ class Constants(object):
                 element[Constants.ENTITY_TYPE_LABEL] = side_car_type
             return [element]
 
+    @staticmethod
+    def camel_case_split_title(text: str) -> str:
+        words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
+        return words.title()

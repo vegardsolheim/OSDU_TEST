@@ -109,7 +109,7 @@ class ErAnalyzer(object):
             GenerateProposedReferenceValueWorkbooks()
         supported_formats = SupportedFormatsReport()
         supported_formats.create_report()
-        Logger.report(report_spelling=False)
+        Logger.report(report_spelling=False, what='E-R Dependency Analysis and Reporting')
         MigrationGuide.milestone_readme()
         if Report.COMMUNITY_LINK:
             ReferenceValueExamples.reference_value_inventory()
@@ -168,7 +168,7 @@ class ErAnalyzer(object):
                 VirtualPropertiesReport.save(Report.ENTITY_TYPE_TO_MD)
             do_reporting = Report.ENTITY_TYPE_TO_MD.re_run_flag and count < 2
             if do_reporting:
-                Logger.report(report_spelling=False)
+                Logger.report(report_spelling=False, what='E-R Report Generation')
                 Progress.DOCUMENTATIONS_RANGE += len(entities)
                 count += 1  # emergency break
         Report.create_e_r_readme()

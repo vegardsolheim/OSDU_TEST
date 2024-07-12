@@ -133,7 +133,7 @@ class EntityDependencies(object):
             EntityDependencies.__report(f'Unreferenced type: {one}')
         for one in sorted(hot_candidates):
             EntityDependencies.__report(f'Orphaned type? {one}')
-        Logger.report(report_spelling=False)
+        Logger.report(report_spelling=False, what='Orphaned Entities Reporting')
 
     @staticmethod
     def __is_deprecated(dependencies: dict) -> bool:

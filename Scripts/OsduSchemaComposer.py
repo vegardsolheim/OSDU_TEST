@@ -165,7 +165,7 @@ class OsduSchemaComposer(object):
         if not arguments.speculative:
             EntityDependencies.report_non_approved_schemas(Progress.increment_schemas)
         SchemaToIndexSchema.generate_resource()
-        Logger.report()
+        Logger.report(what='Proposal Parsing and Schema Generation')
         self.spell.export()
         for file_path in ItemsRequiringUpdates.get_required_updates(ItemsRequiringUpdates.SCHEMA_SPELLING):
             #  redo this workbook/authoring JSON
