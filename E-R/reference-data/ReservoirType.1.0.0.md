@@ -142,8 +142,8 @@ The type of hydrocarbon reservoir described (Could be conventional or oil sands 
 # Reference Values for ReservoirType
 
 * **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ReservoirType:1.0.1`.
-* Status: Published by PPDM
-* Governance: OPEN, governed by PPDM
+* Status: Unknown
+* Governance: OPEN
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Reservoir Type**"
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ReservoirType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirType.1.json).

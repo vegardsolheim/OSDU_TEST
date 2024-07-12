@@ -2,7 +2,7 @@
 
 # List of PPDM Governed Reference Value Lists
 
-Total number of PPDM governed reference value lists: 57.
+Total number of PPDM governed reference value lists: 56.
 
 * [AdditiveRole.1.0.0](reference-data/AdditiveRole.1.0.0.md) &mdash; _The chief purpose or reason for adding a substance to a fluid used in a downhole operation._
 * [AdditiveType.1.0.1](reference-data/AdditiveType.1.0.1.md) &mdash; _A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid._
@@ -34,7 +34,6 @@ Total number of PPDM governed reference value lists: 57.
 * [ProspectType.1.1.0](reference-data/ProspectType.1.1.0.md) &mdash; _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._
 * [QualitativeSpatialAccuracyType.1.0.1](reference-data/QualitativeSpatialAccuracyType.1.0.1.md) &mdash; _The level of confidence that the spatial feature is correctly located._
 * [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value._
-* [ReservoirType.1.0.1](reference-data/ReservoirType.1.0.1.md) &mdash; _A general kind of reservoir based on the business or technical requirement._
 * [SampleOrientationType.1.0.1](reference-data/SampleOrientationType.1.0.1.md) &mdash; _The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path._
 * [SaturationMethodType.1.0.1](reference-data/SaturationMethodType.1.0.1.md) &mdash; _The method used to measure water saturation in routine core analysis._
 * [SeismicEnergySourceType.1.0.1](reference-data/SeismicEnergySourceType.1.0.1.md) &mdash; _The method of introducing seismic energy  into the earth. This list is about types of sources, not about types of seismic energy._
