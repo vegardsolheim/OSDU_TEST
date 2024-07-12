@@ -991,7 +991,7 @@ class ManifestGenerator(object):
         if community_ref_path:  # only if community repo is defined
             community = ReferenceCatalogs(community_ref_path)
             community.scan_and_compare()
-        Logger.report()
+        Logger.report(what='Reference Value Manifest Generation')
         RvConstants.SPELL.export()
         RvConstants.prn('Reference Value Manifest Generation Completed')
 
@@ -1774,6 +1774,8 @@ class ManifestGenerator(object):
     @staticmethod
     def __compare_records(new_record, old_record):
         if isinstance(new_record, dict) and isinstance(old_record, dict):
+            if len(new_record) != len(old_record):
+                return False
             for key, value in new_record.items():
                 if key == RvConstants.DATA_SOURCE:
                     o_value = old_record.get(key, '')

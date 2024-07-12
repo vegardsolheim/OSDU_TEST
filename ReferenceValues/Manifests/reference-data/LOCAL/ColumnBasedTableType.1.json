@@ -122,6 +122,67 @@
         "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx; commit SHA bfcb68bb.",
         "CommitDate": "2024-01-24T12:21:56+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ColumnBasedTableType:ColumnBasedTableTemplate",
+      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Column Based Table Template",
+        "NameAlias": [
+          {
+            "AliasName": "Template"
+          }
+        ],
+        "Description": "The column metadata are defined via a master-data--ColumnBasedTableTemplate record instead of this record's KeyColumns and Columns. The template record is identified via the ColumnBasedTableTemplateID.",
+        "Code": "ColumnBasedTableTemplate",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.xlsx; commit SHA ff93a83d.",
+        "CommitDate": "2024-06-29T15:07:19+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ColumnBasedTableType:AdHoc",
+      "kind": "osdu:wks:reference-data--ColumnBasedTableType:1.1.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ad Hoc",
+        "Description": "The default column based table type, which defers the column metadata definition to the column based table instances. If a column based table has an absent ColumnBasedTableTypeID value, the default AdHoc applies. ",
+        "Code": "AdHoc",
+        "AttributionAuthority": "OSDU Data Definitions subcommittee",
+        "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.xlsx; commit SHA ff93a83d.",
+        "CommitDate": "2024-06-29T15:07:19+00:00"
+      }
     }
   ]
 }

@@ -379,6 +379,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellboreTrajectory.1.2.0](../work-product-component/WellboreTrajectory.1.2.0.md) | CompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | CompanyID | one |  |
+| Referred to by | [WellboreTrajectory.1.4.0](../work-product-component/WellboreTrajectory.1.4.0.md) | ServiceCompanyID | one |  |
+| Referred to by | [WellboreTrajectory.1.4.0](../work-product-component/WellboreTrajectory.1.4.0.md) | CompanyID | one |  |
 | Referred to by | [WellFluidsReport.2.0.0](../work-product-component/WellFluidsReport.2.0.0.md) | Fluid[].CompanyID | one |  |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | ServiceCompanyID | one |  |

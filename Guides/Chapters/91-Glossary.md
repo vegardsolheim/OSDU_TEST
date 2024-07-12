@@ -311,7 +311,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="CDS"></a>
 * **CDS**<br>
   (OSDU Connected Data Source) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.5.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.6.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
 <a name="Cell-Shape-Type"></a>
 * **Cell Shape Type**<br>
   (OSDU entity type **CellShapeType** in group-type reference-data) Description: _An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral._<br>
@@ -462,7 +462,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Column-Based-Table"></a>
 * **Column Based Table**<br>
   (OSDU entity type **ColumnBasedTable** in group-type work-product-component) Description: _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--ColumnBasedTable](../../E-R/work-product-component/ColumnBasedTable.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--ColumnBasedTable](../../E-R/work-product-component/ColumnBasedTable.1.3.0.md)
+<a name="Column-Based-Table-Template"></a>
+* **Column Based Table Template**<br>
+  (OSDU entity type **ColumnBasedTableTemplate** in group-type master-data) Description: _An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--ColumnBasedTableTemplate](../../E-R/master-data/ColumnBasedTableTemplate.1.0.0.md)
 <a name="Column-Based-Table-Type"></a>
 * **Column Based Table Type**<br>
   (OSDU entity type **ColumnBasedTableType** in group-type reference-data) Description: _ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types._<br>
@@ -495,11 +499,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Connected-Data-Source"></a>
 * **Connected Data Source**<br>
   (OSDU) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.5.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.6.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
 <a name="Connected-Source-Data-Job"></a>
 * **Connected Source Data Job**<br>
   (OSDU entity type **ConnectedSourceDataJob** in group-type master-data) Description: _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.5.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.6.0.md)
 <a name="Connected-Source-Generic"></a>
 * **Connected Source Generic**<br>
   (OSDU entity type **ConnectedSource.Generic** in group-type dataset) Description: _The dataset linked to a connected source._<br>
@@ -802,7 +806,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="EDS"></a>
 * **EDS**<br>
   (OSDU Connected Data Source) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.5.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.6.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
 <a name="Empire"></a>
 * **Empire**<br>
   (GeoPoliticalEntityType) Area governed by a Empire-like related system. Empire is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -855,7 +859,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="External-Data-Source"></a>
 * **External Data Source**<br>
   (OSDU) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.5.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.6.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.4.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.1.md)
 <a name="External-Reference-Value-Mapping"></a>
 * **External Reference Value Mapping**<br>
   (OSDU entity type **ExternalReferenceValueMapping** in group-type reference-data) Description: _This entity is used to provide a mapping of external reference values to the current platform instance reference values. The scope can be global or specific to an external entity type. It can provide simple mappings or complex mappings, which maps the source value to multiple property values — well status and classification is an example for such complex mappings._<br>
@@ -884,7 +888,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Facility"></a>
 * **Facility**<br>
   (OSDU) In current OSDU definitions Well, Wellbore and Rig are "facilities". Surface facilities like, e.g., compressors, pumps, pipelines, are currently not modelled.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.1.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.2.0.md), [master-data--Well](../../E-R/master-data/Well.1.3.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.1.md)
+    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.1.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.2.0.md), [master-data--Well](../../E-R/master-data/Well.1.4.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.1.md)
 <a name="Facility-Event-Type"></a>
 * **Facility Event Type**<br>
   (OSDU entity type **FacilityEventType** in group-type reference-data) Description: _Used to describe the type of facility events._<br>
@@ -909,10 +913,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Fault Plane**<br>
   (ProspectType) Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault. Fault Plane is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.1.0.md)
-<a name="Fault-System"></a>
-* **Fault System**<br>
-  (OSDU entity type **FaultSystem** in group-type work-product-component) Description: _A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--FaultSystem](../../E-R/work-product-component/FaultSystem.1.4.0.md)
 <a name="Fault-Throw-Type"></a>
 * **Fault Throw Type**<br>
   (OSDU entity type **FaultThrowType** in group-type reference-data) Description: _Classification of the fault throw type, e.g. reverse, normal etc._<br>
@@ -1198,7 +1198,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Generic-Site"></a>
 * **Generic Site**<br>
   (OSDU entity type **GenericSite** in group-type master-data) Description: _A location of interest classified by a site type, for example an outcrop, where a sample has been acquired._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--GenericSite](../../E-R/master-data/GenericSite.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--GenericSite](../../E-R/master-data/GenericSite.1.1.0.md)
 <a name="Geo-Context"></a>
 * **Geo Context**<br>
   (OSDU) A standardised mechanism to associate master-data and work-product-component data records with one or many GeoPoliticalEntity, Basin, Field, Play and Prospect records.<br>
@@ -1206,11 +1206,15 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Geo-Label-Set"></a>
 * **Geo Label Set**<br>
   (OSDU entity type **GeoLabelSet** in group-type work-product-component) Description: _The GeoLabelSet acts as an object for collecting consolidated geological properties or information related to a labelled master entity, which could be a Reservoir, Reservoir Segment, Field, Prospect, etc. Individual labels are name-value pairs categorised by a GeoLabelType which allows for specifying characteristics such as: the average porosity of a Reservoir as 20%, the average initial reservoir pressure for Reservoir Segment as at 8000 psi, or identifying the predominant depositional environment of a Field as “marine shallow”. The content may have been identified through various methods, including measurement, interpretation, estimation, data collection from reports, delivered data packages, data mining etc._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--GeoLabelSet](../../E-R/work-product-component/GeoLabelSet.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--GeoLabelSet](../../E-R/work-product-component/GeoLabelSet.1.1.0.md)
 <a name="Geo-Label-Type"></a>
 * **Geo Label Type**<br>
   (OSDU entity type **GeoLabelType** in group-type reference-data) Description: _A reference value list to categorize GeoLabels (used by work-product-component--GeoLabelSet). Labels can be numerical, Boolean, textual or relational. Numerical labels can be associated with physical properties (via PWLS3 codes via PropertyType). Labels holding relationships to other reference-data can also be defined. GeoLabels are further classified by facets, which narrow the scope of the labels._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--GeoLabelType](../../E-R/reference-data/GeoLabelType.1.0.0.md)
+<a name="Geo-Magnetic-Model"></a>
+* **Geo Magnetic Model**<br>
+  (OSDU entity type **GeoMagneticModel** in group-type reference-data) Description: _The name of the model used to calculate the geomagnetic field at a given date, location or depth down a wellbore._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GeoMagneticModel](../../E-R/reference-data/GeoMagneticModel.1.0.0.md)
 <a name="Geo-Political-Entity"></a>
 * **Geo Political Entity**<br>
   (OSDU entity type **GeoPoliticalEntity** in group-type master-data) Description: _A named geographical area which is defined and administered by an official entity._<br>
@@ -1301,6 +1305,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **GravityMagneticDataAcquisitionType** in group-type reference-data) Description: _The type of gravity and magnetics geophysical data acquired in this survey, for example, gravity, magnetic, full tensor gradiometry/airborne gravity gradiometry.<br>
   This could be one or several acquisition types that were acquired simultaneously in the same survey._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--GravityMagneticDataAcquisitionType](../../E-R/reference-data/GravityMagneticDataAcquisitionType.1.0.0.md)
+<a name="Gravity-Model"></a>
+* **Gravity Model**<br>
+  (OSDU entity type **GravityModel** in group-type reference-data) Description: _The name of the model used to calculate local gravity field for a given location._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GravityModel](../../E-R/reference-data/GravityModel.1.0.0.md)
 <a name="Grid-Connection-Set-Representation"></a>
 * **Grid Connection Set Representation**<br>
   (OSDU entity type **GridConnectionSetRepresentation** in group-type work-product-component) Description: _A list of cell (and optionally local face) connections in a grid._<br>
@@ -1609,7 +1617,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Marker-Marker-Set"></a>
 * **Marker, Marker Set**<br>
   (OSDU) Interpretations and representations of intersections of boundary features with the wellbore path (trajectory).<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.4.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.5.0.md)
 <a name="Massive-Margin-Inversion"></a>
 * **Massive Margin Inversion**<br>
   (BasinType) Redeposition of passive margin basin sediments on margins of uplift caused by later reverse movement on one or more continental margin extension faults. Massive Margin Inversion is represented as BasinType in OSDU.<br>
@@ -2048,7 +2056,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Production-Values"></a>
 * **Production Values**<br>
   (OSDU entity type **ProductionValues** in group-type work-product-component) Description: _The result of activities or events that result in production metric values, the distinct instances of which reside within the DDMS and/or dataset itself._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--ProductionValues](../../E-R/work-product-component/ProductionValues.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--ProductionValues](../../E-R/work-product-component/ProductionValues.1.1.0.md)
 <a name="Project-Role"></a>
 * **Project Role**<br>
   (OSDU entity type **ProjectRole** in group-type reference-data) Description: _The role of an individual supporting a Project, such as Project Manager, Party Chief, Client Representative, Senior Observer._<br>
@@ -2213,7 +2221,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Reservoir-Estimated-Volumes"></a>
 * **Reservoir Estimated Volumes**<br>
   (OSDU entity type **ReservoirEstimatedVolumes** in group-type work-product-component) Description: _Details on hydrocarbons estimated in place or estimated ultimate technical recoverables at some reservoir entity level. The scope is given by the related ParentObjectID, which is either a Field, Reservoir or ReservoirSegment._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--ReservoirEstimatedVolumes](../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--ReservoirEstimatedVolumes](../../E-R/work-product-component/ReservoirEstimatedVolumes.1.1.0.md)
 <a name="Reservoir-Model-Scenario"></a>
 * **Reservoir Model Scenario**<br>
   (OSDU entity type **ReservoirModelScenario** in group-type work-product-component) Description: _Represents a comprehensive set of objects – aiming to represent a specific model hypothesis from a real studied reservoir context_<br>
@@ -2233,8 +2241,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--ReservoirTrappingMechanismType](../../E-R/reference-data/ReservoirTrappingMechanismType.1.0.0.md)
 <a name="Reservoir-Type"></a>
 * **Reservoir Type**<br>
-  (OSDU entity type **ReservoirType** in group-type reference-data) Description: _The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirType](../../E-R/reference-data/ReservoirType.1.0.0.md)
+  (OSDU entity type **ReservoirType** in group-type reference-data) Description: _A general kind of reservoir based on the business or technical requirement._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirType](../../E-R/reference-data/ReservoirType.1.0.1.md)
 <a name="Resource-Curation-Status"></a>
 * **Resource Curation Status**<br>
   (OSDU entity type **ResourceCurationStatus** in group-type reference-data) Description: _Used to describe the resource curation statuses._<br>
@@ -3114,7 +3122,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Unsealed-Surface-Framework"></a>
 * **Unsealed Surface Framework**<br>
   (OSDU entity type **UnsealedSurfaceFramework** in group-type work-product-component) Description: _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.3.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.3.1.md)
 <a name="Unstructured-Column-Layer-Grid-Representation"></a>
 * **Unstructured Column Layer Grid Representation**<br>
   (OSDU entity type **UnstructuredColumnLayerGridRepresentation** in group-type work-product-component) Description: _Definition of a collection of polyhedra which are only organized by column._<br>
@@ -3206,7 +3214,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Well"></a>
 * **Well**<br>
   (OSDU entity type **Well** in group-type master-data) Description: _The origin of a set of wellbores._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Well](../../E-R/master-data/Well.1.3.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Well](../../E-R/master-data/Well.1.4.0.md)
 <a name="Well-Activity"></a>
 * **Well Activity**<br>
   (OSDU entity type **WellActivity** in group-type master-data) Description: _A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._<br>
@@ -3377,11 +3385,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Wellbore-Interval-Set"></a>
 * **Wellbore Interval Set**<br>
   (OSDU entity type **WellboreIntervalSet** in group-type work-product-component) Description: _Define the geologic unit (including stratigraphic units) or fluid intervals along the wellbore, independent or based on markers  (defined in one or several WellboreMarkerSets)._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreIntervalSet](../../E-R/work-product-component/WellboreIntervalSet.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreIntervalSet](../../E-R/work-product-component/WellboreIntervalSet.1.3.0.md)
 <a name="Wellbore-Marker-Set"></a>
 * **Wellbore Marker Set**<br>
   (OSDU entity type **WellboreMarkerSet** in group-type work-product-component) Description: _Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.4.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.5.0.md)
 <a name="Wellbore-Opening"></a>
 * **Wellbore Opening**<br>
   (OSDU entity type **WellboreOpening** in group-type master-data) Description: _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._<br>
@@ -3400,8 +3408,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--WellboreReason](../../E-R/reference-data/WellboreReason.1.0.1.md)
 <a name="Wellbore-Trajectory"></a>
 * **Wellbore Trajectory**<br>
-  (OSDU entity type **WellboreTrajectory** in group-type work-product-component) Description: _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.3.0.md)
+  (OSDU entity type **WellboreTrajectory** in group-type work-product-component) Description: _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a directional or deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.4.0.md)
 <a name="Wellbore-Trajectory-Type"></a>
 * **Wellbore Trajectory Type**<br>
   (OSDU entity type **WellboreTrajectoryType** in group-type reference-data) Description: _Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted._<br>
@@ -3482,7 +3490,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Zone-Zone-Set"></a>
 * **Zone, Zone Set**<br>
   (OSDU) Interpretations, representations and properties of intersections of volume features with the wellbore path (trajectory).<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreIntervalSet](../../E-R/work-product-component/WellboreIntervalSet.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreIntervalSet](../../E-R/work-product-component/WellboreIntervalSet.1.3.0.md)
 
 ---
 

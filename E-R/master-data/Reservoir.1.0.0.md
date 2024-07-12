@@ -227,7 +227,7 @@ A reservoir is a subsurface rock formation which 1) is a volume of porous and pe
 |data.BusinessAssociate.Comment|[AbstractContact.1.0.0](../abstract/AbstractContact.1.0.0.md)|string|optional|Comment|Additional information about the contact|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BusinessAssociate.OrganisationID<br> &rarr; [Organisation](Organisation.1.2.0.md)|[AbstractContact.1.0.0](../abstract/AbstractContact.1.0.0.md)|string|optional|Organisation ID|Reference to the company the contact is associated with.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BusinessAssociate.Name|[AbstractContact.1.0.0](../abstract/AbstractContact.1.0.0.md)|string|optional|Name|Name of the individual contact. Property may be left empty where it is inappropriate to provide personally identifiable information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ReservoirTypeID<br> &rarr; [ReservoirType](../reference-data/ReservoirType.1.0.0.md)| |string|optional|Reservoir Type ID|The type of hydrocarbon reservoir described, such as conventional or oil sands deposit. May also indicate a reservoir created for administrative reasons or for geologic (stratigraphic) definitions.|<code>^[\w\-\.]+:reference-data\-\-ReservoirType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ReservoirType](../reference-data/ReservoirType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ReservoirTypeID<br> &rarr; [ReservoirType](../reference-data/ReservoirType.1.0.1.md)| |string|optional|Reservoir Type ID|The type of hydrocarbon reservoir described, such as conventional or oil sands deposit. May also indicate a reservoir created for administrative reasons or for geologic (stratigraphic) definitions.|<code>^[\w\-\.]+:reference-data\-\-ReservoirType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ReservoirType](../reference-data/ReservoirType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -250,8 +250,11 @@ A reservoir is a subsurface rock formation which 1) is a volume of porous and pe
 | Referred to by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [GeoLabelSet.1.0.0](../work-product-component/GeoLabelSet.1.0.0.md) | LabelledEntityID | one |  |
+| Referred to by | [GeoLabelSet.1.1.0](../work-product-component/GeoLabelSet.1.1.0.md) | LabelledEntityID | one |  |
 | Referred to by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | ReportingEntityID | one |  |
+| Referred to by | [ProductionValues.1.1.0](../work-product-component/ProductionValues.1.1.0.md) | ReportingEntityID | one |  |
 | Referred to by | [ReservoirEstimatedVolumes.1.0.0](../work-product-component/ReservoirEstimatedVolumes.1.0.0.md) | ParentObjectID | one |  |
+| Referred to by | [ReservoirEstimatedVolumes.1.1.0](../work-product-component/ReservoirEstimatedVolumes.1.1.0.md) | ParentObjectID | one |  |
 | Referred to by | [ReservoirModelScenario.1.0.0](../work-product-component/ReservoirModelScenario.1.0.0.md) | ReservoirID | one |  |
 | Referred to by | [ReservoirSegment.0.0.0](ReservoirSegment.0.0.0.md) | ReservoirID | one |  |
 | Referred to by | [ReservoirSegment.1.1.0](ReservoirSegment.1.1.0.md) | ParentReservoirEntityID | one |  |

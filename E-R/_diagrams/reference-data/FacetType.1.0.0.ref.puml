@@ -38,10 +38,14 @@ ReservoirEstimatedVolumes  →  Volumes.Columns[].FacetIDs[].FacetTypeID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].FacetIDs[].FacetTypeID
 WellboreIntervalSet  →  IntervalProperties.Columns[].FacetIDs[].FacetTypeID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].FacetIDs[].FacetTypeID
+WellboreMarkerSet  →  MarkerProperties.Columns[].FacetIDs[].FacetTypeID
+WellboreMarkerSet  →  MarkerProperties.KeyColumns[].FacetIDs[].FacetTypeID
 }
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].FacetIDs[].FacetTypeID
 ColumnBasedTable  →  KeyColumns[].FacetIDs[].FacetTypeID
+ColumnBasedTableTemplate  →  Columns[].FacetIDs[].FacetTypeID
+ColumnBasedTableTemplate  →  KeyColumns[].FacetIDs[].FacetTypeID
 ColumnBasedTableType  →  Columns[].FacetIDs[].FacetTypeID
 ColumnBasedTableType  →  KeyColumns[].FacetIDs[].FacetTypeID
 GenericProperty  →  FacetIDs[].FacetTypeID

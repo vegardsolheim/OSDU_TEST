@@ -30,6 +30,8 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         return path
 
     def test_methods_in_constants(self):
+        title = Constants.camel_case_split_title('TryThisOne')
+        self.assertEqual(title, 'Try This One')
         one_kind = 'osdu:wks:master-data--Wellbore:1.5.1'
         self.assertEqual(Constants.kind_to_entity_dependency_key(
             'osdu:wks:AbstractAnyCrs:1.2.3'), 'abstract--AbstractAnyCrs.1.2.3')

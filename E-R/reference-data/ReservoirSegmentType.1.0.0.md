@@ -13,6 +13,7 @@ List of brief reservoir segment description such as intent/purpose/use
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirSegmentType.1.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ReservoirSegmentType:1.0.1`](ReservoirSegmentType.1.0.1.md)
+* **Migration Guide (M24.2)** [`osdu:wks:reference-data--ReservoirSegmentType:1.0.1` &rarr; `osdu:wks:reference-data--ReservoirSegmentType:1.0.0`](../../Guides/MigrationGuides/M24.2/reference-data--ReservoirSegmentType.1.0.1.md)
 * **Migration Guide (M24.1)** [`osdu:wks:reference-data--ReservoirSegmentType:1.0.0` &rarr; `osdu:wks:reference-data--ReservoirSegmentType:1.0.1`](../../Guides/MigrationGuides/M24.1/reference-data--ReservoirSegmentType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ReservoirSegmentType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirSegmentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirSegmentType.1.0.0.json](../../Authoring/reference-data/ReservoirSegmentType.1.0.0.json)

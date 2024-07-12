@@ -20,7 +20,7 @@
     * A [`work-product-component--ReservoirCompartmentInterpretation`](../../../E-R/work-product-component/ReservoirCompartmentInterpretation.1.2.0.md) via `CompartmentInterpretationID` and
     * refer to a `data.ReservoirCompartmentUnits[]` **_member_** of the ReservoirCompartmentInterpretation via `CompartmentMemberIdentifier`.
   * See also a worked example of a segmented reservoir in this dedicated section [**Model by Compartments**](./ModelByCompartments/README.md).
-* The [`work-product-component--ReservoirEstimatedVolumes`](../../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md)
+* The [`work-product-component--ReservoirEstimatedVolumes`](../../../E-R/work-product-component/ReservoirEstimatedVolumes.1.1.0.md)
   link to the [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.2.0.md)
   or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.2.0.md) and are comprised of original
   in-place volumes and technical recoverables.
@@ -28,7 +28,7 @@
   represents a specific model hypothesis from a real studied reservoir context. Using multiple instances of reservoir
   model scenarios can relate one Reservoir to different, 'opinionated' earth model interpretations or evolutions of
   static/dynamic models.
-* [`reference-data--ReservoirType`](../../../E-R/reference-data/ReservoirType.1.0.0.md) was added to describe whether
+* [`reference-data--ReservoirType`](../../../E-R/reference-data/ReservoirType.1.0.1.md) was added to describe whether
   the reservoir is conventional, or administrative, geological or oil sand deposit.
 * The [`reference-data--ReservoirSegmentType`](../../../E-R/reference-data/ReservoirSegmentType.1.0.1.md) is an
   attribute to elaborate on the intent, purpose for which it is being segmented or to be used.
@@ -77,7 +77,7 @@ A scenario for a hypothetical faulted and segmented reservoir is demonstrated in
 
 ## ReservoirEstimatedVolumes
 
-Below is a worked example, just focussing on the column base table in the [`work-product-component--ReservoirEstimatedVolumes`](../../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md).
+Below is a worked example, just focussing on the column base table in the [`work-product-component--ReservoirEstimatedVolumes`](../../../E-R/work-product-component/ReservoirEstimatedVolumes.1.1.0.md).
 
 Here is the simple use case:
 

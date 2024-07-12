@@ -35,7 +35,7 @@ A worked example for production data
 ## Three Usages Demonstrated by Record Examples
 
 There are three different example records - as the
-[work-product-component--ProductionValues](../../../E-R/work-product-component/ProductionValues.1.0.0.md) can be used
+[work-product-component--ProductionValues](../../../E-R/work-product-component/ProductionValues.1.1.0.md) can be used
 in multiple ways:
 
 1. The content can be stored in the Production DDMS.

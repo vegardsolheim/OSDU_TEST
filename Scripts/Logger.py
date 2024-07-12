@@ -44,8 +44,10 @@ class Logger(object):
             Logger.WIDGET.AppendText(f'\n{text}')
 
     @staticmethod
-    def report(report_spelling=True):
+    def report(report_spelling=True, what=''):
         print('\n')
+        topic = what.split('\n')[0]  # only take first line
+        topic = f' for {topic}' if what else what
         content = ''  # clear the SPELLING_ERROR_REPORT content
         if len(Logger.SPELLING) > 0:
             if Logger.WIDGET is not None:
@@ -58,16 +60,16 @@ class Logger(object):
             print('No spelling errors found.')
         if len(Logger.ERRORS) > 0:
             if Logger.WIDGET is not None:
-                Logger.WIDGET.AppendText('\nErrors and warnings (summary):\n')
+                Logger.WIDGET.AppendText(f'\nErrors, warnings or infos (summary){topic}:\n')
                 Logger.WIDGET.AppendText('\n'.join(Logger.ERRORS))
                 wx.Yield()
             else:
-                print('\nErrors and warnings (summary):')
+                print('\nErrors, warnings or infos (summary):')
                 print('\n'.join(Logger.ERRORS))
         else:
             print('Success: No Errors or Warnings.')
             if Logger.WIDGET is not None:
-                Logger.WIDGET.AppendText('\nSuccess: No Errors or Warnings.\n')
+                Logger.WIDGET.AppendText(f'\nSuccess: No Errors or Warnings{topic}\n')
         # Reset
         Logger.ERRORS = []
         Logger.SPELLING = []

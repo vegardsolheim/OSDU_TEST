@@ -9,10 +9,11 @@ import datetime
 from tzlocal import get_localzone
 from git import GitCommandError
 from typing import Union
+import webbrowser
 
 from Scripts.ProposalGenerator import ProposalGenerator, Arguments
 from Scripts.Constants import Constants
-from Scripts.LocalRepo import LocalRepo, BranchStatusReport
+from Scripts.LocalRepo import LocalRepo, BranchStatusReport, GitRepoClone
 from Scripts.OsduSchemaComposer import OsduSchemaComposer
 from Scripts.SchemaInfo import SchemaInfo
 from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorArguments
@@ -33,7 +34,7 @@ from Scripts.SchemaServiceBootstrapper import SchemaServiceBootstrapper
 from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 from Scripts.DomainManagement import EntityDomainAssignments, DomainDescriptions
 from Scripts.OsduSpellChecker import OsduSpellChecker
-from Scripts.CommunityRepo import CommunityRepo, MilestoneSyncRepo
+from Scripts.CommunityRepo import CommunityRepo, MilestoneSyncRepo, LocalRepoSetup
 from Scripts.ReferenceValueExamples import ReferenceValueExamples
 from Scripts.RelationshipCompositionChaser import AllEntitiesProperties
 
@@ -45,6 +46,7 @@ class PairedRepos(object):
     BRANCH_PAIRS = 'BranchPairs'
     COMMUNITY = 'CommunityMirror'
     SYNC_COMMUNITY = 'CommunitySyncMirror'
+    LOCAL_REPO_SETUP = 'LocalClonedRepos'
 
     def __init__(self):
         self.PATH = os.path.join(Constants.SCHEMA_ROOT, self.PR_SETUP)
@@ -82,6 +84,19 @@ class PairedRepos(object):
         if sync_community is not None:
             self.setup[self.SYNC_COMMUNITY] = sync_community
             self.save()
+
+    def get_local_repo_setup(self) -> LocalRepoSetup:
+        result = LocalRepoSetup({})
+        for key, path in self.setup.get(self.LOCAL_REPO_SETUP, {}).items():
+            if key in result.clones:
+                result.clones[key].set_path(path)
+        return result
+
+    def set_local_repo_setup(self, clones_setup: LocalRepoSetup):
+        self.setup[self.LOCAL_REPO_SETUP] = {}
+        for name, clone in clones_setup.clones.items():
+            self.setup[self.LOCAL_REPO_SETUP][name] = clone.path
+        self.save()
 
     def save(self):
         Utility.save_json(self.setup, self.PATH, True)
@@ -161,6 +176,142 @@ class HintsDialog(wx.Dialog):
     def update_actions():
         for key in HintsDialog.ACTIONS.keys():
             HintsDialog.ACTIONS[key] = ItemsRequiringUpdates.get_action_state(key)
+
+
+class LocalRepoSelector(wx.Dialog):
+    """A selector for local git repos (git clones) for all repos required for milestone publishing."""
+
+    def __init__(self, parent: wx.Panel, local_clone_setup: LocalRepoSetup):
+        self.__clones = local_clone_setup.clones
+        title = 'Local git Repos required to create a Milestone'
+        size = wx.Size(900, 600)
+        super().__init__(parent=parent, title=title,
+                         size=size,
+                         style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
+        self.SetMinSize(size)
+        self.panel = wx.Panel(self)
+        self.buttonOk = wx.Button(self, wx.ID_OK)
+        s = self.buttonOk.GetSize()
+        s.SetWidth(250)
+        self.buttonCancel = wx.Button(self, wx.ID_CANCEL)
+        self.sizerB = wx.StdDialogButtonSizer()
+        self.sizerB.AddButton(self.buttonOk)
+        self.sizerB.AddButton(self.buttonCancel)
+        self.sizerB.Realize()
+        self.sizer = wx.BoxSizer(wx.VERTICAL)
+        panel_sizer = wx.BoxSizer(wx.VERTICAL)
+        self.buttons = []
+        self.texts = []
+        fixed = [LocalRepoSetup.DD_SCHEMA, LocalRepoSetup.DD_MIRROR_MASTER]
+        tb_size = wx.Size(300, 80)
+        ib_size = wx.Size(300, 40)
+        for name, clone in self.__clones.items():
+            bs = wx.BoxSizer(wx.HORIZONTAL)
+            if name in fixed:
+                button = wx.StaticText(self.panel, label=clone.name, style=wx.ALIGN_CENTER, size=s)
+            else:
+                button = wx.Button(self.panel, label=name, size=s)
+                button.Bind(wx.EVT_BUTTON, self.__on_select)
+            self.buttons.append(button)
+            bs.Add(button, 1, wx.EXPAND | wx.ALL, 5)
+            text_ctrl = wx.TextCtrl(self.panel, id=-1, value=clone.label, pos=wx.DefaultPosition, size=tb_size,
+                                    style=wx.SUNKEN_BORDER | wx.TE_READONLY | wx.HSCROLL | wx.TE_MULTILINE)
+            self.texts.append(text_ctrl)
+            bs.Add(text_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+            panel_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        for name in [LocalRepoSetup.SYS_SCHEMA, LocalRepoSetup.DD_MIRROR_BRANCH]:
+            issue_name, issue_description, _ = LocalRepoSetup.issue_and_branch_name(name)
+            text = f'Issue Title: {issue_name}\nIssue Description: {issue_description}'
+            bs = wx.BoxSizer(wx.HORIZONTAL)
+            label = name if name == LocalRepoSetup.SYS_SCHEMA else name.replace(' Milestone Branch', '')
+            button = wx.Button(self.panel, label=f'Create Issue {label}', size=s)
+            button.Bind(wx.EVT_BUTTON, self.__on_issue_select)
+            bs.Add(button, 1, wx.EXPAND | wx.ALL, 5)
+            text_ctrl = wx.TextCtrl(self.panel, id=-1, value=text, pos=wx.DefaultPosition, size=ib_size,
+                                    style=wx.SUNKEN_BORDER | wx.TE_READONLY | wx.TE_MULTILINE)
+            self.texts.append(text_ctrl)
+            bs.Add(text_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+            panel_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+
+        self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
+        self.panel.SetSizer(panel_sizer)
+        self.sizer.Add(self.sizerB, border=5, flag=wx.ALIGN_RIGHT | wx.ALL)
+        self.SetSizer(self.sizer)
+
+    def __on_select(self, event):
+        for i, btn in enumerate(self.buttons):
+            if event.EventObject == btn:
+                self.__repo_path_selector(event.EventObject.LabelText)
+
+    def __on_issue_select(self, event):
+        name = event.EventObject.LabelText
+        if name.endswith(LocalRepoSetup.SYS_SCHEMA):
+            url = 'https://community.opengroup.org/osdu/platform/system/schema-service/-/issues/new'
+        else:
+            url = 'https://community.opengroup.org/osdu/data/data-definitions/-/issues/new'
+        webbrowser.open(url, new=0, autoraise=True)
+
+    def __repo_path_selector(self, clone_name: str):
+        with wx.DirDialog(self, f'Select Path for {clone_name}') as fileDialog:
+            if fileDialog.ShowModal() == wx.ID_CANCEL:
+                return
+            msg = ''
+            # Proceed loading the repo chosen by the user
+            pathname = fileDialog.GetPath()
+            if os.path.exists(pathname):
+                try:
+                    msg = self.__initialize_clone_repo(clone_name, pathname)
+                except git.InvalidGitRepositoryError as err:
+                    msg = f'GitLab error:\n{str(err)}'
+            if msg:
+                with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
+                    message.ShowModal()
+                Logger.log_error_or_warning(msg, immediate=True)
+
+    def __initialize_clone_repo(self, clone_name: str, pathname: str) -> str:
+        repo = LocalRepo(path=pathname)
+        repo_ok = self.validate_named_repo(clone_name, repo)
+        if not repo_ok:
+            msg = "The repository doesn't seem to be correct. Try again, please."
+        else:
+            msg = self.__validate(clone_name, pathname)
+            if msg == '':
+                self.__clones[clone_name].set_path(pathname)
+                self.__refresh()
+        return msg
+
+    @staticmethod
+    def validate_named_repo(clone_name: str, repo: LocalRepo) -> bool:
+        if clone_name == LocalRepoSetup.SYS_SCHEMA:
+            test_file = os.path.join('deployments', 'shared-schemas', 'osdu', 'load_sequence.1.0.0.json')
+        else:
+            test_file = os.path.join(Constants.ER_FOLDER[0], Constants.README_MD)
+        sha, _ = repo.last_commit(str(test_file))
+        return sha is not None
+
+    def __validate(self, clone_name: str, pathname: str) -> str:
+        msg = ''
+        if clone_name == LocalRepoSetup.DD_MIRROR_BRANCH:
+            if pathname == self.__clones[LocalRepoSetup.DD_MIRROR_MASTER].path:
+                msg = (f'Error: {LocalRepoSetup.DD_MIRROR_MASTER} and {LocalRepoSetup.DD_MIRROR_BRANCH} '
+                       f'must refer to separate clones.\nSelect a different local git repository or run\n'
+                       f'"git clone {self.__clones[LocalRepoSetup.DD_MIRROR_MASTER].remote_git} local_path".')
+        return msg
+
+    def __refresh(self):
+        for i, name in enumerate(self.__clones.keys()):
+            self.texts[i].SetValue(self.__clones[name].label)
+
+    @property
+    def get_local_repo_setup(self) -> LocalRepoSetup:
+        return LocalRepoSetup(self.__clones)
+
+    @property
+    def is_complete(self) -> bool:
+        ok = True
+        for clone in self.__clones.values():
+            ok = ok and clone.defined and LocalRepoSelector.validate_named_repo(clone.name, LocalRepo(clone.path))
+        return ok
 
 
 class NewMilestone(wx.Dialog):
@@ -254,17 +405,25 @@ class ProposalSelector(wx.Dialog):
     VERSION_PATTERN = "^[0-9]+.[0-9]+.[0-9]+$"
     NEW_TYPE = 'NewType'
     UPD_TYPE = 'UpdateType'
+    RENAME_TYPE = 'RenameType'
+    DELETE_TYPE = 'DeleteType'
+    __SIZES = {NEW_TYPE: wx.Size(450, 150), DELETE_TYPE: wx.Size(450, 150),
+               UPD_TYPE: wx.Size(450, 180), RENAME_TYPE: wx.Size(450, 210)}
+    __TITLE = {NEW_TYPE: 'New Proposal Workbook Generation',
+               DELETE_TYPE: 'Delete a work-in-progress Proposal/Schema',
+               UPD_TYPE: 'Upgrade Proposal Workbook Generation',
+               RENAME_TYPE: 'Rename a work-in-progress Proposal/Schema'}
 
     def __init__(self, parent, dialog_type: str):
+        EntityDependencies.reset()  # we could see external changes like rollbacks
         self.dialog_type = dialog_type
-        title = 'New Proposal Workbook Generation' if dialog_type == self.NEW_TYPE \
-            else 'Upgrade Proposal Workbook Generation'
-        size = wx.Size(450, 150) if dialog_type == self.NEW_TYPE \
-            else wx.Size(450, 180)
+        size = ProposalSelector.__SIZES.get(dialog_type, wx.Size(450, 150))
+        title = ProposalSelector.__TITLE.get(dialog_type, 'Error: wrong dialog_type')
         super().__init__(parent=parent, title=title,
                          size=size,
                          style=wx.DEFAULT_DIALOG_STYLE | wx.RESIZE_BORDER)
         self.entity_name_version = 'EntityName.1.0.0'
+        self.rename_to = 'RenameToEntityName.1.0.0'
         self.version = '.'.join(self.entity_name_version.split('.')[-3:])
         self.SetMinSize(size)
         self.panel = wx.Panel(self)
@@ -281,6 +440,7 @@ class ProposalSelector(wx.Dialog):
         # Group-type Combo
         bs0 = wx.BoxSizer(wx.HORIZONTAL)
         label_et = wx.StaticText(self.panel, label="Entity Name and Version:", style=wx.ALIGN_RIGHT)
+        self.std_color = label_et.GetForegroundColour()
         l_size = label_et.GetSize()
         label_gt = wx.StaticText(self.panel, label="Group Type:", style=wx.ALIGN_RIGHT, size=l_size)
         bs0.Add(label_gt, 1, wx.EXPAND | wx.ALL, 5)
@@ -312,6 +472,15 @@ class ProposalSelector(wx.Dialog):
             self.ver_txt_ctrl.Bind(wx.EVT_TEXT, self.__on_version_edit)
             bs2.Add(self.ver_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
             panel_sizer.Add(bs2, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        elif dialog_type == self.RENAME_TYPE:
+            label = wx.StaticText(self.panel, label="Rename to Version:", style=wx.ALIGN_RIGHT, size=l_size)
+            bs2 = wx.BoxSizer(wx.HORIZONTAL)
+            bs2.Add(label, 1, wx.EXPAND | wx.ALL, 5)
+            self.mv_txt_ctrl = wx.TextCtrl(self.panel, id=-1, value=self.rename_to, pos=wx.DefaultPosition,
+                                           style=wx.TE_DONTWRAP | wx.SUNKEN_BORDER | wx.TE_RICH)
+            self.mv_txt_ctrl.Bind(wx.EVT_TEXT, self.__on_text_edit)
+            bs2.Add(self.mv_txt_ctrl, 2, wx.EXPAND | wx.ALL, 5)
+            panel_sizer.Add(bs2, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
 
         self.sizer.Add(self.panel, border=5, flag=wx.EXPAND | wx.ALIGN_LEFT | wx.ALL)
         self.panel.SetSizer(panel_sizer)
@@ -326,30 +495,63 @@ class ProposalSelector(wx.Dialog):
 
     def __on_text_edit(self, event):
         txt = event.EventObject.GetValue()
-        self.entity_name_version = txt
+        if event.EventObject == self.env_txt_ctrl:
+            self.entity_name_version = txt
+        else:
+            self.rename_to = txt
         self.__validate()
 
     def __validate(self):
         m = re.match(self.PATTERN, self.entity_name_version)
-        color = wx.RED if m is None else wx.BLACK
-        if color == wx.BLACK:
-            if self.dialog_type == self.NEW_TYPE:
-                color = wx.RED if self.__check_existence() else wx.BLACK
+        color = wx.RED if m is None else self.std_color
+        if color == self.std_color:
+            if self.dialog_type in [self.NEW_TYPE, self.DELETE_TYPE]:
+                color = wx.RED if self.__check_existence(self.entity_name_version) else self.std_color
             else:
-                color = wx.BLACK if self.__check_existence() else wx.RED
-        ok = color == wx.BLACK
+                color = self.std_color if self.__check_existence(self.entity_name_version) else wx.RED
+        ok = color == self.std_color
         self.env_txt_ctrl.SetForegroundColour(color)
-        if self.dialog_type == self.UPD_TYPE:
-            m = re.match(self.VERSION_PATTERN, self.version)
-            color = wx.RED if m is None else wx.BLACK
-            if color == wx.BLACK:
-                color = wx.BLACK if self.__validate_version() else wx.RED
-            self.ver_txt_ctrl.SetForegroundColour(color)
-            ok = ok and color == wx.BLACK
+        ok = self.__mode_specific_validate(ok)
         if ok:
             self.buttonOk.Enable()
         else:
             self.buttonOk.Disable()
+
+    def __mode_specific_validate(self, ok):
+        if self.dialog_type == self.UPD_TYPE:
+            m = re.match(self.VERSION_PATTERN, self.version)
+            color = wx.RED if m is None else self.std_color
+            if color == self.std_color:
+                color = self.std_color if self.__validate_version() else wx.RED
+            self.ver_txt_ctrl.SetForegroundColour(color)
+            ok = ok and color == self.std_color
+        elif self.dialog_type in [self.DELETE_TYPE, self.RENAME_TYPE]:
+            what = 'deleted' if self.dialog_type == self.DELETE_TYPE else 'renamed'
+            # check whether the type is work-in-progress
+            path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, self.group_type,
+                                    self.entity_name_version + Constants.JSON_EXTENSION))
+            if kind := Constants.path_to_kind(path):
+                published = SchemaInfo.is_in_remote(kind)
+                if published:
+                    Logger.log_error_or_warning(f'The type {self.entity_name_version} is already published '
+                                                f'and cannot be {what}.', immediate=True)
+                    color = wx.RED
+                else:
+                    color = self.std_color if ok else wx.RED
+                self.env_txt_ctrl.SetForegroundColour(color)
+                ok = ok and not published  # must not be published
+            if self.dialog_type == self.RENAME_TYPE:
+                exists = self.__check_existence(self.rename_to)
+                if exists:
+                    Logger.log_error_or_warning(f'The entity {self.rename_to} already exists and used.',
+                                                immediate=True)
+                    color = wx.RED
+                else:
+                    m = re.match(self.PATTERN, self.rename_to)
+                    color = wx.RED if m is None else self.std_color
+                self.mv_txt_ctrl.SetForegroundColour(color)
+                ok = ok and not exists and color != wx.RED  # must not exist at all locally
+        return ok
 
     def __validate_version(self) -> bool:
         old_v = self.entity_name_version.split('.')[-3:]
@@ -360,13 +562,13 @@ class ProposalSelector(wx.Dialog):
             if not v.isdigit() or not new_v[i].isdigit():
                 return False
         return (
-            int(old_v[0]) < int(new_v[0])
-            or (int(old_v[0]) == int(new_v[0]) and int(old_v[1]) < int(new_v[1]))
-            or (
-                int(old_v[0]) == int(new_v[0])
-                and int(old_v[1]) == int(new_v[1])
-                and int(old_v[2]) < int(new_v[2])
-            )
+                int(old_v[0]) < int(new_v[0])
+                or (int(old_v[0]) == int(new_v[0]) and int(old_v[1]) < int(new_v[1]))
+                or (
+                        int(old_v[0]) == int(new_v[0])
+                        and int(old_v[1]) == int(new_v[1])
+                        and int(old_v[2]) < int(new_v[2])
+                )
         )
 
     def __on_version_edit(self, event):
@@ -374,10 +576,12 @@ class ProposalSelector(wx.Dialog):
         self.version = txt
         self.__validate()
 
-    def __check_existence(self) -> bool:
+    def __check_existence(self, entity_name_version) -> bool:
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
-        key = f'{self.group_type}{Constants.SEPARATOR_UNESCAPED}{self.entity_name_version}'
+        key = f'{self.group_type}{Constants.SEPARATOR_UNESCAPED}{entity_name_version}'
+        if self.dialog_type == self.DELETE_TYPE:
+            return key not in EntityDependencies.ENTITY_DEPENDENCIES.keys()
         return key in EntityDependencies.ENTITY_DEPENDENCIES.keys()
 
 
@@ -390,6 +594,7 @@ class OsduApp(wx.Frame):
         self.action_to_checkbox = {}
         self.widget_to_function = {}
         self.schema_repo_branch = None
+        self.__previous_branch = ''
         self.schema_branch_combo = None
         self.community = None
         self.milestone_sync_repo = None
@@ -434,10 +639,23 @@ class OsduApp(wx.Frame):
             ok = NewMilestone.launch(self.panel, repo)
             if not ok:
                 exit('The next milestone type must be set. Exit')
+            SchemaInfo.load_remote_schema_status(repo.path)
 
     @staticmethod
     def on_windows() -> bool:
         return os.name == 'nt'
+
+    def __info_error_message_popup(self, msg: str, yes_no=False) -> bool:
+        if msg.strip().endswith('?'):
+            icon = wx.ICON_QUESTION
+        else:
+            icon = wx.ICON_ERROR if msg.startswith('Error') or msg.startswith('Fatal Error') else wx.ICON_INFORMATION
+        ctrl = wx.CANCEL | wx.YES | wx.NO if yes_no else wx.OK
+        with wx.GenericMessageDialog(self, msg, style=icon | ctrl) as message:
+            selected = message.ShowModal()
+            result = selected == wx.ID_OK | wx.ID_YES
+        Logger.log_error_or_warning(msg)
+        return result
 
     def __compose_btn(self) -> wx.Size:
         bs = wx.BoxSizer(wx.HORIZONTAL)
@@ -648,6 +866,18 @@ class OsduApp(wx.Frame):
         m_widget = options.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__update_proposal,
                                                f'Proposals menu "{label}"\n{c_hlp}')
+        options.AppendSeparator()
+        label = 'Delete a work-in-progress proposal/schema'
+        c_hlp = 'Delete a not yet published, work-in-progress proposal workbook and or schemas and documentation.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__delete_proposal,
+                                               f'Proposals menu "{label}"\n{c_hlp}')
+        label = 'Rename a work-in-progress proposal/schema'
+        c_hlp = 'Rename a not yet published, work-in-progress proposal workbook and or schemas and documentation.'
+        m_widget = options.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__rename_proposal,
+                                               f'Proposals menu "{label}"\n{c_hlp}')
+
         menu_bar.Append(options, "&Proposals")
 
     def __setup_manifest_generator_options(self, menu_bar) -> dict:
@@ -802,8 +1032,7 @@ class OsduApp(wx.Frame):
     def __branch_dirty_error(self):
         msg = (f'Error:\n\nThe current branch "{self.schema_repo_branch}" contains uncommitted changes.\n'
                f'Please commit or shelve the changes before changing branch.')
-        with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
-            message.ShowModal()
+        self.__info_error_message_popup(msg)
 
     def __set_branch(self, cid: int, branch: str):
         if cid != self._schema_repo_sid:
@@ -822,15 +1051,13 @@ class OsduApp(wx.Frame):
     def __try_set_branch(self, repo_path: Union[str, None], branch: str) -> bool:
         repo = LocalRepo(repo_path)
         if branch not in repo.repo.heads:
-            with wx.GenericMessageDialog(self, f'Branch {branch} no longer exists', style=wx.OK) as message:
-                message.ShowModal()
+            self.__info_error_message_popup(f'Error: Branch {branch} no longer exists')
             return False
         try:
             br = repo.repo.heads[branch]
             br.checkout()
         except GitCommandError as err:
-            with wx.GenericMessageDialog(self, f'GitLab Error\n{str(err)}', style=wx.OK) as message:
-                message.ShowModal()
+            self.__info_error_message_popup(f'Error: GitLab Error\n{str(err)}')
             return False
         return True
 
@@ -846,6 +1073,9 @@ class OsduApp(wx.Frame):
                 lines = self.logs.GetValue().split('\n')
                 with open(pathname, 'w') as file:
                     file.writelines('\n'.join(lines))
+                if self.__info_error_message_popup(msg='Do you want to clear the Error and Warning Message Area?',
+                                                   yes_no=True):
+                    self.logs.Clear()
             except IOError:
                 wx.LogError(f"Cannot open file '{pathname}'.")
 
@@ -858,8 +1088,7 @@ class OsduApp(wx.Frame):
             try:
                 self.__execute_menubar_function(mid)
             except FatalOsduComposerException as err:
-                with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
-                    message.ShowModal()
+                self.__info_error_message_popup(f'Fatal Error\n{str(err)}')
         else:
             Logger.log_error_or_warning('Error: Could not figure out which function to execute.')
 
@@ -868,7 +1097,7 @@ class OsduApp(wx.Frame):
         Logger.reset()
         self.__start_and_finish_logging(start=True, message=message)
         menubar_function(mid)
-        Logger.report(report_spelling=False)
+        Logger.report(report_spelling=False, what=message)
         self.__start_and_finish_logging(start=False)
 
     @staticmethod
@@ -889,7 +1118,7 @@ class OsduApp(wx.Frame):
                     readme = os.path.join('E-R', Constants.README_MD)
                     sha, _ = repo.last_commit(readme)
                     if sha is None:
-                        msg = "The repository doesn't seem to be correct."
+                        msg = "Error: The repository doesn't seem to be correct."
                     else:
                         self.community.Clear()
                         self.community.AppendText(pathname)
@@ -899,63 +1128,40 @@ class OsduApp(wx.Frame):
                         if not ok:
                             exit('The next milestone type must be set. Exit')
                 except git.InvalidGitRepositoryError as err:
-                    msg = f'GitLab error:\n{str(err)}'
+                    msg = f'Error: GitLab error:\n{str(err)}'
             if msg is not None:
-                with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
-                    message.ShowModal()
+                self.__info_error_message_popup(msg)
 
-    def __on_community_sync_select(self, event):
-        with wx.DirDialog(self, "Select Path to Community Mirror "
-                                "Milestone Synchronization Repository") as fileDialog:
-            if fileDialog.ShowModal() == wx.ID_CANCEL:
-                return
-            msg = ''
-            # Proceed loading the file chosen by the user
-            pathname = fileDialog.GetPath()
-            if os.path.exists(pathname):
-                try:
-                    msg = self.__initialize_milestone_sync_repo(pathname)
-                except git.InvalidGitRepositoryError as err:
-                    msg = f'GitLab error:\n{str(err)}'
-            if msg:
-                with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
-                    message.ShowModal()
-
-    def __initialize_milestone_sync_repo(self, pathname: str):
+    def __initialize_milestone_sync_repo(self, repo_name: str, local_repo_setup: LocalRepoSetup):
+        pathname = local_repo_setup.clones[repo_name].path
         repo = LocalRepo(path=pathname)
-        readme = os.path.join('E-R', Constants.README_MD)
-        sha, _ = repo.last_commit(readme)
-        if sha is None:
-            msg = "The repository doesn't seem to be correct."
-        else:
+        repo_ok = LocalRepoSelector.validate_named_repo(repo_name, repo)
+        if repo_ok:
             msg = ''
-            self.paired_repos.set_community_sync_mirror(pathname)
-            m_name = Constants.MILESTONE_NEXT_NAME.replace('.', '-').lower()
-            m_tag = Constants.MILESTONE_NEXT_TAG.replace('.', '-').lower()
-            branch_name = f'publish-dd-{m_name}-{m_tag}'
-            self.milestone_sync_repo = MilestoneSyncRepo(pathname, branch_name)
+            _, _, branch_name = LocalRepoSetup.issue_and_branch_name(repo_name)
+            self.milestone_sync_repo = MilestoneSyncRepo(repo_name, pathname, branch_name)
+        else:
+            msg = f"The repository {LocalRepoSetup.DD_MIRROR_BRANCH} doesn't seem to be correct."
         return msg
 
     def __on_start(self, event):
-        self.__generate_all()
+        self.__generate_all(True)
         if HintsDialog.launch(self.panel):
             self.__update_action_checkboxes()
 
-    def __generate_all(self):
-        OsduSpellChecker.reset()  # clear the word list
-        Progress.reset()
-        Logger.reset()
+    def __generate_all(self, start: bool):
         Utility.milestone_status()
         self.__update_branch_name()
-        self.__start_and_finish_logging(start=True)
-        if isinstance(Logger.WIDGET, wx.TextCtrl):
-            Logger.WIDGET.Clear()
-            Logger.WIDGET.AppendText(f'Started {self.__start_date.isoformat()}\n')
+        if start:
+            self.__reset_and_start()
+            if isinstance(Logger.WIDGET, wx.TextCtrl):
+                if self.schema_repo_branch != self.__previous_branch:
+                    Logger.WIDGET.Clear()
+                    self.__previous_branch = self.schema_repo_branch
         try:
             self.__execute_selected_steps()
         except FatalOsduComposerException as err:
-            with wx.GenericMessageDialog(self, f'Fatal Error\n{str(err)}', style=wx.OK) as message:
-                message.ShowModal()
+            self.__info_error_message_popup(f'Fatal Error\n{str(err)}')
         self.__start_and_finish_logging(start=False)
 
     def __update_action_checkboxes(self):
@@ -1026,7 +1232,7 @@ class OsduApp(wx.Frame):
         #  done
         Progress.increment_guides_examples(finish=True)
         Logger.stage_info_pop()
-        Logger.report(report_spelling=False)
+        Logger.report(report_spelling=False, what='Guides/JSON Injection')
 
     def __run_schema_upgrades(self):
         Logger.stage_info_push('Schema Upgrade Configurations')
@@ -1038,7 +1244,7 @@ class OsduApp(wx.Frame):
         Logger.stage_info_pop()
         Logger.stage_info_push('Schema Upgrade Configuration Testing')
         SchemaUpgradeTester(configuration, not self.skip_md.GetValue() or self.force.GetValue())
-        Logger.report(report_spelling=False)
+        Logger.report(report_spelling=False, what='Schema Upgrade/Reverence Value Look-Up')
         Progress.increment_schema_upgrade(finish=True)
         Logger.stage_info_pop()
 
@@ -1164,8 +1370,10 @@ class OsduApp(wx.Frame):
             return
         if start:
             self.__start_date = datetime.datetime.now(tz=get_localzone())
-            Logger.WIDGET.Clear()
-            text = f'Started {datetime.datetime.now(tz=get_localzone()).isoformat()}\n'
+            if self.schema_repo_branch != self.__previous_branch:
+                Logger.WIDGET.Clear()
+                self.__previous_branch = self.schema_repo_branch
+            text = f'Started {datetime.datetime.now(tz=get_localzone()).isoformat(timespec="seconds")}\n'
             if message:
                 text = f'{text}{message}\n'
             Logger.WIDGET.AppendText(text)
@@ -1173,7 +1381,8 @@ class OsduApp(wx.Frame):
             current = datetime.datetime.now(tz=get_localzone())
             delta = current - self.__start_date
             status = 'Finished'
-            Logger.WIDGET.AppendText(f'\n\n{status} {datetime.datetime.now(tz=get_localzone()).isoformat()}, '
+            Logger.WIDGET.AppendText(f'\n\n{status} '
+                                     f'{current.isoformat(timespec="seconds")}, '
                                      f'runtime: {int(delta.total_seconds())} seconds\n')
 
     @staticmethod
@@ -1193,10 +1402,45 @@ class OsduApp(wx.Frame):
         SchemaServiceBootstrapper(arguments)
 
     def __create_milestone(self, mid):
-        if not self.paired_repos.get_community_sync_mirror():
-            self.__on_community_sync_select(event=None)
-        else:
-            self.__initialize_milestone_sync_repo(self.paired_repos.get_community_sync_mirror())
+        doc_url = ('https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/'
+                   '_doc/MilestonePublishProcedure.md#milestone-instructions')
+        webbrowser.open(doc_url, new=0, autoraise=True)
+        paired_repo = PairedRepos()
+        local_repo_setup = paired_repo.get_local_repo_setup()
+        with LocalRepoSelector(self.panel, local_repo_setup) as dlg:
+            if dlg.ShowModal() != wx.ID_OK:
+                return  # give up
+            elif dlg.is_complete:
+                local_repo_setup = dlg.get_local_repo_setup
+                paired_repo.set_local_repo_setup(local_repo_setup)
+            else:
+                missing = []
+                for clone in dlg.get_local_repo_setup.clones.values():
+                    if not clone.defined:
+                        missing.append(f'"{clone.name}"')
+                missing_lst = ', '.join(missing)
+                self.__info_error_message_popup(f'Error: All local git repositories must be defined.\n'
+                                                f'Please clone the missing repositories {missing_lst}.')
+                return
+        self.__sync_schema_service_resources(mid, local_repo_setup)
+        self.__sync_dd_mirror_milestone(mid, local_repo_setup)
+
+    def __sync_schema_service_resources(self, mid, local_repo_setup: LocalRepoSetup):
+        self.__initialize_milestone_sync_repo(LocalRepoSetup.SYS_SCHEMA, local_repo_setup)
+        if not self.milestone_sync_repo:
+            return
+        local_repo = self.milestone_sync_repo.checkout_master_locally()
+        if not local_repo:
+            Logger.log_error_or_warning('Error: could not check out local master.')
+            return
+        self.__bootstrap(mid)
+        branch = self.milestone_sync_repo.branch.name
+        Logger.stage_info_push(f'Synchronizing to {LocalRepoSetup.SYS_SCHEMA} branch "{branch}".')
+        self.milestone_sync_repo.synchronize_all()
+        Logger.stage_info_pop()
+
+    def __sync_dd_mirror_milestone(self, mid, local_repo_setup: LocalRepoSetup):
+        self.__initialize_milestone_sync_repo(LocalRepoSetup.DD_MIRROR_BRANCH, local_repo_setup)
         if not self.milestone_sync_repo:
             return
         local_repo = self.milestone_sync_repo.checkout_master_locally()
@@ -1204,33 +1448,36 @@ class OsduApp(wx.Frame):
             Logger.log_error_or_warning('Error: could not check out local master.')
             return
         if self.__make_all_reference_value_workbook(mid, write_file=False):
-            msg = (f'{Constants.ALL_REFERENCE_VALUES_WB} and/or {Constants.ALL_ENTITIES_PROPERTIES_WB} '
+            msg = (f'Error: {Constants.ALL_REFERENCE_VALUES_WB} and/or {Constants.ALL_ENTITIES_PROPERTIES_WB} '
                    f'must be regenerated and committed.')
-            with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
-                message.ShowModal()
-            Logger.log_error_or_warning(msg)
+            self.__info_error_message_popup(msg)
             self.milestone_sync_repo.checkout_previous_local_branch(local_repo)
             return
         if self.__preferred_schema_version_update_required():
             self.milestone_sync_repo.checkout_previous_local_branch(local_repo)
             return
+        self.__reset_and_start()
 
         self.__bootstrap(mid)
         self.__set_generate_all_options()
-        self.__generate_all()
+        self.__generate_all(False)
         branch = self.milestone_sync_repo.branch.name
-        Logger.stage_info_push(f'Synchronizing to Community branch "{branch}".')
+        Logger.stage_info_push(f'Synchronizing to {LocalRepoSetup.DD_MIRROR_BRANCH} branch "{branch}".')
         self.milestone_sync_repo.synchronize_all()
         Logger.stage_info_pop()
+
+    def __reset_and_start(self):
+        OsduSpellChecker.reset()  # clear the word list
+        Progress.reset()
+        Logger.reset()
+        self.__start_and_finish_logging(start=True)
 
     def __preferred_schema_version_update_required(self) -> bool:
         psv = PreferredSchemaVersion(write=False)
         if psv.update_required:
-            msg = (f'The {os.path.basename(psv.PREFERRED_SCHEMA_VERSION_WORKBOOK)} must be updated first, '
+            msg = (f'Error: The {os.path.basename(psv.PREFERRED_SCHEMA_VERSION_WORKBOOK)} must be updated first, '
                    f'committed, followed by re-generating Reference Value manifests.')
-            Logger.log_error_or_warning(msg)
-            with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
-                message.ShowModal()
+            self.__info_error_message_popup(msg)
         return psv.update_required
 
     def __set_generate_all_options(self):
@@ -1298,10 +1545,25 @@ class OsduApp(wx.Frame):
                 gt = os.path.basename(os.path.dirname(pg.workbook_path))
                 info = f'Please open the workbook {fn}\nin folder {gt}\n' \
                        f'and save it before continuing with the schema generation.'
-                with wx.GenericMessageDialog(self, info, style=wx.OK) as message:
-                    message.ShowModal()
+                self.__info_error_message_popup(info)
             else:
-                print('Gave up creating a new proposal workbook')
+                Logger.log_error_or_warning('Gave up creating a new proposal workbook', immediate=True)
+
+    def __delete_proposal(self, mid):
+        with ProposalSelector(self.panel, ProposalSelector.DELETE_TYPE) as dlg:
+            if dlg.ShowModal() == wx.ID_OK:
+                entity_version = f'{dlg.group_type}{Constants.SEPARATOR_UNESCAPED}{dlg.entity_name_version}'
+                print(f'Ok selected for deletion: group-type: {entity_version}')
+                path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, dlg.group_type,
+                                        dlg.entity_name_version + Constants.JSON_EXTENSION))
+                kind = Constants.path_to_kind(path)
+                info = f'Deletion of work-in-progress {kind}'
+                Logger.log_error_or_warning(info, immediate=True)
+                info = info + '\n' + self.schema_repo.delete_schema(entity_version)
+                self.__info_error_message_popup(info)
+                self.__clean_dependencies()
+            else:
+                Logger.log_error_or_warning('Gave up deleting a work-in-progress proposal/schema', immediate=True)
 
     def __update_proposal(self, mid):
         with ProposalSelector(self.panel, ProposalSelector.UPD_TYPE) as dlg:
@@ -1321,10 +1583,36 @@ class OsduApp(wx.Frame):
                       f'new version {dlg.version}')
                 info = f'Please open the workbook {fn}\nin folder {gt}\n' \
                        f'and save it before continuing with the schema generation.'
-                with wx.GenericMessageDialog(self, info, style=wx.OK) as message:
-                    message.ShowModal()
+                self.__info_error_message_popup(info)
             else:
-                print('Gave up incrementing a schema version')
+                Logger.log_error_or_warning('Gave up incrementing a schema version', immediate=True)
+
+    def __rename_proposal(self, mid):
+        with ProposalSelector(self.panel, ProposalSelector.RENAME_TYPE) as dlg:
+            if dlg.ShowModal() == wx.ID_OK:
+                src_ev = f'{dlg.group_type}{Constants.SEPARATOR_UNESCAPED}{dlg.entity_name_version}'
+                src_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, dlg.group_type,
+                                            dlg.entity_name_version + Constants.JSON_EXTENSION))
+                src_kind = Constants.path_to_kind(src_path)
+                trg_ev = f'{dlg.group_type}{Constants.SEPARATOR_UNESCAPED}{dlg.rename_to}'
+                trg_path = str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, dlg.group_type,
+                                            dlg.rename_to + Constants.JSON_EXTENSION))
+                trg_kind = Constants.path_to_kind(trg_path)
+                print(f'Ok selected for renaming: group-type: {src_kind}  to {trg_path}')
+                info = f'Preparing rename of work-in-progress {src_kind} to {trg_kind}'
+                Logger.WIDGET.AppendText(info)
+                info = self.schema_repo.rename_schema(src_ev, trg_ev)
+                self.__clean_dependencies()
+                self.__info_error_message_popup(info)
+            else:
+                Logger.log_error_or_warning('Gave up renaming a work-in-progress proposal/schema', immediate=True)
+
+    @staticmethod
+    def __clean_dependencies():
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        # the following removes renamed/deleted items
+        EntityDependencies.save_dependencies(EntityDependencies.ENTITY_DEPENDENCIES)
 
     @staticmethod
     def __dependent_proposals_create_commands(in_args: Arguments):

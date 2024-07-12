@@ -167,6 +167,14 @@
     "osdu:wks:master-data--ConnectedSourceDataJob:1.3.0",
     "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0"
   ],
+  "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": [
+    "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
+    "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0",
+    "osdu:wks:master-data--ConnectedSourceDataJob:1.2.0",
+    "osdu:wks:master-data--ConnectedSourceDataJob:1.3.0",
+    "osdu:wks:master-data--ConnectedSourceDataJob:1.4.0",
+    "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0"
+  ],
   "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0": [
     "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0"
   ],
@@ -207,6 +215,9 @@
   "osdu:wks:master-data--FluidsReport:1.2.0": [
     "osdu:wks:master-data--FluidsReport:1.0.0",
     "osdu:wks:master-data--FluidsReport:1.1.0"
+  ],
+  "osdu:wks:master-data--GenericSite:1.1.0": [
+    "osdu:wks:master-data--GenericSite:1.0.0"
   ],
   "osdu:wks:master-data--GeoPoliticalEntity:1.1.0": [
     "osdu:wks:master-data--GeoPoliticalEntity:1.0.0"
@@ -451,6 +462,12 @@
     "osdu:wks:master-data--Well:1.1.0",
     "osdu:wks:master-data--Well:1.2.0"
   ],
+  "osdu:wks:master-data--Well:1.4.0": [
+    "osdu:wks:master-data--Well:1.0.0",
+    "osdu:wks:master-data--Well:1.1.0",
+    "osdu:wks:master-data--Well:1.2.0",
+    "osdu:wks:master-data--Well:1.3.0"
+  ],
   "osdu:wks:master-data--WellActivity:1.1.0": [
     "osdu:wks:master-data--WellActivity:1.0.0"
   ],
@@ -670,6 +687,9 @@
   "osdu:wks:reference-data--ReservoirSegmentType:1.0.1": [
     "osdu:wks:reference-data--ReservoirSegmentType:1.0.0"
   ],
+  "osdu:wks:reference-data--ReservoirType:1.0.1": [
+    "osdu:wks:reference-data--ReservoirType:1.0.0"
+  ],
   "osdu:wks:reference-data--ResourceSecurityClassification:1.0.1": [
     "osdu:wks:reference-data--ResourceSecurityClassification:1.0.0"
   ],
@@ -804,6 +824,11 @@
     "osdu:wks:work-product-component--ColumnBasedTable:1.0.0",
     "osdu:wks:work-product-component--ColumnBasedTable:1.1.0"
   ],
+  "osdu:wks:work-product-component--ColumnBasedTable:1.3.0": [
+    "osdu:wks:work-product-component--ColumnBasedTable:1.0.0",
+    "osdu:wks:work-product-component--ColumnBasedTable:1.1.0",
+    "osdu:wks:work-product-component--ColumnBasedTable:1.2.0"
+  ],
   "osdu:wks:work-product-component--DataQuality:1.1.0": [
     "osdu:wks:work-product-component--DataQuality:1.0.0"
   ],
@@ -861,6 +886,13 @@
     "osdu:wks:work-product-component--FaultSystem:1.2.0",
     "osdu:wks:work-product-component--FaultSystem:1.3.0"
   ],
+  "osdu:wks:work-product-component--FaultSystem:1.4.1": [
+    "osdu:wks:work-product-component--FaultSystem:1.0.0",
+    "osdu:wks:work-product-component--FaultSystem:1.1.0",
+    "osdu:wks:work-product-component--FaultSystem:1.2.0",
+    "osdu:wks:work-product-component--FaultSystem:1.3.0",
+    "osdu:wks:work-product-component--FaultSystem:1.4.0"
+  ],
   "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.1.0": [
     "osdu:wks:work-product-component--FluidBoundaryInterpretation:1.0.0"
   ],
@@ -895,6 +927,9 @@
   "osdu:wks:work-product-component--GenericRepresentation:1.2.0": [
     "osdu:wks:work-product-component--GenericRepresentation:1.0.0",
     "osdu:wks:work-product-component--GenericRepresentation:1.1.0"
+  ],
+  "osdu:wks:work-product-component--GeoLabelSet:1.1.0": [
+    "osdu:wks:work-product-component--GeoLabelSet:1.0.0"
   ],
   "osdu:wks:work-product-component--GeoReferencedImage:1.1.0": [
     "osdu:wks:work-product-component--GeoReferencedImage:1.0.0"
@@ -1032,12 +1067,18 @@
     "osdu:wks:work-product-component--ProcessedInSAR:1.0.0",
     "osdu:wks:work-product-component--ProcessedInSAR:1.1.0"
   ],
+  "osdu:wks:work-product-component--ProductionValues:1.1.0": [
+    "osdu:wks:work-product-component--ProductionValues:1.0.0"
+  ],
   "osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.1.0": [
     "osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0"
   ],
   "osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.2.0": [
     "osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0",
     "osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.1.0"
+  ],
+  "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0": [
+    "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0"
   ],
   "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.1.0": [
     "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0"
@@ -1279,6 +1320,12 @@
     "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0",
     "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0"
   ],
+  "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1": [
+    "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0",
+    "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0",
+    "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0",
+    "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0"
+  ],
   "osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.1.0": [
     "osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0"
   ],
@@ -1349,6 +1396,11 @@
     "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0",
     "osdu:wks:work-product-component--WellboreIntervalSet:1.1.0"
   ],
+  "osdu:wks:work-product-component--WellboreIntervalSet:1.3.0": [
+    "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0",
+    "osdu:wks:work-product-component--WellboreIntervalSet:1.1.0",
+    "osdu:wks:work-product-component--WellboreIntervalSet:1.2.0"
+  ],
   "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0": [
     "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0"
   ],
@@ -1374,6 +1426,14 @@
     "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1",
     "osdu:wks:work-product-component--WellboreMarkerSet:1.3.0"
   ],
+  "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0": [
+    "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0",
+    "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
+    "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0",
+    "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1",
+    "osdu:wks:work-product-component--WellboreMarkerSet:1.3.0",
+    "osdu:wks:work-product-component--WellboreMarkerSet:1.4.0"
+  ],
   "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": [
     "osdu:wks:work-product-component--WellboreTrajectory:1.0.0"
   ],
@@ -1385,5 +1445,11 @@
     "osdu:wks:work-product-component--WellboreTrajectory:1.0.0",
     "osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
     "osdu:wks:work-product-component--WellboreTrajectory:1.2.0"
+  ],
+  "osdu:wks:work-product-component--WellboreTrajectory:1.4.0": [
+    "osdu:wks:work-product-component--WellboreTrajectory:1.0.0",
+    "osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
+    "osdu:wks:work-product-component--WellboreTrajectory:1.2.0",
+    "osdu:wks:work-product-component--WellboreTrajectory:1.3.0"
   ]
 }

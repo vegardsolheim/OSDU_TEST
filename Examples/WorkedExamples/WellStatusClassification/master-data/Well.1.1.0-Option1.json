@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--Well:Option-1-flat",
-  "kind": "osdu:wks:master-data--Well:1.3.0",
+  "kind": "osdu:wks:master-data--Well:1.4.0",
   "data": {
     "VersionCreationReason": "Demonstrate Option 1, flat well status and classification properties under data.",
     "FacilityTypeID": "namespace:reference-data--FacilityType:Well:",

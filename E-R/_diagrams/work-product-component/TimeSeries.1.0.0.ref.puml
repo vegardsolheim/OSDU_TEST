@@ -26,7 +26,7 @@ skinparam class {
 }
 package "TimeSeries Referenced-by View" <<rectangle>>
 {
-class "<size:16>TimeSeries</size>" as TimeSeries <<work-product-component>>
+class "<size:24>TimeSeries</size>" as TimeSeries <<work-product-component>>
 left to right direction
 class "TimeSeries" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
@@ -47,6 +47,10 @@ SeismicFault  →  TimeSeries.TimeSeriesID
 SeismicHorizon  →  TimeSeries.TimeSeriesID
 SubRepresentation  →  TimeSeries.TimeSeriesID
 UnsealedSurfaceFramework  →  TimeSeries.TimeSeriesID
+}
+abstract "AbstractTimeSeriesLink" <<abstract>> {
+WellboreIntervalSet  →  TimeSeries.TimeSeriesID
+WellboreMarkerSet  →  TimeSeries.TimeSeriesID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>

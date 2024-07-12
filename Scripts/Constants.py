@@ -18,6 +18,7 @@ class Constants(object):
     INTEGER = 'integer'
     NUMBER = 'number'
     BOOLEAN = 'boolean'
+    NONE_TYPE = 'none'
     ALL_OF = 'allOf'
     ONE_OF = 'oneOf'
     ANY_OF = 'anyOf'
@@ -268,11 +269,12 @@ class Constants(object):
     MEMBER_PROPOSALS_URL = 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/' \
                            'schema/-/tree/master/Proposals/'
     LOAD_PATH = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
+    LOAD_RELATIVE_PATH = 'relativePath'
     LOAD_SEQUENCE = 'load_sequence.1.0.0.json'  # schema registration resource file - containing all schemas
     REPORT_COLUMNS = ['Cumulative Name', 'Parent Type', 'Value Type', 'Required?', 'Title', 'Description', 'Pattern',
                       'Format', 'Frame of Reference', 'Indexing hint', 'Derived', 'Natural key', 'Example']
     # Milestone related constants
-    MILESTONE_STATE_FILE = os.path.join(SCHEMA_ROOT, '_doc','_MilestoneSettings.json')
+    MILESTONE_STATE_FILE = os.path.join(SCHEMA_ROOT, '_doc', '_MilestoneSettings.json')
     MILESTONE_TYPES = ['Incremental Milestone', 'Platform Milestone']
     MILESTONE_STATE = {}
     MILESTONE_NEXT_NAME = ''
@@ -452,10 +454,9 @@ class Constants(object):
         return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, 'PPDM_Lists_Report.md')
 
     @staticmethod
-    def get_manifest_report():
-        return  os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
-                             Constants.README_MD)
-
+    def get_manifest_report() -> str:
+        return str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, *Constants.MANIFESTS_FOLDER,
+                                Constants.README_MD))
 
     @staticmethod
     def formatted_comma_separated_list(schema: dict) -> str:
@@ -613,7 +614,8 @@ class Constants(object):
                 sv = '.'.join(matches[0][1:])
                 gt = os.path.basename(os.path.dirname(path))
                 if gt in [*Constants.GROUP_TYPES, Constants.ABSTRACT, Constants.MANIFEST]:
-                    et = en if gt == Constants.ABSTRACT and what == 'kind' else f'{gt}{Constants.SEPARATOR_UNESCAPED}{en}'
+                    et = en if gt == Constants.ABSTRACT and what == 'kind' \
+                        else f'{gt}{Constants.SEPARATOR_UNESCAPED}{en}'
                     return f'{pfx}{et}{sep}{sv}'
         return ''
 
@@ -663,6 +665,14 @@ class Constants(object):
         return xls_path if os.path.isfile(xls_path) else None
 
     @staticmethod
+    def get_generated_path(path: str) -> str:
+        fn = os.path.basename(os.path.splitext(path)[0])
+        gt = os.path.basename(os.path.dirname(path))
+        if gt == Constants.REFERENCE_DATA_GROUP_TYPE and fn.startswith(Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX):
+            fn = fn[len(Constants.REF_DATA_SCHEMA_WORKBOOK_PREFIX):]
+        return str(os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, gt, fn + Constants.JSON_EXTENSION))
+
+    @staticmethod
     def extract_side_car_info(schema: dict) -> list:
         sc = schema.get(Constants.X_SIDE_CAR)
         if isinstance(sc, list):
@@ -680,5 +690,7 @@ class Constants(object):
                 element[Constants.ENTITY_TYPE_LABEL] = side_car_type
             return [element]
 
-
-
+    @staticmethod
+    def camel_case_split_title(text: str) -> str:
+        words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
+        return words.title()

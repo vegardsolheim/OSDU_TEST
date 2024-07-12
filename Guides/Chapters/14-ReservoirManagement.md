@@ -40,7 +40,7 @@ worked examples.
 
 ## 14.2 Estimated Volumes
 
-[ReservoirEstimatedVolume](../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md) work-product-component
+[ReservoirEstimatedVolume](../../E-R/work-product-component/ReservoirEstimatedVolumes.1.1.0.md) work-product-component
 records carry a discriminator
 property [`EstimatedVolumeTypeID`](../../E-R/reference-data/ReservoirEstimatedVolumeType.1.0.0.md),
 either `EstimatedInPlaceVolumes` or `EstimatedUltimateRecoverableVolumes`. It carries details on hydrocarbons estimated
@@ -52,7 +52,7 @@ domain.
 
 ## 14.3 Geo-Labels
 
-The [GeoLabelSet](../../E-R/work-product-component/GeoLabelSet.1.0.0.md) acts as an object for collecting consolidated
+The [GeoLabelSet](../../E-R/work-product-component/GeoLabelSet.1.1.0.md) acts as an object for collecting consolidated
 geological properties or information related to a labelled
 master entity, which could be a Reservoir, Reservoir Segment, Field, Prospect, etc. Individual labels are name-value
 pairs categorised by a GeoLabelType which allows for specifying characteristics such as: the average porosity of a

@@ -723,7 +723,8 @@ class ValidateHyperLinks(object):
 
     def __validate_markdown_link(self, md_path, text, link):
         base_path = os.path.dirname(md_path)
-        path = os.path.join(base_path, link.split('#')[0])
+        # in local file system, use blank instead of %20
+        path = os.path.normpath(os.path.join(base_path, link.split('#')[0])).replace('%20', ' ')
         if not os.path.exists(path):
             Logger.log_error_or_warning(f'MD file does not exist  {md_path} Text: "{text}" Link:"{link}"')
             return False

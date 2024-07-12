@@ -38,6 +38,8 @@ ReservoirEstimatedVolumes  →  Volumes.Columns[].PropertyType.PropertyTypeID
 ReservoirEstimatedVolumes  →  Volumes.KeyColumns[].PropertyType.PropertyTypeID
 WellboreIntervalSet  →  IntervalProperties.Columns[].PropertyType.PropertyTypeID
 WellboreIntervalSet  →  IntervalProperties.KeyColumns[].PropertyType.PropertyTypeID
+WellboreMarkerSet  →  MarkerProperties.Columns[].PropertyType.PropertyTypeID
+WellboreMarkerSet  →  MarkerProperties.KeyColumns[].PropertyType.PropertyTypeID
 }
 abstract "AbstractPropertyType" <<abstract>> {
 ActivityTemplate  →  Parameters[].PropertyType.PropertyTypeID
@@ -50,6 +52,8 @@ UnitOfMeasureConfiguration  →  Configurations[].PropertyType.PropertyTypeID
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].PropertyType.PropertyTypeID
 ColumnBasedTable  →  KeyColumns[].PropertyType.PropertyTypeID
+ColumnBasedTableTemplate  →  Columns[].PropertyType.PropertyTypeID
+ColumnBasedTableTemplate  →  KeyColumns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  Columns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  KeyColumns[].PropertyType.PropertyTypeID
 GenericProperty  →  PropertyType.PropertyTypeID

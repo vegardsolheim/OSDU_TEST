@@ -10,7 +10,7 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 * Schema status: PUBLISHED
 * First deployed with milestone M17, tag v0.20.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.2.0`](ColumnBasedTable.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.2.0`](ColumnBasedTable.1.2.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.3.0`](ColumnBasedTable.1.3.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--ColumnBasedTable:1.1.0` &rarr; `osdu:wks:work-product-component--ColumnBasedTable:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--ColumnBasedTable.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0` &rarr; `osdu:wks:work-product-component--ColumnBasedTable:1.1.0`](../../Guides/MigrationGuides/M17/ColumnBasedTable.1.0.0.md)
 * Link to &rarr; Proposal workbook [ColumnBasedTable.1.1.0.xlsx](../../Proposals/work-product-component/ColumnBasedTable.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
