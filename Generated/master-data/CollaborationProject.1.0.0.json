@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--CollaborationProject:1.0.0",
   "title": "CollaborationProject",
-  "description": "Enter a meaningful description for CollaborationProject.",
+  "description": "The context for a collaboration project, a multi-user collaboration space, also known as \"system of engagement\" with references to data in the \"system of record\".",
   "type": "object",
   "properties": {
     "id": {
@@ -220,7 +220,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-authorities": [
     "OSDU"
   ],

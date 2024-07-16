@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0",
   "title": "CollaborationProjectCollection",
-  "description": "Enter a meaningful description for CollaborationProjectCollection.",
+  "description": "A collection of data references used in context of a CollaborationProject, often describing the content of a \"system of engagement\".",
   "type": "object",
   "properties": {
     "id": {
@@ -143,7 +143,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
       "type": "string",
