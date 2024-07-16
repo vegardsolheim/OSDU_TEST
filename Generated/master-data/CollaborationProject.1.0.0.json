@@ -105,12 +105,6 @@
         {
           "type": "object",
           "properties": {
-            "Name": {
-              "type": "string",
-              "title": "Name",
-              "description": "The name of the collaboration project.",
-              "example": "Project 1"
-            },
             "ProjectContributorACL": {
               "$ref": "../abstract/AbstractAccessControlList.1.0.0.json",
               "title": "Project Contributor ACL",
@@ -229,7 +223,7 @@
       "type": "string",
       "priority": [
         {
-          "path": "data.Name"
+          "path": "data.ProjectName"
         }
       ]
     },

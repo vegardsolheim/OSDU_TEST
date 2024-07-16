@@ -4,7 +4,9 @@
 
 # Collaboration Project
 
-Currently work in progress. The following elements have been created:
+Currently work in progress related to the OSDU System 
+[Project and Workflow service](https://community.opengroup.org/osdu/platform/system/project-and-workflow). The
+following elements have been created:
 
 1. Main object [master-data--CollaborationProject](../../../E-R/master-data/CollaborationProject.1.0.0.md), the central
    connection point.

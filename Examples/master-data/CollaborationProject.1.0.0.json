@@ -299,7 +299,6 @@
       "ActivityStatusID": "namespace:reference-data--ActivityStatus:Planned:",
       "Remark": "Example Remark"
     },
-    "Name": "Project 1",
     "ProjectContributorACL": {
       "owners": [
         "project_contributor@company.com"
