@@ -2221,6 +2221,22 @@
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
   },
+  "osdu:wks:master-data--WellSiteStructure:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.FacilityOperators[]": "nested",
+    "data.FacilityNameAliases[]": "object",
+    "data.FacilityStates[]": "nested",
+    "data.FacilityEvents[]": "nested",
+    "data.FacilitySpecifications[]": "flattened",
+    "data.WellSlots[]": "object",
+    "data.VerticalMeasurements[]": "nested",
+    "data.Remarks[]": "flattened"
+  },
   "osdu:wks:master-data--Wellbore:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -3894,6 +3910,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellSiteProductType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellSiteStructureType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellStatusSummary:1.0.0": {

@@ -918,6 +918,12 @@
     "LastCommitDate": "2024-01-25T09:37:30+00:00"
   },
   {
+    "kind": "reference-data--GeoMagneticModel:1.0.0",
+    "Key": "GeoMagneticModel.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GeoMagneticModel.1.json",
+    "LastCommitDate": "2024-07-04T12:33:51+00:00"
+  },
+  {
     "kind": "reference-data--GeoPoliticalEntityType:1.0.0",
     "Key": "GeoPoliticalEntityType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.json",
@@ -976,6 +982,12 @@
     "Key": "GravityMagneticDataAcquisitionType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GravityMagneticDataAcquisitionType.1.json",
     "LastCommitDate": "2023-10-06T10:04:13+00:00"
+  },
+  {
+    "kind": "reference-data--GravityModel:1.0.0",
+    "Key": "GravityModel.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GravityModel.1.json",
+    "LastCommitDate": "2024-07-04T12:33:51+00:00"
   },
   {
     "kind": "reference-data--HeaderKeyName:1.0.0",

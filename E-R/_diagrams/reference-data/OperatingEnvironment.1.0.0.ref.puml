@@ -37,6 +37,7 @@ IsolatedInterval  →  OperatingEnvironmentID
 Rig  →  OperatingEnvironmentID
 StorageFacility  →  OperatingEnvironmentID
 Well  →  OperatingEnvironmentID
+WellSiteStructure  →  OperatingEnvironmentID
 Wellbore  →  OperatingEnvironmentID
 }
 }

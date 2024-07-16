@@ -60,6 +60,7 @@ WellLicense  →  VerticalMeasurement.VerticalCRSID
 WellLog  →  SeismicReferenceElevation.VerticalCRSID
 WellLog  →  VerticalMeasurement.VerticalCRSID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalCRSID
+WellSiteStructure  →  VerticalMeasurements[].VerticalCRSID
 Wellbore  →  VerticalMeasurements[].VerticalCRSID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalCRSID
 WellboreMarkerSet  →  VerticalMeasurement.VerticalCRSID
@@ -121,6 +122,8 @@ SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.CoordinateReferenc
 SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 SeismicTraceNavigation  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 SeismicTraceNavigation  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellSiteStructure  →  WellSlots[].SlotLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellSiteStructure  →  WellSlots[].SlotLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
@@ -156,6 +159,9 @@ class "GravityMagneticAcquisitionSurvey" <<master-data>> {
 MovingPlatform.FlyingHeightParameters.VerticalCoordinateReferenceSystemID
 }
 class "Well" <<master-data>> {
+DefaultVerticalCRSID
+}
+class "WellSiteStructure" <<master-data>> {
 DefaultVerticalCRSID
 }
 }

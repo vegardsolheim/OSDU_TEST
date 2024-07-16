@@ -3359,6 +3359,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Site Product Type**<br>
   (OSDU entity type **WellSiteProductType** in group-type reference-data) Description: _Type of product produced in context of the well site._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellSiteProductType](../../E-R/reference-data/WellSiteProductType.1.0.0.md)
+<a name="Well-Site-Structure"></a>
+* **Well Site Structure**<br>
+  (OSDU entity type **WellSiteStructure** in group-type master-data) Description: _A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template for the purpose of oil and gas development. A WellSiteStructure can host an array of one or more Well Slot Locations. The WellSiteStructure schema is not intended to describe equipments and non-well facilities also present on location._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--WellSiteStructure](../../E-R/master-data/WellSiteStructure.1.0.0.md)
+<a name="Well-Site-Structure-Type"></a>
+* **Well Site Structure Type**<br>
+  (OSDU entity type **WellSiteStructureType** in group-type reference-data) Description: _A classification of a Well Site Structure instance, often in a structured way using a hierarchical code convention, e.g., generic 'Platform' and 'Platform (Gravity Base)'._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellSiteStructureType](../../E-R/reference-data/WellSiteStructureType.1.0.0.md)
 <a name="Well-Status-Summary"></a>
 * **Well Status Summary**<br>
   (OSDU entity type **WellStatusSummary** in group-type reference-data) Description: _Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition._<br>
