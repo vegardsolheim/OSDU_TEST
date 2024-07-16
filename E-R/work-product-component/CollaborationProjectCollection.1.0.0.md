@@ -4,11 +4,11 @@
 
 [[_TOC_]]
 
-# CollaborationProjectCollection [Status: Pending]
-Enter a meaningful description for CollaborationProjectCollection.
+# CollaborationProjectCollection [Status: Accepted]
+A collection of data references used in context of a CollaborationProject, often describing the content of a "system of engagement".
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0`
-* Schema status: DEVELOPMENT
-* First deployed with milestone M24.0, tag v0.27.0
+* Schema status: PUBLISHED
+* First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [CollaborationProjectCollection.1.0.0.xlsx](../../Proposals/work-product-component/CollaborationProjectCollection.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CollaborationProjectCollection.1.0.0.json](../../Authoring/work-product-component/CollaborationProjectCollection.1.0.0.json)
@@ -16,6 +16,32 @@ Enter a meaningful description for CollaborationProjectCollection.
 * Link to &rarr; [Community Schema Registration Resource CollaborationProjectCollection.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/CollaborationProjectCollection.1.0.0.json)
 * Link to &rarr; [Example Record CollaborationProjectCollection.1.0.0.json](../../Examples/work-product-component/CollaborationProjectCollection.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Collaboration Project](../../Examples/WorkedExamples/Collaboration/README.md)
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## Data Domain for work-product-component--CollaborationProjectCollection
+
+* Governing Domain: &rarr; [Generic ProjectActivityStudyLifecycle](../_SubDomains/Domain-Generic.ProjectActivityStudyLifecycle.md)
+* Consuming Domains:
+  * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+  * &rarr; [Subsurface Geophysics](../_SubDomains/Domain-Subsurface.Geophysics.md)
+  * &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
+  * &rarr; [Well Well](../_SubDomains/Domain-Well.Well.md)
+  * &rarr; [Well Wellbore](../_SubDomains/Domain-Well.Wellbore.md)
+  * &rarr; [Well Completion](../_SubDomains/Domain-Well.Completion.md)
+  * &rarr; [Well WellPlan](../_SubDomains/Domain-Well.WellPlan.md)
+  * &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
+  * &rarr; [Well Materials](../_SubDomains/Domain-Well.Materials.md)
+  * &rarr; [Well WellEquipment](../_SubDomains/Domain-Well.WellEquipment.md)
+  * &rarr; [SurfaceFacilities Facility](../_SubDomains/Domain-SurfaceFacilities.Facility.md)
+  * &rarr; [SurfaceFacilities ProcessEquipment](../_SubDomains/Domain-SurfaceFacilities.ProcessEquipment.md)
+  * &rarr; [SurfaceFacilities FacilityEquipmentOperationsMaintenance](../_SubDomains/Domain-SurfaceFacilities.FacilityEquipmentOperationsMaintenance.md)
+  * &rarr; [Production ProductionAccounting](../_SubDomains/Domain-Production.ProductionAccounting.md)
+  * &rarr; [Production ProductionOptimization](../_SubDomains/Domain-Production.ProductionOptimization.md)
+  * &rarr; [Production ProductionForecast](../_SubDomains/Domain-Production.ProductionForecast.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
