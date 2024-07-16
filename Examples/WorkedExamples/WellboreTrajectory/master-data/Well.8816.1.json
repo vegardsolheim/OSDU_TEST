@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--Well:8816",
-  "kind": "osdu:wks:master-data--Well:1.3.0",
+  "kind": "osdu:wks:master-data--Well:1.4.0",
   "version": 1611065020029332,
   "acl": {
     "owners": [

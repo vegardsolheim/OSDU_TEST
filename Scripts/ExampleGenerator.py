@@ -18,11 +18,12 @@ class ExampleGenerator(object):
     __GEO_CONTEXT_KIND = 'osdu:wks:AbstractGeoContext:'
     __ONE_OF_EXCEPTIONS = ['AbstractMetaItem', 'AbstractAnyCrsFeatureCollection', 'AbstractFeatureCollection',
                            'AbstractGeoContext', 'AbstractPersistableReference']
-    __EMPTY_OBJECTS = ['data.ExtensionProperties', 'data.DatasetProperties', 'data.ReferenceValueMappings',
-                       'data.JoltConfigurations[]', 'data.ExpectedResults',
+    __EMPTY_OBJECTS = [f'data.{Constants.EXTENSION_PROPERTIES}', 'data.DatasetProperties',
+                       'data.ReferenceValueMappings', 'data.JoltConfigurations[]', 'data.ExpectedResults',
                        'data.Addresses[].PrimaryContact',  # real mistake
                        ]
-    __EXTENSION_PROPERTIES = ['.ExtensionProperties', 'features[].properties']
+    __EXTENSION_PROPERTIES = [Constants.EXTENSION_PROPERTIES,
+                              f'.{Constants.EXTENSION_PROPERTIES}', 'features[].properties']
     __WELL_KNOWN_KIND_EXCEPTIONS = ['osdu:wks:master-data--BusinessAssociate:1.0.0',
                                     'osdu:wks:master-data--ConnectedSourceRegistryEntry:',
                                     'osdu:wks:dataset--GenericDataset',

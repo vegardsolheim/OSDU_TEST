@@ -199,3 +199,18 @@
 |Lossy.SubbandCoding|2023-12-12|Another variant earlier in use by OSDU|Lossy.SubBandCoding|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--ReservoirType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Administrative|2024-06-20|-| |
+|CarbonStorage|2024-06-20|Updated definition| |
+|Conventional|2024-06-20|Updated definition| |
+|Mineable|2024-06-20|New value| |
+|Unassessed|2024-06-20|Updated definition| |
+|Unconventional|2024-06-20|New value| |
+|Geologic|2024-06-20|Superseded by another value|Unassessed|
+|OilSandsDeposit|2024-06-20|Applies to multiple types|Conventional|Unconventional|Mineable|
+
+[Back to TOC](#TOC)

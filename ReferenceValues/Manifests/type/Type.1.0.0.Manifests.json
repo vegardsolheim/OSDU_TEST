@@ -2920,7 +2920,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:CollaborationProject",
+      "id": "{{NAMESPACE}}:type--Type:ColumnBasedTableTemplate",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -2939,23 +2939,20 @@
         ]
       },
       "data": {
-        "Name": "CollaborationProject",
-        "Description": "Enter a meaningful description for CollaborationProject.",
+        "Name": "ColumnBasedTableTemplate",
+        "Description": "An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/CollaborationProject.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--CollaborationProject:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ColumnBasedTableTemplate.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
           "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.ProjectName"
         ]
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:CollaborationProject.1",
+      "id": "{{NAMESPACE}}:type--Type:ColumnBasedTableTemplate.1",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -2974,18 +2971,15 @@
         ]
       },
       "data": {
-        "Name": "CollaborationProject.1",
-        "Description": "Enter a meaningful description for CollaborationProject.",
+        "Name": "ColumnBasedTableTemplate.1",
+        "Description": "An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/CollaborationProject.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--CollaborationProject:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ColumnBasedTableTemplate.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
           "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.ProjectName"
         ]
       }
     },
@@ -3012,8 +3006,8 @@
         "Name": "ConnectedSourceDataJob",
         "Description": "Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.5.0.json",
-        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.6.0.json",
+        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3047,8 +3041,8 @@
         "Name": "ConnectedSourceDataJob.1",
         "Description": "Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.5.0.json",
-        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.5.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.6.0.json",
+        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3542,8 +3536,8 @@
         "Name": "GenericSite",
         "Description": "A location of interest classified by a site type, for example an outcrop, where a sample has been acquired.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--GenericSite:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--GenericSite:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3574,8 +3568,8 @@
         "Name": "GenericSite.1",
         "Description": "A location of interest classified by a site type, for example an outcrop, where a sample has been acquired.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--GenericSite:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GenericSite.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--GenericSite:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -4572,8 +4566,8 @@
         "Name": "ReservoirSegment",
         "Description": "A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.\nA comprehensive set of Segments can be built with a PersistedCollection.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -4604,8 +4598,8 @@
         "Name": "ReservoirSegment.1",
         "Description": "A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.\nA comprehensive set of Segments can be built with a PersistedCollection.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReservoirSegment.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--ReservoirSegment:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -5990,8 +5984,8 @@
         "Name": "Well",
         "Description": "The origin of a set of wellbores.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Well.1.3.0.json",
-        "SchemaKind": "osdu:wks:master-data--Well:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Well.1.4.0.json",
+        "SchemaKind": "osdu:wks:master-data--Well:1.4.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -6022,8 +6016,8 @@
         "Name": "Well.1",
         "Description": "The origin of a set of wellbores.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Well.1.3.0.json",
-        "SchemaKind": "osdu:wks:master-data--Well:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Well.1.4.0.json",
+        "SchemaKind": "osdu:wks:master-data--Well:1.4.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -11871,80 +11865,6 @@
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
           "osdu"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:CollaborationProjectLifecycleStatus",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CollaborationProjectLifecycleStatus",
-        "Description": "The well-known lifecycle states for a CollaborationProject.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CollaborationProjectLifecycleStatus.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CollaborationProjectLifecycleStatus:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:CollaborationProjectLifecycleStatus.1",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CollaborationProjectLifecycleStatus.1",
-        "Description": "The well-known lifecycle states for a CollaborationProject.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CollaborationProjectLifecycleStatus.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CollaborationProjectLifecycleStatus:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -17808,6 +17728,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:GeoMagneticModel",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeoMagneticModel",
+        "Description": "The name of the model used to calculate the geomagnetic field at a given date, location or depth down a wellbore.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GeoMagneticModel.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--GeoMagneticModel:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GeoMagneticModel.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeoMagneticModel.1",
+        "Description": "The name of the model used to calculate the geomagnetic field at a given date, location or depth down a wellbore.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GeoMagneticModel.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--GeoMagneticModel:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:GeoPoliticalEntityType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -18537,6 +18531,80 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GravityMagneticDataAcquisitionType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GravityModel",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GravityModel",
+        "Description": "The name of the model used to calculate local gravity field for a given location.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GravityModel.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--GravityModel:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GravityModel.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GravityModel.1",
+        "Description": "The name of the model used to calculate local gravity field for a given location.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GravityModel.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--GravityModel:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -26855,10 +26923,10 @@
       },
       "data": {
         "Name": "ReservoirSegmentType",
-        "Description": "List of brief reservoir segment description such as intent/purpose/use",
+        "Description": "DEPRECATED: No longer recommended for use due to a mixture of concepts. Superseded by a free-text property on master-data--ReservoirSegment. Previously: List of brief reservoir segment description. such as intent/purpose/use",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -26892,10 +26960,10 @@
       },
       "data": {
         "Name": "ReservoirSegmentType.1",
-        "Description": "List of brief reservoir segment description such as intent/purpose/use",
+        "Description": "DEPRECATED: No longer recommended for use due to a mixture of concepts. Superseded by a free-text property on master-data--ReservoirSegment. Previously: List of brief reservoir segment description. such as intent/purpose/use",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirSegmentType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirSegmentType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -27077,14 +27145,14 @@
       },
       "data": {
         "Name": "ReservoirType",
-        "Description": "The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions.",
+        "Description": "A general kind of reservoir based on the business or technical requirement.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReservoirType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "osdu"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -27114,14 +27182,14 @@
       },
       "data": {
         "Name": "ReservoirType.1",
-        "Description": "The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions.",
+        "Description": "A general kind of reservoir based on the business or technical requirement.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ReservoirType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReservoirType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--ReservoirType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "osdu"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -38939,70 +39007,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:CollaborationProjectCollection",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CollaborationProjectCollection",
-        "Description": "Enter a meaningful description for CollaborationProjectCollection.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/CollaborationProjectCollection.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0",
-        "GroupType": "work-product-component",
-        "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:CollaborationProjectCollection.1",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CollaborationProjectCollection.1",
-        "Description": "Enter a meaningful description for CollaborationProjectCollection.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/CollaborationProjectCollection.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0",
-        "GroupType": "work-product-component",
-        "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:type--Type:ColumnBasedTable",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -39025,8 +39029,8 @@
         "Name": "ColumnBasedTable",
         "Description": "A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.2.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.3.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.3.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -39057,8 +39061,8 @@
         "Name": "ColumnBasedTable.1",
         "Description": "A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.2.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.3.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.3.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -39439,10 +39443,10 @@
       },
       "data": {
         "Name": "FaultSystem",
-        "Description": "A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.",
+        "Description": "DEPRECATED: use the SeismicFault or GenericRepresentation WPCs instead. These are representations of an individual fault. The grouping of individual faults can be achieved through the UnsealedSurfaceFramework or Persisted Collection WPCs. ~~A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.~~",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.4.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.4.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.4.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.4.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -39471,10 +39475,10 @@
       },
       "data": {
         "Name": "FaultSystem.1",
-        "Description": "A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.",
+        "Description": "DEPRECATED: use the SeismicFault or GenericRepresentation WPCs instead. These are representations of an individual fault. The grouping of individual faults can be achieved through the UnsealedSurfaceFramework or Persisted Collection WPCs. ~~A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.~~",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.4.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.4.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.4.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.4.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -39889,8 +39893,8 @@
         "Name": "GeoLabelSet",
         "Description": "The GeoLabelSet acts as an object for collecting consolidated geological properties or information related to a labelled master entity, which could be a Reservoir, Reservoir Segment, Field, Prospect, etc. Individual labels are name-value pairs categorised by a GeoLabelType which allows for specifying characteristics such as: the average porosity of a Reservoir as 20%, the average initial reservoir pressure for Reservoir Segment as at 8000 psi, or identifying the predominant depositional environment of a Field as \u201cmarine shallow\u201d. The content may have been identified through various methods, including measurement, interpretation, estimation, data collection from reports, delivered data packages, data mining etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoLabelSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--GeoLabelSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoLabelSet.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GeoLabelSet:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -39921,8 +39925,8 @@
         "Name": "GeoLabelSet.1",
         "Description": "The GeoLabelSet acts as an object for collecting consolidated geological properties or information related to a labelled master entity, which could be a Reservoir, Reservoir Segment, Field, Prospect, etc. Individual labels are name-value pairs categorised by a GeoLabelType which allows for specifying characteristics such as: the average porosity of a Reservoir as 20%, the average initial reservoir pressure for Reservoir Segment as at 8000 psi, or identifying the predominant depositional environment of a Field as \u201cmarine shallow\u201d. The content may have been identified through various methods, including measurement, interpretation, estimation, data collection from reports, delivered data packages, data mining etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoLabelSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--GeoLabelSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoLabelSet.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GeoLabelSet:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -41105,8 +41109,8 @@
         "Name": "ProductionValues",
         "Description": "The result of activities or events that result in production metric values, the distinct instances of which reside within the DDMS and/or dataset itself.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ProductionValues.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ProductionValues:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ProductionValues.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ProductionValues:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -41137,8 +41141,8 @@
         "Name": "ProductionValues.1",
         "Description": "The result of activities or events that result in production metric values, the distinct instances of which reside within the DDMS and/or dataset itself.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ProductionValues.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ProductionValues:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ProductionValues.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ProductionValues:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -41233,8 +41237,8 @@
         "Name": "ReservoirEstimatedVolumes",
         "Description": "Details on hydrocarbons estimated in place or estimated ultimate technical recoverables at some reservoir entity level. The scope is given by the related ParentObjectID, which is either a Field, Reservoir or ReservoirSegment.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirEstimatedVolumes.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirEstimatedVolumes.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -41265,8 +41269,8 @@
         "Name": "ReservoirEstimatedVolumes.1",
         "Description": "Details on hydrocarbons estimated in place or estimated ultimate technical recoverables at some reservoir entity level. The scope is given by the related ParentObjectID, which is either a Field, Reservoir or ReservoirSegment.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirEstimatedVolumes.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ReservoirEstimatedVolumes.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ReservoirEstimatedVolumes:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -41589,6 +41593,70 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockSampleAnalysis.1.3.0.json",
         "SchemaKind": "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SampleImage",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleImage",
+        "Description": "An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SampleImage.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SampleImage:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SampleImage.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleImage.1",
+        "Description": "An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SampleImage.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SampleImage:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -43027,8 +43095,8 @@
         "Name": "UnsealedSurfaceFramework",
         "Description": "Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.3.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -43059,8 +43127,8 @@
         "Name": "UnsealedSurfaceFramework.1",
         "Description": "Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.3.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -43603,8 +43671,8 @@
         "Name": "WellboreIntervalSet",
         "Description": "Define the geologic unit (including stratigraphic units) or fluid intervals along the wellbore, independent or based on markers  (defined in one or several WellboreMarkerSets).",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.2.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreIntervalSet:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.3.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreIntervalSet:1.3.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -43635,8 +43703,8 @@
         "Name": "WellboreIntervalSet.1",
         "Description": "Define the geologic unit (including stratigraphic units) or fluid intervals along the wellbore, independent or based on markers  (defined in one or several WellboreMarkerSets).",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.2.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreIntervalSet:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreIntervalSet.1.3.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreIntervalSet:1.3.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -43667,8 +43735,8 @@
         "Name": "WellboreMarkerSet",
         "Description": "Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarkerSet.1.4.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.4.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarkerSet.1.5.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -43699,8 +43767,8 @@
         "Name": "WellboreMarkerSet.1",
         "Description": "Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarkerSet.1.4.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.4.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarkerSet.1.5.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.5.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -43729,10 +43797,10 @@
       },
       "data": {
         "Name": "WellboreTrajectory",
-        "Description": "Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.",
+        "Description": "Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a directional or deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreTrajectory.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreTrajectory:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreTrajectory.1.4.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreTrajectory:1.4.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -43761,10 +43829,10 @@
       },
       "data": {
         "Name": "WellboreTrajectory.1",
-        "Description": "Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.",
+        "Description": "Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a directional or deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreTrajectory.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreTrajectory:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreTrajectory.1.4.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreTrajectory:1.4.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

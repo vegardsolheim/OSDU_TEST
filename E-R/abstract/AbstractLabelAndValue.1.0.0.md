@@ -73,6 +73,7 @@ One LabelType, e.g., GeoLabelType, associated with a value. The value type (numb
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [GeoLabelSet.1.0.0](../work-product-component/GeoLabelSet.1.0.0.md) | LabelAndValues[] | many (as array) |  |
+| Included by | [GeoLabelSet.1.1.0](../work-product-component/GeoLabelSet.1.1.0.md) | LabelAndValues[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

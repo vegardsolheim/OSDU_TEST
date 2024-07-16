@@ -1275,6 +1275,116 @@
         "Source": "Workbook Published/TrajectoryStationPropertyType.1.0.0.xlsx; commit SHA c5713e0e.",
         "CommitDate": "2021-06-10T07:48:38+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:VerticalSection",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vertical Section",
+        "NameAlias": [
+          {
+            "AliasName": "VSEC"
+          }
+        ],
+        "Description": "As seen from a Plan View plot, the vertical section length from Vertical Section Origin e.g. Well Origin, to projected point of Survey station along the vertical plane defined by the vertical section azimuth.",
+        "Code": "VerticalSection",
+        "PropertyType": {
+          "Name": "vertical section length",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d722d0ee-e54a-49a6-955e-74bbd23113f3:"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA e3ae7f79.",
+        "CommitDate": "2024-07-04T12:33:51+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:VerticalSectionAzimuth",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vertical Section Azimuth",
+        "NameAlias": [
+          {
+            "AliasName": "VSA"
+          }
+        ],
+        "Description": "Azimuth of the vertical section angle relative to local North Reference projected from Vertical Section Origin",
+        "Code": "VerticalSectionAzimuth",
+        "PropertyType": {
+          "Name": "vertical section azimuth",
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:8b606acb-dba3-4c8c-866d-af54c7465c72:"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
+        "ValueCount": 1,
+        "ValueType": "number",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA e3ae7f79.",
+        "CommitDate": "2024-07-04T12:33:51+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TrajectoryStationPropertyType:Remarks",
+      "kind": "osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Remarks",
+        "Description": "Free text comments",
+        "Code": "Remarks",
+        "PropertyType": {
+          "Name": "remarks"
+        },
+        "ValueCount": 1,
+        "ValueType": "string",
+        "Source": "Workbook ReferenceValues/Published/TrajectoryStationPropertyType.1.xlsx; commit SHA e3ae7f79.",
+        "CommitDate": "2024-07-04T12:33:51+00:00"
+      }
     }
   ]
 }

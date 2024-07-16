@@ -61,6 +61,7 @@ A single, typed downtime event reference, which is 'abstracted' to AbstractProdu
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | ValueContexts[] | many (as array) |  |
+| Included by | [ProductionValues.1.1.0](../work-product-component/ProductionValues.1.1.0.md) | ValueContexts[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

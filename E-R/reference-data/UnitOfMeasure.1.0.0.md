@@ -450,6 +450,13 @@ Used to describe the unit of measures.
 | Referred to by | [FaultSystem.1.4.0](../work-product-component/FaultSystem.1.4.0.md) | Faults[].FaultHeaveNumberUOM | one |  |
 | Referred to by | [FaultSystem.1.4.0](../work-product-component/FaultSystem.1.4.0.md) | Faults[].FaultNetSlipNumberUOM | one |  |
 | Referred to by | [FaultSystem.1.4.0](../work-product-component/FaultSystem.1.4.0.md) | Faults[].StratigraphicFaultOffsetUOM | one |  |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | SeismicDomainUOM | one | Deprecated |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | Faults[].SeismicFaultLengthUOM | one | Deprecated |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | Faults[].SeismicFaultSurfaceAreaUOM | one | Deprecated |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | Faults[].VerticalFaultDipAngleUOM | one | Deprecated |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | Faults[].FaultHeaveNumberUOM | one | Deprecated |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | Faults[].FaultNetSlipNumberUOM | one | Deprecated |
+| Referred to by | [FaultSystem.1.4.1](../work-product-component/FaultSystem.1.4.1.md) | Faults[].StratigraphicFaultOffsetUOM | one | Deprecated |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyUnit | one |  |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.BarrelFormulation[].ConcentrationUnitOfMeasure | one |  |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.BarrelFormulation[].ProductUnitOfMeasure | one |  |
@@ -503,9 +510,11 @@ Used to describe the unit of measures.
 | Referred to by | [WellboreMarkerSet.1.2.1](../work-product-component/WellboreMarkerSet.1.2.1.md) | AvailableMarkerProperties[].MarkerPropertyUnitID | one |  |
 | Referred to by | [WellboreMarkerSet.1.3.0](../work-product-component/WellboreMarkerSet.1.3.0.md) | AvailableMarkerProperties[].MarkerPropertyUnitID | one |  |
 | Referred to by | [WellboreMarkerSet.1.4.0](../work-product-component/WellboreMarkerSet.1.4.0.md) | AvailableMarkerProperties[].MarkerPropertyUnitID | one |  |
+| Referred to by | [WellboreMarkerSet.1.5.0](../work-product-component/WellboreMarkerSet.1.5.0.md) | AvailableMarkerProperties[].MarkerPropertyUnitID | one |  |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | AvailableTrajectoryStationProperties[].StationPropertyUnitID | one |  |
 | Referred to by | [WellboreTrajectory.1.2.0](../work-product-component/WellboreTrajectory.1.2.0.md) | AvailableTrajectoryStationProperties[].StationPropertyUnitID | one |  |
 | Referred to by | [WellboreTrajectory.1.3.0](../work-product-component/WellboreTrajectory.1.3.0.md) | AvailableTrajectoryStationProperties[].StationPropertyUnitID | one |  |
+| Referred to by | [WellboreTrajectory.1.4.0](../work-product-component/WellboreTrajectory.1.4.0.md) | AvailableTrajectoryStationProperties[].StationPropertyUnitID | one |  |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves[].DepthUnit | one |  |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves[].CurveUnit | one |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves[].DepthUnit | one |  |

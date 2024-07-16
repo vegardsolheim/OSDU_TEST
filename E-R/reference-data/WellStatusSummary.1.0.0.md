@@ -182,6 +182,7 @@ Identifies the status of a well component in a way that may combine and-or summa
 | Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | StatusSummaryID | one |  |
 | Referred to by | [Well.1.2.0](../master-data/Well.1.2.0.md) | StatusSummaryID | one |  |
 | Referred to by | [Well.1.3.0](../master-data/Well.1.3.0.md) | StatusSummaryID | one |  |
+| Referred to by | [Well.1.4.0](../master-data/Well.1.4.0.md) | StatusSummaryID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | StatusSummaryID | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | StatusSummaryID | one |  |
 | Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | StatusSummaryID | one |  |

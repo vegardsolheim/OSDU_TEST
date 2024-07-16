@@ -256,6 +256,7 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [FaultSystem.1.2.0](FaultSystem.1.2.0.md) | BinGridID | one |  |
 | Referred to by | [FaultSystem.1.3.0](FaultSystem.1.3.0.md) | BinGridID | one |  |
 | Referred to by | [FaultSystem.1.4.0](FaultSystem.1.4.0.md) | BinGridID | one |  |
+| Referred to by | [FaultSystem.1.4.1](FaultSystem.1.4.1.md) | BinGridID | one | Deprecated |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | SharedBinGridID | one |  |
 | Referred to by | [GeoReferencedImage.1.1.0](GeoReferencedImage.1.1.0.md) | SharedBinGridID | one |  |
 | Referred to by | [GeoReferencedImage.1.2.0](GeoReferencedImage.1.2.0.md) | SharedBinGridID | one |  |

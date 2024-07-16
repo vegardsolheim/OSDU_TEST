@@ -67,7 +67,7 @@ This abstract entity gathers all the properties universally required to describe
 |CurrentStatus.EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the reservoir status type becomes effective.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |CurrentStatus.TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the reservoir status type is no longer in effect.|(No pattern)|date|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |~~SectorID<br> &rarr; [PersistedCollection](../work-product-component/PersistedCollection.1.2.0.md)~~| |~~string~~|~~optional~~|~~Sector Identifier~~|~~DEPRECATED: Only used by ReservoirSegment. Identifier of the Persisted Collection in which are referred the whole set of child segments constituting a comprehensive sector.~~|~~<code>^[\w\-\.]+:work-product-component\-\-PersistedCollection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PersistedCollection](../work-product-component/PersistedCollection.1.2.0.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
-|~~ParentReservoirEntityID<br> &rarr; [Reservoir](../master-data/Reservoir.1.2.0.md)<br> &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.1.0.md)~~| |~~string~~|~~optional~~|~~Parent Reservoir Entity Identifier~~|~~DEPRECATED: Only used in ReservoirSegment: Identifier linking to the parent reservoir entity (It could be either a segment or a reservoir)~~|~~<code>^[\w\-\.]+:(master-data\-\-Reservoir&#124;master-data\-\-ReservoirSegment):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Reservoir](../master-data/Reservoir.1.2.0.md) &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.1.0.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
+|~~ParentReservoirEntityID<br> &rarr; [Reservoir](../master-data/Reservoir.1.2.0.md)<br> &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.2.0.md)~~| |~~string~~|~~optional~~|~~Parent Reservoir Entity Identifier~~|~~DEPRECATED: Only used in ReservoirSegment: Identifier linking to the parent reservoir entity (It could be either a segment or a reservoir)~~|~~<code>^[\w\-\.]+:(master-data\-\-Reservoir&#124;master-data\-\-ReservoirSegment):[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Reservoir](../master-data/Reservoir.1.2.0.md) &rarr; [ReservoirSegment](../master-data/ReservoirSegment.1.2.0.md)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -79,6 +79,7 @@ This abstract entity gathers all the properties universally required to describe
 | Included by | [Reservoir.1.1.0](../master-data/Reservoir.1.1.0.md) | allOf | one |  |
 | Included by | [Reservoir.1.2.0](../master-data/Reservoir.1.2.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | allOf | one |  |
+| Included by | [ReservoirSegment.1.2.0](../master-data/ReservoirSegment.1.2.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -17,8 +17,9 @@ from Scripts.PPDMLists import PPDMLists
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 from Scripts.ExampleValidator import ExampleValidator
 from Scripts.UserGuide import ValidateHyperLinks
-
 from Scripts.SchemaToIndexSchema import SchemaToIndexSchema
+from Scripts.CommunityRepo import MilestoneSyncRepo
+from Scripts.PreferredSchemaVersion import PreferredSchemaVersion
 
 class SchemaUtilityUnitTest(unittest.TestCase):
 
@@ -29,6 +30,8 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         return path
 
     def test_methods_in_constants(self):
+        title = Constants.camel_case_split_title('TryThisOne')
+        self.assertEqual(title, 'Try This One')
         one_kind = 'osdu:wks:master-data--Wellbore:1.5.1'
         self.assertEqual(Constants.kind_to_entity_dependency_key(
             'osdu:wks:AbstractAnyCrs:1.2.3'), 'abstract--AbstractAnyCrs.1.2.3')
@@ -109,15 +112,17 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         os.remove(path)
 
     def test_reference_value_inventory(self):
-        updated = ReferenceValueExamples.reference_value_inventory()
+        updated = ReferenceValueExamples.reference_value_inventory(write=False)
         if updated:
+            ReferenceValueExamples.reference_value_inventory(write=True)
             print(f'Warning: the workbook was updated {ReferenceValueExamples.MESSAGE}')
             updated = ReferenceValueExamples.reference_value_inventory()
         self.assertFalse(updated)
 
     def test_all_entities_properties(self):
-        aep = AllEntitiesProperties()
+        aep = AllEntitiesProperties(write=False)
         if aep.updated:
+            AllEntitiesProperties(write=True)
             print(f'Warning: the workbook was updated {aep.save_message}')
             aep = AllEntitiesProperties()  # second time there should not be any updates
         self.assertFalse(aep.updated)
@@ -243,3 +248,8 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         self.assertIn(et, SchemaToIndexSchema.index_schema_template_kind(), msg=f'No {et} schema found')
         SchemaToIndexSchema.generate_resource()
         self.assertTrue(os.path.isfile(SchemaToIndexSchema.JSON_PATH))
+
+    def test_preferred_schema_version(self):
+        psv = PreferredSchemaVersion(write=False)
+        print(f'Update of PreferredSchemaVersion required? {psv.update_required}')
+        self.assertIsNotNone(psv)

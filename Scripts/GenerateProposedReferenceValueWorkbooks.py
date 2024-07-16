@@ -20,7 +20,8 @@ class GenerateProposedReferenceValueWorkbooks(object):
         'QualityDataRuleSet.2',
         'QualityDataRuleSet.2',
         'QualityDataRule.1',
-        'UnitOfMeasureConfiguration.1'
+        'UnitOfMeasureConfiguration.1',
+        'ReferenceDataIndexTemplate.1'
     ]
     PPDM_LISTS = []
 

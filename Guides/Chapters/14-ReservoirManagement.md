@@ -31,7 +31,7 @@ more specific details relevant to Reservoir Management:
 |:-------------------------------------------------------------------------------------------------:|
 |                  Overview over Reservoir and ReservoirSegment with Relationships                  |
 
-[Reservoir](../../E-R/master-data/Reservoir.1.2.0.md) and [ReservoirSegment](../../E-R/master-data/ReservoirSegment.1.1.0.md)
+[Reservoir](../../E-R/master-data/Reservoir.1.2.0.md) and [ReservoirSegment](../../E-R/master-data/ReservoirSegment.1.2.0.md)
 belong to the [2.1 Master Data](02-GroupType.md#21-master-data). These objects represent the reservoir as
 tangible business objects, to which more interpretive or opinionated work-product-components refer.
 
@@ -40,7 +40,7 @@ worked examples.
 
 ## 14.2 Estimated Volumes
 
-[ReservoirEstimatedVolume](../../E-R/work-product-component/ReservoirEstimatedVolumes.1.0.0.md) work-product-component
+[ReservoirEstimatedVolume](../../E-R/work-product-component/ReservoirEstimatedVolumes.1.1.0.md) work-product-component
 records carry a discriminator
 property [`EstimatedVolumeTypeID`](../../E-R/reference-data/ReservoirEstimatedVolumeType.1.0.0.md),
 either `EstimatedInPlaceVolumes` or `EstimatedUltimateRecoverableVolumes`. It carries details on hydrocarbons estimated
@@ -52,7 +52,7 @@ domain.
 
 ## 14.3 Geo-Labels
 
-The [GeoLabelSet](../../E-R/work-product-component/GeoLabelSet.1.0.0.md) acts as an object for collecting consolidated
+The [GeoLabelSet](../../E-R/work-product-component/GeoLabelSet.1.1.0.md) acts as an object for collecting consolidated
 geological properties or information related to a labelled
 master entity, which could be a Reservoir, Reservoir Segment, Field, Prospect, etc. Individual labels are name-value
 pairs categorised by a GeoLabelType which allows for specifying characteristics such as: the average porosity of a

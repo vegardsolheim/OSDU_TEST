@@ -50,6 +50,9 @@ class MigrationGuide(object):
     BREAKING_CHANGE = '**_Breaking Change: REMOVED_**'
     CURRENT_MILESTONE = ''
     OVERWRITE_MIGRATION_GUIDES = True
+    __MILESTONE_WARNING = ('Warning: The Community DD master contains a file {}, which is not found in the '
+                           'current working branch.\nThis may be due to a published milestone, '
+                           'which is not merged into the current working branch.')
 
     def __init__(self, old_path_or_kind: str, new_path_or_kind: str):
         self.__old_kind = self.__path_to_kind(old_path_or_kind)
@@ -166,6 +169,11 @@ class MigrationGuide(object):
 
     @staticmethod
     def update_guide(new_entity: str, old_md_path: str, force=False):
+        if not os.path.isfile(old_md_path):
+            # old == reference, but for newly published milestones, the reference may
+            # be younger and doesn't exist locally yet (no sync with latest master for a while).
+            Logger.log_error_or_warning(MigrationGuide.__MILESTONE_WARNING.format(os.path.basename(old_md_path)))
+            return
         if not EntityDependencies.ENTITY_DEPENDENCIES:
             EntityDependencies()
         superseded = EntityDependencies.ENTITY_DEPENDENCIES.get(new_entity, {}).get(Constants.SUPERSEDED_BY)
@@ -319,8 +327,11 @@ class MigrationGuide(object):
         info = {}
         if isinstance(path_or_list, list):
             lines = path_or_list
-        else:
+        elif os.path.isfile(path_or_list):
             lines = Utility.load_md(path_or_list)
+        else:  # give up, the reference does not exist in the local branch - new published milestone?
+            Logger.log_error_or_warning(MigrationGuide.__MILESTONE_WARNING.format(os.path.basename(path_or_list)))
+            return result, info
         name = MigrationGuide.__entity_name_from_md(er_path)
         description_found = False
         for i, line in enumerate(lines):
@@ -678,6 +689,7 @@ class ChangeReport(object):
     FIXED = '`{}`'
     __MISSING_LINK = '|`'
     __FIXED_TAG = '`'
+    __BR = '<br />'
 
     @staticmethod
     def get_change_report_path() -> str:
@@ -730,7 +742,8 @@ class ChangeReport(object):
         load_seq = Utility.load_json(path)
         for item in load_seq:
             kind = item.get(Constants.SYS_KIND).replace(self.AUTHORITY_VARIABLE, Constants.DEFAULT_KIND_AUTHORITY)
-            path = str(os.path.join(ChangeReport.COMMUNITY, Constants.LOAD_PATH[0], item.get('relativePath')))
+            path = str(os.path.join(ChangeReport.COMMUNITY, Constants.LOAD_PATH[0],
+                                    item.get(Constants.LOAD_RELATIVE_PATH)))
             if os.path.isfile(path):
                 self.baseline_schemas[kind] = path
 
@@ -813,10 +826,15 @@ class ChangeReport(object):
 
     @staticmethod
     def __check_semantic_version(older: str, younger: str, force: bool) -> str:
+        kind = Constants.path_to_kind(younger)
+        if published_schema_changes := ChangeReport.__catch_changes_of_published_schemas(kind, younger):
+            ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS,
+                                                      ChangeReport.__trace_to_source_schema(younger))
+            Logger.log_error_or_warning(published_schema_changes)
+            return ChangeReport.__BR + published_schema_changes.replace('\n', ChangeReport.__BR)
         result = ''
         comparer = SemanticVersionComparison(older, younger)
         if older != '' and comparer.is_versioned():
-            kind = Constants.path_to_kind(younger)
             skip = (SchemaInfo.is_in_remote(kind) or os.path.dirname(older) != os.path.dirname(younger)) and not force
             msg = '; group-type migration' if os.path.dirname(older) != os.path.dirname(younger) else ''
             action = 'Skipping' if skip else 'Checking'
@@ -830,11 +848,36 @@ class ChangeReport(object):
                 Logger.log_error_or_warning(all_errors)
                 file_path = ChangeReport.__trace_to_source_schema(younger)
                 ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, file_path)
-                result = '; {}<br />{}'.format(result.replace('->', '&rarr;'), all_errors.replace('\n', '<br />'))
+                result = '; {}<br />{}'.format(result.replace('->', '&rarr;'), all_errors.replace('\n', ChangeReport.__BR))
             else:
                 result = msg or '; Conformal with semantic versioning'
             MigrationGuide(older, younger)
             Logger.stage_info_pop()
+        return result
+
+    @staticmethod
+    def __catch_changes_of_published_schemas(kind: str, younger: str) -> str:
+        result = ''
+        if SchemaInfo.is_in_remote(kind) and SchemaInfo.get_remote_schema_status(kind) in [SchemaInfo.PUBLISHED,
+                                                                                           SchemaInfo.OBSOLETE]:
+            remote = SchemaInfo.get_remote_generated_schema_path(younger)
+            local_schema = Utility.load_md(younger)  # read as text
+            remote_schema = Utility.load_md(remote)  # read as text
+            n_remote = len(remote_schema)
+            if ''.join(local_schema) != ''.join(remote_schema):
+                for i, local_line in enumerate(local_schema):
+                    if Constants.LICENSE_KEY in local_line:  # if this changed it is a side effect, skip
+                        continue
+                    if i < n_remote and local_line != remote_schema[i]:
+                        source = ChangeReport.__trace_to_source_schema(younger)
+                        fn = os.path.join(os.path.basename(os.path.dirname(os.path.dirname(source))),
+                                          os.path.basename(os.path.dirname(source)),
+                                          os.path.basename(source))
+                        result = (f'\n**Error**: An already published schema changed: {kind}\n'
+                                  f'   First change in line {i + 1}: {local_line.strip()} published: '
+                                  f'{remote_schema[i].strip()}.\n'
+                                  f'   _Please rollback changes to {fn}._')
+                        break
         return result
 
     @staticmethod

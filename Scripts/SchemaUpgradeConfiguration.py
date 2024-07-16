@@ -135,7 +135,7 @@ class UpgradeSpecCompare(object):
                 else:
                     self.__same = False
         elif isinstance(spec, (str, int, float, bool)):
-            self.__same = type(spec) == type(record) and spec == record
+            self.__same = type(spec) is type(record) and spec == record
 
     @property
     def is_different(self):
@@ -364,8 +364,9 @@ class SchemaUpgradeReferenceCatalog(object):
     __UPGRADE_SPEC_CHAIN = 'SchemaUpgradeChain.1'
     __SOURCE_KINDS = 'SourceKinds'
     __UPGRADE_SPEC_IDS = 'SchemaUpgradeSpecificationIDs'
-    __UPGRADE_SPEC_KIND = Constants.REFERENCE_DATA_GROUP_TYPE + Constants.SEPARATOR_UNESCAPED + \
-                          __UPGRADE_SPEC.split('.')[0]
+    __UPGRADE_SPEC_KIND = (Constants.REFERENCE_DATA_GROUP_TYPE +
+                           Constants.SEPARATOR_UNESCAPED +
+                           __UPGRADE_SPEC.split('.')[0])
 
     def __init__(self):
         self.__write_the_wb = False
@@ -624,12 +625,22 @@ class CreateReferenceValueUpgradeResources(object):
         for i, current_cell in enumerate(current_row):
             previous_cell = previous_row[i]
             if current_cell.value is not None and previous_cell.value is not None:
-                same = same and str(current_cell.value) == str(previous_cell.value)
+                same = CreateReferenceValueUpgradeResources.__compare_cell_values(str(current_cell.value),
+                                                                                  str(previous_cell.value))
             elif current_cell.value is not None or previous_cell.value is not None:
                 same = False
             if not same:
                 break
         return not same
+
+    @staticmethod
+    def __compare_cell_values(current: str, previous: str) -> bool:
+        if current.startswith(Constants.UNPACK_LOOK_UP_JSON) and previous.startswith(Constants.UNPACK_LOOK_UP_JSON):
+            # standardise on Unix/GitLab relative file paths with / instead of \\ for Windows
+            current_path = current.replace('\\', '/')
+            previous_path = previous.replace('\\', '/')
+            return current_path == previous_path
+        return current == previous
 
     def __find_configurations(self) -> list[str]:
         return Utility.find_files([self.VALUE_UPGRADE_RESOURCES, self.CONFIGURATIONS], self.ROOT)
@@ -639,7 +650,7 @@ class CreateReferenceValueUpgradeResources(object):
             try:
                 self.__wb.save(self.__wb_path)
                 Logger.log_error_or_warning(f'Updated {self.__wb_path}\n'
-                                            f'Please run "Reference Values" manifest regeneration.' )
+                                            f'Please run "Reference Values" manifest regeneration.')
                 ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS,
                                                           self.__wb_path)
             except PermissionError:

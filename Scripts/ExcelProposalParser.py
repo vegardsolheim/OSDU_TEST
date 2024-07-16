@@ -96,6 +96,8 @@ class ExcelProposalParser(object):
             self.__create_main_entity()
             if not has_errors:
                 ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
+                ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS,
+                                                          Constants.get_generated_path(self.current_xlsx))
             else:
                 ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, self.current_xlsx)
         wb.close()
@@ -592,8 +594,8 @@ class ProposalRecord(object):
         self.title = self.__set_string(ProposalConstants.HDR_PRP_TIT)
         self.name = self.__set_string(ProposalConstants.HDR_PRP_NAM)
         self.__validate_property_name(self.name)
-        self.type = self.__set_string(ProposalConstants.HDR_PRP_TYP, 'none').lower()
-        if self.type == 'none':
+        self.type = self.__set_string(ProposalConstants.HDR_PRP_TYP, Constants.NONE_TYPE).lower()
+        if self.type == Constants.NONE_TYPE:
             Logger.log_error_or_warning(f'Error: {context} missing type for property {self.name}')
 
         self.description = self.__set_string(ProposalConstants.HDR_PRP_DSC)

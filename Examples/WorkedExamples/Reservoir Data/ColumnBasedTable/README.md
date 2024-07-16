@@ -8,7 +8,7 @@
 A WPC based on Energistics EML2.3 ColumnBasedTable which intends to store (not so big) column based table where each
 column is defined by a property type and optionally facets. The main use cases demonstrated are:
 
-- Facies table
+- [Facies table](#facies-table)
 - [Saturation Function](#saturation-function-water-oil-table) table
 - [Pressure Profiles](#ad-hoc-table-pressure-profiles)
 
@@ -477,5 +477,238 @@ Finally, the data `ColumnValues` as defined by `KeyColumns[]` and `Columns[]` me
 </details>
 
 For the entire example record, please refer to [ColumnBasedTable JSON record](./records/ColumnBasedTable.PressureProfiles.json).
+
+[Back to TOC](#TOC)
+
+# Governance via ColumnBasedTableTemplate
+
+With [ColumnBasedTableTemplate](../../../../E-R/master-data/ColumnBasedTableTemplate.1.0.0.md), belonging to the
+group-type master-data, it is possible to define reusable column definitions, which can be referred to by multiple
+instances of [ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.3.0.md)
+work-product-components and/or entities including the schema fragment
+[AbstractColumnBasedTable](../../../../E-R/abstract/AbstractColumnBasedTable.1.2.0.md).
+
+![ColumnBasedTableTemplate E-R](Illustrations/ColumnBasedTableTemplate.drawio.png)
+
+[ColumnBasedTableTemplate](../../../../E-R/master-data/ColumnBasedTableTemplate.1.0.0.md) includes the same
+[AbstractReferencePropertyType](../../../../E-R/abstract/AbstractReferencePropertyType.1.2.0.md) fragment for the
+column metadata, `KeyColumns` and `Columns`. These column metadata have already been included in the ColumnBasedTable
+and other types like [WellboreIntervalSet](../../../../E-R/work-product-component/WellboreIntervalSet.1.3.0.md)
+via [AbstractColumnBasedTable](../../../../E-R/abstract/AbstractColumnBasedTable.1.2.0.md).
+
+The new `ColumnBasedTableTemplateID` in
+[ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.3.0.md) and
+[AbstractColumnBasedTable](../../../../E-R/abstract/AbstractColumnBasedTable.1.2.0.md) allows to group tables with
+similar, compatible column definitions. This way it is much easier to find tables or tabular data, which can provide
+the same kind of data for multiple sources, e.g., for data analytics.
+
+It is **_not required_** to populate all columns in table instances, which defined in the ColumnBasedTableTemplate.
+Table instances can be subsets and will only contain the `KeyColumns` and `Columns` metadata if the table contains data.
+
+The column metadata objects are linked by identical `ColumnName` values as indicated by the red link between table
+instance and ColumnBasedTableTemplate.
+
+The mechanics of the ColumnBasedTableTemplate usage is best explained by examples:
+
+## KeyColumns Metadata, Template, versus Table Instances
+
+<details>
+
+<summary>ColumnBasedTableTemplate, KeyColumns metadata example</summary>
+
+<OsduImportJSON>[Full ColumnBasedTableTemplate record](./records/ColumnBasedTableTemplate.json#only.data.KeyColumns)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "KeyColumns": [
+      {
+        "ValueType": "integer",
+        "ValueCount": 1,
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:323df361-784e-4062-a346-ff4ba80a78f0:",
+          "Name": "ordinal number"
+        },
+        "ColumnName": "Sample ID"
+      }
+    ]
+  }
+}
+```
+</details>
+<details>
+
+<summary>ColumnBasedTable, example instance 1, ColumnBasedTableTemplate relation and KeyColumns metadata example</summary>
+
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTableTemplateBatch1.json#only.data.ColumnBasedTableTemplateID|KeyColumns)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ColumnBasedTableTemplateID": "namespace:master-data--ColumnBasedTableTemplate:4fd4fc40-11f1-4244-b684-d2e7676fec8e:",
+    "KeyColumns": [
+      {
+        "ValueType": "integer",
+        "ValueCount": 1,
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:323df361-784e-4062-a346-ff4ba80a78f0:",
+          "Name": "ordinal number"
+        },
+        "ColumnName": "Sample ID"
+      }
+    ]
+  }
+}
+```
+</details>
+<details>
+
+<summary>ColumnBasedTable, example instance 2, ColumnBasedTableTemplate relation and KeyColumns metadata example</summary>
+
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTableTemplateBatch2.json#only.data.ColumnBasedTableTemplateID|KeyColumns)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ColumnBasedTableTemplateID": "namespace:master-data--ColumnBasedTableTemplate:4fd4fc40-11f1-4244-b684-d2e7676fec8e:",
+    "KeyColumns": [
+      {
+        "ValueType": "integer",
+        "ValueCount": 1,
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:323df361-784e-4062-a346-ff4ba80a78f0:",
+          "Name": "ordinal number"
+        },
+        "ColumnName": "Sample ID"
+      }
+    ]
+  }
+}
+```
+</details>
+
+## Columns Metadata, Template, versus Table Instances
+
+Example `data.Columns[]` pairing via `ColumnName` for a sparse table — in this case "Dissolved CO2":
+
+<details>
+
+<summary>ColumnBasedTableTemplate, Columns metadata example ColumnName "Dissolved CO2"</summary>
+
+<OsduImportJSON>[Full ColumnBasedTableTemplate record](./records/ColumnBasedTableTemplate.json#only.data.Columns[3])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Columns": [
+      {
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:%25:",
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:dimensionless:",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:3dbec38b-a205-4e0d-a4cb-70f9af7572e5:",
+          "Name": "concentration"
+        },
+        "FacetIDs": [
+          {
+            "FacetTypeID": "namespace:reference-data--FacetType:what:",
+            "FacetRoleID": "namespace:reference-data--FacetRole:CO2:"
+          }
+        ],
+        "ColumnName": "Dissolved CO2"
+      }
+    ]
+  }
+}
+```
+</details>
+<details>
+
+<summary>ColumnBasedTable, example instance 1, Columns metadata example ColumnName "Dissolved CO2"</summary>
+
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTableTemplateBatch1.json#only.data.Columns[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Columns": [
+      {
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:%25:",
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:dimensionless:",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:3dbec38b-a205-4e0d-a4cb-70f9af7572e5:",
+          "Name": "concentration"
+        },
+        "FacetIDs": [
+          {
+            "FacetTypeID": "namespace:reference-data--FacetType:what:",
+            "FacetRoleID": "namespace:reference-data--FacetRole:CO2:"
+          }
+        ],
+        "ColumnName": "Dissolved CO2"
+      }
+    ]
+  }
+}
+```
+</details>
+
+Example `data.Columns[]` pairing via `ColumnName` for a second sparse table — in this case "Sample Density":
+
+<details>
+
+<summary>ColumnBasedTableTemplate, Columns metadata example ColumnName "Sample Density"</summary>
+
+<OsduImportJSON>[Full ColumnBasedTableTemplate record](./records/ColumnBasedTableTemplate.json#only.data.Columns[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Columns": [
+      {
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:g%2Fcm3:",
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:mass%20per%20volume:",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:8cf38da3-e98e-4134-a186-1c6f562d6430:",
+          "Name": "bulk density"
+        },
+        "ColumnName": "Sample Density"
+      }
+    ]
+  }
+}
+```
+</details>
+<details>
+
+<summary>ColumnBasedTable, example instance 2, Columns metadata example ColumnName "Sample Density"</summary>
+
+<OsduImportJSON>[Full ColumnBasedTable record](./records/ColumnBasedTableTemplateBatch2.json#only.data.Columns[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Columns": [
+      {
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:g%2Fcm3:",
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:mass%20per%20volume:",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:8cf38da3-e98e-4134-a186-1c6f562d6430:",
+          "Name": "bulk density"
+        },
+        "ColumnName": "Sample Density"
+      }
+    ]
+  }
+}
+```
+</details>
 
 [Back to TOC](#TOC)

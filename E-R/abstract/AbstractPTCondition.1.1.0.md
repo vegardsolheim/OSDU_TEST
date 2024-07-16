@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# AbstractPTCondition [Status: Pending]
+# AbstractPTCondition [Status: Accepted]
 The pair of absolute pressure and temperature values describing the condition for a particular volume measurement or estimation. The unit of measure context is defined via the meta[] block in the record. Search responses will return pressure in Pa (Pascal) and temperature in K (Kelvin).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractPTCondition:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M23.0, tag v0.26.0
 * **Migration Guide (M23.0)** [`osdu:wks:AbstractPTCondition:1.0.0` &rarr; `osdu:wks:AbstractPTCondition:1.1.0`](../../Guides/MigrationGuides/M23.0/abstract--AbstractPTCondition.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractPTCondition.1.1.0.xlsx](../../Proposals/abstract/AbstractPTCondition.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -65,6 +65,7 @@ The pair of absolute pressure and temperature values describing the condition fo
 |-----|-----|-----|-----|-----|
 | Included by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | MeasurementConditions | one |  |
 | Included by | [ProductionValues.1.0.0](../work-product-component/ProductionValues.1.0.0.md) | MeasurementConditions | one |  |
+| Included by | [ProductionValues.1.1.0](../work-product-component/ProductionValues.1.1.0.md) | MeasurementConditions | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

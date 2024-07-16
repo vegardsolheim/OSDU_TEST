@@ -26,7 +26,7 @@ skinparam class {
 }
 package "Sample Referenced-by View" <<rectangle>>
 {
-class "<size:16>Sample</size>" as Sample <<master-data>>
+class "<size:24>Sample</size>" as Sample <<master-data>>
 left to right direction
 class "Sample" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
@@ -40,6 +40,9 @@ SampleID
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
+class "SampleImage" <<work-product-component>> {
+SampleIDs[]
+}
 class "SamplesAnalysesReport" <<work-product-component>> {
 SampleIDs[]
 }

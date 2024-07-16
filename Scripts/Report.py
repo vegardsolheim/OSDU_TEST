@@ -605,7 +605,7 @@ class Report(object):
                        required) -> dict:
         title = cumulative_name.split('.')[-1].replace('[]', '')
         is_required = self.__is_required(required, title)
-        title = Report.__camel_case_split(title)
+        title = Constants.camel_case_split_title(title)
         info = {
             Report.COLUMNS[Report.CUM_NAME]: cumulative_name,
             Report.COLUMNS[Report.PARENT_TYPE]: parent_type,
@@ -878,11 +878,6 @@ class Report(object):
         return name if prefix == ' ' else '.'.join([prefix, name])
 
     @staticmethod
-    def __camel_case_split(text):
-        words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
-        return words.title()
-
-    @staticmethod
     def __get_authoring_schema(path, md_path):
         path = Utility.get_target_path(path, Constants.AUTHORING_FOLDER[0])
         if os.path.isfile(path):
@@ -1034,10 +1029,10 @@ class Report(object):
                       'The following workbooks can be used to discover content and domain coverage both in schema and '
                       'reference values:', ''])
         ref = pathlib.Path(os.path.relpath(Constants.ALL_ENTITIES_PROPERTIES_WB_PATH, dir_path)).as_posix()
-        title = Report.__camel_case_split(os.path.splitext(Constants.ALL_ENTITIES_PROPERTIES_WB)[0])
+        title = Constants.camel_case_split_title(os.path.splitext(Constants.ALL_ENTITIES_PROPERTIES_WB)[0])
         lines.append(Report.HDR_FMT.format(title,
                                            'A workbook listing all active schemas with all their properties.', ref))
-        title = Report.__camel_case_split(os.path.splitext(Constants.ALL_REFERENCE_VALUES_WB)[0])
+        title = Constants.camel_case_split_title(os.path.splitext(Constants.ALL_REFERENCE_VALUES_WB)[0])
         ref = pathlib.Path(os.path.relpath(Constants.ALL_REFERENCE_VALUES_WB_PATH, dir_path)).as_posix()
         lines.append(Report.HDR_FMT.format(title,
                                            'A workbook listing all active reference-data entities and their values '

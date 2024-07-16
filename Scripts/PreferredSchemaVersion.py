@@ -22,14 +22,14 @@ class PreferredSchemaVersion(object):
                EntityDependencies.MIN_KIND_VER, EntityDependencies.MAX_KIND_VER, EntityDependencies.PRF_KIND_VER,
                EntityDependencies.PREFERRED_MAJOR]
 
-    def __init__(self):
+    def __init__(self, write=True):
         self.__header_row = -1
         self.__header_lut = {}
         self.__sheet = None
         self.__alignment = Alignment(wrap_text=True, vertical='top')
         self.__wb_path = PreferredSchemaVersion.PREFERRED_SCHEMA_VERSION_WORKBOOK
         self.__wb = None
-
+        self.__update_required = False
         EntityDependencies.reset()
         defaults = EntityDependencies.preferred_schema_version_defaults()
         previous_records = (
@@ -46,19 +46,26 @@ class PreferredSchemaVersion(object):
                 write_it = True
             if write_it:
                 break
-        if write_it and self.__read():
+        self.__update_required = write_it
+        read_it = self.__read()
+        if write_it and read_it:
             self.__populate(defaults)
-            self.__wb_save()
-        elif write_it:
+            if write:
+                self.__wb_save()
+        elif write_it and not read_it:
             Logger.error_abort(f'Error: Problems reading {self.__wb_path}, workbook not updated.')
         else:
             Logger.log_error_or_warning(f'No update to {self.__wb_path} required.')
+
+    @property
+    def update_required(self) -> bool:
+        return self.__update_required
 
     def __are_record_and_default_identical(self, record: dict, default: dict) -> bool:
         for test in self.COLUMNS:
             rv = record.get(Constants.SYS_DATA, {}).get(test)
             dv = default.get(test)
-            if rv and dv and rv == dv:
+            if (rv is not None and dv is not None) and rv == dv:
                 continue
             return False
         return True
