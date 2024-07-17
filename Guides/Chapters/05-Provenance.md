@@ -201,10 +201,10 @@ Various properties are used in specific cases to convey additional provenance in
 approach, so some ambiguity and gaps may arise. Here are some examples:
 
 - `data.Interpreter` – in [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.3.0.md)
-  and `data.Curves[].InterpreterName` in [WellLog](../../E-R/work-product-component/WellLog.1.4.0.md), these name the
+  and `data.Curves[].InterpreterName` in [WellLog](../../E-R/work-product-component/WellLog.1.5.0.md), these name the
   people who interpreted the object They may be redundant with `AuthorIDs`.
 - `data.ServiceCompanyID` and [PPFGDataset](../../E-R/work-product-component/PPFGDataset.1.2.0.md)
-  , [WellLog](../../E-R/work-product-component/WellLog.1.4.0.md)
+  , [WellLog](../../E-R/work-product-component/WellLog.1.5.0.md)
   , [WellboreTrajectory](../../E-R/work-product-component/WellboreTrajectory.1.4.0.md) in WellLog relate to the
   companies that did the work.
 - `data.Contractors[]` – Seismic projects, these relate to the companies that did the work.

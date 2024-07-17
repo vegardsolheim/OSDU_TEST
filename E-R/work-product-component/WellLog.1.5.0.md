@@ -17,6 +17,10 @@ A well log is a data type that correlates a particular measurement or multiple m
 * Link to &rarr; [Generated Schema WellLog.1.5.0.json](../../Generated/work-product-component/WellLog.1.5.0.json)
 * Link to &rarr; [Community Schema Registration Resource WellLog.1.5.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/WellLog.1.5.0.json)
 * Link to &rarr; [Example Record WellLog.1.5.0.json](../../Examples/work-product-component/WellLog.1.5.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
+* Link to worked examples in context &rarr; [Topic: Seismic Well Tie](../../Examples/WorkedExamples/SeismicWellTie/README.md)
+* Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

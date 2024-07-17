@@ -16,7 +16,7 @@
 ### Travel Time representations in a TZ curve
 
 In OSDU checkshots, time-depth curves are represented as
-[WellLog](../../../E-R/work-product-component/WellLog.1.4.0.md).
+[WellLog](../../../E-R/work-product-component/WellLog.1.5.0.md).
 
 ![TZ_types.png](Illustrations/TZ_types.PNG)
 

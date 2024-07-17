@@ -2058,18 +2058,18 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
        above.
        A [worked example](../Examples/WorkedExamples/WellboreMarkerSet/README.md#overview-wellboremarkerset-with-embedded-properties)
        is made available.
-     6. **Geophysics**
-        1. The legacy FaultSystem is deprecated in favour of the already
-           existing [UnsealedSurfaceFramework:1.3.1](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
-           or [PersistedCollection:1.2.0](./work-product-component/PersistedCollection.1.2.0.md)
-           aggregating [SeismicFaults:1.3.0](./work-product-component/SeismicFault.1.3.0.md).
-        2. As a consequence, [UnsealedSurfaceFramework:1.3.1](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
-           is [updated](../Guides/MigrationGuides/M24.2/work-product-component--UnsealedSurfaceFramework.1.3.0.md) to
-           discourage the use of FaultSystem (via `FaultSystemID`).
-     7. **Geology & Petrophyics**
-          1. A new [WellLogAcquisition](./master-data/WellLogAcquisition.1.0.0.md) master-data schema has been developed. The purpose of this schema is to capture the information related to a well logging activity, the logging tools run in hole and the details of the specific logging runs and passes. Several new supporting reference value schemas and lists have been developed.
-          2. As a consequence The [WellLog](./work-product-component/WellLog.1.5.0.md) schema has been revised. The revision includes references to the new [WellLogAcquisition](./master-data/WellLogAcquisition.1.0.0.md) (see above), revised property descriptions and the deprecation of several properties for clarity and a more streamlined catalogue schema. 
-    7. [work-product-component--GeoLabelSet:1.1.0](./work-product-component/GeoLabelSet.1.1.0.md) got extended by an optional
+    6. **Geophysics**
+       1. The legacy FaultSystem is deprecated in favour of the already
+          existing [UnsealedSurfaceFramework:1.3.1](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
+          or [PersistedCollection:1.2.0](./work-product-component/PersistedCollection.1.2.0.md)
+          aggregating [SeismicFaults:1.3.0](./work-product-component/SeismicFault.1.3.0.md).
+       2. As a consequence, [UnsealedSurfaceFramework:1.3.1](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
+          is [updated](../Guides/MigrationGuides/M24.2/work-product-component--UnsealedSurfaceFramework.1.3.0.md) to
+          discourage the use of FaultSystem (via `FaultSystemID`).
+    7. **Geology & Petrophyics**
+         1. A new [master-data--WellLogAcquisition](./master-data/WellLogAcquisition.1.0.0.md) master-data schema has been developed. The purpose of this schema is to capture the information related to a well logging activity, the logging tools run in hole and the details of the specific logging runs and passes. Several new supporting reference value schemas and lists have been developed.
+         2. As a consequence The [work-product-component--WellLog](./work-product-component/WellLog.1.5.0.md) schema has been revised. The revision includes references to the new [WellLogAcquisition](./master-data/WellLogAcquisition.1.0.0.md) (see above), revised property descriptions and the deprecation of several properties for clarity and a more streamlined catalogue schema. 
+    8. [work-product-component--GeoLabelSet:1.1.0](./work-product-component/GeoLabelSet.1.1.0.md) got extended by an optional
        time interval/period of validity. Changes are
        listed [here](../Guides/MigrationGuides/M24.2/work-product-component--GeoLabelSet.1.0.0.md).
 5. **Well**
