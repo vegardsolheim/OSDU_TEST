@@ -281,7 +281,7 @@
     },
     "WellSlots": [
       {
-        "SlotID": "namespace:master-data--WellSiteStructure:1100009117",
+        "SlotID": "WellSiteStructure:1100009117-Slot3",
         "SlotName": "Hay SWD No.4",
         "SlotLocation": {
           "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",

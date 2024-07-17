@@ -135,7 +135,7 @@
                         "type": "string",
                         "title": "Slot Identifier",
                         "description": "Slot Identifier, may be used by a Well to associate to a Slot",
-                        "example": "namespace:master-data--WellSiteStructure:1100009117"
+                        "example": "WellSiteStructure:1100009117-Slot3"
                       },
                       "SlotName": {
                         "type": "string",

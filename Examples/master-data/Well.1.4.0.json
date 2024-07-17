@@ -295,6 +295,8 @@
       "Radius3D": 1.5,
       "ConfidenceLevel": 1.0
     },
+    "WellSiteStructureID": "namespace:master-data--WellSiteStructure:1100009117:",
+    "SlotID": "WellSiteStructure:1100009117-Slot3",
     "ExtensionProperties": {}
   }
 }
