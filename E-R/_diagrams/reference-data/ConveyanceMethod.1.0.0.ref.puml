@@ -29,12 +29,19 @@ package "ConveyanceMethod Referenced-by View" <<rectangle>>
 class "<size:16>ConveyanceMethod</size>" as ConveyanceMethod <<reference-data>>
 left to right direction
 class "ConveyanceMethod" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "WellLogAcquisition" <<master-data>> {
+LogRuns[].ConveyanceMethodID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "WellLog" <<work-product-component>> {
 ConveyanceMethodID
 }
 }
+"MasterData" -->  "ConveyanceMethod"
 "WorkProductComponent" -->  "ConveyanceMethod"
 abstract "AbstractCommonResources" <<Abstraction>>
 "ConveyanceMethod" -right-|>  "AbstractCommonResources"

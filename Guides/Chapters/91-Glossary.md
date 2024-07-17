@@ -3338,11 +3338,47 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Well-Log"></a>
 * **Well Log**<br>
   (OSDU entity type **WellLog** in group-type work-product-component) Description: _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellLog](../../E-R/work-product-component/WellLog.1.4.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellLog](../../E-R/work-product-component/WellLog.1.5.0.md)
+<a name="Well-Log-Acquisition"></a>
+* **Well Log Acquisition**<br>
+  (OSDU entity type **WellLogAcquisition** in group-type master-data) Description: _A well log acquisition project includes the mobilization of resources i.e. financial, equipment and people, to the well site to conduct a well logging activity and acquisition of well log information. May be referred to as a Logging Job._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--WellLogAcquisition](../../E-R/master-data/WellLogAcquisition.1.0.0.md)
+<a name="Well-Log-Class"></a>
+* **Well Log Class**<br>
+  (OSDU entity type **WellLogClass** in group-type reference-data) Description: _Identifies the business domain of a set of associated well log curves. Examples include, Petrophysical Logs, Drilling Logs and Production Logs._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogClass](../../E-R/reference-data/WellLogClass.1.0.0.md)
+<a name="Well-Log-Direction"></a>
+* **Well Log Direction**<br>
+  (OSDU entity type **WellLogDirection** in group-type reference-data) Description: _Indicates the direction in which the well logging operation is performed._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogDirection](../../E-R/reference-data/WellLogDirection.1.0.0.md)
+<a name="Well-Log-Flowing-Condition"></a>
+* **Well Log Flowing Condition**<br>
+  (OSDU entity type **WellLogFlowingCondition** in group-type reference-data) Description: _Describes the state of the well in terms of fluid flow during the logging operation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogFlowingCondition](../../E-R/reference-data/WellLogFlowingCondition.1.0.0.md)
+<a name="Well-Log-Hole-Type"></a>
+* **Well Log Hole Type**<br>
+  (OSDU entity type **WellLogHoleType** in group-type reference-data) Description: _Specifies the type of hole being logged in the wellbore._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogHoleType](../../E-R/reference-data/WellLogHoleType.1.0.0.md)
+<a name="Well-Log-Method"></a>
+* **Well Log Method**<br>
+  (OSDU entity type **WellLogMethod** in group-type reference-data) Description: _A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogMethod](../../E-R/reference-data/WellLogMethod.1.0.0.md)
+<a name="Well-Log-Pass-Type"></a>
+* **Well Log Pass Type**<br>
+  (OSDU entity type **WellLogPassType** in group-type reference-data) Description: _Defines the type of pass made by the logging tool during the well logging operation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogPassType](../../E-R/reference-data/WellLogPassType.1.0.0.md)
 <a name="Well-Log-Sampling-Domain-Type"></a>
 * **Well Log Sampling Domain Type**<br>
   (OSDU entity type **WellLogSamplingDomainType** in group-type reference-data) Description: _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogSamplingDomainType](../../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md)
+<a name="Well-Log-Tool-Class"></a>
+* **Well Log Tool Class**<br>
+  (OSDU entity type **WellLogToolClass** in group-type reference-data) Description: _A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogToolClass](../../E-R/reference-data/WellLogToolClass.1.0.0.md)
+<a name="Well-Log-Tool-Code"></a>
+* **Well Log Tool Code**<br>
+  (OSDU entity type **WellLogToolCode** in group-type reference-data) Description: _A reference value list of well log tool codes and associated information, including LogCurveType references typically expected to be present._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogToolCode](../../E-R/reference-data/WellLogToolCode.1.0.0.md)
 <a name="Well-MAASP"></a>
 * **Well MAASP**<br>
   (OSDU entity type **WellMAASP** in group-type work-product-component) Description: _Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._<br>

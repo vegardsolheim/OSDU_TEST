@@ -85,6 +85,9 @@ A remark object, pairing a remark text with a source, e.g. an author, and a date
 | Included by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | LicenseRemarks[] | many (as array) |  |
+| Included by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | Remarks[] | many (as array) |  |
+| Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].Remarks[] | many (as array) |  |
+| Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].LogPasses[].Remarks[] | many (as array) |  |
 | Included by | [WellMAASP.1.0.0](../work-product-component/WellMAASP.1.0.0.md) | Remarks[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -4,7 +4,7 @@
 
 # Collaboration Project
 
-Currently work in progress related to the OSDU System 
+Currently work in progress related to the OSDU System
 [Project and Workflow service](https://community.opengroup.org/osdu/platform/system/project-and-workflow). The
 following elements have been created:
 
@@ -36,7 +36,7 @@ Currently, only auto-generated examples are available for
 ```json
 {
   "data": {
-    "Name": "Project 1",
+    "Name": {},
     "LifecycleStatusID": "namespace:reference-data--CollaborationProjectLifecycleStatus:Open:",
     "Namespace": "project-f3e451d1-9d49-559f-93d8-2e36722016fb",
     "Description": "Find all the hydrocarbons on the moon",
