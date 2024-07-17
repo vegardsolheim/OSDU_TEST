@@ -455,6 +455,18 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Coalbed Methane**<br>
   (PlayType) An intention or development to produce hydrocarbons from an impermeable matrix of coal beds. Coalbed Methane is represented as PlayType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md), [master-data--Play](../../E-R/master-data/Play.1.1.0.md)
+<a name="Collaboration-Project"></a>
+* **Collaboration Project**<br>
+  (OSDU entity type **CollaborationProject** in group-type master-data) Description: _The context for a collaboration project, a multi-user collaboration space, also known as "system of engagement" with references to data in the "system of record"._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--CollaborationProject](../../E-R/master-data/CollaborationProject.1.0.0.md)
+<a name="Collaboration-Project-Collection"></a>
+* **Collaboration Project Collection**<br>
+  (OSDU entity type **CollaborationProjectCollection** in group-type work-product-component) Description: _A collection of data references used in context of a CollaborationProject, often describing the content of a "system of engagement"._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--CollaborationProjectCollection](../../E-R/work-product-component/CollaborationProjectCollection.1.0.0.md)
+<a name="Collaboration-Project-Lifecycle-Status"></a>
+* **Collaboration Project Lifecycle Status**<br>
+  (OSDU entity type **CollaborationProjectLifecycleStatus** in group-type reference-data) Description: _The well-known lifecycle states for a CollaborationProject._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CollaborationProjectLifecycleStatus](../../E-R/reference-data/CollaborationProjectLifecycleStatus.1.0.0.md)
 <a name="Collection-Purpose"></a>
 * **Collection Purpose**<br>
   (OSDU entity type **CollectionPurpose** in group-type reference-data) Description: _A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar._<br>
