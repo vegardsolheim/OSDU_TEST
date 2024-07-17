@@ -432,6 +432,12 @@
     "LastCommitDate": "2023-07-31T09:37:12+00:00"
   },
   {
+    "kind": "reference-data--CollaborationProjectLifecycleStatus:1.0.0",
+    "Key": "CollaborationProjectLifecycleStatus.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CollaborationProjectLifecycleStatus.1.json",
+    "LastCommitDate": "2023-12-14T10:04:34+00:00"
+  },
+  {
     "kind": "reference-data--CollectionPurpose:1.0.0",
     "Key": "CollectionPurpose.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CollectionPurpose.1.json",
@@ -2535,12 +2541,12 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json",
-    "LastCommitDate": "2024-07-04T12:54:16+00:00"
+    "LastCommitDate": "2024-07-16T05:37:14+00:00"
   },
   {
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-07-04T12:54:16+00:00"
+    "LastCommitDate": "2024-07-16T05:37:14+00:00"
   }
 ]

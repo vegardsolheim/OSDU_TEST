@@ -353,6 +353,29 @@
       }
     ]
   },
+  "abstract--AbstractCollaborationLifecycleEvent.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractCollaborationLifecycleEvent",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractCollaborationLifecycleEvent:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ResourceCollectionID",
+        "targetEntity": "CollaborationProjectCollection",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WIPResourceCollectionID",
+        "targetEntity": "CollaborationProjectCollection",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
   "abstract--AbstractColumnBasedTable.1.0.0": {
     "dependencies": [
       "AbstractReferencePropertyType.1.1.0"
@@ -10142,6 +10165,94 @@
         "targetEntity": "WellboreTrajectory",
         "targetGroup": "work-product-component",
         "type": "relation"
+      }
+    ]
+  },
+  "master-data--CollaborationProject.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.2.0",
+      "AbstractAccessControlList.1.0.0",
+      "AbstractCollaborationLifecycleEvent.1.0.0"
+    ],
+    "entity_name": "CollaborationProject",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.2.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--CollaborationProject:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProjectContributorACL",
+        "targetEntity": "AbstractAccessControlList.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DefaultWIPACL",
+        "targetEntity": "AbstractAccessControlList.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "LifecycleStatusID",
+        "targetEntity": "CollaborationProjectLifecycleStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TrustedCollectionID",
+        "targetEntity": "CollaborationProjectCollection",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "LifecycleEvents[]",
+        "targetEntity": "AbstractCollaborationLifecycleEvent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -26500,6 +26611,37 @@
       }
     ]
   },
+  "reference-data--CollaborationProjectLifecycleStatus.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "CollaborationProjectLifecycleStatus",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--CollaborationProjectLifecycleStatus:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--CollectionPurpose.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -42656,6 +42798,52 @@
         "name": "CementJobRating",
         "targetEntity": "CementJobQuality",
         "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "work-product-component--CollaborationProjectCollection.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0"
+    ],
+    "entity_name": "CollaborationProjectCollection",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "ResourceIDs[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
         "type": "relation"
       }
     ]

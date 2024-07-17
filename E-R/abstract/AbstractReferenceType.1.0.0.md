@@ -154,6 +154,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ChronoStratigraphicScheme.1.0.0](../reference-data/ChronoStratigraphicScheme.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphy.1.0.0](../reference-data/ChronoStratigraphy.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphy.1.1.0](../reference-data/ChronoStratigraphy.1.1.0.md) | allOf | one |  |
+| Included by | [CollaborationProjectLifecycleStatus.1.0.0](../reference-data/CollaborationProjectLifecycleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [CollectionPurpose.1.0.0](../reference-data/CollectionPurpose.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableType.1.1.0](../reference-data/ColumnBasedTableType.1.1.0.md) | allOf | one |  |

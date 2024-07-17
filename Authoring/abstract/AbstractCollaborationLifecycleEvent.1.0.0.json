@@ -1,0 +1,44 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractCollaborationLifecycleEvent.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractCollaborationLifecycleEvent",
+  "description": "An event in the lifecycle of a CollaborationProject containing references to the CollaborationProjectCollections involved at the time of the event.",
+  "type": "object",
+  "properties": {
+    "EventID": {
+      "type": "string",
+      "title": "EventID",
+      "description": "A unique identifier of this event element in a sequence of events as, e.g., in CollaborationProject.",
+      "example": "CreationEvent"
+    },
+    "Name": {
+      "type": "string",
+      "title": "Name",
+      "description": "A user-given event name."
+    },
+    "DateTime": {
+      "type": "string",
+      "title": "Date and Time",
+      "description": "The date and time of the event.",
+      "format": "date-time"
+    },
+    "Remark": {
+      "type": "string",
+      "title": "Remark",
+      "description": "A user defined remark associated with this event."
+    },
+    "ResourceCollectionID": {
+      "type": "string",
+      "title": "Resource Collection ID",
+      "description": "The relationship to a CollaborationProjectCollection containing the System of Record resources used by the project.",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-CollaborationProjectCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "WIPResourceCollectionID": {
+      "type": "string",
+      "title": "WIP Resource Collection ID",
+      "description": "The relationship to a CollaborationProjectCollection containing the Work in Progress resources published in the context of the project.",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-CollaborationProjectCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    }
+  }
+}

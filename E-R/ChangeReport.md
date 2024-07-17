@@ -2003,6 +2003,14 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
        below.
     3. [master-data--GenericSite:1.1.0](./master-data/GenericSite.1.1.0.md) is extended to include the
        new [AbstractLocationUncertainty](./abstract/AbstractLocationUncertainty.1.0.0.md), [see changes in detail](../Guides/MigrationGuides/M24.2/master-data--GenericSite.1.0.0.md).
+    4. Supporting [Project and Workflow Services](https://community.opengroup.org/osdu/platform/system/project-and-workflow/-/tree/main/docs/docs?ref_type=heads),
+       the following entities have been added:
+        1. [master-data--CollaborationProject](./master-data/CollaborationProject.1.0.0.md), the umbrella entity for an
+           instance of a "system of engagement".
+        2. [work-product-component--CollaborationProjectCollection](./work-product-component/CollaborationProjectCollection.1.0.0.md),
+           a generic collection, however limited to usage in context of a CollaborationProject.
+        3. [reference-data--CollaborationProjectLifecycleStatus](./reference-data/CollaborationProjectLifecycleStatus.1.0.0.md)
+           to define the reference values for the collaboration lifecycle states.
 2. **Connected Source/External Data Services**
     1. [master-data--ConnectedSourceDataJob:1.6.0](./master-data/ConnectedSourceDataJob.1.6.0.md) is
        [augmented with a flag](../Guides/MigrationGuides/M24.2/master-data--ConnectedSourceDataJob.1.5.0.md) to
