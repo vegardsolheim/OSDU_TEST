@@ -37,6 +37,7 @@ IsolatedInterval  →  FacilityTypeID
 Rig  →  FacilityTypeID
 StorageFacility  →  FacilityTypeID
 Well  →  FacilityTypeID
+WellSiteStructure  →  FacilityTypeID
 Wellbore  →  FacilityTypeID
 }
 }

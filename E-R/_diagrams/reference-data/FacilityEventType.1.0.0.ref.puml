@@ -37,6 +37,7 @@ IsolatedInterval  →  FacilityEvents[].FacilityEventTypeID
 Rig  →  FacilityEvents[].FacilityEventTypeID
 StorageFacility  →  FacilityEvents[].FacilityEventTypeID
 Well  →  FacilityEvents[].FacilityEventTypeID
+WellSiteStructure  →  FacilityEvents[].FacilityEventTypeID
 Wellbore  →  FacilityEvents[].FacilityEventTypeID
 }
 }

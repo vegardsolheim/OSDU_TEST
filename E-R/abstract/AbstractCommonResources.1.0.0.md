@@ -1065,6 +1065,8 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [WellProductType.1.0.0](../reference-data/WellProductType.1.0.0.md) | allOf | one |  |
 | Included by | [WellRole.1.0.0](../reference-data/WellRole.1.0.0.md) | allOf | one |  |
 | Included by | [WellSiteProductType.1.0.0](../reference-data/WellSiteProductType.1.0.0.md) | allOf | one |  |
+| Included by | [WellSiteStructure.1.0.0](../master-data/WellSiteStructure.1.0.0.md) | allOf | one |  |
+| Included by | [WellSiteStructureType.1.0.0](../reference-data/WellSiteStructureType.1.0.0.md) | allOf | one |  |
 | Included by | [WellStatusSummary.1.0.0](../reference-data/WellStatusSummary.1.0.0.md) | allOf | one |  |
 | Included by | [WellTechnologyApplied.1.0.0](../reference-data/WellTechnologyApplied.1.0.0.md) | allOf | one |  |
 | Included by | [WordFormatType.1.0.0](../reference-data/WordFormatType.1.0.0.md) | allOf | one |  |

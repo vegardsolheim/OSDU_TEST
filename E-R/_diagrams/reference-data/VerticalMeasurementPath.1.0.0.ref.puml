@@ -55,6 +55,7 @@ WellLog  →  SeismicReferenceElevation.VerticalMeasurementPathID
 WellLog  →  VerticalMeasurement.VerticalMeasurementPathID
 WellLogAcquisition  →  VerticalMeasurement.VerticalMeasurementPathID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementPathID
+WellSiteStructure  →  VerticalMeasurements[].VerticalMeasurementPathID
 Wellbore  →  VerticalMeasurements[].VerticalMeasurementPathID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalMeasurementPathID
 WellboreMarkerSet  →  VerticalMeasurement.VerticalMeasurementPathID

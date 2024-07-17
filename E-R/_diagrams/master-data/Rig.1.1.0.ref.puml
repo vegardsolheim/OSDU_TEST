@@ -55,6 +55,7 @@ WellLog  →  SeismicReferenceElevation.VerticalReferenceEntityID
 WellLog  →  VerticalMeasurement.VerticalReferenceEntityID
 WellLogAcquisition  →  VerticalMeasurement.VerticalReferenceEntityID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalReferenceEntityID
+WellSiteStructure  →  VerticalMeasurements[].VerticalReferenceEntityID
 Wellbore  →  VerticalMeasurements[].VerticalReferenceEntityID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalReferenceEntityID
 WellboreMarkerSet  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -78,6 +79,9 @@ RigID
 }
 class "WellLicense" <<master-data>> {
 ApprovedRigID
+}
+class "WellSiteStructure" <<master-data>> {
+VerticalMeasurements[].RigID
 }
 class "Wellbore" <<master-data>> {
 VerticalMeasurements[].RigID

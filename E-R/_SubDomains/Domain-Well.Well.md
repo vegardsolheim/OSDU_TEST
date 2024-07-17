@@ -13,6 +13,7 @@
 ## Types Governed by the "Well" Data Domain
 
 * **master-data--Well** &mdash; [osdu:wks:master-data--Well:1.4.0](../master-data/Well.1.4.0.md)<br>_The origin of a set of wellbores._
+* **master-data--WellSiteStructure** &mdash; [osdu:wks:master-data--WellSiteStructure:1.0.0](../master-data/WellSiteStructure.1.0.0.md)<br>_A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template for the purpose of oil and gas development. A WellSiteStructure can host an array of one or more Well Slot Locations. The WellSiteStructure schema is not intended to describe equipments and non-well facilities also present on location._
 
 [Back to TOC](#TOC)
 

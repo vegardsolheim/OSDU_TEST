@@ -2005,9 +2005,9 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
        new [AbstractLocationUncertainty](./abstract/AbstractLocationUncertainty.1.0.0.md), [see changes in detail](../Guides/MigrationGuides/M24.2/master-data--GenericSite.1.0.0.md).
     4. Supporting [Project and Workflow Services](https://community.opengroup.org/osdu/platform/system/project-and-workflow/-/tree/main/docs/docs?ref_type=heads),
        the following entities have been added:
-        1. [master-data--CollaborationProject](./master-data/CollaborationProject.1.0.0.md), the umbrella entity for an
+        1. **New** [master-data--CollaborationProject](./master-data/CollaborationProject.1.0.0.md), the umbrella entity for an
            instance of a "system of engagement".
-        2. [work-product-component--CollaborationProjectCollection](./work-product-component/CollaborationProjectCollection.1.0.0.md),
+        2. **New** [work-product-component--CollaborationProjectCollection](./work-product-component/CollaborationProjectCollection.1.0.0.md),
            a generic collection, however limited to usage in context of a CollaborationProject.
         3. [reference-data--CollaborationProjectLifecycleStatus](./reference-data/CollaborationProjectLifecycleStatus.1.0.0.md)
            to define the reference values for the collaboration lifecycle states.
@@ -2022,7 +2022,7 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
        column metadata like ColumnBasedTable above. The usage will
        be [similar to the example for ColumnBasedTable](../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md#governance-via-columnbasedtabletemplate).
 4. **Subsurface**
-    1. A new [master-data--ColumnBasedTableTemplate:1.0.0](./master-data/ColumnBasedTableTemplate.1.0.0.md) has been added,
+    1. A **new** [master-data--ColumnBasedTableTemplate:1.0.0](./master-data/ColumnBasedTableTemplate.1.0.0.md) has been added,
        which offers some governance
        over [work-product-component--ColumnBasedTable:1.3.0](./work-product-component/ColumnBasedTable.1.3.0.md) and entities
        including [AbstractColumnBasedTable:1.2.0](./abstract/AbstractColumnBasedTable.1.2.0.md). The template
@@ -2073,20 +2073,19 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
        time interval/period of validity. Changes are
        listed [here](../Guides/MigrationGuides/M24.2/work-product-component--GeoLabelSet.1.0.0.md).
 5. **Well**
-    1. [master-data--Well:1.4.0](./master-data/Well.1.4.0.md) is augmented by including the new
+    1. **New** [master-data--WellSiteStructure](./master-data/WellSiteStructure.1.0.0.md) as surface facility, which can act as parent/reference for wells. It can contain individual slots, which can be referenced from wells. Both the site location and the slot locations can carry uncertainty via the new fragment [AbstractLocationUncertainty:1.0.0](./abstract/AbstractLocationUncertainty.1.0.0.md).
+    2. [master-data--Well:1.4.0](./master-data/Well.1.4.0.md) is augmented by including the new
        fragment, [AbstractLocationUncertainty:1.0.0](./abstract/AbstractLocationUncertainty.1.0.0.md), adding
-       a `LocationUncertainty` object. The changes are
+       a `LocationUncertainty` object as well as an optional relationship to WellSiteStructure. The changes are
        documented [here](../Guides/MigrationGuides/M24.2/master-data--Well.1.3.0.md).
-    2. [work-product-component--WellboreTrajectory:1.4.0](./work-product-component/WellboreTrajectory.1.4.0.md) was extended to record the geomagnetic and gravity model context, which was used during the processing. The WITSML footprint is extended and WITSML source references are added to the schema metadata. A number of descriptions were improved and examples added, which appear in the [auto-generated example](../Examples/work-product-component/WellboreTrajectory.1.4.0.json). The full list of modifications is presented in the [migration guide](../Guides/MigrationGuides/M24.2/work-product-component--WellboreTrajectory.1.3.0.md). The new reference value entities are listed under Reference Data below. 
+    3. [work-product-component--WellboreTrajectory:1.4.0](./work-product-component/WellboreTrajectory.1.4.0.md) was extended to record the geomagnetic and gravity model context, which was used during the processing. The WITSML footprint is extended and WITSML source references are added to the schema metadata. A number of descriptions were improved and examples added, which appear in the [auto-generated example](../Examples/work-product-component/WellboreTrajectory.1.4.0.json). The full list of modifications is presented in the [migration guide](../Guides/MigrationGuides/M24.2/work-product-component--WellboreTrajectory.1.3.0.md). The new reference value entities are listed under Reference Data below. 
 6. **Reference Data**
-    1. PPDM took over governance of ReservoirType, causing the
-       patch [reference-data--ReservoirType:1.0.1](./reference-data/ReservoirType.1.0.1.md) changing the description and
-       governance organisation.
-    2. The reference value content for ReservoirType is now governed by PPDM
+    1. The reference value content for ReservoirType is now governed by PPDM
        with [changes detailed in the migration page](../Guides/MigrationGuides/M24.2/reference-data--ReservoirType.1.0.0.md).
        PPDM deprecated code `OilSandsDeposit`, however, with ambiguous supersession: Conventional, Unconventional or
        Mineable.
-    3. Supporting WellboreTrajectory:
+    2. Supporting WellboreTrajectory:
         1. Additional values for [reference-data--TrajectoryStationPropertyType](../Guides/MigrationGuides/M24.2/reference-data--TrajectoryStationPropertyType.1.0.0.md)
-       2. New reference value list [reference-data--GeoMagneticModel:1.0.0](./reference-data/GeoMagneticModel.1.0.0.md), and
-       3. new reference value list [reference-data--GravityModel:1.0.0](./reference-data/GravityModel.1.0.0.md).
+        2. New reference value list [reference-data--GeoMagneticModel:1.0.0](./reference-data/GeoMagneticModel.1.0.0.md), and
+        3. new reference value list [reference-data--GravityModel:1.0.0](./reference-data/GravityModel.1.0.0.md).
+    3. Supporting WellSiteStructure, [reference-data--WellSiteStructureType](./reference-data/WellSiteStructureType.1.0.0.md) has been added.

@@ -163,6 +163,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellSiteStructure.1.0.0](../master-data/WellSiteStructure.1.0.0.md) | VerticalMeasurements[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

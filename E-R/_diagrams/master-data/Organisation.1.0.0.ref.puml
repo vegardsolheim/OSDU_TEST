@@ -75,6 +75,10 @@ Well  →  CurrentOperatorID
 Well  →  DataSourceOrganisationID
 Well  →  FacilityOperators[].FacilityOperatorOrganisationID
 Well  →  InitialOperatorID
+WellSiteStructure  →  CurrentOperatorID
+WellSiteStructure  →  DataSourceOrganisationID
+WellSiteStructure  →  FacilityOperators[].FacilityOperatorOrganisationID
+WellSiteStructure  →  InitialOperatorID
 Wellbore  →  CurrentOperatorID
 Wellbore  →  DataSourceOrganisationID
 Wellbore  →  FacilityOperators[].FacilityOperatorOrganisationID

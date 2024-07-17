@@ -37,6 +37,7 @@ IsolatedInterval  →  FacilitySpecifications[].ParameterTypeID
 Rig  →  FacilitySpecifications[].ParameterTypeID
 StorageFacility  →  FacilitySpecifications[].ParameterTypeID
 Well  →  FacilitySpecifications[].ParameterTypeID
+WellSiteStructure  →  FacilitySpecifications[].ParameterTypeID
 Wellbore  →  FacilitySpecifications[].ParameterTypeID
 }
 abstract "AbstractProject" <<Abstraction>> {

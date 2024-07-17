@@ -37,6 +37,7 @@ IsolatedInterval  →  FacilityStates[].FacilityStateTypeID
 Rig  →  FacilityStates[].FacilityStateTypeID
 StorageFacility  →  FacilityStates[].FacilityStateTypeID
 Well  →  FacilityStates[].FacilityStateTypeID
+WellSiteStructure  →  FacilityStates[].FacilityStateTypeID
 Wellbore  →  FacilityStates[].FacilityStateTypeID
 }
 }
