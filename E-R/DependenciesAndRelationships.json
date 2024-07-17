@@ -20687,6 +20687,13 @@
         "targetEntity": "AbstractLocationUncertainty.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellSiteStructureID",
+        "targetEntity": "WellSiteStructure",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },

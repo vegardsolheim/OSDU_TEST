@@ -19,6 +19,26 @@ A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+## Data Domain for master-data--WellSiteStructure
+
+* Governing Domain: &rarr; [Well Well](../_SubDomains/Domain-Well.Well.md)
+* Consuming Domains:
+  * &rarr; [Subsurface](../_SubDomains/Domain-Subsurface.md)
+  * &rarr; [Subsurface GeologyPetrophysics](../_SubDomains/Domain-Subsurface.GeologyPetrophysics.md)
+  * &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
+  * &rarr; [Well WellActivity](../_SubDomains/Domain-Well.WellActivity.md)
+  * &rarr; [SurfaceFacilities Facility](../_SubDomains/Domain-SurfaceFacilities.Facility.md)
+  * &rarr; [SurfaceFacilities ProcessEquipment](../_SubDomains/Domain-SurfaceFacilities.ProcessEquipment.md)
+  * &rarr; [SurfaceFacilities FacilityEquipmentOperationsMaintenance](../_SubDomains/Domain-SurfaceFacilities.FacilityEquipmentOperationsMaintenance.md)
+  * &rarr; [Production ProductionAccounting](../_SubDomains/Domain-Production.ProductionAccounting.md)
+  * &rarr; [Production ProductionOptimization](../_SubDomains/Domain-Production.ProductionOptimization.md)
+  * &rarr; [Production ProductionForecast](../_SubDomains/Domain-Production.ProductionForecast.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # E-R Diagrams WellSiteStructure
 
 
@@ -235,7 +255,7 @@ A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data.WellSlots[]_| |_object_|_optional_|_Well Slots_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WellSlots[].SlotID| |string|optional|Slot Identifier|Slot Identifier, may be used by a Well to associate to a Slot|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--WellSiteStructure:1100009117|
+|data.WellSlots[].SlotID| |string|optional|Slot Identifier|Slot Identifier, may be used by a Well to associate to a Slot|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|WellSiteStructure:1100009117-Slot3|
 |data.WellSlots[].SlotName| |string|optional|Slot Name|Slot Name or Number|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Hay SWD No.4|
 |_data.WellSlots[].SlotLocation_|_[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)_|_object_|_optional_|_AbstractSpatialLocation_|_Slot Location Fragment Description: A geographic object which can be described by a set of points._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellSlots[].SlotLocation.SpatialLocationCoordinatesDate|[AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md)|string|optional|Spatial Location Coordinates Date|Date when coordinates were measured or retrieved.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -299,6 +319,15 @@ A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WellSiteStructure.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [Well.1.4.0](Well.1.4.0.md) | WellSiteStructureID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

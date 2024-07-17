@@ -29,6 +29,13 @@ package "WellSiteStructure Referenced-by View" <<rectangle>>
 class "<size:16>WellSiteStructure</size>" as WellSiteStructure <<master-data>>
 left to right direction
 class "WellSiteStructure" <<master-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "Well" <<master-data>> {
+WellSiteStructureID
+}
+}
+"MasterData" -->  "WellSiteStructure"
 abstract "AbstractCommonResources" <<Abstraction>>
 "WellSiteStructure" -right-|>  "AbstractCommonResources"
 abstract "AbstractMaster" <<Abstraction>>

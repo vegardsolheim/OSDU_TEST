@@ -203,7 +203,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 65
+Total number of schemas in this group-type: 66
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -280,7 +280,7 @@ Total number of schemas in this group-type: 65
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 434
+Total number of schemas in this group-type: 435
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
