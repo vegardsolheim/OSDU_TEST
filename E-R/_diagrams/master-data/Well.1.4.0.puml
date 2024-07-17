@@ -58,6 +58,8 @@ abstract "VerticalMeasurements[]" <<nested array>>
 "VerticalMeasurements[]" --> "1" "Rig" : "RigID\nVerticalReferenceEntityID"
 class "Well" <<master-data>>
 "VerticalMeasurements[]" --> "1" "Well" : "VerticalReferenceEntityID"
+class "WellSiteStructure" <<master-data>>
+"Well" --> "1" "WellSiteStructure" : "WellSiteStructureID"
 class "Wellbore" <<master-data>>
 "VerticalMeasurements[]" --> "1" "Wellbore" : "VerticalReferenceEntityID"
 class "DataQuality" <<work-product-component>>

@@ -2472,6 +2472,12 @@
     "LastCommitDate": "2022-01-10T17:09:15+01:00"
   },
   {
+    "kind": "reference-data--WellSiteStructureType:1.0.0",
+    "Key": "WellSiteStructureType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellSiteStructureType.1.json",
+    "LastCommitDate": "2024-07-16T11:10:11+00:00"
+  },
+  {
     "kind": "reference-data--WellStatusSummary:1.0.0",
     "Key": "WellStatusSummary.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/WellStatusSummary.1.json",
@@ -2541,12 +2547,12 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
     "Key": "ReferenceValueUpgradeLookUp.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json",
-    "LastCommitDate": "2024-07-16T05:37:14+00:00"
+    "LastCommitDate": "2024-07-17T11:34:47+00:00"
   },
   {
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-07-16T05:37:14+00:00"
+    "LastCommitDate": "2024-07-17T11:34:47+00:00"
   }
 ]
