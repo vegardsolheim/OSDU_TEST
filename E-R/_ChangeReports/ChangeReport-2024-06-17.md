@@ -377,7 +377,7 @@
 |&rarr; [`osdu:wks:master-data--Well:1.1.0`](../master-data/Well.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Well:1.2.0`](../master-data/Well.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Well:1.3.0`](../master-data/Well.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--Well:1.4.0`](../master-data/Well.1.4.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Well:1.4.0`](../master-data/Well.1.4.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--WellActivity:1.0.0`](../master-data/WellActivity.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellActivity:1.1.0`](../master-data/WellActivity.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellActivity:1.2.0`](../master-data/WellActivity.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1202,7 +1202,7 @@
 |&rarr; [`osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0`](../master-data/ColumnBasedTableTemplate.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.6.0`](../master-data/ConnectedSourceDataJob.1.6.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--GenericSite:1.1.0`](../master-data/GenericSite.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:master-data--Well:1.4.0`](../master-data/Well.1.4.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Well:1.4.0`](../master-data/Well.1.4.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--WellSiteStructure:1.0.0`](../master-data/WellSiteStructure.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--CollaborationProjectLifecycleStatus:1.0.0`](../reference-data/CollaborationProjectLifecycleStatus.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--GeoMagneticModel:1.0.0`](../reference-data/GeoMagneticModel.1.0.0.md)|**New schema**|PUBLISHED|-|

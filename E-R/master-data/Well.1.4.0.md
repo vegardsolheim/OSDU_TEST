@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# Well [Status: Pending]
+# Well [Status: Accepted]
 The origin of a set of wellbores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Well:1.4.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
 * **Migration Guide (M24.2)** [`osdu:wks:master-data--Well:1.3.0` &rarr; `osdu:wks:master-data--Well:1.4.0`](../../Guides/MigrationGuides/M24.2/master-data--Well.1.3.0.md)
