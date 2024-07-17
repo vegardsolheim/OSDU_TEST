@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2024-07-05T08:08:28+00:00 UTC**
+**Youngest commit date for all manifests: 2024-07-16T13:36:41+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -426,7 +426,7 @@ There are some interdependencies between different reference value types, which 
 |WellLicenseViolationResolutionMethodClass:1.0.0|OPEN|Authoring|2|`56f7c736`|Committed|&rarr; [WellLicenseViolationResolutionMethodClass.1.xlsx](../Authoring/WellLicenseViolationResolutionMethodClass.1.xlsx)|&rarr; [WellLicenseViolationResolutionMethodClass.1.json](reference-data/OPEN/WellLicenseViolationResolutionMethodClass.1.json) [402]|<tt>2023&#8209;10&#8209;22T14:10:59</tt>|
 |WellLicenseViolationResolutionMethodType:1.0.0|OPEN|Authoring|9|`56f7c736`|Committed|&rarr; [WellLicenseViolationResolutionMethodType.1.xlsx](../Authoring/WellLicenseViolationResolutionMethodType.1.xlsx)|&rarr; [WellLicenseViolationResolutionMethodType.1.json](reference-data/OPEN/WellLicenseViolationResolutionMethodType.1.json) [403]|<tt>2023&#8209;10&#8209;22T14:10:59</tt>|
 |WellLicenseViolationType:1.0.0|OPEN|Authoring|2|`56f7c736`|Committed|&rarr; [WellLicenseViolationType.1.xlsx](../Authoring/WellLicenseViolationType.1.xlsx)|&rarr; [WellLicenseViolationType.1.json](reference-data/OPEN/WellLicenseViolationType.1.json) [404]|<tt>2023&#8209;10&#8209;22T14:10:59</tt>|
-|WellLogClass:1.0.0|OPEN|Published|5|`23ca665b`|Committed|&rarr; [WellLogClass.1.xlsx](../Published/WellLogClass.1.xlsx)|&rarr; [WellLogClass.1.json](reference-data/OPEN/WellLogClass.1.json) [405]|<tt>2024&#8209;07&#8209;05T08:08:28</tt>|
+|WellLogClass:1.0.0|OPEN|Published|6|`844f2a6b`|Committed|&rarr; [WellLogClass.1.xlsx](../Published/WellLogClass.1.xlsx)|&rarr; [WellLogClass.1.json](reference-data/OPEN/WellLogClass.1.json) [405]|<tt>2024&#8209;07&#8209;16T13:36:41</tt>|
 |WellLogDirection:1.0.0|FIXED|Published|3|`ef2eeedb`|Committed|&rarr; [WellLogDirection.1.xlsx](../Published/WellLogDirection.1.xlsx)|&rarr; [WellLogDirection.1.json](reference-data/FIXED/WellLogDirection.1.json) [406]|<tt>2024&#8209;07&#8209;01T13:36:12</tt>|
 |WellLogFlowingCondition:1.0.0|OPEN|Published|7|`ef2eeedb`|Committed|&rarr; [WellLogFlowingCondition.1.xlsx](../Published/WellLogFlowingCondition.1.xlsx)|&rarr; [WellLogFlowingCondition.1.json](reference-data/OPEN/WellLogFlowingCondition.1.json) [407]|<tt>2024&#8209;07&#8209;01T13:36:12</tt>|
 |WellLogHoleType:1.0.0|FIXED|Published|3|`ef2eeedb`|Committed|&rarr; [WellLogHoleType.1.xlsx](../Published/WellLogHoleType.1.xlsx)|&rarr; [WellLogHoleType.1.json](reference-data/FIXED/WellLogHoleType.1.json) [408]|<tt>2024&#8209;07&#8209;01T13:36:12</tt>|

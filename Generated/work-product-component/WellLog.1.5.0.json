@@ -116,7 +116,7 @@
             "WellLogClassID": {
               "type": "string",
               "title": "Well Log Class ID",
-              "description": "Identifies the Well Log Class of this Well Log and set associated of curves. Examples include, Petrophysical Logs, Drilling Logs and Production Logs.",
+              "description": "Identifies the WellLogClass or business domain of this Well Log and associated set of curves. Examples include, Petrophysical Logs, Drilling Logs and Production Logs.",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellLogClass:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -145,13 +145,13 @@
             "TopMeasuredDepth": {
               "type": "number",
               "title": "Top Measured Depth",
-              "description": "DEPRECATED: Use the `SamplingStart` property within this WellLog schema instead. Informational Top Measured Depth of the Well Log. Always populate SamplingStart and SamplingStop, which represents the real sampling of the WellLog, including  non-depth sampling.",
+              "description": "DEPRECATED: Use the `SamplingStart` property. The `SamplingStart` is defined as the start value or first value of the ReferenceCurveID, typically the smallest value that represents the depth or time of the logging.\nInformational Top Measured Depth of the Well Log. Always populate SamplingStart and SamplingStop, which represents the real sampling of the WellLog, including  non-depth sampling.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "BottomMeasuredDepth": {
               "type": "number",
               "title": "Bottom Measured Depth",
-              "description": "DEPRECATED: Use the `SamplingStop` property within this WellLog schema instead. Informational Bottom Measured Depth of the Well Log. Always populate SamplingStart and SamplingStop, which represents the real sampling of the WellLog, including  non-depth sampling.",
+              "description": "DEPRECATED: Use the `SamplingStop` property. The `SamplingStop` is defined as the stop value or largest value of the ReferenceCurveID, typically the largest value that represents the depth or time of the logging. Informational Bottom Measured Depth of the Well Log. Always populate SamplingStart and SamplingStop, which represents the real sampling of the WellLog, including  non-depth sampling.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "ServiceCompanyID": {
@@ -298,15 +298,15 @@
                   },
                   "IsProcessed": {
                     "type": "boolean",
-                    "description": "Indicates if the curve has been processed or re-processed. This could include both wellsite downhole processing during acquisition or post-job processing from the office"
+                    "description": "DEPRECATED: Highly subjective and difficult to ascertain what 'Processed' means. Indicates if the curve has been processed or re-processed. This could include both wellsite downhole processing during acquisition or post-job processing from the office"
                   },
                   "NullValue": {
                     "type": "boolean",
-                    "description": "DEPRECATED: Relocated to data.NullValue. Indicates that there is no measurement within the curve"
+                    "description": "Indicates that there is no measurement within the curve. This attribute is required for the Wellbore DDMS."
                   },
                   "DepthCoding": {
                     "type": "string",
-                    "description": "DEPRECATED: Replaced by `data.IsRegular` at the log level and the `Curve[].IsRegularlySampled` at the curve level. Replaced by boolean data.IsRegular. The Coding of the depth.",
+                    "description": "DEPRECATED: Use the `Curves[].IsRegularlySampled` property instead. The Coding of the depth.",
                     "pattern": "^REGULAR|DISCRETE$"
                   },
                   "Interpolate": {
@@ -326,13 +326,13 @@
                   "SamplingStart": {
                     "type": "number",
                     "title": "Sampling Start",
-                    "description": "The start value/first value of the ReferenceCurveID, typically the start depth or time of the logging. At the curve level, this is designed to represent the smallest sampling interval of any and all individual logging runs and passes for this log curve",
+                    "description": "The start or smallest value of the ReferenceCurveID, typically the start depth or time of the logging.",
                     "x-osdu-frame-of-reference": "UOM"
                   },
                   "SamplingStop": {
                     "type": "number",
                     "title": "Sampling Stop",
-                    "description": "The stop value/last value of the ReferenceCurveID, typically the stop depth or time of the logging. At the curve level, this is designed to represent the smallest sampling interval of any and all individual logging runs and passes for this log curve",
+                    "description": "The stop or largest value of the ReferenceCurveID, typically the start depth or time of the logging.",
                     "x-osdu-frame-of-reference": "UOM"
                   },
                   "DepthUnit": {
@@ -462,14 +462,14 @@
             "SamplingStart": {
               "type": "number",
               "title": "Sampling Start",
-              "description": "The start value/first value of the ReferenceCurveID, typically the start depth or time of the logging. At WellLog level, this is  designed to represent the smallest sampling interval of any and all individual logging runs and passes.",
+              "description": "The start value/first value of the ReferenceCurveID, typically the smallest value that represents the depth or time of the logging. At Well Log level, this is designed to represent the smallest sampling interval of any and all individual logging runs and passes.",
               "example": 2500,
               "x-osdu-frame-of-reference": "UOM"
             },
             "SamplingStop": {
               "type": "number",
               "title": "Sampling Stop",
-              "description": "The stop value/last value of the ReferenceCurveID, typically the end depth or time of the logging. At WellLog level, this is  designed to represent the largest sampling interval of any and all individual logging runs and passes.",
+              "description": "The stop value/last value of the ReferenceCurveID, typically the largest value that represents depth or time of the logging. At the Well Log level, this is designed to represent the largest sampling interval of any and all individual logging runs and passes.",
               "example": 7500,
               "x-osdu-frame-of-reference": "UOM"
             },
@@ -500,7 +500,7 @@
             },
             "CandidateReferenceCurveIDs": {
               "type": "array",
-              "description": "DEPRECATED: Individual WellLog records can only contain a single Index. Secondary index curves, which are alternative candidates to act as ReferenceCurveID. Generally not populated, except in the cases where multiple reference curves are present, e.g. measured depth and time.",
+              "description": "These are candidate reference curves, not real indices, which can be used to create look-up/transformation tables. These candidate reference curves are generally not populated, except in the cases where multiple reference curves are present, e.g. measured depth and time. Supported use cases can be found in WorkedExamples.",
               "items": {
                 "type": "string"
               }
@@ -611,7 +611,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "WITSML",
     "DLIS",

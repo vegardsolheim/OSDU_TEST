@@ -703,7 +703,7 @@ Total number of schemas in this group-type: 439
 * [WellLicenseViolationResolutionMethodClass.1.0.0](reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md) &mdash; _A classification of kinds of violations. This is a broad grouping of violations that can be used for metrics and other analysis._
 * [WellLicenseViolationResolutionMethodType.1.0.0](reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md) &mdash; _The method by which a license violation has been resolved._
 * [WellLicenseViolationType.1.0.0](reference-data/WellLicenseViolationType.1.0.0.md) &mdash; _The type of violation of a license that is being recorded. Can be as simple as failure to submit necessary reports or something more difficult such as improper procedures._
-* [WellLogClass.1.0.0](reference-data/WellLogClass.1.0.0.md) &mdash; _Enter a meaningful description for WellLogClass._
+* [WellLogClass.1.0.0](reference-data/WellLogClass.1.0.0.md) &mdash; _Identifies the business domain of a set of associated well log curves. Examples include, Petrophysical Logs, Drilling Logs and Production Logs._
 * [WellLogDirection.1.0.0](reference-data/WellLogDirection.1.0.0.md) &mdash; _Indicates the direction in which the well logging operation is performed._
 * [WellLogFlowingCondition.1.0.0](reference-data/WellLogFlowingCondition.1.0.0.md) &mdash; _Describes the state of the well in terms of fluid flow during the logging operation._
 * [WellLogHoleType.1.0.0](reference-data/WellLogHoleType.1.0.0.md) &mdash; _Specifies the type of hole being logged in the wellbore._

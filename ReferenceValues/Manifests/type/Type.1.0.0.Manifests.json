@@ -37577,7 +37577,7 @@
       },
       "data": {
         "Name": "WellLogClass",
-        "Description": "Enter a meaningful description for WellLogClass.",
+        "Description": "Identifies the business domain of a set of associated well log curves. Examples include, Petrophysical Logs, Drilling Logs and Production Logs.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogClass.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellLogClass:1.0.0",
@@ -37614,7 +37614,7 @@
       },
       "data": {
         "Name": "WellLogClass.1",
-        "Description": "Enter a meaningful description for WellLogClass.",
+        "Description": "Identifies the business domain of a set of associated well log curves. Examples include, Petrophysical Logs, Drilling Logs and Production Logs.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellLogClass.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellLogClass:1.0.0",

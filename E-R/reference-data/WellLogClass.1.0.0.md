@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# WellLogClass [Status: Pending]
-Enter a meaningful description for WellLogClass.
+# WellLogClass [Status: Accepted]
+Identifies the business domain of a set of associated well log curves. Examples include, Petrophysical Logs, Drilling Logs and Production Logs.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogClass:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
@@ -142,7 +142,7 @@ Enter a meaningful description for WellLogClass.
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 5 values in the reference-values repository's manifest.
+* The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellLogClass](../../ReferenceValues/Manifests/reference-data/OPEN/WellLogClass.1.json).
 * Link to the reference value workbook for &rarr; [WellLogClass.1.xlsx](../../ReferenceValues/Published/WellLogClass.1.xlsx).
 
@@ -150,6 +150,7 @@ Enter a meaningful description for WellLogClass.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |DrillingLogs|DrillingLogs|DrillingLogs|-|Drilling logs monitor wellbore drilling parameters such as rate of penetration, weight on bit, and drilling fluid properties. They include drilling dynamics and vibrations.|-|DrillingLogs|OSDU|Workbook ReferenceValues/Published/WellLogClass.1.xlsx; commit SHA 4b29a511.|2024-07-05T07:38:16+00:00|
 |FormationPressures|FormationPressures|FormationPressures|-|Formation Pressure logs specifically measure downhole formation pressures in the vicinity of the wellbore.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pressures"<br>&nbsp;&nbsp;}<br>]|FormationPressures|OSDU|Workbook ReferenceValues/Published/WellLogClass.1.xlsx; commit SHA 4b29a511.|2024-07-05T07:38:16+00:00|
+|GeophysicalLogs|GeophysicalLogs|GeophysicalLogs|-|Geophysical logs are measurements acquired in a wellbore utilising geophysical principles to assess the characteristics of the surrounding rock formations and capture index transformations. Examples include Checkshots and Vertical Seismic Profiles (VSP).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TimeDepthRelations"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Checkshots"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"IndexTransformations"<br>&nbsp;&nbsp;}<br>]|GeophysicalLogs|OSDU|Workbook ReferenceValues/Published/WellLogClass.1.xlsx; commit SHA 844f2a6b.|2024-07-16T13:36:41+00:00|
 |MudLogs|MudLogs|MudLogs|-|Mud logs analyze drilling mud and cuttings from the wellbore to provide information on lithology, hydrocarbon shows, and drilling hazards. They typically aid in decisions related to wellbore stability and safety.|-|MudLogs|OSDU|Workbook ReferenceValues/Published/WellLogClass.1.xlsx; commit SHA 4b29a511.|2024-07-05T07:38:16+00:00|
 |PetrophysicalLogs|PetrophysicalLogs|PetrophysicalLogs|-|Petrophysical logs provide information on the rock and fluid properties in the vicinity of the wellbore, supporting reservoir characterization. Examples include resistivity, density, neutron, acoustic and image logs.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PetrophysicalEvaluation"<br>&nbsp;&nbsp;}<br>]|PetrophysicalLogs|OSDU|Workbook ReferenceValues/Published/WellLogClass.1.xlsx; commit SHA 23ca665b.|2024-07-05T08:08:28+00:00|
 |ProductionLogs|ProductionLogs|ProductionLogs|-|Production logs are obtained for monitoring and analyzing well performance during production. They typically include data on flow rates, pressure differentials, fluid properties, and temperature profiles to support and optimize production strategies.|-|ProductionLogs|OSDU|Workbook ReferenceValues/Published/WellLogClass.1.xlsx; commit SHA 4b29a511.|2024-07-05T07:38:16+00:00|

@@ -155,6 +155,46 @@
         "Source": "Workbook ReferenceValues/Published/WellLogClass.1.xlsx; commit SHA 4b29a511.",
         "CommitDate": "2024-07-05T07:38:16+00:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellLogClass:GeophysicalLogs",
+      "kind": "osdu:wks:reference-data--WellLogClass:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeophysicalLogs",
+        "NameAlias": [
+          {
+            "AliasName": "TimeDepthRelations"
+          },
+          {
+            "AliasName": "Checkshots"
+          },
+          {
+            "AliasName": "IndexTransformations"
+          }
+        ],
+        "ID": "GeophysicalLogs",
+        "Description": "Geophysical logs are measurements acquired in a wellbore utilising geophysical principles to assess the characteristics of the surrounding rock formations and capture index transformations. Examples include Checkshots and Vertical Seismic Profiles (VSP).",
+        "Code": "GeophysicalLogs",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/WellLogClass.1.xlsx; commit SHA 844f2a6b.",
+        "CommitDate": "2024-07-16T13:36:41+00:00"
+      }
     }
   ]
 }
