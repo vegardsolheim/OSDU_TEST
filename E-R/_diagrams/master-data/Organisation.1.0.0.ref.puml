@@ -187,6 +187,9 @@ class "UserProfile" <<master-data>> {
 UserCompanyID
 UserDataGovernanceRoles[].OrganisationID
 }
+class "WellLogAcquisition" <<master-data>> {
+LogRuns[].ContractorCompanyID
+}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {

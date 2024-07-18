@@ -203,7 +203,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 66
+Total number of schemas in this group-type: 67
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -270,6 +270,7 @@ Total number of schemas in this group-type: 66
 * [WellboreArchitecture.1.2.0](master-data/WellboreArchitecture.1.2.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.2.0](master-data/WellboreOpening.1.2.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellLicense.1.0.0](master-data/WellLicense.1.0.0.md) &mdash; _The relationship between a well license and the geographic or geopolitical areas that contain this license provides useful insight into which legislation may be relevant, what environmental controls may be in place, what citizens require notification and more.  This subset primarily provides a place to describe the intersections between the license and areas._
+* [WellLogAcquisition.1.0.0](master-data/WellLogAcquisition.1.0.0.md) &mdash; _A well log acquisition project includes the mobilization of resources i.e. financial, equipment and people, to the well site to conduct a well logging activity and acquisition of well log information. May be referred to as a Logging Job._
 * [WellPlanningWell.1.1.0](master-data/WellPlanningWell.1.1.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
 * [WellPlanningWellbore.1.1.0](master-data/WellPlanningWellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellSiteStructure.1.0.0](master-data/WellSiteStructure.1.0.0.md) &mdash; _A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template for the purpose of oil and gas development. A WellSiteStructure can host an array of one or more Well Slot Locations. The WellSiteStructure schema is not intended to describe equipments and non-well facilities also present on location._
@@ -280,7 +281,7 @@ Total number of schemas in this group-type: 66
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 435
+Total number of schemas in this group-type: 443
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -709,7 +710,15 @@ Total number of schemas in this group-type: 435
 * [WellLicenseViolationResolutionMethodClass.1.0.0](reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md) &mdash; _A classification of kinds of violations. This is a broad grouping of violations that can be used for metrics and other analysis._
 * [WellLicenseViolationResolutionMethodType.1.0.0](reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md) &mdash; _The method by which a license violation has been resolved._
 * [WellLicenseViolationType.1.0.0](reference-data/WellLicenseViolationType.1.0.0.md) &mdash; _The type of violation of a license that is being recorded. Can be as simple as failure to submit necessary reports or something more difficult such as improper procedures._
+* [WellLogClass.1.0.0](reference-data/WellLogClass.1.0.0.md) &mdash; _Identifies the business domain of a set of associated well log curves. Examples include, Petrophysical Logs, Drilling Logs and Production Logs._
+* [WellLogDirection.1.0.0](reference-data/WellLogDirection.1.0.0.md) &mdash; _Indicates the direction in which the well logging operation is performed._
+* [WellLogFlowingCondition.1.0.0](reference-data/WellLogFlowingCondition.1.0.0.md) &mdash; _Describes the state of the well in terms of fluid flow during the logging operation._
+* [WellLogHoleType.1.0.0](reference-data/WellLogHoleType.1.0.0.md) &mdash; _Specifies the type of hole being logged in the wellbore._
+* [WellLogMethod.1.0.0](reference-data/WellLogMethod.1.0.0.md) &mdash; _A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool._
+* [WellLogPassType.1.0.0](reference-data/WellLogPassType.1.0.0.md) &mdash; _Defines the type of pass made by the logging tool during the well logging operation._
 * [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md) &mdash; _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._
+* [WellLogToolClass.1.0.0](reference-data/WellLogToolClass.1.0.0.md) &mdash; _A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS)._
+* [WellLogToolCode.1.0.0](reference-data/WellLogToolCode.1.0.0.md) &mdash; _A reference value list of well log tool codes and associated information, including LogCurveType references typically expected to be present._
 * [WellProductType.1.0.0](reference-data/WellProductType.1.0.0.md) &mdash; _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._ **(PPDM governed)**
 * [WellRole.1.0.0](reference-data/WellRole.1.0.0.md) &mdash; _Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well’s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle._ **(PPDM governed)**
 * [WellSiteProductType.1.0.0](reference-data/WellSiteProductType.1.0.0.md) &mdash; _Type of product produced in context of the well site._
@@ -813,7 +822,7 @@ Total number of schemas in this group-type: 77
 * [WellboreMarkerSet.1.5.0](work-product-component/WellboreMarkerSet.1.5.0.md) &mdash; _Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops._
 * [WellboreTrajectory.1.4.0](work-product-component/WellboreTrajectory.1.4.0.md) &mdash; _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a directional or deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._
 * [WellFluidsReport.2.0.0](work-product-component/WellFluidsReport.2.0.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured via data.Artefacts[]._
-* [WellLog.1.4.0](work-product-component/WellLog.1.4.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
+* [WellLog.1.5.0](work-product-component/WellLog.1.5.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
 * [WellMAASP.1.0.0](work-product-component/WellMAASP.1.0.0.md) &mdash; _Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._
 * [WellOperationsReport.2.0.0](work-product-component/WellOperationsReport.2.0.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._
 

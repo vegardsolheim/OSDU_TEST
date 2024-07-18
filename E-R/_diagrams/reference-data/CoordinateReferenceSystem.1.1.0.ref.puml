@@ -59,6 +59,7 @@ Well  →  VerticalMeasurements[].VerticalCRSID
 WellLicense  →  VerticalMeasurement.VerticalCRSID
 WellLog  →  SeismicReferenceElevation.VerticalCRSID
 WellLog  →  VerticalMeasurement.VerticalCRSID
+WellLogAcquisition  →  VerticalMeasurement.VerticalCRSID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalCRSID
 WellSiteStructure  →  VerticalMeasurements[].VerticalCRSID
 Wellbore  →  VerticalMeasurements[].VerticalCRSID

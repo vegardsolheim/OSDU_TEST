@@ -79,6 +79,7 @@ Well  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
 WellLicense  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementUnitOfMeasureID
 WellLog  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+WellLogAcquisition  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellSiteStructure  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
 Wellbore  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID

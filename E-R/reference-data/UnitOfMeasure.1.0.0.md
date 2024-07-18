@@ -525,6 +525,8 @@ Used to describe the unit of measures.
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | Curves[].CurveUnit | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | Curves[].DepthUnit | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | Curves[].CurveUnit | one |  |
+| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | Curves[].DepthUnit | one |  |
+| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | Curves[].CurveUnit | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
