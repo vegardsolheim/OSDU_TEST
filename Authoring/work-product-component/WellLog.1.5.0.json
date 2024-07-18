@@ -69,7 +69,7 @@
         "TopMeasuredDepth": {
           "type": "number",
           "title": "Top Measured Depth",
-          "description": "DEPRECATED: Use the `SamplingStart` property. The `SamplingStart` is defined as the start value or first value of the ReferenceCurveID, typically the smallest value that represents the depth or time of the logging.\nInformational Top Measured Depth of the Well Log. Always populate SamplingStart and SamplingStop, which represents the real sampling of the WellLog, including  non-depth sampling.",
+          "description": "DEPRECATED: Use the `SamplingStart` property. The `SamplingStart` is defined as the start value or first value of the ReferenceCurveID, typically the smallest value that represents the depth or time of the logging. Informational Top Measured Depth of the Well Log. Always populate SamplingStart and SamplingStop, which represents the real sampling of the WellLog, including  non-depth sampling.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "BottomMeasuredDepth": {
@@ -85,15 +85,15 @@
         },
         "LogSource": {
           "type": "string",
-          "description": "DEPRECATED: Use the 'source' of the individual record. OSDU Native Log Source - will be updated for later releases - not to be used yet"
+          "description": "DEPRECATED: Use the `source` of the individual record. OSDU Native Log Source - will be updated for later releases - not to be used yet"
         },
         "LogActivity": {
           "type": "string",
-          "description": "DEPRECATED: Use the Well Log Acquisition schema `LogRuns[].LogPasses[].PassTypeID` property. This is now a reference value.\nLog Activity, used to describe the type of pass such as Calibration Pass - Main Pass - Repeated Pass"
+          "description": "DEPRECATED: Use the Well Log Acquisition schema `LogRuns[].LogPasses[].PassTypeID` property. This is now a reference value. Log Activity, used to describe the type of pass such as Calibration Pass - Main Pass - Repeated Pass"
         },
         "LogRun": {
           "type": "string",
-          "description": "DEPRECATED: Use the Well Log Acquisition schema `LogRun[]` array and the`LogRunID`.\nLog Run - describe the run of the log - can be a number, but may be also a alphanumeric description such as a version name"
+          "description": "DEPRECATED: Use the Well Log Acquisition schema `LogRun[]` array and the`LogRunID`. Log Run - describe the run of the log - can be a number, but may be also a alphanumeric description such as a version name"
         },
         "LogVersion": {
           "type": "string",
@@ -101,7 +101,7 @@
         },
         "LoggingService": {
           "type": "string",
-          "description": "DEPRECATED:  Use the Well Log Acquisition schema `LogRun[].GenericToolTypeIDs[]` reference value list to capture the generic tool types or logging services for a particular Log Run. Tool mnemonics can also be captured using the `LogRun[].ToolMnemonicIDs[]` reference value list.\nLogging Service - mainly a short concatenation of the names of the tools"
+          "description": "DEPRECATED:  Use the Well Log Acquisition schema `LogRun[].GenericToolTypeIDs[]` reference value list to capture the generic tool types or logging services for a particular Log Run. Tool mnemonics can also be captured using the `LogRun[].ToolMnemonicIDs[]` reference value list. Logging Service - mainly a short concatenation of the names of the tools"
         },
         "LogServiceDateInterval": {
           "type": "object",
@@ -130,31 +130,31 @@
         },
         "PassNumber": {
           "type": "integer",
-          "description": "DEPRECATED:  Use the Well Log Acquisition schema `LogRuns[].LogPasses[].PassTypeID` property. This is now a reference value to a specific pass such as \"Main Pass\" or \"Repeated Pass\", etc.\nIndicates if the Pass is the Main one (1) or a repeated one - and it's level repetition"
+          "description": "DEPRECATED:  Use the Well Log Acquisition schema `LogRuns[].LogPasses[].PassTypeID` property. This is now a reference value to a specific pass such as \"Main Pass\" or \"Repeated Pass\", etc. Indicates if the Pass is the Main one (1) or a repeated one - and it's level repetition"
         },
         "ActivityType": {
           "type": "string",
-          "description": "DEPRECATED: Use Well Log Acquisition schema  `ConveyanceMethodID` property and reference value list. \nGeneral method or circumstance of logging - MWD, completion, ..."
+          "description": "General method or circumstance of logging - MWD, completion, etc. This is free text string. Use the Use Well Log Acquisition schema `LogRuns[].ConveyanceMethodID` property where possible to capture the conveyance method."
         },
         "DrillingFluidProperty": {
           "type": "string",
-          "description": "DEPRECATED: Use Well Log Acquisition schema `WellboreFluidTypeID' property. Type of mud at time of logging (oil, water based,...)"
+          "description": "DEPRECATED: Use Well Log Acquisition schema `WellboreFluidTypeID` property. Type of mud at time of logging (oil, water based,...)"
         },
         "WellboreFluidTypeID": {
           "type": "string",
           "title": "Wellbore Fluid Type ID",
-          "description": "DEPRECATED: Use Well Log Acquisition schema `WellboreFluidTypeID' property. Type of mud at time of logging (oil, water based,...)",
+          "description": "DEPRECATED: Use Well Log Acquisition schema `WellboreFluidTypeID` property. Type of mud at time of logging (oil, water based,...)",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ConveyanceMethodID": {
           "type": "string",
           "title": "Conveyance Method ID",
-          "description": "DEPRECATED: Use Well Log Acquisition schema `LogRuns[].ConveyanceMethodID` property.\nThe conveyance method used to acquire the log data - if not an acquired log leave empty/absent.",
+          "description": "DEPRECATED: Use Well Log Acquisition schema `LogRuns[].ConveyanceMethodID` property. The conveyance method used to acquire the log data - if not an acquired log leave empty/absent.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ConveyanceMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "HoleTypeLogging": {
           "type": "string",
-          "description": "DEPRECATED: Use Well Log Acquisition schema `LogRuns[].LogPasses[].HoleTypeID` property. This is now a reference value list.\nDescription of the hole related type of logging - POSSIBLE VALUE : OpenHole / CasedHole / CementedHole",
+          "description": "DEPRECATED: Use Well Log Acquisition schema `LogRuns[].LogPasses[].HoleTypeID` property. This is now a reference value list. Description of the hole related type of logging - POSSIBLE VALUE : OpenHole / CasedHole / CementedHole",
           "pattern": "^OPENHOLE|CASEDHOLE|CEMENTEDHOLE$"
         },
         "VerticalMeasurementID": {
@@ -195,7 +195,7 @@
               },
               "InterpreterName": {
                 "type": "string",
-                "description": "The name of person who generated / improved / QC'd this Log Curve.  This excludes the name of the person who loaded / ingested the data."
+                "description": "The name of person who generated, improved or QC'd this Log Curve.  This excludes the name of the person who loaded or ingested the data."
               },
               "IsRegularlySampled": {
                 "type": "boolean",
@@ -204,7 +204,7 @@
               },
               "IsProcessed": {
                 "type": "boolean",
-                "description": "DEPRECATED: Highly subjective and difficult to ascertain what 'Processed' means. Indicates if the curve has been processed or re-processed. This could include both wellsite downhole processing during acquisition or post-job processing from the office"
+                "description": "DEPRECATED: Highly subjective and difficult to ascertain what \"Processed\" means. Indicates if the curve has been processed or re-processed. This could include both wellsite downhole processing during acquisition or post-job processing from the office"
               },
               "NullValue": {
                 "type": "boolean",
@@ -221,12 +221,12 @@
               },
               "TopDepth": {
                 "type": "number",
-                "description": "DEPRECATED: Use `SamplingStart` for consistency. The curve's minimum 'depth', i.e., the reference value at which the curve has its first non-absent value. The curve may contain further absent values in between TopDepth and BaseDepth. Note that the SamplingDomainType may not be a depth as the property name indicates.",
+                "description": "DEPRECATED: Use `SamplingStart` for consistency. The curves minimum \"depth\", i.e., the reference value at which the curve has its first non-absent value. The curve may contain further absent values in between TopDepth and BaseDepth. Note that the SamplingDomainType may not be a depth as the property name indicates.",
                 "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
               },
               "BaseDepth": {
                 "type": "number",
-                "description": "DEPRECATED: Use `SamplingStop` for consistency. The curve's maximum 'depth' i.e., the reference value at which the curve has its last non-absent value. The curve may contain further absent values in between TopDepth and BaseDepth. Note that the SamplingDomainType may not be a depth as the property name indicates.",
+                "description": "DEPRECATED: Use `SamplingStop` for consistency. The curves maximum \"depth\" i.e., the reference value at which the curve has its last non-absent value. The curve may contain further absent values in between TopDepth and BaseDepth. Note that the SamplingDomainType may not be a depth as the property name indicates.",
                 "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
               },
               "SamplingStart": {
@@ -258,7 +258,7 @@
               },
               "LogCurveTypeID": {
                 "type": "string",
-                "description": "DEPRECATED: Not required, as curve classification is already addressed by Main curve and curve Family attributes. The related record id of the Log Curve Type - which is the standard mnemonic chosen by the company - OSDU provides an initial list",
+                "description": "DEPRECATED:  Please use the `LogCurveMainCurveFamily` and the `LogCurveFamily` properties. This property is duplication. The related record id of the Log Curve Type - which is the standard mnemonic chosen by the company - OSDU provides an initial list",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LogCurveType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "LogCurveBusinessValueID": {
@@ -313,7 +313,7 @@
         "SamplingInterval": {
           "type": "number",
           "title": "Sampling Interval",
-          "description": "For regularly sampled curves this property holds the sampling interval. For non regular sampled data this property is not set. This property can be captured here for composite log sets and within the Well Log Acquisition schema for raw data for each Log Run using the `LogRun[].SamplingInterval`.\nThe IsRegular flag indicates whether SamplingInterval is required.",
+          "description": "For regularly sampled curves this property holds the sampling interval. For non regular sampled data this property is not set. This property can be captured here for composite log sets and within the Well Log Acquisition schema for raw data for each Log Run using the `LogRun[].SamplingInterval`. The IsRegular flag indicates whether SamplingInterval is required.",
           "example": 0.0254,
           "x-osdu-frame-of-reference": "UOM"
         },
