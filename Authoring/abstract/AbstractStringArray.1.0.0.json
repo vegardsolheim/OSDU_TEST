@@ -1,0 +1,43 @@
+{
+  "x-osdu-license": "Copyright 2024, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractStringArray.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:AbstractStringArray:1.0.0",
+  "title": "AbstractStringArray",
+  "description": "A schema fragment for an array of nullable strings, i.e., elements of type null or a valid string.",
+  "type": "object",
+  "properties": {
+    "ValueType": {
+      "type": "string",
+      "enum": [
+        "NullableStringArray"
+      ],
+      "description": "The type discriminator in the AbstractColumnValues structure.",
+      "default": "NullableStringArray"
+    },
+    "Strings": {
+      "type": "array",
+      "title": "Nullable Strings",
+      "description": "An array of strings, supporting also absent values as null (nullable strings).",
+      "items": {
+        "anyOf": [
+          {
+            "type": "string",
+            "title": "String Value",
+            "description": "A valid string value."
+          },
+          {
+            "type": "null",
+            "title": "Absent String Value",
+            "description": "The value null represents an absent value in the Strings array."
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "ValueType"
+  ],
+  "x-osdu-inheriting-from-kind": []
+}

@@ -228,6 +228,13 @@
     "GeoContexts[]": "nested",
     "LineageAssertions[]": "flattened"
   },
+  "osdu:wks:content--ColumnBasedTable:1.0.0": {
+    "KeyColumns[]": "object",
+    "KeyColumns[].FacetIDs[]": "object",
+    "Columns[]": "object",
+    "Columns[].FacetIDs[]": "object",
+    "ColumnsOfValues[]": "object"
+  },
   "osdu:wks:content--SeismicHistogram:1.0.0": {
     "Histograms[]": "object"
   },

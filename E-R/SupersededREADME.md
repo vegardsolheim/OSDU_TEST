@@ -84,6 +84,18 @@ Total number of schemas in this group-type: 41
 
 [Back to TOC](#TOC)
 
+## "content" Group-Type Schemas
+
+Total number of schemas in this group-type: 1
+
+&rarr; [Usage Guide documentation for group type `content`, Chapter 2.6.4 Content](../Guides/Chapters/02-GroupType.md#264-content)
+
+* [ColumnBasedTable.1.0.0](content/ColumnBasedTable.1.0.0.md) &mdash; _Content schema for a generic, column based table._
+
+---
+
+[Back to TOC](#TOC)
+
 ## "dataset" Group-Type Schemas
 
 Total number of schemas in this group-type: 32

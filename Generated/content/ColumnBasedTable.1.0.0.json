@@ -1,0 +1,130 @@
+{
+  "x-osdu-license": "Copyright 2024, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/content/ColumnBasedTable.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:content--ColumnBasedTable:1.0.0",
+  "title": "ColumnBasedTable",
+  "description": "Content schema for a generic, column based table.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractContent.1.0.0.json",
+      "example": {
+        "SchemaKind": "osdu:wks:content--ColumnBasedTable:1.0.0"
+      }
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ColumnBasedTableTemplateID": {
+          "type": "string",
+          "title": "ID of the column based table template used",
+          "description": "Optional relationship to a ColumnBasedTableTemplate record, which defines the KeyColumn and Column definitions. Some columns defined in the template may be omitted if not contained in the ColumnValues, but the ones used must be exactly identical to the template's column definitions. If the ColumnBasedTableTemplateID is populated, the ColumnBasedTableType is expected to be ColumnBasedTableTemplateControlled.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ColumnBasedTableTemplate:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+          "x-osdu-relationship": [
+            {
+              "GroupType": "master-data",
+              "EntityType": "ColumnBasedTableTemplate"
+            }
+          ]
+        },
+        "ColumnBasedTableType": {
+          "type": "string",
+          "title": "The type of the column based table",
+          "description": "Quickly indicate the type of the column based table (KrPc, PVT, Facies, ...) and its standard columns definition. It is supposed to be used when you don't use KeyColumns neither Columns as attributes of this WPC.",
+          "example": "namespace:reference-data--ColumnBasedTableType:ColumnBasedTableTemplateControlled:",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ColumnBasedTableType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+          "x-osdu-relationship": [
+            {
+              "GroupType": "reference-data",
+              "EntityType": "ColumnBasedTableType"
+            }
+          ]
+        },
+        "KeyColumns": {
+          "type": "array",
+          "title": "Key columns",
+          "description": "A column whose values are considered as keys/indices. Do not use this attribute if you want to follow a given ColumnBasedTableType.",
+          "items": {
+            "$ref": "../abstract/AbstractReferencePropertyType.1.2.0.json"
+          }
+        },
+        "Columns": {
+          "type": "array",
+          "title": "Common columns",
+          "description": "A common column storing values of a particular property kind. Do not use this attribute if you want to follow a given ColumnBasedTableType.",
+          "items": {
+            "$ref": "../abstract/AbstractReferencePropertyType.1.2.0.json"
+          }
+        },
+        "ColumnSize": {
+          "type": "integer",
+          "title": "Size of columns",
+          "description": "The count of elements in each column, i.e. the number of rows in the ColumnBasedTable. All columns must have the same size, with absent values being declared as null.",
+          "example": 7
+        },
+        "ColumnsOfValues": {
+          "type": "array",
+          "title": "Columns of Values",
+          "description": "An array of columns with homogeneous, nullable value types.",
+          "example": [
+            {
+              "ValueType": "NullableIntegerArray",
+              "Integers": [
+                1,
+                null,
+                3,
+                4,
+                5,
+                null,
+                7
+              ]
+            },
+            {
+              "ValueType": "NullableFloatArray",
+              "Floats": [
+                0.1,
+                2.3,
+                "NaN",
+                6.7,
+                "+Infinity",
+                null,
+                -123.5
+              ]
+            },
+            {
+              "ValueType": "NullableStringArray",
+              "Strings": [
+                "0.1",
+                null,
+                "NaN",
+                "6.7",
+                "+Infinity",
+                "null",
+                "-123.5"
+              ]
+            },
+            {
+              "ValueType": "NullableBooleanArray",
+              "Booleans": [
+                true,
+                null,
+                false,
+                false,
+                false,
+                null,
+                true
+              ]
+            }
+          ],
+          "items": {
+            "$ref": "../abstract/AbstractColumnValues.1.0.0.json"
+          }
+        }
+      },
+      "title": "ColumnBasedTable"
+    }
+  ],
+  "x-osdu-inheriting-from-kind": []
+}

@@ -192,6 +192,7 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 | Referred to by | [AbstractColumnBasedTable.1.0.0](../abstract/AbstractColumnBasedTable.1.0.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [AbstractColumnBasedTable.1.1.0](../abstract/AbstractColumnBasedTable.1.1.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [AbstractColumnBasedTable.1.2.0](../abstract/AbstractColumnBasedTable.1.2.0.md) | ColumnBasedTableType | one |  |
+| Referred to by | [ColumnBasedTable.1.0.0](../content/ColumnBasedTable.1.0.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [ColumnBasedTable.1.1.0](../work-product-component/ColumnBasedTable.1.1.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | ColumnBasedTableType | one |  |

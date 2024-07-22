@@ -234,6 +234,7 @@ An instance of a ColumnBasedTableTemplate provides a re-usable set of column def
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractColumnBasedTable.1.2.0](../abstract/AbstractColumnBasedTable.1.2.0.md) | ColumnBasedTableTemplateID | one |  |
+| Referred to by | [ColumnBasedTable.1.0.0](../content/ColumnBasedTable.1.0.0.md) | ColumnBasedTableTemplateID | one |  |
 | Referred to by | [ColumnBasedTable.1.3.0](../work-product-component/ColumnBasedTable.1.3.0.md) | ColumnBasedTableTemplateID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

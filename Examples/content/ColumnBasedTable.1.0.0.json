@@ -1,0 +1,96 @@
+{
+  "SchemaKind": "osdu:wks:content--ColumnBasedTable:1.0.0",
+  "ColumnBasedTableTemplateID": "namespace:master-data--ColumnBasedTableTemplate:SomeUniqueColumnBasedTableTemplateID:",
+  "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:ColumnBasedTableTemplateControlled:",
+  "KeyColumns": [
+    {
+      "ValueType": "string",
+      "ValueCount": 1,
+      "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:dega:",
+      "UnitQuantityID": "namespace:reference-data--UnitQuantity:plane%20angle:",
+      "PropertyType": {
+        "PropertyTypeID": "namespace:reference-data--PropertyType:ace68d4c-7400-431d-9a33-0541b8bfc4b4:",
+        "Name": "dip azimuth"
+      },
+      "RelationshipTargetKind": "osdu:wks:reference-data--UnitOfMeasure:",
+      "FacetIDs": [
+        {
+          "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
+          "FacetRoleID": "namespace:reference-data--FacetRole:I:"
+        }
+      ],
+      "ColumnName": "Dip"
+    }
+  ],
+  "Columns": [
+    {
+      "ValueType": "string",
+      "ValueCount": 1,
+      "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:dega:",
+      "UnitQuantityID": "namespace:reference-data--UnitQuantity:plane%20angle:",
+      "PropertyType": {
+        "PropertyTypeID": "namespace:reference-data--PropertyType:ace68d4c-7400-431d-9a33-0541b8bfc4b4:",
+        "Name": "dip azimuth"
+      },
+      "RelationshipTargetKind": "osdu:wks:reference-data--UnitOfMeasure:",
+      "FacetIDs": [
+        {
+          "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
+          "FacetRoleID": "namespace:reference-data--FacetRole:I:"
+        }
+      ],
+      "ColumnName": "Dip"
+    }
+  ],
+  "ColumnSize": 7,
+  "ColumnsOfValues": [
+    {
+      "ValueType": "NullableIntegerArray",
+      "Integers": [
+        1,
+        null,
+        3,
+        4,
+        5,
+        null,
+        7
+      ]
+    },
+    {
+      "ValueType": "NullableFloatArray",
+      "Floats": [
+        0.1,
+        2.3,
+        "NaN",
+        6.7,
+        "+Infinity",
+        null,
+        -123.5
+      ]
+    },
+    {
+      "ValueType": "NullableStringArray",
+      "Strings": [
+        "0.1",
+        null,
+        "NaN",
+        "6.7",
+        "+Infinity",
+        "null",
+        "-123.5"
+      ]
+    },
+    {
+      "ValueType": "NullableBooleanArray",
+      "Booleans": [
+        true,
+        null,
+        false,
+        false,
+        false,
+        null,
+        true
+      ]
+    }
+  ]
+}

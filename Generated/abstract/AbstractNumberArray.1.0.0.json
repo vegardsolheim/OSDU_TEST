@@ -1,0 +1,53 @@
+{
+  "x-osdu-license": "Copyright 2024, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractNumberArray.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:AbstractNumberArray:1.0.0",
+  "title": "AbstractNumberArray",
+  "description": "A schema fragment for an array of floating point numbers (IEEE 754 compatible, supporting NaN and +Infinity and -Infinity, as well as absent values (nullable floating point)\".",
+  "type": "object",
+  "properties": {
+    "ValueType": {
+      "type": "string",
+      "enum": [
+        "NullableFloatArray"
+      ],
+      "description": "The type discriminator in the AbstractColumnValues structure.",
+      "default": "NullableFloatArray"
+    },
+    "Floats": {
+      "type": "array",
+      "title": "Floating Point Numbers",
+      "description": "An array of IEEE 754 floating point numbers, supporting also absent (nullable floating point numbers).",
+      "items": {
+        "anyOf": [
+          {
+            "type": "number",
+            "title": "Float Value",
+            "description": "A valid JSON floating point number."
+          },
+          {
+            "type": "string",
+            "enum": [
+              "NaN",
+              "+Infinity",
+              "-Infinity"
+            ],
+            "title": "IEEE 754 Exceptions",
+            "description": "The placeholders for NaN, +Infinity and -Infinity since JSON does not support specific symbols for those."
+          },
+          {
+            "type": "null",
+            "title": "Absent Float Value",
+            "description": "The value null represents an absent value in the Floats array."
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "ValueType"
+  ],
+  "x-osdu-inheriting-from-kind": []
+}
