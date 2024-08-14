@@ -49,7 +49,14 @@ StructuralOrganizationInterpretation  →  DomainTypeID
 VoidageGroupInterpretation  →  DomainTypeID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "SeismicHorizon" <<work-product-component>> {
+DomainTypeID
+}
+}
 "Abstract" -->  "DomainType"
+"WorkProductComponent" -->  "DomainType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "DomainType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

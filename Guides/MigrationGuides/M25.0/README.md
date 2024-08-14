@@ -4,6 +4,14 @@
 
 # Milestone M25.0 Migration
 
+## work-product-component Group Type
+
+* [Migration from osdu:wks:work-product-component--SeismicHorizon:1.3.0 &rarr; osdu:wks:work-product-component--SeismicHorizon:2.0.0](work-product-component--SeismicHorizon.1.3.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ---
 
 # Links

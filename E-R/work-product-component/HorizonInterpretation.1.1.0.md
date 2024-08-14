@@ -259,6 +259,7 @@ Geologic information associated to horizon-related object types (marker, seismic
 | Referred to by | [ReservoirCompartmentInterpretation.1.0.0](ReservoirCompartmentInterpretation.1.0.0.md) | BoundaryIDs[] | many (as array) |  |
 | Referred to by | [ReservoirCompartmentInterpretation.1.1.0](ReservoirCompartmentInterpretation.1.1.0.md) | BoundaryIDs[] | many (as array) |  |
 | Referred to by | [ReservoirCompartmentInterpretation.1.2.0](ReservoirCompartmentInterpretation.1.2.0.md) | BoundaryIDs[] | many (as array) |  |
+| Referred to by | [SeismicHorizon.2.0.0](SeismicHorizon.2.0.0.md) | InterpretationID | one |  |
 | Referred to by | [StratigraphicUnitInterpretation.1.0.0](StratigraphicUnitInterpretation.1.0.0.md) | ColumnStratigraphicHorizonTopID | one |  |
 | Referred to by | [StratigraphicUnitInterpretation.1.0.0](StratigraphicUnitInterpretation.1.0.0.md) | ColumnStratigraphicHorizonBaseID | one |  |
 | Referred to by | [StratigraphicUnitInterpretation.1.1.0](StratigraphicUnitInterpretation.1.1.0.md) | ColumnStratigraphicHorizonTopID | one |  |

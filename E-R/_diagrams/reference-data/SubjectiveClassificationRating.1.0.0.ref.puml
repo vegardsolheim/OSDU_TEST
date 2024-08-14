@@ -29,6 +29,13 @@ package "SubjectiveClassificationRating Referenced-by View" <<rectangle>>
 class "<size:16>SubjectiveClassificationRating</size>" as SubjectiveClassificationRating <<reference-data>>
 left to right direction
 class "SubjectiveClassificationRating" <<reference-data>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "SeismicHorizon" <<work-product-component>> {
+SubjectiveClassificationRatingIDs[]
+}
+}
+"WorkProductComponent" -->  "SubjectiveClassificationRating"
 abstract "AbstractCommonResources" <<Abstraction>>
 "SubjectiveClassificationRating" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

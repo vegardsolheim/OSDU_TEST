@@ -56204,7 +56204,7 @@
       }
     ],
     "superseded_by": "work-product-component--SeismicHorizon.1.1.0",
-    "superseded_by_latest": "work-product-component--SeismicHorizon.1.3.0"
+    "superseded_by_latest": "work-product-component--SeismicHorizon.2.0.0"
   },
   "work-product-component--SeismicHorizon.1.1.0": {
     "dependencies": [
@@ -56365,7 +56365,7 @@
       }
     ],
     "superseded_by": "work-product-component--SeismicHorizon.1.2.0",
-    "superseded_by_latest": "work-product-component--SeismicHorizon.1.3.0"
+    "superseded_by_latest": "work-product-component--SeismicHorizon.2.0.0"
   },
   "work-product-component--SeismicHorizon.1.2.0": {
     "dependencies": [
@@ -56526,7 +56526,7 @@
       }
     ],
     "superseded_by": "work-product-component--SeismicHorizon.1.3.0",
-    "superseded_by_latest": "work-product-component--SeismicHorizon.1.3.0"
+    "superseded_by_latest": "work-product-component--SeismicHorizon.2.0.0"
   },
   "work-product-component--SeismicHorizon.1.3.0": {
     "dependencies": [
@@ -56684,6 +56684,154 @@
         "targetEntity": "RepresentationType",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ],
+    "superseded_by": "work-product-component--SeismicHorizon.2.0.0",
+    "superseded_by_latest": "work-product-component--SeismicHorizon.2.0.0"
+  },
+  "work-product-component--SeismicHorizon.2.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractRepresentation.1.0.0",
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "SeismicHorizon",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--SeismicHorizon:2.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationID",
+        "targetEntity": "HorizonInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Role",
+        "targetEntity": "RepresentationRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Type",
+        "targetEntity": "RepresentationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SeismicTraceDataIDs[]",
+        "targetEntity": "SeismicTraceData",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BinGridID",
+        "targetEntity": "SeismicBinGrid",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SeismicLineGeometryIDs[]",
+        "targetEntity": "SeismicLineGeometry",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Seismic3DInterpretationSetID",
+        "targetEntity": "Seismic3DInterpretationSet",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Seismic2DInterpretationSetID",
+        "targetEntity": "Seismic2DInterpretationSet",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DomainTypeID",
+        "targetEntity": "DomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicPickingTypeID",
+        "targetEntity": "SeismicPickingType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicHorizonTypeID",
+        "targetEntity": "SeismicHorizonType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PetroleumSystemElementTypeID",
+        "targetEntity": "PetroleumSystemElementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SubjectiveClassificationRatingIDs[]",
+        "targetEntity": "SubjectiveClassificationRating",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remark[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
