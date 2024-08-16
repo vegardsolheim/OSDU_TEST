@@ -2631,7 +2631,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Seismic-Horizon"></a>
 * **Seismic Horizon**<br>
   (OSDU entity type **SeismicHorizon** in group-type work-product-component) Description: _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.3.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.2.0.0.md)
 <a name="Seismic-Horizon-Type"></a>
 * **Seismic Horizon Type**<br>
   (OSDU entity type **SeismicHorizonType** in group-type reference-data) Description: _The position on a seismic waveform where a reflection horizon is picked._<br>

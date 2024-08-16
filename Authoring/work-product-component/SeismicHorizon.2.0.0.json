@@ -65,9 +65,10 @@
         },
         "SeismicTraceDataIDs": {
           "type": "array",
+          "title": "SeismicTraceDataIDs",
           "description": "The 2D or 3D seismic trace data sets that the horizon has been picked on. This can be one or many SeismicTraceDataIDs.",
           "x-osdu-indexing": {
-            "type": "nested"
+            "type": "flattened"
           },
           "items": {
             "type": "string",
@@ -78,9 +79,6 @@
           "type": "string",
           "title": "Bin Grid ID",
           "description": "The explicit bin grid geometry for this horizon overriding the geometry defined by the parent Seismic3DInterpretationSet. If empty and Seismic3DInterpretationSetID is populated, the Seismic3DInterpretationSet.SeismicBinGridID applies.",
-          "x-osdu-indexing": {
-            "type": "flattened"
-          },
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicBinGrid:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "SeismicLineGeometryIDs": {
