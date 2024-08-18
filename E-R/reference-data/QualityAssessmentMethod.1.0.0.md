@@ -160,6 +160,7 @@ Platform-known assessment method types with their descriptions.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | MethodID | one |  |
+| Referred to by | [DataQualitySummary.1.0.0](../work-product-component/DataQualitySummary.1.0.0.md) | DataQualitySummarySet[].MethodID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

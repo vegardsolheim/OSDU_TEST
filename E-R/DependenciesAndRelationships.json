@@ -44009,6 +44009,81 @@
       }
     ]
   },
+  "work-product-component--DataQualitySummary.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0"
+    ],
+    "entity_name": "DataQualitySummary",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--DataQualitySummary:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataQualitySummarySet[].DataQualityRuleSetID",
+        "targetEntity": "DataQualityRuleSet",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataQualitySummarySet[].DataQualityID",
+        "targetEntity": "DataQuality",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataQualitySummarySet[].MethodID",
+        "targetEntity": "QualityAssessmentMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataQualitySummarySet[].DimensionMetrics[].DataRuleDimensionTypeID",
+        "targetEntity": "DataRuleDimensionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "x-osdu-side-car-type-to": []
+  },
   "work-product-component--Document.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",

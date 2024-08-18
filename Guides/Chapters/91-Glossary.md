@@ -652,6 +652,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Data Quality Rule Status**<br>
   (OSDU entity type **DataQualityRuleStatus** in group-type reference-data) Description: _The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DataQualityRuleStatus](../../E-R/reference-data/DataQualityRuleStatus.1.0.0.md)
+<a name="Data-Quality-Summary"></a>
+* **Data Quality Summary**<br>
+  (OSDU entity type **DataQualitySummary** in group-type work-product-component) Description: _This is used to store the latest summary of data quality evaluation results for each RuleSet and is associated by reference to a work product component or master data object. Only 1 DataQualitySummary per WPC/Master Object_<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--DataQualitySummary](../../E-R/work-product-component/DataQualitySummary.1.0.0.md)
 <a name="Data-Rule-Dimension-Type"></a>
 * **Data Rule Dimension Type**<br>
   (OSDU entity type **DataRuleDimensionType** in group-type reference-data) Description: _A set of data quality rules to assess a specific aspect in the trustworthiness of data._<br>
