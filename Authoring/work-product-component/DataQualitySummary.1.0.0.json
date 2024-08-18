@@ -47,14 +47,14 @@
                 "type": "string",
                 "title": "Data Quality Rule Set ID",
                 "description": "The reference to the data quality rule set run for the data quality summary. Unique Key for the item in the DataQualitySummarySet array.",
-                "example": "odesprod:reference-data--DataQualityRuleSet:34jh45jk3hjsdfh8:",
+                "example": "namespace:reference-data--DataQualityRuleSet:34jh45jk3hjsdfh8:",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataQualityRuleSet:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "DataQualityRuleSetName": {
                 "type": "string",
                 "title": "Data Quality Rule Set Name",
                 "description": "The name of the data quality rule set run for the data quality summary which should stay consistent with the DataQualityRuleSet. Denormalized for easier discoverability of the summaries, but needs to be kept up to date.",
-                "example": "odesprod:reference-data--DataQualityRuleSet:BaselineRuleSet:",
+                "example": "Base line rule set",
                 "x-osdu-is-derived": {
                   "RelationshipPropertyName": "DataQualityRuleSetID",
                   "TargetPropertyName": "Name"
@@ -64,7 +64,7 @@
                 "type": "string",
                 "title": "Data Quality ID",
                 "description": "This ID points to a Data Quality object used to store the result from a run of a Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed results may be associated with a dataset.",
-                "example": "odesprod:work-product-component--DataQuality:a8116688-1313-421c-9fdc-de9f75c3093c:",
+                "example": "namespace:work-product-component--DataQuality:a8116688-1313-421c-9fdc-de9f75c3093c:",
                 "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-DataQuality:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "StartDateTime": {
@@ -78,7 +78,7 @@
                 "type": "string",
                 "title": "Method ID",
                 "description": "The reference to the assessment calculation method.",
-                "example": "odesprod:reference-data--QualityAssessmentMethod:AverageAssessment:",
+                "example": "namespace:reference-data--QualityAssessmentMethod:AverageAssessment:",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-QualityAssessmentMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "TotalScore": {
@@ -93,11 +93,11 @@
                 "description": "The individual scores per dimension.",
                 "example": [
                   {
-                    "DataRuleDimensionTypeID": "odesprod:reference-data--DataRuleDimensionType:Accuracy:",
+                    "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
                     "Score": 100.0
                   },
                   {
-                    "DataRuleDimensionTypeID": "odesprod:reference-data--DataRuleDimensionType:Completeness:",
+                    "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
                     "Score": 100.0
                   }
                 ],

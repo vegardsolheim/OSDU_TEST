@@ -323,19 +323,19 @@
     "EvaluatedRecordID": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
     "DataQualitySummarySet": [
       {
-        "DataQualityRuleSetID": "odesprod:reference-data--DataQualityRuleSet:34jh45jk3hjsdfh8:",
-        "DataQualityRuleSetName": "odesprod:reference-data--DataQualityRuleSet:BaselineRuleSet:",
-        "DataQualityID": "odesprod:work-product-component--DataQuality:a8116688-1313-421c-9fdc-de9f75c3093c:",
+        "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:34jh45jk3hjsdfh8:",
+        "DataQualityRuleSetName": "Base line rule set",
+        "DataQualityID": "namespace:work-product-component--DataQuality:a8116688-1313-421c-9fdc-de9f75c3093c:",
         "StartDateTime": "2023-10-26T07:15:51.518Z",
-        "MethodID": "odesprod:reference-data--QualityAssessmentMethod:AverageAssessment:",
+        "MethodID": "namespace:reference-data--QualityAssessmentMethod:AverageAssessment:",
         "TotalScore": 100.0,
         "DimensionMetrics": [
           {
-            "DataRuleDimensionTypeID": "odesprod:reference-data--DataRuleDimensionType:Accuracy:",
+            "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
             "Score": 100.0
           },
           {
-            "DataRuleDimensionTypeID": "odesprod:reference-data--DataRuleDimensionType:Completeness:",
+            "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
             "Score": 100.0
           }
         ]
