@@ -314,6 +314,70 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:File.ColumnBasedTable",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "File.ColumnBasedTable",
+        "Description": "A dataset record representing a column based table file, e.g., in JSON or Parquet format. The actual format is defined via data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID. Records of group-type work-product-component may refer to either an entire column based table file content or a selection, i.e., a part of the column based table. Selections are defined via zero or more conditions in data.Selections.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.ColumnBasedTable.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.ColumnBasedTable:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:File.ColumnBasedTable.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "File.ColumnBasedTable.1",
+        "Description": "A dataset record representing a column based table file, e.g., in JSON or Parquet format. The actual format is defined via data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID. Records of group-type work-product-component may refer to either an entire column based table file content or a selection, i.e., a part of the column based table. Selections are defined via zero or more conditions in data.Selections.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.ColumnBasedTable.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.ColumnBasedTable:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:File.CompressedVectorHeaders",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {

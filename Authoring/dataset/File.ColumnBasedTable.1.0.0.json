@@ -1,0 +1,53 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/dataset/File.ColumnBasedTable.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "File.ColumnBasedTable",
+  "description": "A dataset record representing a column based table file, e.g., in JSON or Parquet format. The actual format is defined via data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID. Records of group-type work-product-component may refer to either an entire column based table file content or a selection, i.e., a part of the column based table. Selections are defined via zero or more conditions in data.Selections.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractDataset.1.0.1.json"
+    },
+    {
+      "$ref": "../abstract/AbstractFile.1.0.1.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Selections": {
+          "type": "array",
+          "title": "Selections",
+          "description": "Zero or more selection conditions. If multiple select conditions are present, the conditions are to be combined via a logical AND.",
+          "items": {
+            "type": "object",
+            "title": "Selection",
+            "description": "Selection criteria to define a subset of a file to represent the dataset referred to by the work-product-component.",
+            "properties": {
+              "ColumnName": {
+                "type": "string",
+                "title": "Column Name",
+                "description": "The selection of a particular column in the content--ColumnBasedTable by ColumnName value"
+              },
+              "CellValue": {
+                "type": "string",
+                "title": "Cell Value",
+                "description": "An optional cell value to match in the defined column to select a table row"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

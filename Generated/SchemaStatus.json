@@ -138,6 +138,7 @@
   "osdu:wks:dataset--ConnectedSource.Generic:1.0.1": "PUBLISHED",
   "osdu:wks:dataset--ETPDataspace:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--ETPDataspace:1.0.1": "PUBLISHED",
+  "osdu:wks:dataset--File.ColumnBasedTable:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0": "PUBLISHED",
   "osdu:wks:dataset--File.EML:1.0.0": "PUBLISHED",

@@ -73,6 +73,7 @@ The schema fragment representing single files
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [File.ColumnBasedTable.1.0.0](../dataset/File.ColumnBasedTable.1.0.0.md) | allOf | one |  |
 | Included by | [File.CompressedVectorHeaders.1.1.0](../dataset/File.CompressedVectorHeaders.1.1.0.md) | allOf | one |  |
 | Included by | [File.EML.1.1.0](../dataset/File.EML.1.1.0.md) | allOf | one |  |
 | Included by | [File.Generic.1.1.0](../dataset/File.Generic.1.1.0.md) | allOf | one |  |

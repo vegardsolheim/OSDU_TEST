@@ -69,6 +69,7 @@ Schema fragment holding properties common for all datasets.
 |-----|-----|-----|-----|-----|
 | Included by | [ConnectedSource.Generic.1.0.1](../dataset/ConnectedSource.Generic.1.0.1.md) | allOf | one |  |
 | Included by | [ETPDataspace.1.0.1](../dataset/ETPDataspace.1.0.1.md) | allOf | one |  |
+| Included by | [File.ColumnBasedTable.1.0.0](../dataset/File.ColumnBasedTable.1.0.0.md) | allOf | one |  |
 | Included by | [File.CompressedVectorHeaders.1.1.0](../dataset/File.CompressedVectorHeaders.1.1.0.md) | allOf | one |  |
 | Included by | [File.EML.1.1.0](../dataset/File.EML.1.1.0.md) | allOf | one |  |
 | Included by | [File.Generic.1.1.0](../dataset/File.Generic.1.1.0.md) | allOf | one |  |

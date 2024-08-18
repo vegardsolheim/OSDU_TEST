@@ -171,6 +171,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 
 |Kind|Cumulative Name|Indexer Hint|Comment|
 |----|----|----|----|
+|&rarr; [osdu:wks:dataset--File.ColumnBasedTable:1.0.0](dataset/File.ColumnBasedTable.1.0.0.md)|data.Selections[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md)|data.VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0](dataset/File.CompressedVectorHeaders.1.1.0.md)|data.VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0](dataset/File.CompressedVectorHeaders.1.1.0.md)|data.TraceHeaderOverrides[]|object (default)|-|

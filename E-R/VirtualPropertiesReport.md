@@ -17,6 +17,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:dataset--ConnectedSource.Generic:1.0.1](dataset/ConnectedSource.Generic.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--ETPDataspace:1.0.0](dataset/ETPDataspace.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--ETPDataspace:1.0.1](dataset/ETPDataspace.1.0.1.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--File.ColumnBasedTable:1.0.0](dataset/File.ColumnBasedTable.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0](dataset/File.CompressedVectorHeaders.1.1.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.EML:1.0.0](dataset/File.EML.1.0.0.md) |  - | data.Name | No location defined in schema|

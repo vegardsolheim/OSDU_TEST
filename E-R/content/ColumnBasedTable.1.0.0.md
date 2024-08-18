@@ -15,6 +15,7 @@ Content schema for a generic, column based table.
 * Link to &rarr; [Generated Schema ColumnBasedTable.1.0.0.json](../../Generated/content/ColumnBasedTable.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ColumnBasedTable.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/content/ColumnBasedTable.1.0.0.json)
 * Link to &rarr; [Example Record ColumnBasedTable.1.0.0.json](../../Examples/content/ColumnBasedTable.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: content--ColumnBasedTable](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
