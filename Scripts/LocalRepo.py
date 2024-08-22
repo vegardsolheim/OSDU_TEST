@@ -1,5 +1,6 @@
 import contextlib
 import os
+import pathlib
 import datetime
 import csv
 from typing import Tuple, Union
@@ -424,13 +425,15 @@ class LocalRepo(object):
     def __rename_in_git_or_move(self, old_path: str, new_path: str) -> str:
         old_rel_path = Utility.get_relative_path(old_path, Constants.SCHEMA_ROOT)
         new_rel_path = Utility.get_relative_path(new_path, Constants.SCHEMA_ROOT)
+        git_old_rel_path = pathlib.Path(old_rel_path).as_posix()  # git uses '/' ...
+        git_new_rel_path = pathlib.Path(new_rel_path).as_posix()  # and Windows uses '\'
         for item in self.repo.index.entries.values():
-            if item.path == old_rel_path:
-                print(f'git mv {old_rel_path} to {new_rel_path}')
-                self.repo.index.remove([old_rel_path])
+            if item.path == git_old_rel_path:  # compare posix to posix paths
+                print(f'git mv {git_old_rel_path} to {git_new_rel_path}')
+                self.repo.index.remove([git_old_rel_path])
                 os.rename(old_path, new_path)
-                self.repo.index.add([new_path])
-                return self.__create_message(old_rel_path, new_rel_path)
+                self.repo.index.add([new_path])  # full Windows paths are understood by git
+                return self.__create_message(git_old_rel_path, git_new_rel_path)
         print(f'file rename: {old_rel_path} to {new_rel_path}')
         os.rename(old_path, new_path)
         return ''
