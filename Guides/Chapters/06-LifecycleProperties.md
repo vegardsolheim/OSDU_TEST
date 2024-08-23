@@ -33,7 +33,7 @@ the Storage API does not require the `id` to be populated in the `PUT /records` 
 assigns a unique `id`. This feature is exploited in the case of surrogate keys in manifest records.
 
 If natural keys are used as unique object identifier, please keep in mind that the `id` value must not contain
-characters ather than alphanumeric and underscore (`[a-zA-Z0-9_]`), dot (`.`), colon (`:`) and the URL-encoding
+characters other than alphanumeric and underscore (`[a-zA-Z0-9_]`), dot (`.`), colon (`:`) and the URL-encoding
 character, the percent symbol (`%`).
 
 All reference-data types, with few exceptions like
