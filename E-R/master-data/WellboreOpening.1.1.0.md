@@ -211,6 +211,7 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | SqueezeWellboreOpeningID[] | many (as array) |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | SqueezeWellboreOpeningID[] | many (as array) |  |
 | Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | SqueezeWellboreOpeningID[] | many (as array) |  |
+| Referred to by | [CementJob.1.3.0](../work-product-component/CementJob.1.3.0.md) | SqueezeWellboreOpeningID[] | many (as array) |  |
 | Referred to by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [IsolatedInterval.1.0.0](IsolatedInterval.1.0.0.md) | WellboreOpeningIDs[] | many (as array) |  |
