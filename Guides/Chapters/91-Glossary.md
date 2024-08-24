@@ -343,7 +343,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Cement-Job"></a>
 * **Cement Job**<br>
   (OSDU entity type **CementJob** in group-type work-product-component) Description: _An actual single cement job post-job report/description/summary._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--CementJob](../../E-R/work-product-component/CementJob.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--CementJob](../../E-R/work-product-component/CementJob.1.3.0.md)
 <a name="Cement-Job-Quality"></a>
 * **Cement Job Quality**<br>
   (OSDU entity type **CementJobQuality** in group-type reference-data) Description: _Cement Job Quality Assessment - A post-job assessment of the quality of the cement job (open assessment method)._<br>
@@ -1951,7 +1951,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Planned-Cement-Job"></a>
 * **Planned Cement Job**<br>
   (OSDU entity type **PlannedCementJob** in group-type master-data) Description: _A single cement job description for the purpose of planning._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--PlannedCementJob](../../E-R/master-data/PlannedCementJob.1.3.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--PlannedCementJob](../../E-R/master-data/PlannedCementJob.1.4.0.md)
 <a name="Planned-Lithology"></a>
 * **Planned Lithology**<br>
   (OSDU entity type **PlannedLithology** in group-type work-product-component) Description: _Describes the sequence of expected lithologic intervals for the Wellbore_<br>

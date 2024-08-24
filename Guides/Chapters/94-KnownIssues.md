@@ -176,7 +176,7 @@ trailing `.`.
 2. **Numerical Values**<br>
    Multi-level, nested arrays of objects,
    e.g., `CementStages[].CementingFluid[].ThickeningTimeTest[].ThickeningTestElapsedTime`
-   in [CementJob](../../E-R/work-product-component/CementJob.1.2.0.md) are **_not_** normalized.
+   in [CementJob](../../E-R/work-product-component/CementJob.1.3.0.md) are **_not_** normalized.
 
 ## Appendix E.4 Search Queries do not work...
 
@@ -198,8 +198,8 @@ There are four services playing a role,
   * if the value is not matching the definition in the schema,
   * or if the value belongs to a property, which is not declared in the schema;
   * if the schema is malformed or not understood by the indexer, indexing may fail.
-* `data.ExtensionProperties` is intended as container for non-OSDU content, however, the OSDU schema is 
-  `"type": "object"` which doesn't provide the indexer with any useful information. All content in 
+* `data.ExtensionProperties` is intended as container for non-OSDU content, however, the OSDU schema is
+  `"type": "object"` which doesn't provide the indexer with any useful information. All content in
   `data.ExtensionProperties` remains invisible to Search.
 
 ---
