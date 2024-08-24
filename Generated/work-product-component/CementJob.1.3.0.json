@@ -2127,7 +2127,7 @@
                                 "type": "string",
                                 "title": "Additive Name ID",
                                 "description": "Relationship to a FluidAdditiveName reference-data record.",
-                                "example": "namespace:reference-data--FluidAdditiveName:EZ-Flo_II.PB.percent-bwoc:",
+                                "example": "namespace:reference-data--FluidAdditiveName:ZoneSeal%202000:",
                                 "x-osdu-attribution-authority": "Energistics",
                                 "x-osdu-attribution-publication": "WITSML CementAdditive.NameAdd",
                                 "x-osdu-attribution-revision": "v2.0",
@@ -2158,13 +2158,14 @@
                                 "type": "string",
                                 "title": "Additive Code",
                                 "description": "Additive Code",
-                                "example": "EZFloII",
+                                "example": "ZoneSeal2000",
                                 "x-osdu-existing-standard": "N"
                               },
                               "AdditiveTypeID": {
                                 "type": "string",
                                 "title": "Additive Type ID",
                                 "description": "The liquid, solid or gaseous substance used to manipulate the function or properties of a fluid.",
+                                "example": "namespace:reference-data--AdditiveType:Surfactant:",
                                 "x-osdu-attribution-authority": "Energistics",
                                 "x-osdu-attribution-publication": "WITSML CementAdditive.TypeAdd",
                                 "x-osdu-attribution-revision": "v2.0",
@@ -2181,6 +2182,7 @@
                                 "type": "string",
                                 "title": "Additive Role ID",
                                 "description": "The chief purpose or reason for adding a substance to a fluid used in a downhole operation.",
+                                "example": "namespace:reference-data--AdditiveRole:Surfactant:",
                                 "x-osdu-existing-standard": "Y",
                                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AdditiveRole:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                                 "x-osdu-relationship": [
@@ -2194,6 +2196,7 @@
                                 "type": "string",
                                 "title": "Additive Formulation",
                                 "description": "Additive Formulation - Wet or Dry.",
+                                "example": "namespace:reference-data--FluidAdditiveFormulationType:Wet:",
                                 "x-osdu-attribution-authority": "Energistics",
                                 "x-osdu-attribution-publication": "WITSML CementAdditive.FormAdd",
                                 "x-osdu-attribution-revision": "v2.0",
@@ -2210,6 +2213,7 @@
                                 "type": "number",
                                 "title": "Additive Density",
                                 "description": "Additive density",
+                                "example": "8.89 lb/ft3",
                                 "x-osdu-frame-of-reference": "UOM:mass per volume",
                                 "x-osdu-attribution-authority": "Energistics",
                                 "x-osdu-attribution-publication": "WITSML CementAdditive.DensAdd",
@@ -2222,7 +2226,7 @@
                                 "description": "Additive Amount Used",
                                 "x-osdu-frame-of-reference": "UOM:mass",
                                 "x-osdu-attribution-authority": "Energistics",
-                                "x-osdu-attribution-publication": "WITSML CementAdditive.MassAdd",
+                                "x-osdu-attribution-publication": "WITSML CementAdditive.Additive",
                                 "x-osdu-attribution-revision": "v2.0",
                                 "x-osdu-existing-standard": "N"
                               },
@@ -2230,7 +2234,7 @@
                                 "type": "string",
                                 "title": "Additive Amount Unit",
                                 "description": "Additive Amount Unit",
-                                "example": "namespace:reference-data--FluidAdditiveUnitOfMeasure:scf:",
+                                "example": "namespace:reference-data--FluidAdditiveUnitOfMeasure:gal:",
                                 "x-osdu-frame-of-reference": "UOM:volume per mass",
                                 "x-osdu-existing-standard": "N",
                                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidAdditiveUnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -2245,6 +2249,7 @@
                                 "type": "string",
                                 "title": "Type Conc",
                                 "description": "ConcentrationType: %BWOC (%By weight of Cement), %BWOB (%By weight of blend), %BWOW (%By weight of water), %BWOBF (%By weight of base fluid)",
+                                "example": "namespace:reference-data--FluidAdditiveConcentrationType:%25BWOW:",
                                 "x-osdu-existing-standard": "N",
                                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidAdditiveConcentrationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                                 "x-osdu-relationship": [
@@ -2257,7 +2262,8 @@
                               "AdditiveConcentrationAmount": {
                                 "type": "number",
                                 "title": "Concentration Amount",
-                                "description": "Concentration Amount: unit type depends of typeConc.",
+                                "description": "Concentration Amount: unit type depends on typeConc.",
+                                "example": 2,
                                 "x-osdu-frame-of-reference": "UOM:mass per mass",
                                 "x-osdu-existing-standard": "N"
                               },
@@ -2265,6 +2271,7 @@
                                 "type": "string",
                                 "title": "Additive Concentration Unit Of Measure ID",
                                 "description": "Additive Concentration Unit Of Measure",
+                                "example": "namespace:reference-data--FluidAdditiveConcUnitOfMeasure:percentbwow:",
                                 "x-osdu-existing-standard": "N",
                                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FluidAdditiveConcUnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                                 "x-osdu-relationship": [
@@ -2278,7 +2285,6 @@
                                 "type": "number",
                                 "title": "Mass of Sack",
                                 "description": "Mass of Sack",
-                                "example": "94 lbs",
                                 "x-osdu-frame-of-reference": "UOM:mass",
                                 "x-osdu-existing-standard": "N"
                               },
@@ -2286,6 +2292,7 @@
                                 "type": "number",
                                 "title": "Volume of container",
                                 "description": "Volume of container",
+                                "example": "55 gal[US]",
                                 "x-osdu-frame-of-reference": "UOM:volume",
                                 "x-osdu-existing-standard": "N"
                               },

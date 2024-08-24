@@ -395,7 +395,6 @@
       "propertyNames": [
         "CementStages[].CementingFluid[].CementYield",
         "CementStages[].CementingFluid[].GasFoamVolume",
-        "CementStages[].CementingFluid[].CementAdditives[].AdditiveLiquidVolume",
         "CementStages[].CementingFluid[].CementPumpSchedules[].PumpVolume",
         "CementStages[].HesitationSqueeze[].Volume",
         "CementStages[].BottomDartLandVolume",
@@ -491,6 +490,15 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fkg:",
       "propertyNames": [
         "CementStages[].CementingFluid[].CementAdditives[].AdditiveConcentrationAmount"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "gal[US]",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.003785411784,\"c\":1.0,\"d\":0.0},\"symbol\":\"gal[US]\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:gal%5BUS%5D:",
+      "propertyNames": [
+        "CementStages[].CementingFluid[].CementAdditives[].AdditiveLiquidVolume"
       ]
     },
     {
@@ -1047,20 +1055,20 @@
             "CementAdditives": [
               {
                 "AdditiveIndex": 1,
-                "AdditiveNameID": "namespace:reference-data--FluidAdditiveName:EZ-Flo_II.PB.percent-bwoc:",
+                "AdditiveNameID": "namespace:reference-data--FluidAdditiveName:ZoneSeal%202000:",
                 "AdditiveVendorID": "namespace:master-data--Organisation:Halliburton:",
-                "AdditiveCode": "EZFloII",
-                "AdditiveTypeID": "namespace:reference-data--AdditiveType:Acid:",
-                "AdditiveRoleID": "namespace:reference-data--AdditiveRole:Accelerator:",
-                "AdditiveFormulationID": "namespace:reference-data--FluidAdditiveFormulationType:Dry:",
-                "AdditiveDensity": 12345.6,
+                "AdditiveCode": "ZoneSeal2000",
+                "AdditiveTypeID": "namespace:reference-data--AdditiveType:Surfactant:",
+                "AdditiveRoleID": "namespace:reference-data--AdditiveRole:Surfactant:",
+                "AdditiveFormulationID": "namespace:reference-data--FluidAdditiveFormulationType:Wet:",
+                "AdditiveDensity": 8.89,
                 "AdditiveAmount": 12345.6,
-                "AdditiveAmountUoM": "namespace:reference-data--FluidAdditiveUnitOfMeasure:scf:",
-                "AdditiveTypeConcentrationID": "namespace:reference-data--FluidAdditiveConcentrationType:%25BWOC:",
-                "AdditiveConcentrationAmount": 12345.6,
-                "AdditiveConcentrationUnitOfMeasureID": "namespace:reference-data--FluidAdditiveConcUnitOfMeasure:galpersk:",
-                "AdditiveSackMass": 94.0,
-                "AdditiveLiquidVolume": 12345.6,
+                "AdditiveAmountUoM": "namespace:reference-data--FluidAdditiveUnitOfMeasure:gal:",
+                "AdditiveTypeConcentrationID": "namespace:reference-data--FluidAdditiveConcentrationType:%25BWOW:",
+                "AdditiveConcentrationAmount": 2.0,
+                "AdditiveConcentrationUnitOfMeasureID": "namespace:reference-data--FluidAdditiveConcUnitOfMeasure:percentbwow:",
+                "AdditiveSackMass": 12345.6,
+                "AdditiveLiquidVolume": 55.0,
                 "AdditiveMSDSID": "Example Additive MSDS ID",
                 "AdditiveRemark": "Mix Water was batch mixed, extra chemicals to account for dead volume in the batch mixer"
               }
