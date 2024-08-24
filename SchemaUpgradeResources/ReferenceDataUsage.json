@@ -730,6 +730,15 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--FluidAdditiveName:1.0.0": [
       {
         "Path": "data.AdditiveRoleID",
@@ -759,6 +768,16 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
         "SearchModeIDs": [
@@ -806,6 +825,15 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--FluidAdditiveName:1.0.0": [
       {
         "Path": "data.AdditiveTypeID",
@@ -835,6 +863,16 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
         "SearchModeIDs": [
@@ -1739,6 +1777,14 @@
       }
     ],
     "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+      {
+        "Path": "data.NameAliases[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -7022,6 +7068,14 @@
         ]
       }
     ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.NameAliases[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0": [
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
@@ -8450,6 +8504,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.Artefacts[].RoleID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.Artefacts[].RoleID",
         "SearchModeIDs": [
@@ -11203,6 +11265,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
@@ -12020,6 +12090,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeIDs": [
@@ -14484,6 +14562,15 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].DensityConstantGasMethodID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
     ]
   },
   "CementEvalLogType": {
@@ -14504,6 +14591,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.LogEvaluation[].LogType",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.LogEvaluation[].LogType",
         "SearchModeIDs": [
@@ -14557,6 +14652,21 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].ExcessSlurryVolumeMeasureTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      },
+      {
+        "Path": "data.CementStages[].ExcessVolumeCalcMethodID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
     ]
   },
   "CementFluidProductName": {
@@ -14579,6 +14689,15 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].FluidCommercialNameID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].FluidCommercialNameID",
         "SearchModeIDs": [
@@ -14615,6 +14734,15 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].FluidTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
     ]
   },
   "CementGasFoamType": {
@@ -14644,6 +14772,15 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].GasFoamTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
     ]
   },
   "CementJobQuality": {
@@ -14664,6 +14801,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementJobRating",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementJobRating",
         "SearchModeIDs": [
@@ -14705,6 +14850,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.JobTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:work-product-component--CementJob:1.0.0": [
       {
         "Path": "data.JobTypeID",
@@ -14722,6 +14875,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.JobTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.JobTypeID",
         "SearchModeIDs": [
@@ -14757,6 +14918,15 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].CementMassUnitTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
     ]
   },
   "CementMixFluidType": {
@@ -14779,6 +14949,15 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].MixFluidTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].MixFluidTypeID",
         "SearchModeIDs": [
@@ -14823,6 +15002,15 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].MudTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
     ]
   },
   "CementPlacementMethod": {
@@ -14847,6 +15035,16 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].CementPumpSchedules[].PlacementMethod",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].CementPumpSchedules[].PlacementMethod",
         "SearchModeIDs": [
@@ -14881,6 +15079,14 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.PlugBaseSupportTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
     ]
   },
   "CementPlugStatusType": {
@@ -14907,6 +15113,14 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.CementPlugStates[].PlugStatusTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
     ]
   },
   "CementPlugType": {
@@ -14927,6 +15141,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.PlugTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.PlugTypeID",
         "SearchModeIDs": [
@@ -14965,6 +15187,16 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].CementPumpSchedules[].PumpEquipmentType",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
     ]
   },
   "CementPumpThroughEquipmentType": {
@@ -14985,6 +15217,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.PumpThroughEquipmentID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.PumpThroughEquipmentID",
         "SearchModeIDs": [
@@ -15017,6 +15257,14 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.ShoeTest.ShoeTestTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
     ]
   },
   "CementSlurryClass": {
@@ -15039,6 +15287,15 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].DryBlendCementSlurryClassID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].DryBlendCementSlurryClassID",
         "SearchModeIDs": [
@@ -15093,6 +15350,21 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].SlurryMixMethodID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      },
+      {
+        "Path": "data.CementStages[].MixMethod",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
     ]
   },
   "CementSlurryType": {
@@ -15115,6 +15387,15 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].SlurryTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].SlurryTypeID",
         "SearchModeIDs": [
@@ -15148,6 +15429,14 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.SqueezeMethodID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
     ]
   },
   "CementSqueezeObjective": {
@@ -15168,6 +15457,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].SqueezeObjective",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].SqueezeObjective",
         "SearchModeIDs": [
@@ -15200,6 +15497,14 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.SqueezeTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
     ]
   },
   "CementStageType": {
@@ -15220,6 +15525,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].StageTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].StageTypeID",
         "SearchModeIDs": [
@@ -15252,6 +15565,14 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.TOCInterpretation.TopOfCementLocateMethodID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
     ]
   },
   "CementToolType": {
@@ -15272,6 +15593,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementToolTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementToolTypeID",
         "SearchModeIDs": [
@@ -16068,6 +16397,15 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
@@ -16722,6 +17060,15 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
         "SearchModeIDs": [
@@ -20706,6 +21053,20 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.0.0": [
       {
         "Path": "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
@@ -22825,6 +23186,38 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.VerticalMeasurement.VerticalCRSID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID",
         "SearchModeIDs": [
@@ -30726,6 +31119,15 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
@@ -31325,6 +31727,15 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
         "SearchModeIDs": [
@@ -33468,6 +33879,22 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
@@ -34397,6 +34824,22 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
         "SearchModeIDs": [
@@ -38836,6 +39279,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -43812,6 +44263,14 @@
         ]
       }
     ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -47106,6 +47565,16 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveConcentrationUnitOfMeasureID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
     ]
   },
   "FluidAdditiveConcentrationType": {
@@ -47130,6 +47599,16 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeConcentrationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeConcentrationID",
         "SearchModeIDs": [
@@ -47170,6 +47649,16 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveFormulationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
     ]
   },
   "FluidAdditiveName": {
@@ -47202,6 +47691,16 @@
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         ]
       }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveNameID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
     ]
   },
   "FluidAdditiveUnitOfMeasure": {
@@ -47226,6 +47725,16 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveAmountUoM",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveAmountUoM",
         "SearchModeIDs": [
@@ -47282,6 +47791,15 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].DensityMethodID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].DensityMethodID",
         "SearchModeIDs": [
@@ -47419,6 +47937,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid.FluidRheologicalModelID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
     "osdu:wks:work-product-component--CementJob:1.0.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].FluidRheologicalModelID",
@@ -47438,6 +47964,15 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].FluidRheologicalModelID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].FluidRheologicalModelID",
         "SearchModeIDs": [
@@ -47469,6 +48004,16 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].Rheometer[].ViscometerTemperatureDirection",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].Rheometer[].ViscometerTemperatureDirection",
         "SearchModeIDs": [
@@ -47600,6 +48145,15 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.CementStages[].CementingFluid[].BaseFluidTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.CementStages[].CementingFluid[].BaseFluidTypeID",
         "SearchModeIDs": [
@@ -48506,6 +49060,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
@@ -49323,6 +49885,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeIDs": [
@@ -52827,6 +53397,14 @@
         ]
       }
     ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.LineageAssertions[].LineageRelationshipType",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
     "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0": [
       {
         "Path": "data.LineageAssertions[].LineageRelationshipType",
@@ -55487,6 +56065,14 @@
         ]
       }
     ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.CementStages[].OriginalMudTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+        ]
+      }
+    ],
     "osdu:wks:work-product-component--FormationIntegrityTest:1.0.0": [
       {
         "Path": "data.MudBaseType",
@@ -57579,6 +58165,20 @@
       }
     ],
     "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -66287,6 +66887,20 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -72774,6 +73388,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
@@ -73611,6 +74233,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeIDs": [
@@ -75549,6 +76179,14 @@
       }
     ],
     "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+      {
+        "Path": "data.PlugTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
       {
         "Path": "data.PlugTypeID",
         "SearchModeIDs": [
@@ -77547,6 +78185,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
@@ -78376,6 +79022,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.GeoContexts[].GeoTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeIDs": [
@@ -81029,6 +81683,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.SpatialLocation.QualitativeSpatialAccuracyTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.0.0": [
       {
         "Path": "data.SpatialLocation.QualitativeSpatialAccuracyTypeID",
@@ -82022,6 +82684,20 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.SpatialPoint.QualitativeSpatialAccuracyTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.SpatialArea.QualitativeSpatialAccuracyTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.SpatialPoint.QualitativeSpatialAccuracyTypeID",
         "SearchModeIDs": [
@@ -86274,6 +86950,22 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
@@ -87235,6 +87927,22 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
         "SearchModeIDs": [
@@ -90482,6 +91190,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.0.0": [
       {
         "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -91475,6 +92191,20 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
         "SearchModeIDs": [
@@ -96547,6 +97277,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -101516,6 +102254,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -104549,6 +105295,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -109518,6 +110272,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -112551,6 +113313,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
@@ -117520,6 +118290,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -123069,6 +123847,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.SpatialLocation.SpatialGeometryTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.0.0": [
       {
         "Path": "data.SpatialLocation.SpatialGeometryTypeID",
@@ -124062,6 +124848,20 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.SpatialPoint.SpatialGeometryTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.SpatialArea.SpatialGeometryTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.SpatialPoint.SpatialGeometryTypeID",
         "SearchModeIDs": [
@@ -128237,6 +129037,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.SpatialLocation.SpatialParameterTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.0.0": [
       {
         "Path": "data.SpatialLocation.SpatialParameterTypeID",
@@ -129230,6 +130038,20 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.SpatialPoint.SpatialParameterTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.SpatialArea.SpatialParameterTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.SpatialPoint.SpatialParameterTypeID",
         "SearchModeIDs": [
@@ -133560,6 +134382,14 @@
       }
     ],
     "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+      {
+        "Path": "data.NameAliases[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -138855,6 +139685,14 @@
         ]
       }
     ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.NameAliases[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",
@@ -142493,6 +143331,26 @@
       }
     ],
     "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssuranceTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -148411,6 +149269,20 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -154300,6 +155172,14 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.1.0": [
       {
         "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
@@ -155811,6 +156691,26 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.SpatialArea.AsIngestedCoordinates.VerticalUnitID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID",
         "SearchModeIDs": [
@@ -160464,6 +161364,22 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
@@ -161425,6 +162341,22 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
         "SearchModeIDs": [
@@ -164476,6 +165408,14 @@
         ]
       }
     ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:work-product-component--FormationIntegrityTest:1.0.0": [
       {
         "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -165236,6 +166176,14 @@
         ]
       }
     ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
+      {
+        "Path": "data.VerticalMeasurement.VerticalMeasurementSourceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:work-product-component--FormationIntegrityTest:1.0.0": [
       {
         "Path": "data.VerticalMeasurement.VerticalMeasurementSourceID",
@@ -165989,6 +166937,14 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
         "SearchModeIDs": [
@@ -170287,6 +171243,43 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
@@ -172572,6 +173565,43 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
         "SearchModeIDs": [
@@ -180143,6 +181173,36 @@
         ]
       }
     ],
+    "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
     "osdu:wks:master-data--Play:1.1.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
@@ -181950,6 +183010,36 @@
       }
     ],
     "osdu:wks:work-product-component--CementJob:1.2.0": [
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      },
+      {
+        "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
+        ]
+      }
+    ],
+    "osdu:wks:work-product-component--CementJob:1.3.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
         "SearchModeIDs": [
