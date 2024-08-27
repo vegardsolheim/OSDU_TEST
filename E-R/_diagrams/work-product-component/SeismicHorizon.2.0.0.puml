@@ -107,11 +107,11 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.IndexableElementCount[].IndexableElementID" → IndexableElement
 ==
 "data.PetroleumSystemElementTypeID" → PetroleumSystemElementType
-"data.Role" → RepresentationRole
+"data.RepresentationRole" → RepresentationRole
+"data.RepresentationType" → RepresentationType
 "data.SeismicHorizonTypeID" → SeismicHorizonType
 "data.SeismicPickingTypeID" → SeismicPickingType
 "data.SubjectiveClassificationRatingIDs[]" → SubjectiveClassificationRating
-"data.Type" → RepresentationType
 }
 "SeismicHorizon" .up.> "Reference Data Relationships"
 abstract "AbstractCommonResources" <<Abstraction>>

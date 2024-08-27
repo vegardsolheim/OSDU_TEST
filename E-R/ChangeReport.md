@@ -2094,3 +2094,7 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
 # Milestone M25.0 Tag v0.28.0
 
 Detailed report of changes _after_ [2024-07-19](./_ChangeReports/ChangeReport-2024-07-19.md).
+1. **Subsurface**
+   1.   **Geophysics**
+        1.  A **new** [SeismicHorizon.2.0.0](./work-product-component/SeismicHorizon.2.0.0.md) schema added, superseding the previous [SeismicHorizon.1.3.0.](./work-product-component/SeismicHorizon.1.3.0.md) Detailed changes, including **breaking changes**, can be found in the [M25 Migration Guide](../Guides/MigrationGuides/M25.0/work-product-component--SeismicHorizon.1.3.0.md).
+   

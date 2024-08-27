@@ -334,8 +334,8 @@
       }
     ],
     "LocalModelCompoundCrsID": "namespace:work-product-component--LocalModelCompoundCrs:LocalModelCompoundCrs-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "Role": "namespace:reference-data--RepresentationRole:Pick:",
-    "Type": "namespace:reference-data--RepresentationType:Regular2DGrid:",
+    "RepresentationRole": "namespace:reference-data--RepresentationRole:Pick:",
+    "RepresentationType": "namespace:reference-data--RepresentationType:Regular2DGrid:",
     "SeismicTraceDataIDs": [
       "namespace:work-product-component--SeismicTraceData:SeismicTraceData-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
     ],

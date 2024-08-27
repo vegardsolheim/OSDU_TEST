@@ -43205,7 +43205,7 @@
       },
       "data": {
         "Name": "SeismicHorizon",
-        "Description": "A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project.",
+        "Description": "A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project. This is specialisation of GenericRepresentation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicHorizon.2.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--SeismicHorizon:2.0.0",
@@ -43269,7 +43269,7 @@
       },
       "data": {
         "Name": "SeismicHorizon.2",
-        "Description": "A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project.",
+        "Description": "A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project. This is specialisation of GenericRepresentation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicHorizon.2.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--SeismicHorizon:2.0.0",
