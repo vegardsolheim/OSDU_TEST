@@ -175,6 +175,7 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.3.0](../work-product-component/SeismicHorizon.1.3.0.md) | SeismicPickingTypeID | one |  |
+| Referred to by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | SeismicPickingTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

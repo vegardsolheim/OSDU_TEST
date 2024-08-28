@@ -286,6 +286,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 | Referred to by | [SeismicHorizon.1.1.0](SeismicHorizon.1.1.0.md) | SeismicLineGeometryIDs[] | many (as array) |  |
 | Referred to by | [SeismicHorizon.1.2.0](SeismicHorizon.1.2.0.md) | SeismicLineGeometryIDs[] | many (as array) |  |
 | Referred to by | [SeismicHorizon.1.3.0](SeismicHorizon.1.3.0.md) | SeismicLineGeometryIDs[] | many (as array) |  |
+| Referred to by | [SeismicHorizon.2.0.0](SeismicHorizon.2.0.0.md) | SeismicLineGeometryIDs[] | many (as array) |  |
 | Referred to by | [SeismicTraceData.1.0.0](SeismicTraceData.1.0.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](SeismicTraceData.1.1.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](SeismicTraceData.1.2.0.md) | SeismicLineGeometryID | one |  |
