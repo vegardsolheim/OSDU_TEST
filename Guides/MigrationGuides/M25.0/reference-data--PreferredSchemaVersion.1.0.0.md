@@ -19,8 +19,8 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PreferredSchemaVers
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
-| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:master-data--PlannedCementJob:1 | master-data--PlannedCementJob major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:master-data--PlannedCementJob:1". | Changes in PreferredKindVersion, MaximumKindVersion |
-| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--CementJob:1 | work-product-component--CementJob major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:work-product-component--CementJob:1". | Changes in PreferredKindVersion, MaximumKindVersion |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--SeismicHorizon:1 | work-product-component--SeismicHorizon major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:work-product-component--SeismicHorizon:1". | Changes in IsPreferredMajorVersion |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--SeismicHorizon:2 | work-product-component--SeismicHorizon major version 2 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:work-product-component--SeismicHorizon:2". | Value added. |
 
 # Value Spreadsheet and Manifest
 

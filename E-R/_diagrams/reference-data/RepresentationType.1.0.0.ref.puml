@@ -41,6 +41,7 @@ class "SeismicFault" <<work-product-component>> {
 Type
 }
 class "SeismicHorizon" <<work-product-component>> {
+RepresentationType
 Type
 }
 }
