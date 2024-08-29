@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 718-m25-0-setup</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 714-document-work-product-component-introduce-taxonomy</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2024-07-19T15:24:31+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [InvitedE]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|d91e1eae9d686c3e3810fff2dcaf8525e77a0b50|_To be updated manually when publishing to the community repository._|
@@ -598,6 +598,7 @@
 |&rarr; [`osdu:wks:reference-data--GravityMagneticDataAcquisitionType:1.0.0`](../reference-data/GravityMagneticDataAcquisitionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GravityModel:1.0.0`](../reference-data/GravityModel.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--HeaderKeyName:1.0.0`](../reference-data/HeaderKeyName.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--HierarchicalDocumentType:1.0.0`](../reference-data/HierarchicalDocumentType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--HydrocarbonSealType:1.0.0`](../reference-data/HydrocarbonSealType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--IjkCellFace:1.0.0`](../reference-data/IjkCellFace.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ImageLightingCondition:1.0.0`](../reference-data/ImageLightingCondition.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -967,6 +968,7 @@
 |&rarr; [`osdu:wks:work-product-component--Document:1.0.0`](../work-product-component/Document.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--Document:1.1.0`](../work-product-component/Document.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--Document:1.2.0`](../work-product-component/Document.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--Document:1.3.0`](../work-product-component/Document.1.3.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--DowntimeEvent:1.0.0`](../work-product-component/DowntimeEvent.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--EarthModelInterpretation:1.0.0`](../work-product-component/EarthModelInterpretation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--EarthModelInterpretation:1.1.0`](../work-product-component/EarthModelInterpretation.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1198,3 +1200,11 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+
+# Summary of New Schemas
+**Number of new Schemas: 2**
+
+|Kind|Status|Status Local|Status Community|
+|----|----|----|----|
+|&rarr; [`osdu:wks:reference-data--HierarchicalDocumentType:1.0.0`](../reference-data/HierarchicalDocumentType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--Document:1.3.0`](../work-product-component/Document.1.3.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|

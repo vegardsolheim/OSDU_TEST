@@ -1002,6 +1002,12 @@
     "LastCommitDate": "2024-02-14T16:58:01+00:00"
   },
   {
+    "kind": "reference-data--HierarchicalDocumentType:1.0.0",
+    "Key": "HierarchicalDocumentType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HierarchicalDocumentType.1.json",
+    "LastCommitDate": "2024-08-29T11:51:35+00:00"
+  },
+  {
     "kind": "reference-data--HydrocarbonSealType:1.0.0",
     "Key": "HydrocarbonSealType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/HydrocarbonSealType.1.json",
@@ -1485,7 +1491,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2024-07-17T18:53:08+00:00"
+    "LastCommitDate": "2024-08-29T11:51:35+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1845,13 +1851,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2024-07-17T09:41:52+00:00"
+    "LastCommitDate": "2024-08-29T11:51:35+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2024-07-17T09:41:52+00:00"
+    "LastCommitDate": "2024-08-29T11:51:35+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",

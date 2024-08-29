@@ -261,6 +261,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [GravityMagneticDataAcquisitionType.1.0.0](../reference-data/GravityMagneticDataAcquisitionType.1.0.0.md) | allOf | one |  |
 | Included by | [GravityModel.1.0.0](../reference-data/GravityModel.1.0.0.md) | allOf | one |  |
 | Included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one |  |
+| Included by | [HierarchicalDocumentType.1.0.0](../reference-data/HierarchicalDocumentType.1.0.0.md) | allOf | one |  |
 | Included by | [HydrocarbonSealType.1.0.0](../reference-data/HydrocarbonSealType.1.0.0.md) | allOf | one |  |
 | Included by | [IjkCellFace.1.0.0](../reference-data/IjkCellFace.1.0.0.md) | allOf | one |  |
 | Included by | [ImageLightingCondition.1.0.0](../reference-data/ImageLightingCondition.1.0.0.md) | allOf | one |  |

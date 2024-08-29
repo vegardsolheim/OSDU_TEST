@@ -742,7 +742,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Document"></a>
 * **Document**<br>
   (OSDU entity type **Document** in group-type work-product-component) Description: _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--Document](../../E-R/work-product-component/Document.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--Document](../../E-R/work-product-component/Document.1.3.0.md)
 <a name="Document-Store"></a>
 * **Document Store**<br>
   A Document Store is a document-oriented database is designed for storing, retrieving, and managing semi-structured data.
@@ -1334,6 +1334,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Header Key Name**<br>
   (OSDU entity type **HeaderKeyName** in group-type reference-data) Description: _Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--HeaderKeyName](../../E-R/reference-data/HeaderKeyName.1.0.0.md)
+<a name="Hierarchical-Document-Type"></a>
+* **Hierarchical Document Type**<br>
+  (OSDU entity type **HierarchicalDocumentType** in group-type reference-data) Description: _The HierarchicalDocumentType provides a structured taxonomy for categorising document types. This taxonomy adheres to a consistent naming convention of a DISCIPLINE followed by a relevant DocumentType. In the practical implementation it uses a dot-based nomenclature e.g., <DISCIPLINE>.<DocumentType>, allowing a a tree-like hierarchy of the document type to support document classification and search._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--HierarchicalDocumentType](../../E-R/reference-data/HierarchicalDocumentType.1.0.0.md)
 <a name="Hole-Section"></a>
 * **Hole Section**<br>
   (OSDU entity type **HoleSection** in group-type master-data) Description: _A section of a wellbore drilled with a constant bit and/or under-reamer diameter_<br>
