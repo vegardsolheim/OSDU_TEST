@@ -42,6 +42,7 @@ aanwc
 aanwcv
 aapg
 aapi
+aar
 aas
 aasbh
 aasgm
@@ -2136,6 +2137,7 @@ checkshots
 checksum
 chelant
 chemostratigraphic
+chemostratigraphy
 chemosubzone
 chemozone
 cheremshanskian
@@ -3514,6 +3516,7 @@ diacel
 diacell
 diachronous
 diag
+diagenesis
 diagenetic
 diagnstic
 diagrammatic
@@ -5546,6 +5549,7 @@ fpsw
 fptp
 fpu
 fpv
+fpwd
 fpxx
 fq
 fqtd
@@ -6128,6 +6132,7 @@ grav
 gravelpack
 gravelpackinstallationrunotheractivities
 gravimeter
+gravimetry
 gravitymod
 grax
 grba
@@ -6891,6 +6896,7 @@ hspc
 hspm
 hsrh
 hss
+hsse
 hssl
 hssp
 hsss
@@ -7046,6 +7052,7 @@ hyphens
 hypm
 hypmc
 hypopycnal
+hypothesizing
 hypp
 hypq
 hypr
@@ -8460,6 +8467,7 @@ magmatic
 magmatite
 magnetization
 magnetochron
+magnetometry
 magnetostratigraphic
 magnetostratigraphy
 magnetozones
@@ -8917,6 +8925,7 @@ minf
 minilog
 minima
 mininum
+miniplots
 minitron
 miniumum
 minm
@@ -9375,6 +9384,7 @@ mudflat
 mudgradtyp
 mudhse
 mudline
+mudlog
 mudlogger
 mudlogging
 mudmotor
@@ -10249,6 +10259,8 @@ oprtn
 optcwf
 optfrq
 opti
+optimisation
+optimising
 optionally
 opto
 optr
@@ -13895,6 +13907,7 @@ seismic3d
 seismicdomaintype
 seismicstratigraphic
 seismogram
+seismograms
 seismostratigraphic
 selandian
 seld
@@ -15017,6 +15030,7 @@ stpt
 stqfct
 str
 strai
+stratal
 stratiform
 stratigrapher
 stratigraphic
@@ -17004,6 +17018,7 @@ weaklink
 wellbore
 wellbores
 welleye
+wellfile
 wellpath
 wellseal
 wellsite
