@@ -2105,3 +2105,8 @@ Detailed report of changes _after_ [2024-07-19](./_ChangeReports/ChangeReport-20
        additional properties and improved example values in `CementStages[].CementingFluid[].CementAdditives[]`,
        `CementStages[].CementingFluid[]` and additional AnnularLength in
        `CementStages[]`; [details in MigrationGuides](../Guides/MigrationGuides/M25.0/work-product-component--CementJob.1.2.0.md).
+
+
+# Milestone M25.1 Tag v0.28.1
+
+Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-2024-08-30.md).

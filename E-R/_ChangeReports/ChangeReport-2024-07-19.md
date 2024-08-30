@@ -4,10 +4,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 717-cement-job-schema-additions-planned-actual</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2024-07-19T15:24:31+00:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Thomas Gehrmann [InvitedE]|_To be updated manually when publishing to the community repository._|
-|Commit SHA|d91e1eae9d686c3e3810fff2dcaf8525e77a0b50|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2024-07-19T15:24:31+00:00|2024-08-30T07:48:51+00:00|
+|Last changed by|Thomas Gehrmann [InvitedE]|Pierrick Gaudin|
+|Commit SHA|d91e1eae9d686c3e3810fff2dcaf8525e77a0b50|72cf579c224349f1cf5cc8c212096055ddd6f9ec|
 
 
 # `abstract` Schemas
