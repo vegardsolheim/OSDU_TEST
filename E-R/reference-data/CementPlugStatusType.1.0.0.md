@@ -163,6 +163,7 @@ A status attribute of the Cement plug (whether it is installed in place or has s
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementPlugStates[].PlugStatusTypeID | one |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementPlugStates[].PlugStatusTypeID | one |  |
 | Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | CementPlugStates[].PlugStatusTypeID | one |  |
+| Referred to by | [CementJob.1.3.0](../work-product-component/CementJob.1.3.0.md) | CementPlugStates[].PlugStatusTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

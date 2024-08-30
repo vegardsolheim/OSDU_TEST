@@ -2095,6 +2095,13 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2024-07-19](./_ChangeReports/ChangeReport-2024-07-19.md).
 1. **Subsurface**
-   1.   **Geophysics**
-        1.  A **new** [SeismicHorizon.2.0.0](./work-product-component/SeismicHorizon.2.0.0.md) schema added, superseding the previous [SeismicHorizon.1.3.0.](./work-product-component/SeismicHorizon.1.3.0.md) Detailed changes, including **breaking changes**, can be found in the [M25 Migration Guide](../Guides/MigrationGuides/M25.0/work-product-component--SeismicHorizon.1.3.0.md).
-   
+    1. **Geophysics**
+       1. A **new** [SeismicHorizon.2.0.0](./work-product-component/SeismicHorizon.2.0.0.md) schema added, superseding the previous [SeismicHorizon.1.3.0.](./work-product-component/SeismicHorizon.1.3.0.md) Detailed changes, including **breaking changes**, can be found in the [M25 Migration Guide](../Guides/MigrationGuides/M25.0/work-product-component--SeismicHorizon.1.3.0.md).
+2. **Well**
+    1. [master-data--PlannedCementJob:1.4.0](./master-data/PlannedCementJob.1.4.0.md) was extended by `CementingFluid`
+       properties and an additional AnnularLength in
+       CementStages; [details in MigrationGuides](../Guides/MigrationGuides/M25.0/master-data--PlannedCementJob.1.3.0.md).
+    2. [work-product-component--CementJob:1.3.0](./work-product-component/CementJob.1.3.0.md) was extended with
+       additional properties and improved example values in `CementStages[].CementingFluid[].CementAdditives[]`,
+       `CementStages[].CementingFluid[]` and additional AnnularLength in
+       `CementStages[]`; [details in MigrationGuides](../Guides/MigrationGuides/M25.0/work-product-component--CementJob.1.2.0.md).

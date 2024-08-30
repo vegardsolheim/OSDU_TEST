@@ -294,6 +294,12 @@
     "osdu:wks:master-data--PlannedCementJob:1.1.0",
     "osdu:wks:master-data--PlannedCementJob:1.2.0"
   ],
+  "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+    "osdu:wks:master-data--PlannedCementJob:1.0.0",
+    "osdu:wks:master-data--PlannedCementJob:1.1.0",
+    "osdu:wks:master-data--PlannedCementJob:1.2.0",
+    "osdu:wks:master-data--PlannedCementJob:1.3.0"
+  ],
   "osdu:wks:master-data--Play:1.1.0": [
     "osdu:wks:master-data--Play:1.0.0"
   ],
@@ -816,6 +822,11 @@
   "osdu:wks:work-product-component--CementJob:1.2.0": [
     "osdu:wks:work-product-component--CementJob:1.0.0",
     "osdu:wks:work-product-component--CementJob:1.1.0"
+  ],
+  "osdu:wks:work-product-component--CementJob:1.3.0": [
+    "osdu:wks:work-product-component--CementJob:1.0.0",
+    "osdu:wks:work-product-component--CementJob:1.1.0",
+    "osdu:wks:work-product-component--CementJob:1.2.0"
   ],
   "osdu:wks:work-product-component--ColumnBasedTable:1.1.0": [
     "osdu:wks:work-product-component--ColumnBasedTable:1.0.0"

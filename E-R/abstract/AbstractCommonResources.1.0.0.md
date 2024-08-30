@@ -157,6 +157,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | allOf | one |  |
 | Included by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | allOf | one |  |
 | Included by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | allOf | one |  |
+| Included by | [CementJob.1.3.0](../work-product-component/CementJob.1.3.0.md) | allOf | one |  |
 | Included by | [CementJobQuality.1.0.0](../reference-data/CementJobQuality.1.0.0.md) | allOf | one |  |
 | Included by | [CementJobType.1.0.0](../reference-data/CementJobType.1.0.0.md) | allOf | one |  |
 | Included by | [CementMassUnitType.1.0.0](../reference-data/CementMassUnitType.1.0.0.md) | allOf | one |  |
@@ -584,6 +585,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [PlannedCementJob.1.1.0](../master-data/PlannedCementJob.1.1.0.md) | allOf | one |  |
 | Included by | [PlannedCementJob.1.2.0](../master-data/PlannedCementJob.1.2.0.md) | allOf | one |  |
 | Included by | [PlannedCementJob.1.3.0](../master-data/PlannedCementJob.1.3.0.md) | allOf | one |  |
+| Included by | [PlannedCementJob.1.4.0](../master-data/PlannedCementJob.1.4.0.md) | allOf | one |  |
 | Included by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | allOf | one |  |
 | Included by | [PlannedLithology.1.1.0](../work-product-component/PlannedLithology.1.1.0.md) | allOf | one |  |
 | Included by | [PlannedLithology.1.2.0](../work-product-component/PlannedLithology.1.2.0.md) | allOf | one |  |

@@ -15308,7 +15308,7 @@
       }
     ],
     "superseded_by": "master-data--PlannedCementJob.1.1.0",
-    "superseded_by_latest": "master-data--PlannedCementJob.1.3.0"
+    "superseded_by_latest": "master-data--PlannedCementJob.1.4.0"
   },
   "master-data--PlannedCementJob.1.1.0": {
     "dependencies": [
@@ -15413,7 +15413,7 @@
       }
     ],
     "superseded_by": "master-data--PlannedCementJob.1.2.0",
-    "superseded_by_latest": "master-data--PlannedCementJob.1.3.0"
+    "superseded_by_latest": "master-data--PlannedCementJob.1.4.0"
   },
   "master-data--PlannedCementJob.1.2.0": {
     "dependencies": [
@@ -15518,7 +15518,7 @@
       }
     ],
     "superseded_by": "master-data--PlannedCementJob.1.3.0",
-    "superseded_by_latest": "master-data--PlannedCementJob.1.3.0"
+    "superseded_by_latest": "master-data--PlannedCementJob.1.4.0"
   },
   "master-data--PlannedCementJob.1.3.0": {
     "dependencies": [
@@ -15591,6 +15591,139 @@
         "name": "CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
         "targetEntity": "AdditiveType",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
+        "targetEntity": "AdditiveRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PlugTypeID",
+        "targetEntity": "PlugType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreArchitectureID",
+        "targetEntity": "WellboreArchitecture",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementToolTubularComponentID",
+        "targetEntity": "TubularComponent",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementToolTubularComponentID",
+        "targetEntity": "TubularComponent",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "master-data--PlannedCementJob.1.4.0",
+    "superseded_by_latest": "master-data--PlannedCementJob.1.4.0"
+  },
+  "master-data--PlannedCementJob.1.4.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0"
+    ],
+    "entity_name": "PlannedCementJob",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--PlannedCementJob:1.4.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "WellPlanningWellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "JobTypeID",
+        "targetEntity": "CementJobType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WorkStringID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WorkStringID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ContractorID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid.FluidRheologicalModelID",
+        "targetEntity": "FluidRheologicalModelType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+        "targetEntity": "AdditiveType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid.CementAdditives[].AdditiveVendorID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
@@ -42354,7 +42487,7 @@
       }
     ],
     "superseded_by": "work-product-component--CementJob.1.1.0",
-    "superseded_by_latest": "work-product-component--CementJob.1.2.0"
+    "superseded_by_latest": "work-product-component--CementJob.1.3.0"
   },
   "work-product-component--CementJob.1.1.0": {
     "dependencies": [
@@ -42795,7 +42928,7 @@
       }
     ],
     "superseded_by": "work-product-component--CementJob.1.2.0",
-    "superseded_by_latest": "work-product-component--CementJob.1.2.0"
+    "superseded_by_latest": "work-product-component--CementJob.1.3.0"
   },
   "work-product-component--CementJob.1.2.0": {
     "dependencies": [
@@ -43106,6 +43239,454 @@
         "name": "CementStages[].CementingFluid[].CementAdditives[].AdditiveNameID",
         "targetEntity": "FluidAdditiveName",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
+        "targetEntity": "AdditiveType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
+        "targetEntity": "AdditiveRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].CementAdditives[].AdditiveFormulationID",
+        "targetEntity": "FluidAdditiveFormulationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].CementAdditives[].AdditiveAmountUoM",
+        "targetEntity": "FluidAdditiveUnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeConcentrationID",
+        "targetEntity": "FluidAdditiveConcentrationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].CementAdditives[].AdditiveConcentrationUnitOfMeasureID",
+        "targetEntity": "FluidAdditiveConcUnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].CementPumpSchedules[].PlacementMethod",
+        "targetEntity": "CementPlacementMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].CementPumpSchedules[].PumpEquipmentType",
+        "targetEntity": "CementPumpEquipmentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].OriginalMudTypeID",
+        "targetEntity": "MudBaseType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].MixMethod",
+        "targetEntity": "CementSlurryMixMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].PlugManufacturer",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].ExcessVolumeCalcMethodID",
+        "targetEntity": "CementExcessVolCalcMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].SqueezeObjective",
+        "targetEntity": "CementSqueezeObjective",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "LogEvaluation[].LogType",
+        "targetEntity": "CementEvalLogType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "LogEvaluation[].LogID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ShoeTest.ShoeTestTypeID",
+        "targetEntity": "CementShoeTestType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TOCInterpretation.TopOfCementLocateMethodID",
+        "targetEntity": "CementTOCLocateMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementJobRating",
+        "targetEntity": "CementJobQuality",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "work-product-component--CementJob.1.3.0",
+    "superseded_by_latest": "work-product-component--CementJob.1.3.0"
+  },
+  "work-product-component--CementJob.1.3.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "CementJob",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--CementJob:1.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellActivityID",
+        "targetEntity": "WellActivity",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreTubularID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreTubularID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "HoleSectionID",
+        "targetEntity": "HoleSection",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WorkStringID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WorkStringID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "JobTypeID",
+        "targetEntity": "CementJobType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PlannedCementJobID",
+        "targetEntity": "PlannedCementJob",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PumpThroughEquipmentID",
+        "targetEntity": "CementPumpThroughEquipmentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ContractorID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PlugTypeID",
+        "targetEntity": "CementPlugType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PlugBaseSupportTypeID",
+        "targetEntity": "CementPlugBaseSupportType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementPlugStates[].PlugStatusTypeID",
+        "targetEntity": "CementPlugStatusType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SqueezeTypeID",
+        "targetEntity": "CementSqueezeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SqueezeMethodID",
+        "targetEntity": "CementSqueezeMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SqueezeWellboreOpeningID[]",
+        "targetEntity": "WellboreOpening",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementToolTubularComponentID",
+        "targetEntity": "TubularComponent",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementToolTubularComponentID",
+        "targetEntity": "TubularComponent",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementToolTypeID",
+        "targetEntity": "CementToolType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].StageTypeID",
+        "targetEntity": "CementStageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].FluidTypeID",
+        "targetEntity": "CementFluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].MudTypeID",
+        "targetEntity": "CementMudType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].FluidCommercialNameID",
+        "targetEntity": "CementFluidProductName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].FluidSupplier",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].SlurryTypeID",
+        "targetEntity": "CementSlurryType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].SlurryMixMethodID",
+        "targetEntity": "CementSlurryMixMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].ExcessSlurryVolumeMeasureTypeID",
+        "targetEntity": "CementExcessVolCalcMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].FluidRheologicalModelID",
+        "targetEntity": "FluidRheologicalModelType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].Rheometer[].ViscometerTemperatureDirection",
+        "targetEntity": "FluidRheometerTempDirection",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].DensityMethodID",
+        "targetEntity": "FluidDensityMeasurementMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].BaseFluidTypeID",
+        "targetEntity": "FluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].MixFluidTypeID",
+        "targetEntity": "CementMixFluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].DryBlendCementSlurryClassID",
+        "targetEntity": "CementSlurryClass",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].CementMassUnitTypeID",
+        "targetEntity": "CementMassUnitType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].GasFoamTypeID",
+        "targetEntity": "CementGasFoamType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].DensityConstantGasMethodID",
+        "targetEntity": "CementConstantGasMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].CementAdditives[].AdditiveNameID",
+        "targetEntity": "FluidAdditiveName",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementStages[].CementingFluid[].CementAdditives[].AdditiveVendorID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
