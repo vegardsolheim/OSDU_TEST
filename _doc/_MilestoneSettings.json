@@ -1,8 +1,8 @@
 {
-  "NextMilestoneType": "Platform Milestone",
-  "NextMilestoneName": "M25.0",
-  "NextMilestoneTag": "v0.28.0",
-  "LastMilestoneName": "M24.2",
-  "LastMilestoneTag": "v0.27.2",
-  "LastMilestoneDate": "2024-07-19"
+  "NextMilestoneType": "Incremental Milestone",
+  "NextMilestoneName": "M25.1",
+  "NextMilestoneTag": "v0.28.1",
+  "LastMilestoneName": "M25.0",
+  "LastMilestoneTag": "v0.28.0",
+  "LastMilestoneDate": "2024-08-30"
 }
