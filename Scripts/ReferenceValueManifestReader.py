@@ -15,6 +15,8 @@ from Scripts.TypeCatalog import TypeCatalog
 class ReferenceValueManifestReader(object):
     """given a filepath to a reference value manifest, read the workbook and prepare an in-memory table."""
     COL_SEP = '|'
+    __MAX_NO_BYTES_IN_TBL = 100000
+    __MAX_RECORDS_TO_SHOW = 100
 
     def __init__(self, published_proposed_priority: list):
         self.truncated = False
@@ -32,6 +34,7 @@ class ReferenceValueManifestReader(object):
         self.report_path = ''
         self.report_kind = ''
         self.manifest_kind = ''
+        self.__record_size = 0
 
     def read_manifest(self, report_path: str, original_entity: str):
         self.report_path = report_path
@@ -45,6 +48,7 @@ class ReferenceValueManifestReader(object):
         self.__read_manifest_file(original_entity)
 
     def __read_manifest_file(self, original_entity):
+        self.__record_size = 0
         self.truncated = False
         self.__manifest_major = TypeCatalog.manifest_major_for_kind(self.report_kind)
         self.original_entity = original_entity
@@ -76,8 +80,9 @@ class ReferenceValueManifestReader(object):
         for k, v in manifest_record.get(Constants.SYS_DATA, {}).items():
             self.__flatten_manifest_record(record, k, v)
         self.table.append(record)
+        self.__record_size += len(json.dumps(record))
         n += 1
-        if n > 100:
+        if n >= self.__MAX_RECORDS_TO_SHOW or self.__record_size > self.__MAX_NO_BYTES_IN_TBL:
             self.truncated = True
         return n
 
@@ -92,7 +97,7 @@ class ReferenceValueManifestReader(object):
 
         self.table.append(record)
         n += 1
-        if n > 100:
+        if n >= self.__MAX_RECORDS_TO_SHOW:
             self.truncated = True
         return n
 
@@ -109,7 +114,7 @@ class ReferenceValueManifestReader(object):
             self.table.append(i_record)
             n += 1
             i += 1
-            if n > 100:
+            if n >= self.__MAX_RECORDS_TO_SHOW:
                 self.truncated = True
                 break
             if i > 20:
@@ -152,7 +157,7 @@ class ReferenceValueManifestReader(object):
             return f'* The table below shows _flattened_ configuration elements of the first few configurations ' \
                    f'of in total {n_all} configurations.'
 
-        n_shw = min(100, len(self.manifest_records))
+        n_shw = len(self.table)
         wrn = '' if n_shw == n_all else '**is truncated** and shows only '
         alr = 'shows all' if n_shw == n_all else f'{n_shw} of total'
         return f"* The table below {wrn}{alr} {n_all} values in the reference-values repository's manifest."
@@ -204,8 +209,9 @@ class ReferenceValueManifestReader(object):
                 line = self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP
                 ref_records.append(line.replace('{{NAMESPACE}}:reference-data--', ''))  # declutter
             if self.truncated:
-                last.extend(['**_This reference value type contains more than 100 entries and is therefore '
-                           'truncated. See the reference-values repository for the complete list._**', ''])
+                n = len(ref_records)
+                last.extend([f'**_This reference value type contains more than {n} entries and is therefore '
+                             f'truncated. See the reference-values repository for the complete list._**', ''])
             lines.extend(sorted(ref_records, key=str.casefold))
             lines.extend(last)
         return lines
