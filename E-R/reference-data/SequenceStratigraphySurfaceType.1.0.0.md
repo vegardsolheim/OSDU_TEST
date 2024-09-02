@@ -146,7 +146,7 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
 * Link to the full reference value manifest for &rarr; [SequenceStratigraphySurfaceType](../../ReferenceValues/Manifests/reference-data/OPEN/SequenceStratigraphySurfaceType.1.json).
 * Link to the reference value workbook for &rarr; [SequenceStratigraphySurfaceType.1.xlsx](../../ReferenceValues/Published/SequenceStratigraphySurfaceType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SequenceStratigraphySurfaceType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SequenceStratigraphySurfaceType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Abandonment|Abandonment|Abandonment|-|A subaqueous deep water surface representing a significant change in stacking patterns similar to a maximum flood surface, but not particularly influenced by sea level changes or shoreline position. We typically find abandonment surfaces in deep water where major avulsions updip redirect the deposition elsewhere because of a change in gradient, failures on the slope, mass transport deposits, or gravity driven compensational stacking.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|
 |CorrelativeConformity|CorrelativeConformity|Correlative Conformity|-|The depositional surface that correlates to a subaerial unconformity.|Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.|2022-01-14T08:00:22+01:00|

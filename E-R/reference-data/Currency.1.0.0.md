@@ -147,7 +147,7 @@ Used to describe the type of currencies.
 * Link to the full reference value manifest for &rarr; [Currency](../../ReferenceValues/Manifests/reference-data/OPEN/Currency.1.json).
 * Link to the reference value workbook for &rarr; [Currency.1.xlsx](../../ReferenceValues/Published/Currency.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--Currency:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|CurrencyCodeNumericNumber|CurrencySymbolText|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--Currency:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|CurrencyCodeNumericNumber|CurrencySymbolText|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |AFN|AFN|Afghani|-|Currency used in Afghanistan.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|971|؋|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |ALL|ALL|Lek|-|Currency used in Albania.|ISO|List one: Currency, fund and precious metal codes|Published: 2018-08-29 00:00:00|8|L|Workbook Published/Currency.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

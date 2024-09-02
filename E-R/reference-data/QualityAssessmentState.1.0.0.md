@@ -146,7 +146,7 @@ A reference value capturing Quality assessments: Passed, Failed, Error or Uneval
 * Link to the full reference value manifest for &rarr; [QualityAssessmentState](../../ReferenceValues/Manifests/reference-data/FIXED/QualityAssessmentState.1.json).
 * Link to the reference value workbook for &rarr; [QualityAssessmentState.1.xlsx](../../ReferenceValues/Published/QualityAssessmentState.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--QualityAssessmentState:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--QualityAssessmentState:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Error|Error|Error|-|The DataQualityRule is not understandable to produce assessment results.|Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
 |Failed|Failed|Failed|-|The record assessment for DataQualityRule failed.|Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|

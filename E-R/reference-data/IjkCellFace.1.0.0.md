@@ -146,7 +146,7 @@ An enumeration of the face of a cell in an IJK grid.
 * Link to the full reference value manifest for &rarr; [IjkCellFace](../../ReferenceValues/Manifests/reference-data/FIXED/IjkCellFace.1.json).
 * Link to the reference value workbook for &rarr; [IjkCellFace.1.xlsx](../../ReferenceValues/Published/IjkCellFace.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--IjkCellFace:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--IjkCellFace:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |I_MINUS|I_MINUS|I_MINUS|-|The face of the IJK cell (hexahedron) which is on the descending I direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
 |I_PLUS|I_PLUS|I_PLUS|-|The face of the IJK cell (hexahedron) which is on the ascending I direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|

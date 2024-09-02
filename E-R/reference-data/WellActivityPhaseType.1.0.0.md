@@ -146,7 +146,7 @@ Key milestones in a well activity program, usually based on the major sections o
 * Link to the full reference value manifest for &rarr; [WellActivityPhaseType](../../ReferenceValues/Manifests/reference-data/OPEN/WellActivityPhaseType.1.json).
 * Link to the reference value workbook for &rarr; [WellActivityPhaseType.1.xlsx](../../ReferenceValues/Published/WellActivityPhaseType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellActivityPhaseType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellActivityPhaseType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |CLNDSP|CLNDSP|Clean/Displace|-|Includes all activities associated with wellbore clean-out or displacing the well with completion fluid.|OSDU|Workbook Published/WellActivityPhaseType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |COMP|COMP|Completion|-|All activities related to the running and installation of completions. Includes installing equipment, perforating, running sand face completion equipment, stimulating the well, running tubing, running upper and lower completion strings, running and installing equipment from the completion to the well head.|OSDU|Workbook Published/WellActivityPhaseType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

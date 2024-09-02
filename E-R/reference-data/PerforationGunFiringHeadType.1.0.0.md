@@ -146,7 +146,7 @@ The Perforating Gun Firing Head Type used in a perforation interval.
 * Link to the full reference value manifest for &rarr; [PerforationGunFiringHeadType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunFiringHeadType.1.json).
 * Link to the reference value workbook for &rarr; [PerforationGunFiringHeadType.1.xlsx](../../ReferenceValues/Published/PerforationGunFiringHeadType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PerforationGunFiringHeadType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PerforationGunFiringHeadType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |DetonatingBar|DetonatingBar|Detonating Bar|-|Detonating Bar|Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 |Electronic|Electronic|Electronic|-|Electronic|Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|

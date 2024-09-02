@@ -146,7 +146,7 @@ A reservoir trapping mechanism refers to the geological processes and conditions
 * Link to the full reference value manifest for &rarr; [ReservoirTrappingMechanismType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirTrappingMechanismType.1.json).
 * Link to the reference value workbook for &rarr; [ReservoirTrappingMechanismType.1.xlsx](../../ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ReservoirTrappingMechanismType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ReservoirTrappingMechanismType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Combination|Combination|Combination|-|Hydrocarbon trap where the trapping element combines more than one type of trap|OSDU|Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.0.0.xlsx; commit SHA f78f29f9.|2023-12-20T15:07:00+00:00|
 |Stratigraphic|Stratigraphic|Stratigraphic|-|Hydrocarbon trap where the trapping element is controled by depositional, erosional, or diagenetic configuration of reservoir and/or sealing units|OSDU|Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.0.0.xlsx; commit SHA f78f29f9.|2023-12-20T15:07:00+00:00|

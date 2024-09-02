@@ -146,7 +146,7 @@ The Perforating Gun Category used in a perforation interval.
 * Link to the full reference value manifest for &rarr; [PerforationGunCarrierCategory](../../ReferenceValues/Manifests/reference-data/FIXED/PerforationGunCarrierCategory.1.json).
 * Link to the reference value workbook for &rarr; [PerforationGunCarrierCategory.1.xlsx](../../ReferenceValues/Published/PerforationGunCarrierCategory.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PerforationGunCarrierCategory:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PerforationGunCarrierCategory:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Expendable|Expendable|Expendable|-|Expendable or non-retrievable guns have charges that are exposed to well fluids and pressures run on a strip or link carrier. When the gun is fired, the charges and mounting assembly are left as debris in the hole (Expendable).|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 |Retrievable|Retrievable|Retrievable|-|Exposed or hollow carrier perforation gun carrier which can be retrieved to surface after firing.|Workbook Published/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|

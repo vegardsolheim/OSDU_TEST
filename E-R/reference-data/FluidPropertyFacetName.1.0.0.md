@@ -146,7 +146,7 @@ Reference list of facet names, includes items such as such as  Minimum, Maximum 
 * Link to the full reference value manifest for &rarr; [FluidPropertyFacetName](../../ReferenceValues/Manifests/reference-data/OPEN/FluidPropertyFacetName.1.json).
 * Link to the reference value workbook for &rarr; [FluidPropertyFacetName.1.xlsx](../../ReferenceValues/Published/FluidPropertyFacetName.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FluidPropertyFacetName:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FluidPropertyFacetName:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Average|Average|Average|-|The average value of the property measured over the period of time or depth|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Estimated|Estimated|Estimated|-|The estimated value of the property|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

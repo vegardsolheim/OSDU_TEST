@@ -148,7 +148,7 @@ Specifies the types of components that can be used in a tubular string. These ar
 * Link to the full reference value manifest for &rarr; [TubularComponentType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentType.1.json).
 * Link to the reference value workbook for &rarr; [TubularComponentType.1.xlsx](../../ReferenceValues/Published/TubularComponentType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TubularComponentType:`|Code|Name|Alias|Description|SectionTypeID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--TubularComponentType:`|Code|Name|NameAlias|Description|SectionTypeID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |AdjustableUnion|AdjustableUnion|Adjustable Union|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
 |Anchor-Catcher|Anchor-Catcher|Anchor/Catcher|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|

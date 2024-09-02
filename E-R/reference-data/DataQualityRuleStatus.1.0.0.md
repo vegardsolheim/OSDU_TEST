@@ -146,7 +146,7 @@ The status of a DataQualityRule in assessments controlling whether or not the ru
 * Link to the full reference value manifest for &rarr; [DataQualityRuleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/DataQualityRuleStatus.1.json).
 * Link to the reference value workbook for &rarr; [DataQualityRuleStatus.1.xlsx](../../ReferenceValues/Published/DataQualityRuleStatus.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DataQualityRuleStatus:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DataQualityRuleStatus:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Active|Active|Active|-|DataQualityRule is evaluated, and the assessment result contributes to the quality score calculation.|Workbook ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
 |Development|Development|Development|-|DataQualityRule is in development.|Workbook ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|

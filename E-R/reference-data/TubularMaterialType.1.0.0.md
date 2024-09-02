@@ -148,7 +148,7 @@ The general or specific description of the material used to make tubular goods (
 * Link to the full reference value manifest for &rarr; [TubularMaterialType](../../ReferenceValues/Manifests/reference-data/OPEN/TubularMaterialType.1.json).
 * Link to the reference value workbook for &rarr; [TubularMaterialType.1.xlsx](../../ReferenceValues/Published/TubularMaterialType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TubularMaterialType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--TubularMaterialType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |13Cr1Ni|13Cr1Ni|13Cr1Ni|-|Tubular Component made from &#x27;13Cr1Ni&#x27; based material|OSDU|Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ebdea8cf.|2023-11-30T06:46:39+00:00|
 |13CrL80Casing%26Tubing|13CrL80Casing&amp;Tubing|13CrL80 Casing &amp; Tubing|-|Tubular Component made from &#x27;13CrL80Casing&amp;Tubing&#x27; based material|OSDU|Workbook ReferenceValues/Published/TubularMaterialType.1.0.0.xlsx; commit SHA ebdea8cf.|2023-11-30T06:46:39+00:00|

@@ -146,7 +146,7 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
 * Link to the full reference value manifest for &rarr; [PerforationGunChargeSize](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunChargeSize.1.json).
 * Link to the reference value workbook for &rarr; [PerforationGunChargeSize.1.xlsx](../../ReferenceValues/Published/PerforationGunChargeSize.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PerforationGunChargeSize:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PerforationGunChargeSize:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |1-gm|1-gm|1|-|1 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 |10-gm|10-gm|10|-|10 gm|Workbook Published/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|

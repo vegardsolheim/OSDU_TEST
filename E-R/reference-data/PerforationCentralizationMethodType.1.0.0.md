@@ -146,7 +146,7 @@ The Perforating Gun Centralization Method Type used in a perforation interval.
 * Link to the full reference value manifest for &rarr; [PerforationCentralizationMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationCentralizationMethodType.1.json).
 * Link to the reference value workbook for &rarr; [PerforationCentralizationMethodType.1.xlsx](../../ReferenceValues/Published/PerforationCentralizationMethodType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PerforationCentralizationMethodType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PerforationCentralizationMethodType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |FinnedSub|FinnedSub|Finned Sub|-|Finned Sub and Rings|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 |MechanicalBowSpringCentralizer|MechanicalBowSpringCentralizer|Mechanical Bow Spring Centralizer|-|Mechanical Bow Spring Centralizer|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|

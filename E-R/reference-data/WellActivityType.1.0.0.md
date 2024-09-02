@@ -146,7 +146,7 @@ The type of well activity being conducted.
 * Link to the full reference value manifest for &rarr; [WellActivityType](../../ReferenceValues/Manifests/reference-data/FIXED/WellActivityType.1.json).
 * Link to the reference value workbook for &rarr; [WellActivityType.1.xlsx](../../ReferenceValues/Published/WellActivityType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellActivityType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellActivityType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |completion|completion|Completion|-|Completion is a series of processes performed on a well in order to prepare it for production. Can include conditioning the hole, running and cementing of the production casing and/or tieback of liners, running the completions string, perforation and installing the completions equipment, and testing the wellhead.|OSDU|Workbook Published/WellActivityType.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
 |construction|construction|Construction|-|Includes all activities that are not considered wellbore operations (e.g., overdriving a caisson, spud can inspection, BOP verification, rig commissioning, rig modifications, rig stacks, subsea installations, manifold and jumper installations, pad construction etc).|OSDU|Workbook Published/WellActivityType.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|

@@ -146,7 +146,7 @@ A reference list containing the different types of sampling points. It refers to
 * Link to the full reference value manifest for &rarr; [SamplingPointType](../../ReferenceValues/Manifests/reference-data/OPEN/SamplingPointType.1.json).
 * Link to the reference value workbook for &rarr; [SamplingPointType.1.xlsx](../../ReferenceValues/Published/SamplingPointType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SamplingPointType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SamplingPointType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |FlowPort|FlowPort|Flow Port|-|This defines a conduit from an equipment within a facility from which fluid samples can be acquired. This is only used in conjunction with WellheadSampleAcquisition, SeparatorSampleAcquisition, FacilitySampleAcquisition|FlowPort|OpenGroup|PRODML|Evergreen|Workbook Published/SamplingPointType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |Valve|Valve|Valve|-|This references a device used in controlling the flow of fluid through an equipment. This is only used in conjunction with WellheadSampleAcquisition, SeparatorSampleAcquisition, FacilitySampleAcquisition.|Valve|OpenGroup|PRODML|Evergreen|Workbook Published/SamplingPointType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|

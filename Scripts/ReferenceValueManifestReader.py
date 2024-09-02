@@ -59,7 +59,7 @@ class ReferenceValueManifestReader(object):
         self.manifest_records = []
         self.entity_name = Constants.entity_name_from_entity_version(original_entity)
         id_name = f'`id` with prefix `namespace:reference-data--{self.entity_name}:`'
-        self.headers = [id_name, 'Code', 'Name', 'Alias', 'Description']
+        self.headers = [id_name, 'Code', 'Name', 'NameAlias', 'Description']
         if os.path.isfile(self.file_path):
             manifest = Utility.load_json(self.file_path)
             self.manifest_records = manifest.get(Constants.MANIFEST_REF_DATA)
@@ -239,7 +239,7 @@ class ReferenceValueManifestReader(object):
         return elements
 
     def __add_table_header(self) -> list:
-        lines = [ '', self.COL_SEP + self.COL_SEP.join(self.headers) + self.COL_SEP]
+        lines = ['', self.COL_SEP + self.COL_SEP.join(self.headers) + self.COL_SEP]
         sep = ['-----' for _ in range(len(self.headers))]
         lines.append(self.COL_SEP + self.COL_SEP.join(sep) + self.COL_SEP)
         return lines

@@ -146,7 +146,7 @@ This provides information about the type of the origin of the sample. It can be 
 * Link to the full reference value manifest for &rarr; [SampleOriginType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleOriginType.1.json).
 * Link to the reference value workbook for &rarr; [SampleOriginType.1.xlsx](../../ReferenceValues/Published/SampleOriginType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SampleOriginType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SampleOriginType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Commingled|Commingled|Commingled|-|This describes samples which are obtained from the commingling of production streams from multiple reservoirs|Commingled|OpenGroup|Workbook Published/SampleOriginType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |Recombined|Recombined|Recombined|-|This describes samples that are created through a recombination process involving 2 or more samples.|Recombined|OpenGroup|Workbook Published/SampleOriginType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|

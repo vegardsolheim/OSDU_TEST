@@ -136,7 +136,7 @@ The Project life cycle state from planning to completion.
 * Link to the full reference value manifest for &rarr; [ProjectStateType](../../ReferenceValues/Manifests/reference-data/LOCAL/ProjectStateType.1.json).
 * Link to the reference value workbook for &rarr; [ProjectStateType.1.xlsx](../../ReferenceValues/Published/ProjectStateType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ProjectStateType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ProjectStateType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Demob|Demob|Demobilization|-|Project goals completed or terminated and execution components getting removed.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|
 |Exec|Exec|Execution|-|Project underway.|Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.|2020-09-29T12:40:17-04:00|

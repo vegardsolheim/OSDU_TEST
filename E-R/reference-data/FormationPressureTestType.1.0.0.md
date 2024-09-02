@@ -146,7 +146,7 @@ FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Of
 * Link to the full reference value manifest for &rarr; [FormationPressureTestType](../../ReferenceValues/Manifests/reference-data/OPEN/FormationPressureTestType.1.json).
 * Link to the reference value workbook for &rarr; [FormationPressureTestType.1.xlsx](../../ReferenceValues/Published/FormationPressureTestType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FormationPressureTestType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FormationPressureTestType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |FIT|FIT|Formation Integrity Test|-|Standard Formation Integrity Test|OSDU|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |LFIT|LFIT|Leaky Formation Integrity/Leak Off Test|-|Leaky Formation Integrity/Leak Off Test|Shell|Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

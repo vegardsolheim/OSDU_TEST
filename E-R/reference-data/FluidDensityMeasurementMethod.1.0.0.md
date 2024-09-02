@@ -146,12 +146,12 @@ Fluid density measurement methods whether downhole or surface, automatic or manu
 * Link to the full reference value manifest for &rarr; [FluidDensityMeasurementMethod](../../ReferenceValues/Manifests/reference-data/LOCAL/FluidDensityMeasurementMethod.1.json).
 * Link to the reference value workbook for &rarr; [FluidDensityMeasurementMethod.1.xlsx](../../ReferenceValues/Published/FluidDensityMeasurementMethod.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FluidDensityMeasurementMethod:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|DownholeDensitometer|DownholeDensitometer|Downhole Densitometer|-|Downhole Densitometer|OSDU|Workbook Published/FluidDensityMeasurementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
-|MixingTubDensitometer|MixingTubDensitometer|Mixing Tub Densitometer|-|Mixing Tub Densitometer|OSDU|Workbook Published/FluidDensityMeasurementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
-|NonPressurizedMudBalance|NonPressurizedMudBalance|Non-Pressurized Mud Balance|-|Non-Pressurized Mud Balance|OSDU|Workbook Published/FluidDensityMeasurementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Mud&nbsp;Balance"<br>&nbsp;&nbsp;}<br>]|
-|PressurizedMudBalance|PressurizedMudBalance|Pressurized Mud Balance|-|Pressurized Mud Balance|OSDU|Workbook Published/FluidDensityMeasurementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|-|
+|`id` with prefix `namespace:reference-data--FluidDensityMeasurementMethod:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|DownholeDensitometer|DownholeDensitometer|Downhole Densitometer|-|Downhole Densitometer|OSDU|Workbook Published/FluidDensityMeasurementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|MixingTubDensitometer|MixingTubDensitometer|Mixing Tub Densitometer|-|Mixing Tub Densitometer|OSDU|Workbook Published/FluidDensityMeasurementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|NonPressurizedMudBalance|NonPressurizedMudBalance|Non-Pressurized Mud Balance|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Mud&nbsp;Balance"<br>&nbsp;&nbsp;}<br>]|Non-Pressurized Mud Balance|OSDU|Workbook Published/FluidDensityMeasurementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|PressurizedMudBalance|PressurizedMudBalance|Pressurized Mud Balance|-|Pressurized Mud Balance|OSDU|Workbook Published/FluidDensityMeasurementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

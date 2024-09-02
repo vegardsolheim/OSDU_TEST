@@ -136,7 +136,7 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 * Link to the full reference value manifest for &rarr; [ExistenceKind](../../ReferenceValues/Manifests/reference-data/OPEN/ExistenceKind.1.json).
 * Link to the reference value workbook for &rarr; [ExistenceKind.1.xlsx](../../ReferenceValues/Published/ExistenceKind.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ExistenceKind:`|Code|Name|Alias|Description|AttributionAuthority|Comment|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ExistenceKind:`|Code|Name|NameAlias|Description|AttributionAuthority|Comment|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Actual|Actual|Actual|-|The data describes a concrete, real implementation currently setup on field.|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Inactive|Inactive|Inactive|-|The data described are no longer active.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

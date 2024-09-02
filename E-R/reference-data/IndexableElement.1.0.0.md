@@ -146,7 +146,7 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
 * Link to the full reference value manifest for &rarr; [IndexableElement](../../ReferenceValues/Manifests/reference-data/FIXED/IndexableElement.1.json).
 * Link to the reference value workbook for &rarr; [IndexableElement.1.xlsx](../../ReferenceValues/Published/IndexableElement.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--IndexableElement:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--IndexableElement:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |cells|cells|cells|-|Allows to select representation&#x27;s cells|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 |column%20edges|column edges|column edges|-|Allows to select representation&#x27;s column edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|

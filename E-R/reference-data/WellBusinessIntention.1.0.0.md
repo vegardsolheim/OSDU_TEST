@@ -146,7 +146,7 @@ Business Intention [Well Business Intention] is the general purpose for which re
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellBusinessIntention](../../ReferenceValues/Manifests/reference-data/OPEN/WellBusinessIntention.1.json).
 
-|`id` with prefix `namespace:reference-data--WellBusinessIntention:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellBusinessIntention:`|Code|Name|NameAlias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Appraise|Appraise|Appraise|-|A Business Intention of Appraise refers to a well drilled into a formation shown to be potentially productive by an earlier well and is used to obtain more information about the reservoir.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:46:21+00:00|
 |Develop|Develop|Develop|-|A Business Intention of Develop refers to a well drilled into an area or zone already proven to be productive, in order to assist in the recovery of hydrocarbons. This includes service wells.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:46:21+00:00|

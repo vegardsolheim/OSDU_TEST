@@ -147,7 +147,7 @@ The lower level of the hierarchy in organising sample analysis data for the purp
 * Link to the full reference value manifest for &rarr; [SampleAnalysisSubFamily](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.json).
 * Link to the reference value workbook for &rarr; [SampleAnalysisSubFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SampleAnalysisSubFamily:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SampleAnalysisSubFamily:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Amott%252DHarvey|Amott%2DHarvey|Amott-Harvey|-|Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbibition of the two fluids|Workbook Published/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |Amott%252DUSBM|Amott%2DUSBM|Amott-USBM|-|Experiment which measures the interaction between two fluids and the rock sample surface by utilising the ratio of drainage to imbibition capillary pressure curves.|Workbook Published/SampleAnalysisSubFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|

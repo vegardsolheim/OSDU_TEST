@@ -149,7 +149,7 @@ Any additive added to any fluid defined as part of the cement job.
 * Link to the full reference value manifest for &rarr; [FluidAdditiveName](../../ReferenceValues/Manifests/reference-data/LOCAL/FluidAdditiveName.1.json).
 * Link to the reference value workbook for &rarr; [FluidAdditiveName.1.xlsx](../../ReferenceValues/Published/FluidAdditiveName.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FluidAdditiveName:`|Code|Name|Alias|Description|AdditiveRoleID|AdditiveTypeID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FluidAdditiveName:`|Code|Name|NameAlias|Description|AdditiveRoleID|AdditiveTypeID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |A-3L|A-3L|A-3L|-|A-3L|AdditiveRole:Energizer:|AdditiveType:Alcohol:|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
 |A-5|A-5|A-5|-|A-5|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|

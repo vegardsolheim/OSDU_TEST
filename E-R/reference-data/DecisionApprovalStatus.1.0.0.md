@@ -146,11 +146,11 @@ The technical approval level for decisions, e.g., Peer Review, Discipline Expert
 * Link to the full reference value manifest for &rarr; [DecisionApprovalStatus](../../ReferenceValues/Manifests/reference-data/OPEN/DecisionApprovalStatus.1.json).
 * Link to the reference value workbook for &rarr; [DecisionApprovalStatus.1.xlsx](../../ReferenceValues/Authoring/DecisionApprovalStatus.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DecisionApprovalStatus:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|ApprovedWithChanges|ApprovedWithChanges|Approved with changes|-|The decision was made to move forward with some modifications required beforehand|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"AC"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA 13c91487.|2024-02-01T07:32:30+00:00|
-|Approved|Approved|Approved|-|The decision was made to move forward|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"App"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA 13c91487.|2024-02-01T07:32:30+00:00|
-|Rejected|Rejected|Rejected|-|The decision was made to pause or stop|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Reject"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA 13c91487.|2024-02-01T07:32:30+00:00|
+|`id` with prefix `namespace:reference-data--DecisionApprovalStatus:`|Code|Name|NameAlias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|ApprovedWithChanges|ApprovedWithChanges|Approved with changes|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"AC"<br>&nbsp;&nbsp;}<br>]|The decision was made to move forward with some modifications required beforehand|Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA 13c91487.|2024-02-01T07:32:30+00:00|
+|Approved|Approved|Approved|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"App"<br>&nbsp;&nbsp;}<br>]|The decision was made to move forward|Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA 13c91487.|2024-02-01T07:32:30+00:00|
+|Rejected|Rejected|Rejected|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Reject"<br>&nbsp;&nbsp;}<br>]|The decision was made to pause or stop|Workbook ReferenceValues/Authoring/DecisionApprovalStatus.1.0.0.xlsx; commit SHA 13c91487.|2024-02-01T07:32:30+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

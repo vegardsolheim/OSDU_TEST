@@ -147,7 +147,7 @@ Condition [Well Condition] is the operational state of a well component relative
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellCondition](../../ReferenceValues/Manifests/reference-data/OPEN/WellCondition.1.json).
 
-|`id` with prefix `namespace:reference-data--WellCondition:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellCondition:`|Code|Name|NameAlias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Active|Active|Active|-|The Active Condition describes a well or component that is fulfilling its Role.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:52:32+00:00|
 |Inactive.Abandoned|Inactive.Abandoned|Abandoned|-|The well or component is permanently incapable of fulfilling its Role.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:52:32+00:00|

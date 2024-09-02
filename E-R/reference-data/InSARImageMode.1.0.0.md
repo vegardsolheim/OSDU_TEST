@@ -146,7 +146,7 @@ The reference value type defining the radar imaging mode utilised for image acqu
 * Link to the full reference value manifest for &rarr; [InSARImageMode](../../ReferenceValues/Manifests/reference-data/LOCAL/InSARImageMode.1.json).
 * Link to the reference value workbook for &rarr; [InSARImageMode.1.xlsx](../../ReferenceValues/Published/InSARImageMode.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--InSARImageMode:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--InSARImageMode:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |ScanSAR|ScanSAR|ScanSAR|-|An imaging mode which collects adjacent, slightly overlapping coverage at different ranges and then processes these into one image or scene. Typically low resolution and wide image area.|OSDU|Workbook Published/InSARImageMode.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 |Spotlight|Spotlight|Spotlight|-|An imaging mode where the he radar beam is steered to increase the illumination time over the required scene area. Typically high resolution and smaller image area.|OSDU|Workbook Published/InSARImageMode.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|

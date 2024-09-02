@@ -136,7 +136,7 @@ Mathematical form of velocity interpolation between discretely sample nodes, suc
 * Link to the full reference value manifest for &rarr; [InterpolationMethod](../../ReferenceValues/Manifests/reference-data/OPEN/InterpolationMethod.1.json).
 * Link to the reference value workbook for &rarr; [InterpolationMethod.1.xlsx](../../ReferenceValues/Published/InterpolationMethod.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--InterpolationMethod:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--InterpolationMethod:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |BicubicSpline|BicubicSpline|Bicubic Spline|-|Double Surface based interpolation piecewise defined from 3rd degrees polynomials.|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 |ConstantVerticallyDown|ConstantVerticallyDown|Constant Vertically Down|-|Same constant applied vertically, Downward|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|

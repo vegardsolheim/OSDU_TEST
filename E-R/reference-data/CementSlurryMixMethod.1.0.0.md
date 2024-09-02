@@ -146,10 +146,10 @@ The method used to mix the Cement Slurry.
 * Link to the full reference value manifest for &rarr; [CementSlurryMixMethod](../../ReferenceValues/Manifests/reference-data/OPEN/CementSlurryMixMethod.1.json).
 * Link to the reference value workbook for &rarr; [CementSlurryMixMethod.1.xlsx](../../ReferenceValues/Published/CementSlurryMixMethod.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementSlurryMixMethod:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Batch|Batch|Batch|-|Slurry pre-made prior to job|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pre-Mix"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/CementSlurryMixMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|OnTheFly|OnTheFly|On The Fly|-|Slurry made up during the job|-|OSDU|Workbook Published/CementSlurryMixMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|`id` with prefix `namespace:reference-data--CementSlurryMixMethod:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Batch|Batch|Batch|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Pre-Mix"<br>&nbsp;&nbsp;}<br>]|Slurry pre-made prior to job|OSDU|Workbook Published/CementSlurryMixMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|OnTheFly|OnTheFly|On The Fly|-|Slurry made up during the job|OSDU|Workbook Published/CementSlurryMixMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

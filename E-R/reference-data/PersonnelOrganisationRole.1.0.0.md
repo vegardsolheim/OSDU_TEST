@@ -146,7 +146,7 @@ Type of Organisational Role that a person can perform
 * Link to the full reference value manifest for &rarr; [PersonnelOrganisationRole](../../ReferenceValues/Manifests/reference-data/FIXED/PersonnelOrganisationRole.1.json).
 * Link to the reference value workbook for &rarr; [PersonnelOrganisationRole.1.xlsx](../../ReferenceValues/Published/PersonnelOrganisationRole.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PersonnelOrganisationRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PersonnelOrganisationRole:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |operator|operator|Operator|-|Personnel working for the operating company that the well is being drilled for|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |regulatory|regulatory|Regulatory|-|Personnel from a government/regulatory authority|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|

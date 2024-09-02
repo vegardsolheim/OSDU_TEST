@@ -146,7 +146,7 @@ The Perforating Gun Carrier Type  used in a perforation interval.
 * Link to the full reference value manifest for &rarr; [PerforationGunCarrierType](../../ReferenceValues/Manifests/reference-data/FIXED/PerforationGunCarrierType.1.json).
 * Link to the reference value workbook for &rarr; [PerforationGunCarrierType.1.xlsx](../../ReferenceValues/Published/PerforationGunCarrierType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PerforationGunCarrierType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PerforationGunCarrierType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Exposed-Strip|Exposed-Strip|Exposed (Strip)|-|Exposed gun systems with the individual shaped charges sealed in pressure-tight protective capsules mounted on a carrier strip or links that are exposed to the well environment.|Workbook Published/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 |HollowCarrier|HollowCarrier|HollowCarrier|-|A perforating gun, consisting of a loading tube and shaped charges. The shaped charges are housed inside a metal tube or pipe known as a carrier. The carrier protects the charges against well fluids.|Workbook Published/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|

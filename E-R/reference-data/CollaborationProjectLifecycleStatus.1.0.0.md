@@ -147,7 +147,7 @@ The well-known lifecycle states for a CollaborationProject.
 * Link to the full reference value manifest for &rarr; [CollaborationProjectLifecycleStatus](../../ReferenceValues/Manifests/reference-data/OPEN/CollaborationProjectLifecycleStatus.1.json).
 * Link to the reference value workbook for &rarr; [CollaborationProjectLifecycleStatus.1.xlsx](../../ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CollaborationProjectLifecycleStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CollaborationProjectLifecycleStatus:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Closed|Closed|Closed|-|Collaboration Project is closed for contribution and publishing.|OSDU|Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.0.0.xlsx; commit SHA f6bedaaa.|2023-12-14T10:04:34+00:00|
 |Created|Created|Created|-|Collaboration Project has been created but not Opened for contribution.|OSDU|Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.0.0.xlsx; commit SHA f6bedaaa.|2023-12-14T10:04:34+00:00|

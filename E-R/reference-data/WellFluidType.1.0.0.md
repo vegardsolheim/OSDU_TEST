@@ -146,7 +146,7 @@ Type of drilling or completions fluid.
 * Link to the full reference value manifest for &rarr; [WellFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/WellFluidType.1.json).
 * Link to the reference value workbook for &rarr; [WellFluidType.1.xlsx](../../ReferenceValues/Published/WellFluidType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellFluidType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellFluidType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |BopFluid|BopFluid|BopFluid|-|BOP Fluid|IPTGlobal|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
 |CompletionBrineCaBr2|CompletionBrineCaBr2|Completion Brine CaBr2|-|Completion Brine CaBr2|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|

@@ -147,7 +147,7 @@ A mud-additive with a unique signature or traceability to help understand mud-mo
 * Link to the full reference value manifest for &rarr; [MudTracerType](../../ReferenceValues/Manifests/reference-data/OPEN/MudTracerType.1.json).
 * Link to the reference value workbook for &rarr; [MudTracerType.1.xlsx](../../ReferenceValues/Published/MudTracerType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--MudTracerType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--MudTracerType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |ChemicalTracer|ChemicalTracer|Chemical tracer|-|A substance used to track the flow path of a fluid.|from PPDM Association|Additive_Role|2022-10-11|Workbook ReferenceValues/Published/MudTracerType.1.0.1.xlsx; commit SHA 835512d4.|2024-01-11T09:22:27+00:00|
 |DiagnosticTracer|DiagnosticTracer|Diagnostic tracer|-|A substance added to a fluid to enable the remote detection of the fluid location or flow path.|from PPDM Association|Additive_Role|2022-10-11|Workbook ReferenceValues/Published/MudTracerType.1.0.1.xlsx; commit SHA 835512d4.|2024-01-11T09:22:27+00:00|

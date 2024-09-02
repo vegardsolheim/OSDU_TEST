@@ -150,7 +150,7 @@ The reference values for risk sub-categories following the WITSML standard.
 * Link to the full reference value manifest for &rarr; [RiskSubCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskSubCategory.1.json).
 * Link to the reference value workbook for &rarr; [RiskSubCategory.1.xlsx](../../ReferenceValues/Published/RiskSubCategory.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--RiskSubCategory:`|Code|Name|Alias|Description|RiskCategoryID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--RiskSubCategory:`|Code|Name|NameAlias|Description|RiskCategoryID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |AbnormalTendencyChanges|AbnormalTendencyChanges|Abnormal Tendency Changes|-|Use to categorize a risk as related to abnormal tendency changes|RiskCategory:Other:|WITSML|Workbook ReferenceValues/Published/RiskSubCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |Asset|Asset|Asset|-|Use to categorize a risk as related to asset|RiskCategory:Other:|WITSML|Workbook ReferenceValues/Published/RiskSubCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|

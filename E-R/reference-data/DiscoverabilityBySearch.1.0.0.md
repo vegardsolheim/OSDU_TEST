@@ -147,7 +147,7 @@ The enumeration of different levels of query discoverability from simple queries
 * Link to the full reference value manifest for &rarr; [DiscoverabilityBySearch](../../ReferenceValues/Manifests/reference-data/FIXED/DiscoverabilityBySearch.1.json).
 * Link to the reference value workbook for &rarr; [DiscoverabilityBySearch.1.xlsx](../../ReferenceValues/Published/DiscoverabilityBySearch.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DiscoverabilityBySearch:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DiscoverabilityBySearch:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |None|None|None|-|The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#default-1.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
 |QueryFlattened|QueryFlattened|Query Flattened|-|The property in context is located in an object inside an array, which is indexed as flattened&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#flattened-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|

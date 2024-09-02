@@ -150,7 +150,7 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
 * Link to the full reference value manifest for &rarr; [ActivityCode](../../ReferenceValues/Manifests/reference-data/OPEN/ActivityCode.1.json).
 * Link to the reference value workbook for &rarr; [ActivityCode.1.xlsx](../../ReferenceValues/Published/ActivityCode.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ActivityCode:`|Code|Name|Alias|Description|ActivityLevelID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ActivityCode:`|Code|Name|NameAlias|Description|ActivityLevelID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |adfl_cnds_cw_wcic|adfl_cnds_cw_wcic|Analyse and design field location|-|Analyse and design field location; level: L4|ActivityLevel:L4:|SLB|Workbook ReferenceValues/Published/ActivityCode.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |cas_cs_cw_wcic|cas_cs_cw_wcic|Case section|-|Case section; level: L4|ActivityLevel:L4:|SLB|Workbook ReferenceValues/Published/ActivityCode.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|

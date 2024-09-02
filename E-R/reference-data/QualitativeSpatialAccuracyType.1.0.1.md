@@ -136,7 +136,7 @@ The level of confidence that the spatial feature is correctly located.
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [QualitativeSpatialAccuracyType](../../ReferenceValues/Manifests/reference-data/OPEN/QualitativeSpatialAccuracyType.1.json).
 
-|`id` with prefix `namespace:reference-data--QualitativeSpatialAccuracyType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--QualitativeSpatialAccuracyType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Assumed|Assumed|Assumed|-|The location is probably correct but has not been validated by independent data.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:38:01+00:00|
 |Confirmed|Confirmed|Confirmed|-|The location is validated directly by a trusted survey.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:38:01+00:00|

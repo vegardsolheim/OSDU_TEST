@@ -161,7 +161,7 @@ ChronoStratigraphicScheme defines a scheme, which groups ChronoStratigraphy reco
 * Link to the full reference value manifest for &rarr; [ChronoStratigraphicScheme](../../ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphicScheme.1.json).
 * Link to the reference value workbook for &rarr; [ChronoStratigraphicScheme.1.xlsx](../../ReferenceValues/Published/ChronoStratigraphicScheme.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ChronoStratigraphicScheme:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ChronoStratigraphicScheme:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |GTS2012|GTS2012|GTS 2012|-|A scheme based on The Geologic Time Scale 2012 by Felix Gradstein, J.G. Ogg, Mark D. Schmitz, Gabi M. Ogg.|-|Felix Gradstein, J.G. Ogg, Mark D. Schmitz, Gabi M. Ogg; The Geologic Time Scale 2012; ISBN: 9780444594259; eBook ISBN: 9780444594488|2012|Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.0.0.xlsx; commit SHA 27f42149.|2023-07-28T15:16:38+00:00|
 |GTS2016|GTS2016|GTS 2016|-|A scheme based on A Concise Geologic Time Scale 2016 by J.G. Ogg, Gabi M. Ogg, Felix Gradstein.|-|J.G. Ogg, Gabi M. Ogg, Felix Gradstein;  A Concise Geologic Time Scale 2016; ISBN: 9780444637710 eBook ISBN: 9780444594686|2016|Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.0.0.xlsx; commit SHA 27f42149.|2023-07-28T15:16:38+00:00|

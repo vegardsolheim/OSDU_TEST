@@ -136,7 +136,7 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 * Link to the full reference value manifest for &rarr; [SeismicTraceDataDimensionalityType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicTraceDataDimensionalityType.1.json).
 * Link to the reference value workbook for &rarr; [SeismicTraceDataDimensionalityType.1.xlsx](../../ReferenceValues/Published/SeismicTraceDataDimensionalityType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SeismicTraceDataDimensionalityType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SeismicTraceDataDimensionalityType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |1D|1D|1D|-|Trace dataset represents a single depth point (e.g. seismogram)|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|
 |2D|2D|2D|-|Trace dataset represents depth points along a line (e.g. section)|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|

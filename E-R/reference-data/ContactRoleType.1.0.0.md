@@ -146,7 +146,7 @@ Role of the contact within the associated organisation, such as Account owner, S
 * Link to the full reference value manifest for &rarr; [ContactRoleType](../../ReferenceValues/Manifests/reference-data/OPEN/ContactRoleType.1.json).
 * Link to the reference value workbook for &rarr; [ContactRoleType.1.xlsx](../../ReferenceValues/Published/ContactRoleType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ContactRoleType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ContactRoleType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |AccountOwner|AccountOwner|Account Owner|-|The owner of the Account|Workbook Published/ContactRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |ClientRepresentative|ClientRepresentative|Client Representative|-|The client representative associated with the operation|Workbook Published/ContactRoleType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

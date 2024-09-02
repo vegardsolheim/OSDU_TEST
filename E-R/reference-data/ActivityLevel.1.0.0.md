@@ -146,7 +146,7 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 * Link to the full reference value manifest for &rarr; [ActivityLevel](../../ReferenceValues/Manifests/reference-data/FIXED/ActivityLevel.1.json).
 * Link to the reference value workbook for &rarr; [ActivityLevel.1.xlsx](../../ReferenceValues/Published/ActivityLevel.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ActivityLevel:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ActivityLevel:`|Code|Name|NameAlias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |L10|L10|L10|-|Spare4|SLB|L10|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |L1|L1|L1|-|Value Stream|SLB|L1|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

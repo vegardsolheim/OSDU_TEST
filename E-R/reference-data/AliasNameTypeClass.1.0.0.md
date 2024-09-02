@@ -136,7 +136,7 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 * Link to the full reference value manifest for &rarr; [AliasNameTypeClass](../../ReferenceValues/Manifests/reference-data/OPEN/AliasNameTypeClass.1.json).
 * Link to the reference value workbook for &rarr; [AliasNameTypeClass.1.xlsx](../../ReferenceValues/Published/AliasNameTypeClass.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--AliasNameTypeClass:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--AliasNameTypeClass:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Abbreviation|Abbreviation|Abbreviation|-|A shortened form of a word or phrase.|Abbreviation|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
 |Acronym|Acronym|Acronym|-|An abbreviation formed from the initial letters of the full name and pronounced as a word.|Acronym|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|

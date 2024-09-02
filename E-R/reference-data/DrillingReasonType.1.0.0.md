@@ -139,7 +139,7 @@ Used to describe the type of drilling reasons.
 * Link to the full reference value manifest for &rarr; [DrillingReasonType](../../ReferenceValues/Manifests/reference-data/OPEN/DrillingReasonType.1.json).
 * Link to the reference value workbook for &rarr; [DrillingReasonType.1.xlsx](../../ReferenceValues/Published/DrillingReasonType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DrillingReasonType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DrillingReasonType:`|Code|Name|NameAlias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |DeeperPoolTest|~~DeeperPoolTest~~|~~Deeper Pool Test~~|~~-~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:DeeperPoolTest&quot; with Name=&quot;DeeperPoolTest&quot; instead. Exploratory well within known production but deeper than deepest test~~|~~True~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx; commit SHA 387f65ed.~~|~~2023-02-15T16:34:22+00:00~~|
 |Development|~~Development~~|~~Development~~|~~-~~|~~DEPRECATED: Please use Code=&quot;LaheeClass:Development&quot; with Name=&quot;Development&quot; instead. A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development)~~|~~True~~|~~PPDM Association~~|~~Workbook ReferenceValues/Published/DrillingReasonType.1.0.0.xlsx; commit SHA 387f65ed.~~|~~2023-02-15T16:34:22+00:00~~|

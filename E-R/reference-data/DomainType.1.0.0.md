@@ -146,7 +146,7 @@ The vertical domain type of models, interpretations and representations.
 * Link to the full reference value manifest for &rarr; [DomainType](../../ReferenceValues/Manifests/reference-data/FIXED/DomainType.1.json).
 * Link to the reference value workbook for &rarr; [DomainType.1.xlsx](../../ReferenceValues/Published/DomainType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DomainType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DomainType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Depth|Depth|Depth|-|Indicates that the interpretation contains representations in depth domain - the CRS will define whether data is defined in elevation or depth|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 |Mixed|Mixed|Mixed|-|Indicates that the interpretation contains representations in both time and depth domains|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|

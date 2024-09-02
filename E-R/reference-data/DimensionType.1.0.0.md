@@ -136,7 +136,7 @@ Geometry along which a velocity model is defined, such as line (could be checksh
 * Link to the full reference value manifest for &rarr; [DimensionType](../../ReferenceValues/Manifests/reference-data/OPEN/DimensionType.1.json).
 * Link to the reference value workbook for &rarr; [DimensionType.1.xlsx](../../ReferenceValues/Published/DimensionType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DimensionType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DimensionType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |1DTL|1DTL|1D_TL|-|Unidimensional TimeLogged Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 |1D|1D|1D|-|Unidimensional Dataset|Workbook Published/DimensionType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|

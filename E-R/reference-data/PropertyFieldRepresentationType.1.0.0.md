@@ -136,7 +136,7 @@ The type of topology used to represent the discrete velocity observations, such 
 * Link to the full reference value manifest for &rarr; [PropertyFieldRepresentationType](../../ReferenceValues/Manifests/reference-data/OPEN/PropertyFieldRepresentationType.1.json).
 * Link to the reference value workbook for &rarr; [PropertyFieldRepresentationType.1.xlsx](../../ReferenceValues/Published/PropertyFieldRepresentationType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PropertyFieldRepresentationType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PropertyFieldRepresentationType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Grid|Grid|Grid|-|Regularized set of nodes positioned with constant spacing along every cartesian axis.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|
 |Mesh|Mesh|Mesh|-|Irregular cloud of discrete velocity nodes.|Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.|2021-02-08T21:35:15-05:00|

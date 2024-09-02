@@ -136,7 +136,7 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 * Link to the full reference value manifest for &rarr; [SeismicFilteringType](../../ReferenceValues/Manifests/reference-data/LOCAL/SeismicFilteringType.1.json).
 * Link to the reference value workbook for &rarr; [SeismicFilteringType.1.xlsx](../../ReferenceValues/Published/SeismicFilteringType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SeismicFilteringType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SeismicFilteringType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Bandpass|Bandpass|Bandpass|-|Lower and upper frequencies filtered out.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
 |Decon|Decon|Spiking Deconvolution|-|Time-domain, least squares prediction of flat spectrum..|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|

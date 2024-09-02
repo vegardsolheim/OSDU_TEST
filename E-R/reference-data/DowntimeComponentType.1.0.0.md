@@ -147,7 +147,7 @@ Identifies the "Where" condition of the downtime event; i.e. which component of 
 * Link to the full reference value manifest for &rarr; [DowntimeComponentType](../../ReferenceValues/Manifests/reference-data/LOCAL/DowntimeComponentType.1.json).
 * Link to the reference value workbook for &rarr; [DowntimeComponentType.1.xlsx](../../ReferenceValues/Authoring/DowntimeComponentType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DowntimeComponentType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DowntimeComponentType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |S_ART_LIFT|S_ART_LIFT|S_ART_LIFT|-|Artificial Lift Equipment - Surface|S_ART_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |S_ASSET|S_ASSET|S_ASSET|-|Total Assets|S_ASSET|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|

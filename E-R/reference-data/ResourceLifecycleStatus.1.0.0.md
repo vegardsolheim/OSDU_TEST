@@ -137,7 +137,7 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
 * Link to the full reference value manifest for &rarr; [ResourceLifecycleStatus](../../ReferenceValues/Manifests/reference-data/FIXED/ResourceLifecycleStatus.1.json).
 * Link to the reference value workbook for &rarr; [ResourceLifecycleStatus.1.xlsx](../../ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|`id` with prefix `namespace:reference-data--ResourceLifecycleStatus:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |ACCEPTED|~~ACCEPTED~~|~~ACCEPTED~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Completed&quot; with Name=&quot;Completed&quot; instead. When the ingestion process has completed successfully.~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.~~|~~2023-07-19T09:09:36+00:00~~|~~True~~|
 |Completed|Completed|Completed|-|When the ingestion process has completed successfully and any associated content is ready for consumption. This status is applicable to all group-type records.|OSDU|Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.|2023-07-19T09:09:36+00:00|-|

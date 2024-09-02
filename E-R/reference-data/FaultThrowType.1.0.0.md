@@ -146,7 +146,7 @@ Classification of the fault throw type, e.g. reverse, normal etc.
 * Link to the full reference value manifest for &rarr; [FaultThrowType](../../ReferenceValues/Manifests/reference-data/FIXED/FaultThrowType.1.json).
 * Link to the reference value workbook for &rarr; [FaultThrowType.1.xlsx](../../ReferenceValues/Published/FaultThrowType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FaultThrowType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FaultThrowType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Normal|Normal|Normal|-|Indicates that the fault has a normal throw.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 |Reverse|Reverse|Reverse|-|Indicates that the fault has a reverse throw.|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/FaultThrowType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|

@@ -146,7 +146,7 @@ Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater
 * Link to the full reference value manifest for &rarr; [RigType](../../ReferenceValues/Manifests/reference-data/OPEN/RigType.1.json).
 * Link to the reference value workbook for &rarr; [RigType.1.xlsx](../../ReferenceValues/Published/RigType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--RigType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--RigType:`|Code|Name|NameAlias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Barge|Barge|Barge|-|Barge|IADC|Barge|Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Completion%20Package|Completion Package|Completion Package|-|Completion Package|Shell|Completion%20Package|Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

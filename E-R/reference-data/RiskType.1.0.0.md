@@ -146,7 +146,7 @@ Proposed reference values: risk, event, near miss, best practice, lessons learne
 * Link to the full reference value manifest for &rarr; [RiskType](../../ReferenceValues/Manifests/reference-data/FIXED/RiskType.1.json).
 * Link to the reference value workbook for &rarr; [RiskType.1.xlsx](../../ReferenceValues/Published/RiskType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--RiskType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--RiskType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |BP|BP|Best Practice|-|For use when using the Risk object to record or summarise a Best Practice|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |EVENT|EVENT|Event|-|Use when reporting an actual event occurring on a wellbore|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 6d56d60b.|2022-01-03T15:16:25+01:00|

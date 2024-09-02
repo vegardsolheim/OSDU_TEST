@@ -136,7 +136,7 @@ Used to describe the type of tubular component connections.
 * Link to the full reference value manifest for &rarr; [TubularComponentConnectionType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularComponentConnectionType.1.json).
 * Link to the reference value workbook for &rarr; [TubularComponentConnectionType.1.xlsx](../../ReferenceValues/Published/TubularComponentConnectionType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TubularComponentConnectionType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--TubularComponentConnectionType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |AnyCementedInPlace|AnyCementedInPlace|Any.Cemented-in-Place|-|Cemented in Place typed connection for any type of Tubular Component|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |box|box|box|-|Component connection from &#x27;box&#x27; type|Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

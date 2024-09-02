@@ -146,7 +146,7 @@ When a product or other substance is named as an element in a well license condi
 * Link to the full reference value manifest for &rarr; [WellLicenseSubstance](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseSubstance.1.json).
 * Link to the reference value workbook for &rarr; [WellLicenseSubstance.1.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstance.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellLicenseSubstance:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellLicenseSubstance:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Analysis|Analysis|Analysis|-|-|Workbook ReferenceValues/Authoring/WellLicenseSubstance.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
 |Disposal|Disposal|Disposal|-|-|Workbook ReferenceValues/Authoring/WellLicenseSubstance.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|

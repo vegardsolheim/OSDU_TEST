@@ -146,11 +146,11 @@ The soil gas application or situational setting that the data is being used for 
 * Link to the full reference value manifest for &rarr; [SoilGasApplication](../../ReferenceValues/Manifests/reference-data/OPEN/SoilGasApplication.1.json).
 * Link to the reference value workbook for &rarr; [SoilGasApplication.1.xlsx](../../ReferenceValues/Published/SoilGasApplication.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SoilGasApplication:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CCSMonitoring|CCSMonitoring|CCS Monitoring|-|CCS and CO2 injection monitoring|OSDU|Workbook ReferenceValues/Published/SoilGasApplication.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CO2&nbsp;Injection"<br>&nbsp;&nbsp;}<br>]|
-|Injection|Injection|Oil &amp; Gas Field Injection|-|Oil &amp; Gas field injection|OSDU|Workbook ReferenceValues/Published/SoilGasApplication.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Injection"<br>&nbsp;&nbsp;}<br>]|
-|VegetationMonitoring|VegetationMonitoring|Vegetation Monitoring|-|Vegetation monitoring|OSDU|Workbook ReferenceValues/Published/SoilGasApplication.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|-|
+|`id` with prefix `namespace:reference-data--SoilGasApplication:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CCSMonitoring|CCSMonitoring|CCS Monitoring|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CO2&nbsp;Injection"<br>&nbsp;&nbsp;}<br>]|CCS and CO2 injection monitoring|OSDU|Workbook ReferenceValues/Published/SoilGasApplication.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|Injection|Injection|Oil &amp; Gas Field Injection|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Injection"<br>&nbsp;&nbsp;}<br>]|Oil &amp; Gas field injection|OSDU|Workbook ReferenceValues/Published/SoilGasApplication.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
+|VegetationMonitoring|VegetationMonitoring|Vegetation Monitoring|-|Vegetation monitoring|OSDU|Workbook ReferenceValues/Published/SoilGasApplication.1.0.0.xlsx; commit SHA 229cca30.|2023-04-27T06:48:44+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

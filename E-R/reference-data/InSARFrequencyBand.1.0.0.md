@@ -146,7 +146,7 @@ The reference value type defining the frequency band of the radar used for the i
 * Link to the full reference value manifest for &rarr; [InSARFrequencyBand](../../ReferenceValues/Manifests/reference-data/FIXED/InSARFrequencyBand.1.json).
 * Link to the reference value workbook for &rarr; [InSARFrequencyBand.1.xlsx](../../ReferenceValues/Published/InSARFrequencyBand.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--InSARFrequencyBand:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--InSARFrequencyBand:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |C|C|C|-|4 - 8 GHz; 37.5-75mm wavelength range|OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 |Ka|Ka|Ka|-|26.5-40 GHz; 7.5-11.3mm wavelength range|OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
