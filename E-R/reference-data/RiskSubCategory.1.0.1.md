@@ -250,7 +250,6 @@ The reference values for risk sub-categories following the WITSML standard.
 |UnstableZones|UnstableZones|Unstable Zones|-|Use to categorize a risk as related to unstable zones|RiskCategory:WellboreStability:|WITSML|Workbook ReferenceValues/Published/RiskSubCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |Vibration-Axial|Vibration-Axial|Vibration - Axial|-|Use to categorize a risk as related to vibration - axial|RiskCategory:Mechanical:|WITSML|Workbook ReferenceValues/Published/RiskSubCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |Vibration-Torsional|Vibration-Torsional|Vibration - Torsional|-|Use to categorize a risk as related to vibration - torsional|RiskCategory:Mechanical:|WITSML|Workbook ReferenceValues/Published/RiskSubCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
-|Vibration-Transverse|Vibration-Transverse|Vibration - Transverse|-|Use to categorize a risk as related to vibration - transverse|RiskCategory:Mechanical:|WITSML|Workbook ReferenceValues/Published/RiskSubCategory.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 

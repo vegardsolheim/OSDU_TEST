@@ -243,7 +243,6 @@ The vendor product name of the Cementing Fluid.
 |LeadSlurry.ECONOCEM|LeadSlurry.ECONOCEM|ECONOCEM|-|ECONOCEM|CementMudType:LeadSlurry:|OSDU|Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |LeadSlurry.ExtendachemKBII|LeadSlurry.ExtendachemKBII|Extendachem KB II|-|Extendachem KB II|CementMudType:LeadSlurry:|OSDU|Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |LeadSlurry.HalechemKBII|LeadSlurry.HalechemKBII|Halechem KB II|-|Halechem KB II|CementMudType:LeadSlurry:|OSDU|Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|LeadSlurry.HPLiteCRETE|LeadSlurry.HPLiteCRETE|HP LiteCRETE|-|HP LiteCRETE|CementMudType:LeadSlurry:|OSDU|Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |LeadSlurry.LiteCRETE|LeadSlurry.LiteCRETE|LiteCRETE|-|LiteCRETE|CementMudType:LeadSlurry:|OSDU|Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |LeadSlurry.OilWellCement|LeadSlurry.OilWellCement|Oil Well Cement|-|Oil Well Cement|CementMudType:LeadSlurry:|OSDU|Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |LeadSlurry.RHCCement|LeadSlurry.RHCCement|RHC Cement|-|RHC Cement|CementMudType:LeadSlurry:|OSDU|Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|

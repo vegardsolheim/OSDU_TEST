@@ -240,7 +240,6 @@ Specifies the types of components that can be used in a tubular string. These ar
 |LinerCollar|LinerCollar|Liner Collar|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
 |LinerDrop-offTool|LinerDrop-offTool|Liner Drop-off Tool|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
 |LinerFlapperValve|LinerFlapperValve|Liner Flapper Valve|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
-|LinerFunnel|LinerFunnel|Liner Funnel|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
 |LinerWWS|LinerWWS|Liner (WWS)|-|-|TubularSectionType:WellboreEquipment:|OSDU|Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
