@@ -343,7 +343,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Cement-Job"></a>
 * **Cement Job**<br>
   (OSDU entity type **CementJob** in group-type work-product-component) Description: _An actual single cement job post-job report/description/summary._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--CementJob](../../E-R/work-product-component/CementJob.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--CementJob](../../E-R/work-product-component/CementJob.1.3.0.md)
 <a name="Cement-Job-Quality"></a>
 * **Cement Job Quality**<br>
   (OSDU entity type **CementJobQuality** in group-type reference-data) Description: _Cement Job Quality Assessment - A post-job assessment of the quality of the cement job (open assessment method)._<br>
@@ -1955,7 +1955,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Planned-Cement-Job"></a>
 * **Planned Cement Job**<br>
   (OSDU entity type **PlannedCementJob** in group-type master-data) Description: _A single cement job description for the purpose of planning._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--PlannedCementJob](../../E-R/master-data/PlannedCementJob.1.3.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--PlannedCementJob](../../E-R/master-data/PlannedCementJob.1.4.0.md)
 <a name="Planned-Lithology"></a>
 * **Planned Lithology**<br>
   (OSDU entity type **PlannedLithology** in group-type work-product-component) Description: _Describes the sequence of expected lithologic intervals for the Wellbore_<br>
@@ -2634,8 +2634,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--SeismicGeometryType](../../E-R/reference-data/SeismicGeometryType.1.0.2.md)
 <a name="Seismic-Horizon"></a>
 * **Seismic Horizon**<br>
-  (OSDU entity type **SeismicHorizon** in group-type work-product-component) Description: _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.3.0.md)
+  (OSDU entity type **SeismicHorizon** in group-type work-product-component) Description: _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project. This is specialisation of GenericRepresentation._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.2.0.0.md)
 <a name="Seismic-Horizon-Type"></a>
 * **Seismic Horizon Type**<br>
   (OSDU entity type **SeismicHorizonType** in group-type reference-data) Description: _The position on a seismic waveform where a reflection horizon is picked._<br>

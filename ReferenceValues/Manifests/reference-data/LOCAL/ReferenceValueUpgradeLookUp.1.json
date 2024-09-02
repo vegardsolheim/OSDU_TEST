@@ -61,8 +61,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -284,6 +284,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
           ],
+          "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+            {
+              "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
           "osdu:wks:reference-data--FluidAdditiveName:1.0.0": [
             {
               "Path": "data.AdditiveTypeID",
@@ -307,10 +313,16 @@
               "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
+          ],
+          "osdu:wks:work-product-component--CementJob:1.3.0": [
+            {
+              "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -374,8 +386,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -457,8 +469,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -525,8 +537,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -602,8 +614,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -664,8 +676,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -753,8 +765,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -865,8 +877,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -1129,8 +1141,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -1182,8 +1194,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -1276,8 +1288,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -1487,6 +1499,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.3.0": [
+            {
+              "Path": "data.CementStages[].CementingFluid[].BaseFluidTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
           "osdu:wks:work-product-component--WellFluidsReport:2.0.0": [
             {
               "Path": "data.Fluid[].Type",
@@ -1494,8 +1512,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -2035,6 +2053,12 @@
             }
           ],
           "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:master-data--PlannedCementJob:1.4.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -2653,6 +2677,12 @@
             }
           ],
           "osdu:wks:work-product-component--CementJob:1.2.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:work-product-component--CementJob:1.3.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -3546,6 +3576,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--SeismicHorizon:2.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--SeismicLineGeometry:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -4087,8 +4123,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -4176,8 +4212,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -4241,8 +4277,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -4303,8 +4339,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -4824,6 +4860,12 @@
             }
           ],
           "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:master-data--PlannedCementJob:1.4.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -5461,6 +5503,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.3.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -6349,6 +6397,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--SeismicHorizon:2.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--SeismicLineGeometry:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -6890,8 +6944,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -7414,6 +7468,12 @@
             }
           ],
           "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
+          "osdu:wks:master-data--PlannedCementJob:1.4.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
@@ -8045,6 +8105,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.3.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -8933,6 +8999,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
             }
           ],
+          "osdu:wks:work-product-component--SeismicHorizon:2.0.0": [
+            {
+              "Path": "data.GeoContexts[].GeoTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
+          ],
           "osdu:wks:work-product-component--SeismicLineGeometry:1.0.0": [
             {
               "Path": "data.GeoContexts[].GeoTypeID",
@@ -9474,8 +9546,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -9640,8 +9712,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -10216,6 +10288,12 @@
             }
           ],
           "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+            {
+              "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:master-data--PlannedCementJob:1.4.0": [
             {
               "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -10961,6 +11039,16 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.3.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -12481,6 +12569,16 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--SeismicHorizon:2.0.0": [
+            {
+              "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--SeismicLineGeometry:1.0.0": [
             {
               "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -13434,8 +13532,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -13487,8 +13585,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -14362,6 +14460,12 @@
             }
           ],
           "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
+          "osdu:wks:master-data--PlannedCementJob:1.4.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
@@ -18099,6 +18203,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.3.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -18987,6 +19097,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--SeismicHorizon:2.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--SeismicLineGeometry:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
@@ -19528,8 +19644,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -20414,6 +20530,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:master-data--Play:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -24146,6 +24268,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.3.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -25034,6 +25162,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--SeismicHorizon:2.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--SeismicLineGeometry:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -25575,8 +25709,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -26452,6 +26586,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:master-data--Play:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -30184,6 +30324,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.3.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -31072,6 +31218,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--SeismicHorizon:2.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--SeismicLineGeometry:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -31613,8 +31765,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -31660,8 +31812,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -31737,8 +31889,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -31827,8 +31979,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -31922,8 +32074,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -31979,10 +32131,16 @@
               "Path": "data.SeismicHorizonTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
+          ],
+          "osdu:wks:work-product-component--SeismicHorizon:2.0.0": [
+            {
+              "Path": "data.SeismicHorizonTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -32079,8 +32237,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -32226,10 +32384,16 @@
               "Path": "data.SeismicPickingTypeID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
+          ],
+          "osdu:wks:work-product-component--SeismicHorizon:2.0.0": [
+            {
+              "Path": "data.SeismicPickingTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -32329,8 +32493,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -32391,8 +32555,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -32483,8 +32647,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -32542,8 +32706,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -32604,8 +32768,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -32944,6 +33108,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.3.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--FormationIntegrityTest:1.0.0": [
             {
               "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -33211,8 +33381,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -33617,6 +33787,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
             }
           ],
+          "osdu:wks:work-product-component--CementJob:1.3.0": [
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
+          ],
           "osdu:wks:work-product-component--FaultSystem:1.0.0": [
             {
               "Path": "data.VerticalMeasurementTypeID",
@@ -34046,8 +34222,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -34099,8 +34275,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -34210,8 +34386,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -34437,8 +34613,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -34484,6 +34660,12 @@
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
           ],
+          "osdu:wks:master-data--PlannedCementJob:1.4.0": [
+            {
+              "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
           "osdu:wks:reference-data--FluidAdditiveName:1.0.0": [
             {
               "Path": "data.AdditiveRoleID",
@@ -34507,10 +34689,16 @@
               "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
               "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
             }
+          ],
+          "osdu:wks:work-product-component--CementJob:1.3.0": [
+            {
+              "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -34557,8 +34745,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -34617,8 +34805,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -34665,8 +34853,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -34701,8 +34889,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     },
     {
@@ -34755,8 +34943,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 04d6f552.",
-        "CommitDate": "2024-07-17T18:33:10+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.1.xlsx; commit SHA 1b99cd21.",
+        "CommitDate": "2024-08-29T08:08:57+00:00"
       }
     }
   ]

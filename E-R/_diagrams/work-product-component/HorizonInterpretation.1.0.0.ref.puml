@@ -57,6 +57,9 @@ InterpretationIDs[]
 class "ReservoirCompartmentInterpretation" <<work-product-component>> {
 BoundaryIDs[]
 }
+class "SeismicHorizon" <<work-product-component>> {
+InterpretationID
+}
 class "StratigraphicUnitInterpretation" <<work-product-component>> {
 ColumnStratigraphicHorizonBaseID
 ColumnStratigraphicHorizonTopID

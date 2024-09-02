@@ -117,6 +117,7 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | allOf | one |  |
 | Included by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | allOf | one |  |
 | Included by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | allOf | one |  |
+| Included by | [CementJob.1.3.0](../work-product-component/CementJob.1.3.0.md) | allOf | one |  |
 | Included by | [CollaborationProjectCollection.1.0.0](../work-product-component/CollaborationProjectCollection.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTable.1.1.0](../work-product-component/ColumnBasedTable.1.1.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | allOf | one |  |
@@ -231,6 +232,7 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [SeismicFieldTraceData.1.1.0](../work-product-component/SeismicFieldTraceData.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicHorizon.1.3.0](../work-product-component/SeismicHorizon.1.3.0.md) | allOf | one |  |
+| Included by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | allOf | one |  |
 | Included by | [SeismicLineGeometry.1.1.0](../work-product-component/SeismicLineGeometry.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicLineGeometry.1.2.0](../work-product-component/SeismicLineGeometry.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | allOf | one |  |

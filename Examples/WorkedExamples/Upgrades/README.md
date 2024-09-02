@@ -6,8 +6,8 @@
 
 ## Schema Upgrades
 
-OSDU uses JOLT record transformation operations as upgrade specifications. The specifications are defaulted to updating 
-the kind. Any further specifications must be hand-crafted. The specifications are consumed by the 
+OSDU uses JOLT record transformation operations as upgrade specifications. The specifications are defaulted to updating
+the kind. Any further specifications must be hand-crafted. The specifications are consumed by the
 [**Schema Upgrade** helper service](https://community.opengroup.org/osdu/platform/system/reference/schema-upgrade).
 
 ### JOLT Configurations for `WellboreMarkerSet:1.2.0` (Default)
@@ -138,7 +138,7 @@ Figure 1 shows the upgrade chain specification to the kind `osdu:wks:work-produc
 **Figure 2: All Upgrade Chain and Upgrade Specification instances**
 ![SchemaUpgradeChain-Instances](Illustrations/SchemaUpgradeChain-Instances.png)
 
-Figure 2 shows all instances of schema versions for WellboreMarkerSet (4), SchemaUpgradeChains (4) and 
+Figure 2 shows all instances of schema versions for WellboreMarkerSet (4), SchemaUpgradeChains (4) and
 SchemaUpgradeSpecifications (3).
 
 [Back to TOC](#TOC)
@@ -158,7 +158,7 @@ the simple case. Typical cases are represented by `BitType`, here with two depre
   by <br> `partition-id:reference-data--BitType:RollerCone:` (PPDM)
 
 More complex cases arise when PPDM, for example, decides that one reference-value catalog is indeed a mixture and should
-be split into non-overlapping, normalised code sets. In this case, it can be required to migrate an 'old code' to a new 
+be split into non-overlapping, normalised code sets. In this case, it can be required to migrate an 'old code' to a new
 value, which need to be assigned to different, likely new properties. An example is the OSDU list
 `AdditiveType`, which is split into two lists `AdditiveType` and `AdditiveRole`. A number of values previously
 in `AdditiveType` move to `AdditiveRole` instead. Such upgrades are complex as they require the upgrade process to not
@@ -170,7 +170,7 @@ For both use cases the content for such operations is provided by the
 
 ### Simple Reference Value Upgrade
 
-The ReferenceValueUpgradeLookUp for BitType (and other reference value types) consists of two parts: 
+The ReferenceValueUpgradeLookUp for BitType (and other reference value types) consists of two parts:
 
 ---
 
@@ -248,8 +248,8 @@ indicates usage in arrays.
 </details>
 
 `BitType` has been selected for its conciseness — other reference types with widespread usage will show as large arrays
-of potential usages. In this case the usage is limited to one single entity, `OperationReport`, which exists in multiple 
-minor schema version variants; the example only lists the latest version. The property name is the same, located in the 
+of potential usages. In this case the usage is limited to one single entity, `OperationReport`, which exists in multiple
+minor schema version variants; the example only lists the latest version. The property name is the same, located in the
 BitRecord array, see [Well Execution](../WellExecution/README.md#operations-report-overview).
 
 [Back to TOC](#TOC)
@@ -279,7 +279,7 @@ multiple lists or deprecated and renamed to another reference value list. Such c
 ```
 </details>
 
-On an individual value level, there can still be simple swaps and complex swap-and-reassign cases or exclusive 
+On an individual value level, there can still be simple swaps and complex swap-and-reassign cases or exclusive
 swap-and-reassign. Both cases are exercised by PPDM revisions:
 1. Reference list normalization: AdditiveType reworked to AdditiveType and AdditiveRole (new).
 2. Deprecation of DrillingReasonType to LaheeClass (new).
@@ -312,7 +312,7 @@ designated for upgrade are found.
 {
   "data": {
     "UsingKinds": {
-      "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+      "osdu:wks:master-data--PlannedCementJob:1.4.0": [
         {
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
           "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
@@ -327,7 +327,7 @@ designated for upgrade are found.
 `UsingKinds` is a dictionary (key: value pairs) where the kinds containing AdditiveType references are listed as keys,
 the values identify the cumulative `Path` to the property holding the AdditiveType value and a `SearchModeID`. In the
 example, the using kinds are two versions of `PlannedCementJob`. The `Path` is the same for both because the property
-was part of the initial schema definition. The `[]` symbol denotes usage in arrays. In such cases it becomes critical 
+was part of the initial schema definition. The `[]` symbol denotes usage in arrays. In such cases it becomes critical
 to inspect the `SearchModeID`. There are four different possible values:
 
 | `id`                                                                | Name            | Description                                                                                                                                                                                                                               |
@@ -408,8 +408,8 @@ The `SupersededBy` denotes the value the `AdditiveType:Corrosion%20Inhibitor` ne
 
 ##### 3.3 Target Property Discovery
 
-In complex upgrades the values are **_not_** swapped out in place. Instead, it is necessary to find the exact property 
-to place the `SupersededBy` value. This is done by looking up the ReferenceValueUpgradeLookUp record with id 
+In complex upgrades the values are **_not_** swapped out in place. Instead, it is necessary to find the exact property
+to place the `SupersededBy` value. This is done by looking up the ReferenceValueUpgradeLookUp record with id
 `partition-id:reference-data--ReferenceValueUpgradeLookUp:AdditiveRole` — AdditiveRole was given in `MigrateToKind`.
 
 <details>
@@ -422,7 +422,7 @@ to place the `SupersededBy` value. This is done by looking up the ReferenceValue
 {
   "data": {
     "UsingKinds": {
-      "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+      "osdu:wks:master-data--PlannedCementJob:1.4.0": [
         {
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
           "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
@@ -435,9 +435,9 @@ to place the `SupersededBy` value. This is done by looking up the ReferenceValue
 </details>
 
 This time there is only one version of PlannedCementJob listed because the AdditiveRoleID was only introduced with
-version 1.1.0. The cumulative property path to which the new value 
-`partition-id:reference-data--AdditiveRole:CorrosionInhibitor` is to be assigned is then 
-`data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID`. 
+version 1.1.0. The cumulative property path to which the new value
+`partition-id:reference-data--AdditiveRole:CorrosionInhibitor` is to be assigned is then
+`data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID`.
 
 This concludes the upgrade of `AdditiveType` for this particular record. The upgrade can proceed to the next record.
 

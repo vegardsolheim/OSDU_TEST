@@ -4316,8 +4316,8 @@
         "Name": "PlannedCementJob",
         "Description": "A single cement job description for the purpose of planning.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/PlannedCementJob.1.3.0.json",
-        "SchemaKind": "osdu:wks:master-data--PlannedCementJob:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/PlannedCementJob.1.4.0.json",
+        "SchemaKind": "osdu:wks:master-data--PlannedCementJob:1.4.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -4348,8 +4348,8 @@
         "Name": "PlannedCementJob.1",
         "Description": "A single cement job description for the purpose of planning.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/PlannedCementJob.1.3.0.json",
-        "SchemaKind": "osdu:wks:master-data--PlannedCementJob:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/PlannedCementJob.1.4.0.json",
+        "SchemaKind": "osdu:wks:master-data--PlannedCementJob:1.4.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -39909,8 +39909,8 @@
         "Name": "CementJob",
         "Description": "An actual single cement job post-job report/description/summary.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/CementJob.1.2.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--CementJob:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/CementJob.1.3.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--CementJob:1.3.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -39941,8 +39941,8 @@
         "Name": "CementJob.1",
         "Description": "An actual single cement job post-job report/description/summary.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/CementJob.1.2.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--CementJob:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/CementJob.1.3.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--CementJob:1.3.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -43269,10 +43269,10 @@
       },
       "data": {
         "Name": "SeismicHorizon",
-        "Description": "A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project.",
+        "Description": "A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project. This is specialisation of GenericRepresentation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicHorizon.1.3.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--SeismicHorizon:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicHorizon.2.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SeismicHorizon:2.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -43305,6 +43305,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicHorizon.1.3.0.json",
         "SchemaKind": "osdu:wks:work-product-component--SeismicHorizon:1.3.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SeismicHorizon.2",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SeismicHorizon.2",
+        "Description": "A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project. This is specialisation of GenericRepresentation.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicHorizon.2.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SeismicHorizon:2.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
