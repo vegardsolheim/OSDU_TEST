@@ -10,7 +10,7 @@ This is used to store the latest summary of data quality evaluation results for 
    * `osdu:wks:any-group-type--AnyObject:*.*.*`
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--DataQualitySummary:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M25.0, tag v0.28.0
+* First deployed with milestone M25.1, tag v0.28.1
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [DataQualitySummary.1.0.0.xlsx](../../Proposals/work-product-component/DataQualitySummary.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataQualitySummary.1.0.0.json](../../Authoring/work-product-component/DataQualitySummary.1.0.0.json)
