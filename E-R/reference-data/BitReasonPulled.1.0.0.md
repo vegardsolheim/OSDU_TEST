@@ -146,7 +146,7 @@ The IADC list of reasons why a bit might have been pulled
 * Link to the full reference value manifest for &rarr; [BitReasonPulled](../../ReferenceValues/Manifests/reference-data/FIXED/BitReasonPulled.1.json).
 * Link to the reference value workbook for &rarr; [BitReasonPulled.1.xlsx](../../ReferenceValues/Published/BitReasonPulled.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--BitReasonPulled:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--BitReasonPulled:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |BHA|BHA|BHA|-|Change Bottom Hole Assembly|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |CM|CM|CM|-|Condition Mud|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|

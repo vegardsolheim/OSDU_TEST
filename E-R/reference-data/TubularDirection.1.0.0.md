@@ -146,10 +146,10 @@ The direction of the TubularAssembly/TubularComponent sequence.
 * Link to the full reference value manifest for &rarr; [TubularDirection](../../ReferenceValues/Manifests/reference-data/FIXED/TubularDirection.1.json).
 * Link to the reference value workbook for &rarr; [TubularDirection.1.xlsx](../../ReferenceValues/Published/TubularDirection.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TubularDirection:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|BottomUp|BottomUp|Bottom Up|-|The sequence of tubular components is bottom-up.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BOTTOMUP"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Published/TubularDirection.1.0.0.xlsx; commit SHA e6b52201.|2023-07-20T12:24:54+00:00|
-|TopDown|TopDown|Top Down|-|The sequence of tubular components is top-down.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TOPDOWN"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Published/TubularDirection.1.0.0.xlsx; commit SHA e6b52201.|2023-07-20T12:24:54+00:00|
+|`id` with prefix `namespace:reference-data--TubularDirection:`|Code|Name|NameAlias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|BottomUp|BottomUp|Bottom Up|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BOTTOMUP"<br>&nbsp;&nbsp;}<br>]|The sequence of tubular components is bottom-up.|Workbook ReferenceValues/Published/TubularDirection.1.0.0.xlsx; commit SHA e6b52201.|2023-07-20T12:24:54+00:00|
+|TopDown|TopDown|Top Down|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TOPDOWN"<br>&nbsp;&nbsp;}<br>]|The sequence of tubular components is top-down.|Workbook ReferenceValues/Published/TubularDirection.1.0.0.xlsx; commit SHA e6b52201.|2023-07-20T12:24:54+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

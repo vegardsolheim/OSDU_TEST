@@ -146,7 +146,7 @@ The identify of any substance that escapes or spills, particularly when unintend
 * Link to the full reference value manifest for &rarr; [WellLicenseSubstanceLoss](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseSubstanceLoss.1.json).
 * Link to the reference value workbook for &rarr; [WellLicenseSubstanceLoss.1.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellLicenseSubstanceLoss:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellLicenseSubstanceLoss:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Escape|Escape|Escape|-|-|Workbook ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
 |Spill|Spill|Spill|-|-|Workbook ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|

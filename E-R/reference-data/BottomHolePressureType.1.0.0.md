@@ -146,7 +146,7 @@ The Method used to calculate or measure bottomhole pressure during perforation j
 * Link to the full reference value manifest for &rarr; [BottomHolePressureType](../../ReferenceValues/Manifests/reference-data/OPEN/BottomHolePressureType.1.json).
 * Link to the reference value workbook for &rarr; [BottomHolePressureType.1.xlsx](../../ReferenceValues/Published/BottomHolePressureType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--BottomHolePressureType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--BottomHolePressureType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Calculated|Calculated|Calculated|-|Bottom hole pressure was calculated using Mud Weight and TVD.|Workbook Published/BottomHolePressureType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 |Gauge|Gauge|Gauge|-|Bottom hole pressure was measured by a downhole gauge.|Workbook Published/BottomHolePressureType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|

@@ -136,7 +136,7 @@ Used to describe the type of logs.
 * Link to the full reference value manifest for &rarr; [LogType](../../ReferenceValues/Manifests/reference-data/LOCAL/LogType.1.json).
 * Link to the reference value workbook for &rarr; [LogType.1.xlsx](../../ReferenceValues/Published/LogType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--LogType:`|Code|Name|Alias|Description|Source|CommitDate|(COMPANY: insert comment)|
+|`id` with prefix `namespace:reference-data--LogType:`|Code|Name|NameAlias|Description|Source|CommitDate|(COMPANY: insert comment)|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Composite|Composite|Composite|-|A single log created by splicing together two logs of the same type run at different times in the well; or by splicing two different types of log run at the same time.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
 |Corrected|Corrected|Corrected|-|A log, which has been environmentally corrected.|Workbook Published/LogType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|

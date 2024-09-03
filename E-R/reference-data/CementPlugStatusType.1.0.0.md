@@ -146,7 +146,7 @@ A status attribute of the Cement plug (whether it is installed in place or has s
 * Link to the full reference value manifest for &rarr; [CementPlugStatusType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPlugStatusType.1.json).
 * Link to the reference value workbook for &rarr; [CementPlugStatusType.1.xlsx](../../ReferenceValues/Published/CementPlugStatusType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementPlugStatusType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CementPlugStatusType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Installed|Installed|Installed|-|Plug has been set|OSDU|Workbook Published/CementPlugStatusType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |PartialDrillOut|PartialDrillOut|Partial Drill Out|-|Plug has been partially drilled out|OSDU|Workbook Published/CementPlugStatusType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|

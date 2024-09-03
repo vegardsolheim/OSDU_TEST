@@ -137,7 +137,7 @@ DEPRECATED: (not used anywhere) Describes the physical dimension a curve index i
 * Link to the full reference value manifest for &rarr; [CurveIndexDimensionType](../../ReferenceValues/Manifests/reference-data/LOCAL/CurveIndexDimensionType.1.json).
 * Link to the reference value workbook for &rarr; [CurveIndexDimensionType.1.xlsx](../../ReferenceValues/Published/CurveIndexDimensionType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CurveIndexDimensionType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CurveIndexDimensionType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Depth|Depth|Depth|-|Curve describing depth series|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Time|Time|Time|-|Curve describing time series|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

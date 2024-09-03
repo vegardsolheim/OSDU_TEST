@@ -147,11 +147,11 @@ This could be one or several acquisition types that were acquired simultaneously
 * Link to the full reference value manifest for &rarr; [GravityMagneticDataAcquisitionType](../../ReferenceValues/Manifests/reference-data/OPEN/GravityMagneticDataAcquisitionType.1.json).
 * Link to the reference value workbook for &rarr; [GravityMagneticDataAcquisitionType.1.xlsx](../../ReferenceValues/Published/GravityMagneticDataAcquisitionType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--GravityMagneticDataAcquisitionType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|NameAlias|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|GravityGradiometry|GravityGradiometry|Gravity Gradiometry|-|Includes instrumentation for measuring the rate of change of gravitation acceleration.|GravityGradiometry|OSDU|Workbook Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Full&nbsp;Tensor&nbsp;Gradiometry"<br>&nbsp;&nbsp;}<br>]|
-|Gravity|Gravity|Gravity|-|Includes instruments for measuring the difference in gravity from one place to another.|Gravity|OSDU|Workbook Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|-|
-|Magnetic|Magnetic|Magnetic|-|Includes instruments for measuring the earths magnetic field.|Magnetic|OSDU|Workbook Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|-|
+|`id` with prefix `namespace:reference-data--GravityMagneticDataAcquisitionType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|GravityGradiometry|GravityGradiometry|Gravity Gradiometry|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Full&nbsp;Tensor&nbsp;Gradiometry"<br>&nbsp;&nbsp;}<br>]|Includes instrumentation for measuring the rate of change of gravitation acceleration.|GravityGradiometry|OSDU|Workbook Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|
+|Gravity|Gravity|Gravity|-|Includes instruments for measuring the difference in gravity from one place to another.|Gravity|OSDU|Workbook Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|
+|Magnetic|Magnetic|Magnetic|-|Includes instruments for measuring the earths magnetic field.|Magnetic|OSDU|Workbook Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

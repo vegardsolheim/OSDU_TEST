@@ -136,7 +136,7 @@ The role of an individual supporting a Project, such as Project Manager, Party C
 * Link to the full reference value manifest for &rarr; [ProjectRole](../../ReferenceValues/Manifests/reference-data/LOCAL/ProjectRole.1.json).
 * Link to the reference value workbook for &rarr; [ProjectRole.1.xlsx](../../ReferenceValues/Published/ProjectRole.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ProjectRole:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ProjectRole:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |ClientRep|ClientRep|Client Representative|-|Primary liason between contractor and operator.|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|
 |PartyChief|PartyChief|Party Chief|-|Leads crew responsible for execution.|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|

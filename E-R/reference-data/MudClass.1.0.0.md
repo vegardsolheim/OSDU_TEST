@@ -146,7 +146,7 @@ The status of the fluid liquid. Proposed reference values: water based, oil base
 * Link to the full reference value manifest for &rarr; [MudClass](../../ReferenceValues/Manifests/reference-data/OPEN/MudClass.1.json).
 * Link to the reference value workbook for &rarr; [MudClass.1.xlsx](../../ReferenceValues/Published/MudClass.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--MudClass:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--MudClass:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |oil%20based|oil based|oil based|-|A drilling fluid in which oil is the continuous phase.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
 |other|other|other|-|A drilling fluid in which neither water nor oil is the continous phase.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|

@@ -147,7 +147,7 @@ The list of estimated in-place or technical recoverable volume property types. U
 * Link to the full reference value manifest for &rarr; [ReservoirEstimatedVolumePropertyType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirEstimatedVolumePropertyType.1.json).
 * Link to the reference value workbook for &rarr; [ReservoirEstimatedVolumePropertyType.1.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ReservoirEstimatedVolumePropertyType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ReservoirEstimatedVolumePropertyType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |AssociatedGas|AssociatedGas|Estimated Volume for AssociatedGas|-|Estimated volume for AssociatedGas.|OSDU|Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.|2023-06-29T09:16:44+00:00|
 |AssociatedHydrocarbon|AssociatedHydrocarbon|Estimated Volume for AssociatedHydrocarbon|-|Estimated volume for AssociatedHydrocarbon.|OSDU|Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.|2023-06-29T09:16:44+00:00|

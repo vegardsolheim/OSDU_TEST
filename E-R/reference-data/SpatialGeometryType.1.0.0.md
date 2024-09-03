@@ -136,7 +136,7 @@ Used to describe the type of spatial geometries.
 * Link to the full reference value manifest for &rarr; [SpatialGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/SpatialGeometryType.1.json).
 * Link to the reference value workbook for &rarr; [SpatialGeometryType.1.xlsx](../../ReferenceValues/Published/SpatialGeometryType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SpatialGeometryType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SpatialGeometryType:`|Code|Name|NameAlias|Description|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |LineString|LineString|LineString|-|A LineString contains an array of two or  more 2D or 3D positions.|False|IETF|The GeoJSON Format|https://tools.ietf.org/html/rfc7946|Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Line|~~Line~~|~~Line~~|~~-~~|~~Line, superseded by LineString.~~|~~True~~|~~OSDU~~|~~-~~|~~-~~|~~Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.~~|~~2021-03-16T11:23:02+01:00~~|

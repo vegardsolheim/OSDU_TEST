@@ -146,7 +146,7 @@ The consequence of the violation as assigned by the regulatory or other authorit
 * Link to the full reference value manifest for &rarr; [WellLicenseViolationConsequenceType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseViolationConsequenceType.1.json).
 * Link to the reference value workbook for &rarr; [WellLicenseViolationConsequenceType.1.xlsx](../../ReferenceValues/Authoring/WellLicenseViolationConsequenceType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellLicenseViolationConsequenceType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellLicenseViolationConsequenceType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Fined|Fined|Fined|-|-|Workbook ReferenceValues/Authoring/WellLicenseViolationConsequenceType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
 |Suspension|Suspension|Suspension|-|-|Workbook ReferenceValues/Authoring/WellLicenseViolationConsequenceType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|

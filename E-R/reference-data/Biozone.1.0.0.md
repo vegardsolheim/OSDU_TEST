@@ -151,7 +151,7 @@ Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-e
 * Link to the full reference value manifest for &rarr; [Biozone](../../ReferenceValues/Manifests/reference-data/OPEN/Biozone.1.json).
 * Link to the reference value workbook for &rarr; [Biozone.1.xlsx](../../ReferenceValues/Published/Biozone.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--Biozone:`|Code|Name|Alias|Description|AttributionRevision|Source|BiostratigraphicDisciplineID|AgeBegin|AgeEnd|StratigraphicColumnRankUnitTypeID|CommitDate|
+|`id` with prefix `namespace:reference-data--Biozone:`|Code|Name|NameAlias|Description|AttributionRevision|Source|BiostratigraphicDisciplineID|AgeBegin|AgeEnd|StratigraphicColumnRankUnitTypeID|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |NN10A|NN10A|NN10A|-|NN10A subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|0.0|0.0|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|
 |NN10B|NN10B|NN10B|-|NN10B subzone|2012|Workbook ReferenceValues/Published/Biozone.1.0.0.xlsx; commit SHA 3ac720b0.|BiostratigraphicDiscipline:Nannopalaeontology:|0.0|0.0|StratigraphicColumnRankUnitType:Biostratigraphic.Biosubzone:|2023-08-17T17:04:06+00:00|

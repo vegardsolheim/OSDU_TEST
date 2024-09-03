@@ -146,7 +146,7 @@ The value type of well log curve samples, e.g. Float, double, string.
 * Link to the full reference value manifest for &rarr; [CurveSampleType](../../ReferenceValues/Manifests/reference-data/FIXED/CurveSampleType.1.json).
 * Link to the reference value workbook for &rarr; [CurveSampleType.1.xlsx](../../ReferenceValues/Published/CurveSampleType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CurveSampleType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CurveSampleType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |boolean|boolean|Boolean|-|Curve samples are represented as boolean values.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|
 |datetime|datetime|Date-Time|-|Curve samples are represented as date-time values.|Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.|2022-03-04T06:15:00-06:00|

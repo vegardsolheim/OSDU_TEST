@@ -2110,3 +2110,9 @@ Detailed report of changes _after_ [2024-07-19](./_ChangeReports/ChangeReport-20
 # Milestone M25.1 Tag v0.28.1
 
 Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-2024-08-30.md).
+
+1. **Reference Values**
+    1. With M25.1 the distribution of ReferenceValueUpgradeLookUp.1 manifests (using the
+       deprecated [ReferenceValueUpgradeLookUp:1.0.0](./reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)) is stopped
+       as the record ids would conflict with the version 2.0.0. The last manifest for version 1.0.0 is published
+       with [M25.0, tag v0.28.0](https://community.opengroup.org/osdu/data/data-definitions/-/blob/v0.28.0/ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json?ref_type=tags).

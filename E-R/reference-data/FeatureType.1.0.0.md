@@ -136,7 +136,7 @@ Used to describe the type of features.
 * Link to the full reference value manifest for &rarr; [FeatureType](../../ReferenceValues/Manifests/reference-data/OPEN/FeatureType.1.json).
 * Link to the reference value workbook for &rarr; [FeatureType.1.xlsx](../../ReferenceValues/Published/FeatureType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FeatureType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FeatureType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Base|Base|Base|-|An intersection with the base or bottom of a layer or an interval.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 |Fault|Fault|Fault|-|An intersection with a fault, fracture or discontinuity.|OSDU|Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|

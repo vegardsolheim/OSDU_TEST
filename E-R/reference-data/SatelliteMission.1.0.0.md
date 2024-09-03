@@ -149,7 +149,7 @@ The reference value type defining the satellite mission and the operational peri
 * Link to the full reference value manifest for &rarr; [SatelliteMission](../../ReferenceValues/Manifests/reference-data/LOCAL/SatelliteMission.1.json).
 * Link to the reference value workbook for &rarr; [SatelliteMission.1.xlsx](../../ReferenceValues/Published/SatelliteMission.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SatelliteMission:`|Code|Name|Alias|Description|OperationalPeriod|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SatelliteMission:`|Code|Name|NameAlias|Description|OperationalPeriod|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |ALOS|ALOS|ALOS|-|ALOS|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"StartYear":&nbsp;2006<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 |COSMOSkyMedSecondGeneration|COSMOSkyMedSecondGeneration|COSMO-SkyMed Second Generation|-|COSMO-SkyMed Second Generation|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"StartYear":&nbsp;2019<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|

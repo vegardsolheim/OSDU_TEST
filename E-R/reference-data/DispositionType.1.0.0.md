@@ -146,7 +146,7 @@ Describes the interim or final stages of movement, or use, of product within the
 * Link to the full reference value manifest for &rarr; [DispositionType](../../ReferenceValues/Manifests/reference-data/OPEN/DispositionType.1.json).
 * Link to the reference value workbook for &rarr; [DispositionType.1.xlsx](../../ReferenceValues/Authoring/DispositionType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DispositionType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DispositionType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Buyback|Buyback|Buyback|-|Buyback is the purchase/transfer of hydrocarbon from off-lease facilities to the lease for the purpose of using it in the lease for operation purposes.|Buyback|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |Deferred|Deferred|Deferred|-|Describes production values associated to a planned, or unplanned downtime event|Deferred|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|

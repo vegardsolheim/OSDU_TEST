@@ -146,7 +146,7 @@ A list specifying the kind of office such as  branch office, head office, labora
 * Link to the full reference value manifest for &rarr; [OfficeType](../../ReferenceValues/Manifests/reference-data/OPEN/OfficeType.1.json).
 * Link to the reference value workbook for &rarr; [OfficeType.1.xlsx](../../ReferenceValues/Authoring/OfficeType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--OfficeType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--OfficeType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |BranchOffice|BranchOffice|Branch Office|-|A branch office associated to a business associate.|OSDU|Workbook ReferenceValues/Authoring/OfficeType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
 |HeadOffice|HeadOffice|Head Office|-|The head office of a business associate.|OSDU|Workbook ReferenceValues/Authoring/OfficeType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|

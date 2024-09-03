@@ -150,7 +150,7 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
 * Link to the full reference value manifest for &rarr; [ActivityCode](../../ReferenceValues/Manifests/reference-data/OPEN/ActivityCode.1.json).
 * Link to the reference value workbook for &rarr; [ActivityCode.1.xlsx](../../ReferenceValues/Published/ActivityCode.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ActivityCode:`|Code|Name|Alias|Description|ActivityLevelID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ActivityCode:`|Code|Name|NameAlias|Description|ActivityLevelID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |adfl_cnds_cw_wcic|adfl_cnds_cw_wcic|Analyse and design field location|-|Analyse and design field location; level: L4|ActivityLevel:L4:|SLB|Workbook ReferenceValues/Published/ActivityCode.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |cas_cs_cw_wcic|cas_cs_cw_wcic|Case section|-|Case section; level: L4|ActivityLevel:L4:|SLB|Workbook ReferenceValues/Published/ActivityCode.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
@@ -215,7 +215,6 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
 |pslprm_d_iw_wcic|pslprm_d_iw_wcic|Prepare storage location prior to rig move|-|Prepare storage location prior to rig move; level: L4|ActivityLevel:L4:|SLB|Workbook ReferenceValues/Published/ActivityCode.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |pww_ww_iw_wcic|pww_ww_iw_wcic|Prepare well for workover|-|Prepare well for workover; level: L4|ActivityLevel:L4:|SLB|Workbook ReferenceValues/Published/ActivityCode.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |rc_cas_cs_cw_wcic|rc_cas_cs_cw_wcic|Run casing|-|Run casing; level: L5|ActivityLevel:L5:|SLB|Workbook ReferenceValues/Published/ActivityCode.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
-|rchwr_cas_cs_cw_wcic|rchwr_cas_cs_cw_wcic|Retrieve cased hole whipstock run|-|Retrieve cased hole whipstock run; level: L5|ActivityLevel:L5:|SLB|Workbook ReferenceValues/Published/ActivityCode.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |rchwr_ds_cs_cw_wcic|rchwr_ds_cs_cw_wcic|Retrieve cased hole whipstock run|-|Retrieve cased hole whipstock run; level: L5|ActivityLevel:L5:|SLB|Workbook ReferenceValues/Published/ActivityCode.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |rl_cas_cs_cw_wcic|rl_cas_cs_cw_wcic|Run liner|-|Run liner; level: L5|ActivityLevel:L5:|SLB|Workbook ReferenceValues/Published/ActivityCode.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |rlc_ww_iw_wcic|rlc_ww_iw_wcic|Remove lower completion|-|Remove lower completion; level: L4|ActivityLevel:L4:|SLB|Workbook ReferenceValues/Published/ActivityCode.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|

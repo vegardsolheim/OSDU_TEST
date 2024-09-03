@@ -146,7 +146,7 @@ A catalog member defining a receiver type in seismic data acquisition.
 * Link to the full reference value manifest for &rarr; [SeismicReceiverType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicReceiverType.1.json).
 * Link to the reference value workbook for &rarr; [SeismicReceiverType.1.xlsx](../../ReferenceValues/Published/SeismicReceiverType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SeismicReceiverType:`|Code|Name|Alias|Description|ID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SeismicReceiverType:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |3-ComponentGeophone|3-ComponentGeophone|3-Component Geophone|-|Three-component (three mutually orthogonal) geophone.|3-ComponentGeophone|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|
 |LandStreamer|LandStreamer|Land Streamer|-|A towable geophone configuration for use on land.|LandStreamer|Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|

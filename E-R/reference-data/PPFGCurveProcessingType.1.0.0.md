@@ -136,7 +136,7 @@ Describes the level of processing each PPFG curve went through
 * Link to the full reference value manifest for &rarr; [PPFGCurveProcessingType](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveProcessingType.1.json).
 * Link to the reference value workbook for &rarr; [PPFGCurveProcessingType.1.xlsx](../../ReferenceValues/Published/PPFGCurveProcessingType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PPFGCurveProcessingType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PPFGCurveProcessingType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Calibrated|Calibrated|Calibrated|-|Applies to PPFG Dataset that has been calibrated|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Corrected|Corrected|Corrected|-|Applies to PPFG Dataset that has been corrected|OSDU|Workbook Published/PPFGCurveProcessingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

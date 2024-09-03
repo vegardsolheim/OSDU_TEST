@@ -146,7 +146,7 @@ Type of pump operations performed in the operations report
 * Link to the full reference value manifest for &rarr; [PumpOpType](../../ReferenceValues/Manifests/reference-data/FIXED/PumpOpType.1.json).
 * Link to the reference value workbook for &rarr; [PumpOpType.1.xlsx](../../ReferenceValues/Published/PumpOpType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PumpOpType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PumpOpType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |circulating|circulating|Circulating|-|Pumping during normal circulation operations|Halliburton|Workbook Published/PumpOpType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |drilling|drilling|Drilling|-|Pumping during drilling operations|Halliburton|Workbook Published/PumpOpType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|

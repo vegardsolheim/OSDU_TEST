@@ -146,7 +146,7 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellBusinessIntentionOutcome](../../ReferenceValues/Manifests/reference-data/OPEN/WellBusinessIntentionOutcome.1.json).
 
-|`id` with prefix `namespace:reference-data--WellBusinessIntentionOutcome:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellBusinessIntentionOutcome:`|Code|Name|NameAlias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Achieved|Achieved|Achieved|-|An Outcome of Achieved means that the Business Intention was accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:58:59+00:00|
 |Unachieved|Unachieved|Unachieved|-|An Outcome of Unachieved means that the Business Intention was not accomplished.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T16:58:59+00:00|

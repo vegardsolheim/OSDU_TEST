@@ -136,7 +136,7 @@ The role of a contractor providing services, such as Recording, Line Clearing, P
 * Link to the full reference value manifest for &rarr; [ContractorType](../../ReferenceValues/Manifests/reference-data/LOCAL/ContractorType.1.json).
 * Link to the reference value workbook for &rarr; [ContractorType.1.xlsx](../../ReferenceValues/Published/ContractorType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ContractorType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ContractorType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |DataProcessing|DataProcessing|Data Processing|-|Transforms data.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 |LineClearing|LineClearing|Line Clearing|-|Prepares onshore swath access.|Workbook Published/ContractorType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|

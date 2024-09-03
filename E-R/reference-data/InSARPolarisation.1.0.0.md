@@ -146,12 +146,12 @@ the reference value type defining the radar polarisation utilised for the image 
 * Link to the full reference value manifest for &rarr; [InSARPolarisation](../../ReferenceValues/Manifests/reference-data/FIXED/InSARPolarisation.1.json).
 * Link to the reference value workbook for &rarr; [InSARPolarisation.1.xlsx](../../ReferenceValues/Published/InSARPolarisation.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--InSARPolarisation:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|HH|HH|HH|-|Horizontally transmitted waves that are received back at the sensor horizontally|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Horizonal&nbsp;Horizonal"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|HV|HV|HV|-|Horizontally transmitted waves that are received back at the sensor vertically|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Horizonal&nbsp;Vertical"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|VH|VH|VH|-|Vertically transmitted waves that are received back at the sensor horizontally|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Vertical&nbsp;Horizonal"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|VV|VV|VV|-|Vertically transmitted waves that are received back at the sensor vertically|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Vertical&nbsp;Vertical"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|`id` with prefix `namespace:reference-data--InSARPolarisation:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|HH|HH|HH|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Horizonal&nbsp;Horizonal"<br>&nbsp;&nbsp;}<br>]|Horizontally transmitted waves that are received back at the sensor horizontally|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|HV|HV|HV|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Horizonal&nbsp;Vertical"<br>&nbsp;&nbsp;}<br>]|Horizontally transmitted waves that are received back at the sensor vertically|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|VH|VH|VH|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Vertical&nbsp;Horizonal"<br>&nbsp;&nbsp;}<br>]|Vertically transmitted waves that are received back at the sensor horizontally|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|VV|VV|VV|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Vertical&nbsp;Vertical"<br>&nbsp;&nbsp;}<br>]|Vertically transmitted waves that are received back at the sensor vertically|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

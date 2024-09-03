@@ -147,7 +147,7 @@ Some status information is permanent or semipermanent. Other status information 
 * Link to the full reference value manifest for &rarr; [WellLicenseStatusType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseStatusType.1.json).
 * Link to the reference value workbook for &rarr; [WellLicenseStatusType.1.xlsx](../../ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellLicenseStatusType:`|Code|Name|Alias|Description|StatusClassID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellLicenseStatusType:`|Code|Name|NameAlias|Description|StatusClassID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Corporate.Approved|Corporate.Approved|Approved|-|-|WellLicenseStatusClass:Corporate:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
 |Corporate.Deferred|Corporate.Deferred|Deferred|-|-|WellLicenseStatusClass:Corporate:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|

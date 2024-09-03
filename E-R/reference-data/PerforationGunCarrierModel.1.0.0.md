@@ -146,7 +146,7 @@ The Perforating Gun Carrier Model used in a perforation interval.
 * Link to the full reference value manifest for &rarr; [PerforationGunCarrierModel](../../ReferenceValues/Manifests/reference-data/LOCAL/PerforationGunCarrierModel.1.json).
 * Link to the reference value workbook for &rarr; [PerforationGunCarrierModel.1.xlsx](../../ReferenceValues/Published/PerforationGunCarrierModel.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PerforationGunCarrierModel:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PerforationGunCarrierModel:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |38C-CleanPACK-HMX-HSD|38C-CleanPACK-HMX-HSD|38C CleanPACK, HMX, HSD|-|38C CleanPACK, HMX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 |38CCleanPACK-RDX-HSD|38CCleanPACK-RDX-HSD|38C CleanPACK, RDX, HSD|-|38C CleanPACK, RDX, HSD|Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|

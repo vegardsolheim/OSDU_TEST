@@ -147,7 +147,7 @@ A qualification of a mapping between catalog items. Mappings can be between 'ide
 * Link to the full reference value manifest for &rarr; [CatalogMapStateType](../../ReferenceValues/Manifests/reference-data/FIXED/CatalogMapStateType.1.json).
 * Link to the reference value workbook for &rarr; [CatalogMapStateType.1.xlsx](../../ReferenceValues/Published/CatalogMapStateType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CatalogMapStateType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CatalogMapStateType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |conditional|conditional|conditional|-|Indicates a mapping to a similar alternative with a different underlying conversion factor in the less significant digits. Other mapping alternatives may be available.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
 |conversion|conversion|conversion|-|A direct mapping is not specified, but the value can be converted to a supported item if the source definition is presumed to be valid.|Energistics|Energistics Unit of Measure Standard|1.0|Workbook Published/CatalogMapStateType.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|

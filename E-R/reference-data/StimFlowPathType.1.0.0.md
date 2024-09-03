@@ -146,7 +146,7 @@ The fluid flow path type used during a Stimulation Job which describes how where
 * Link to the full reference value manifest for &rarr; [StimFlowPathType](../../ReferenceValues/Manifests/reference-data/OPEN/StimFlowPathType.1.json).
 * Link to the reference value workbook for &rarr; [StimFlowPathType.1.xlsx](../../ReferenceValues/Authoring/StimFlowPathType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--StimFlowPathType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--StimFlowPathType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Annulus|Annulus|Annulus|-|Flow via the Annulus|OSDU|Workbook ReferenceValues/Authoring/StimFlowPathType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|
 |Casing|Casing|Casing|-|Flow via the Casing|OSDU|Workbook ReferenceValues/Authoring/StimFlowPathType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|

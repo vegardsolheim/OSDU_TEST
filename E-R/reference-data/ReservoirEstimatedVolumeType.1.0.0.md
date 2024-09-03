@@ -146,7 +146,7 @@ The discriminator type to scope work-product-component--ReservoirEstimatedVolume
 * Link to the full reference value manifest for &rarr; [ReservoirEstimatedVolumeType](../../ReferenceValues/Manifests/reference-data/FIXED/ReservoirEstimatedVolumeType.1.json).
 * Link to the reference value workbook for &rarr; [ReservoirEstimatedVolumeType.1.xlsx](../../ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ReservoirEstimatedVolumeType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ReservoirEstimatedVolumeType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |EstimatedInPlaceVolumes|EstimatedInPlaceVolumes|Estimated In-Place Volumes|-|The estimated volumes that exist(ed) before first production.|OSDU|Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.0.0.xlsx; commit SHA 2de28457.|2023-06-29T05:47:19+00:00|
 |EstimatedUltimateRecoverableVolumes|EstimatedUltimateRecoverableVolumes|Estimated Ultimate Recoverable Volumes|-|The estimated volumes expected to be economically recovered from a reservoir or field by the end of its producing life.|OSDU|Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.0.0.xlsx; commit SHA 2de28457.|2023-06-29T05:47:19+00:00|

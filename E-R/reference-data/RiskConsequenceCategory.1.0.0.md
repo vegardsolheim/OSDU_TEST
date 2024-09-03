@@ -146,7 +146,7 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 * Link to the full reference value manifest for &rarr; [RiskConsequenceCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskConsequenceCategory.1.json).
 * Link to the reference value workbook for &rarr; [RiskConsequenceCategory.1.xlsx](../../ReferenceValues/Published/RiskConsequenceCategory.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--RiskConsequenceCategory:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--RiskConsequenceCategory:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Asset|Asset|Asset|-|Consequences to physical assets such as equipment, products, computing infrastructure|Well Delivery Schema Group|Workbook Published/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |BusinessAndReputation|BusinessAndReputation|Business &amp; Reputation|-|Business consequences should the risk occur. for example: Financial consequences; consequences related to financial audit findings and/or incorrect financial reporting; media and reputational consequences; government, legal and or regulatory consequences; consequences related to damaged relationships with key stakeholders|Well Delivery Schema Group|Workbook Published/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

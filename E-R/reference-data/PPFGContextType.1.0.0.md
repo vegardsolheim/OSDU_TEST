@@ -136,7 +136,7 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 * Link to the full reference value manifest for &rarr; [PPFGContextType](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGContextType.1.json).
 * Link to the reference value workbook for &rarr; [PPFGContextType.1.xlsx](../../ReferenceValues/Published/PPFGContextType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PPFGContextType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PPFGContextType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |BasinModel|BasinModel|Basin Model|-|Dataset resulting from a general basin modeling|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Estimated|Estimated|Estimated|-|Dataset built as an estimation from other datasource|OSDU|Workbook Published/PPFGContextType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

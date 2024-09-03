@@ -149,7 +149,7 @@ Mathematical model used in cement calculations
 * Link to the full reference value manifest for &rarr; [FluidRheologicalModelType](../../ReferenceValues/Manifests/reference-data/OPEN/FluidRheologicalModelType.1.json).
 * Link to the reference value workbook for &rarr; [FluidRheologicalModelType.1.xlsx](../../ReferenceValues/Published/FluidRheologicalModelType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FluidRheologicalModelType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FluidRheologicalModelType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Bingham|Bingham|Bingham|-|Bingham|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |Herschel%20Buckley|Herschel Buckley|Herschel Buckley|-|Herschel Buckley|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|

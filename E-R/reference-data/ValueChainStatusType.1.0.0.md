@@ -149,7 +149,7 @@ Phase of the value chain where the custom stratigraphic column has been produced
 * Link to the full reference value manifest for &rarr; [ValueChainStatusType](../../ReferenceValues/Manifests/reference-data/FIXED/ValueChainStatusType.1.json).
 * Link to the reference value workbook for &rarr; [ValueChainStatusType.1.xlsx](../../ReferenceValues/Published/ValueChainStatusType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ValueChainStatusType:`|Code|Name|Alias|Description|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ValueChainStatusType:`|Code|Name|NameAlias|Description|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Exploration|Exploration|Exploration|-|The item referring to this ValueChainStatusType is used in the exploration phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
 |FieldDevelopment|FieldDevelopment|Field Development|-|The item referring to this ValueChainStatusType is used in the development phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
