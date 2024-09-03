@@ -1,0 +1,129 @@
+{
+  "SamplesAnalysisID": "namespace:work-product-component--SamplesAnalysis:SamplesAnalysis-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+  "SampleID": "namespace:master-data--Sample:SomeUniqueSampleID:",
+  "NMRTest": [
+    {
+      "TestCondition": "namespace:reference-data--NMRTestCondition:SomeUniqueNMRTestConditionID:",
+      "NMRTestSteps": [
+        {
+          "CumulativeWaterSaturation": {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+          },
+          "CumulativeVolume": {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+          },
+          "CumulativePorosity": {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:",
+            "PorosityType": "namespace:reference-data--PorosityMeasurementType:BrineSaturation:"
+          },
+          "IncrementalWaterSaturation": {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+          },
+          "IncrementalPorosity": {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:",
+            "PorosityType": "namespace:reference-data--PorosityMeasurementType:BrineSaturation:"
+          },
+          "IncrementalVolume": {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+          },
+          "T2FullySaturated": {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+          },
+          "T2PartiallySaturated": {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+          },
+          "T1CumulativePorosity": {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+          },
+          "T1CumulativeWaterSaturation": {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+          },
+          "T1IncrementalPorosity": {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+          },
+          "T1IncrementalWaterSaturation": {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+          }
+        }
+      ],
+      "NMRSummaryData": {
+        "BoundFluidBVI": {
+          "Value": 12345.6,
+          "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+        },
+        "NMRT2BoundFluidRelativetoPoreVolume": {
+          "Value": 12345.6,
+          "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+        },
+        "DisplacedFluid": "namespace:reference-data--DisplacedFluidType:SomeUniqueDisplacedFluidTypeID:",
+        "EchoSpacing": {
+          "Value": 12345.6,
+          "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+        },
+        "FreeFluidFFI": {
+          "Value": 12345.6,
+          "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+        },
+        "NMRT2FreeFluid": {
+          "Value": 12345.6,
+          "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+        },
+        "InjectedFluid": "namespace:reference-data--InjectionFluidType:SomeUniqueInjectionFluidTypeID:",
+        "Porosity": [
+          {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:",
+            "PorosityType": "namespace:reference-data--PorosityMeasurementType:BrineSaturation:"
+          }
+        ],
+        "Permeability": [
+          {
+            "Value": 12345.6,
+            "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:",
+            "PermeabilityType": "namespace:reference-data--PermeabilityMeasurementType:Gas:"
+          }
+        ],
+        "Swirr": {
+          "Value": 12345.6,
+          "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+        },
+        "NMRT2Swirr": {
+          "Value": 12345.6,
+          "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+        },
+        "T2CutOff": {
+          "Value": 12345.6,
+          "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+        },
+        "T2Mean": {
+          "Value": 12345.6,
+          "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+        },
+        "Temperature": {
+          "Value": 12345.6,
+          "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+        },
+        "PoreVolume": {
+          "Value": 12345.6,
+          "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+        },
+        "NetConfiningStress": {
+          "Value": 12345.6,
+          "UnitOfMeasure": "namespace:reference-data--UnitOfMeasure:m:"
+        }
+      }
+    }
+  ]
+}

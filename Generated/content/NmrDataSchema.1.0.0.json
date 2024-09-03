@@ -1,0 +1,685 @@
+{
+  "x-osdu-license": "Copyright 2024, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/content/NmrDataSchema.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:content--NmrDataSchema:1.0.0",
+  "title": "NmrDataSchema",
+  "description": "No Description",
+  "type": "object",
+  "properties": {
+    "SamplesAnalysisID": {
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SamplesAnalysis:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "work-product-component",
+          "EntityType": "SamplesAnalysis"
+        }
+      ]
+    },
+    "SampleID": {
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Sample:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "master-data",
+          "EntityType": "Sample"
+        }
+      ]
+    },
+    "NMRTest": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "title": "NMRTest",
+        "properties": {
+          "TestCondition": {
+            "type": "string",
+            "title": "Test Condition",
+            "description": "The sample condition at which the NMR test was conducted",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-NMRTestCondition:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+            "x-osdu-relationship": [
+              {
+                "GroupType": "reference-data",
+                "EntityType": "NMRTestCondition"
+              }
+            ]
+          },
+          "NMRTestSteps": {
+            "type": "array",
+            "title": "NMR Test Steps",
+            "description": "The dynamic core nmr test steps",
+            "items": {
+              "type": "object",
+              "title": "NMR Test Steps",
+              "description": "The dynamic core nmr test steps",
+              "properties": {
+                "CumulativeWaterSaturation": {
+                  "type": "object",
+                  "description": "Cumulative water saturation",
+                  "additionalProperties": false,
+                  "title": "CumulativeWaterSaturation",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "CumulativeVolume": {
+                  "type": "object",
+                  "description": "Cumulative volume of fluid calculated based on amplitude measurement",
+                  "additionalProperties": false,
+                  "title": "CumulativeVolume",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "CumulativePorosity": {
+                  "type": "object",
+                  "description": "Cumulative porosity of the core plug",
+                  "additionalProperties": false,
+                  "title": "CumulativePorosity",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    },
+                    "PorosityType": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PorosityMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "PorosityMeasurementType"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "IncrementalWaterSaturation": {
+                  "type": "object",
+                  "description": "Incremental water saturation",
+                  "additionalProperties": false,
+                  "title": "IncrementalWaterSaturation",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "IncrementalPorosity": {
+                  "type": "object",
+                  "description": "Incremental porosity of the core plug",
+                  "additionalProperties": false,
+                  "title": "IncrementalPorosity",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    },
+                    "PorosityType": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PorosityMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "PorosityMeasurementType"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "IncrementalVolume": {
+                  "type": "object",
+                  "description": "Incremental volume of fluid calculated based on amplitude measurement",
+                  "additionalProperties": false,
+                  "title": "IncrementalVolume",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "T2FullySaturated": {
+                  "type": "object",
+                  "description": "T2 (transverse or spin-spin relaxation) when the sample is fully saturated",
+                  "additionalProperties": false,
+                  "title": "T2FullySaturated",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "T2PartiallySaturated": {
+                  "type": "object",
+                  "description": "T2 (transverse or spin-spin relaxation) when the sample is partially saturated",
+                  "additionalProperties": false,
+                  "title": "T2PartiallySaturated",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "T1CumulativePorosity": {
+                  "type": "object",
+                  "description": "Cumulative porosity of the core plug based on T1",
+                  "additionalProperties": false,
+                  "title": "T1CumulativePorosity",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "T1CumulativeWaterSaturation": {
+                  "type": "object",
+                  "description": "Cumulative water saturation of the core plug based on T1",
+                  "additionalProperties": false,
+                  "title": "T1CumulativeWaterSaturation",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "T1IncrementalPorosity": {
+                  "type": "object",
+                  "description": "Incremental porosity of the core plug based on T1",
+                  "additionalProperties": false,
+                  "title": "T1IncrementalPorosity",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "T1IncrementalWaterSaturation": {
+                  "type": "object",
+                  "description": "Incremental water saturation of the core plug based on T1",
+                  "additionalProperties": false,
+                  "title": "T1IncrementalWaterSaturation",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "NMRSummaryData": {
+            "type": "object",
+            "title": "NMR Summary Data",
+            "additionalProperties": false,
+            "properties": {
+              "BoundFluidBVI": {
+                "type": "object",
+                "description": "Bound fluid following sample desaturation, relative to pore volume",
+                "additionalProperties": false,
+                "title": "BoundFluidBVI",
+                "properties": {
+                  "Value": {
+                    "type": "number"
+                  },
+                  "UnitOfMeasure": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
+                  }
+                }
+              },
+              "NMRT2BoundFluidRelativetoPoreVolume": {
+                "type": "object",
+                "description": "NMR t2 bound fluid relative to pore volume",
+                "additionalProperties": false,
+                "title": "NMRT2BoundFluidRelativetoPoreVolume",
+                "properties": {
+                  "Value": {
+                    "type": "number"
+                  },
+                  "UnitOfMeasure": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
+                  }
+                }
+              },
+              "DisplacedFluid": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DisplacedFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "reference-data",
+                    "EntityType": "DisplacedFluidType"
+                  }
+                ]
+              },
+              "EchoSpacing": {
+                "type": "object",
+                "description": "echo spacing Te",
+                "additionalProperties": false,
+                "title": "EchoSpacing",
+                "properties": {
+                  "Value": {
+                    "type": "number"
+                  },
+                  "UnitOfMeasure": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
+                  }
+                }
+              },
+              "FreeFluidFFI": {
+                "type": "object",
+                "description": "free fluid following sample desaturation, relative to pore volume",
+                "additionalProperties": false,
+                "title": "FreeFluidFFI",
+                "properties": {
+                  "Value": {
+                    "type": "number"
+                  },
+                  "UnitOfMeasure": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
+                  }
+                }
+              },
+              "NMRT2FreeFluid": {
+                "type": "object",
+                "description": "nmr t2 free fluid expressed relative to pore volume",
+                "additionalProperties": false,
+                "title": "NMRT2FreeFluid",
+                "properties": {
+                  "Value": {
+                    "type": "number"
+                  },
+                  "UnitOfMeasure": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
+                  }
+                }
+              },
+              "InjectedFluid": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-InjectionFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "reference-data",
+                    "EntityType": "InjectionFluidType"
+                  }
+                ]
+              },
+              "Porosity": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "title": "Porosity",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    },
+                    "PorosityType": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PorosityMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "PorosityMeasurementType"
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "Permeability": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "title": "Permeability",
+                  "properties": {
+                    "Value": {
+                      "type": "number"
+                    },
+                    "UnitOfMeasure": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "UnitOfMeasure"
+                        }
+                      ]
+                    },
+                    "PermeabilityType": {
+                      "type": "string",
+                      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PermeabilityMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                      "x-osdu-relationship": [
+                        {
+                          "GroupType": "reference-data",
+                          "EntityType": "PermeabilityMeasurementType"
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "Swirr": {
+                "type": "object",
+                "description": "irreducible water saturation relative to pore volume",
+                "additionalProperties": false,
+                "title": "Swirr",
+                "properties": {
+                  "Value": {
+                    "type": "number"
+                  },
+                  "UnitOfMeasure": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
+                  }
+                }
+              },
+              "NMRT2Swirr": {
+                "type": "object",
+                "description": "nmr t2 irreducible water saturation relative to pore volume",
+                "additionalProperties": false,
+                "title": "NMRT2Swirr",
+                "properties": {
+                  "Value": {
+                    "type": "number"
+                  },
+                  "UnitOfMeasure": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
+                  }
+                }
+              },
+              "T2CutOff": {
+                "type": "object",
+                "description": "t2 cut off time",
+                "additionalProperties": false,
+                "title": "T2CutOff",
+                "properties": {
+                  "Value": {
+                    "type": "number"
+                  },
+                  "UnitOfMeasure": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
+                  }
+                }
+              },
+              "T2Mean": {
+                "type": "object",
+                "description": "Average of T2 relaxation time",
+                "additionalProperties": false,
+                "title": "T2Mean",
+                "properties": {
+                  "Value": {
+                    "type": "number"
+                  },
+                  "UnitOfMeasure": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
+                  }
+                }
+              },
+              "Temperature": {
+                "type": "object",
+                "description": "Test temperature",
+                "additionalProperties": false,
+                "title": "Temperature",
+                "properties": {
+                  "Value": {
+                    "type": "number"
+                  },
+                  "UnitOfMeasure": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
+                  }
+                }
+              },
+              "PoreVolume": {
+                "type": "object",
+                "description": "Pore Volume",
+                "additionalProperties": false,
+                "title": "PoreVolume",
+                "properties": {
+                  "Value": {
+                    "type": "number"
+                  },
+                  "UnitOfMeasure": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
+                  }
+                }
+              },
+              "NetConfiningStress": {
+                "type": "object",
+                "description": "Net Confining Stress",
+                "additionalProperties": false,
+                "title": "NetConfiningStress",
+                "properties": {
+                  "Value": {
+                    "type": "number"
+                  },
+                  "UnitOfMeasure": {
+                    "type": "string",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "UnitOfMeasure"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "SamplesAnalysisID",
+    "SampleID"
+  ],
+  "x-osdu-inheriting-from-kind": []
+}
