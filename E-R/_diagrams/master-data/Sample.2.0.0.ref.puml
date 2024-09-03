@@ -29,6 +29,12 @@ package "Sample Referenced-by View" <<rectangle>>
 class "<size:24>Sample</size>" as Sample <<master-data>>
 left to right direction
 class "Sample" <<master-data>>
+package "content Entities" as Content <<frame>>
+{
+class "NmrDataSchema" <<content>> {
+SampleID
+}
+}
 package "master-data Entities" as MasterData <<frame>>
 {
 class "Sample" <<master-data>> {
@@ -50,6 +56,7 @@ class "SamplesAnalysis" <<work-product-component>> {
 SampleIDs[]
 }
 }
+"Content" -->  "Sample"
 "MasterData" -->  "Sample"
 "WorkProductComponent" -->  "Sample"
 abstract "AbstractCommonResources" <<Abstraction>>

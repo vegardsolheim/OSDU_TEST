@@ -29,12 +29,19 @@ package "PermeabilityMeasurementType Referenced-by View" <<rectangle>>
 class "<size:16>PermeabilityMeasurementType</size>" as PermeabilityMeasurementType <<reference-data>>
 left to right direction
 class "PermeabilityMeasurementType" <<reference-data>>
+package "content Entities" as Content <<frame>>
+{
+class "NmrDataSchema" <<content>> {
+NMRTest[].NMRSummaryData.Permeability[].PermeabilityType
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "RockSampleAnalysis" <<work-product-component>> {
 RoutineCoreAnalysis.RCAMeasurements[].PermeabilityMeasurementTypeID
 }
 }
+"Content" -->  "PermeabilityMeasurementType"
 "WorkProductComponent" -->  "PermeabilityMeasurementType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "PermeabilityMeasurementType" -right-|>  "AbstractCommonResources"

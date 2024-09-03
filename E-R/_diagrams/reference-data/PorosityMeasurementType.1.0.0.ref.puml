@@ -29,12 +29,21 @@ package "PorosityMeasurementType Referenced-by View" <<rectangle>>
 class "<size:16>PorosityMeasurementType</size>" as PorosityMeasurementType <<reference-data>>
 left to right direction
 class "PorosityMeasurementType" <<reference-data>>
+package "content Entities" as Content <<frame>>
+{
+class "NmrDataSchema" <<content>> {
+NMRTest[].NMRSummaryData.Porosity[].PorosityType
+NMRTest[].NMRTestSteps[].CumulativePorosity.PorosityType
+NMRTest[].NMRTestSteps[].IncrementalPorosity.PorosityType
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "RockSampleAnalysis" <<work-product-component>> {
 RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID
 }
 }
+"Content" -->  "PorosityMeasurementType"
 "WorkProductComponent" -->  "PorosityMeasurementType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "PorosityMeasurementType" -right-|>  "AbstractCommonResources"
