@@ -544,11 +544,12 @@ class ProposalGenerator(object):
         return result
 
     def __extract_entity_properties(self) -> dict:
+        title = Constants.kind_to_entity_name(Constants.path_to_kind(self.workbook_path))
         default_kind = 'ns:wks:<Group Type>--NoObjectName:NoVersion'
         kind = self.generated.get(Constants.X_SCHEMA_SOURCE, default_kind)
         side_car = self.generated.get(Constants.X_SIDE_CAR)
         result = {Pgc.HDR_VER: self.__get_sem_version_number(kind),
-                  Pgc.HDR_TIT: self.generated.get(Constants.TITLE, 'No Title'),
+                  Pgc.HDR_TIT: self.generated.get(Constants.TITLE, title),
                   Pgc.HDR_DSC: self.generated.get(Constants.DESCRIPTION, 'No Description'),
                   Pgc.HDR_GOV: self.generated.get(Constants.X_GOVERNANCE_MODEL, ''),
                   Pgc.HDR_AUT: self.generated.get(Constants.X_GOVERNANCE_AUTHORITIES, ''),

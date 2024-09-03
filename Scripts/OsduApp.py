@@ -10,6 +10,7 @@ from tzlocal import get_localzone
 from git import GitCommandError
 from typing import Union
 import webbrowser
+import traceback
 
 from Scripts.ProposalGenerator import ProposalGenerator, Arguments
 from Scripts.Constants import Constants
@@ -1089,6 +1090,8 @@ class OsduApp(wx.Frame):
                 self.__execute_menubar_function(mid)
             except FatalOsduComposerException as err:
                 self.__info_error_message_popup(f'Fatal Error\n{str(err)}')
+            except Exception as err:
+                self.raise_exception(err)
         else:
             Logger.log_error_or_warning('Error: Could not figure out which function to execute.')
 
@@ -1145,11 +1148,12 @@ class OsduApp(wx.Frame):
         return msg
 
     def __on_start(self, event):
-        self.__generate_all(True)
-        if HintsDialog.launch(self.panel):
+        ok = self.__generate_all(True)
+        if ok and HintsDialog.launch(self.panel):
             self.__update_action_checkboxes()
 
-    def __generate_all(self, start: bool):
+    def __generate_all(self, start: bool) -> bool:
+        ok = True
         Utility.milestone_status()
         self.__update_branch_name()
         if start:
@@ -1162,7 +1166,12 @@ class OsduApp(wx.Frame):
             self.__execute_selected_steps()
         except FatalOsduComposerException as err:
             self.__info_error_message_popup(f'Fatal Error\n{str(err)}')
+            ok = False
+        except Exception as err:
+            self.raise_exception(err)
+            ok = False
         self.__start_and_finish_logging(start=False)
+        return ok
 
     def __update_action_checkboxes(self):
         for action, enabled in HintsDialog.ACTIONS.items():
@@ -1632,6 +1641,12 @@ class OsduApp(wx.Frame):
         else:
             lines = [f'{in_args.e} was not used']
         Logger.WIDGET.AppendText('\n'.join(lines))
+
+    def raise_exception(self, err: BaseException):
+        trace_back = ''.join(traceback.TracebackException.from_exception(err).format())
+        msg = f'Fatal Error (unhandled script error, please submit an issue):\n{str(err)}\n\n{trace_back}'
+        self.__info_error_message_popup(msg)
+        Logger.log_error_or_warning(msg, True)
 
     @staticmethod
     def launch_app(arguments=None):
