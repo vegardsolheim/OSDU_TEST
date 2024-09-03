@@ -148,6 +148,34 @@ All Entities including AbstractWorkProductComponent  →  SpatialPoint.AsIngeste
 }
 package "content Entities" as Content <<frame>>
 {
+class "NmrDataSchema" <<content>> {
+NMRTest[].NMRSummaryData.BoundFluidBVI.UnitOfMeasure
+NMRTest[].NMRSummaryData.EchoSpacing.UnitOfMeasure
+NMRTest[].NMRSummaryData.FreeFluidFFI.UnitOfMeasure
+NMRTest[].NMRSummaryData.NMRT2BoundFluidRelativetoPoreVolume.UnitOfMeasure
+NMRTest[].NMRSummaryData.NMRT2FreeFluid.UnitOfMeasure
+NMRTest[].NMRSummaryData.NMRT2Swirr.UnitOfMeasure
+NMRTest[].NMRSummaryData.NetConfiningStress.UnitOfMeasure
+NMRTest[].NMRSummaryData.Permeability[].UnitOfMeasure
+NMRTest[].NMRSummaryData.PoreVolume.UnitOfMeasure
+NMRTest[].NMRSummaryData.Porosity[].UnitOfMeasure
+NMRTest[].NMRSummaryData.Swirr.UnitOfMeasure
+NMRTest[].NMRSummaryData.T2CutOff.UnitOfMeasure
+NMRTest[].NMRSummaryData.T2Mean.UnitOfMeasure
+NMRTest[].NMRSummaryData.Temperature.UnitOfMeasure
+NMRTest[].NMRTestSteps[].CumulativePorosity.UnitOfMeasure
+NMRTest[].NMRTestSteps[].CumulativeVolume.UnitOfMeasure
+NMRTest[].NMRTestSteps[].CumulativeWaterSaturation.UnitOfMeasure
+NMRTest[].NMRTestSteps[].IncrementalPorosity.UnitOfMeasure
+NMRTest[].NMRTestSteps[].IncrementalVolume.UnitOfMeasure
+NMRTest[].NMRTestSteps[].IncrementalWaterSaturation.UnitOfMeasure
+NMRTest[].NMRTestSteps[].T1CumulativePorosity.UnitOfMeasure
+NMRTest[].NMRTestSteps[].T1CumulativeWaterSaturation.UnitOfMeasure
+NMRTest[].NMRTestSteps[].T1IncrementalPorosity.UnitOfMeasure
+NMRTest[].NMRTestSteps[].T1IncrementalWaterSaturation.UnitOfMeasure
+NMRTest[].NMRTestSteps[].T2FullySaturated.UnitOfMeasure
+NMRTest[].NMRTestSteps[].T2PartiallySaturated.UnitOfMeasure
+}
 class "SeismicHistogram" <<content>> {
 AmplitudeUnitOfMeasureID
 }
