@@ -4333,6 +4333,260 @@
       }
     ]
   },
+  "content--NmrDataSchema.1.0.0": {
+    "dependencies": [],
+    "entity_name": "NmrDataSchema",
+    "group": "content",
+    "inherited_from": [],
+    "kind": "osdu:wks:content--NmrDataSchema:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "SamplesAnalysisID",
+        "targetEntity": "SamplesAnalysis",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleID",
+        "targetEntity": "Sample",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].TestCondition",
+        "targetEntity": "NMRTestCondition",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].CumulativeWaterSaturation.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].CumulativeVolume.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].CumulativePorosity.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].CumulativePorosity.PorosityType",
+        "targetEntity": "PorosityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].IncrementalWaterSaturation.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].IncrementalPorosity.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].IncrementalPorosity.PorosityType",
+        "targetEntity": "PorosityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].IncrementalVolume.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].T2FullySaturated.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].T2PartiallySaturated.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].T1CumulativePorosity.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].T1CumulativeWaterSaturation.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].T1IncrementalPorosity.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRTestSteps[].T1IncrementalWaterSaturation.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.BoundFluidBVI.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.NMRT2BoundFluidRelativetoPoreVolume.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.DisplacedFluid",
+        "targetEntity": "DisplacedFluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.EchoSpacing.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.FreeFluidFFI.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.NMRT2FreeFluid.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.InjectedFluid",
+        "targetEntity": "InjectionFluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.Porosity[].UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.Porosity[].PorosityType",
+        "targetEntity": "PorosityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.Permeability[].UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.Permeability[].PermeabilityType",
+        "targetEntity": "PermeabilityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.Swirr.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.NMRT2Swirr.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.T2CutOff.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.T2Mean.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.Temperature.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.PoreVolume.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "NMRTest[].NMRSummaryData.NetConfiningStress.UnitOfMeasure",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "content--SeismicHistogram.1.0.0": {
     "dependencies": [
       "AbstractContent.1.0.0"

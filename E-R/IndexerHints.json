@@ -228,6 +228,12 @@
     "GeoContexts[]": "nested",
     "LineageAssertions[]": "flattened"
   },
+  "osdu:wks:content--NmrDataSchema:1.0.0": {
+    "NMRTest[]": "object",
+    "NMRTest[].NMRTestSteps[]": "object",
+    "NMRTest[].NMRSummaryData.Porosity[]": "object",
+    "NMRTest[].NMRSummaryData.Permeability[]": "object"
+  },
   "osdu:wks:content--SeismicHistogram:1.0.0": {
     "Histograms[]": "object"
   },

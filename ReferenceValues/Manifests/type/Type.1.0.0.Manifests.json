@@ -2,6 +2,66 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
+      "id": "{{NAMESPACE}}:type--Type:NmrDataSchema",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NmrDataSchema",
+        "Description": "No Description",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/content/NmrDataSchema.1.0.0.json",
+        "SchemaKind": "osdu:wks:content--NmrDataSchema:1.0.0",
+        "GroupType": "content",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": []
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:NmrDataSchema.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NmrDataSchema.1",
+        "Description": "No Description",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/content/NmrDataSchema.1.0.0.json",
+        "SchemaKind": "osdu:wks:content--NmrDataSchema:1.0.0",
+        "GroupType": "content",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": []
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:SeismicHistogram",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {

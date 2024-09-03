@@ -160,6 +160,9 @@ The method of porosity measurement used to determine basic rock properties by ro
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [NmrDataSchema.1.0.0](../content/NmrDataSchema.1.0.0.md) | NMRTest[].NMRTestSteps[].CumulativePorosity.PorosityType | one |  |
+| Referred to by | [NmrDataSchema.1.0.0](../content/NmrDataSchema.1.0.0.md) | NMRTest[].NMRTestSteps[].IncrementalPorosity.PorosityType | one |  |
+| Referred to by | [NmrDataSchema.1.0.0](../content/NmrDataSchema.1.0.0.md) | NMRTest[].NMRSummaryData.Porosity[].PorosityType | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PorosityMeasurementTypeID | one |  |

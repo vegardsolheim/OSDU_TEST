@@ -166,6 +166,7 @@ The kind of permeability measurement applied in, e.g., routine core analysis.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [NmrDataSchema.1.0.0](../content/NmrDataSchema.1.0.0.md) | NMRTest[].NMRSummaryData.Permeability[].PermeabilityType | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PermeabilityMeasurementTypeID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PermeabilityMeasurementTypeID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](../work-product-component/RockSampleAnalysis.1.2.0.md) | RoutineCoreAnalysis.RCAMeasurements[].PermeabilityMeasurementTypeID | one |  |

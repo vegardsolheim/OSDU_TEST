@@ -332,6 +332,7 @@ This object captures attributes of a sample/ specimen (rock or fluid) acquired e
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [NmrDataSchema.1.0.0](../content/NmrDataSchema.1.0.0.md) | SampleID | one |  |
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | ParentSampleIDs[] | many (as array) |  |
 | Referred to by | [SampleChainOfCustodyEvent.1.0.0](SampleChainOfCustodyEvent.1.0.0.md) | SampleID | one |  |
 | Referred to by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | SampleIDs[] | many (as array) |  |
