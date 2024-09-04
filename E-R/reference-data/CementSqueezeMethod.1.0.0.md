@@ -146,7 +146,7 @@ Method used to achieve squeeze.
 * Link to the full reference value manifest for &rarr; [CementSqueezeMethod](../../ReferenceValues/Manifests/reference-data/OPEN/CementSqueezeMethod.1.json).
 * Link to the reference value workbook for &rarr; [CementSqueezeMethod.1.xlsx](../../ReferenceValues/Published/CementSqueezeMethod.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementSqueezeMethod:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CementSqueezeMethod:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |BradenheadSqueeze|BradenheadSqueeze|Bradenhead Squeeze|-|Bradenhead Squeeze|OSDU|Workbook Published/CementSqueezeMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |DrillableCementRetainerSqueeze|DrillableCementRetainerSqueeze|Drillable Cement Retainer Squeeze|-|Drillable Cement Retainer Squeeze|OSDU|Workbook Published/CementSqueezeMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|

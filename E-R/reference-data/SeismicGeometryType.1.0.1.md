@@ -149,7 +149,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicGeometryType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicGeometryType.1.json).
 
-|`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
+|`id` with prefix `namespace:reference-data--SeismicGeometryType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |2D|2D|2D|-|Receivers and energy sources roughly colinear in single line near Earth&#x27;s surface.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:22:36+00:00|-|-|
 |3D.MultiAzimuth|3D.MultiAzimuth|Multi azimuth|-|3D acquisition with a design involving at least 3 narrow azimuth surveys that cover the same survey area. The data is then combined during processing.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:22:36+00:00|https://wiki.seg.org/wiki/Acquisition|-|

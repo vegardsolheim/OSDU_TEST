@@ -146,7 +146,7 @@ Type of weather observed during the operations reporting period
 * Link to the full reference value manifest for &rarr; [WeatherType](../../ReferenceValues/Manifests/reference-data/FIXED/WeatherType.1.json).
 * Link to the reference value workbook for &rarr; [WeatherType.1.xlsx](../../ReferenceValues/Published/WeatherType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WeatherType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WeatherType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |cloudy|cloudy|Cloudy|-|When the predominant/average sky condition is covered completely by opaque (not transparent) clouds. In other words, 8 octants of the sky is covered by opaque clouds.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |drizzle|drizzle|Drizzle|-|Fairly uniform precipitation composed exclusively of fine drops very close together. Drizzle appears to float while following air currents, but unlike fog droplets, it falls to the ground. Quite often fog and drizzle occur together.|www.weather.gov|Workbook Published/WeatherType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|

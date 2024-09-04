@@ -146,16 +146,16 @@ The types of materials that may be pumped during a Stimulation Job/Stage.
 * Link to the full reference value manifest for &rarr; [StimMaterialType](../../ReferenceValues/Manifests/reference-data/OPEN/StimMaterialType.1.json).
 * Link to the reference value workbook for &rarr; [StimMaterialType.1.xlsx](../../ReferenceValues/Authoring/StimMaterialType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--StimMaterialType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Additive|Additive|Additive|-|Chemical or material additive|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|-|
-|Brine|Brine|Brine|-|Brine fluid|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|-|
-|CO2|CO2|CO2|-|Carbon Dioxide gas for foam fracs|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Carbon&nbsp;Dioxide"<br>&nbsp;&nbsp;}<br>]|
-|Gel|Gel|Gel|-|Gel to suspend and transport proppant|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|-|
-|N2|N2|N2|-|Nitrogen gas for foam fracs|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Nitrogen"<br>&nbsp;&nbsp;}<br>]|
-|Other|Other|Other|-|Other|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|-|
-|ProppantAgent|ProppantAgent|Proppant Agent|-|Proppant agent|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|-|
-|Water|Water|Water|-|Water|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|-|
+|`id` with prefix `namespace:reference-data--StimMaterialType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Additive|Additive|Additive|-|Chemical or material additive|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|
+|Brine|Brine|Brine|-|Brine fluid|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|
+|CO2|CO2|CO2|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Carbon&nbsp;Dioxide"<br>&nbsp;&nbsp;}<br>]|Carbon Dioxide gas for foam fracs|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|
+|Gel|Gel|Gel|-|Gel to suspend and transport proppant|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|
+|N2|N2|N2|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Nitrogen"<br>&nbsp;&nbsp;}<br>]|Nitrogen gas for foam fracs|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|
+|Other|Other|Other|-|Other|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|
+|ProppantAgent|ProppantAgent|Proppant Agent|-|Proppant agent|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|
+|Water|Water|Water|-|Water|OSDU|Workbook ReferenceValues/Authoring/StimMaterialType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

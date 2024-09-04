@@ -146,7 +146,7 @@ High-level definition of the slurry type, which often relates to the objective o
 * Link to the full reference value manifest for &rarr; [CementSlurryType](../../ReferenceValues/Manifests/reference-data/LOCAL/CementSlurryType.1.json).
 * Link to the reference value workbook for &rarr; [CementSlurryType.1.xlsx](../../ReferenceValues/Published/CementSlurryType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementSlurryType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CementSlurryType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |EngineeredBlend|EngineeredBlend|Engineered Blend|-|Engineered Blend|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |LCMSqueezeSlurry|LCMSqueezeSlurry|LCM/Squeeze Slurry|-|LCM/Squeeze Slurry used for remedial cement job|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|

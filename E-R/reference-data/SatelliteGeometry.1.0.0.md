@@ -146,7 +146,7 @@ the reference value type defining the orbit or flight direction of the satellite
 * Link to the full reference value manifest for &rarr; [SatelliteGeometry](../../ReferenceValues/Manifests/reference-data/OPEN/SatelliteGeometry.1.json).
 * Link to the reference value workbook for &rarr; [SatelliteGeometry.1.xlsx](../../ReferenceValues/Published/SatelliteGeometry.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SatelliteGeometry:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SatelliteGeometry:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Ascending|Ascending|Ascending|-|The satellite is travelling South to North and imaging to the East|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 |Descending|Descending|Descending|-|The satellite is travelling North to South and imaging to the West|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|

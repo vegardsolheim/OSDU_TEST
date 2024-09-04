@@ -146,7 +146,7 @@ These services are specific to the license and its management.
 * Link to the full reference value manifest for &rarr; [WellLicenseServiceType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseServiceType.1.json).
 * Link to the reference value workbook for &rarr; [WellLicenseServiceType.1.xlsx](../../ReferenceValues/Authoring/WellLicenseServiceType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellLicenseServiceType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellLicenseServiceType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Field|Field|Field|-|-|Workbook ReferenceValues/Authoring/WellLicenseServiceType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
 |Office|Office|Office|-|-|Workbook ReferenceValues/Authoring/WellLicenseServiceType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|

@@ -146,7 +146,7 @@ Descriptive terms for the quantity of fossils within a sample.
 * Link to the full reference value manifest for &rarr; [FossilRecovery](../../ReferenceValues/Manifests/reference-data/OPEN/FossilRecovery.1.json).
 * Link to the reference value workbook for &rarr; [FossilRecovery.1.xlsx](../../ReferenceValues/Published/FossilRecovery.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FossilRecovery:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FossilRecovery:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Good|Good|Good|-|fossils are abundant in the sample, and recovery is relatively easy. Fossils may be well-preserved, and most types are present in sufficient numbers for analysis.|Workbook ReferenceValues/Published/FossilRecovery.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
 |Medium|Medium|Medium|-|fossils are present in moderate numbers, and recovery is relatively easy but still requires some effort. Fossils may be moderately-preserved, and some types may be more abundant than others.|Workbook ReferenceValues/Published/FossilRecovery.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|

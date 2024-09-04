@@ -146,7 +146,7 @@ Seismic polarity describes the appearance of the seismic response to an isolated
 * Link to the full reference value manifest for &rarr; [SeismicPolarity](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPolarity.1.json).
 * Link to the reference value workbook for &rarr; [SeismicPolarity.1.xlsx](../../ReferenceValues/Published/SeismicPolarity.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SeismicPolarity:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SeismicPolarity:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |NegativeEU|NegativeEU|NegativeEU|-|For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with a down-kick; the center of a positive symmetrical (zero-phase) wavelet  is a peak.|-|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples|Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.|2022-09-19T14:23:56+02:00|
 |NegativeSEG|NegativeSEG|NegativeSEG|-|For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with an up-kick; the center of a positive symmetrical (zero-phase) wavelet  is a trough.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples|Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.|2022-09-19T14:23:56+02:00|

@@ -469,10 +469,9 @@ class SchemaUpgradeReferenceCatalog(object):
 class CreateReferenceValueUpgradeResources(object):
     REPO_ROOT = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES))
     ROOT = str(os.path.join(REPO_ROOT, Constants.REFERENCE_VALUES_RESOURCES, 'OSDU', 'SchemaAndValueUpgrade'))
-    REFERENCE_VALUE_UPGRADE_LOOKUP_JSON = str(os.path.join(ROOT, 'ReferenceValueUpgradeLookUp.json'))
-    V1 = '1'
-    V2 = '2'
-    VERSION = '2'
+    VERSION = '2'  # we only create resources for the latest major version - otherwise we run the risk to overwrite
+    # the records (the record ids are the same).
+    REFERENCE_VALUE_UPGRADE_LOOKUP_JSON = str(os.path.join(ROOT, f'ReferenceValueUpgradeLookUp.{VERSION}.json'))
     __CANDIDATES = ['Published', 'Authoring']  # prioritizing any published workbook
     __MIGRATE_TO_KIND = 'MigrateToKind'
     VALUE_UPGRADE_RESOURCES = 'ValueUpgradeResources'
@@ -490,23 +489,21 @@ class CreateReferenceValueUpgradeResources(object):
     def __init__(self):
         warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         self.__usage = Utility.load_json(SchemaUpgradeConfiguration.REF_USAGE_FILE)
-        for version in [self.V1, self.V2]:
-            self.__version = version
-            self.__write_wb = False
-            self.__write_js = False
-            self.__header_row = -1
-            self.__header_lut = {}
-            self.__sheet = None
-            self.__alignment = Alignment(wrap_text=True, vertical='top')
-            self.__wb_name = f'ReferenceValueUpgradeLookUp.{version}.xlsx'
-            self.__json_path = str(os.path.join(self.ROOT, f'ReferenceValueUpgradeLookUp.{version}.json'))
-            self.__wb_path = self.__workbook_path(self.__wb_name)
-            if os.path.isfile(self.__wb_path):
-                self.__wb = openpyxl.load_workbook(filename=self.__wb_path, data_only=True)
-                if self.__read_header():
-                    lookup = self.__populate_json()
-                    self.__populate_wb(lookup)
-                    self.__save_wb()
+        self.__write_wb = False
+        self.__write_js = False
+        self.__header_row = -1
+        self.__header_lut = {}
+        self.__sheet = None
+        self.__alignment = Alignment(wrap_text=True, vertical='top')
+        self.__wb_name = f'ReferenceValueUpgradeLookUp.{self.VERSION}.xlsx'
+        self.__json_path = str(os.path.join(self.ROOT, f'ReferenceValueUpgradeLookUp.{self.VERSION}.json'))
+        self.__wb_path = self.__workbook_path(self.__wb_name)
+        if os.path.isfile(self.__wb_path):
+            self.__wb = openpyxl.load_workbook(filename=self.__wb_path, data_only=True)
+            if self.__read_header():
+                lookup = self.__populate_json()
+                self.__populate_wb(lookup)
+                self.__save_wb()
 
     def __read_header(self) -> bool:
         must_find = {'Name': False, 'Code': False, 'LookUp': False, 'UsingKinds': False}
@@ -558,14 +555,13 @@ class CreateReferenceValueUpgradeResources(object):
             all_kinds.extend(other_kinds)
             usage = self.__usage.get(entity)
             if look_up and usage:
-                usage = self.__version_adapt(usage)
                 done_kinds.append(entity)
                 data = {}
                 self.__add_one_json(entity, look_up, usage, is_complex, data)
                 data_blocks[entity] = data
         for kind in sorted(all_kinds, key=str.casefold):
             if kind not in done_kinds:
-                if usage := self.__version_adapt(self.__usage.get(kind)):
+                if usage := self.__usage.get(kind):
                     data = {}
                     self.__add_one_json(kind, None, usage, False, data)
                     data_blocks[kind] = data
@@ -670,16 +666,3 @@ class CreateReferenceValueUpgradeResources(object):
                 if other_kind not in other_kinds:
                     other_kinds.append(other_kind)
         return is_complex, other_kinds
-
-    def __version_adapt(self, usage: dict) -> dict:
-        if self.__version == self.V2:
-            return usage
-        result = {}
-        for kind, usage_list in usage.items():
-            items = []
-            for usage_item in usage_list:
-                item = {ReferenceValueUsage.PATH: usage_item.get(ReferenceValueUsage.PATH, ''),
-                        ReferenceValueUsage.MODE: usage_item.get(ReferenceValueUsage.MODES, [])[-1]}
-                items.append(item)
-            result[kind] = items
-        return result

@@ -146,7 +146,7 @@ The type of fluid present in the wellbore at the time of the wellbore activity, 
 * Link to the full reference value manifest for &rarr; [WellboreFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreFluidType.1.json).
 * Link to the reference value workbook for &rarr; [WellboreFluidType.1.xlsx](../../ReferenceValues/Published/WellboreFluidType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellboreFluidType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellboreFluidType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Gas|Gas|Gas|-|Formation gas in the wellbore, as experienced during production logging|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.|2023-03-14T11:05:40+00:00|
 |OilBasedMud|OilBasedMud|Oil-Based Mud|-|Synthetic or mineral oil-based mud in the wellbore|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.|2023-03-14T11:05:40+00:00|

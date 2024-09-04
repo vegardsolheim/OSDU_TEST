@@ -146,7 +146,7 @@ High-level type definition of the main fluid types used during a Cement job (inc
 * Link to the full reference value manifest for &rarr; [CementFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/CementFluidType.1.json).
 * Link to the reference value workbook for &rarr; [CementFluidType.1.xlsx](../../ReferenceValues/Published/CementFluidType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementFluidType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CementFluidType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Cement|Cement|Cement|-|Cement Slurry|OSDU|Workbook Published/CementFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |DisplacementFluid|DisplacementFluid|Displacement Fluid|-|Displacement Fluid|OSDU|Workbook Published/CementFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|

@@ -146,7 +146,7 @@ Detailed outcomes from a drilling activity
 * Link to the full reference value manifest for &rarr; [ActivityOutcomeDetail](../../ReferenceValues/Manifests/reference-data/FIXED/ActivityOutcomeDetail.1.json).
 * Link to the reference value workbook for &rarr; [ActivityOutcomeDetail.1.xlsx](../../ReferenceValues/Published/ActivityOutcomeDetail.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ActivityOutcomeDetail:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ActivityOutcomeDetail:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |circulation%20loss|circulation loss|Circulation Loss|-|Circulation lost to the formation.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |equipment%20failure|equipment failure|Equipment Failure|-|Equipment failure occurred.|OSDU|Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|

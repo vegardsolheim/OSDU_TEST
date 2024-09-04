@@ -139,7 +139,7 @@ Used to describe the resource security classifications.
 * Link to the full reference value manifest for &rarr; [ResourceSecurityClassification](../../ReferenceValues/Manifests/reference-data/LOCAL/ResourceSecurityClassification.1.json).
 * Link to the reference value workbook for &rarr; [ResourceSecurityClassification.1.xlsx](../../ReferenceValues/Published/ResourceSecurityClassification.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ResourceSecurityClassification:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ResourceSecurityClassification:`|Code|Name|NameAlias|Description|InactiveIndicator|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |CLASSIFIED|~~CLASSIFIED~~|~~CLASSIFIED~~|~~-~~|~~DEPRECATED: Original SDU classification label &#x27;classified&#x27;.~~|~~True~~|~~The Open Group~~|~~SDU~~|~~R1~~|~~Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx; commit SHA cb4da200.~~|~~2023-07-26T05:38:14+00:00~~|
 |CONFIDENTIAL|~~CONFIDENTIAL~~|~~CONFIDENTIAL~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Confidential&quot; with Name=&quot;Confidential&quot; instead. Original SDU classification label &#x27;confidential&#x27;.~~|~~True~~|~~The Open Group~~|~~SDU~~|~~R1~~|~~Workbook ReferenceValues/Published/ResourceSecurityClassification.1.0.1.xlsx; commit SHA cb4da200.~~|~~2023-07-26T05:38:14+00:00~~|

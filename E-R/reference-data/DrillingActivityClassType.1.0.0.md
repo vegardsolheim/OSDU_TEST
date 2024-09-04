@@ -146,7 +146,7 @@ The type of drilling activity classes
 * Link to the full reference value manifest for &rarr; [DrillingActivityClassType](../../ReferenceValues/Manifests/reference-data/OPEN/DrillingActivityClassType.1.json).
 * Link to the reference value workbook for &rarr; [DrillingActivityClassType.1.xlsx](../../ReferenceValues/Published/DrillingActivityClassType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DrillingActivityClassType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DrillingActivityClassType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |downtime|downtime|downtime|-|The activity was non productive time|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
 |planned|planned|planned|-|The activity was planned to have been performed|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|

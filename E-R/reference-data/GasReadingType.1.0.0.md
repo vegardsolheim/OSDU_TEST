@@ -146,7 +146,7 @@ Type of gas readings associated with an operations report
 * Link to the full reference value manifest for &rarr; [GasReadingType](../../ReferenceValues/Manifests/reference-data/FIXED/GasReadingType.1.json).
 * Link to the reference value workbook for &rarr; [GasReadingType.1.xlsx](../../ReferenceValues/Published/GasReadingType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--GasReadingType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--GasReadingType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |background_gas|background_gas|Background Gas|-|Gas liberated from the pores of the rock volume destroyed by the bit|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |circulating|circulating|Circulating|-|Gas that enters the wellbore after cuttings have been circulated out and while the mud pumps are still on|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|

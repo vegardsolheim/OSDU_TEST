@@ -136,7 +136,7 @@ The PPFG Curve Family reflects the level of probability associated to the Curve 
 * Link to the full reference value manifest for &rarr; [PPFGCurveProbability](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveProbability.1.json).
 * Link to the reference value workbook for &rarr; [PPFGCurveProbability.1.xlsx](../../ReferenceValues/Published/PPFGCurveProbability.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PPFGCurveProbability:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PPFGCurveProbability:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |High|High|High|-|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Low|Low|Low|-|Lowest scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

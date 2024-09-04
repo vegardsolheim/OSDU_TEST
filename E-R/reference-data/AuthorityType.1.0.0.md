@@ -146,7 +146,7 @@ The type of authority given to a business associate, often an employee of a comp
 * Link to the full reference value manifest for &rarr; [AuthorityType](../../ReferenceValues/Manifests/reference-data/LOCAL/AuthorityType.1.json).
 * Link to the reference value workbook for &rarr; [AuthorityType.1.xlsx](../../ReferenceValues/Authoring/AuthorityType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--AuthorityType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--AuthorityType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |ContractNegotiation|ContractNegotiation|Contract Negotiation|-|The power to negotiate contracts between business associates.|Workbook ReferenceValues/Authoring/AuthorityType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
 |ContractSigning|ContractSigning|Contract Signing|-|The power to sign contracts between business associates.|Workbook ReferenceValues/Authoring/AuthorityType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|

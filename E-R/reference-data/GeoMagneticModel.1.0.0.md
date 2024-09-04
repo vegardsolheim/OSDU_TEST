@@ -146,7 +146,7 @@ The name of the model used to calculate the geomagnetic field at a given date, l
 * Link to the full reference value manifest for &rarr; [GeoMagneticModel](../../ReferenceValues/Manifests/reference-data/OPEN/GeoMagneticModel.1.json).
 * Link to the reference value workbook for &rarr; [GeoMagneticModel.1.xlsx](../../ReferenceValues/Published/GeoMagneticModel.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--GeoMagneticModel:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--GeoMagneticModel:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |BGGM2000|BGGM2000|BGGM 2000|-|British Geological Survey Global Geomagnetic Model 2000|BGGM2000|British Geological Survey (BGS)|https://geomag.bgs.ac.uk/data_service/directionaldrilling/bggm.html|2000|Workbook ReferenceValues/Published/GeoMagneticModel.1.xlsx; commit SHA e3ae7f79.|2024-07-04T12:33:51+00:00|
 |BGGM2001|BGGM2001|BGGM 2001|-|British Geological Survey Global Geomagnetic Model 2001|BGGM2001|British Geological Survey (BGS)|https://geomag.bgs.ac.uk/data_service/directionaldrilling/bggm.html|2001|Workbook ReferenceValues/Published/GeoMagneticModel.1.xlsx; commit SHA e3ae7f79.|2024-07-04T12:33:51+00:00|

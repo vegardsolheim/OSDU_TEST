@@ -147,7 +147,7 @@ Role [Well Role] is the current purpose, whether planned or actual. If there are
 * The table below shows all 15 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellRole](../../ReferenceValues/Manifests/reference-data/OPEN/WellRole.1.json).
 
-|`id` with prefix `namespace:reference-data--WellRole:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellRole:`|Code|Name|NameAlias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Inject.MultipleProducts|Inject.MultipleProducts|Multiple Products|-|In a Multiple Products injector, the injection alternates between products.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T17:12:44+00:00|
 |Inject.SingleProduct|Inject.SingleProduct|Single Product|-|In a Single Product injector, the injection does not alternate between products.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T17:12:44+00:00|

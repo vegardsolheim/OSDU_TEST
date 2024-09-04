@@ -146,7 +146,7 @@ List of external component placement patterns which describe frequency of the eq
 * Link to the full reference value manifest for &rarr; [TubularExtCompAttachPattern](../../ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachPattern.1.json).
 * Link to the reference value workbook for &rarr; [TubularExtCompAttachPattern.1.xlsx](../../ReferenceValues/Published/TubularExtCompAttachPattern.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TubularExtCompAttachPattern:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--TubularExtCompAttachPattern:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |11|11|1 per joint|-|1 attachment per joint.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
 |12|12|1 per 2 joints|-|1 attachment per 2 joints.|OSDU|Workbook Published/TubularExtCompAttachPattern.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|

@@ -148,7 +148,7 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 * Link to the full reference value manifest for &rarr; [ActivityStatus](../../ReferenceValues/Manifests/reference-data/OPEN/ActivityStatus.1.json).
 * Link to the reference value workbook for &rarr; [ActivityStatus.1.xlsx](../../ReferenceValues/Published/ActivityStatus.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ActivityStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ActivityStatus:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Aborted|Aborted|Aborted|-|The activity state transitioned from Planned, InProgress or Suspended to an aborted state. The activity is not completed, the final state.|-|Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA c95af075.|2022-09-21T09:03:43+02:00|
 |Completed|Completed|Completed|-|The ongoing (InProgress) activity transitioned into the completed state. This is the final ActivityStatus for a successful completion.|OSDU|Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA f16e66cd.|2022-09-23T08:52:02+02:00|

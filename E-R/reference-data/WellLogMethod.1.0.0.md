@@ -146,15 +146,15 @@ A reference value list for well logging methods as defined by the Energistics Pr
 * Link to the full reference value manifest for &rarr; [WellLogMethod](../../ReferenceValues/Manifests/reference-data/OPEN/WellLogMethod.1.json).
 * Link to the reference value workbook for &rarr; [WellLogMethod.1.xlsx](../../ReferenceValues/Published/WellLogMethod.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellLogMethod:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CoiledTubing|CoiledTubing|Coiled Tubing|-|Logging during coiled tubing operations.|-|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
-|Computed|Computed|Computed|-|Interpreted or Computed.|-|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
-|DistributedMeasurement|DistributedMeasurement|Distributed Measurement|-|Any measurement continuously taken along the wellbore.|-|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
-|MeasurementWhileDrilling|MeasurementWhileDrilling|Measurement While Drilling|-|Measure While Drilling (MWD)  includes Logging While Drilling (LWD).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MWD"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LWD"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Logging&nbsp;While&nbsp;Drilling"<br>&nbsp;&nbsp;}<br>]|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
-|SubseaSensor|SubseaSensor|Subsea Sensor|-|Any data collected from sensors subsea.|-|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
-|SurfaceSensor|SurfaceSensor|Surface Sensor|-|Any data collected from sensors at the surface.|-|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
-|Wireline|Wireline|Wireline|-|Measurements taken by wireline.|-|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
+|`id` with prefix `namespace:reference-data--WellLogMethod:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CoiledTubing|CoiledTubing|Coiled Tubing|-|Logging during coiled tubing operations.|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
+|Computed|Computed|Computed|-|Interpreted or Computed.|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
+|DistributedMeasurement|DistributedMeasurement|Distributed Measurement|-|Any measurement continuously taken along the wellbore.|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
+|MeasurementWhileDrilling|MeasurementWhileDrilling|Measurement While Drilling|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"MWD"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LWD"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Logging&nbsp;While&nbsp;Drilling"<br>&nbsp;&nbsp;}<br>]|Measure While Drilling (MWD)  includes Logging While Drilling (LWD).|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
+|SubseaSensor|SubseaSensor|Subsea Sensor|-|Any data collected from sensors subsea.|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
+|SurfaceSensor|SurfaceSensor|Surface Sensor|-|Any data collected from sensors at the surface.|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
+|Wireline|Wireline|Wireline|-|Measurements taken by wireline.|Energistics PWLS-3|2021-02-25T12:00:00Z|Workbook ReferenceValues/Published/WellLogMethod.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

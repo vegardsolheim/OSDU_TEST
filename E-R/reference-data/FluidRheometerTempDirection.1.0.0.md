@@ -146,7 +146,7 @@ The temperature trend when rheometer readings are taken.
 * Link to the full reference value manifest for &rarr; [FluidRheometerTempDirection](../../ReferenceValues/Manifests/reference-data/FIXED/FluidRheometerTempDirection.1.json).
 * Link to the reference value workbook for &rarr; [FluidRheometerTempDirection.1.xlsx](../../ReferenceValues/Published/FluidRheometerTempDirection.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FluidRheometerTempDirection:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FluidRheometerTempDirection:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Down|Down|Down|-|Down - temperature dropping as rheometer readings taken|OSDU|Workbook Published/FluidRheometerTempDirection.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |Up|Up|Up|-|Up - temperature rising as rheometer readings taken|OSDU|Workbook Published/FluidRheometerTempDirection.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|

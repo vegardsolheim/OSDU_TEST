@@ -149,7 +149,7 @@ Identifies the "What" condition of the downtime event; i.e. what general type of
 * Link to the full reference value manifest for &rarr; [DowntimeReasonType](../../ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReasonType.1.json).
 * Link to the reference value workbook for &rarr; [DowntimeReasonType.1.xlsx](../../ReferenceValues/Authoring/DowntimeReasonType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DowntimeReasonType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DowntimeReasonType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |01_CONSTRUCT|01_CONSTRUCT|01_CONSTRUCT|-|Optimization / Construction|01_CONSTRUCT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |02_CURTAILMENT|02_CURTAILMENT|02_CURTAILMENT|-|Curtailment|02_CURTAILMENT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|

@@ -146,7 +146,7 @@ The reason why a production amendment was posted, such as instrument calibration
 * Link to the full reference value manifest for &rarr; [AmendReason](../../ReferenceValues/Manifests/reference-data/OPEN/AmendReason.1.json).
 * Link to the reference value workbook for &rarr; [AmendReason.1.xlsx](../../ReferenceValues/Authoring/AmendReason.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--AmendReason:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--AmendReason:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |InputError|Input Error|Input Error|-|-|InputError|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|
 |MeterAdjustment|Meter Adjustment|Meter Adjustment|-|-|MeterAdjustment|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|

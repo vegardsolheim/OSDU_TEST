@@ -147,7 +147,7 @@ Organisational unit accountable for maintaining appropriate focus on a risk and 
 * Link to the full reference value manifest for &rarr; [RiskDiscipline](../../ReferenceValues/Manifests/reference-data/OPEN/RiskDiscipline.1.json).
 * Link to the reference value workbook for &rarr; [RiskDiscipline.1.xlsx](../../ReferenceValues/Published/RiskDiscipline.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--RiskDiscipline:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--RiskDiscipline:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |CEM|CEM|Cementing|-|discipline with specific expertise in wellbore cement and cementing operations|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |DIRLWD|DIRLWD|Well Placement|-|discipline with specific expertise in placement of the wellbore in 3d space and formation measurement/logging while drilling|OSDU|Workbook ReferenceValues/Published/RiskDiscipline.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|

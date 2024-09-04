@@ -146,7 +146,7 @@ Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead str
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [WellFluidDirection](../../ReferenceValues/Manifests/reference-data/OPEN/WellFluidDirection.1.json).
 
-|`id` with prefix `namespace:reference-data--WellFluidDirection:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellFluidDirection:`|Code|Name|NameAlias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |DualFlow|DualFlow|Dual flow|-|A Dual Flow Fluid Direction indicates that the well is capable of both inflow and outflow, either simultaneously or cyclically.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T22:01:42+00:00|
 |Inflow|Inflow|Inflow|-|The Inflow Fluid Direction indicates that fluids from the surface are moved downhole.|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-12-20T22:01:42+00:00|

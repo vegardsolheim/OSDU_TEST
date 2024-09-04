@@ -146,7 +146,7 @@ The types of proppant used within a Stimulation Job/Stage.
 * Link to the full reference value manifest for &rarr; [StimProppantAgentType](../../ReferenceValues/Manifests/reference-data/OPEN/StimProppantAgentType.1.json).
 * Link to the reference value workbook for &rarr; [StimProppantAgentType.1.xlsx](../../ReferenceValues/Authoring/StimProppantAgentType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--StimProppantAgentType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--StimProppantAgentType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Ceramic|Ceramic|Ceramic|-|Man-made engineered ceramic proppant|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
 |ResinCoatedCeramic|ResinCoatedCeramic|Resin Coated Ceramic|-|Man-made engineered resin coated ceramic proppant|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|

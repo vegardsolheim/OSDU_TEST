@@ -136,7 +136,7 @@ Used to describe the type of facility events.
 * Link to the full reference value manifest for &rarr; [FacilityEventType](../../ReferenceValues/Manifests/reference-data/OPEN/FacilityEventType.1.json).
 * Link to the reference value workbook for &rarr; [FacilityEventType.1.xlsx](../../ReferenceValues/Published/FacilityEventType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FacilityEventType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FacilityEventType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Abandon|Abandon|Abandon|-|Date of abandoning the facility.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 |Cancel|Cancel|Cancel|-|This is the Cancellation event|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|

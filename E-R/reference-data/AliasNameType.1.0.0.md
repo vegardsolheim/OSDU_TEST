@@ -149,7 +149,7 @@ Used to describe the type of name aliases.
 * Link to the full reference value manifest for &rarr; [AliasNameType](../../ReferenceValues/Manifests/reference-data/OPEN/AliasNameType.1.json).
 * Link to the reference value workbook for &rarr; [AliasNameType.1.xlsx](../../ReferenceValues/Published/AliasNameType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--AliasNameType:`|Code|Name|Alias|Description|AttributionAuthority|AliasNameUniqueValueIndicator|AliasNameTypeClassID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--AliasNameType:`|Code|Name|NameAlias|Description|AttributionAuthority|AliasNameUniqueValueIndicator|AliasNameTypeClassID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Abbreviation|Abbreviation|Abbreviation|-|A shortened form of a word or phrase.|OSDU|False|AliasNameTypeClass:Abbreviation:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
 |Acronym|Acronym|Acronym|-|An abbreviation formed from the initial letters of the full name and pronounced as a word.|OSDU|False|AliasNameTypeClass:Acronym:|Workbook Published/AliasNameType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|

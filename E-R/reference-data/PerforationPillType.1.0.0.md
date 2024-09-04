@@ -146,11 +146,11 @@ Liquid pill pumped to optimise perforation job, e.g., debris prevention.
 * Link to the full reference value manifest for &rarr; [PerforationPillType](../../ReferenceValues/Manifests/reference-data/LOCAL/PerforationPillType.1.json).
 * Link to the reference value workbook for &rarr; [PerforationPillType.1.xlsx](../../ReferenceValues/Published/PerforationPillType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PerforationPillType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|CalciumCarbonate|CalciumCarbonate|CaCO3 (Calcium Carbonate)|-|CaCO3 (Calcium Carbonate)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CaCO3",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|HydroxyethylCellulose|HydroxyethylCellulose|HEC (Hydroxyethyl Cellulose)|-|HEC (Hydroxyethyl Cellulose)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"HEC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|SizedSalt|SizedSalt|Sized Salt|-|Sized Salt|-|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|`id` with prefix `namespace:reference-data--PerforationPillType:`|Code|Name|NameAlias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|CalciumCarbonate|CalciumCarbonate|CaCO3 (Calcium Carbonate)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CaCO3",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|CaCO3 (Calcium Carbonate)|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|HydroxyethylCellulose|HydroxyethylCellulose|HEC (Hydroxyethyl Cellulose)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"HEC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|HEC (Hydroxyethyl Cellulose)|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|SizedSalt|SizedSalt|Sized Salt|-|Sized Salt|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

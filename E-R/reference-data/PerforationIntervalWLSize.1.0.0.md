@@ -146,7 +146,7 @@ Wireline Diameter as string value, always measured in inches  (=0.0254 m).
 * Link to the full reference value manifest for &rarr; [PerforationIntervalWLSize](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationIntervalWLSize.1.json).
 * Link to the reference value workbook for &rarr; [PerforationIntervalWLSize.1.xlsx](../../ReferenceValues/Published/PerforationIntervalWLSize.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PerforationIntervalWLSize:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PerforationIntervalWLSize:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |0.082-in|0.082-in|0.082|-|0.082 in|Workbook Published/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 |0.092-in|0.092-in|0.092|-|0.092 in|Workbook Published/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|

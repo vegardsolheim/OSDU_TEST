@@ -136,7 +136,7 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 * Link to the full reference value manifest for &rarr; [PPFGCurveMainFamily](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveMainFamily.1.json).
 * Link to the reference value workbook for &rarr; [PPFGCurveMainFamily.1.xlsx](../../ReferenceValues/Published/PPFGCurveMainFamily.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PPFGCurveMainFamily:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PPFGCurveMainFamily:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |CompactionTrendline|CompactionTrendline|Compaction Trendline|-|Curve describing The Normal Compaction Trend Line eg the sonic and resistivity values if the pore pressure were normal|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |EffectiveStressGradient|EffectiveStressGradient|Effective Stress Gradient|-|Curve describing an Effective Stress test Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

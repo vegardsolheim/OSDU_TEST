@@ -146,7 +146,7 @@ Type of drilling service that a person can perform
 * Link to the full reference value manifest for &rarr; [PersonnelServiceType](../../ReferenceValues/Manifests/reference-data/FIXED/PersonnelServiceType.1.json).
 * Link to the reference value workbook for &rarr; [PersonnelServiceType.1.xlsx](../../ReferenceValues/Published/PersonnelServiceType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PersonnelServiceType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PersonnelServiceType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |bit|bit|Bit|-|Drill Bit service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |casing|casing|Casing|-|Casing service company personnel|OSDU|Workbook Published/PersonnelServiceType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|

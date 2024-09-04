@@ -138,7 +138,7 @@ Reference data for header names of standard fields used in storage file formats,
 * Link to the full reference value manifest for &rarr; [HeaderKeyName](../../ReferenceValues/Manifests/reference-data/OPEN/HeaderKeyName.1.json).
 * Link to the reference value workbook for &rarr; [HeaderKeyName.1.xlsx](../../ReferenceValues/Published/HeaderKeyName.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--HeaderKeyName:`|Code|Name|Alias|Description|Source|CommitDate|AttributionAuthority|AttributionPublication|AttributionRevision|
+|`id` with prefix `namespace:reference-data--HeaderKeyName:`|Code|Name|NameAlias|Description|Source|CommitDate|AttributionAuthority|AttributionPublication|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |CMPX|CMPX|CMPX|-|X coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|
 |CMPY|CMPY|CMPY|-|Y coordinate of bin center|Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|-|-|-|

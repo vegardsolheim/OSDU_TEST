@@ -136,7 +136,7 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 * Link to the full reference value manifest for &rarr; [SeismicAttributeType](../../ReferenceValues/Manifests/reference-data/LOCAL/SeismicAttributeType.1.json).
 * Link to the reference value workbook for &rarr; [SeismicAttributeType.1.xlsx](../../ReferenceValues/Published/SeismicAttributeType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SeismicAttributeType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|AttributionRevision|
+|`id` with prefix `namespace:reference-data--SeismicAttributeType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |AccelBaseplate|AccelBaseplate|Vibrator baseplate|-|Accelerometer signal on vibrator baseplate.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |AccelReactionMass|AccelReactionMass|Vibrator reaction mass|-|Accelerometer signal on vibrator mass.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|

@@ -147,7 +147,7 @@ Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.
 * Link to the full reference value manifest for &rarr; [PlugType](../../ReferenceValues/Manifests/reference-data/OPEN/PlugType.1.json).
 * Link to the reference value workbook for &rarr; [PlugType.1.xlsx](../../ReferenceValues/Published/PlugType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PlugType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PlugType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Abandonment|Abandonment|Abandonment|-|Well or wellbore abandonment|IADC|Workbook ReferenceValues/Published/PlugType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |Kick-Off|Kick-Off|Kick-Off|-|Sidetracking or directional drilling|IADC|Workbook ReferenceValues/Published/PlugType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|

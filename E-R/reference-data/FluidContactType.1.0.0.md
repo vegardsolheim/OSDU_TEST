@@ -147,7 +147,7 @@ Describes the kind of contact of this boundary.
 * Link to the full reference value manifest for &rarr; [FluidContactType](../../ReferenceValues/Manifests/reference-data/FIXED/FluidContactType.1.json).
 * Link to the reference value workbook for &rarr; [FluidContactType.1.xlsx](../../ReferenceValues/Published/FluidContactType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FluidContactType:`|Code|Name|Alias|Description|Source|CommitDate|InactiveIndicator|
+|`id` with prefix `namespace:reference-data--FluidContactType:`|Code|Name|NameAlias|Description|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |FreeWaterContact|FreeWaterContact|Free Water Contact|-|Water, lower level.|Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|-|
 |GasOilContact|GasOilContact|Gas Oil Contact|-|The separation level between gas and oil.|Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|-|
