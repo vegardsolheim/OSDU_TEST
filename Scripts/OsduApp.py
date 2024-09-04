@@ -10,6 +10,7 @@ from tzlocal import get_localzone
 from git import GitCommandError
 from typing import Union
 import webbrowser
+import traceback
 
 from Scripts.ProposalGenerator import ProposalGenerator, Arguments
 from Scripts.Constants import Constants
@@ -1089,6 +1090,8 @@ class OsduApp(wx.Frame):
                 self.__execute_menubar_function(mid)
             except FatalOsduComposerException as err:
                 self.__info_error_message_popup(f'Fatal Error\n{str(err)}')
+            except Exception as err:
+                self.__log_exception_traceback(err)
         else:
             Logger.log_error_or_warning('Error: Could not figure out which function to execute.')
 
@@ -1145,11 +1148,12 @@ class OsduApp(wx.Frame):
         return msg
 
     def __on_start(self, event):
-        self.__generate_all(True)
-        if HintsDialog.launch(self.panel):
+        ok = self.__generate_all(True)
+        if ok and HintsDialog.launch(self.panel):  # drop the hints on crash
             self.__update_action_checkboxes()
 
-    def __generate_all(self, start: bool):
+    def __generate_all(self, start: bool) -> bool:
+        ok = True
         Utility.milestone_status()
         self.__update_branch_name()
         if start:
@@ -1162,7 +1166,12 @@ class OsduApp(wx.Frame):
             self.__execute_selected_steps()
         except FatalOsduComposerException as err:
             self.__info_error_message_popup(f'Fatal Error\n{str(err)}')
+            ok = False  # the method above exists with error, we should never get here.
+        except Exception as err:  # catch all crashes and record traceback
+            self.__log_exception_traceback(err)
+            ok = False
         self.__start_and_finish_logging(start=False)
+        return ok
 
     def __update_action_checkboxes(self):
         for action, enabled in HintsDialog.ACTIONS.items():
@@ -1171,6 +1180,7 @@ class OsduApp(wx.Frame):
         self.speculative.SetValue(ItemsRequiringUpdates.get_speculative_parsing_mode())
 
     def __execute_selected_steps(self):
+        self.__is_community_path_set()  # give an opportunity to set the path
         SchemaInfo.load_remote_schema_status(self.paired_repos.get_community_mirror())
         ItemsRequiringUpdates.set_speculative_parsing_mode(self.speculative.GetValue())
         if self.composer_to_run.GetValue():
@@ -1632,6 +1642,25 @@ class OsduApp(wx.Frame):
         else:
             lines = [f'{in_args.e} was not used']
         Logger.WIDGET.AppendText('\n'.join(lines))
+
+    def __is_community_path_set(self):
+        warning = ('No path to a OSDU community repo clone set. '
+                   'This way the current working branch must not be pushed to the remote branch.')
+        if isinstance(self.community, wx.TextCtrl):
+            community_path = self.community.GetValue()
+            if community_path == str(None):
+                if self.__info_error_message_popup(f'Error: Community path undefined\n\n{warning}\n'
+                                                   f'Do you want to select the path now?', yes_no=True):
+                    self.__on_community_select(None)
+                if self.community.GetValue() == str(None):
+                    Logger.WIDGET.AppendText(warning)
+
+    def __log_exception_traceback(self, err: BaseException):
+        """Log the traceback of an unhandled exception (crash)."""
+        trace_back = ''.join(traceback.TracebackException.from_exception(err).format())
+        msg = f'Fatal Error (unhandled script error, please submit an issue):\n{str(err)}\n\n{trace_back}'
+        self.__info_error_message_popup(msg)
+        Logger.log_error_or_warning(msg, True)
 
     @staticmethod
     def launch_app(arguments=None):
