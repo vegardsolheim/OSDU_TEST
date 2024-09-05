@@ -759,8 +759,8 @@ class OsduApp(wx.Frame):
         self.Bind(wx.EVT_MENU, self.__on_exit, exit_menu)
         menu_bar.Append(file_menu, "&File")
         self.__setup_function_menu(menu_bar)
-        self.__manifest_generator_option_widgets = self.__setup_manifest_generator_options(menu_bar)
         self.__setup_proposal_options(menu_bar)
+        self.__manifest_generator_option_widgets = self.__setup_manifest_generator_options(menu_bar)
         self.SetMenuBar(menu_bar)
 
     def __setup_function_menu(self, menu_bar: wx.MenuBar):
@@ -807,6 +807,11 @@ class OsduApp(wx.Frame):
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__report_active_entities,
                                                f'Function "{label}"\n{c_hlp}')
+        label = 'Report all superseded entities'
+        c_hlp = 'Create a list of kinds, which have been superseded.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__report_superseded_types,
+                                               f'Function "{label}"\n{c_hlp}')
 
         label = 'Update PreferredSchemaVersions.1 with defaults'
         c_hlp = 'Create default content for osdu:wks:reference-data--PreferredSchemaVersions:1 ' \
@@ -822,11 +827,6 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__make_all_reference_value_workbook,
                                                f'Function "{label}"\n{c_hlp} - please be patient...')
 
-        label = 'Report all superseded entities'
-        c_hlp = 'Create a list of kinds, which have been superseded.'
-        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
-        self.__populate_widget_function_lookup(m_widget, self.__report_superseded_types,
-                                               f'Function "{label}"\n{c_hlp}')
         label = 'Rework WorkedExample JSON and markdown using superseded entities'
         c_hlp = 'Check all WorkedExample JSON and markdown files for kinds,' \
                 'which have been superseded. Replace with latest kind.'
@@ -883,14 +883,14 @@ class OsduApp(wx.Frame):
 
     def __setup_manifest_generator_options(self, menu_bar) -> dict:
         options = wx.Menu()
-        label = 'Compare against Community Repo'
-        c_hlp = 'Check manifests against Community Repository and ' \
+        label = 'Compare manifests against Community Repo'
+        c_hlp = 'Check reference value manifests against Community Repository and ' \
                 'compute changed, added and dropped records (the latter are clearly undesirable).'
         m_widget = options.Append(wx.ID_ANY, label, c_hlp)
         result = {'CommunityCompare': m_widget.Id}
         self.__populate_widget_function_lookup(m_widget, self.__manifest_generator_community_compare,
                                                f'Manifest Generation function "{label}"\n{c_hlp}')
-        menu_bar.Append(options, "&Manifest Generation")
+        menu_bar.Append(options, "&Manifest Changes")
         return result
 
     def __manifest_generator_arguments(self) -> argparse.Namespace:
@@ -1510,11 +1510,8 @@ class OsduApp(wx.Frame):
         self.upgrades_to_run.SetValue(True)
 
     def __manifest_generator_community_compare(self, mid):
-        message = ''
         if self.__manifest_generator_option_widgets['CommunityCompare'] == mid:
-            message = self.__run_manifest_generator_community_compare()
-        if message:
-            self.__log_a_message(f'\n{message}')
+            self.__run_manifest_generator_community_compare()
 
     def __run_manifest_generator_community_compare(self):
         if mirror := self.paired_repos.get_community_mirror():
@@ -1525,9 +1522,8 @@ class OsduApp(wx.Frame):
             ManifestGenerator(args)
             Logger.stage_info_pop()
         else:
-            Logger.log_error_or_warning('No comparison possible. '
+            Logger.log_error_or_warning('Error: No comparison possible. '
                                         'No path to the "Local OSDU Community Mirror Repository" selected.')
-        return ''
 
     def __schema_generator_arguments(self) -> argparse.Namespace:
         args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS
