@@ -239,33 +239,49 @@ Back to the [TOC](#TOC)
 3. **Validate Internal Links** <br>
    This function scans all markdown documents and looks for relative links (inside the repository), including internal
    header references. Broken links are reported.
+4. **Validate External Links (takes a long time)** <br>
+   This time external urls are attempted to be loaded. This is a slow process and, unfortunately, it also reports errors
+   on links to member GitLab urls, which require 2-factor-authentication to open as errors. Nevertheless, it is
+   indicated to run this function to avoid users getting 404.
+5. **Domain Update: augment Entity - Domain Association CSV and update Domain pages** <br>
+   Add new entities to the entity to domain association CSV (`_doc/_Domain/Domains-and-datatypes-Registry.csv.csv`). 
+   Please follow the instructions in [_doc/Domain/README.md](./_Domain/README.md); update the Domain pages.
 ---
-5. **Create Reference Values workbooks for new reference-data schemas** <br>
+6. **Create Reference Values workbooks for new reference-data schemas** <br>
    This will create OSDU style reference value workbooks in the related reference-values repository (Authoring) in the
    case a new reference-data type has been added. No action if no new schemas were created.
 ---
-6. **Report active entities (non-deprecated)** <br>
+7. **Report active entities (non-deprecated)** <br>
    This is useful for creating an external inventory, e.g., the assignment of all entity types to domains. The list is
    ordered by group-type and sorted alphabetically. Output into the Error and Warning Messages text field, which can be
    saved to a file.
-7. **Report all superseded entities** <br>
+8. **Report all superseded entities** <br>
    This lists all deprecated kinds, alphabetically sorted. Output into the Error and Warning Messages text field, which
    can be saved to a file.
-8. **Rework WorkedExample JSON and markdown using superseded entities** <br>
-   This function replaces references to older schema versions with the latest schema version available. This changes
-   kind values and hyperlinks to mark-down documentation in worked examples. Carefully review the changed files after
-   use to make sure that no references were incorrectly changed.
+9. **Update PreferredSchemaVersions.1 with defaults** <br>
+   Create default content for osdu:wks:reference-data--PreferredSchemaVersions:1 with preferred (latest), maximum 
+   (latest) and minimum schema version numbers. This LOCAL reference value list can be used 
+   1. by platform operators to control the desired schema versions (augment/update) and 
+   2. by applications and data loaders, which schema version (=`kind`) to create records with (read).
+10. **Update AllReferenceValues.xlsx and AllEntitiesProperties.xlsx** <br>
+    Update the content for the AllReferenceValues.xlsx and AllEntitiesProperties.xlsx as per current active (=not
+    deprecated) schema properties and reference values.
+11. **Rework WorkedExample JSON and markdown using superseded entities** <br>
+    This function replaces references to older schema versions with the latest schema version available. This changes
+    kind values and hyperlinks to mark-down documentation in worked examples. Carefully review the changed files after
+    use to make sure that no references were incorrectly changed.
+---
+12. **Create Bootstrap Resources** <br>
+    Create the Schema Service bootstrap resources in ./SchemaRegistrationResources/shared-schemas/osdu (not committed to
+    git in the member GitLab but later published as copy into the community GitLab
+    [data-definitions/SchemaRegistrationResources/shared-schemas/osdu](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu).
+---
+13. **Prepare Milestone Publishing** <br>
+    Prepare the Milestone Publishing - switch to master, generate, commit to Community mirror branch. <br>
+    **This is only intended to be run at the end of a milestone**.<br>
+    Details are explained in the dedicated **[MilestonePublishProcedure](./MilestonePublishProcedure.md)**.
 
 Back to the [TOC](#TOC)
-
-## Manifest Generation
-
-The function scans all records in all reference value manifests against the community version. For each reference value
-list, the changed, added and dropped values are recorded in the file (not committed in GitLab)
-´./ReferenceValues/CompareToArea/ChangeDetails.json´
-
-Lists **_should_** be corrected if any values are **_dropped_**. OSDU's policy is to keep all reference value codes and
-deprecated them instead, ideally indicating, which code supersedes the deprecated code.
 
 ## Proposals
 
@@ -274,26 +290,64 @@ deprecated them instead, ideally indicating, which code supersedes the deprecate
 1. **Create new proposal** <br>
    Opens a dialog, which allows specifying the group-type and the EntityName with semantic version (like
    EntityName.1.2.3). <br>
-   ![](_illustrations/OsduSchemaComposer-CreateProposal.png)<br>
+   ![CreateProposal](_illustrations/OsduSchemaComposer-CreateProposal.png)<br>
    On OK, a new proposal is created in the group-type sub-folder. The proposal .xlsx must be saved before it can be
    subjected to schema generation.
 2. **Create new version proposal from an existing schema** <br>
    Opens a dialog, which allows specifying the existing base group-type and EntityType name, including semantic version,
    as well as the incremented semantic version number. <br>
-   ![](_illustrations/OsduSchemaComposer-UpgradeProposal.png) <br>
+   ![UpgradeProposal](_illustrations/OsduSchemaComposer-UpgradeProposal.png) <br>
    On OK, a new proposal is created in the group-type sub-folder. The proposal .xlsx must be saved before it can be
    subjected to schema generation.
+---
+3. **Delete a work-in-progress proposal/schema** <br>
+   During schema work it may become necessary to delete a proposed schema or schema fragment. Since the schema may already be registered with git and a number of derived files been committed, this function offers a consistent clean-up. The delete method is not permitted to be used for published schemas or schema fragments. In such cases the OK button will never become sensitive.  <br> 
+   ![DeleteProposal](./_illustrations/OsduSchemaComposer-DeleteProposal.png) <br>
+   Errors are indicated with red text colour. In the example, EntityName.1.0.0 does not exist. If the schema osdu:wks:
+   reference-data--EntityName:1.0.0 had been published in an earlier milestone, this would also be marked in red text
+   colour and the OK button would be disabled. <br>
+   A pop-up at the end of the function will provide additional instructions, which need to be followed to complete the
+   deletion operation.
+4. **Rename a work-in-progress proposal/schema** <br>
+   Another convenience method during the schema definition phase is to rename a not yet published, work-in-progress
+   proposal workbook and or schemas and documentation.<br>
+   ![RenameProposal](./_illustrations/OsduSchemaComposer-RenameProposal.png) <br>
+   Errors are indicated with red text colour. In the example, EntityName.1.0.0 does not exist. If the schema
+   osdu:wks:reference-data--EntityName:1.0.0 had been published in an earlier milestone, this would also be marked in
+   red text colour and the OK button would be disabled. The Rename to Version is not in use, this appearing in default
+   colour.<br>
+   A pop-up at the end of the function will provide additional instructions, which need to be followed to complete the
+   rename operation.
 
 Back to the [TOC](#TOC)
 
+## Manifest Changes
+
+The function scans all records in all reference value manifests against the community version. For each reference value
+list, the changed, added and dropped values are recorded in the file (not committed in GitLab)
+´./ReferenceValues/CompareToArea/ChangeDetails.json´
+
+Lists **_should_** be corrected if any values are **_dropped_**. OSDU's policy is to keep all reference value codes and
+deprecated them instead, ideally indicating, which code supersedes the deprecated code. Exceptions do exist and are 
+automatically recorded in the [Guides/MigrationGuides sub-folders](../Guides/MigrationGuides); values are marked as 
+**_Removed_**. 
+
 # Finishing
 
-Finally, add any new entities created in Authoring, Generated and E-R folders to
+Finally, add any new entities created in Authoring, Generated, E-R and Guides folders to
 `git`.
 
 Back to the [TOC](#TOC)
 
 # Command Line Usage
+
+The most common usage is:
+
+```shell script
+python OsduSchemaComposer.py -app
+```
+
+Historically, a number of other options were available. These options can be reported by `-h`.
 
 ```shell script
 python OsduSchemaComposer.py -h
