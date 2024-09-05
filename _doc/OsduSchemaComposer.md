@@ -43,6 +43,8 @@ The script depends on having a local clone of the
 available. This is required for proper change computation, where the published last milestone state is used as 
 reference. 
 
+## Cloning Community `data-definitions`
+
 The simplest clone command (without embedded authorization) for the community repo (see also [README](./README.md#connections-to-other-repositories)) is:
 
 ```shell
@@ -51,9 +53,17 @@ cd community_mirror
 git fetch
 ```
 
-This command takes quite a while to complete because many files need to be downloaded the first time.
+The name `community_mirror` is optional and determines the folder name of the clone. By default, it is the same as the
+remote repo name, i.e., `data-definitions`. This command takes quite a while to complete because many files need to be
+downloaded the first time.
 
-The launch command is:
+Further git interactions require privileged access (e.g., via a personal access token). The local clone can be connected to the remote repository by this command:
+
+```shell
+git remote set-url origin https://<username>:<personal-access-token>@https://community.opengroup.org/osdu/data/data-definitions.git
+```
+
+The launch command is (running from the directory of the local member GitLab clone:
 
 ```shell
 python OsduSchemaComposer.py -app
@@ -65,10 +75,16 @@ When the program is launched the first time, one 'path' is requested by opening 
 
 ![OsduSchemaComposer App-Window](_illustrations/OsduSchemaComposer-AppWindow.png)
 
-The top section shows the active branches in the local schema and reference-values repositories. Due to the
-interdependencies, the branches, more often than not, go in pairs. The pairing is 'remembered' by the app (in a local
-file `.PairedRepositories.json`). Changing the schema branch will also activate the paired sibling branch. **_Note:_**
-This may fail due to uncommitted changes in either of the branches. This can only be repaired manually by committing sor
+The top section shows the active branch in the local schema repository. Below the path to a local clone of the 
+[OSDU community data definition repo](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master) is
+shown. First time this is unset and shows **None** —
+please [clone the community repo](#cloning-community-data-definitions) and select the local path; if this is not
+defined, it will be impossible to protect already published schemas and keep the overview when schemas were published.
+
+Settings are persisted in a local file `.PairedRepositories.json`, which is ignored by git. 
+
+**_Note:_**
+Changing the local branch may fail due to uncommitted changes in the branch. This can only be repaired manually by rolling back, committing or
 shelving the uncommitted changes.
 
 Back to the [TOC](#TOC)
@@ -153,7 +169,7 @@ If the checkbox next to the label is
    parsed, converted into manifests, and whether an integrity test is executed.<br>
    In any case, if a valid local community repo clone is specified, the current reference values are checked for
    changes. The script reports reference value types with dropped values as warning. Details about added and changed
-   values are available in [ChangeDetails.json](../ReferenceValues/CompareToArea/ChangeDetails.json).
+   values are available in [ChangeDetails.json](../ReferenceValues/CompareToArea/ChangeDetails.json) (this file is not part of the git repository).
 2. **disabled**, then no manifests are updated or tested.
 
 ### 3. Examples
