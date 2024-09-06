@@ -83,9 +83,15 @@ defined, it will be impossible to protect already published schemas and keep the
 
 Settings are persisted in a local file `.PairedRepositories.json`, which is ignored by git. 
 
+## On Checking out Branches
+
 **_Note:_**
 Changing the local branch may fail due to uncommitted changes in the branch. This can only be repaired manually by rolling back, committing or
 shelving the uncommitted changes.
+
+**_Note:_**
+On Windows it has been reported that open Excel workbooks, which are modified in a local branch, may prevent rollback or
+branch updates. It is therefore strongly recommended to **_close all workbooks in Excel_** prior to checking out branches.
 
 Back to the [TOC](#TOC)
 
@@ -224,6 +230,20 @@ run `python Examples.py -v <file-to-validate.json>`.
 
 Back to the [TOC](#TOC)
 
+## Logging
+
+There are lots of details being written to the console — for detailed progress. Generally, these can be ignored. In
+cases, where malfunctions or bugs are suspected, it may be useful to capture them, e.g., by piping them to a file.
+
+Important messages are recorded in the Error and Warning Messages section. The **Save...** button lets you write the
+contents to a text file for further inspection. The scrollable text field can be cleared if desired.
+
+Should an unhandled crash occur, the processing gets interrupted and a traceback will be recorded, indicating the type
+of the error and where it occurred. Such errors should be recorded by **Save...** and submitted as OSDU issues with
+Label `DD::Script Issues`.
+
+Back to the [TOC](#TOC)
+
 # Menubar 
 
 ## Functions
@@ -274,11 +294,12 @@ Back to the [TOC](#TOC)
 12. **Create Bootstrap Resources** <br>
     Create the Schema Service bootstrap resources in ./SchemaRegistrationResources/shared-schemas/osdu (not committed to
     git in the member GitLab but later published as copy into the community GitLab
-    [data-definitions/SchemaRegistrationResources/shared-schemas/osdu](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu).
+    [data-definitions/SchemaRegistrationResources/shared-schemas/osdu](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu)).
 ---
 13. **Prepare Milestone Publishing** <br>
     Prepare the Milestone Publishing - switch to master, generate, commit to Community mirror branch. <br>
-    **This is only intended to be run at the end of a milestone**.<br>
+    **This is only intended to be run at the end of a milestone. — It requires developer privileges on public OSDU
+    community repositories.**.<br>
     Details are explained in the dedicated **[MilestonePublishProcedure](./MilestonePublishProcedure.md)**.
 
 Back to the [TOC](#TOC)
@@ -291,13 +312,13 @@ Back to the [TOC](#TOC)
    Opens a dialog, which allows specifying the group-type and the EntityName with semantic version (like
    EntityName.1.2.3). <br>
    ![CreateProposal](_illustrations/OsduSchemaComposer-CreateProposal.png)<br>
-   On OK, a new proposal is created in the group-type sub-folder. The proposal .xlsx must be saved before it can be
+   On OK, a new proposal is created in the group-type sub-folder. **The proposal .xlsx must be saved** before it can be
    subjected to schema generation.
 2. **Create new version proposal from an existing schema** <br>
    Opens a dialog, which allows specifying the existing base group-type and EntityType name, including semantic version,
    as well as the incremented semantic version number. <br>
    ![UpgradeProposal](_illustrations/OsduSchemaComposer-UpgradeProposal.png) <br>
-   On OK, a new proposal is created in the group-type sub-folder. The proposal .xlsx must be saved before it can be
+   On OK, a new proposal is created in the group-type sub-folder. **The proposal .xlsx must be saved** before it can be
    subjected to schema generation.
 ---
 3. **Delete a work-in-progress proposal/schema** <br>
@@ -317,7 +338,7 @@ Back to the [TOC](#TOC)
    red text colour and the OK button would be disabled. The Rename to Version is not in use, this appearing in default
    colour.<br>
    A pop-up at the end of the function will provide additional instructions, which need to be followed to complete the
-   rename operation.
+   rename operation. There are additional, manual actions required for reference-data group-type entities. 
 
 Back to the [TOC](#TOC)
 
@@ -332,10 +353,14 @@ deprecated them instead, ideally indicating, which code supersedes the deprecate
 automatically recorded in the [Guides/MigrationGuides sub-folders](../Guides/MigrationGuides); values are marked as 
 **_Removed_**. 
 
+This function is included in the ordinary [Reference Values](#2-reference-values) generation phase.
+
+Back to the [TOC](#TOC)
+
 # Finishing
 
-Finally, add any new entities created in Authoring, Generated, E-R and Guides folders to
-`git`.
+Finally, add any new entities created in Authoring, Generated, E-R, ReferenceValues, Guides and SchemaUpgradeResources
+folders to `git`.
 
 Back to the [TOC](#TOC)
 
