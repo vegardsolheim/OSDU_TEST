@@ -146,7 +146,7 @@ The current status of the Business Associate, such as Active, In Receivership, S
 * Link to the full reference value manifest for &rarr; [BusinessAssociateStatusType](../../ReferenceValues/Manifests/reference-data/LOCAL/BusinessAssociateStatusType.1.json).
 * Link to the reference value workbook for &rarr; [BusinessAssociateStatusType.1.xlsx](../../ReferenceValues/Authoring/BusinessAssociateStatusType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--BusinessAssociateStatusType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--BusinessAssociateStatusType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Active|Active|Active|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
 |InReceivership|InReceivership|In Receivership|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|

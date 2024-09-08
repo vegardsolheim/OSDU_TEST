@@ -146,7 +146,7 @@ Type of Chain of Custody Action
 * Link to the full reference value manifest for &rarr; [CustodyEventType](../../ReferenceValues/Manifests/reference-data/OPEN/CustodyEventType.1.json).
 * Link to the reference value workbook for &rarr; [CustodyEventType.1.xlsx](../../ReferenceValues/Published/CustodyEventType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CustodyEventType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CustodyEventType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |CustodyTransfer|CustodyTransfer|Custody Transfer|-|The action on the sample for this event was custody transfer to new custodian.|CustodyTransfer|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |Destroyed|Destroyed|Destroyed|-|The action on the sample for this event was destruction.|Destroyed|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|

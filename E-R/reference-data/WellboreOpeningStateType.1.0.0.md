@@ -146,11 +146,11 @@ Wellbore Opening State Type describes the physical state history of the Wellbore
 * Link to the full reference value manifest for &rarr; [WellboreOpeningStateType](../../ReferenceValues/Manifests/reference-data/OPEN/WellboreOpeningStateType.1.json).
 * Link to the reference value workbook for &rarr; [WellboreOpeningStateType.1.xlsx](../../ReferenceValues/Published/WellboreOpeningStateType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellboreOpeningStateType:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Closed|Closed|Closed|-|The WellboreOpening is in Closed state. Flow is disabled.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CLOSED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/WellboreOpeningStateType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
-|Open|Open|Open|-|The WellboreOpening is in Open state. Flow is enabled.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OPEN"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/WellboreOpeningStateType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
-|Squeezed|Squeezed|Squeeze|-|The WellboreOpening undergoes careful application of pump pressure to force a treatment fluid or slurry into a planned treatment zone. In most cases, a squeeze treatment will be performed at downhole injection pressure below that of the formation fracture pressure.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SQUEEZED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/WellboreOpeningStateType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
+|`id` with prefix `namespace:reference-data--WellboreOpeningStateType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Closed|Closed|Closed|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CLOSED"<br>&nbsp;&nbsp;}<br>]|The WellboreOpening is in Closed state. Flow is disabled.|OSDU|Workbook Published/WellboreOpeningStateType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
+|Open|Open|Open|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OPEN"<br>&nbsp;&nbsp;}<br>]|The WellboreOpening is in Open state. Flow is enabled.|OSDU|Workbook Published/WellboreOpeningStateType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
+|Squeezed|Squeezed|Squeeze|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SQUEEZED"<br>&nbsp;&nbsp;}<br>]|The WellboreOpening undergoes careful application of pump pressure to force a treatment fluid or slurry into a planned treatment zone. In most cases, a squeeze treatment will be performed at downhole injection pressure below that of the formation fracture pressure.|OSDU|Workbook Published/WellboreOpeningStateType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

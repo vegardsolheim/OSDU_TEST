@@ -146,7 +146,7 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 * Link to the full reference value manifest for &rarr; [FluidPropertyName](../../ReferenceValues/Manifests/reference-data/OPEN/FluidPropertyName.1.json).
 * Link to the reference value workbook for &rarr; [FluidPropertyName.1.xlsx](../../ReferenceValues/Published/FluidPropertyName.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FluidPropertyName:`|Code|Name|Alias|Description|ID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FluidPropertyName:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |6%20rpm|6 rpm|6 rpm|-|6 rpm|6%20rpm|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Chlorides|Chlorides|Chlorides|-|Chlorides|Chlorides|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

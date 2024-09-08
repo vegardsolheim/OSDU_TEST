@@ -146,7 +146,7 @@ The name of the model used to calculate local gravity field for a given location
 * Link to the full reference value manifest for &rarr; [GravityModel](../../ReferenceValues/Manifests/reference-data/OPEN/GravityModel.1.json).
 * Link to the reference value workbook for &rarr; [GravityModel.1.xlsx](../../ReferenceValues/Published/GravityModel.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--GravityModel:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--GravityModel:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |EGF1984|EGF1984|EGF 1984|-|WGS 1984 Ellipsoidal Gravity Formula|EGF1984|NIMA Department of Defense|http://earth-info.nga.mil/GandG/wgs84/gravitymod/wgs84_180/wgs84_180.html|Workbook ReferenceValues/Published/GravityModel.1.xlsx; commit SHA e3ae7f79.|2024-07-04T12:33:51+00:00|
 |EGM2008|EGM2008|EGM2008|-|Earth Gravitational Model EGM2008|EGM2008|National Geospatial-Intelligence Agency (NGA)|https://earth-info.nga.mil/GandG/wgs84/gravitymod/egm2008/egm08_wgs84.html|Workbook ReferenceValues/Published/GravityModel.1.xlsx; commit SHA e3ae7f79.|2024-07-04T12:33:51+00:00|

@@ -146,7 +146,7 @@ Specifies the loss caused by this event, or the type of the down time event is P
 * Link to the full reference value manifest for &rarr; [DownTimeType](../../ReferenceValues/Manifests/reference-data/OPEN/DownTimeType.1.json).
 * Link to the reference value workbook for &rarr; [DownTimeType.1.xlsx](../../ReferenceValues/Authoring/DownTimeType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DownTimeType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DownTimeType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |External|External|External|-|-|HAL|Workbook ReferenceValues/Authoring/DownTimeType.1.0.0.xlsx; commit SHA df1211ea.|2024-01-30T06:56:25+00:00|
 |Planned|Planned|Planned|-|-|HAL|Workbook ReferenceValues/Authoring/DownTimeType.1.0.0.xlsx; commit SHA df1211ea.|2024-01-30T06:56:25+00:00|

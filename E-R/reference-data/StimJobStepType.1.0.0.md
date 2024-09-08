@@ -146,7 +146,7 @@ The pumping schedule Step Type that may be performed within a Simulation Stage.
 * Link to the full reference value manifest for &rarr; [StimJobStepType](../../ReferenceValues/Manifests/reference-data/OPEN/StimJobStepType.1.json).
 * Link to the reference value workbook for &rarr; [StimJobStepType.1.xlsx](../../ReferenceValues/Authoring/StimJobStepType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--StimJobStepType:`|Code|Name|Alias|Description|AttributionAuthority|Source|(COMPANY: insert comment)|CommitDate|
+|`id` with prefix `namespace:reference-data--StimJobStepType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|(COMPANY: insert comment)|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Afterflush|Afterflush|Afterflush|-|Fluid made up and pumped following a primary fluid|OSDU|Workbook ReferenceValues/Authoring/StimJobStepType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|
 |Backwash|Backwash|Backwash|-|Reverse circulate to flush contaminants from reservoir interface or pumping system|OSDU|Workbook ReferenceValues/Authoring/StimJobStepType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|

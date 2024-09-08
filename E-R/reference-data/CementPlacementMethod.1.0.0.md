@@ -146,7 +146,7 @@ Further details on the Cement plug placement methods (pump and pull, or balanced
 * Link to the full reference value manifest for &rarr; [CementPlacementMethod](../../ReferenceValues/Manifests/reference-data/OPEN/CementPlacementMethod.1.json).
 * Link to the reference value workbook for &rarr; [CementPlacementMethod.1.xlsx](../../ReferenceValues/Published/CementPlacementMethod.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementPlacementMethod:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CementPlacementMethod:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |BalancedPlug|BalancedPlug|Balanced Plug|-|Balanced Plug|OSDU|Workbook Published/CementPlacementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |EnhancedBalancedPlug|EnhancedBalancedPlug|Enhanced Balanced Plug|-|Enhanced Balanced Plug|OSDU|Workbook Published/CementPlacementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|

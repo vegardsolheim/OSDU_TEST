@@ -146,12 +146,12 @@ The business authority level, e.g., Manager, Portfolio, Strategic.
 * Link to the full reference value manifest for &rarr; [DecisionLevel](../../ReferenceValues/Manifests/reference-data/OPEN/DecisionLevel.1.json).
 * Link to the reference value workbook for &rarr; [DecisionLevel.1.xlsx](../../ReferenceValues/Authoring/DecisionLevel.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DecisionLevel:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|ManagementAuthority0|ManagementAuthority0|Management Authority 0|-|Management Authority 0 - VP or SVP - strategy, partners, who give ultimate guidance and approval.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"L0"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionLevel.1.0.0.xlsx; commit SHA d0a9255c.|2023-10-01T14:22:00+00:00|
-|ManagementAuthority1|ManagementAuthority1|Management Authority 1|-|Management Authority 1 - Decision at a portfolio level - program level (cross functional / cross company).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"L1"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionLevel.1.0.0.xlsx; commit SHA d0a9255c.|2023-10-01T14:22:00+00:00|
-|ManagementAuthority2|ManagementAuthority2|Management Authority 2|-|Management Authority 2 - Decision at a broader manager level - integrators (risks, cross function).|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"L2"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionLevel.1.0.0.xlsx; commit SHA d0a9255c.|2023-10-01T14:22:00+00:00|
-|ManagementAuthority3|ManagementAuthority3|Management Authority 3|-|Management Authority 3 - Decision at a manager level with close association with the technical team.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"L3"<br>&nbsp;&nbsp;}<br>]|Workbook ReferenceValues/Authoring/DecisionLevel.1.0.0.xlsx; commit SHA d0a9255c.|2023-10-01T14:22:00+00:00|
+|`id` with prefix `namespace:reference-data--DecisionLevel:`|Code|Name|NameAlias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|ManagementAuthority0|ManagementAuthority0|Management Authority 0|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"L0"<br>&nbsp;&nbsp;}<br>]|Management Authority 0 - VP or SVP - strategy, partners, who give ultimate guidance and approval.|Workbook ReferenceValues/Authoring/DecisionLevel.1.0.0.xlsx; commit SHA d0a9255c.|2023-10-01T14:22:00+00:00|
+|ManagementAuthority1|ManagementAuthority1|Management Authority 1|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"L1"<br>&nbsp;&nbsp;}<br>]|Management Authority 1 - Decision at a portfolio level - program level (cross functional / cross company).|Workbook ReferenceValues/Authoring/DecisionLevel.1.0.0.xlsx; commit SHA d0a9255c.|2023-10-01T14:22:00+00:00|
+|ManagementAuthority2|ManagementAuthority2|Management Authority 2|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"L2"<br>&nbsp;&nbsp;}<br>]|Management Authority 2 - Decision at a broader manager level - integrators (risks, cross function).|Workbook ReferenceValues/Authoring/DecisionLevel.1.0.0.xlsx; commit SHA d0a9255c.|2023-10-01T14:22:00+00:00|
+|ManagementAuthority3|ManagementAuthority3|Management Authority 3|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"L3"<br>&nbsp;&nbsp;}<br>]|Management Authority 3 - Decision at a manager level with close association with the technical team.|Workbook ReferenceValues/Authoring/DecisionLevel.1.0.0.xlsx; commit SHA d0a9255c.|2023-10-01T14:22:00+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

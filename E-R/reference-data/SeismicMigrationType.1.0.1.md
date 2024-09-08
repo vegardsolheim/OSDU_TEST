@@ -139,7 +139,7 @@ Methods to rearrange seismic information elements so that reflections and diffra
 * The table below shows all 16 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicMigrationType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicMigrationType.1.json).
 
-|`id` with prefix `namespace:reference-data--SeismicMigrationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|`id` with prefix `namespace:reference-data--SeismicMigrationType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |DepthMig-Kirch|~~DepthMig-Kirch~~|~~DepthMig-Kirch~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PoststackDepthKirchhoff&quot; with Name=&quot;Poststack depth - Kirchhoff&quot; instead. Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:57:04+00:00~~|~~True~~|
 |DepthMig|~~DepthMig~~|~~DepthMig~~|~~-~~|~~DEPRECATED: Please use Code=&quot;PoststackDepth&quot; with Name=&quot;Poststack depth&quot; instead. Imaging with lateral velocity gradients applied to stacked traces~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:57:04+00:00~~|~~True~~|

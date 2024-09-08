@@ -138,7 +138,7 @@ Type of stratigraphic body for which a geologist picks a wellbore intersection d
 * The table below shows all 12 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [MarkerType](../../ReferenceValues/Manifests/reference-data/OPEN/MarkerType.1.json).
 
-|`id` with prefix `namespace:reference-data--MarkerType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|`id` with prefix `namespace:reference-data--MarkerType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Biostratigraphy|Biostratigraphy|Biostratigraphy|-|A marker associated with a bio stratigraphic horizon. Biostratigraphy assigns relative ages of rock strata by using the fossil assemblages contained within them.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:09:58+00:00|-|
 |BioStratigraphy|~~BioStratigraphy~~|~~Bio Stratigraphy~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Biostratigraphy&quot; with Name=&quot;Biostratigraphy&quot; instead. A bio-stratigraphic marker. Bio-stratigraphy is the branch of stratigraphy which focuses on correlating and assigning relative ages of rock strata by using the fossil assemblages contained within them.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-11-09T16:09:58+00:00~~|~~True~~|

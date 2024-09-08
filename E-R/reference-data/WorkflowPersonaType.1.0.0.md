@@ -149,7 +149,7 @@ Name of the role or personas that the record is technical assurance value is val
 * Link to the full reference value manifest for &rarr; [WorkflowPersonaType](../../ReferenceValues/Manifests/reference-data/OPEN/WorkflowPersonaType.1.json).
 * Link to the reference value workbook for &rarr; [WorkflowPersonaType.1.xlsx](../../ReferenceValues/Published/WorkflowPersonaType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WorkflowPersonaType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WorkflowPersonaType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |All|All|All|-|All personas, without any limitations.|Workbook ReferenceValues/Published/WorkflowPersonaType.1.0.1.xlsx; commit SHA 5409ea1a.|2023-03-15T19:01:58+00:00|
 |Assessor|Assessor|Assessor|-|One who leads or facilitates the evaluation of an opportunity and creates an estimate value for such opportunity.|Workbook ReferenceValues/Published/WorkflowPersonaType.1.0.1.xlsx; commit SHA 5409ea1a.|2023-03-15T19:01:58+00:00|

@@ -146,7 +146,7 @@ Descriptive phrase that classifies the address type (HomeAddress, BusinessAddres
 * Link to the full reference value manifest for &rarr; [AddressType](../../ReferenceValues/Manifests/reference-data/OPEN/AddressType.1.json).
 * Link to the reference value workbook for &rarr; [AddressType.1.xlsx](../../ReferenceValues/Authoring/AddressType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--AddressType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--AddressType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |BillingAddress|BillingAddress|Billing Address|-|The mailing address of the service user where the service supplier submits invoices or bills for payment by the customer.|Workbook ReferenceValues/Authoring/AddressType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
 |BusinessAddress|BusinessAddress|Business Address|-|A business address is the official location of a business associate&#x27;s (e.g. company) premises.|Workbook ReferenceValues/Authoring/AddressType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|

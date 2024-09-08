@@ -158,7 +158,7 @@ Used to describe the type of parameters.
 * Link to the full reference value manifest for &rarr; [ParameterType](../../ReferenceValues/Manifests/reference-data/OPEN/ParameterType.1.json).
 * Link to the reference value workbook for &rarr; [ParameterType.1.xlsx](../../ReferenceValues/Published/ParameterType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ParameterType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ParameterType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |PermitNumber|PermitNumber|Permit Number|-|Permit Number|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 |SlotName|SlotName|Slot Name|-|Slot Name|OSDU|Workbook Published/ParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|

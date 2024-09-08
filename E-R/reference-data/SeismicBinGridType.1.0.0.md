@@ -136,7 +136,7 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
 * Link to the full reference value manifest for &rarr; [SeismicBinGridType](../../ReferenceValues/Manifests/reference-data/LOCAL/SeismicBinGridType.1.json).
 * Link to the reference value workbook for &rarr; [SeismicBinGridType.1.xlsx](../../ReferenceValues/Published/SeismicBinGridType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SeismicBinGridType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SeismicBinGridType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Acq|Acq|Acquisition|-|Created based on nominal acquisition design.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|2021-01-26T09:06:35-05:00|
 |Proc|Proc|Processing|-|Created by data processing activity.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|2021-01-26T09:06:35-05:00|

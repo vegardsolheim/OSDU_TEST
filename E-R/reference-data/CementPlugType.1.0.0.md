@@ -146,7 +146,7 @@ The type of stage Cement if of type 'plug'. Closely tied with the Cement plug ob
 * Link to the full reference value manifest for &rarr; [CementPlugType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPlugType.1.json).
 * Link to the reference value workbook for &rarr; [CementPlugType.1.xlsx](../../ReferenceValues/Published/CementPlugType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementPlugType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CementPlugType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Abandonment|Abandonment|Abandonment|-|Plug has been set to permanently abandon the wellbore|OSDU|Workbook Published/CementPlugType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |KickOff|KickOff|Kick Off|-|Kick Off plug set to support a sidetrack|OSDU|Workbook Published/CementPlugType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|

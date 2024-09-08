@@ -146,7 +146,7 @@ Equipment pumping the fluid (whether stationary or mobile).
 * Link to the full reference value manifest for &rarr; [CementPumpEquipmentType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPumpEquipmentType.1.json).
 * Link to the reference value workbook for &rarr; [CementPumpEquipmentType.1.xlsx](../../ReferenceValues/Published/CementPumpEquipmentType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementPumpEquipmentType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CementPumpEquipmentType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |CementUnit|CementUnit|CementUnit|-|Cement Unit|OSDU|Workbook Published/CementPumpEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |CoiledTubingPumpingUnit|CoiledTubingPumpingUnit|Coiled Tubing Pumping Unit|-|Coiled Tubing Pumping Unit|OSDU|Workbook Published/CementPumpEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|

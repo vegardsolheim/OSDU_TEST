@@ -146,7 +146,7 @@ The kind of fluid or substance values are recorded for.
 * Link to the full reference value manifest for &rarr; [ProductKind](../../ReferenceValues/Manifests/reference-data/OPEN/ProductKind.1.json).
 * Link to the reference value workbook for &rarr; [ProductKind.1.xlsx](../../ReferenceValues/Authoring/ProductKind.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ProductKind:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ProductKind:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Condensate|Condensate|Condensate|-|The Condensate Product Kind is a natural gas mixture that exists in a gas phase at reservoir conditions but condenses to a liquid phase as the gas temperature drops during production and processing.|Condensate|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/ProductKind.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
 |Gas|Gas|Gas|-|The Gas Product Kind is a hydrocarbon substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.|Gas|The Open Group|OSDU Data Platform|Evergreen|Workbook ReferenceValues/Authoring/ProductKind.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|

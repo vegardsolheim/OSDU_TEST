@@ -146,7 +146,7 @@ Describes the status of the action such as In progress, done, cancelled…
 * Link to the full reference value manifest for &rarr; [RiskResponseStatus](../../ReferenceValues/Manifests/reference-data/OPEN/RiskResponseStatus.1.json).
 * Link to the reference value workbook for &rarr; [RiskResponseStatus.1.xlsx](../../ReferenceValues/Published/RiskResponseStatus.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--RiskResponseStatus:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--RiskResponseStatus:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Cancelled|Cancelled|Cancelled|-|Cancelled|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Closed|Closed|Closed|-|Closed|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

@@ -146,7 +146,7 @@ Describes the state of the well in terms of fluid flow during the logging operat
 * Link to the full reference value manifest for &rarr; [WellLogFlowingCondition](../../ReferenceValues/Manifests/reference-data/OPEN/WellLogFlowingCondition.1.json).
 * Link to the reference value workbook for &rarr; [WellLogFlowingCondition.1.xlsx](../../ReferenceValues/Published/WellLogFlowingCondition.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellLogFlowingCondition:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellLogFlowingCondition:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |GasInflux|GasInflux|GasInflux|-|Gas influx into the wellbore due to gas-bearing formations. The rate of flow depends on the formation&#x27;s permeability and the pressure difference between the formation and the wellbore.|OSDU|Workbook ReferenceValues/Published/WellLogFlowingCondition.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
 |InjectionFlow|InjectionFlow|InjectionFlow|-|Fluids injected into the wellbore to enhance production or for other purposes e.g., waste disposal, etc.|OSDU|Workbook ReferenceValues/Published/WellLogFlowingCondition.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|

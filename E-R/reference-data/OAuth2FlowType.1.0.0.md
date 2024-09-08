@@ -146,7 +146,7 @@ Flows, or grants, supported within the OAuth 2.0 authorization framework.
 * Link to the full reference value manifest for &rarr; [OAuth2FlowType](../../ReferenceValues/Manifests/reference-data/OPEN/OAuth2FlowType.1.json).
 * Link to the reference value workbook for &rarr; [OAuth2FlowType.1.xlsx](../../ReferenceValues/Published/OAuth2FlowType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--OAuth2FlowType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--OAuth2FlowType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |AuthorizationCode|AuthorizationCode|Authorization Code|-|The Authorization Code grant type is used by confidential and public clients to exchange an authorization code for an access token.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
 |ClientCredentials|ClientCredentials|Client Credentials|-|The Client Credentials grant type is used by clients to obtain an access token outside of the context of a user.  This is typically used by clients to access resources about themselves rather than to access a user&#x27;s resources.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|

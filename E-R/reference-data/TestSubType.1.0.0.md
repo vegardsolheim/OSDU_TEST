@@ -146,7 +146,7 @@ Well Barrier Element test sub-types for the barrier component being tested such 
 * Link to the full reference value manifest for &rarr; [TestSubType](../../ReferenceValues/Manifests/reference-data/FIXED/TestSubType.1.json).
 * Link to the reference value workbook for &rarr; [TestSubType.1.xlsx](../../ReferenceValues/Published/TestSubType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TestSubType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--TestSubType:`|Code|Name|NameAlias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Abandoned%20Test|Abandoned Test|Abandoned Test|-|Abandoned Test|IPTGlobal|Abandoned%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |BOP%20Connector%20Test|BOP Connector Test|BOP Connector Test|-|BOP Connector Test|IPTGlobal|BOP%20Connector%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

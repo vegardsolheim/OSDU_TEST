@@ -136,7 +136,7 @@ This reference table describes the type of liner used in the borehole. For examp
 * Link to the full reference value manifest for &rarr; [LinerType](../../ReferenceValues/Manifests/reference-data/LOCAL/LinerType.1.json).
 * Link to the reference value workbook for &rarr; [LinerType.1.xlsx](../../ReferenceValues/Published/LinerType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--LinerType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--LinerType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |GravelPacked|GravelPacked|Gravel Packed|-|Gravel Packed Liner|Workbook Published/LinerType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |PrePerforated|PrePerforated|Pre-Perforated|-|Pre-Perforated Liner|Workbook Published/LinerType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

@@ -146,7 +146,7 @@ It is a measure of how well a decision is made, taking into account factors such
 * Link to the full reference value manifest for &rarr; [AssessedDecisionQuality](../../ReferenceValues/Manifests/reference-data/OPEN/AssessedDecisionQuality.1.json).
 * Link to the reference value workbook for &rarr; [AssessedDecisionQuality.1.xlsx](../../ReferenceValues/Authoring/AssessedDecisionQuality.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--AssessedDecisionQuality:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--AssessedDecisionQuality:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Insufficient|Insufficient|Insufficient|-|Decision Quality is insufficient to justify making the decision.|Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA 845fd53e.|2024-01-31T18:03:51+00:00|
 |ResidualRisk|ResidualRisk|Residual Risk|-|Decision Quality is within acceptable range, but with residual risk.|Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA 845fd53e.|2024-01-31T18:03:51+00:00|

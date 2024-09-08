@@ -146,7 +146,7 @@ The analysis methods used in a Fluid Efficiency Test for a Stimulation Job Pumpi
 * Link to the full reference value manifest for &rarr; [StimFETestAnalysisMethod](../../ReferenceValues/Manifests/reference-data/OPEN/StimFETestAnalysisMethod.1.json).
 * Link to the reference value workbook for &rarr; [StimFETestAnalysisMethod.1.xlsx](../../ReferenceValues/Authoring/StimFETestAnalysisMethod.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--StimFETestAnalysisMethod:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--StimFETestAnalysisMethod:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Average|Average|Average|-|Average|OSDU|Workbook ReferenceValues/Authoring/StimFETestAnalysisMethod.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|
 |DeltaPressureOverG-Time|DeltaPressureOverG-Time|Delta Pressure Over G-Time|-|Delta Pressure Over G-Time|OSDU|Workbook ReferenceValues/Authoring/StimFETestAnalysisMethod.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|

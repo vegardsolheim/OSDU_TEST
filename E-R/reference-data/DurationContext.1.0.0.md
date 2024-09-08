@@ -146,7 +146,7 @@ The explicit duration of activity within a nominal reporting period.
 * Link to the full reference value manifest for &rarr; [DurationContext](../../ReferenceValues/Manifests/reference-data/OPEN/DurationContext.1.json).
 * Link to the reference value workbook for &rarr; [DurationContext.1.xlsx](../../ReferenceValues/Authoring/DurationContext.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DurationContext:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|(COMPANY: insert comment)|Source|CommitDate|ID|
+|`id` with prefix `namespace:reference-data--DurationContext:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|(COMPANY: insert comment)|Source|CommitDate|ID|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Calendar%20Days|Calendar Days|Calendar Days|-|The number of days within a specified calendar month|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|Calendar Days|
 |DowntimeDays|DowntimeDays|Downtime Days|-|The amount of time in days that the entity has been unable to perform its intended function due to disruption of operations|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|-|

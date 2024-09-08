@@ -146,10 +146,10 @@ The measurement source for Formation Integrity Surface Pressure readings.
 * Link to the full reference value manifest for &rarr; [FormationIntegritySurfacePressureDataSource](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegritySurfacePressureDataSource.1.json).
 * Link to the reference value workbook for &rarr; [FormationIntegritySurfacePressureDataSource.1.xlsx](../../ReferenceValues/Published/FormationIntegritySurfacePressureDataSource.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FormationIntegritySurfacePressureDataSource:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CementingUnitGauge|CementingUnitGauge|Cementing Unit Gauge|-|Gauge located on cementing unit|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CUGauge",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|XOM|XOM|Workbook Published/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
-|UnitSupervisorReading|UnitSupervisorReading|Unit Supervisor Reading|-|Visual reading made by unit supervisor|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"UnitSupv",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|XOM|XOM|Workbook Published/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|`id` with prefix `namespace:reference-data--FormationIntegritySurfacePressureDataSource:`|Code|Name|NameAlias|Description|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CementingUnitGauge|CementingUnitGauge|Cementing Unit Gauge|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CUGauge",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Gauge located on cementing unit|XOM|XOM|Workbook Published/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|UnitSupervisorReading|UnitSupervisorReading|Unit Supervisor Reading|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"UnitSupv",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Visual reading made by unit supervisor|XOM|XOM|Workbook Published/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

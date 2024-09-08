@@ -146,7 +146,7 @@ Stimulation Job Types and associated Sub-types.
 * Link to the full reference value manifest for &rarr; [StimJobType](../../ReferenceValues/Manifests/reference-data/OPEN/StimJobType.1.json).
 * Link to the reference value workbook for &rarr; [StimJobType.1.xlsx](../../ReferenceValues/Authoring/StimJobType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--StimJobType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--StimJobType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Acid.Matrix|Acid.Matrix|Matrix Acid|-|Matrix acidizing is a stimulation process in which acid is injected into the well penetrating the reservoir pore space at pressures below fracture pressure. Acidizing is used to either stimulate a well to improve flow/enhance productivity or to restore permeability.|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 3b58d249.|2024-03-11T06:32:55+00:00|
 |Acid.ScaleRemoval|Acid.ScaleRemoval|Acid Scale Removal|-|Acid job performed to specifically remove scale from the completion equipment|OSDU|Workbook ReferenceValues/Authoring/StimJobType.1.xlsx; commit SHA 3b58d249.|2024-03-11T06:32:55+00:00|

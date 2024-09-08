@@ -146,7 +146,7 @@ Used to identify and describe the type of facility. A facility is a grouping of 
 * Link to the full reference value manifest for &rarr; [FacilityType](../../ReferenceValues/Manifests/reference-data/OPEN/FacilityType.1.json).
 * Link to the reference value workbook for &rarr; [FacilityType.1.xlsx](../../ReferenceValues/Published/FacilityType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FacilityType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FacilityType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Heliport|Heliport|Heliport|-|An airport or take-off and landing place for helicopters.|Wikipedia|https://en.wikipedia.org/wiki/Heliport|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 52aa3710.|-|
 |IsolatedInterval|IsolatedInterval|IsolatedInterval|-|An isolated interval, aka. completion,  in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement.|OSDU|-|Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 2004507b.|2022-09-07T10:48:01+02:00|

@@ -149,7 +149,7 @@ Any additive added to any fluid defined as part of the cement job.
 * Link to the full reference value manifest for &rarr; [FluidAdditiveName](../../ReferenceValues/Manifests/reference-data/LOCAL/FluidAdditiveName.1.json).
 * Link to the reference value workbook for &rarr; [FluidAdditiveName.1.xlsx](../../ReferenceValues/Published/FluidAdditiveName.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FluidAdditiveName:`|Code|Name|Alias|Description|AdditiveRoleID|AdditiveTypeID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FluidAdditiveName:`|Code|Name|NameAlias|Description|AdditiveRoleID|AdditiveTypeID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |A-3L|A-3L|A-3L|-|A-3L|AdditiveRole:Energizer:|AdditiveType:Alcohol:|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
 |A-5|A-5|A-5|-|A-5|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
@@ -250,7 +250,6 @@ Any additive added to any fluid defined as part of the cement job.
 |CFR-3|CFR-3|CFR-3|-|Halliburton CFR-3|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
 |CFR-4|CFR-4|CFR-4|-|Halliburton CFR-4|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
 |CFR-6|CFR-6|CFR-6|-|Halliburton CFR-6|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
-|CFR-8L|CFR-8L|CFR-8L|-|Halliburton CFR-8L|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
 |CFR-8|CFR-8|CFR-8|-|Halliburton CFR-8|-|-|Workbook ReferenceValues/Published/FluidAdditiveName.1.0.0.xlsx; commit SHA 25233390.|2023-08-16T23:07:39+00:00|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**

@@ -146,7 +146,7 @@ Platform-known assessment method types with their descriptions.
 * Link to the full reference value manifest for &rarr; [QualityAssessmentMethod](../../ReferenceValues/Manifests/reference-data/LOCAL/QualityAssessmentMethod.1.json).
 * Link to the reference value workbook for &rarr; [QualityAssessmentMethod.1.xlsx](../../ReferenceValues/Published/QualityAssessmentMethod.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--QualityAssessmentMethod:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--QualityAssessmentMethod:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |DimensionWeightedAverageAssessment|DimensionWeightedAverageAssessment|Dimension Weighted Average Assessment|-|Quality score is the weighted average of passed QualityDataRule by dimension.|Workbook Published/QualityAssessmentMethod.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
 |WeightedAverageAssessment|WeightedAverageAssessment|Weighted Average Assessment|-|Quality score is the weighted average of passed QualityDataRule.|Workbook Published/QualityAssessmentMethod.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|

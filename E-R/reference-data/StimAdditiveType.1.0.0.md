@@ -146,7 +146,7 @@ The types of fluid additives that may be added to a Stimulation Fluid.
 * Link to the full reference value manifest for &rarr; [StimAdditiveType](../../ReferenceValues/Manifests/reference-data/OPEN/StimAdditiveType.1.json).
 * Link to the reference value workbook for &rarr; [StimAdditiveType.1.xlsx](../../ReferenceValues/Authoring/StimAdditiveType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--StimAdditiveType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--StimAdditiveType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Acid|Acid|Acid|-|Acidic fluid used to clean or leach the wellbore formation or downhole equipment|OSDU|Workbook ReferenceValues/Authoring/StimAdditiveType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|
 |Activator|Activator|Activator|-|Activators are strong bases that enable crosslinking by raising the pH value in the borate-crosslinked fluids.|OSDU|Workbook ReferenceValues/Authoring/StimAdditiveType.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|

@@ -146,7 +146,7 @@ A reservoir drive mechanism refers to the energy source that helps displace hydr
 * Link to the full reference value manifest for &rarr; [ReservoirDriveMechanismType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirDriveMechanismType.1.json).
 * Link to the reference value workbook for &rarr; [ReservoirDriveMechanismType.1.xlsx](../../ReferenceValues/Authoring/ReservoirDriveMechanismType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ReservoirDriveMechanismType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ReservoirDriveMechanismType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Primary.Compaction|Primary.Compaction|Primary.Compaction|-|The primary (natural) reservoir energy source for moving the hydrocarbon fluids to the wellbore is via compaction of the reservoir rock|OSDU|Workbook ReferenceValues/Authoring/ReservoirDriveMechanismType.1.0.0.xlsx; commit SHA f78f29f9.|2023-12-20T15:07:00+00:00|
 |Primary.GasExpansion.GasCap|Primary.GasExpansion.GasCap|Primary.Gas Expansion.Gas Cap|-|The primary (natural) reservoir energy source for moving the hydrocarbon fluids to the wellbore is via expansion of the gas cap|OSDU|Workbook ReferenceValues/Authoring/ReservoirDriveMechanismType.1.0.0.xlsx; commit SHA f78f29f9.|2023-12-20T15:07:00+00:00|

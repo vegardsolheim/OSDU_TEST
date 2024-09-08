@@ -146,7 +146,7 @@ The list of substances, certified by the manufacturer, that the sample container
 * Link to the full reference value manifest for &rarr; [SampleContainerServiceType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleContainerServiceType.1.json).
 * Link to the reference value workbook for &rarr; [SampleContainerServiceType.1.xlsx](../../ReferenceValues/Published/SampleContainerServiceType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SampleContainerServiceType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SampleContainerServiceType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Acid|Acid|Acid|-|Supports acidic fluid. &lt;provide a range of values describing this property&gt;|Acid|OpenGroup|OSDU|evergreen|Workbook Published/SampleContainerServiceType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |Brine|Brine|Brine|-|Supports Brine fluid|Brine|OpenGroup|OSDU|evergreen|Workbook Published/SampleContainerServiceType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|

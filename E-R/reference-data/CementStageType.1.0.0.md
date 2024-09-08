@@ -146,7 +146,7 @@ Defines the Cement job stage(s). Allows combination of several stages for one Ce
 * Link to the full reference value manifest for &rarr; [CementStageType](../../ReferenceValues/Manifests/reference-data/OPEN/CementStageType.1.json).
 * Link to the reference value workbook for &rarr; [CementStageType.1.xlsx](../../ReferenceValues/Published/CementStageType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementStageType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CementStageType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |CasedHoleSqueeze|CasedHoleSqueeze|Cased Hole Squeeze|-|-|OSDU|Workbook Published/CementStageType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |Casing|Casing|Casing|-|-|OSDU|Workbook Published/CementStageType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|

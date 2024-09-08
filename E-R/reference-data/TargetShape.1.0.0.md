@@ -146,7 +146,7 @@ Target shape such as point, rectangular etc.
 * Link to the full reference value manifest for &rarr; [TargetShape](../../ReferenceValues/Manifests/reference-data/OPEN/TargetShape.1.json).
 * Link to the reference value workbook for &rarr; [TargetShape.1.xlsx](../../ReferenceValues/Published/TargetShape.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TargetShape:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--TargetShape:`|Code|Name|NameAlias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Circle|Circle|Circle|-|A circle or a semicircle or a pie-slice|OSDU|Circle|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Ellipse|Ellipse|Ellipse|-|An ellipse or a semi-ellipse|OSDU|Ellipse|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

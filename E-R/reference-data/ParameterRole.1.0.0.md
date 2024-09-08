@@ -146,7 +146,7 @@ Reference value type describing how an activity  parameter was used by an activi
 * Link to the full reference value manifest for &rarr; [ParameterRole](../../ReferenceValues/Manifests/reference-data/OPEN/ParameterRole.1.json).
 * Link to the reference value workbook for &rarr; [ParameterRole.1.xlsx](../../ReferenceValues/Published/ParameterRole.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ParameterRole:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ParameterRole:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Agent|Agent|Agent|-|The related object is an agent to the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|
 |Constraint|Constraint|Constraint|-|The related object &#x27;constrains&#x27; the activity.|OSDU|evergreen|R3|Workbook Published/ParameterRole.1.0.0.xlsx; commit SHA 030c2d9c.|2021-06-15T11:10:32+00:00|

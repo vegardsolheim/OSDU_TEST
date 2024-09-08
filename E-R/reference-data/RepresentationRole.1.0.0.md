@@ -146,7 +146,7 @@ A specification of the role, which the representation in context plays. For exam
 * Link to the full reference value manifest for &rarr; [RepresentationRole](../../ReferenceValues/Manifests/reference-data/OPEN/RepresentationRole.1.json).
 * Link to the reference value workbook for &rarr; [RepresentationRole.1.xlsx](../../ReferenceValues/Published/RepresentationRole.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--RepresentationRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|Comment|
+|`id` with prefix `namespace:reference-data--RepresentationRole:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|Comment|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Contact|Contact|Contact|-|Used to represent non-sealed contact interpretation parts defined by a horizon/fault intersection.|Energistics|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|
 |DepositionLine|DepositionLine|Deposition Line|-|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where a deposition stops|Energistics|Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|-|

@@ -146,7 +146,7 @@ The IADC bit dull codes
 * Link to the full reference value manifest for &rarr; [BitDullCode](../../ReferenceValues/Manifests/reference-data/FIXED/BitDullCode.1.json).
 * Link to the reference value workbook for &rarr; [BitDullCode.1.xlsx](../../ReferenceValues/Published/BitDullCode.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--BitDullCode:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--BitDullCode:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |BC|BC|BC|-|Broken Cone|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |BT|BT|BT|-|Broken teeth/cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|

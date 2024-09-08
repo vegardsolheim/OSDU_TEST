@@ -136,7 +136,7 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 * Link to the full reference value manifest for &rarr; [TectonicSettingType](../../ReferenceValues/Manifests/reference-data/OPEN/TectonicSettingType.1.json).
 * Link to the reference value workbook for &rarr; [TectonicSettingType.1.xlsx](../../ReferenceValues/Published/TectonicSettingType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TectonicSettingType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--TectonicSettingType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Compressional|Compressional|Compressional|-|Dataset computed within a compressional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Extensional|Extensional|Extensional|-|Dataset computed within an extensional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

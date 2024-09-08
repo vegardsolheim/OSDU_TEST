@@ -146,7 +146,7 @@ A reference value catalog containing the names of the nested analysis objects in
 * Link to the full reference value manifest for &rarr; [RockSampleAnalysisType](../../ReferenceValues/Manifests/reference-data/FIXED/RockSampleAnalysisType.1.json).
 * Link to the reference value workbook for &rarr; [RockSampleAnalysisType.1.xlsx](../../ReferenceValues/Published/RockSampleAnalysisType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--RockSampleAnalysisType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--RockSampleAnalysisType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |GrainSizeAnalysis|GrainSizeAnalysis|GrainSizeAnalysis|-|Indicates the presence of a GrainSizeAnalysis data structure in a work-product-component--RockSampleAnalysis record. The analysis details including grain size distributions are kept in associated datasets.|Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.|2022-08-18T12:29:57+02:00|
 |RoutineCoreAnalysis|RoutineCoreAnalysis|RoutineCoreAnalysis|-|Indicates the presence of a RoutineCoreAnalysis data structure in a work-product-component-RockSampleAnalysis containing porosity, grain density, permeability measurement with their associated measurement conditions.|Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.|2022-08-18T12:29:57+02:00|

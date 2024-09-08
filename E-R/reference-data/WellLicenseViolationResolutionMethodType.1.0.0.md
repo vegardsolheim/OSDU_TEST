@@ -147,7 +147,7 @@ The method by which a license violation has been resolved.
 * Link to the full reference value manifest for &rarr; [WellLicenseViolationResolutionMethodType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseViolationResolutionMethodType.1.json).
 * Link to the reference value workbook for &rarr; [WellLicenseViolationResolutionMethodType.1.xlsx](../../ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellLicenseViolationResolutionMethodType:`|Code|Name|Alias|Description|MethodClassID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellLicenseViolationResolutionMethodType:`|Code|Name|NameAlias|Description|MethodClassID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Financial.ApplicationSubmitted|Financial.ApplicationSubmitted|Application Submitted|-|-|WellLicenseViolationResolutionMethodClass:Financial:|Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
 |Financial.Approved|Financial.Approved|Approved|-|-|WellLicenseViolationResolutionMethodClass:Financial:|Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
