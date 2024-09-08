@@ -17,6 +17,7 @@ This is used to store the latest summary of data quality evaluation results for 
 * Link to &rarr; [Generated Schema DataQualitySummary.1.0.0.json](../../Generated/work-product-component/DataQualitySummary.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DataQualitySummary.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/DataQualitySummary.1.0.0.json)
 * Link to &rarr; [Example Record DataQualitySummary.1.0.0.json](../../Examples/work-product-component/DataQualitySummary.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality2/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

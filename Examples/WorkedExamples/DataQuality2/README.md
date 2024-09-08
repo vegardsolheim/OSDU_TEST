@@ -564,3 +564,16 @@ The activity record can also capture engine run specific parameters as shown in 
 [Back to TOC](#TOC)
 
 ---
+
+# DataQualitySummary
+
+[DataQualitySummary](../../../E-R/work-product-component/DataQualitySummary.1.0.0.md) records are expected to be 1:1
+sidecar records to the evaluated object record (the motorbike). It is important to be able to navigate the relationship
+in doth directions. This is achieved by using deterministic record ids for the DataQualitySummary as demonstrated in the
+following diagram:
+
+![DataQualitySummary as Sidecar](./EntityRelationships/DataQualitySummary-Sidecar.png)
+
+[Back to TOC](#TOC)
+
+---
