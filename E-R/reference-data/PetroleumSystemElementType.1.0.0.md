@@ -136,7 +136,7 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 * Link to the full reference value manifest for &rarr; [PetroleumSystemElementType](../../ReferenceValues/Manifests/reference-data/LOCAL/PetroleumSystemElementType.1.json).
 * Link to the reference value workbook for &rarr; [PetroleumSystemElementType.1.xlsx](../../ReferenceValues/Published/PetroleumSystemElementType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PetroleumSystemElementType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PetroleumSystemElementType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Geometry|Geometry|Geometry|-|Geometry&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 |Reservoir|Reservoir|Reservoir|-|&#x27;Reservoir&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
@@ -155,6 +155,7 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | PetroleumSystemElementTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | PetroleumSystemElementTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.3.0](../work-product-component/SeismicHorizon.1.3.0.md) | PetroleumSystemElementTypeID | one |  |
+| Referred to by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | PetroleumSystemElementTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

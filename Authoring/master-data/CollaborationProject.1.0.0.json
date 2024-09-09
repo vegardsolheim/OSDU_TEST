@@ -1,0 +1,121 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/CollaborationProject.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CollaborationProject",
+  "description": "The context for a collaboration project, a multi-user collaboration space, also known as \"system of engagement\" with references to data in the \"system of record\".",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.ProjectName"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProject.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractProjectActivity.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ProjectContributorACL": {
+          "$ref": "../abstract/AbstractAccessControlList.1.0.0.json",
+          "title": "Project Contributor ACL",
+          "description": "ACL applied to project contributors. Controls CPDC and WIP data access.",
+          "example": {
+            "owners": [
+              "project_contributor@company.com"
+            ],
+            "viewers": [
+              "project_viewer@company.com"
+            ]
+          }
+        },
+        "DefaultWIPACL": {
+          "$ref": "../abstract/AbstractAccessControlList.1.0.0.json",
+          "title": "Default WIP ACL",
+          "description": "ACL applied to WIP resources (resources in this CP's namespace) by default.",
+          "example": {
+            "owners": [
+              "project_contributor@company.com"
+            ],
+            "viewers": [
+              "project_viewer@company.com"
+            ]
+          }
+        },
+        "LifecycleStatusID": {
+          "type": "string",
+          "title": "Lifecycle Status ID",
+          "description": "CollaborationProject lifecycle status, determining, what operations are permitted.",
+          "example": "namespace:reference-data--CollaborationProjectLifecycleStatus:Open:",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CollaborationProjectLifecycleStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Namespace": {
+          "type": "string",
+          "title": "Namespace",
+          "description": "Data platform namespace used for storing CP's WIP resources.",
+          "example": "project-f3e451d1-9d49-559f-93d8-2e36722016fb"
+        },
+        "CreationDateTime": {
+          "type": "string",
+          "title": "Creation Date Time",
+          "description": "Collaboration Project's Timeline end date. Used for planning and tracking but no expected enforcement by DP Services.",
+          "format": "date-time",
+          "example": "2023-11-08T09:13:15.55Z"
+        },
+        "EndDateTime": {
+          "type": "string",
+          "title": "End Date Time",
+          "description": "Collaboration Project's Timeline end date. Used for planning and tracking but no expected enforcement by DP Services.",
+          "format": "date-time",
+          "example": "2024-04-03T14:10:54.512Z"
+        },
+        "Description": {
+          "type": "string",
+          "title": "Description",
+          "description": "Human-readable project description.",
+          "example": "Find all the hydrocarbons on the moon"
+        },
+        "TrustedCollectionID": {
+          "type": "string",
+          "title": "Trusted Collection ID",
+          "description": "Data Platform System of Record trusted (input) resources that make up the Collaboration Project Data Collection.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-CollaborationProjectCollection:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "LifecycleEvents": {
+          "type": "array",
+          "title": "Lifecycle Events",
+          "description": "Recorded lifecycle events, like lifecycle status transitions and publish WIP events.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "$ref": "../abstract/AbstractCollaborationLifecycleEvent.1.0.0.json"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1985,7 +1985,7 @@ Detailed report of changes _after_ [2024-05-10](./_ChangeReports/ChangeReport-20
         3. [AbstractSampleProperties.1.0.0](./abstract/AbstractSampleProperties.1.0.0.md) already superseded by
            Accepted/`PUBLISHED` [AbstractSampleProperties.1.1.0](./abstract/AbstractSampleProperties.1.1.0.md).
 
-           
+
 
 # Milestone M24.2 Tag v0.27.2
 
@@ -2003,6 +2003,14 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
        below.
     3. [master-data--GenericSite:1.1.0](./master-data/GenericSite.1.1.0.md) is extended to include the
        new [AbstractLocationUncertainty](./abstract/AbstractLocationUncertainty.1.0.0.md), [see changes in detail](../Guides/MigrationGuides/M24.2/master-data--GenericSite.1.0.0.md).
+    4. Supporting [Project and Workflow Services](https://community.opengroup.org/osdu/platform/system/project-and-workflow/-/tree/main/docs/docs?ref_type=heads),
+       the following entities have been added:
+        1. **New** [master-data--CollaborationProject](./master-data/CollaborationProject.1.0.0.md), the umbrella entity for an
+           instance of a "system of engagement".
+        2. **New** [work-product-component--CollaborationProjectCollection](./work-product-component/CollaborationProjectCollection.1.0.0.md),
+           a generic collection, however limited to usage in context of a CollaborationProject.
+        3. [reference-data--CollaborationProjectLifecycleStatus](./reference-data/CollaborationProjectLifecycleStatus.1.0.0.md)
+           to define the reference values for the collaboration lifecycle states.
 2. **Connected Source/External Data Services**
     1. [master-data--ConnectedSourceDataJob:1.6.0](./master-data/ConnectedSourceDataJob.1.6.0.md) is
        [augmented with a flag](../Guides/MigrationGuides/M24.2/master-data--ConnectedSourceDataJob.1.5.0.md) to
@@ -2014,7 +2022,7 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
        column metadata like ColumnBasedTable above. The usage will
        be [similar to the example for ColumnBasedTable](../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md#governance-via-columnbasedtabletemplate).
 4. **Subsurface**
-    1. A new [master-data--ColumnBasedTableTemplate:1.0.0](./master-data/ColumnBasedTableTemplate.1.0.0.md) has been added,
+    1. A **new** [master-data--ColumnBasedTableTemplate:1.0.0](./master-data/ColumnBasedTableTemplate.1.0.0.md) has been added,
        which offers some governance
        over [work-product-component--ColumnBasedTable:1.3.0](./work-product-component/ColumnBasedTable.1.3.0.md) and entities
        including [AbstractColumnBasedTable:1.2.0](./abstract/AbstractColumnBasedTable.1.2.0.md). The template
@@ -2050,32 +2058,61 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
        above.
        A [worked example](../Examples/WorkedExamples/WellboreMarkerSet/README.md#overview-wellboremarkerset-with-embedded-properties)
        is made available.
-     6. **Geophysics**
-        1. The legacy FaultSystem is deprecated in favour of the already
-           existing [UnsealedSurfaceFramework:1.3.1](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
-           or [PersistedCollection:1.2.0](./work-product-component/PersistedCollection.1.2.0.md)
-           aggregating [SeismicFaults:1.3.0](./work-product-component/SeismicFault.1.3.0.md).
-        2. As a consequence, [UnsealedSurfaceFramework:1.3.1](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
-           is [updated](../Guides/MigrationGuides/M24.2/work-product-component--UnsealedSurfaceFramework.1.3.0.md) to
-           discourage the use of FaultSystem (via `FaultSystemID`).
-    7. [work-product-component--GeoLabelSet:1.1.0](./work-product-component/GeoLabelSet.1.1.0.md) got extended by an optional
+    6. **Geophysics**
+       1. The legacy FaultSystem is deprecated in favour of the already
+          existing [UnsealedSurfaceFramework:1.3.1](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
+          or [PersistedCollection:1.2.0](./work-product-component/PersistedCollection.1.2.0.md)
+          aggregating [SeismicFaults:1.3.0](./work-product-component/SeismicFault.1.3.0.md).
+       2. As a consequence, [UnsealedSurfaceFramework:1.3.1](./work-product-component/UnsealedSurfaceFramework.1.3.1.md)
+          is [updated](../Guides/MigrationGuides/M24.2/work-product-component--UnsealedSurfaceFramework.1.3.0.md) to
+          discourage the use of FaultSystem (via `FaultSystemID`).
+    7. **Geology & Petrophyics**
+         1. A new [master-data--WellLogAcquisition](./master-data/WellLogAcquisition.1.0.0.md) master-data schema has been developed. The purpose of this schema is to capture the information related to a well logging activity, the logging tools run in hole and the details of the specific logging runs and passes. Several new supporting reference value schemas and lists have been developed.
+         2. As a consequence The [work-product-component--WellLog](./work-product-component/WellLog.1.5.0.md) schema has been revised. The revision includes references to the new [WellLogAcquisition](./master-data/WellLogAcquisition.1.0.0.md) (see above), revised property descriptions and the deprecation of several properties for clarity and a more streamlined catalogue schema.
+    8. [work-product-component--GeoLabelSet:1.1.0](./work-product-component/GeoLabelSet.1.1.0.md) got extended by an optional
        time interval/period of validity. Changes are
        listed [here](../Guides/MigrationGuides/M24.2/work-product-component--GeoLabelSet.1.0.0.md).
 5. **Well**
-    1. [master-data--Well:1.4.0](./master-data/Well.1.4.0.md) is augmented by including the new
+    1. **New** [master-data--WellSiteStructure](./master-data/WellSiteStructure.1.0.0.md) as surface facility, which can act as parent/reference for wells. It can contain individual slots, which can be referenced from wells. Both the site location and the slot locations can carry uncertainty via the new fragment [AbstractLocationUncertainty:1.0.0](./abstract/AbstractLocationUncertainty.1.0.0.md).
+    2. [master-data--Well:1.4.0](./master-data/Well.1.4.0.md) is augmented by including the new
        fragment, [AbstractLocationUncertainty:1.0.0](./abstract/AbstractLocationUncertainty.1.0.0.md), adding
-       a `LocationUncertainty` object. The changes are
+       a `LocationUncertainty` object as well as an optional relationship to WellSiteStructure. The changes are
        documented [here](../Guides/MigrationGuides/M24.2/master-data--Well.1.3.0.md).
-    2. [work-product-component--WellboreTrajectory:1.4.0](./work-product-component/WellboreTrajectory.1.4.0.md) was extended to record the geomagnetic and gravity model context, which was used during the processing. The WITSML footprint is extended and WITSML source references are added to the schema metadata. A number of descriptions were improved and examples added, which appear in the [auto-generated example](../Examples/work-product-component/WellboreTrajectory.1.4.0.json). The full list of modifications is presented in the [migration guide](../Guides/MigrationGuides/M24.2/work-product-component--WellboreTrajectory.1.3.0.md). The new reference value entities are listed under Reference Data below. 
+    3. [work-product-component--WellboreTrajectory:1.4.0](./work-product-component/WellboreTrajectory.1.4.0.md) was extended to record the geomagnetic and gravity model context, which was used during the processing. The WITSML footprint is extended and WITSML source references are added to the schema metadata. A number of descriptions were improved and examples added, which appear in the [auto-generated example](../Examples/work-product-component/WellboreTrajectory.1.4.0.json). The full list of modifications is presented in the [migration guide](../Guides/MigrationGuides/M24.2/work-product-component--WellboreTrajectory.1.3.0.md). The new reference value entities are listed under Reference Data below.
 6. **Reference Data**
-    1. PPDM took over governance of ReservoirType, causing the
-       patch [reference-data--ReservoirType:1.0.1](./reference-data/ReservoirType.1.0.1.md) changing the description and
-       governance organisation.
-    2. The reference value content for ReservoirType is now governed by PPDM
+    1. The reference value content for ReservoirType is now governed by PPDM
        with [changes detailed in the migration page](../Guides/MigrationGuides/M24.2/reference-data--ReservoirType.1.0.0.md).
        PPDM deprecated code `OilSandsDeposit`, however, with ambiguous supersession: Conventional, Unconventional or
        Mineable.
-    3. Supporting WellboreTrajectory:
+    2. Supporting WellboreTrajectory:
         1. Additional values for [reference-data--TrajectoryStationPropertyType](../Guides/MigrationGuides/M24.2/reference-data--TrajectoryStationPropertyType.1.0.0.md)
-       2. New reference value list [reference-data--GeoMagneticModel:1.0.0](./reference-data/GeoMagneticModel.1.0.0.md), and
-       3. new reference value list [reference-data--GravityModel:1.0.0](./reference-data/GravityModel.1.0.0.md).
+        2. New reference value list [reference-data--GeoMagneticModel:1.0.0](./reference-data/GeoMagneticModel.1.0.0.md), and
+        3. new reference value list [reference-data--GravityModel:1.0.0](./reference-data/GravityModel.1.0.0.md).
+    3. Supporting WellSiteStructure, [reference-data--WellSiteStructureType](./reference-data/WellSiteStructureType.1.0.0.md) has been added.
+
+
+# Milestone M25.0 Tag v0.28.0
+
+Detailed report of changes _after_ [2024-07-19](./_ChangeReports/ChangeReport-2024-07-19.md).
+1. **Subsurface**
+    1. **Geophysics**
+       1. A **new** [SeismicHorizon.2.0.0](./work-product-component/SeismicHorizon.2.0.0.md) schema added, superseding the previous [SeismicHorizon.1.3.0.](./work-product-component/SeismicHorizon.1.3.0.md) Detailed changes, including **breaking changes**, can be found in the [M25 Migration Guide](../Guides/MigrationGuides/M25.0/work-product-component--SeismicHorizon.1.3.0.md).
+2. **Well**
+    1. [master-data--PlannedCementJob:1.4.0](./master-data/PlannedCementJob.1.4.0.md) was extended by `CementingFluid`
+       properties and an additional AnnularLength in
+       CementStages; [details in MigrationGuides](../Guides/MigrationGuides/M25.0/master-data--PlannedCementJob.1.3.0.md).
+    2. [work-product-component--CementJob:1.3.0](./work-product-component/CementJob.1.3.0.md) was extended with
+       additional properties and improved example values in `CementStages[].CementingFluid[].CementAdditives[]`,
+       `CementStages[].CementingFluid[]` and additional AnnularLength in
+       `CementStages[]`; [details in MigrationGuides](../Guides/MigrationGuides/M25.0/work-product-component--CementJob.1.2.0.md).
+
+
+# Milestone M25.1 Tag v0.28.1
+
+Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-2024-08-30.md).
+
+1. **Reference Values**
+    1. With M25.1 the distribution of ReferenceValueUpgradeLookUp.1 manifests (using the
+       deprecated [ReferenceValueUpgradeLookUp:1.0.0](./reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)) is stopped
+       as the record ids would conflict with the version 2.0.0. The last manifest for version 1.0.0 is published
+       with [M25.0, tag v0.28.0](https://community.opengroup.org/osdu/data/data-definitions/-/blob/v0.28.0/ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json?ref_type=tags).

@@ -136,7 +136,7 @@ Name of the empirical calibrated model used for pressure calculation from a petr
 * Link to the full reference value manifest for &rarr; [PPFGCurveTransformModelType](../../ReferenceValues/Manifests/reference-data/LOCAL/PPFGCurveTransformModelType.1.json).
 * Link to the reference value workbook for &rarr; [PPFGCurveTransformModelType.1.xlsx](../../ReferenceValues/Published/PPFGCurveTransformModelType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PPFGCurveTransformModelType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PPFGCurveTransformModelType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |ApparentPoissonsRatio|ApparentPoissonsRatio|Apparent Poisson&#x27;s Ratio|-|PPFG curve computed based on an apparent Poisson&#x27;s Ratio calibrated model|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Bowers|Bowers|Bowers|-|PPFG curve computed based on a Bowers calibrated model|OSDU|Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

@@ -146,7 +146,7 @@ PIDX Commodity Codes associated to a Stimulation Job.
 * Link to the full reference value manifest for &rarr; [StimPIDXCommodityCode](../../ReferenceValues/Manifests/reference-data/OPEN/StimPIDXCommodityCode.1.json).
 * Link to the reference value workbook for &rarr; [StimPIDXCommodityCode.1.xlsx](../../ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--StimPIDXCommodityCode:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--StimPIDXCommodityCode:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |71131000|71131000|71131000|-|Well fracturing services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|
 |71131001|71131001|71131001|-|Acid based fluid well fracturing services|PIDX|Workbook ReferenceValues/Authoring/StimPIDXCommodityCode.1.xlsx; commit SHA 23186085.|2024-03-06T09:18:25+00:00|

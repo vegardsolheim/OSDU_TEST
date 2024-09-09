@@ -136,7 +136,7 @@ Reference data for primitive data format types which describe the computer inter
 * Link to the full reference value manifest for &rarr; [WordFormatType](../../ReferenceValues/Manifests/reference-data/OPEN/WordFormatType.1.json).
 * Link to the reference value workbook for &rarr; [WordFormatType.1.xlsx](../../ReferenceValues/Published/WordFormatType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WordFormatType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WordFormatType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |ASCII|ASCII|ASCII|-|ASCII character (only - cannot represent additional unicodes)|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 |EBCDIC|EBCDIC|EBCDIC|-|EBCDIC character|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|

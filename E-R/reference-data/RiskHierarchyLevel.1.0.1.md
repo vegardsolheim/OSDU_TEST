@@ -147,7 +147,7 @@ Area within organisation where risks will be most applicable, includes Well-leve
 * Link to the full reference value manifest for &rarr; [RiskHierarchyLevel](../../ReferenceValues/Manifests/reference-data/OPEN/RiskHierarchyLevel.1.json).
 * Link to the reference value workbook for &rarr; [RiskHierarchyLevel.1.xlsx](../../ReferenceValues/Published/RiskHierarchyLevel.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--RiskHierarchyLevel:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--RiskHierarchyLevel:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |FLD|FLD|Field|-|Risks with applicability at a Field level|BP|Workbook ReferenceValues/Published/RiskHierarchyLevel.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
 |GLOB|GLOB|Group/Global|-|Group wide or Global risks|BP|Workbook ReferenceValues/Published/RiskHierarchyLevel.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|

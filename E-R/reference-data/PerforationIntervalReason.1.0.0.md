@@ -146,7 +146,7 @@ Reason why the perforation interval was constructed.
 * Link to the full reference value manifest for &rarr; [PerforationIntervalReason](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationIntervalReason.1.json).
 * Link to the reference value workbook for &rarr; [PerforationIntervalReason.1.xlsx](../../ReferenceValues/Published/PerforationIntervalReason.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PerforationIntervalReason:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PerforationIntervalReason:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |CementSqueeze|CementSqueeze|Cement Squeeze|-|Perforations created to enable cement squeeze behind casing.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 |ChemicalInjection|ChemicalInjection|Chemical Injection|-|Perforations created to enable Chemical Injection.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|

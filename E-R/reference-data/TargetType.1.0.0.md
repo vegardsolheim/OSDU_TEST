@@ -146,7 +146,7 @@ Target Category such as geological target or driller target
 * Link to the full reference value manifest for &rarr; [TargetType](../../ReferenceValues/Manifests/reference-data/OPEN/TargetType.1.json).
 * Link to the reference value workbook for &rarr; [TargetType.1.xlsx](../../ReferenceValues/Published/TargetType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TargetType:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--TargetType:`|Code|Name|NameAlias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Drillers|Drillers|Drillers|-|Drillers|OSDU|Drillers|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Geological|Geological|Geological|-|Geological|OSDU|Geological|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

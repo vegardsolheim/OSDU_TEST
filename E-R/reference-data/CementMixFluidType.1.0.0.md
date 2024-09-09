@@ -146,7 +146,7 @@ High-level definition of the Cement slurry mixing fluid type.
 * Link to the full reference value manifest for &rarr; [CementMixFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/CementMixFluidType.1.json).
 * Link to the reference value workbook for &rarr; [CementMixFluidType.1.xlsx](../../ReferenceValues/Published/CementMixFluidType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementMixFluidType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CementMixFluidType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Brine|Brine|Brine|-|Brine|OSDU|Workbook Published/CementMixFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |DrillWater|DrillWater|Drill Water|-|Drill Water|OSDU|Workbook Published/CementMixFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
@@ -164,6 +164,7 @@ High-level definition of the Cement slurry mixing fluid type.
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].CementingFluid[].MixFluidTypeID | one |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].CementingFluid[].MixFluidTypeID | one |  |
 | Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | CementStages[].CementingFluid[].MixFluidTypeID | one |  |
+| Referred to by | [CementJob.1.3.0](../work-product-component/CementJob.1.3.0.md) | CementStages[].CementingFluid[].MixFluidTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

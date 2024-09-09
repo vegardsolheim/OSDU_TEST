@@ -136,7 +136,7 @@ Used to describe the log curve business values.
 * Link to the full reference value manifest for &rarr; [LogCurveBusinessValue](../../ReferenceValues/Manifests/reference-data/LOCAL/LogCurveBusinessValue.1.json).
 * Link to the reference value workbook for &rarr; [LogCurveBusinessValue.1.xlsx](../../ReferenceValues/Published/LogCurveBusinessValue.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--LogCurveBusinessValue:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--LogCurveBusinessValue:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |High|High|High|-|Those Curves that are commonly used for standard petrophysical analyses.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Low|Low|Low|-|These are Curves that are used early in the acquisition process and require specialised (usually acquisition) software to handle them.|Energistics|V3.0|Workbook Published/LogCurveBusinessValue.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
@@ -156,6 +156,7 @@ Used to describe the log curve business values.
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | Curves[].LogCurveBusinessValueID | one |  |
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | Curves[].LogCurveBusinessValueID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | Curves[].LogCurveBusinessValueID | one |  |
+| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | Curves[].LogCurveBusinessValueID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

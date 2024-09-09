@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--WellLog:Impedance--RC",
-  "kind": "osdu:wks:work-product-component--WellLog:1.4.0",
+  "kind": "osdu:wks:work-product-component--WellLog:1.5.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

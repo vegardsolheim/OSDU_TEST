@@ -137,7 +137,7 @@ Used to describe the type of tubular umbilical.
 * Link to the full reference value manifest for &rarr; [TubularUmbilicalType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularUmbilicalType.1.json).
 * Link to the reference value workbook for &rarr; [TubularUmbilicalType.1.xlsx](../../ReferenceValues/Published/TubularUmbilicalType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TubularUmbilicalType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|`id` with prefix `namespace:reference-data--TubularUmbilicalType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |BottomToTop|~~BottomToTop~~|~~Bottom to Top~~|~~-~~|~~DEPRECATED: This value belongs to TubularDirection and should never have been used.~~|~~-~~|~~Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.~~|~~2023-10-20T07:58:19+00:00~~|~~True~~|
 |ControlLine|ControlLine|Control Line|-|Control line for downhole tool.|OSDU|Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.|2023-10-20T07:58:19+00:00|-|

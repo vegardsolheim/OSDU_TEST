@@ -147,7 +147,7 @@ DEPRECATED: Superseded by reference-data--WellFluidType. Type of drilling or com
 * Link to the full reference value manifest for &rarr; [FluidType](../../ReferenceValues/Manifests/reference-data/OPEN/FluidType.1.json).
 * Link to the reference value workbook for &rarr; [FluidType.1.xlsx](../../ReferenceValues/Published/FluidType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FluidType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FluidType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |BopFluid|BopFluid|BopFluid|-|DEPRECATED: Please use Code=&quot;WellFluidType:BopFluid&quot; with Name=&quot;BopFluid&quot; instead.|IPTGlobal|Workbook ReferenceValues/Published/FluidType.1.0.2.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
 |Completion%20Brine%20CaBr2|Completion Brine CaBr2|Completion Brine CaBr2|-|DEPRECATED: Please use Code=&quot;WellFluidType:CompletionBrineCaBr2&quot; with Name=&quot;Completion Brine CaBr2&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidType.1.0.2.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
@@ -188,6 +188,7 @@ DEPRECATED: Superseded by reference-data--WellFluidType. Type of drilling or com
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].CementingFluid[].BaseFluidTypeID | one |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].CementingFluid[].BaseFluidTypeID | one |  |
 | Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | CementStages[].CementingFluid[].BaseFluidTypeID | one |  |
+| Referred to by | [CementJob.1.3.0](../work-product-component/CementJob.1.3.0.md) | CementStages[].CementingFluid[].BaseFluidTypeID | one |  |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidTypeID | one |  |
 | Referred to by | [FluidsProgram.1.1.0](../master-data/FluidsProgram.1.1.0.md) | FluidIntervals[].FluidTypeID | one |  |
 | Referred to by | [FluidsProgram.1.2.0](../master-data/FluidsProgram.1.2.0.md) | FluidIntervals[].FluidTypeID | one |  |

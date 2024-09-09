@@ -37,7 +37,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 84
+Total number of schemas in this group-type: 85
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.1.0](abstract/AbstractActivityParameter.1.1.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
@@ -45,6 +45,7 @@ Total number of schemas in this group-type: 84
 * [AbstractAnyCrsFeatureCollection.1.1.0](abstract/AbstractAnyCrsFeatureCollection.1.1.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.1.0](abstract/AbstractBinGrid.1.1.0.md) &mdash; _The shared properties for a bin grid._
 * [AbstractBusinessRule.1.0.0](abstract/AbstractBusinessRule.1.0.0.md) &mdash; _The business rule is a collection of one or more data rule sets with their run status as well as a collection of individual rules with their run status._
+* [AbstractCollaborationLifecycleEvent.1.0.0](abstract/AbstractCollaborationLifecycleEvent.1.0.0.md) &mdash; _An event in the lifecycle of a CollaborationProject containing references to the CollaborationProjectCollections involved at the time of the event._
 * [AbstractColumnBasedTable.1.2.0](abstract/AbstractColumnBasedTable.1.2.0.md) &mdash; _The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize) included by types carrying embedded table properties. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [AbstractColumnLayerGridPatch.1.0.0](abstract/AbstractColumnLayerGridPatch.1.0.0.md) &mdash; _The group of elements which all column grid layers (ijk or unstructured) contain_
 * [AbstractCommonResources.1.0.1](abstract/AbstractCommonResources.1.0.1.md) &mdash; _Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._
@@ -203,7 +204,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 64
+Total number of schemas in this group-type: 67
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -217,6 +218,7 @@ Total number of schemas in this group-type: 64
 * [BusinessAssociate.1.0.0](master-data/BusinessAssociate.1.0.0.md) &mdash; _A legal or administrative body, person, institution, or company, or any of its divisions._
 * [BusinessDecision.1.0.0](master-data/BusinessDecision.1.0.0.md) &mdash; _The record of a technical or business decision capturing the context of the decision._
 * [CasingDesign.1.2.0](master-data/CasingDesign.1.2.0.md) &mdash; _The design of the Casing in a wellbore_
+* [CollaborationProject.1.0.0](master-data/CollaborationProject.1.0.0.md) &mdash; _The context for a collaboration project, a multi-user collaboration space, also known as "system of engagement" with references to data in the "system of record"._
 * [ColumnBasedTableTemplate.1.0.0](master-data/ColumnBasedTableTemplate.1.0.0.md) &mdash; _An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself._
 * [ConnectedSourceDataJob.1.6.0](master-data/ConnectedSourceDataJob.1.6.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
@@ -235,7 +237,7 @@ Total number of schemas in this group-type: 64
 * [Organisation.1.2.0](master-data/Organisation.1.2.0.md) &mdash; _A legal or administrative body, institution, or company, or any of its divisions._
 * [PerforationInterval.1.1.0](master-data/PerforationInterval.1.1.0.md) &mdash; _A Perforation Interval is associated to a Perforation Job. An interval is the Top & Base depth range that a specific Perforating Gun suite was fired in unison to produce Openings. An interval should be created for each Gun suite fired. A interval should also be created for a specific Tubing Punch firing also._
 * [PerforationJob.1.2.0](master-data/PerforationJob.1.2.0.md) &mdash; _A Perforation Job describes an activity performed on a well for the purpose of firing perforation guns or puncher inside Casing, Liner or Tubing to create a flow path between the reservoir outside the pipe and the production annulus within the pipe. A Squeeze job is a remedial effort performed to create a temporary flow path to allow cement to be pumped outside the casing to repair the annular seal. Perf Intervals result in the creation of equivalent Wellbore Openings where they are managed as part of the Completion. A Squeeze job would not result in creation of Wellbore Openings as these are temporary to better seal that interval._
-* [PlannedCementJob.1.3.0](master-data/PlannedCementJob.1.3.0.md) &mdash; _A single cement job description for the purpose of planning._
+* [PlannedCementJob.1.4.0](master-data/PlannedCementJob.1.4.0.md) &mdash; _A single cement job description for the purpose of planning._
 * [Play.1.1.0](master-data/Play.1.1.0.md) &mdash; _A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics._
 * [Prospect.1.1.0](master-data/Prospect.1.1.0.md) &mdash; _A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location.._
 * [ReferenceLevel.1.1.0](master-data/ReferenceLevel.1.1.0.md) &mdash; _A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._
@@ -269,8 +271,10 @@ Total number of schemas in this group-type: 64
 * [WellboreArchitecture.1.2.0](master-data/WellboreArchitecture.1.2.0.md) &mdash; _Describes the physical structures for a borehole_
 * [WellboreOpening.1.2.0](master-data/WellboreOpening.1.2.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellLicense.1.0.0](master-data/WellLicense.1.0.0.md) &mdash; _The relationship between a well license and the geographic or geopolitical areas that contain this license provides useful insight into which legislation may be relevant, what environmental controls may be in place, what citizens require notification and more.  This subset primarily provides a place to describe the intersections between the license and areas._
+* [WellLogAcquisition.1.0.0](master-data/WellLogAcquisition.1.0.0.md) &mdash; _A well log acquisition project includes the mobilization of resources i.e. financial, equipment and people, to the well site to conduct a well logging activity and acquisition of well log information. May be referred to as a Logging Job._
 * [WellPlanningWell.1.1.0](master-data/WellPlanningWell.1.1.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
 * [WellPlanningWellbore.1.1.0](master-data/WellPlanningWellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
+* [WellSiteStructure.1.0.0](master-data/WellSiteStructure.1.0.0.md) &mdash; _A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template for the purpose of oil and gas development. A WellSiteStructure can host an array of one or more Well Slot Locations. The WellSiteStructure schema is not intended to describe equipments and non-well facilities also present on location._
 
 ---
 
@@ -278,7 +282,7 @@ Total number of schemas in this group-type: 64
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 433
+Total number of schemas in this group-type: 443
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -353,6 +357,7 @@ Total number of schemas in this group-type: 433
 * [CementToolType.1.0.0](reference-data/CementToolType.1.0.0.md) &mdash; _Tool type used during Cementing._
 * [ChronoStratigraphicScheme.1.0.0](reference-data/ChronoStratigraphicScheme.1.0.0.md) &mdash; _ChronoStratigraphicScheme defines a scheme, which groups ChronoStratigraphy records into a consistent set. The schemes are associated to well-known publications._
 * [ChronoStratigraphy.1.1.0](reference-data/ChronoStratigraphy.1.1.0.md) &mdash; _The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent._
+* [CollaborationProjectLifecycleStatus.1.0.0](reference-data/CollaborationProjectLifecycleStatus.1.0.0.md) &mdash; _The well-known lifecycle states for a CollaborationProject._
 * [CollectionPurpose.1.0.0](reference-data/CollectionPurpose.1.0.0.md) &mdash; _A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar._
 * [ColumnBasedTableType.1.1.0](reference-data/ColumnBasedTableType.1.1.0.md) &mdash; _ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types._
 * [ColumnShapeType.1.0.0](reference-data/ColumnShapeType.1.0.0.md) &mdash; _An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal._
@@ -706,10 +711,19 @@ Total number of schemas in this group-type: 433
 * [WellLicenseViolationResolutionMethodClass.1.0.0](reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md) &mdash; _A classification of kinds of violations. This is a broad grouping of violations that can be used for metrics and other analysis._
 * [WellLicenseViolationResolutionMethodType.1.0.0](reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md) &mdash; _The method by which a license violation has been resolved._
 * [WellLicenseViolationType.1.0.0](reference-data/WellLicenseViolationType.1.0.0.md) &mdash; _The type of violation of a license that is being recorded. Can be as simple as failure to submit necessary reports or something more difficult such as improper procedures._
+* [WellLogClass.1.0.0](reference-data/WellLogClass.1.0.0.md) &mdash; _Identifies the business domain of a set of associated well log curves. Examples include, Petrophysical Logs, Drilling Logs and Production Logs._
+* [WellLogDirection.1.0.0](reference-data/WellLogDirection.1.0.0.md) &mdash; _Indicates the direction in which the well logging operation is performed._
+* [WellLogFlowingCondition.1.0.0](reference-data/WellLogFlowingCondition.1.0.0.md) &mdash; _Describes the state of the well in terms of fluid flow during the logging operation._
+* [WellLogHoleType.1.0.0](reference-data/WellLogHoleType.1.0.0.md) &mdash; _Specifies the type of hole being logged in the wellbore._
+* [WellLogMethod.1.0.0](reference-data/WellLogMethod.1.0.0.md) &mdash; _A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool._
+* [WellLogPassType.1.0.0](reference-data/WellLogPassType.1.0.0.md) &mdash; _Defines the type of pass made by the logging tool during the well logging operation._
 * [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md) &mdash; _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._
+* [WellLogToolClass.1.0.0](reference-data/WellLogToolClass.1.0.0.md) &mdash; _A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS)._
+* [WellLogToolCode.1.0.0](reference-data/WellLogToolCode.1.0.0.md) &mdash; _A reference value list of well log tool codes and associated information, including LogCurveType references typically expected to be present._
 * [WellProductType.1.0.0](reference-data/WellProductType.1.0.0.md) &mdash; _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._ **(PPDM governed)**
 * [WellRole.1.0.0](reference-data/WellRole.1.0.0.md) &mdash; _Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well’s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle._ **(PPDM governed)**
 * [WellSiteProductType.1.0.0](reference-data/WellSiteProductType.1.0.0.md) &mdash; _Type of product produced in context of the well site._
+* [WellSiteStructureType.1.0.0](reference-data/WellSiteStructureType.1.0.0.md) &mdash; _A classification of a Well Site Structure instance, often in a structured way using a hierarchical code convention, e.g., generic 'Platform' and 'Platform (Gravity Base)'._
 * [WellStatusSummary.1.0.0](reference-data/WellStatusSummary.1.0.0.md) &mdash; _Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition._
 * [WellTechnologyApplied.1.0.0](reference-data/WellTechnologyApplied.1.0.0.md) &mdash; _Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc._
 * [WordFormatType.1.0.0](reference-data/WordFormatType.1.0.0.md) &mdash; _Reference data for primitive data format types which describe the computer interpretation of a storage word, such as Integer, Float._
@@ -731,13 +745,14 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 76
+Total number of schemas in this group-type: 77
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
 * [Activity.1.4.0](work-product-component/Activity.1.4.0.md) &mdash; _Instance of a given activity_
 * [AquiferInterpretation.1.2.0](work-product-component/AquiferInterpretation.1.2.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
-* [CementJob.1.2.0](work-product-component/CementJob.1.2.0.md) &mdash; _An actual single cement job post-job report/description/summary._
+* [CementJob.1.3.0](work-product-component/CementJob.1.3.0.md) &mdash; _An actual single cement job post-job report/description/summary._
+* [CollaborationProjectCollection.1.0.0](work-product-component/CollaborationProjectCollection.1.0.0.md) &mdash; _A collection of data references used in context of a CollaborationProject, often describing the content of a "system of engagement"._
 * [ColumnBasedTable.1.3.0](work-product-component/ColumnBasedTable.1.3.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.2.0.0](work-product-component/DataQuality.2.0.0.md) &mdash; _This is used to store the result from a run of a Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed results may be associated with a dataset._
 * [Document.1.2.0](work-product-component/Document.1.2.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
@@ -787,7 +802,7 @@ Total number of schemas in this group-type: 76
 * [SeismicBinGrid.1.3.0](work-product-component/SeismicBinGrid.1.3.0.md) &mdash; _A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid._
 * [SeismicFault.1.3.0](work-product-component/SeismicFault.1.3.0.md) &mdash; _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._
 * [SeismicFieldTraceData.1.1.0](work-product-component/SeismicFieldTraceData.1.1.0.md) &mdash; _A logical dataset containing seismic traces. The traces are the original recordings, prior to processing._
-* [SeismicHorizon.1.3.0](work-product-component/SeismicHorizon.1.3.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._
+* [SeismicHorizon.2.0.0](work-product-component/SeismicHorizon.2.0.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project. This is specialisation of GenericRepresentation._
 * [SeismicLineGeometry.1.2.0](work-product-component/SeismicLineGeometry.1.2.0.md) &mdash; _The 2D processing geometry of a 2D seismic line.  This is not the navigation (acquisition surface geometry). The fully sampled geometry is contained in the work product component's file.  This shows the relationship between CMP, X, Y, and station label. The ends and bends version for mapping purposes is in the work product component's spatial area.  The Name universal property is essential for describing the Line Name._
 * [SeismicTraceData.1.5.1](work-product-component/SeismicTraceData.1.5.1.md) &mdash; _A single logical dataset containing seismic samples._
 * [SoilGasMonitoring.1.1.0](work-product-component/SoilGasMonitoring.1.1.0.md) &mdash; _Soil Gas Monitoring is a type of environmental monitoring. Environment monitoring consists of tools, techniques and processes designed to observe an environment and characterise its quality for the purpose of accurately quantifying the impact an activity has on an environment. Other environmental monitoring types or techniques include air, water, contamination and erosion monitoring. And data is typically comprised of baseline and subsequent temporal data sets._
@@ -808,7 +823,7 @@ Total number of schemas in this group-type: 76
 * [WellboreMarkerSet.1.5.0](work-product-component/WellboreMarkerSet.1.5.0.md) &mdash; _Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops._
 * [WellboreTrajectory.1.4.0](work-product-component/WellboreTrajectory.1.4.0.md) &mdash; _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a directional or deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._
 * [WellFluidsReport.2.0.0](work-product-component/WellFluidsReport.2.0.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured via data.Artefacts[]._
-* [WellLog.1.4.0](work-product-component/WellLog.1.4.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
+* [WellLog.1.5.0](work-product-component/WellLog.1.5.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
 * [WellMAASP.1.0.0](work-product-component/WellMAASP.1.0.0.md) &mdash; _Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._
 * [WellOperationsReport.2.0.0](work-product-component/WellOperationsReport.2.0.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._
 

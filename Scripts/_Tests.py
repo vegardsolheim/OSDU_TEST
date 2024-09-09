@@ -20,6 +20,7 @@ from Scripts.UserGuide import ValidateHyperLinks
 from Scripts.SchemaToIndexSchema import SchemaToIndexSchema
 from Scripts.CommunityRepo import MilestoneSyncRepo
 from Scripts.PreferredSchemaVersion import PreferredSchemaVersion
+from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 
 class SchemaUtilityUnitTest(unittest.TestCase):
 
@@ -128,9 +129,7 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         self.assertFalse(aep.updated)
 
     def test_methods_in_utility(self):
-        path = str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES, Constants.REFERENCE_VALUES_RESOURCES,
-                                'OSDU', 'SchemaAndValueUpgrade',
-                                'ReferenceValueUpgradeLookUp.1.json'))
+        path = CreateReferenceValueUpgradeResources.REFERENCE_VALUE_UPGRADE_LOOKUP_JSON
         label = Utility.json_pack_lookup_label(path=path, entity_key='ProspectType',
                                                key=CreateReferenceValueUpgradeResources.LOOK_UP)
         self.assertIsNotNone(label)
@@ -253,3 +252,16 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         psv = PreferredSchemaVersion(write=False)
         print(f'Update of PreferredSchemaVersion required? {psv.update_required}')
         self.assertIsNotNone(psv)
+
+    def test_reference_value_manifest_reader(self):
+        reader = ReferenceValueManifestReader(['Published', 'Authoring'])
+        self.assertIsNotNone(reader)
+        rp = os.path.join(Constants.SCHEMA_ROOT,*Constants.ER_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE,
+                          'ReferenceValueUpgradeLookUp.2.0.0.md')
+        reader.read_manifest(str(rp), f'{Constants.REFERENCE_DATA_GROUP_TYPE}'
+                                 f'{Constants.SEPARATOR_UNESCAPED}ReferenceValueUpgradeLookUp.2.0.0')
+        lines = reader.create_markdown()
+        self.assertIsNotNone(lines)
+        self.assertGreater(len(lines), 10, 'too few lines')
+        for line in lines:
+            print(line)

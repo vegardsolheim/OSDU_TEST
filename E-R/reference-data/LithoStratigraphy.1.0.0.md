@@ -146,7 +146,7 @@ Name of lithostratigraphy, regionally dependent
 * Link to the full reference value manifest for &rarr; [LithoStratigraphy](../../ReferenceValues/Manifests/reference-data/OPEN/LithoStratigraphy.1.json).
 * Link to the reference value workbook for &rarr; [LithoStratigraphy.1.xlsx](../../ReferenceValues/Published/LithoStratigraphy.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--LithoStratigraphy:`|Code|Name|Alias|Description|AttributionAuthority|ID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--LithoStratigraphy:`|Code|Name|NameAlias|Description|AttributionAuthority|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Bed|Bed|Bed|-|A bed is a lithologically distinct layer within a member or formation and is the smallest recognisable stratigraphic unit. These are not normally named, but may be in the case of a marker horizon|OSDU|Bed|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Formation|Formation|Formation|-|Formations are the primary units used in the subdivision of a sequence and may vary in scale from tens of centimetres to kilometres. They should be distinct lithologically from other formations, although the boundaries do not need to be sharp. To be formally recognised, a formation must have sufficient extent to be useful in mapping an area.|OSDU|Formation|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

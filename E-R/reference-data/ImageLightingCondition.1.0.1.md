@@ -147,7 +147,7 @@ The light used to illuminate a rock sample.
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ImageLightingCondition](../../ReferenceValues/Manifests/reference-data/OPEN/ImageLightingCondition.1.json).
 
-|`id` with prefix `namespace:reference-data--ImageLightingCondition:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
+|`id` with prefix `namespace:reference-data--ImageLightingCondition:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |CrossPolar|CrossPolar|Cross-polar|-|A process wherein two polarisers with perpendicular orientation to one another are used on the incident and reflected lights.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:19:51+00:00|https://pubmed.ncbi.nlm.nih.gov/29318893/#:~:text=Cross%2Dpolarisation%2C%20with%20regard%20to,are%20otherwise%20invisible%20become%20apparent.|
 |Natural|Natural|Natural|-|Image collected in natural light.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:19:51+00:00|-|

@@ -137,7 +137,7 @@ Used to describe the type of vertical measurement sources.
 * Link to the full reference value manifest for &rarr; [VerticalMeasurementSource](../../ReferenceValues/Manifests/reference-data/OPEN/VerticalMeasurementSource.1.json).
 * Link to the reference value workbook for &rarr; [VerticalMeasurementSource.1.xlsx](../../ReferenceValues/Published/VerticalMeasurementSource.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--VerticalMeasurementSource:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--VerticalMeasurementSource:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |DRL|DRL|Driller|-|Measurement was taken by the Drilling company|Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |LOG|LOG|Logger|-|Measurement was taken by the Logging company|Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

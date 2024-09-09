@@ -146,7 +146,7 @@ Isolated interval classification, for example, Single Completion, Dual Completio
 * Link to the full reference value manifest for &rarr; [IsolatedIntervalClassification](../../ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalClassification.1.json).
 * Link to the reference value workbook for &rarr; [IsolatedIntervalClassification.1.xlsx](../../ReferenceValues/Published/IsolatedIntervalClassification.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--IsolatedIntervalClassification:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--IsolatedIntervalClassification:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |CondensateProduction|CondensateProduction|Condensate Production|-|Completion created to enable production of Condensate|OSDU|Workbook Published/IsolatedIntervalClassification.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
 |MixedWaterInjection|MixedWaterInjection|Mixed Water Injection|-|Completion created to inject fluid into the reservoir|OSDU|Workbook Published/IsolatedIntervalClassification.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|

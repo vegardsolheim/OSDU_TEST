@@ -136,7 +136,7 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
 * Link to the full reference value manifest for &rarr; [LineageRelationshipType](../../ReferenceValues/Manifests/reference-data/FIXED/LineageRelationshipType.1.json).
 * Link to the reference value workbook for &rarr; [LineageRelationshipType.1.xlsx](../../ReferenceValues/Published/LineageRelationshipType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--LineageRelationshipType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--LineageRelationshipType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Direct|Direct|Direct|-|A resource which was used to derive the asserting work product component through a set of processes and transformations.  The prior data type is usually the same as the derived data type.  For example, the input well log used in creating a new log curve. [Was Predecessor]|Workbook Published/LineageRelationshipType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 |Indirect|Indirect|Indirect|-|A resource which was used during the derivation of the asserting work product component to control the process, but is not directly transformed.  The prior data type is usually different from the derived data type.  For example, the velocity model used in migrating a seismic volume, the horizons used to constrain a velocity model. [Was Source]|Workbook Published/LineageRelationshipType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|

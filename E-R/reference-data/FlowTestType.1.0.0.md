@@ -146,7 +146,7 @@ The method used to produce an instance of a flow test record
 * Link to the full reference value manifest for &rarr; [FlowTestType](../../ReferenceValues/Manifests/reference-data/OPEN/FlowTestType.1.json).
 * Link to the reference value workbook for &rarr; [FlowTestType.1.xlsx](../../ReferenceValues/Authoring/FlowTestType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FlowTestType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FlowTestType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |FlowTest|FlowTest|Flow Test|-|General classification of flow test not covered by any of the other specified test types.|SPE|Petrowiki|https://petrowiki.spe.org/Well_test|Workbook ReferenceValues/Authoring/FlowTestType.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
 |Injection%20flow%20test|Injection flow test|Injection flow test|-|Measures the mobility of fluids based on rate and pressure|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/FlowTestType.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|

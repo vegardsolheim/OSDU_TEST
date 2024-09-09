@@ -157,6 +157,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | allOf | one |  |
 | Included by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | allOf | one |  |
 | Included by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | allOf | one |  |
+| Included by | [CementJob.1.3.0](../work-product-component/CementJob.1.3.0.md) | allOf | one |  |
 | Included by | [CementJobQuality.1.0.0](../reference-data/CementJobQuality.1.0.0.md) | allOf | one |  |
 | Included by | [CementJobType.1.0.0](../reference-data/CementJobType.1.0.0.md) | allOf | one |  |
 | Included by | [CementMassUnitType.1.0.0](../reference-data/CementMassUnitType.1.0.0.md) | allOf | one |  |
@@ -181,6 +182,9 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ChronoStratigraphicScheme.1.0.0](../reference-data/ChronoStratigraphicScheme.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphy.1.0.0](../reference-data/ChronoStratigraphy.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphy.1.1.0](../reference-data/ChronoStratigraphy.1.1.0.md) | allOf | one |  |
+| Included by | [CollaborationProject.1.0.0](../master-data/CollaborationProject.1.0.0.md) | allOf | one |  |
+| Included by | [CollaborationProjectCollection.1.0.0](../work-product-component/CollaborationProjectCollection.1.0.0.md) | allOf | one |  |
+| Included by | [CollaborationProjectLifecycleStatus.1.0.0](../reference-data/CollaborationProjectLifecycleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [CollectionPurpose.1.0.0](../reference-data/CollectionPurpose.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTable.1.1.0](../work-product-component/ColumnBasedTable.1.1.0.md) | allOf | one |  |
@@ -581,6 +585,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [PlannedCementJob.1.1.0](../master-data/PlannedCementJob.1.1.0.md) | allOf | one |  |
 | Included by | [PlannedCementJob.1.2.0](../master-data/PlannedCementJob.1.2.0.md) | allOf | one |  |
 | Included by | [PlannedCementJob.1.3.0](../master-data/PlannedCementJob.1.3.0.md) | allOf | one |  |
+| Included by | [PlannedCementJob.1.4.0](../master-data/PlannedCementJob.1.4.0.md) | allOf | one |  |
 | Included by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | allOf | one |  |
 | Included by | [PlannedLithology.1.1.0](../work-product-component/PlannedLithology.1.1.0.md) | allOf | one |  |
 | Included by | [PlannedLithology.1.2.0](../work-product-component/PlannedLithology.1.2.0.md) | allOf | one |  |
@@ -795,6 +800,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicHorizon.1.3.0](../work-product-component/SeismicHorizon.1.3.0.md) | allOf | one |  |
+| Included by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | allOf | one |  |
 | Included by | [SeismicHorizonType.1.0.0](../reference-data/SeismicHorizonType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicHorizonType.1.0.1](../reference-data/SeismicHorizonType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | allOf | one |  |
@@ -1044,7 +1050,17 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | allOf | one |  |
 | Included by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | allOf | one |  |
 | Included by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | allOf | one |  |
+| Included by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | allOf | one |  |
+| Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogClass.1.0.0](../reference-data/WellLogClass.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogDirection.1.0.0](../reference-data/WellLogDirection.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogFlowingCondition.1.0.0](../reference-data/WellLogFlowingCondition.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogHoleType.1.0.0](../reference-data/WellLogHoleType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogMethod.1.0.0](../reference-data/WellLogMethod.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogPassType.1.0.0](../reference-data/WellLogPassType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogSamplingDomainType.1.0.0](../reference-data/WellLogSamplingDomainType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogToolClass.1.0.0](../reference-data/WellLogToolClass.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogToolCode.1.0.0](../reference-data/WellLogToolCode.1.0.0.md) | allOf | one |  |
 | Included by | [WellMAASP.1.0.0](../work-product-component/WellMAASP.1.0.0.md) | allOf | one |  |
 | Included by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | allOf | one |  |
 | Included by | [WellPlanningWell.1.1.0](../master-data/WellPlanningWell.1.1.0.md) | allOf | one |  |
@@ -1052,6 +1068,8 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [WellProductType.1.0.0](../reference-data/WellProductType.1.0.0.md) | allOf | one |  |
 | Included by | [WellRole.1.0.0](../reference-data/WellRole.1.0.0.md) | allOf | one |  |
 | Included by | [WellSiteProductType.1.0.0](../reference-data/WellSiteProductType.1.0.0.md) | allOf | one |  |
+| Included by | [WellSiteStructure.1.0.0](../master-data/WellSiteStructure.1.0.0.md) | allOf | one |  |
+| Included by | [WellSiteStructureType.1.0.0](../reference-data/WellSiteStructureType.1.0.0.md) | allOf | one |  |
 | Included by | [WellStatusSummary.1.0.0](../reference-data/WellStatusSummary.1.0.0.md) | allOf | one |  |
 | Included by | [WellTechnologyApplied.1.0.0](../reference-data/WellTechnologyApplied.1.0.0.md) | allOf | one |  |
 | Included by | [WordFormatType.1.0.0](../reference-data/WordFormatType.1.0.0.md) | allOf | one |  |

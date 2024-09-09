@@ -146,7 +146,7 @@ Used to describe the type of tubular sections.
 * Link to the full reference value manifest for &rarr; [TubularSectionType](../../ReferenceValues/Manifests/reference-data/OPEN/TubularSectionType.1.json).
 * Link to the reference value workbook for &rarr; [TubularSectionType.1.xlsx](../../ReferenceValues/Published/TubularSectionType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TubularSectionType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--TubularSectionType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |CasingScraper|CasingScraper|Casing Scraper|-|-|Workbook ReferenceValues/Published/TubularSectionType.1.0.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
 |Casing|Casing|Casing|-|-|Workbook ReferenceValues/Published/TubularSectionType.1.0.0.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|

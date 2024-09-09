@@ -432,6 +432,12 @@
     "LastCommitDate": "2023-07-31T09:37:12+00:00"
   },
   {
+    "kind": "reference-data--CollaborationProjectLifecycleStatus:1.0.0",
+    "Key": "CollaborationProjectLifecycleStatus.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CollaborationProjectLifecycleStatus.1.json",
+    "LastCommitDate": "2023-12-14T10:04:34+00:00"
+  },
+  {
     "kind": "reference-data--CollectionPurpose:1.0.0",
     "Key": "CollectionPurpose.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/CollectionPurpose.1.json",
@@ -918,6 +924,12 @@
     "LastCommitDate": "2024-01-25T09:37:30+00:00"
   },
   {
+    "kind": "reference-data--GeoMagneticModel:1.0.0",
+    "Key": "GeoMagneticModel.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GeoMagneticModel.1.json",
+    "LastCommitDate": "2024-07-04T12:33:51+00:00"
+  },
+  {
     "kind": "reference-data--GeoPoliticalEntityType:1.0.0",
     "Key": "GeoPoliticalEntityType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.json",
@@ -976,6 +988,12 @@
     "Key": "GravityMagneticDataAcquisitionType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GravityMagneticDataAcquisitionType.1.json",
     "LastCommitDate": "2023-10-06T10:04:13+00:00"
+  },
+  {
+    "kind": "reference-data--GravityModel:1.0.0",
+    "Key": "GravityModel.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/GravityModel.1.json",
+    "LastCommitDate": "2024-07-04T12:33:51+00:00"
   },
   {
     "kind": "reference-data--HeaderKeyName:1.0.0",
@@ -1467,7 +1485,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2024-06-18T15:43:06+00:00"
+    "LastCommitDate": "2020-09-01T12:00:00+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1827,13 +1845,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2024-07-04T12:54:16+00:00"
+    "LastCommitDate": "2024-08-29T08:08:57+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2024-07-04T12:54:16+00:00"
+    "LastCommitDate": "2024-08-29T08:08:57+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2430,10 +2448,58 @@
     "LastCommitDate": "2023-10-22T14:10:59+00:00"
   },
   {
+    "kind": "reference-data--WellLogClass:1.0.0",
+    "Key": "WellLogClass.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLogClass.1.json",
+    "LastCommitDate": "2024-07-17T08:46:31+00:00"
+  },
+  {
+    "kind": "reference-data--WellLogDirection:1.0.0",
+    "Key": "WellLogDirection.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogDirection.1.json",
+    "LastCommitDate": "2024-07-17T08:46:31+00:00"
+  },
+  {
+    "kind": "reference-data--WellLogFlowingCondition:1.0.0",
+    "Key": "WellLogFlowingCondition.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLogFlowingCondition.1.json",
+    "LastCommitDate": "2024-07-17T08:46:31+00:00"
+  },
+  {
+    "kind": "reference-data--WellLogHoleType:1.0.0",
+    "Key": "WellLogHoleType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogHoleType.1.json",
+    "LastCommitDate": "2024-07-17T08:46:31+00:00"
+  },
+  {
+    "kind": "reference-data--WellLogMethod:1.0.0",
+    "Key": "WellLogMethod.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLogMethod.1.json",
+    "LastCommitDate": "2024-07-17T08:46:31+00:00"
+  },
+  {
+    "kind": "reference-data--WellLogPassType:1.0.0",
+    "Key": "WellLogPassType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WellLogPassType.1.json",
+    "LastCommitDate": "2024-07-17T08:46:31+00:00"
+  },
+  {
     "kind": "reference-data--WellLogSamplingDomainType:1.0.0",
     "Key": "WellLogSamplingDomainType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLogSamplingDomainType.1.json",
     "LastCommitDate": "2021-05-14T06:41:10+00:00"
+  },
+  {
+    "kind": "reference-data--WellLogToolClass:1.0.0",
+    "Key": "WellLogToolClass.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellLogToolClass.1.json",
+    "LastCommitDate": "2024-07-17T08:46:31+00:00"
+  },
+  {
+    "kind": "reference-data--WellLogToolCode:1.0.0",
+    "Key": "WellLogToolCode.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/WellLogToolCode.1.json",
+    "LastCommitDate": "2024-07-17T18:39:08+00:00"
   },
   {
     "kind": "reference-data--WellProductType:1.0.0",
@@ -2452,6 +2518,12 @@
     "Key": "WellSiteProductType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellSiteProductType.1.json",
     "LastCommitDate": "2022-01-10T17:09:15+01:00"
+  },
+  {
+    "kind": "reference-data--WellSiteStructureType:1.0.0",
+    "Key": "WellSiteStructureType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellSiteStructureType.1.json",
+    "LastCommitDate": "2024-07-16T11:10:11+00:00"
   },
   {
     "kind": "reference-data--WellStatusSummary:1.0.0",
@@ -2520,15 +2592,9 @@
     "LastCommitDate": "2022-11-30T14:34:44+01:00"
   },
   {
-    "kind": "reference-data--ReferenceValueUpgradeLookUp:1.0.0",
-    "Key": "ReferenceValueUpgradeLookUp.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json",
-    "LastCommitDate": "2024-07-04T12:54:16+00:00"
-  },
-  {
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-07-04T12:54:16+00:00"
+    "LastCommitDate": "2024-08-29T08:08:57+00:00"
   }
 ]

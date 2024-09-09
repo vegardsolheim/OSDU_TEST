@@ -138,14 +138,14 @@ The position on a seismic waveform where a reflection horizon is picked.
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicHorizonType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.json).
 
-|`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|InactiveIndicator|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Envelope|Envelope|Envelope|-|Picked on peak of energy envelope.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:55:42+00:00|-|-|
-|Env|~~Env~~|~~Envelope~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Envelope&quot; with Name=&quot;Envelope&quot; instead. Picked on peak of energy envelope.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:55:42+00:00~~|~~-~~|~~True~~|
-|Peak|Peak|Peak|-|Picked on local maximum.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:55:42+00:00|-|-|
-|Trough|Trough|Trough|-|Picked on local minimum.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:55:42+00:00|-|-|
-|ZeroDown|ZeroDown|Minus to plus zero crossing|-|Picked on zero crossing, low to high.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:55:42+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Zero&nbsp;down",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
-|ZeroUp|ZeroUp|Plus to minus zero crossing|-|Picked on zero crossing, high to low.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:55:42+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Zero&nbsp;up",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|-|
+|`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Envelope|Envelope|Envelope|-|Picked on peak of energy envelope.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:55:42+00:00|-|
+|Env|~~Env~~|~~Envelope~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Envelope&quot; with Name=&quot;Envelope&quot; instead. Picked on peak of energy envelope.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:55:42+00:00~~|~~True~~|
+|Peak|Peak|Peak|-|Picked on local maximum.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:55:42+00:00|-|
+|Trough|Trough|Trough|-|Picked on local minimum.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:55:42+00:00|-|
+|ZeroDown|ZeroDown|Minus to plus zero crossing|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Zero&nbsp;down",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|Picked on zero crossing, low to high.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:55:42+00:00|-|
+|ZeroUp|ZeroUp|Plus to minus zero crossing|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Zero&nbsp;up",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|Picked on zero crossing, high to low.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:55:42+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -159,6 +159,7 @@ The position on a seismic waveform where a reflection horizon is picked.
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | SeismicHorizonTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | SeismicHorizonTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.3.0](../work-product-component/SeismicHorizon.1.3.0.md) | SeismicHorizonTypeID | one |  |
+| Referred to by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | SeismicHorizonTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

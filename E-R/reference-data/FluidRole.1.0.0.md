@@ -149,7 +149,7 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 * Link to the full reference value manifest for &rarr; [FluidRole](../../ReferenceValues/Manifests/reference-data/OPEN/FluidRole.1.json).
 * Link to the reference value workbook for &rarr; [FluidRole.1.xlsx](../../ReferenceValues/Published/FluidRole.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FluidRole:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FluidRole:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Cement%20Displacement|Cement Displacement|Cement Displacement|-|DEPRECATED: Please use Code=&quot;WellFluidRole:CementDisplacement&quot; with Name=&quot;Cement Displacement&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
 |Chemical%20Wash|Chemical Wash|Chemical Wash|-|DEPRECATED: Please use Code=&quot;WellFluidRole:ChemicalWash&quot; with Name=&quot;Chemical Wash&quot; instead.|OSDU|Workbook ReferenceValues/Published/FluidRole.1.0.1.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|

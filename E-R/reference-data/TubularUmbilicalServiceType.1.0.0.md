@@ -136,7 +136,7 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
 * Link to the full reference value manifest for &rarr; [TubularUmbilicalServiceType](../../ReferenceValues/Manifests/reference-data/LOCAL/TubularUmbilicalServiceType.1.json).
 * Link to the reference value workbook for &rarr; [TubularUmbilicalServiceType.1.xlsx](../../ReferenceValues/Published/TubularUmbilicalServiceType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TubularUmbilicalServiceType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--TubularUmbilicalServiceType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |CO2Service|CO2Service|CO2 Service|-|-|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
 |E1|E1|E1|-|-|Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|

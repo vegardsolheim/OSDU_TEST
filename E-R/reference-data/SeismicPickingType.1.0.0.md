@@ -138,7 +138,7 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicPickingType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicPickingType.1.json).
 
-|`id` with prefix `namespace:reference-data--SeismicPickingType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|`id` with prefix `namespace:reference-data--SeismicPickingType:`|Code|Name|NameAlias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Automatic|Automatic|Automatic|-|Automatic timing of a seismic event along a section or throughout a volume based on specifying a seed point to indicate the event to be picked|https://wiki.seg.org|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:57:49+00:00|-|
 |Autotracked|~~Autotracked~~|~~Autotracked~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Automatic&quot; with Name=&quot;Automatic&quot; instead. Seismic picking performed using autotracking method~~|~~-~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2023-10-24T21:57:49+00:00~~|~~True~~|
@@ -175,6 +175,7 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.3.0](../work-product-component/SeismicHorizon.1.3.0.md) | SeismicPickingTypeID | one |  |
+| Referred to by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | SeismicPickingTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

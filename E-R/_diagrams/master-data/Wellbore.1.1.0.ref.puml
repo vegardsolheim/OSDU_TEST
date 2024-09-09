@@ -53,7 +53,9 @@ Well  →  VerticalMeasurements[].VerticalReferenceEntityID
 WellLicense  →  VerticalMeasurement.VerticalReferenceEntityID
 WellLog  →  SeismicReferenceElevation.VerticalReferenceEntityID
 WellLog  →  VerticalMeasurement.VerticalReferenceEntityID
+WellLogAcquisition  →  VerticalMeasurement.VerticalReferenceEntityID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalReferenceEntityID
+WellSiteStructure  →  VerticalMeasurements[].VerticalReferenceEntityID
 Wellbore  →  VerticalMeasurements[].VerticalReferenceEntityID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalReferenceEntityID
 WellboreMarkerSet  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -137,6 +139,9 @@ Phases[].WellboreID
 }
 class "WellLicense" <<master-data>> {
 ApprovedWellboreIDs[]
+}
+class "WellLogAcquisition" <<master-data>> {
+WellboreID
 }
 class "WellPlanningWellbore" <<master-data>> {
 WellboreID

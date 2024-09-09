@@ -136,7 +136,7 @@ Used to describe the string classes.
 * Link to the full reference value manifest for &rarr; [StringClass](../../ReferenceValues/Manifests/reference-data/LOCAL/StringClass.1.json).
 * Link to the reference value workbook for &rarr; [StringClass.1.xlsx](../../ReferenceValues/Published/StringClass.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--StringClass:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--StringClass:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Conductor|Conductor|Conductor|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Drilling|Drilling|Drilling|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

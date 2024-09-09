@@ -343,7 +343,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Cement-Job"></a>
 * **Cement Job**<br>
   (OSDU entity type **CementJob** in group-type work-product-component) Description: _An actual single cement job post-job report/description/summary._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--CementJob](../../E-R/work-product-component/CementJob.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--CementJob](../../E-R/work-product-component/CementJob.1.3.0.md)
 <a name="Cement-Job-Quality"></a>
 * **Cement Job Quality**<br>
   (OSDU entity type **CementJobQuality** in group-type reference-data) Description: _Cement Job Quality Assessment - A post-job assessment of the quality of the cement job (open assessment method)._<br>
@@ -455,6 +455,18 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Coalbed Methane**<br>
   (PlayType) An intention or development to produce hydrocarbons from an impermeable matrix of coal beds. Coalbed Methane is represented as PlayType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md), [master-data--Play](../../E-R/master-data/Play.1.1.0.md)
+<a name="Collaboration-Project"></a>
+* **Collaboration Project**<br>
+  (OSDU entity type **CollaborationProject** in group-type master-data) Description: _The context for a collaboration project, a multi-user collaboration space, also known as "system of engagement" with references to data in the "system of record"._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--CollaborationProject](../../E-R/master-data/CollaborationProject.1.0.0.md)
+<a name="Collaboration-Project-Collection"></a>
+* **Collaboration Project Collection**<br>
+  (OSDU entity type **CollaborationProjectCollection** in group-type work-product-component) Description: _A collection of data references used in context of a CollaborationProject, often describing the content of a "system of engagement"._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--CollaborationProjectCollection](../../E-R/work-product-component/CollaborationProjectCollection.1.0.0.md)
+<a name="Collaboration-Project-Lifecycle-Status"></a>
+* **Collaboration Project Lifecycle Status**<br>
+  (OSDU entity type **CollaborationProjectLifecycleStatus** in group-type reference-data) Description: _The well-known lifecycle states for a CollaborationProject._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CollaborationProjectLifecycleStatus](../../E-R/reference-data/CollaborationProjectLifecycleStatus.1.0.0.md)
 <a name="Collection-Purpose"></a>
 * **Collection Purpose**<br>
   (OSDU entity type **CollectionPurpose** in group-type reference-data) Description: _A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar._<br>
@@ -1939,7 +1951,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Planned-Cement-Job"></a>
 * **Planned Cement Job**<br>
   (OSDU entity type **PlannedCementJob** in group-type master-data) Description: _A single cement job description for the purpose of planning._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--PlannedCementJob](../../E-R/master-data/PlannedCementJob.1.3.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--PlannedCementJob](../../E-R/master-data/PlannedCementJob.1.4.0.md)
 <a name="Planned-Lithology"></a>
 * **Planned Lithology**<br>
   (OSDU entity type **PlannedLithology** in group-type work-product-component) Description: _Describes the sequence of expected lithologic intervals for the Wellbore_<br>
@@ -2618,8 +2630,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--SeismicGeometryType](../../E-R/reference-data/SeismicGeometryType.1.0.2.md)
 <a name="Seismic-Horizon"></a>
 * **Seismic Horizon**<br>
-  (OSDU entity type **SeismicHorizon** in group-type work-product-component) Description: _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.3.0.md)
+  (OSDU entity type **SeismicHorizon** in group-type work-product-component) Description: _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project. This is specialisation of GenericRepresentation._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.2.0.0.md)
 <a name="Seismic-Horizon-Type"></a>
 * **Seismic Horizon Type**<br>
   (OSDU entity type **SeismicHorizonType** in group-type reference-data) Description: _The position on a seismic waveform where a reflection horizon is picked._<br>
@@ -3326,11 +3338,47 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Well-Log"></a>
 * **Well Log**<br>
   (OSDU entity type **WellLog** in group-type work-product-component) Description: _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellLog](../../E-R/work-product-component/WellLog.1.4.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellLog](../../E-R/work-product-component/WellLog.1.5.0.md)
+<a name="Well-Log-Acquisition"></a>
+* **Well Log Acquisition**<br>
+  (OSDU entity type **WellLogAcquisition** in group-type master-data) Description: _A well log acquisition project includes the mobilization of resources i.e. financial, equipment and people, to the well site to conduct a well logging activity and acquisition of well log information. May be referred to as a Logging Job._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--WellLogAcquisition](../../E-R/master-data/WellLogAcquisition.1.0.0.md)
+<a name="Well-Log-Class"></a>
+* **Well Log Class**<br>
+  (OSDU entity type **WellLogClass** in group-type reference-data) Description: _Identifies the business domain of a set of associated well log curves. Examples include, Petrophysical Logs, Drilling Logs and Production Logs._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogClass](../../E-R/reference-data/WellLogClass.1.0.0.md)
+<a name="Well-Log-Direction"></a>
+* **Well Log Direction**<br>
+  (OSDU entity type **WellLogDirection** in group-type reference-data) Description: _Indicates the direction in which the well logging operation is performed._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogDirection](../../E-R/reference-data/WellLogDirection.1.0.0.md)
+<a name="Well-Log-Flowing-Condition"></a>
+* **Well Log Flowing Condition**<br>
+  (OSDU entity type **WellLogFlowingCondition** in group-type reference-data) Description: _Describes the state of the well in terms of fluid flow during the logging operation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogFlowingCondition](../../E-R/reference-data/WellLogFlowingCondition.1.0.0.md)
+<a name="Well-Log-Hole-Type"></a>
+* **Well Log Hole Type**<br>
+  (OSDU entity type **WellLogHoleType** in group-type reference-data) Description: _Specifies the type of hole being logged in the wellbore._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogHoleType](../../E-R/reference-data/WellLogHoleType.1.0.0.md)
+<a name="Well-Log-Method"></a>
+* **Well Log Method**<br>
+  (OSDU entity type **WellLogMethod** in group-type reference-data) Description: _A reference value list for well logging methods as defined by the Energistics Practical Well Log Standard (PWLS), which is referred to by  WellLoggingTool._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogMethod](../../E-R/reference-data/WellLogMethod.1.0.0.md)
+<a name="Well-Log-Pass-Type"></a>
+* **Well Log Pass Type**<br>
+  (OSDU entity type **WellLogPassType** in group-type reference-data) Description: _Defines the type of pass made by the logging tool during the well logging operation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogPassType](../../E-R/reference-data/WellLogPassType.1.0.0.md)
 <a name="Well-Log-Sampling-Domain-Type"></a>
 * **Well Log Sampling Domain Type**<br>
   (OSDU entity type **WellLogSamplingDomainType** in group-type reference-data) Description: _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellLogSamplingDomainType](../../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md)
+<a name="Well-Log-Tool-Class"></a>
+* **Well Log Tool Class**<br>
+  (OSDU entity type **WellLogToolClass** in group-type reference-data) Description: _A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogToolClass](../../E-R/reference-data/WellLogToolClass.1.0.0.md)
+<a name="Well-Log-Tool-Code"></a>
+* **Well Log Tool Code**<br>
+  (OSDU entity type **WellLogToolCode** in group-type reference-data) Description: _A reference value list of well log tool codes and associated information, including LogCurveType references typically expected to be present._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellLogToolCode](../../E-R/reference-data/WellLogToolCode.1.0.0.md)
 <a name="Well-MAASP"></a>
 * **Well MAASP**<br>
   (OSDU entity type **WellMAASP** in group-type work-product-component) Description: _Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._<br>
@@ -3359,6 +3407,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Site Product Type**<br>
   (OSDU entity type **WellSiteProductType** in group-type reference-data) Description: _Type of product produced in context of the well site._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellSiteProductType](../../E-R/reference-data/WellSiteProductType.1.0.0.md)
+<a name="Well-Site-Structure"></a>
+* **Well Site Structure**<br>
+  (OSDU entity type **WellSiteStructure** in group-type master-data) Description: _A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template for the purpose of oil and gas development. A WellSiteStructure can host an array of one or more Well Slot Locations. The WellSiteStructure schema is not intended to describe equipments and non-well facilities also present on location._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--WellSiteStructure](../../E-R/master-data/WellSiteStructure.1.0.0.md)
+<a name="Well-Site-Structure-Type"></a>
+* **Well Site Structure Type**<br>
+  (OSDU entity type **WellSiteStructureType** in group-type reference-data) Description: _A classification of a Well Site Structure instance, often in a structured way using a hierarchical code convention, e.g., generic 'Platform' and 'Platform (Gravity Base)'._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellSiteStructureType](../../E-R/reference-data/WellSiteStructureType.1.0.0.md)
 <a name="Well-Status-Summary"></a>
 * **Well Status Summary**<br>
   (OSDU entity type **WellStatusSummary** in group-type reference-data) Description: _Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition._<br>

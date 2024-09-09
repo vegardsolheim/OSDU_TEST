@@ -146,7 +146,7 @@ Possible outcomes from a drilling activity
 * Link to the full reference value manifest for &rarr; [ActivityOutcome](../../ReferenceValues/Manifests/reference-data/FIXED/ActivityOutcome.1.json).
 * Link to the reference value workbook for &rarr; [ActivityOutcome.1.xlsx](../../ReferenceValues/Published/ActivityOutcome.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ActivityOutcome:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ActivityOutcome:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |fail|fail|Fail|-|The operation failed|OSDU|Workbook Published/ActivityOutcome.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |OK|OK|OK|-|The operation completed successfully|OSDU|Workbook Published/ActivityOutcome.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|

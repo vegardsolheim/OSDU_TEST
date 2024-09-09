@@ -147,7 +147,7 @@ A general kind of reservoir based on the business or technical requirement.
 * The table below shows all 8 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ReservoirType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirType.1.json).
 
-|`id` with prefix `namespace:reference-data--ReservoirType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|`id` with prefix `namespace:reference-data--ReservoirType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Administrative|Administrative|Administrative|-|A reservoir delineated by administrative criteria such as lease or royalty conditions.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-06-25T22:08:37+00:00|-|
 |CarbonStorage|CarbonStorage|Carbon Storage|-|A subsurface geological formation suitable for the injection and long-term storage of captured Carbon dioxide.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-06-25T22:08:37+00:00|-|

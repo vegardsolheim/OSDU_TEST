@@ -314,6 +314,25 @@
             "LocationUncertainty": {
               "$ref": "../abstract/AbstractLocationUncertainty.1.0.0.json",
               "description": "Uncertainty for well location"
+            },
+            "WellSiteStructureID": {
+              "type": "string",
+              "title": "Well Site Structure",
+              "description": "An optional relationship to a WellSiteStructure, e.g., Pad, Platform, Subsea Template.",
+              "example": "namespace:master-data--WellSiteStructure:1100009117:",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellSiteStructure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "WellSiteStructure"
+                }
+              ]
+            },
+            "SlotID": {
+              "type": "string",
+              "title": "Slot Identifier",
+              "description": "Optional identifier of a slot. It requires that the relationship WellSiteStructureID is populated. SlotID must match a member in the related WellSiteStructure data.WellSlots[].SlotID.",
+              "example": "WellSiteStructure:1100009117-Slot3"
             }
           },
           "title": "IndividualProperties"
@@ -336,7 +355,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

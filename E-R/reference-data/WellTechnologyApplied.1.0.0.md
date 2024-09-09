@@ -146,7 +146,7 @@ Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc.
 * Link to the full reference value manifest for &rarr; [WellTechnologyApplied](../../ReferenceValues/Manifests/reference-data/OPEN/WellTechnologyApplied.1.json).
 * Link to the reference value workbook for &rarr; [WellTechnologyApplied.1.xlsx](../../ReferenceValues/Published/WellTechnologyApplied.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellTechnologyApplied:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellTechnologyApplied:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |coil_tubing|coil_tubing|Coil tubing|-|Coil tubing|Rushmore|Workbook Published/WellTechnologyApplied.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
 |hammer_drilling|hammer_drilling|Hammer drilling|-|Hammer drilling|Rushmore|Workbook Published/WellTechnologyApplied.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|

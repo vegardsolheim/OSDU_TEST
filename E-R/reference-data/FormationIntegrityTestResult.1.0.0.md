@@ -146,7 +146,7 @@ The set of outcome types from a completed Formation Integrity Test.
 * Link to the full reference value manifest for &rarr; [FormationIntegrityTestResult](../../ReferenceValues/Manifests/reference-data/OPEN/FormationIntegrityTestResult.1.json).
 * Link to the reference value workbook for &rarr; [FormationIntegrityTestResult.1.xlsx](../../ReferenceValues/Published/FormationIntegrityTestResult.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FormationIntegrityTestResult:`|Code|Name|Alias|Description|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FormationIntegrityTestResult:`|Code|Name|NameAlias|Description|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |BrokenDown|BrokenDown|Broken Down|-|Formation broken down during test|XOM|XOM|Workbook Published/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
 |Injection|Injection|Injection|-|Injection occurred during test (lost volume) in matrix mode|XOM|XOM|Workbook Published/FormationIntegrityTestResult.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|

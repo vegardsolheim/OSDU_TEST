@@ -146,7 +146,7 @@ Provides extra details on any processes applied after the sample has been acquir
 * Link to the full reference value manifest for &rarr; [SamplePreparationType](../../ReferenceValues/Manifests/reference-data/OPEN/SamplePreparationType.1.json).
 * Link to the reference value workbook for &rarr; [SamplePreparationType.1.xlsx](../../ReferenceValues/Published/SamplePreparationType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SamplePreparationType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SamplePreparationType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |AcidDigestion|AcidDigestion|Acid Digestion|-|Involves treating a sample with acids to break down organic and inorganic components, facilitating subsequent analysis by removing matrix interferences and making target analyte more accessible for measurement.|AcidDigestion|OpenGroup|Workbook Published/SamplePreparationType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |Block|Block|Block|-|Involves cutting a representative block or core from the larger rock sample, followed by processes such as surface cleaning, grinding, and polishing to create a smooth and flat surface for further analysis|Block|OpenGroup|Workbook Published/SamplePreparationType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|

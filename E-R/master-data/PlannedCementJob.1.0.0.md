@@ -10,7 +10,7 @@ A single cement job description for the purpose of planning.
 * Schema status: PUBLISHED
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--PlannedCementJob:1.1.0`](PlannedCementJob.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--PlannedCementJob:1.3.0`](PlannedCementJob.1.3.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--PlannedCementJob:1.1.0`](PlannedCementJob.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--PlannedCementJob:1.4.0`](PlannedCementJob.1.4.0.md)
 * **Migration Guide (M15)** [`osdu:wks:master-data--PlannedCementJob:1.0.0` &rarr; `osdu:wks:master-data--PlannedCementJob:1.1.0`](../../Guides/MigrationGuides/M15/PlannedCementJob.1.0.0.md)
 * Link to &rarr; Proposal workbook [PlannedCementJob.1.0.0.xlsx](../../Proposals/master-data/PlannedCementJob.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PlannedCementJob.1.0.0.json](../../Authoring/master-data/PlannedCementJob.1.0.0.json)
@@ -283,6 +283,7 @@ A single cement job description for the purpose of planning.
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | PlannedCementJobID | one |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | PlannedCementJobID | one |  |
 | Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | PlannedCementJobID | one |  |
+| Referred to by | [CementJob.1.3.0](../work-product-component/CementJob.1.3.0.md) | PlannedCementJobID | one |  |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].PlannedCementJobIDs[] | many (as array) |  |
 | Referred to by | [WellActivityProgram.1.1.0](WellActivityProgram.1.1.0.md) | Phases[].PlannedCementJobIDs[] | many (as array) |  |
 

@@ -150,7 +150,7 @@ List of brief reservoir segment description such as intent/purpose/use
 * Link to the full reference value manifest for &rarr; [ReservoirSegmentType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirSegmentType.1.json).
 * Link to the reference value workbook for &rarr; [ReservoirSegmentType.1.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ReservoirSegmentType:`|Code|Name|Alias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ReservoirSegmentType:`|Code|Name|NameAlias|Description|InactiveIndicator|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Intent|~~Intent~~|~~Intent~~|~~-~~|~~DEPRECATED: Use free-text IntentPurposeUseDescription in ReservoirSegment instead. Previously: Segmentation created for Intent~~|~~True~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ReservoirSegmentType.1.xlsx; commit SHA 993ad92b.~~|~~2024-05-29T13:36:27+00:00~~|
 |Purpose|~~Purpose~~|~~Purpose~~|~~-~~|~~DEPRECATED: Use free-text IntentPurposeUseDescription in ReservoirSegment instead. Previously: Segmentation created for purpose~~|~~True~~|~~OSDU~~|~~Workbook ReferenceValues/Published/ReservoirSegmentType.1.xlsx; commit SHA 993ad92b.~~|~~2024-05-29T13:36:27+00:00~~|

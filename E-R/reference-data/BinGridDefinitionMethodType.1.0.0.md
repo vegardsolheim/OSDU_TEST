@@ -136,7 +136,7 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 * Link to the full reference value manifest for &rarr; [BinGridDefinitionMethodType](../../ReferenceValues/Manifests/reference-data/FIXED/BinGridDefinitionMethodType.1.json).
 * Link to the reference value workbook for &rarr; [BinGridDefinitionMethodType.1.xlsx](../../ReferenceValues/Published/BinGridDefinitionMethodType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--BinGridDefinitionMethodType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--BinGridDefinitionMethodType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |4Corner|4Corner|4 Corner Points|-|Grid defined in metadata by ABCD properties.|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|2021-02-08T21:36:40-05:00|
 |P6|P6|P6|-|Grid defined in metadata by SEG P6 properties.|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|2021-02-08T21:36:40-05:00|

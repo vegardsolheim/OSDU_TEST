@@ -154,6 +154,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ChronoStratigraphicScheme.1.0.0](../reference-data/ChronoStratigraphicScheme.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphy.1.0.0](../reference-data/ChronoStratigraphy.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphy.1.1.0](../reference-data/ChronoStratigraphy.1.1.0.md) | allOf | one |  |
+| Included by | [CollaborationProjectLifecycleStatus.1.0.0](../reference-data/CollaborationProjectLifecycleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [CollectionPurpose.1.0.0](../reference-data/CollectionPurpose.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableType.1.1.0](../reference-data/ColumnBasedTableType.1.1.0.md) | allOf | one |  |
@@ -573,10 +574,19 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellLicenseViolationResolutionMethodClass.1.0.0](../reference-data/WellLicenseViolationResolutionMethodClass.1.0.0.md) | allOf | one |  |
 | Included by | [WellLicenseViolationResolutionMethodType.1.0.0](../reference-data/WellLicenseViolationResolutionMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLicenseViolationType.1.0.0](../reference-data/WellLicenseViolationType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogClass.1.0.0](../reference-data/WellLogClass.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogDirection.1.0.0](../reference-data/WellLogDirection.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogFlowingCondition.1.0.0](../reference-data/WellLogFlowingCondition.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogHoleType.1.0.0](../reference-data/WellLogHoleType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogMethod.1.0.0](../reference-data/WellLogMethod.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogPassType.1.0.0](../reference-data/WellLogPassType.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogSamplingDomainType.1.0.0](../reference-data/WellLogSamplingDomainType.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogToolClass.1.0.0](../reference-data/WellLogToolClass.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogToolCode.1.0.0](../reference-data/WellLogToolCode.1.0.0.md) | allOf | one |  |
 | Included by | [WellProductType.1.0.0](../reference-data/WellProductType.1.0.0.md) | allOf | one |  |
 | Included by | [WellRole.1.0.0](../reference-data/WellRole.1.0.0.md) | allOf | one |  |
 | Included by | [WellSiteProductType.1.0.0](../reference-data/WellSiteProductType.1.0.0.md) | allOf | one |  |
+| Included by | [WellSiteStructureType.1.0.0](../reference-data/WellSiteStructureType.1.0.0.md) | allOf | one |  |
 | Included by | [WellStatusSummary.1.0.0](../reference-data/WellStatusSummary.1.0.0.md) | allOf | one |  |
 | Included by | [WellTechnologyApplied.1.0.0](../reference-data/WellTechnologyApplied.1.0.0.md) | allOf | one |  |
 | Included by | [WordFormatType.1.0.0](../reference-data/WordFormatType.1.0.0.md) | allOf | one |  |

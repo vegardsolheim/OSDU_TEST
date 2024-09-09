@@ -148,7 +148,7 @@ The higher level of the hierarchy in organising sample analysis data for the pur
 * Link to the full reference value manifest for &rarr; [SampleAnalysisFamily](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisFamily.1.json).
 * Link to the reference value workbook for &rarr; [SampleAnalysisFamily.1.xlsx](../../ReferenceValues/Published/SampleAnalysisFamily.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SampleAnalysisFamily:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SampleAnalysisFamily:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |BasicRockProperties|BasicRockProperties|Basic Rock Properties|-|Basic Rock Properties are the result of basic analysis typically performed on rock samples before performing more advanced measurements. This category includes a suite often called &quot;Routine Core Analysis&quot;, which is typically for conventional rocks like sandstone, but also basic analysis (like Crushed Rock Analysis) done on unconventional rocks like shale. This suite is characterized by measuring Porosity, Permeability, Density, and/or Saturation with a specific and basic set of methods.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |BrinePermeability|BrinePermeability|Brine Permeability|-|Permeability of a rock sample to brine (salt water similar to formation water or injection water); These experiments are typically carried out at several flow rates using simulated formation water.|Workbook Published/SampleAnalysisFamily.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|

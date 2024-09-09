@@ -138,7 +138,7 @@ DEPRECATED: Please use TubularSectionType instead. Used to describe the type of 
 * Link to the full reference value manifest for &rarr; [SectionType](../../ReferenceValues/Manifests/reference-data/LOCAL/SectionType.1.json).
 * Link to the reference value workbook for &rarr; [SectionType.1.xlsx](../../ReferenceValues/Published/SectionType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SectionType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SectionType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |CasingScraper|CasingScraper|Casing Scraper|-|-|Workbook ReferenceValues/Published/SectionType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|
 |Casing|Casing|Casing|-|-|Workbook ReferenceValues/Published/SectionType.1.0.1.xlsx; commit SHA 3153e45d.|2023-06-13T10:55:49+00:00|

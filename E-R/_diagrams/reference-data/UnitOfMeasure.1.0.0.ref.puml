@@ -54,6 +54,7 @@ IsolatedInterval  →  FacilitySpecifications[].UnitOfMeasureID
 Rig  →  FacilitySpecifications[].UnitOfMeasureID
 StorageFacility  →  FacilitySpecifications[].UnitOfMeasureID
 Well  →  FacilitySpecifications[].UnitOfMeasureID
+WellSiteStructure  →  FacilitySpecifications[].UnitOfMeasureID
 Wellbore  →  FacilitySpecifications[].UnitOfMeasureID
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
@@ -78,7 +79,9 @@ Well  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
 WellLicense  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellLog  →  SeismicReferenceElevation.VerticalMeasurementUnitOfMeasureID
 WellLog  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+WellLogAcquisition  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+WellSiteStructure  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
 Wellbore  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellboreMarkerSet  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -123,6 +126,7 @@ SeismicLineGeometry  →  FirstLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitID
 SeismicTraceNavigation  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+WellSiteStructure  →  WellSlots[].SlotLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
 }

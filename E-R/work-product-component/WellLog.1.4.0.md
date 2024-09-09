@@ -11,16 +11,14 @@ A well log is a data type that correlates a particular measurement or multiple m
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `DLIS`, `LIS`, `LAS2`, `LAS3`, `csv`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellLog:1.5.0`](WellLog.1.5.0.md)
+* **Migration Guide (M24.2)** [`osdu:wks:work-product-component--WellLog:1.4.0` &rarr; `osdu:wks:work-product-component--WellLog:1.5.0`](../../Guides/MigrationGuides/M24.2/work-product-component--WellLog.1.4.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--WellLog:1.3.0` &rarr; `osdu:wks:work-product-component--WellLog:1.4.0`](../../Guides/MigrationGuides/M19/work-product-component--WellLog.1.3.0.md)
 * Link to &rarr; Proposal workbook [WellLog.1.4.0.xlsx](../../Proposals/work-product-component/WellLog.1.4.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLog.1.4.0.json](../../Authoring/work-product-component/WellLog.1.4.0.json)
 * Link to &rarr; [Generated Schema WellLog.1.4.0.json](../../Generated/work-product-component/WellLog.1.4.0.json)
 * Link to &rarr; [Community Schema Registration Resource WellLog.1.4.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/WellLog.1.4.0.json)
 * Link to &rarr; [Example Record WellLog.1.4.0.json](../../Examples/work-product-component/WellLog.1.4.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
-* Link to worked examples in context &rarr; [Topic: Seismic Well Tie](../../Examples/WorkedExamples/SeismicWellTie/README.md)
-* Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -331,6 +329,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [CementJob.1.0.0](CementJob.1.0.0.md) | LogEvaluation[].LogID | one |  |
 | Referred to by | [CementJob.1.1.0](CementJob.1.1.0.md) | LogEvaluation[].LogID | one |  |
 | Referred to by | [CementJob.1.2.0](CementJob.1.2.0.md) | LogEvaluation[].LogID | one |  |
+| Referred to by | [CementJob.1.3.0](CementJob.1.3.0.md) | LogEvaluation[].LogID | one |  |
 | Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | PreferredDepthShiftsID | one |  |
 | Referred to by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | PreferredDepthShiftsID | one |  |
 | Referred to by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | ReferenceLogID | one |  |

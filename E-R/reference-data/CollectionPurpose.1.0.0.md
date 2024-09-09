@@ -146,7 +146,7 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 * Link to the full reference value manifest for &rarr; [CollectionPurpose](../../ReferenceValues/Manifests/reference-data/OPEN/CollectionPurpose.1.json).
 * Link to the reference value workbook for &rarr; [CollectionPurpose.1.xlsx](../../ReferenceValues/Published/CollectionPurpose.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CollectionPurpose:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
+|`id` with prefix `namespace:reference-data--CollectionPurpose:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Folder|Folder|Folder|-|A collection which a human being has created to arbitrarily differentiate some data especially in a UI tree view of its data.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|From RESQML 2.2 Data Exchange format|
 |Project|Project|Project|-|A Project generally contains one to multiple collections. A Project is often the highest hierarchical level of collections.|OSDU|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|-|

@@ -146,15 +146,15 @@ List of methods used to attach external components to a tubular assembly.
 * Link to the full reference value manifest for &rarr; [TubularExtCompAttachMechanism](../../ReferenceValues/Manifests/reference-data/OPEN/TubularExtCompAttachMechanism.1.json).
 * Link to the reference value workbook for &rarr; [TubularExtCompAttachMechanism.1.xlsx](../../ReferenceValues/Published/TubularExtCompAttachMechanism.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TubularExtCompAttachMechanism:`|Code|Name|Alias|Description|NameAlias|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Bolted|Bolted|Bolted|-|External component attached by bolts.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BOLTED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
-|Clamped|Clamped|Clamped|-|External component attached by clamps.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CLAMPED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
-|Other|Other|Other|-|Other attach mechanism.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OTHER"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
-|SetScrew|SetScrew|Set Screw|-|External component set by Set Screw.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SETSCREW"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
-|Slip-on|Slip-on|Slip-on|-|External component is slip-on.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SLIPON"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
-|Threaded|Threaded|Threaded|-|External component is threaded on.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"THREADED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
-|Welded|Welded|Welded|-|External component is welded on.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WELDED"<br>&nbsp;&nbsp;}<br>]|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|`id` with prefix `namespace:reference-data--TubularExtCompAttachMechanism:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Bolted|Bolted|Bolted|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BOLTED"<br>&nbsp;&nbsp;}<br>]|External component attached by bolts.|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Clamped|Clamped|Clamped|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CLAMPED"<br>&nbsp;&nbsp;}<br>]|External component attached by clamps.|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Other|Other|Other|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OTHER"<br>&nbsp;&nbsp;}<br>]|Other attach mechanism.|OSDU|Workbook Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|SetScrew|SetScrew|Set Screw|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SETSCREW"<br>&nbsp;&nbsp;}<br>]|External component set by Set Screw.|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Slip-on|Slip-on|Slip-on|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SLIPON"<br>&nbsp;&nbsp;}<br>]|External component is slip-on.|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Threaded|Threaded|Threaded|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"THREADED"<br>&nbsp;&nbsp;}<br>]|External component is threaded on.|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
+|Welded|Welded|Welded|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WELDED"<br>&nbsp;&nbsp;}<br>]|External component is welded on.|OSDU|Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.|2023-05-02T16:40:52+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

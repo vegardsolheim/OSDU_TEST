@@ -147,7 +147,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 * Link to the full reference value manifest for &rarr; [WellLogSamplingDomainType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLogSamplingDomainType.1.json).
 * Link to the reference value workbook for &rarr; [WellLogSamplingDomainType.1.xlsx](../../ReferenceValues/Published/WellLogSamplingDomainType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellLogSamplingDomainType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellLogSamplingDomainType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Depth|Depth|Depth|-|Sampling is along the wellbore from the vertical reference point as defined in WellLog data.VerticalMeasurement.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
 |SeismicOneWayTravelTime|SeismicOneWayTravelTime|Seismic One-Way Travel Time|-|Sampling is in seismic one-way travel-time from the zero-time reference given by WellLog data.SeismicReferenceDatum.|OSDU|OSDU|M7|Workbook Published/WellLogSamplingDomainType.1.0.0.xlsx; commit SHA 8263ec72.|2021-05-14T06:41:10+00:00|
@@ -168,6 +168,8 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | SamplingDomainTypeID | one |  |
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | SamplingDomainTypeID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | SamplingDomainTypeID | one |  |
+| Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | SamplingDomainTypeID | one |  |
+| Referred to by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].LogPasses[].IndexTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

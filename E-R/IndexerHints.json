@@ -742,6 +742,24 @@
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
   },
+  "osdu:wks:master-data--CollaborationProject:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
+    "data.LifecycleEvents[]": "nested"
+  },
   "osdu:wks:master-data--ColumnBasedTableTemplate:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -1361,6 +1379,16 @@
     "data.CementStages[].CementingFluid.CementAdditives[]": "object"
   },
   "osdu:wks:master-data--PlannedCementJob:1.3.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.CementStages[]": "object",
+    "data.CementStages[].CementingFluid.CementAdditives[]": "object"
+  },
+  "osdu:wks:master-data--PlannedCementJob:1.4.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",
@@ -2210,6 +2238,27 @@
     "data.LicenseStates[]": "object",
     "data.LicenseViolations[]": "object"
   },
+  "osdu:wks:master-data--WellLogAcquisition:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.ProjectNames[]": "object",
+    "data.FundsAuthorizations[]": "nested",
+    "data.Contractors[]": "nested",
+    "data.Personnel[]": "flattened",
+    "data.ProjectSpecifications[]": "flattened",
+    "data.ProjectStates[]": "flattened",
+    "data.Parameters[]": "nested",
+    "data.Parameters[].Keys[]": "object",
+    "data.ActivityStates[]": "flattened",
+    "data.LogRuns[]": "nested",
+    "data.LogRuns[].Remarks[]": "flattened",
+    "data.LogRuns[].LogPasses[]": "nested",
+    "data.LogRuns[].LogPasses[].Remarks[]": "flattened"
+  },
   "osdu:wks:master-data--WellPlanningWell:1.1.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -2225,6 +2274,22 @@
     "data.TechnicalAssurances[].Reviewers[]": "flattened",
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
+  },
+  "osdu:wks:master-data--WellSiteStructure:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.FacilityOperators[]": "nested",
+    "data.FacilityNameAliases[]": "object",
+    "data.FacilityStates[]": "nested",
+    "data.FacilityEvents[]": "nested",
+    "data.FacilitySpecifications[]": "flattened",
+    "data.WellSlots[]": "object",
+    "data.VerticalMeasurements[]": "nested",
+    "data.Remarks[]": "flattened"
   },
   "osdu:wks:master-data--Wellbore:1.0.0": {
     "data.NameAliases[]": "nested",
@@ -2614,6 +2679,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ChronoStratigraphy:1.1.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--CollaborationProjectLifecycleStatus:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--CollectionPurpose:1.0.0": {
@@ -3889,7 +3957,31 @@
   "osdu:wks:reference-data--WellLicenseViolationType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--WellLogClass:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLogDirection:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLogFlowingCondition:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLogHoleType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLogMethod:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLogPassType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLogToolClass:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellLogToolCode:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellProductType:1.0.0": {
@@ -3899,6 +3991,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellSiteProductType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--WellSiteStructureType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellStatusSummary:1.0.0": {
@@ -4107,6 +4202,37 @@
     "data.CementStages[].HesitationSqueeze[]": "object",
     "data.LogEvaluation[]": "object",
     "data.LogEvaluation[].LogEvaluationDepths[]": "object"
+  },
+  "osdu:wks:work-product-component--CementJob:1.3.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.CementPlugStates[]": "object",
+    "data.CementStages[]": "object",
+    "data.CementStages[].CementingFluid[]": "object",
+    "data.CementStages[].CementingFluid[].Rheometer[]": "object",
+    "data.CementStages[].CementingFluid[].CompressiveStrengthTest[]": "object",
+    "data.CementStages[].CementingFluid[].ThickeningTimeTest[]": "object",
+    "data.CementStages[].CementingFluid[].CementAdditives[]": "object",
+    "data.CementStages[].CementingFluid[].CementPumpSchedules[]": "object",
+    "data.CementStages[].HesitationSqueeze[]": "object",
+    "data.LogEvaluation[]": "object",
+    "data.LogEvaluation[].LogEvaluationDepths[]": "object"
+  },
+  "osdu:wks:work-product-component--CollaborationProjectCollection:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened"
   },
   "osdu:wks:work-product-component--ColumnBasedTable:1.0.0": {
     "data.Artefacts[]": "flattened",
@@ -5708,6 +5834,18 @@
     "data.IndexableElementCount[]": "object",
     "data.SeismicAttributes[]": "flattened"
   },
+  "osdu:wks:work-product-component--SeismicHorizon:2.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.IndexableElementCount[]": "object",
+    "data.Remark[]": "object"
+  },
   "osdu:wks:work-product-component--SeismicLineGeometry:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
@@ -6470,6 +6608,18 @@
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
     "data.Curves[]": "nested"
+  },
+  "osdu:wks:work-product-component--WellLog:1.5.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.Curves[]": "nested",
+    "data.Remarks[]": "flattened"
   },
   "osdu:wks:work-product-component--WellMAASP:1.0.0": {
     "data.Artefacts[]": "flattened",

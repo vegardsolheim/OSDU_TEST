@@ -146,7 +146,7 @@ Service Quality is the perspective of the customer on the reliability or other f
 * Link to the full reference value manifest for &rarr; [BusinessAssociateServiceQualityType](../../ReferenceValues/Manifests/reference-data/LOCAL/BusinessAssociateServiceQualityType.1.json).
 * Link to the reference value workbook for &rarr; [BusinessAssociateServiceQualityType.1.xlsx](../../ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--BusinessAssociateServiceQualityType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--BusinessAssociateServiceQualityType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Excellent|Excellent|Excellent|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.|2023-10-24T15:12:49+00:00|
 |Good|Good|Good|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.|2023-10-24T15:12:49+00:00|

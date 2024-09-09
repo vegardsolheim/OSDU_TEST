@@ -147,7 +147,7 @@ The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain
 * Link to the full reference value manifest for &rarr; [GeoReferencedImageType](../../ReferenceValues/Manifests/reference-data/FIXED/GeoReferencedImageType.1.json).
 * Link to the reference value workbook for &rarr; [GeoReferencedImageType.1.xlsx](../../ReferenceValues/Published/GeoReferencedImageType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--GeoReferencedImageType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--GeoReferencedImageType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |HorizontalApproximateMap|HorizontalApproximateMap|Horizontal Approximate Map|-|An image, which does not deliver an exact affine transform from pixel to map CRS coordinates, but can be placed at least for one corner point on the map.|OSDU|Workbook Published/GeoReferencedImageType.1.0.0.xlsx; commit SHA ff7c0422.|2021-12-10T08:42:03+01:00|
 |HorizontalExactMap|HorizontalExactMap|Horizontal Exact Map|-|An image, which is precisely geo-referenced using a bin grid definition (affine transform from pixel to map CRS coordinates).|OSDU|Workbook Published/GeoReferencedImageType.1.0.0.xlsx; commit SHA ff7c0422.|2021-12-10T08:42:03+01:00|

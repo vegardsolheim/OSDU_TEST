@@ -146,7 +146,7 @@ The acceptance status of an instance of a volume well test record
 * Link to the full reference value manifest for &rarr; [TestApprovalStatus](../../ReferenceValues/Manifests/reference-data/OPEN/TestApprovalStatus.1.json).
 * Link to the reference value workbook for &rarr; [TestApprovalStatus.1.xlsx](../../ReferenceValues/Authoring/TestApprovalStatus.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TestApprovalStatus:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--TestApprovalStatus:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Accepted|Accepted|Accepted|-|A test dataset that has been reviewed and deemed valid for use in allocation workflows.|The Open Group|OSDU Data Platform|1.0.0|Proposed description from Chevron|Workbook ReferenceValues/Authoring/TestApprovalStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
 |New|New|New|-|A test dataset that has not yet been reviewed for acceptance.|The Open Group|OSDU Data Platform|1.0.0|Proposed description from Chevron|Workbook ReferenceValues/Authoring/TestApprovalStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|

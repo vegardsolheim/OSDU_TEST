@@ -138,6 +138,7 @@ Properties shared with all master-data schema instances.
 | Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | allOf | one |  |
 | Included by | [CasingDesign.1.1.0](../master-data/CasingDesign.1.1.0.md) | allOf | one |  |
 | Included by | [CasingDesign.1.2.0](../master-data/CasingDesign.1.2.0.md) | allOf | one |  |
+| Included by | [CollaborationProject.1.0.0](../master-data/CollaborationProject.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableTemplate.1.0.0](../master-data/ColumnBasedTableTemplate.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.4.0](../master-data/ConnectedSourceDataJob.1.4.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.5.0](../master-data/ConnectedSourceDataJob.1.5.0.md) | allOf | one |  |
@@ -167,6 +168,7 @@ Properties shared with all master-data schema instances.
 | Included by | [PerforationJob.1.2.0](../master-data/PerforationJob.1.2.0.md) | allOf | one |  |
 | Included by | [PlannedCementJob.1.2.0](../master-data/PlannedCementJob.1.2.0.md) | allOf | one |  |
 | Included by | [PlannedCementJob.1.3.0](../master-data/PlannedCementJob.1.3.0.md) | allOf | one |  |
+| Included by | [PlannedCementJob.1.4.0](../master-data/PlannedCementJob.1.4.0.md) | allOf | one |  |
 | Included by | [Play.1.1.0](../master-data/Play.1.1.0.md) | allOf | one |  |
 | Included by | [Prospect.1.1.0](../master-data/Prospect.1.1.0.md) | allOf | one |  |
 | Included by | [ReferenceLevel.1.1.0](../master-data/ReferenceLevel.1.1.0.md) | allOf | one |  |
@@ -216,8 +218,10 @@ Properties shared with all master-data schema instances.
 | Included by | [WellboreArchitecture.1.2.0](../master-data/WellboreArchitecture.1.2.0.md) | allOf | one |  |
 | Included by | [WellboreOpening.1.2.0](../master-data/WellboreOpening.1.2.0.md) | allOf | one |  |
 | Included by | [WellLicense.1.0.0](../master-data/WellLicense.1.0.0.md) | allOf | one |  |
+| Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | allOf | one |  |
 | Included by | [WellPlanningWell.1.1.0](../master-data/WellPlanningWell.1.1.0.md) | allOf | one |  |
 | Included by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | allOf | one |  |
+| Included by | [WellSiteStructure.1.0.0](../master-data/WellSiteStructure.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

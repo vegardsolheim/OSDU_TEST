@@ -137,7 +137,7 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 * Link to the full reference value manifest for &rarr; [SeismicStackingType](../../ReferenceValues/Manifests/reference-data/LOCAL/SeismicStackingType.1.json).
 * Link to the reference value workbook for &rarr; [SeismicStackingType.1.xlsx](../../ReferenceValues/Published/SeismicStackingType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SeismicStackingType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SeismicStackingType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |AngStk|AngStk|Partial Stack - Angle|-|A limited range of traces in depth point gather - defined by incident angle - are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
 |AzmStk|AzmStk|Partial Stack - Azimuth|-|A limited range of traces in depth point gather - defined by shot-receiver azimuth - are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|

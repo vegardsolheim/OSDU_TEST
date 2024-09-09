@@ -146,7 +146,7 @@ The reference list of the type of rock or fluid sample e.g. Fluid, Core, Cutting
 * Link to the full reference value manifest for &rarr; [SampleType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleType.1.json).
 * Link to the reference value workbook for &rarr; [SampleType.1.xlsx](../../ReferenceValues/Published/SampleType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SampleType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SampleType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Additive.Liquid|Additive.Liquid|Additive.Liquid|-|An additive material sample in the liquid phase|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |Additive.Solid|Additive.Solid|Additive.Solid|-|An additive material sample in the solid phase|Workbook Published/SampleType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|

@@ -244,7 +244,7 @@
       "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
       "Name": "Example Name"
     },
-    "ReservoirTypeID": "namespace:reference-data--ReservoirType:Conventional:",
+    "ReservoirTypeID": "namespace:reference-data--ReservoirType:Administrative:",
     "ExtensionProperties": {}
   }
 }

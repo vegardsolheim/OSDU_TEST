@@ -10,7 +10,7 @@ The changes for WellLog:1.2.0 are summarized in the [Migration Guide](../../../G
 
 The dataset examples (no_15!9-f-11_b_LWD85section_LAS2 and no_15!9-f-11_b_LWD85section_LAS3 LAS files) used in this
 documentation are based on the [Volve field data village](https://data.equinor.com/) (courtesy of Equinor) to
-demonstrate the new capabilities in [WellLog](../../../E-R/work-product-component/WellLog.1.4.0.md).
+demonstrate the new capabilities in [WellLog](../../../E-R/work-product-component/WellLog.1.5.0.md).
 
 There could be different types of Sampling / Interpolation Method in a WellLog dataset, such as from the Well **
 NO_15/9-19_BT2**:

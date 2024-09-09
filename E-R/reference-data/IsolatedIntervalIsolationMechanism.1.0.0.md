@@ -146,7 +146,7 @@ Isolated interval isolation mechanism, for example, Swellable Packers, Cement, H
 * Link to the full reference value manifest for &rarr; [IsolatedIntervalIsolationMechanism](../../ReferenceValues/Manifests/reference-data/OPEN/IsolatedIntervalIsolationMechanism.1.json).
 * Link to the reference value workbook for &rarr; [IsolatedIntervalIsolationMechanism.1.xlsx](../../ReferenceValues/Published/IsolatedIntervalIsolationMechanism.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--IsolatedIntervalIsolationMechanism:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--IsolatedIntervalIsolationMechanism:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Cement|Cement|Cement|-|Isolation achieved through Cement|OSDU|Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
 |HydraulicSwellPackers|HydraulicSwellPackers|Hydraulic Swell Packers|-|Isolation achieved using Hydraulic Swell Packers|OSDU|Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|

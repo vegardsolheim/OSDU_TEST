@@ -146,46 +146,46 @@ The Fluid Types and associated Sub-types which may be pumped during a Stimulatio
 * Link to the full reference value manifest for &rarr; [StimJobFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/StimJobFluidType.1.json).
 * Link to the reference value workbook for &rarr; [StimJobFluidType.1.xlsx](../../ReferenceValues/Authoring/StimJobFluidType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--StimJobFluidType:`|Code|Name|Alias|Description|AttributionAuthority|Source|(COMPANY: insert comment)|CommitDate|NameAlias|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Acid.Acid|Acid.Acid|Acid|-|Acid|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|-|
-|Acid|Acid|Acid-based|-|Stimulation fluid containing a reactive acid to treat the reservoir|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Condensate|Condensate|Condensate|-|Condensate|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|-|
-|Foam.Binary|Foam.Binary|Binary Foam|-|Binary Foam produced using two gases as the gaseous phase and a liquid|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Foam.CO2|Foam.CO2|CO2 Foam|-|Foam fluid using CO2 as the gaseous phase and liquid as the external phase|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Foam.N2|Foam.N2|N2 Foam|-|Foam fluid using N2 as the gaseous phase and liquid as the external phase|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Foam|Foam|Foam-based|-|Foam stimulation fluid in which gas is dispersed in a liquid phase|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Gas.CO2N2|Gas.CO2N2|Carbon Dioxide And Nitrogen|-|Carbon Dioxide And Nitrogen|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|-|
-|Gas.CO2Water|Gas.CO2Water|Carbon Dioxide And Water|-|Carbon Dioxide And Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|-|
-|Gas.CO2|Gas.CO2|Carbon Dioxide|-|Carbon Dioxide|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CO2"<br>&nbsp;&nbsp;}<br>]|
-|Gas.LPG|Gas.LPG|Liquefied Petroleum Gas|-|Liquefied Petroleum Gas|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LPG"<br>&nbsp;&nbsp;}<br>]|
-|Gas.N2|Gas.N2|Nitrogen|-|Nitrogen|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"N2"<br>&nbsp;&nbsp;}<br>]|
-|Gas|Gas|Gas-based|-|Stimulation fluid with Gas as the Base|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Gel.Acid|Gel.Acid|Gelled Acid|-|Gelled Acid|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Gel.Condensate|Gel.Condensate|Gelled Condensate|-|Gelled Condensate|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Gel.Crude|Gel.Crude|Gelled Crude|-|Gelled Crude|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Gel.Diesel|Gel.Diesel|Gelled Diesel|-|Gelled Diesel|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Gel.Linear|Gel.Linear|Linear Gel|-|Linear Gel|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Gel.Oil|Gel.Oil|Gelled Oil|-|Gelled Oil|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Gel.SaltWater|Gel.SaltWater|Gelled Salt Water|-|Gelled Salt Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Gel.Xlinked|Gel.Xlinked|Cross-Linked Gel|-|Cross-linked Gel|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"X-Linked&nbsp;Gel"<br>&nbsp;&nbsp;}<br>]|
-|Gel|Gel|Gel-based|-|Stimulation fluid with Gel(s) as the Base|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Hybrid|Hybrid|Hybrid-based|-|Hybrid blend of fluid types|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Oil.Crude|Oil.Crude|Crude Oil|-|Crude Oil|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Oil.Diesel|Oil.Diesel|Diesel|-|Diesel|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Oil.Fracturing|Oil.Fracturing|Fracturing Oil|-|Fracturing Oil|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Oil.HotCondensate|Oil.HotCondensate|Hot Condensate|-|Hot Condensate|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Oil.HotOil|Oil.HotOil|Hot Oil|-|Hot Oil|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Oil.Oil|Oil.Oil|Oil|-|Oil|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Oil|Oil|Oil-Based|-|Stimulation fluid with Oil as the Base|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Other|Other|Other Base|-|Stimulation fluid with some other fluid type as the Base|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Water.Fresh|Water.Fresh|Fresh Water|-|Fresh Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Water.HotFresh|Water.HotFresh|Hot Fresh Water|-|Hot Fresh Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Water.HotSaltWater|Water.HotSaltWater|Hot Salt Water|-|Hot Salt Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Water.Produced|Water.Produced|Produced Water|-|Produced Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Water.Salt|Water.Salt|Salt Water|-|Salt Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
-|Water.Slick|Water.Slick|Slick Water|-|Slick Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|-|2024-03-05T18:01:26+00:00|-|
-|Water|Water|Water-Based|-|Stimulation fluid with Water as the Base|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|-|
+|`id` with prefix `namespace:reference-data--StimJobFluidType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|(COMPANY: insert comment)|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Acid.Acid|Acid.Acid|Acid|-|Acid|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|
+|Acid|Acid|Acid-based|-|Stimulation fluid containing a reactive acid to treat the reservoir|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Condensate|Condensate|Condensate|-|Condensate|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|
+|Foam.Binary|Foam.Binary|Binary Foam|-|Binary Foam produced using two gases as the gaseous phase and a liquid|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Foam.CO2|Foam.CO2|CO2 Foam|-|Foam fluid using CO2 as the gaseous phase and liquid as the external phase|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Foam.N2|Foam.N2|N2 Foam|-|Foam fluid using N2 as the gaseous phase and liquid as the external phase|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Foam|Foam|Foam-based|-|Foam stimulation fluid in which gas is dispersed in a liquid phase|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gas.CO2N2|Gas.CO2N2|Carbon Dioxide And Nitrogen|-|Carbon Dioxide And Nitrogen|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|
+|Gas.CO2Water|Gas.CO2Water|Carbon Dioxide And Water|-|Carbon Dioxide And Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|
+|Gas.CO2|Gas.CO2|Carbon Dioxide|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CO2"<br>&nbsp;&nbsp;}<br>]|Carbon Dioxide|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|
+|Gas.LPG|Gas.LPG|Liquefied Petroleum Gas|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LPG"<br>&nbsp;&nbsp;}<br>]|Liquefied Petroleum Gas|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gas.N2|Gas.N2|Nitrogen|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"N2"<br>&nbsp;&nbsp;}<br>]|Nitrogen|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gas|Gas|Gas-based|-|Stimulation fluid with Gas as the Base|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gel.Acid|Gel.Acid|Gelled Acid|-|Gelled Acid|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gel.Condensate|Gel.Condensate|Gelled Condensate|-|Gelled Condensate|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gel.Crude|Gel.Crude|Gelled Crude|-|Gelled Crude|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gel.Diesel|Gel.Diesel|Gelled Diesel|-|Gelled Diesel|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gel.Linear|Gel.Linear|Linear Gel|-|Linear Gel|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gel.Oil|Gel.Oil|Gelled Oil|-|Gelled Oil|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gel.SaltWater|Gel.SaltWater|Gelled Salt Water|-|Gelled Salt Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gel.Xlinked|Gel.Xlinked|Cross-Linked Gel|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"X-Linked&nbsp;Gel"<br>&nbsp;&nbsp;}<br>]|Cross-linked Gel|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gel|Gel|Gel-based|-|Stimulation fluid with Gel(s) as the Base|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Hybrid|Hybrid|Hybrid-based|-|Hybrid blend of fluid types|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Oil.Crude|Oil.Crude|Crude Oil|-|Crude Oil|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Oil.Diesel|Oil.Diesel|Diesel|-|Diesel|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Oil.Fracturing|Oil.Fracturing|Fracturing Oil|-|Fracturing Oil|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Oil.HotCondensate|Oil.HotCondensate|Hot Condensate|-|Hot Condensate|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Oil.HotOil|Oil.HotOil|Hot Oil|-|Hot Oil|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Oil.Oil|Oil.Oil|Oil|-|Oil|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Oil|Oil|Oil-Based|-|Stimulation fluid with Oil as the Base|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Other|Other|Other Base|-|Stimulation fluid with some other fluid type as the Base|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Water.Fresh|Water.Fresh|Fresh Water|-|Fresh Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Water.HotFresh|Water.HotFresh|Hot Fresh Water|-|Hot Fresh Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Water.HotSaltWater|Water.HotSaltWater|Hot Salt Water|-|Hot Salt Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Water.Produced|Water.Produced|Produced Water|-|Produced Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Water.Salt|Water.Salt|Salt Water|-|Salt Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Water.Slick|Water.Slick|Slick Water|-|Slick Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|-|2024-03-05T18:01:26+00:00|
+|Water|Water|Water-Based|-|Stimulation fluid with Water as the Base|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

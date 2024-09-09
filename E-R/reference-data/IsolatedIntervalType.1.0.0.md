@@ -146,11 +146,11 @@ The classification of an IsolatedInterval (aka. Completion). Values are CasedHol
 * Link to the full reference value manifest for &rarr; [IsolatedIntervalType](../../ReferenceValues/Manifests/reference-data/FIXED/IsolatedIntervalType.1.json).
 * Link to the reference value workbook for &rarr; [IsolatedIntervalType.1.xlsx](../../ReferenceValues/Published/IsolatedIntervalType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--IsolatedIntervalType:`|Code|Name|Alias|Description|NameAlias|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|CasedHole.FullString|CasedHole.FullString|CasedHole, FullString|-|Completion by Cased Hole, Full String.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FS"<br>&nbsp;&nbsp;}<br>]|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
-|CasedHole.ProductionLiner|CasedHole.ProductionLiner|CasedHole, ProductionLiner|-|Completion by Cased Hole with Production Liner.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PL"<br>&nbsp;&nbsp;}<br>]|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
-|OpenHole|OpenHole|OpenHole|-|Open-hole completion.|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OH"<br>&nbsp;&nbsp;}<br>]|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
+|`id` with prefix `namespace:reference-data--IsolatedIntervalType:`|Code|Name|NameAlias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|CasedHole.FullString|CasedHole.FullString|CasedHole, FullString|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FS"<br>&nbsp;&nbsp;}<br>]|Completion by Cased Hole, Full String.|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
+|CasedHole.ProductionLiner|CasedHole.ProductionLiner|CasedHole, ProductionLiner|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PL"<br>&nbsp;&nbsp;}<br>]|Completion by Cased Hole with Production Liner.|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
+|OpenHole|OpenHole|OpenHole|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OH"<br>&nbsp;&nbsp;}<br>]|Open-hole completion.|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

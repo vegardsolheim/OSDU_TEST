@@ -23,7 +23,7 @@
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--WellLog:1.4.0",
+        "kind": "osdu:wks:work-product-component--WellLog:1.5.0",
         "tags": {
           "Searchkey": "time-depth curve",
           "TimeDepthSource": "Checkshot"

@@ -60,6 +60,8 @@ The access control tags associated with this entity. This structure is included 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractSystemProperties.1.0.0](AbstractSystemProperties.1.0.0.md) | acl | one |  |
+| Included by | [CollaborationProject.1.0.0](../master-data/CollaborationProject.1.0.0.md) | ProjectContributorACL | one |  |
+| Included by | [CollaborationProject.1.0.0](../master-data/CollaborationProject.1.0.0.md) | DefaultWIPACL | one |  |
 | Included by | [ConnectedSourceDataJob.1.0.0](../master-data/ConnectedSourceDataJob.1.0.0.md) | OnIngestionAcl | one |  |
 | Included by | [ConnectedSourceDataJob.1.1.0](../master-data/ConnectedSourceDataJob.1.1.0.md) | OnIngestionAcl | one |  |
 | Included by | [ConnectedSourceDataJob.1.2.0](../master-data/ConnectedSourceDataJob.1.2.0.md) | OnIngestionAcl | one |  |

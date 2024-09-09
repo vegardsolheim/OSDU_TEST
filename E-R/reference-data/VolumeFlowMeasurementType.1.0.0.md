@@ -148,7 +148,7 @@ HAL : "This table is used to store information for the types of volumes flow . E
 * Link to the full reference value manifest for &rarr; [VolumeFlowMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/VolumeFlowMeasurementType.1.json).
 * Link to the reference value workbook for &rarr; [VolumeFlowMeasurementType.1.xlsx](../../ReferenceValues/Authoring/VolumeFlowMeasurementType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--VolumeFlowMeasurementType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--VolumeFlowMeasurementType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Injection|Injection|Injection|-|-|Workbook ReferenceValues/Authoring/VolumeFlowMeasurementType.1.0.0.xlsx; commit SHA f3febe6f.|2024-01-30T08:51:10+00:00|
 |Production|Production|Production|-|-|Workbook ReferenceValues/Authoring/VolumeFlowMeasurementType.1.0.0.xlsx; commit SHA f3febe6f.|2024-01-30T08:51:10+00:00|

@@ -536,6 +536,8 @@ class MilestoneSyncRepo(object):
             if wrote:
                 to_commit.append(target_path)
         else:
+            if not os.path.isdir(os.path.dirname(target_path)):
+                os.makedirs(os.path.dirname(target_path))
             shutil.copy2(path, target_path)
             to_commit.append(target_path)  # add, we don't know whether it changed
             wrote = True

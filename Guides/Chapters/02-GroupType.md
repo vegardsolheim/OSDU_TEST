@@ -172,7 +172,7 @@ The diagram above tells multiple stories:
     2. Paper prints and maps become discoverable as, e.g., generic
        [work-product-component--Document](../../E-R/work-product-component/Document.1.2.0.md) records.
     3. Other physical media may be further classified into, e.g.,
-       [work-product-component--Document--WellLog](../../E-R/work-product-component/WellLog.1.4.0.md) if the tape
+       [work-product-component--Document--WellLog](../../E-R/work-product-component/WellLog.1.5.0.md) if the tape
        cassette is known to contain a LAS file, or, work-product-component--SeismicTraceData if the tape reels contain
        a seismic dataset. Often it is possible to relate the work-product-component to the logical 'parent' master-data.
        This is indicated in the example by the relationship to
@@ -185,7 +185,7 @@ the interest of a prospective consumer, the dataset can be requested for loading
     1. In the example, the tape is physically retrieved from the warehouse and parsed. Details can be captured by an
        [Activity](../../E-R/work-product-component/Activity.1.4.0.md) record.
     2. Assuming a standard formatted LAS File was read from the tape, the
-       [work-product-component--WellLog](../../E-R/work-product-component/WellLog.1.4.0.md) instance is
+       [work-product-component--WellLog](../../E-R/work-product-component/WellLog.1.5.0.md) instance is
        augmented with a second member in `data.Datasets[]` referring to the local version of the ingested
        a LAS file behind `dataset--File.Generic`, identical to
        [2.3.1 File, FileCollection on the Platform](#231-file-filecollection-on-the-platform).

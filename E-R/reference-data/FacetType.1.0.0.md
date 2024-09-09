@@ -147,7 +147,7 @@ Enumerations of the type of qualifier that applies to a property type to provide
 * Link to the full reference value manifest for &rarr; [FacetType](../../ReferenceValues/Manifests/reference-data/FIXED/FacetType.1.json).
 * Link to the reference value workbook for &rarr; [FacetType.1.xlsx](../../ReferenceValues/Published/FacetType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FacetType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FacetType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |conditions|conditions|conditions|-|Indicates condition of how the property was acquired (surface or reservoir conditions)|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA a4c25dd2.|2022-01-07T07:56:27+00:00|
 |direction|direction|direction|-|Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|

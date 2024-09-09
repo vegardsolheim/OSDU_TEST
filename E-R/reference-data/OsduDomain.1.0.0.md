@@ -149,7 +149,7 @@ A multi-level domain hierarchy with a domain definition in description.
 * Link to the full reference value manifest for &rarr; [OsduDomain](../../ReferenceValues/Manifests/reference-data/FIXED/OsduDomain.1.json).
 * Link to the reference value workbook for &rarr; [OsduDomain.1.xlsx](../../ReferenceValues/Published/OsduDomain.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--OsduDomain:`|Code|Name|Alias|Description|AttributionAuthority|Level|Source|CommitDate|ParentID|
+|`id` with prefix `namespace:reference-data--OsduDomain:`|Code|Name|NameAlias|Description|AttributionAuthority|Level|Source|CommitDate|ParentID|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Generic.Catalogs|Generic.Catalogs|Catalogs|-|Universal reference data that is not specific to a particular domain.|OSDU|L2|Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|OsduDomain:Generic:|
 |Generic.DataQuality|Generic.DataQuality|Data Quality|-|Covers all management aspects of the degree of usability of the enterprise’s data, including analysis and metrics, accuracy, assurance, governance, completeness and corrective/sustaining actions.|OSDU|L2|Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|OsduDomain:Generic:|

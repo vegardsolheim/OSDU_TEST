@@ -77,6 +77,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | VerticalMeasurement | one |  |
+| Included by | [CementJob.1.3.0](../work-product-component/CementJob.1.3.0.md) | VerticalMeasurement | one |  |
 | Included by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [Coring.1.1.0](../master-data/Coring.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [FormationIntegrityTest.1.0.0](../work-product-component/FormationIntegrityTest.1.0.0.md) | VerticalMeasurement | one |  |
@@ -158,8 +159,12 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | SeismicReferenceElevation | one |  |
 | Included by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | SeismicReferenceElevation | one |  |
+| Included by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | SeismicReferenceElevation | one |  |
+| Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellSiteStructure.1.0.0](../master-data/WellSiteStructure.1.0.0.md) | VerticalMeasurements[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
