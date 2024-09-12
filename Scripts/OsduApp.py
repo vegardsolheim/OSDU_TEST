@@ -10,6 +10,7 @@ from tzlocal import get_localzone
 from git import GitCommandError
 from typing import Union
 import webbrowser
+import traceback
 
 from Scripts.ProposalGenerator import ProposalGenerator, Arguments
 from Scripts.Constants import Constants
@@ -758,8 +759,8 @@ class OsduApp(wx.Frame):
         self.Bind(wx.EVT_MENU, self.__on_exit, exit_menu)
         menu_bar.Append(file_menu, "&File")
         self.__setup_function_menu(menu_bar)
-        self.__manifest_generator_option_widgets = self.__setup_manifest_generator_options(menu_bar)
         self.__setup_proposal_options(menu_bar)
+        self.__manifest_generator_option_widgets = self.__setup_manifest_generator_options(menu_bar)
         self.SetMenuBar(menu_bar)
 
     def __setup_function_menu(self, menu_bar: wx.MenuBar):
@@ -806,6 +807,11 @@ class OsduApp(wx.Frame):
         m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
         self.__populate_widget_function_lookup(m_widget, self.__report_active_entities,
                                                f'Function "{label}"\n{c_hlp}')
+        label = 'Report all superseded entities'
+        c_hlp = 'Create a list of kinds, which have been superseded.'
+        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
+        self.__populate_widget_function_lookup(m_widget, self.__report_superseded_types,
+                                               f'Function "{label}"\n{c_hlp}')
 
         label = 'Update PreferredSchemaVersions.1 with defaults'
         c_hlp = 'Create default content for osdu:wks:reference-data--PreferredSchemaVersions:1 ' \
@@ -821,11 +827,6 @@ class OsduApp(wx.Frame):
         self.__populate_widget_function_lookup(m_widget, self.__make_all_reference_value_workbook,
                                                f'Function "{label}"\n{c_hlp} - please be patient...')
 
-        label = 'Report all superseded entities'
-        c_hlp = 'Create a list of kinds, which have been superseded.'
-        m_widget = functions_menu.Append(wx.ID_ANY, label, c_hlp)
-        self.__populate_widget_function_lookup(m_widget, self.__report_superseded_types,
-                                               f'Function "{label}"\n{c_hlp}')
         label = 'Rework WorkedExample JSON and markdown using superseded entities'
         c_hlp = 'Check all WorkedExample JSON and markdown files for kinds,' \
                 'which have been superseded. Replace with latest kind.'
@@ -882,14 +883,14 @@ class OsduApp(wx.Frame):
 
     def __setup_manifest_generator_options(self, menu_bar) -> dict:
         options = wx.Menu()
-        label = 'Compare against Community Repo'
-        c_hlp = 'Check manifests against Community Repository and ' \
+        label = 'Compare manifests against Community Repo'
+        c_hlp = 'Check reference value manifests against Community Repository and ' \
                 'compute changed, added and dropped records (the latter are clearly undesirable).'
         m_widget = options.Append(wx.ID_ANY, label, c_hlp)
         result = {'CommunityCompare': m_widget.Id}
         self.__populate_widget_function_lookup(m_widget, self.__manifest_generator_community_compare,
                                                f'Manifest Generation function "{label}"\n{c_hlp}')
-        menu_bar.Append(options, "&Manifest Generation")
+        menu_bar.Append(options, "&Manifest Changes")
         return result
 
     def __manifest_generator_arguments(self) -> argparse.Namespace:
@@ -1089,6 +1090,8 @@ class OsduApp(wx.Frame):
                 self.__execute_menubar_function(mid)
             except FatalOsduComposerException as err:
                 self.__info_error_message_popup(f'Fatal Error\n{str(err)}')
+            except Exception as err:
+                self.__log_exception_traceback(err)
         else:
             Logger.log_error_or_warning('Error: Could not figure out which function to execute.')
 
@@ -1145,11 +1148,12 @@ class OsduApp(wx.Frame):
         return msg
 
     def __on_start(self, event):
-        self.__generate_all(True)
-        if HintsDialog.launch(self.panel):
+        ok = self.__generate_all(True)
+        if ok and HintsDialog.launch(self.panel):  # drop the hints on crash
             self.__update_action_checkboxes()
 
-    def __generate_all(self, start: bool):
+    def __generate_all(self, start: bool) -> bool:
+        ok = True
         Utility.milestone_status()
         self.__update_branch_name()
         if start:
@@ -1162,7 +1166,12 @@ class OsduApp(wx.Frame):
             self.__execute_selected_steps()
         except FatalOsduComposerException as err:
             self.__info_error_message_popup(f'Fatal Error\n{str(err)}')
+            ok = False  # the method above exists with error, we should never get here.
+        except Exception as err:  # catch all crashes and record traceback
+            self.__log_exception_traceback(err)
+            ok = False
         self.__start_and_finish_logging(start=False)
+        return ok
 
     def __update_action_checkboxes(self):
         for action, enabled in HintsDialog.ACTIONS.items():
@@ -1171,6 +1180,7 @@ class OsduApp(wx.Frame):
         self.speculative.SetValue(ItemsRequiringUpdates.get_speculative_parsing_mode())
 
     def __execute_selected_steps(self):
+        self.__is_community_path_set()  # give an opportunity to set the path
         SchemaInfo.load_remote_schema_status(self.paired_repos.get_community_mirror())
         ItemsRequiringUpdates.set_speculative_parsing_mode(self.speculative.GetValue())
         if self.composer_to_run.GetValue():
@@ -1500,11 +1510,8 @@ class OsduApp(wx.Frame):
         self.upgrades_to_run.SetValue(True)
 
     def __manifest_generator_community_compare(self, mid):
-        message = ''
         if self.__manifest_generator_option_widgets['CommunityCompare'] == mid:
-            message = self.__run_manifest_generator_community_compare()
-        if message:
-            self.__log_a_message(f'\n{message}')
+            self.__run_manifest_generator_community_compare()
 
     def __run_manifest_generator_community_compare(self):
         if mirror := self.paired_repos.get_community_mirror():
@@ -1515,9 +1522,8 @@ class OsduApp(wx.Frame):
             ManifestGenerator(args)
             Logger.stage_info_pop()
         else:
-            Logger.log_error_or_warning('No comparison possible. '
+            Logger.log_error_or_warning('Error: No comparison possible. '
                                         'No path to the "Local OSDU Community Mirror Repository" selected.')
-        return ''
 
     def __schema_generator_arguments(self) -> argparse.Namespace:
         args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS
@@ -1632,6 +1638,25 @@ class OsduApp(wx.Frame):
         else:
             lines = [f'{in_args.e} was not used']
         Logger.WIDGET.AppendText('\n'.join(lines))
+
+    def __is_community_path_set(self):
+        warning = ('No path to a OSDU community repo clone set. '
+                   'This way the current working branch must not be pushed to the remote branch.')
+        if isinstance(self.community, wx.TextCtrl):
+            community_path = self.community.GetValue()
+            if community_path == str(None):
+                if self.__info_error_message_popup(f'Error: Community path undefined\n\n{warning}\n'
+                                                   f'Do you want to select the path now?', yes_no=True):
+                    self.__on_community_select(None)
+                if self.community.GetValue() == str(None):
+                    Logger.WIDGET.AppendText(warning)
+
+    def __log_exception_traceback(self, err: BaseException):
+        """Log the traceback of an unhandled exception (crash)."""
+        trace_back = ''.join(traceback.TracebackException.from_exception(err).format())
+        msg = f'Fatal Error (unhandled script error, please submit an issue):\n{str(err)}\n\n{trace_back}'
+        self.__info_error_message_popup(msg)
+        Logger.log_error_or_warning(msg, True)
 
     @staticmethod
     def launch_app(arguments=None):

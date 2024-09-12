@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2024-08-29T08:08:57+00:00 UTC**
+**Youngest commit date for all manifests: 2024-09-10T13:29:59+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -90,7 +90,7 @@ There are some interdependencies between different reference value types, which 
 |ContactRoleType:1.0.0|OPEN|Published|7|`56f7c736`|Committed|&rarr; [ContactRoleType.1.xlsx](../Published/ContactRoleType.1.xlsx)|&rarr; [ContactRoleType.1.json](reference-data/OPEN/ContactRoleType.1.json) [84]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |ContractorType:1.0.0|LOCAL|Published|4|`56f7c736`|Committed|&rarr; [ContractorType.1.xlsx](../Published/ContractorType.1.xlsx)|&rarr; [ContractorType.1.json](reference-data/LOCAL/ContractorType.1.json) [85]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |ConventionalCoreType:1.0.1|FIXED|-|9|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Conventional_Core_Type)|&rarr; [ConventionalCoreType.1.json](reference-data/FIXED/ConventionalCoreType.1.json) [86]|<tt>2023&#8209;11&#8209;09T16:10:44</tt>|
-|ConveyanceMethod:1.0.0|OPEN|Published|4|`56f7c736`|Committed|&rarr; [ConveyanceMethod.1.xlsx](../Published/ConveyanceMethod.1.xlsx)|&rarr; [ConveyanceMethod.1.json](reference-data/OPEN/ConveyanceMethod.1.json) [87]|<tt>2023&#8209;03&#8209;14T11:05:40</tt>|
+|ConveyanceMethod:1.0.0|OPEN|Published|5|`5ec1e304`|Committed|&rarr; [ConveyanceMethod.1.xlsx](../Published/ConveyanceMethod.1.xlsx)|&rarr; [ConveyanceMethod.1.json](reference-data/OPEN/ConveyanceMethod.1.json) [87]|<tt>2024&#8209;09&#8209;10T13:29:59</tt>|
 |CoordinateReferenceSystem:1.1.0|LOCAL|OSDU|2541|`46c012f6`|Committed|&rarr; [CoordinateReferenceSystem.1.xlsx](../Resources/IOGP/OSDU/CRS_CT_EBCRS_list_OSDU.xlsx)|&rarr; [CoordinateReferenceSystem.1.json](reference-data/LOCAL/CoordinateReferenceSystem.1.json)<br>merged into<br>&rarr; [CRS_CT.json](reference-data/LOCAL/CRS_CT.json) [88]|<tt>2023&#8209;06&#8209;07T16:44:06</tt>|
 |CoordinateTransformation:1.1.0|LOCAL|OSDU|353|`46c012f6`|Committed|&rarr; [CoordinateTransformation.1.xlsx](../Resources/IOGP/OSDU/CRS_CT_EBCRS_list_OSDU.xlsx)|&rarr; [CoordinateTransformation.1.json](reference-data/LOCAL/CoordinateTransformation.1.json)<br>merged into<br>&rarr; [CRS_CT.json](reference-data/LOCAL/CRS_CT.json) [88]|<tt>2022&#8209;12&#8209;21T07:41:03</tt>|
 |CorePreservationType:1.0.1|OPEN|-|19|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Core_Preservation_Method)|&rarr; [CorePreservationType.1.json](reference-data/OPEN/CorePreservationType.1.json) [89]|<tt>2023&#8209;11&#8209;09T16:17:50</tt>|
