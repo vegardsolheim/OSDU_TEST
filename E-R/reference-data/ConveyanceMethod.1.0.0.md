@@ -12,6 +12,7 @@ The conveyance method captures the method used to acquire and convey the log inf
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [ConveyanceMethod.1.xlsx](../../ReferenceValues/Published/ConveyanceMethod.1.xlsx)
+* **Migration Guide (M25.1)** [`osdu:wks:reference-data--ConveyanceMethod:1.0.0`](../../Guides/MigrationGuides/M25.1/reference-data--ConveyanceMethod.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ConveyanceMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-ConveyanceMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConveyanceMethod.1.0.0.json](../../Authoring/reference-data/ConveyanceMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema ConveyanceMethod.1.0.0.json](../../Generated/reference-data/ConveyanceMethod.1.0.0.json)
@@ -142,16 +143,17 @@ The conveyance method captures the method used to acquire and convey the log inf
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 4 values in the reference-values repository's manifest.
+* The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ConveyanceMethod](../../ReferenceValues/Manifests/reference-data/OPEN/ConveyanceMethod.1.json).
 * Link to the reference value workbook for &rarr; [ConveyanceMethod.1.xlsx](../../ReferenceValues/Published/ConveyanceMethod.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--ConveyanceMethod:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CoiledTubingConveyed|CoiledTubingConveyed|Coiled-Tubing Conveyed|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CT",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Coiled-Tubing conveyed|OSDU|Workbook ReferenceValues/Published/ConveyanceMethod.1.0.0.xlsx; commit SHA 711e56a9.|2023-03-14T11:05:40+00:00|
-|ElectricWirelineConveyed|ElectricWirelineConveyed|Electric Wireline Conveyed|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"EWL",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Electric Wireline conveyed (includes single and mono-strand cable)|OSDU|Workbook ReferenceValues/Published/ConveyanceMethod.1.0.0.xlsx; commit SHA 711e56a9.|2023-03-14T11:05:40+00:00|
-|LoggingWhileDrilling|LoggingWhileDrilling|Logging While Drilling|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LWD",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Logging while drilling|OSDU|Workbook ReferenceValues/Published/ConveyanceMethod.1.0.0.xlsx; commit SHA 711e56a9.|2023-03-14T11:05:40+00:00|
-|PipeConveyedLogging|PipeConveyedLogging|Pipe Conveyed Logging|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PCL",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Pipe conveyed logging|OSDU|Workbook ReferenceValues/Published/ConveyanceMethod.1.0.0.xlsx; commit SHA 711e56a9.|2023-03-14T11:05:40+00:00|
+|CoiledTubingConveyed|CoiledTubingConveyed|Coiled-Tubing Conveyed|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CT",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Acronym:"<br>&nbsp;&nbsp;}<br>]|Coiled-Tubing conveyed|OSDU|Workbook ReferenceValues/Published/ConveyanceMethod.1.xlsx; commit SHA 5ec1e304.|2024-09-10T13:29:59+00:00|
+|ElectricWirelineConveyed|ElectricWirelineConveyed|Electric Wireline Conveyed|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"EWL",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Acronym:"<br>&nbsp;&nbsp;}<br>]|Electric Wireline conveyed (includes single and mono-strand cable)|OSDU|Workbook ReferenceValues/Published/ConveyanceMethod.1.xlsx; commit SHA 5ec1e304.|2024-09-10T13:29:59+00:00|
+|LoggingWhileDrilling|LoggingWhileDrilling|Logging While Drilling|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LWD",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Acronym:"<br>&nbsp;&nbsp;}<br>]|Logging while drilling|OSDU|Workbook ReferenceValues/Published/ConveyanceMethod.1.xlsx; commit SHA 5ec1e304.|2024-09-10T13:29:59+00:00|
+|PipeConveyedLogging|PipeConveyedLogging|Pipe Conveyed Logging|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PCL",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Acronym:"<br>&nbsp;&nbsp;}<br>]|Pipe conveyed logging|OSDU|Workbook ReferenceValues/Published/ConveyanceMethod.1.xlsx; commit SHA 5ec1e304.|2024-09-10T13:29:59+00:00|
+|SlicklineConveyed|SlicklineConveyed|Slickline Conveyed|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Slickline",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|A conveyance method using a thin, single-strand, non-electrical wire to lower and retrieve typically mechanical or battery-operated tools in a wellbore.|OSDU|Workbook ReferenceValues/Published/ConveyanceMethod.1.xlsx; commit SHA 5ec1e304.|2024-09-10T13:29:59+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
