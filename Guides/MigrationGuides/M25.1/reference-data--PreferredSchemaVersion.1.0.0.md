@@ -17,7 +17,10 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PreferredSchemaVers
 
 # Reference Data Changes
 
-**_No Reference Value Changes._**
+| `id` | Name | Description | Change Notes |
+| ----- | ----- | ----- | ----- |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--DocumentTaxonomy:1 | reference-data--DocumentTaxonomy major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--DocumentTaxonomy:1". | Value added. |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--Document:1 | work-product-component--Document major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:work-product-component--Document:1". | Changes in PreferredKindVersion, MaximumKindVersion |
 
 # Value Spreadsheet and Manifest
 
