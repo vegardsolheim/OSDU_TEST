@@ -281,7 +281,7 @@ Total number of schemas in this group-type: 67
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 443
+Total number of schemas in this group-type: 444
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -388,6 +388,7 @@ Total number of schemas in this group-type: 443
 * [DiscoverabilityBySearch.1.0.0](reference-data/DiscoverabilityBySearch.1.0.0.md) &mdash; _The enumeration of different levels of query discoverability from simple queries, flattened array queries, nested array queries or no discoverability at all (no-indexed arrays of objects)._
 * [DiscretisationSchemeType.1.0.0](reference-data/DiscretisationSchemeType.1.0.0.md) &mdash; _Describes geometrically where in a discretised cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell._
 * [DispositionType.1.0.0](reference-data/DispositionType.1.0.0.md) &mdash; _Describes the interim or final stages of movement, or use, of product within the value stream._
+* [DocumentTaxonomy.1.0.0](reference-data/DocumentTaxonomy.1.0.0.md) &mdash; _The Document Taxonomy provides a structured taxonomy for categorising document types. This taxonomy adheres to a consistent naming convention of a DISCIPLINE followed by a relevant DocumentType. In the practical implementation it uses a dot-based nomenclature e.g., <DISCIPLINE>.<DocumentType>, allowing for a two level hierarchy of the document type to support classification and search._
 * [DocumentType.1.0.1](reference-data/DocumentType.1.0.1.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._ **(PPDM governed)**
 * [DomainType.1.0.0](reference-data/DomainType.1.0.0.md) &mdash; _The vertical domain type of models, interpretations and representations._
 * [DowntimeComponentType.1.0.0](reference-data/DowntimeComponentType.1.0.0.md) &mdash; _Identifies the "Where" condition of the downtime event; i.e. which component of the system was affected? The downtime component values are further sorted into Surface and Subsurface components_
@@ -754,7 +755,7 @@ Total number of schemas in this group-type: 77
 * [CollaborationProjectCollection.1.0.0](work-product-component/CollaborationProjectCollection.1.0.0.md) &mdash; _A collection of data references used in context of a CollaborationProject, often describing the content of a "system of engagement"._
 * [ColumnBasedTable.1.3.0](work-product-component/ColumnBasedTable.1.3.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.2.0.0](work-product-component/DataQuality.2.0.0.md) &mdash; _This is used to store the result from a run of a Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed results may be associated with a dataset._
-* [Document.1.2.0](work-product-component/Document.1.2.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
+* [Document.1.3.0](work-product-component/Document.1.3.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [DowntimeEvent.1.0.0](work-product-component/DowntimeEvent.1.0.0.md) &mdash; _A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event._
 * [EarthModelInterpretation.1.2.0](work-product-component/EarthModelInterpretation.1.2.0.md) &mdash; _A single, consistent interpretation of an entire earth model._
 * [FaultInterpretation.1.2.0](work-product-component/FaultInterpretation.1.2.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_

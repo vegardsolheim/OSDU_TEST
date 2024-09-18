@@ -28411,6 +28411,37 @@
       }
     ]
   },
+  "reference-data--DocumentTaxonomy.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DocumentTaxonomy",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DocumentTaxonomy:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--DocumentType.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -44636,7 +44667,7 @@
       }
     ],
     "superseded_by": "work-product-component--Document.1.1.0",
-    "superseded_by_latest": "work-product-component--Document.1.2.0"
+    "superseded_by_latest": "work-product-component--Document.1.3.0"
   },
   "work-product-component--Document.1.1.0": {
     "dependencies": [
@@ -44684,7 +44715,7 @@
       }
     ],
     "superseded_by": "work-product-component--Document.1.2.0",
-    "superseded_by_latest": "work-product-component--Document.1.2.0"
+    "superseded_by_latest": "work-product-component--Document.1.3.0"
   },
   "work-product-component--Document.1.2.0": {
     "dependencies": [
@@ -44727,6 +44758,62 @@
         "cardinality": "1",
         "name": "DocumentTypeID",
         "targetEntity": "DocumentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "work-product-component--Document.1.3.0",
+    "superseded_by_latest": "work-product-component--Document.1.3.0"
+  },
+  "work-product-component--Document.1.3.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0"
+    ],
+    "entity_name": "Document",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--Document:1.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "DocumentTypeID",
+        "targetEntity": "DocumentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DocumentTaxonomyID",
+        "targetEntity": "DocumentTaxonomy",
         "targetGroup": "reference-data",
         "type": "relation"
       }
