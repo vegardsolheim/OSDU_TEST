@@ -63352,7 +63352,7 @@
       }
     ],
     "superseded_by": "work-product-component--VelocityModeling.1.1.0",
-    "superseded_by_latest": "work-product-component--VelocityModeling.1.3.0"
+    "superseded_by_latest": "work-product-component--VelocityModeling.1.4.0"
   },
   "work-product-component--VelocityModeling.1.1.0": {
     "dependencies": [
@@ -63512,7 +63512,7 @@
       }
     ],
     "superseded_by": "work-product-component--VelocityModeling.1.2.0",
-    "superseded_by_latest": "work-product-component--VelocityModeling.1.3.0"
+    "superseded_by_latest": "work-product-component--VelocityModeling.1.4.0"
   },
   "work-product-component--VelocityModeling.1.2.0": {
     "dependencies": [
@@ -63672,7 +63672,7 @@
       }
     ],
     "superseded_by": "work-product-component--VelocityModeling.1.3.0",
-    "superseded_by_latest": "work-product-component--VelocityModeling.1.3.0"
+    "superseded_by_latest": "work-product-component--VelocityModeling.1.4.0"
   },
   "work-product-component--VelocityModeling.1.3.0": {
     "dependencies": [
@@ -63828,6 +63828,194 @@
         "name": "SeismicLineGeometries[]",
         "targetEntity": "SeismicLineGeometry",
         "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "work-product-component--VelocityModeling.1.4.0",
+    "superseded_by_latest": "work-product-component--VelocityModeling.1.4.0"
+  },
+  "work-product-component--VelocityModeling.1.4.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0"
+    ],
+    "entity_name": "VelocityModeling",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--VelocityModeling:1.4.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ObjectiveType",
+        "targetEntity": "ObjectiveType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VelocityType",
+        "targetEntity": "VelocityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VelocityDirectionType",
+        "targetEntity": "VelocityDirectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AnisotropyType",
+        "targetEntity": "AnisotropyType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DimensionType",
+        "targetEntity": "DimensionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PropertyFieldRepresentationType",
+        "targetEntity": "PropertyFieldRepresentationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PropertyNameTypes[]",
+        "targetEntity": "PropertyNameType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DiscretisationSchemeType",
+        "targetEntity": "DiscretisationSchemeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpolationMethodID",
+        "targetEntity": "InterpolationMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "PropertyUOMIDs[]",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicDomainTypeID",
+        "targetEntity": "SeismicDomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicDomainUOM",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "HorizontalCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VelocityAnalysisMethodID",
+        "targetEntity": "VelocityAnalysisMethod",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementTypeID",
+        "targetEntity": "VerticalMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BinGridID",
+        "targetEntity": "SeismicBinGrid",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SeismicLineGeometries[]",
+        "targetEntity": "SeismicLineGeometry",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicAcquisitionSurveyID",
+        "targetEntity": "SeismicAcquisitionSurvey",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicProcessingProjectID",
+        "targetEntity": "SeismicProcessingProject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Seismic2DInterpretationSetID",
+        "targetEntity": "Seismic2DInterpretationSet",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Seismic3DInterpretationSetID",
+        "targetEntity": "Seismic3DInterpretationSet",
+        "targetGroup": "master-data",
         "type": "relation"
       }
     ]

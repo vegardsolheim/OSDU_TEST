@@ -957,6 +957,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | allOf | one |  |
 | Included by | [VelocityModeling.1.2.0](../work-product-component/VelocityModeling.1.2.0.md) | allOf | one |  |
 | Included by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | allOf | one |  |
+| Included by | [VelocityModeling.1.4.0](../work-product-component/VelocityModeling.1.4.0.md) | allOf | one |  |
 | Included by | [VelocityType.1.0.0](../reference-data/VelocityType.1.0.0.md) | allOf | one |  |
 | Included by | [VelocityType.1.0.1](../reference-data/VelocityType.1.0.1.md) | allOf | one |  |
 | Included by | [VerticalMeasurementPath.1.0.0](../reference-data/VerticalMeasurementPath.1.0.0.md) | allOf | one |  |

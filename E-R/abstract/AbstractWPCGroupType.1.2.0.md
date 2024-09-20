@@ -194,6 +194,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [UnstructuredColumnLayerGridRepresentation.1.2.0](../work-product-component/UnstructuredColumnLayerGridRepresentation.1.2.0.md) | allOf | one |  |
 | Included by | [UnstructuredGridRepresentation.1.2.0](../work-product-component/UnstructuredGridRepresentation.1.2.0.md) | allOf | one |  |
 | Included by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | allOf | one |  |
+| Included by | [VelocityModeling.1.4.0](../work-product-component/VelocityModeling.1.4.0.md) | allOf | one |  |
 | Included by | [VoidageGroupInterpretation.1.2.0](../work-product-component/VoidageGroupInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [WellboreIntervalSet.1.2.0](../work-product-component/WellboreIntervalSet.1.2.0.md) | allOf | one |  |
 | Included by | [WellboreIntervalSet.1.3.0](../work-product-component/WellboreIntervalSet.1.3.0.md) | allOf | one |  |

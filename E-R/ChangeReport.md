@@ -2119,3 +2119,5 @@ Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-20
 2. **Subsurface**
    3. **Geology & Petrophysics**
       4. `SlicklineConveyance` added as a **new** reference value for [ConveyanceMethod](reference-data/ConveyanceMethod.1.0.0.md)
+   5. **Geophysics**
+      6. [VelocityModeling.1.4.0](./work-product-component/VelocityModeling.1.4.0.md) updated several property descriptions and added new properties including `SeismicAcquisitionSurvey`, `SeismicProcessingProcessing`, `Seismic2DInterpretationSet` and `Seismic3DInterpretationSet`

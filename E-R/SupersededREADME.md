@@ -338,7 +338,7 @@ Total number of schemas in this group-type: 77
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 174
+Total number of schemas in this group-type: 175
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -496,6 +496,7 @@ Total number of schemas in this group-type: 174
 * [VelocityModeling.1.0.0](work-product-component/VelocityModeling.1.0.0.md) &mdash; _An earth model describing seismic velocities._
 * [VelocityModeling.1.1.0](work-product-component/VelocityModeling.1.1.0.md) &mdash; _An earth model describing seismic velocities._
 * [VelocityModeling.1.2.0](work-product-component/VelocityModeling.1.2.0.md) &mdash; _An earth model describing seismic velocities._
+* [VelocityModeling.1.3.0](work-product-component/VelocityModeling.1.3.0.md) &mdash; _An earth model describing seismic velocities._
 * [VoidageGroupInterpretation.1.0.0](work-product-component/VoidageGroupInterpretation.1.0.0.md) &mdash; _A group of several reservoir compartments which can be associated to RockFluidOrganisationInterpretations and/or to GeologicUnitOrganizationInterpretations._
 * [VoidageGroupInterpretation.1.1.0](work-product-component/VoidageGroupInterpretation.1.1.0.md) &mdash; _A group of several reservoir compartments which can be associated to RockFluidOrganisationInterpretations and/or to GeologicUnitOrganizationInterpretations._
 * [WellboreIntervalSet.1.0.0](work-product-component/WellboreIntervalSet.1.0.0.md) &mdash; _Define the geologic unit (including stratigraphic units) or fluid intervals along the wellbore, independent or based on markers  (defined in one or several WellboreMarkerSets)._

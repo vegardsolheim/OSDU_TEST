@@ -156,6 +156,7 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 | Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | AnisotropyType | one |  |
 | Referred to by | [VelocityModeling.1.2.0](../work-product-component/VelocityModeling.1.2.0.md) | AnisotropyType | one |  |
 | Referred to by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | AnisotropyType | one |  |
+| Referred to by | [VelocityModeling.1.4.0](../work-product-component/VelocityModeling.1.4.0.md) | AnisotropyType | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

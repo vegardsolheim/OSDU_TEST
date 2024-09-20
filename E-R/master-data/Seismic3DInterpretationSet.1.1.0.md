@@ -266,6 +266,7 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 | Referred to by | [SeismicTraceData.1.4.0](../work-product-component/SeismicTraceData.1.4.0.md) | Preferred3DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | Preferred3DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | Preferred3DInterpretationSetID | one |  |
+| Referred to by | [VelocityModeling.1.4.0](../work-product-component/VelocityModeling.1.4.0.md) | Seismic3DInterpretationSetID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
