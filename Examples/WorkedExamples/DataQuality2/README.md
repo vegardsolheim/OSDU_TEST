@@ -574,6 +574,10 @@ following diagram:
 
 ![DataQualitySummary as Sidecar](./EntityRelationships/DataQualitySummary-Sidecar.png)
 
+See the Data Quality Summary Diagram
+![DataQualitySummary as a Sidecar Diagram](./EntityRelationships/SideCarApproach.jpg)
+
+
 [Back to TOC](#TOC)
 
 ---
