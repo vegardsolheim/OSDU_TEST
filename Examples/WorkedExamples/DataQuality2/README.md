@@ -709,24 +709,7 @@ The Data Quality Summary "id": will be "namespace:work-product-component--DataQu
         }
       ]
     }
-  ],
-  "acl": {
-    "viewers": [
-      "data.default.viewers@namespace.group"
-    ],
-    "owners": [
-      "data.default.owners@namespace.group"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "namespace-default-data-tag"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
-  }
+  ]
 }
 
 ```
