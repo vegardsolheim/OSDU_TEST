@@ -658,6 +658,79 @@ The Data Quality Summary "id": will be "namespace:work-product-component--DataQu
   * "kind": "osdu:wks:work-product-component--DataQualitySummary:1.0.0"
   * "EvaluatedRecordID": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414"
 
+<details>
+
+<summary markdown="span"><code>work-product-component--DataQualitySummary</code></summary>
+
+<OsduImportJSON>[`work-product-component-DataQualitySummary`, full record](work-product-component/DataQualitySummaryExample.json)</OsduImportJSON>
+
+```json
+{
+  "id": "namespace:work-product-component--DataQualitySummary:osdu:wks:work-product-component--WellLog:1.5.0:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
+  "EvaluatedRecordID": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
+  "EvaluatedKind": "osdu:wks:work-product-component--WellLog:1.5.0",
+  "kind": "osdu:wks:work-product-component--DataQualitySummary:1.0.0",
+  "DataQualitySummarySet": [
+    {
+      "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:34jh45jk3hjsdfh8:",
+      "DataQualityRuleSetName": "Base line rule set",
+      "DataQualityID": "namespace:work-product-component--DataQuality:a8116688-1313-421c-9fdc-de9f75c3093c:",
+      "StartDateTime": "2023-10-26T07:15:51.518Z",
+      "TotalScore": 100,
+      "MethodID": "namespace:reference-data--QualityAssessmentMethod:AverageAssessment:",
+      "DimensionMetrics": [
+        {
+          "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
+          "Score": 100.0
+        },
+        {
+          "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+          "Score": 100.0
+        }
+      ]
+    },
+    {
+      "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:4354knfdgdgjk3hjsdfh8:",
+      "DataQualityRuleSetName": "Gold rule set",
+      "DataQualityID": "namespace:work-product-component--DataQuality:vv34r877-1313-421c-9fdc-de9f75c3093c:",
+      "StartDateTime": "2023-10-30T07:15:51.518Z",
+      "TotalScore": 90,
+      "MethodID": "namespace:reference-data--QualityAssessmentMethod:AverageAssessment:",
+      "DimensionMetrics": [
+        {
+          "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
+          "Score": 90.0
+        },
+        {
+          "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+          "Score": 90.0
+        }
+      ]
+    }
+  ],
+  "acl": {
+    "viewers": [
+      "data.default.viewers@namespace.group"
+    ],
+    "owners": [
+      "data.default.owners@namespace.group"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "namespace-default-data-tag"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  }
+}
+
+```
+
+</details>
+
 [Back to TOC](#TOC)
 
 ---
