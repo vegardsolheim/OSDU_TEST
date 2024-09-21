@@ -585,13 +585,13 @@ The relationship between the DataQualitySummary record and the evaluated WPC/Mas
 
 For our example we will use the Work Product Component WellLog with the following ID and Kind to construct our dynamic Data Quality Summary ID. 
 
-# WellLog
+WellLog
    * "id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
    * "kind": "osdu:wks:work-product-component--WellLog:1.5.0"
 
 The Data Quality Summary "id": will be "namespace:work-product-component--DataQualitySummary:" with the appended kind and parent object ID, in this case for the WellLog record.
 
-# DataQualitySummary
+DataQualitySummary
   * "id": "namespace:work-product-component--DataQualitySummary:osdu:wks:work-product-component--WellLog:1.5.0:c2c79f1c-90ca-5c92-b8df-04dbe438f414"
   * "kind": "osdu:wks:work-product-component--DataQualitySummary:1.0.0"
   * "EvaluatedRecordID": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414"
