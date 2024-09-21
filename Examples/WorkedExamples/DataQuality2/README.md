@@ -716,7 +716,7 @@ The Data Quality Summary "id": will be "namespace:work-product-component--DataQu
 
 </details>
 
-> * **Useage Guidelines**
+> * **Usage Guidelines**
 >   * The responsibility is on the creator of DataQualitySummary records to properly construct the DataQualitySummaryID as a deterministic ID. 
 >   * There is only 1 DataQualitySummary per kind record, and there is an array of DataQualitySummaries contained in the DataQualitySummary. The unique key for each item in the DataQualitySummarySet is the DataQualtiyRuleSetID. 
 >   * If you are adding additional rule sets that act on the same parent record, you will need to append your evaluation result to the DataQualitySummarySet[]. 
