@@ -583,14 +583,21 @@ The relationship between the DataQualitySummary record and the evaluated WPC/Mas
 ![DataQualitySummary as a Sidecar Diagram](./EntityRelationships/SideCarApproach.jpg)
 </details>
 
-For our example we will use the Work Product Component WellLog, and to construct our dynamic ID, we will use 
+For our example we will use the Work Product Component WellLog with the following ID and Kind to construct our dynamic Data Quality Summary ID. 
 
-"id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
-"kind": "osdu:wks:work-product-component--WellLog:1.5.0"
+WellLog
+   "id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
+   "kind": "osdu:wks:work-product-component--WellLog:1.5.0"
 
+The Data Quality Summary "id": will be "namespace:work-product-component--DataQualitySummary:" and the appended kind and parent object ID, in this case for the WellLog record.
+
+DataQualitySummary
+    "id": "namespace:work-product-component--DataQualitySummary:osdu:wks:work-product-component--WellLog:1.5.0:c2c79f1c-90ca-5c92-b8df-04dbe438f414"
+    "kind": 
+    "EvaluatedRecordID": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414"
 <details>
 
-<summary markdown="span"><code>work-product-component--WellLog</code> record.</summary>
+<summary markdown="span"><code>work-product-component--WellLog</code></summary>
 
 <OsduImportJSON>[`work-product-component-WellLog`, full record](work-product-component/WellLog.1.5.0.json)</OsduImportJSON>
 
