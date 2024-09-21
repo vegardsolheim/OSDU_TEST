@@ -569,10 +569,14 @@ The activity record can also capture engine run specific parameters as shown in 
 
 [DataQualitySummary](../../../E-R/work-product-component/DataQualitySummary.1.0.0.md) records are expected to be 1:1
 sidecar records to the evaluated object record (the motorbike). It is important to be able to navigate the relationship
-in doth directions. This is achieved by using deterministic record ids for the DataQualitySummary as demonstrated in the
+in both directions. This is achieved by using deterministic record ids for the DataQualitySummary as demonstrated in the
 following diagram:
 
 ![DataQualitySummary as Sidecar](./EntityRelationships/DataQualitySummary-Sidecar.png)
+
+The side car approach along with a deterministic reference to the side car from the original object enables a relationship without explicitly adding the reference in the original object. 
+
+The relationship between the DataQualitySummary record and the evaluated WPC/Master Object is captured directly from the DataQualitySummary using the required EvaluatedRecordID field, and indirectly from the evaluated WPC/Master Object using a deterministically constructed DataQualitySummaryID that, although it isn't stored within the WPC/Master Object, can be dynamically constructed on the fly without requiring a search to discover it. Thus the relationship is cross-referenceable from both directions using direct navigation.   This mode of navigation between related objects avoids making schema changes on WPC/Master Objects to store references, it also avoids having to use search to discover the relationship from the child DataQualitySummary and enables direct navigation both ways, via 1) EvaluatedRecordID from the summary to evaluated record and 2) from the evaluated record via constructing the deterministic id to the summary record. See the Data Quality Summary Diagram below to further illustrate this concept.
 
 <details>
 <summary markdown="span"><code>Data Quality Summary Diagram</code> </summary>
