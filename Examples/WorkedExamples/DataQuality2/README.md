@@ -716,6 +716,12 @@ The Data Quality Summary "id": will be "namespace:work-product-component--DataQu
 
 </details>
 
+> * **Useage Guidelines**
+>   * The responsibility is on the creator of DataQualitySummary records to properly construct the DataQualitySummaryID as a deterministic ID. 
+>   * There is only 1 DataQualitySummary per kind record, and there is an array of DataQualitySummaries contained in the DataQualitySummary. The unique key for each item in the DataQualitySummarySet is the DataQualtiyRuleSetID. 
+>   * If you are adding additional rule sets that act on the same parent record, you will need to append your evaluation result to the DataQualitySummarySet[]. 
+>   * If you are updating an existing quality evaluation run, you will need to replace the record in DataQualitySummarySet[] with the latest results (Keep in mind that all the results are stored in the DataQuality objects, but you are only storing the latest and most up to date summary in the DataQualitySummary's DataQualitySummarySet)
+
 [Back to TOC](#TOC)
 
 ---
