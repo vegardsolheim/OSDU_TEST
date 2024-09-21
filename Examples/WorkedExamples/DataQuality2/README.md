@@ -583,6 +583,75 @@ The relationship between the DataQualitySummary record and the evaluated WPC/Mas
 ![DataQualitySummary as a Sidecar Diagram](./EntityRelationships/SideCarApproach.jpg)
 </details>
 
+For our example we will use the Work Product Component WellLog, and to construct our dynamic ID, we will use 
+
+"id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
+"kind": "osdu:wks:work-product-component--WellLog:1.5.0"
+
+<details>
+
+<summary markdown="span"><code>work-product-component--WellLog</code> record.</summary>
+
+<OsduImportJSON>[`work-product-component-WellLog`, full record](work-product-component/WellLog.1.5.0.json)</OsduImportJSON>
+
+```json
+{
+  "id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
+  "kind": "osdu:wks:work-product-component--WellLog:1.5.0",
+  "version": 1562066009929332,
+
+ "data": {
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHostRegionIDs": [
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+    ],
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
+    "Source": "Example Data Source",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "Datasets": [
+      "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
+    ],
+    "DDMSDatasets": [
+      "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38",
+      "eml://rddms-1/dataspace('demo/Volve')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
+    ],
+    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "WellLogClassID": "namespace:reference-data--WellLogClass:PetrophysicalLogs:",
+    "WellLogTypeID": "namespace:reference-data--LogType:Raw:",
+    "NullValue": "-999.25",
+    "LogServiceDateInterval": {
+      "StartDate": "2020-02-13T09:13:15.55Z",
+      "EndDate": "2020-02-13T09:13:15.55Z"
+    },
+    "Curves": [
+      {
+        "CurveID": "Example CurveID",
+        "DateStamp": "2020-02-13T09:13:15.55Z",
+        "CurveQuality": "Example CurveQuality",
+        "InterpreterName": "Example InterpreterName",
+        "IsRegularlySampled": true,
+        "NullValue": true,
+        "SamplingStart": 12345.6,
+        "SamplingStop": 12345.6,
+        "DepthUnit": "namespace:reference-data--UnitOfMeasure:m:",
+        "CurveUnit": "namespace:reference-data--UnitOfMeasure:m:",
+        "Mnemonic": "PRES_HDRB.BAR",
+        "LogCurveBusinessValueID": "namespace:reference-data--LogCurveBusinessValue:High:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Acoustic:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Acoustic%20Amplitude:",
+        "NumberOfColumns": 192,
+        "CurveSampleTypeID": "namespace:reference-data--CurveSampleType:float:",
+        "CurveDescription": "CBL Adjustment Factor, Resistivity Inversion Selection, Detector 1 Barite Constant"
+      }
+    ],
+
+  }
+}
+```
+
+</details>
 [Back to TOC](#TOC)
 
 ---
