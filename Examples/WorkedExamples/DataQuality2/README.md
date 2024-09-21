@@ -583,7 +583,9 @@ The relationship between the DataQualitySummary record and the evaluated WPC/Mas
 ![DataQualitySummary as a Sidecar Diagram](./EntityRelationships/SideCarApproach.jpg)
 </details>
 
-For our example we will use the Work Product Component WellLog with the following ID and Kind to construct our dynamic Data Quality Summary ID. 
+### Data Quality Summary Worked Example - Well Log
+
+For our worked example we will use the Work Product Component WellLog with the following ID and Kind to construct our dynamic Data Quality Summary ID. 
 
 WellLog
    * "id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
