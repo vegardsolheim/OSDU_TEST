@@ -574,8 +574,8 @@ following diagram:
 
 ![DataQualitySummary as Sidecar](./EntityRelationships/DataQualitySummary-Sidecar.png)
 
-See the Data Quality Summary Diagram
 <details>
+<summary markdown="span"><code>Data Quality Summary Diagram</code> </summary>
 ![DataQualitySummary as a Sidecar Diagram](./EntityRelationships/SideCarApproach.jpg)
 </details>
 
