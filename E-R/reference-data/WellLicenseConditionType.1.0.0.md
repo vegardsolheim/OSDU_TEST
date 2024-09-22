@@ -146,7 +146,7 @@ The type of condition applied to the well license, such as flaring rate, venting
 * Link to the full reference value manifest for &rarr; [WellLicenseConditionType](../../ReferenceValues/Manifests/reference-data/OPEN/WellLicenseConditionType.1.json).
 * Link to the reference value workbook for &rarr; [WellLicenseConditionType.1.xlsx](../../ReferenceValues/Authoring/WellLicenseConditionType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellLicenseConditionType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellLicenseConditionType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |EmissionRate|EmissionRate|Emission Rate|-|-|Workbook ReferenceValues/Authoring/WellLicenseConditionType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
 |FlaringRate|FlaringRate|Flaring Rate|-|-|Workbook ReferenceValues/Authoring/WellLicenseConditionType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|

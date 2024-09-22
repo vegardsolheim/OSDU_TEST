@@ -146,7 +146,7 @@ The Perforating Gun Charge Shape used in a perforation interval.
 * Link to the full reference value manifest for &rarr; [PerforationGunChargeShape](../../ReferenceValues/Manifests/reference-data/OPEN/PerforationGunChargeShape.1.json).
 * Link to the reference value workbook for &rarr; [PerforationGunChargeShape.1.xlsx](../../ReferenceValues/Published/PerforationGunChargeShape.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PerforationGunChargeShape:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PerforationGunChargeShape:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |BigHole|BigHole|Big Hole|-|Big Hole charges produce larger hole size to maximise area open to flow.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 |DeepPenetrating|DeepPenetrating|Deep Penetrating|-|Deep Penetrating charges shoot deep into the formation.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|

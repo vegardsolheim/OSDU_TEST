@@ -148,7 +148,7 @@ It’s important to note that these classifications are not designed for use whe
 * Link to the full reference value manifest for &rarr; [SubjectiveClassificationRating](../../ReferenceValues/Manifests/reference-data/OPEN/SubjectiveClassificationRating.1.json).
 * Link to the reference value workbook for &rarr; [SubjectiveClassificationRating.1.xlsx](../../ReferenceValues/Authoring/SubjectiveClassificationRating.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SubjectiveClassificationRating:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SubjectiveClassificationRating:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Confidence.Confident|Confidence.Confident|Confident|-|Describes the rated degree of confidence or certainty associated with a particular attribute or property, indicating a robust belief or assurance in the outcome of the interpretation. It implies that the existing evidence or information strongly substantiates the conclusion with a high level of confidence. (Recommended general usage: confidence or certainty)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 791b7a4a.|2024-01-19T12:45:32+00:00|
 |Confidence.Likely|Confidence.Likely|Likely|-|Describes the rated degree of confidence or certainty associated with a particular attribute or property, indicating strong probability or confidence in the accuracy of the interpretation. It implies that the available evidence points significantly toward the conclusion being the most probable or reasonable explanation. (Recommended general usage: confidence or certainty)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 791b7a4a.|2024-01-19T12:45:32+00:00|
@@ -171,6 +171,15 @@ It’s important to note that these classifications are not designed for use whe
 |Strength.VeryWeak|Strength.VeryWeak|Very Weak|-|Refers to an attribute, property or quality assessed as being of an extremely low level of strength or intensity; it suggests a lack of strength, power, or intensity. It can be used to describe something that is notably deficient or feeble in terms of the specified quality (Recommended general usage: strength or intensity)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
 |Strength.Weak|Strength.Weak|Weak|-|Refers to an attribute, property or quality assessed as being below average in strength or intensity. Indicates a lack of strength, power, or intensity. Something described as weak is typically not robust, sturdy, or forceful.  (Recommended general usage: strength or intensity)|Workbook ReferenceValues/Authoring/SubjectiveClassificationRating.1.0.0.xlsx; commit SHA 928183d8.|2024-01-11T14:31:50+00:00|
 
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# SubjectiveClassificationRating.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | SubjectiveClassificationRatingIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

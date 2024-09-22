@@ -146,7 +146,7 @@ Type of fluid in wellbore at time of perforation job.
 * Link to the full reference value manifest for &rarr; [AnnularFluidType](../../ReferenceValues/Manifests/reference-data/OPEN/AnnularFluidType.1.json).
 * Link to the reference value workbook for &rarr; [AnnularFluidType.1.xlsx](../../ReferenceValues/Published/AnnularFluidType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--AnnularFluidType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--AnnularFluidType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |CaBr|CaBr|CaBr|-|Calcium Bromide|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 |CaCl2-Water|CaCl2-Water|CaCl2 Water|-|Calcium Chloride Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|

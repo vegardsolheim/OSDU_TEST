@@ -146,10 +146,10 @@ Type of well activity program. Can be "Primary" or "Contingency"
 * Link to the full reference value manifest for &rarr; [WellActivityProgramType](../../ReferenceValues/Manifests/reference-data/OPEN/WellActivityProgramType.1.json).
 * Link to the reference value workbook for &rarr; [WellActivityProgramType.1.xlsx](../../ReferenceValues/Published/WellActivityProgramType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellActivityProgramType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|NameAlias|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CONT|CONT|Contingency|-|Secondary or Backup program|OSDU|Workbook Published/WellActivityProgramType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Backup"<br>&nbsp;&nbsp;}<br>]|
-|PRIM|PRIM|Primary|-|Primary or Principal program|OSDU|Workbook Published/WellActivityProgramType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|-|
+|`id` with prefix `namespace:reference-data--WellActivityProgramType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CONT|CONT|Contingency|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Backup"<br>&nbsp;&nbsp;}<br>]|Secondary or Backup program|OSDU|Workbook Published/WellActivityProgramType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|PRIM|PRIM|Primary|-|Primary or Principal program|OSDU|Workbook Published/WellActivityProgramType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

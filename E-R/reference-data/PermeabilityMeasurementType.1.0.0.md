@@ -148,7 +148,7 @@ The kind of permeability measurement applied in, e.g., routine core analysis.
 * The table below shows all 7 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [PermeabilityMeasurementType](../../ReferenceValues/Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.json).
 
-|`id` with prefix `namespace:reference-data--PermeabilityMeasurementType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PermeabilityMeasurementType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |Gas|Gas|Gas|-|The property of rock samples that allows the passage of a gas (air, nitrogen, or helium) through the body in the presence of a differential pressure and usually should be corrected for non-Darcy effects.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:23:14+00:00|
 |Klinkenberg|Klinkenberg|Klinkenberg|-|Slippage-corrected gas permeability by either several measurements of gas permeability at different mean pressure and extrapolation to infinite pressure or measuring one single gas permeability and using a empirical correlation (e.g., Jones, 1987)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:23:14+00:00|

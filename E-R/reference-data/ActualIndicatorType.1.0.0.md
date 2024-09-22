@@ -137,7 +137,7 @@ DEPRECATED: (not used anywhere) Object that describes the actual planning status
 * Link to the full reference value manifest for &rarr; [ActualIndicatorType](../../ReferenceValues/Manifests/reference-data/LOCAL/ActualIndicatorType.1.json).
 * Link to the reference value workbook for &rarr; [ActualIndicatorType.1.xlsx](../../ReferenceValues/Published/ActualIndicatorType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ActualIndicatorType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ActualIndicatorType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Concrete|Concrete|Concrete|-|The described object is in place, delivered and finalized|Workbook Published/ActualIndicatorType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Planned|Planned|Planned|-|The described object is in a planning phase|Workbook Published/ActualIndicatorType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

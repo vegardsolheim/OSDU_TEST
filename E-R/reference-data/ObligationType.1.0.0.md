@@ -140,7 +140,7 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 * The table below shows all 20 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [ObligationType](../../ReferenceValues/Manifests/reference-data/OPEN/ObligationType.1.json).
 
-|`id` with prefix `namespace:reference-data--ObligationType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
+|`id` with prefix `namespace:reference-data--ObligationType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |DataConfidentiality|DataConfidentiality|Data confidentiality|-|A requirement, specified in a data sale or data sharing agreement, or a joint venture agreement, to hold confidential all data obtained pursuant to the agreement.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T17:24:12+00:00|-|
 |DataSecurity|DataSecurity|Data security|-|A specified duty to secure the data against unauthorized or unlawful access.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-19T17:24:12+00:00|-|

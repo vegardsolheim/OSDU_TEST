@@ -147,7 +147,7 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 * Link to the full reference value manifest for &rarr; [SeismicPhase](../../ReferenceValues/Manifests/reference-data/FIXED/SeismicPhase.1.json).
 * Link to the reference value workbook for &rarr; [SeismicPhase.1.xlsx](../../ReferenceValues/Published/SeismicPhase.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SeismicPhase:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SeismicPhase:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |MaximumPhase|MaximumPhase|Maximum Phase|-|A maximum phase wavelet is a causal wavelet where energy is maximally concentrated at its end.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples|Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA be87b7ea.|2023-12-04T14:18:26+00:00|
 |MinimumPhase|MinimumPhase|Minimum Phase|-|A minimum phase wavelet is a causal wavelet where energy is maximally concentrated at its onset.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples|Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA be87b7ea.|2023-12-04T14:18:26+00:00|

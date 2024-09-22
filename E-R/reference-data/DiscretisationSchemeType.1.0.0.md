@@ -136,7 +136,7 @@ Describes geometrically where in a discretised cell representation of a velocity
 * Link to the full reference value manifest for &rarr; [DiscretisationSchemeType](../../ReferenceValues/Manifests/reference-data/OPEN/DiscretisationSchemeType.1.json).
 * Link to the reference value workbook for &rarr; [DiscretisationSchemeType.1.xlsx](../../ReferenceValues/Published/DiscretisationSchemeType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DiscretisationSchemeType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DiscretisationSchemeType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Average|Average|Average|-|Average Based Discretisation Scheme|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 |Center|Center|Center|-|Center Discretisation Scheme|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|

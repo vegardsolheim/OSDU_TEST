@@ -136,7 +136,7 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 * Link to the full reference value manifest for &rarr; [ObjectiveType](../../ReferenceValues/Manifests/reference-data/OPEN/ObjectiveType.1.json).
 * Link to the reference value workbook for &rarr; [ObjectiveType.1.xlsx](../../ReferenceValues/Published/ObjectiveType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ObjectiveType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--ObjectiveType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |DepthMigration|DepthMigration|Depth Migration|-|-|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 |Stacking|Stacking|Stacking|-|-|Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|

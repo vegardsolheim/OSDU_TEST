@@ -146,7 +146,7 @@ The Diversion Method used within a Stimulation Stage.
 * Link to the full reference value manifest for &rarr; [StimJobDiversionMethod](../../ReferenceValues/Manifests/reference-data/OPEN/StimJobDiversionMethod.1.json).
 * Link to the reference value workbook for &rarr; [StimJobDiversionMethod.1.xlsx](../../ReferenceValues/Authoring/StimJobDiversionMethod.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--StimJobDiversionMethod:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--StimJobDiversionMethod:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |BallSealer|BallSealer|Ball Sealer|-|Small spheres designed to seal perforations that are accepting the most fluid, thereby diverting reservoir treatments to other portions of the target zone|OSDU|Workbook ReferenceValues/Authoring/StimJobDiversionMethod.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|
 |Bands|Bands|Bands|-|Bands|OSDU|Workbook ReferenceValues/Authoring/StimJobDiversionMethod.1.xlsx; commit SHA bdc4f034.|2024-03-05T18:01:26+00:00|

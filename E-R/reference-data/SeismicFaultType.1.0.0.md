@@ -138,7 +138,7 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicFaultType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicFaultType.1.json).
 
-|`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|`id` with prefix `namespace:reference-data--SeismicFaultType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Normal|Normal|Normal|-|Dip-slip fault with hanging wall moving down relative to foot wall.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:55:03+00:00|-|
 |Oblique|Oblique|Oblique|-|A fault with significant motion in strike and dip directions.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:55:03+00:00|-|

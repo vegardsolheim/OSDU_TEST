@@ -146,7 +146,7 @@ The type or kind of the sample container used.
 * Link to the full reference value manifest for &rarr; [SampleContainerType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleContainerType.1.json).
 * Link to the reference value workbook for &rarr; [SampleContainerType.1.xlsx](../../ReferenceValues/Published/SampleContainerType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SampleContainerType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SampleContainerType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Bag|Bag|Bag|-|A flexible and sealable pouch typically made of plastic or other materials, designed to hold and transport various samples|Bag|OpenGroup|OSDU|Evergreen|Workbook Published/SampleContainerType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |Bottle|Bottle|Bottle|-|A cylindrical vessel typically made of glass or plastic with a sealed lid, designed to securely hold and store samples|Bottle|OpenGroup|OSDU|Evergreen|Workbook Published/SampleContainerType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|

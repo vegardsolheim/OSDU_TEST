@@ -3,7 +3,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 390 configurations defined.
+There are 394 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -89,6 +89,7 @@ There are 390 configurations defined.
 |[osdu:wks:master-data--PlannedCementJob:1.1.0](master-data/PlannedCementJob.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--PlannedCementJob:1.2.0](master-data/PlannedCementJob.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--PlannedCementJob:1.3.0](master-data/PlannedCementJob.1.3.0.json)|_Default_|
+|[osdu:wks:master-data--PlannedCementJob:1.4.0](master-data/PlannedCementJob.1.4.0.json)|_Default_|
 |[osdu:wks:master-data--Play:1.1.0](master-data/Play.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Prospect:1.1.0](master-data/Prospect.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ReferenceLevel:1.1.0](master-data/ReferenceLevel.1.1.0.json)|_Default_|
@@ -235,6 +236,7 @@ There are 390 configurations defined.
 |[osdu:wks:work-product-component--AquiferInterpretation:1.2.0](work-product-component/AquiferInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--CementJob:1.1.0](work-product-component/CementJob.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--CementJob:1.2.0](work-product-component/CementJob.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--CementJob:1.3.0](work-product-component/CementJob.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--ColumnBasedTable:1.1.0](work-product-component/ColumnBasedTable.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--ColumnBasedTable:1.2.0](work-product-component/ColumnBasedTable.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--ColumnBasedTable:1.3.0](work-product-component/ColumnBasedTable.1.3.0.json)|_Default_|
@@ -244,6 +246,7 @@ There are 390 configurations defined.
 |[osdu:wks:work-product-component--DataQuality:2.0.0](work-product-component/DataQuality.2.0.0.json)|**Customized**|
 |[osdu:wks:work-product-component--Document:1.1.0](work-product-component/Document.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--Document:1.2.0](work-product-component/Document.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--Document:1.3.0](work-product-component/Document.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--EarthModelInterpretation:1.1.0](work-product-component/EarthModelInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--EarthModelInterpretation:1.2.0](work-product-component/EarthModelInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultInterpretation:1.1.0](work-product-component/FaultInterpretation.1.1.0.json)|_Default_|
@@ -332,6 +335,7 @@ There are 390 configurations defined.
 |[osdu:wks:work-product-component--SeismicHorizon:1.1.0](work-product-component/SeismicHorizon.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicHorizon:1.2.0](work-product-component/SeismicHorizon.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicHorizon:1.3.0](work-product-component/SeismicHorizon.1.3.0.json)|_Default_|
+|[osdu:wks:work-product-component--SeismicHorizon:2.0.0](work-product-component/SeismicHorizon.2.0.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicLineGeometry:1.1.0](work-product-component/SeismicLineGeometry.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicLineGeometry:1.2.0](work-product-component/SeismicLineGeometry.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicTraceData:1.1.0](work-product-component/SeismicTraceData.1.1.0.json)|_Default_|

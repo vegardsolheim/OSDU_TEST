@@ -147,13 +147,13 @@ List of reservoir status values, describing past and current state of the reserv
 * Link to the full reference value manifest for &rarr; [ReservoirStatusType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirStatusType.1.json).
 * Link to the reference value workbook for &rarr; [ReservoirStatusType.1.xlsx](../../ReferenceValues/Published/ReservoirStatusType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ReservoirStatusType:`|Code|Name|Alias|Description|Source|CommitDate|NameAlias|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Abandoned|Abandoned|Abandoned|-|The Reservoir has been abandoned|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA d8e26b09.|2023-05-18T15:13:24+00:00|-|
-|Active|Active|Active|-|The Reservoir is Active|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|-|
-|Discovery|Discovery|Discovery|-|The Reservoir has been discovered|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|-|
-|FirstInjection|FirstInjection|FirstInjection|-|The First Injection has happened|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|-|
-|FirstProduction|FirstProduction|FirstProduction|-|The First Production has happened|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ProductionStarted"<br>&nbsp;&nbsp;}<br>]|
+|`id` with prefix `namespace:reference-data--ReservoirStatusType:`|Code|Name|NameAlias|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Abandoned|Abandoned|Abandoned|-|The Reservoir has been abandoned|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA d8e26b09.|2023-05-18T15:13:24+00:00|
+|Active|Active|Active|-|The Reservoir is Active|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|
+|Discovery|Discovery|Discovery|-|The Reservoir has been discovered|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|
+|FirstInjection|FirstInjection|FirstInjection|-|The First Injection has happened|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|
+|FirstProduction|FirstProduction|FirstProduction|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ProductionStarted"<br>&nbsp;&nbsp;}<br>]|The First Production has happened|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

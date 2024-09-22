@@ -141,7 +141,7 @@ Total number of schemas in this group-type: 32
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 109
+Total number of schemas in this group-type: 110
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -197,6 +197,7 @@ Total number of schemas in this group-type: 109
 * [PlannedCementJob.1.0.0](master-data/PlannedCementJob.1.0.0.md) &mdash; _A single cement job description for the purpose of planning._
 * [PlannedCementJob.1.1.0](master-data/PlannedCementJob.1.1.0.md) &mdash; _A single cement job description for the purpose of planning._
 * [PlannedCementJob.1.2.0](master-data/PlannedCementJob.1.2.0.md) &mdash; _A single cement job description for the purpose of planning._
+* [PlannedCementJob.1.3.0](master-data/PlannedCementJob.1.3.0.md) &mdash; _A single cement job description for the purpose of planning._
 * [Play.1.0.0](master-data/Play.1.0.0.md) &mdash; _A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics._
 * [Prospect.1.0.0](master-data/Prospect.1.0.0.md) &mdash; _A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location.._
 * [ReferenceLevel.1.0.0](master-data/ReferenceLevel.1.0.0.md) &mdash; _A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._
@@ -349,7 +350,7 @@ Total number of schemas in this group-type: 77
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 172
+Total number of schemas in this group-type: 175
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -361,6 +362,7 @@ Total number of schemas in this group-type: 172
 * [AquiferInterpretation.1.1.0](work-product-component/AquiferInterpretation.1.1.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
 * [CementJob.1.0.0](work-product-component/CementJob.1.0.0.md) &mdash; _An actual single cement job post-job report/description/summary._
 * [CementJob.1.1.0](work-product-component/CementJob.1.1.0.md) &mdash; _An actual single cement job post-job report/description/summary._
+* [CementJob.1.2.0](work-product-component/CementJob.1.2.0.md) &mdash; _An actual single cement job post-job report/description/summary._
 * [ColumnBasedTable.1.0.0](work-product-component/ColumnBasedTable.1.0.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [ColumnBasedTable.1.1.0](work-product-component/ColumnBasedTable.1.1.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [ColumnBasedTable.1.2.0](work-product-component/ColumnBasedTable.1.2.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
@@ -370,6 +372,7 @@ Total number of schemas in this group-type: 172
 * [DataQuality.1.3.0](work-product-component/DataQuality.1.3.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
 * [Document.1.0.0](work-product-component/Document.1.0.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [Document.1.1.0](work-product-component/Document.1.1.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
+* [Document.1.2.0](work-product-component/Document.1.2.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [EarthModelInterpretation.1.0.0](work-product-component/EarthModelInterpretation.1.0.0.md) &mdash; _A single, consistent interpretation of an entire earth model._
 * [EarthModelInterpretation.1.1.0](work-product-component/EarthModelInterpretation.1.1.0.md) &mdash; _A single, consistent interpretation of an entire earth model._
 * [FaultInterpretation.1.0.0](work-product-component/FaultInterpretation.1.0.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
@@ -458,6 +461,7 @@ Total number of schemas in this group-type: 172
 * [SeismicHorizon.1.0.0](work-product-component/SeismicHorizon.1.0.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._
 * [SeismicHorizon.1.1.0](work-product-component/SeismicHorizon.1.1.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._
 * [SeismicHorizon.1.2.0](work-product-component/SeismicHorizon.1.2.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._
+* [SeismicHorizon.1.3.0](work-product-component/SeismicHorizon.1.3.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._
 * [SeismicLineGeometry.1.0.0](work-product-component/SeismicLineGeometry.1.0.0.md) &mdash; _The 2D processing geometry of a 2D seismic line.  This is not the navigation (acquisition surface geometry). The fully sampled geometry is contained in the work product component's file.  This shows the relationship between CMP, X, Y, and station label. The ends and bends version for mapping purposes is in the work product component's spatial area.  The Name universal property is essential for describing the Line Name._
 * [SeismicLineGeometry.1.1.0](work-product-component/SeismicLineGeometry.1.1.0.md) &mdash; _The 2D processing geometry of a 2D seismic line.  This is not the navigation (acquisition surface geometry). The fully sampled geometry is contained in the work product component's file.  This shows the relationship between CMP, X, Y, and station label. The ends and bends version for mapping purposes is in the work product component's spatial area.  The Name universal property is essential for describing the Line Name._
 * [SeismicTraceData.1.0.0](work-product-component/SeismicTraceData.1.0.0.md) &mdash; _A single logical dataset containing seismic samples._

@@ -136,7 +136,7 @@ Used to describe the type of spatial parameters.
 * Link to the full reference value manifest for &rarr; [SpatialParameterType](../../ReferenceValues/Manifests/reference-data/OPEN/SpatialParameterType.1.json).
 * Link to the reference value workbook for &rarr; [SpatialParameterType.1.xlsx](../../ReferenceValues/Published/SpatialParameterType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SpatialParameterType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SpatialParameterType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |FederalOffshoreOutline|FederalOffshoreOutline|Federal Offshore Outline|-|Federal Offshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 |OnshoreOutline|OnshoreOutline|Onshore Outline|-|Onshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|

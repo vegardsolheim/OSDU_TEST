@@ -157,6 +157,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | allOf | one |  |
 | Included by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | allOf | one |  |
 | Included by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | allOf | one |  |
+| Included by | [CementJob.1.3.0](../work-product-component/CementJob.1.3.0.md) | allOf | one |  |
 | Included by | [CementJobQuality.1.0.0](../reference-data/CementJobQuality.1.0.0.md) | allOf | one |  |
 | Included by | [CementJobType.1.0.0](../reference-data/CementJobType.1.0.0.md) | allOf | one |  |
 | Included by | [CementMassUnitType.1.0.0](../reference-data/CementMassUnitType.1.0.0.md) | allOf | one |  |
@@ -251,6 +252,8 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | allOf | one |  |
 | Included by | [Document.1.1.0](../work-product-component/Document.1.1.0.md) | allOf | one |  |
 | Included by | [Document.1.2.0](../work-product-component/Document.1.2.0.md) | allOf | one |  |
+| Included by | [Document.1.3.0](../work-product-component/Document.1.3.0.md) | allOf | one |  |
+| Included by | [DocumentTaxonomy.1.0.0](../reference-data/DocumentTaxonomy.1.0.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.1](../reference-data/DocumentType.1.0.1.md) | allOf | one |  |
 | Included by | [DomainType.1.0.0](../reference-data/DomainType.1.0.0.md) | allOf | one |  |
@@ -585,6 +588,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [PlannedCementJob.1.1.0](../master-data/PlannedCementJob.1.1.0.md) | allOf | one |  |
 | Included by | [PlannedCementJob.1.2.0](../master-data/PlannedCementJob.1.2.0.md) | allOf | one |  |
 | Included by | [PlannedCementJob.1.3.0](../master-data/PlannedCementJob.1.3.0.md) | allOf | one |  |
+| Included by | [PlannedCementJob.1.4.0](../master-data/PlannedCementJob.1.4.0.md) | allOf | one |  |
 | Included by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | allOf | one |  |
 | Included by | [PlannedLithology.1.1.0](../work-product-component/PlannedLithology.1.1.0.md) | allOf | one |  |
 | Included by | [PlannedLithology.1.2.0](../work-product-component/PlannedLithology.1.2.0.md) | allOf | one |  |
@@ -799,6 +803,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicHorizon.1.3.0](../work-product-component/SeismicHorizon.1.3.0.md) | allOf | one |  |
+| Included by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | allOf | one |  |
 | Included by | [SeismicHorizonType.1.0.0](../reference-data/SeismicHorizonType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicHorizonType.1.0.1](../reference-data/SeismicHorizonType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | allOf | one |  |

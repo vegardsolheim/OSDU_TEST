@@ -146,7 +146,7 @@ Specifies the downtime event status, such as is 'suspended' or 'complete'.
 * Link to the full reference value manifest for &rarr; [DowntimeEventStatus](../../ReferenceValues/Manifests/reference-data/OPEN/DowntimeEventStatus.1.json).
 * Link to the reference value workbook for &rarr; [DowntimeEventStatus.1.xlsx](../../ReferenceValues/Authoring/DowntimeEventStatus.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DowntimeEventStatus:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DowntimeEventStatus:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Complete|Complete|Complete|-|-|Complete|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|
 |Evaluation|Evaluation|Evaluation|-|-|Evaluation|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|

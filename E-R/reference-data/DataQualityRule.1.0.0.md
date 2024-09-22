@@ -158,7 +158,7 @@ A reference value describing a data quality rule.
 * Link to the full reference value manifest for &rarr; [DataQualityRule](../../ReferenceValues/Manifests/reference-data/LOCAL/DataQualityRule.1.json).
 * Link to the reference value workbook for &rarr; [DataQualityRule.1.xlsx](../../ReferenceValues/Published/DataQualityRule.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DataQualityRule:`|Code|Name|Alias|Description|AttributionAuthority|DataRuleCreatedBy|DataRuleDimensionTypeID|DataRuleRevision|DataRuleStatement|DataRuleStatus|Source|CommitDate|AttributionPublication|ExternalRuleID|
+|`id` with prefix `namespace:reference-data--DataQualityRule:`|Code|Name|NameAlias|Description|AttributionAuthority|DataRuleCreatedBy|DataRuleDimensionTypeID|DataRuleRevision|DataRuleStatement|DataRuleStatus|Source|CommitDate|AttributionPublication|ExternalRuleID|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginI|OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginI|P6BinGridOriginI|-|P6BinGridOriginI must be populated and  must not be absent or null.|XOM|-|DataRuleDimensionType:Completeness:|-|P6BinGridOriginI != null|-|Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.|2024-03-26T08:10:58+00:00|Example via Slack Proposal|-|
 |OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginJ|OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginJ|P6BinGridOriginJ|-|P6BinGridOriginJ must be populated and  must not be absent or null.|XOM|-|DataRuleDimensionType:Completeness:|-|P6BinGridOriginJ != null|-|Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.|2024-03-26T08:10:58+00:00|Example via Slack Proposal|-|

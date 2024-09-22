@@ -146,7 +146,7 @@ The service that a business associate provides. For example well logging, drilli
 * Link to the full reference value manifest for &rarr; [BusinessAssociateServiceType](../../ReferenceValues/Manifests/reference-data/LOCAL/BusinessAssociateServiceType.1.json).
 * Link to the reference value workbook for &rarr; [BusinessAssociateServiceType.1.xlsx](../../ReferenceValues/Authoring/BusinessAssociateServiceType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--BusinessAssociateServiceType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--BusinessAssociateServiceType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |ApplicationDevelopment|ApplicationDevelopment|Application Development|-|The business associate delivers application development services.|Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
 |Drilling|Drilling|Drilling|-|The business associate delivers drilling services.|Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|

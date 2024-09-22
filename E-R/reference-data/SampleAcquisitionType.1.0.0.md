@@ -146,7 +146,7 @@ This is a reference list of the different types of sample acquisition events use
 * Link to the full reference value manifest for &rarr; [SampleAcquisitionType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleAcquisitionType.1.json).
 * Link to the reference value workbook for &rarr; [SampleAcquisitionType.1.xlsx](../../ReferenceValues/Published/SampleAcquisitionType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SampleAcquisitionType:`|Code|Name|Alias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SampleAcquisitionType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |ConventionalCoringSampleAcquisition|ConventionalCoringSampleAcquisition|Conventional Coring Sample Acquisition|-|This references the downhole acquisition event type for a  conventional core sample acquired from a coring operation.|ConventionalCoringSampleAcquisition|OpenGroup|OSDU|1.0.0|Workbook Published/SampleAcquisitionType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |CuttingsSampleAcquisition|CuttingsSampleAcquisition|Cuttings Sample Acquisition|-|This references the downhole acquisition event type for a  cuttings acquired during drilling operations.|CuttingsSampleAcquisition|OpenGroup|OSDU|1.0.0|Workbook Published/SampleAcquisitionType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|

@@ -147,7 +147,7 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
 * Link to the full reference value manifest for &rarr; [BoundaryRelationType](../../ReferenceValues/Manifests/reference-data/FIXED/BoundaryRelationType.1.json).
 * Link to the reference value workbook for &rarr; [BoundaryRelationType.1.xlsx](../../ReferenceValues/Published/BoundaryRelationType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--BoundaryRelationType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--BoundaryRelationType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Conformable|Conformable|Conformable|-|Unbroken deposition, no break or hiatus. The surface strata resulting is called a conformity.|Workbook Published/BoundaryRelationType.1.0.0.xlsx; commit SHA b751e829.|2022-01-07T08:21:42+00:00|
 |Fault|Fault|Fault|-|A boundary or contact between two rock layers that has been disrupted or offset by a fault|Workbook ReferenceValues/Published/BoundaryRelationType.1.0.0.xlsx; commit SHA ca433353.|2023-08-17T15:06:33+00:00|

@@ -146,7 +146,7 @@ Cement slurry classes from Class A-H and unique blends like Diacell, Microsphere
 * Link to the full reference value manifest for &rarr; [CementSlurryClass](../../ReferenceValues/Manifests/reference-data/OPEN/CementSlurryClass.1.json).
 * Link to the reference value workbook for &rarr; [CementSlurryClass.1.xlsx](../../ReferenceValues/Published/CementSlurryClass.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementSlurryClass:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CementSlurryClass:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |ClassA|ClassA|Class A|-|Class A|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |ClassB|ClassB|Class B|-|Class B|OSDU|Workbook Published/CementSlurryClass.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
@@ -176,6 +176,7 @@ Cement slurry classes from Class A-H and unique blends like Diacell, Microsphere
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].CementingFluid[].DryBlendCementSlurryClassID | one |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].CementingFluid[].DryBlendCementSlurryClassID | one |  |
 | Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | CementStages[].CementingFluid[].DryBlendCementSlurryClassID | one |  |
+| Referred to by | [CementJob.1.3.0](../work-product-component/CementJob.1.3.0.md) | CementStages[].CementingFluid[].DryBlendCementSlurryClassID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

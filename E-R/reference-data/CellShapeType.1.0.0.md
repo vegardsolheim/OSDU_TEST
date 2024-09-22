@@ -146,7 +146,7 @@ An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, 
 * Link to the full reference value manifest for &rarr; [CellShapeType](../../ReferenceValues/Manifests/reference-data/FIXED/CellShapeType.1.json).
 * Link to the reference value workbook for &rarr; [CellShapeType.1.xlsx](../../ReferenceValues/Published/CellShapeType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CellShapeType:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CellShapeType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |hexahedral|hexahedral|hexahedral|-|A cell composed of 6 quadrilateral faces|Energistics|From RESQML 2.0.1 Data Exchange format|hexahedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 |polyhedral|polyhedral|polyhedral|-|A cell which is not tetrahedral, pyramidal, prism, neither hexahedral|Energistics|From RESQML 2.0.1 Data Exchange format|polyhedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|

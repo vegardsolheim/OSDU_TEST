@@ -146,7 +146,7 @@ Main surface pump-through equipment (also referred to as 'line-up').
 * Link to the full reference value manifest for &rarr; [CementPumpThroughEquipmentType](../../ReferenceValues/Manifests/reference-data/OPEN/CementPumpThroughEquipmentType.1.json).
 * Link to the reference value workbook for &rarr; [CementPumpThroughEquipmentType.1.xlsx](../../ReferenceValues/Published/CementPumpThroughEquipmentType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementPumpThroughEquipmentType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CementPumpThroughEquipmentType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |CementHead|CementHead|Cement Head|-|Cement Head|OSDU|Workbook Published/CementPumpThroughEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |PumpInSub|PumpInSub|Pump-In Sub|-|Pump-In Sub|OSDU|Workbook Published/CementPumpThroughEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
@@ -163,6 +163,7 @@ Main surface pump-through equipment (also referred to as 'line-up').
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | PumpThroughEquipmentID | one |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | PumpThroughEquipmentID | one |  |
 | Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | PumpThroughEquipmentID | one |  |
+| Referred to by | [CementJob.1.3.0](../work-product-component/CementJob.1.3.0.md) | PumpThroughEquipmentID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

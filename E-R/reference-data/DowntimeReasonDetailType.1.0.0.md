@@ -149,7 +149,7 @@ Identifies the "Why" condition of the downtime event; i.e. why did it occur? The
 * Link to the full reference value manifest for &rarr; [DowntimeReasonDetailType](../../ReferenceValues/Manifests/reference-data/LOCAL/DowntimeReasonDetailType.1.json).
 * Link to the reference value workbook for &rarr; [DowntimeReasonDetailType.1.xlsx](../../ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DowntimeReasonDetailType:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DowntimeReasonDetailType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |3RD_PARTY|3RD_PARTY|3RD_PARTY|-|Contractor / 3rd Party|3RD_PARTY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |ABRASIVES|ABRASIVES|ABRASIVES|-|Abrasives|ABRASIVES|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
@@ -251,7 +251,6 @@ Identifies the "Why" condition of the downtime event; i.e. why did it occur? The
 |TURNAROUND|TURNAROUND|TURNAROUND|-|Turnaround|TURNAROUND|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |UNECON_RATE|UNECON_RATE|UNECON_RATE|-|Pressure Depleted / Low or Uneconomic Production Rate|UNECON_RATE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 |UNECON_WOR|UNECON_WOR|UNECON_WOR|-|Water Cut - High - Uneconomic|UNECON_WOR|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|UPSIZE_DOWNSIZE|UPSIZE_DOWNSIZE|UPSIZE_DOWNSIZE|-|Upsize / Downsize|UPSIZE_DOWNSIZE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 

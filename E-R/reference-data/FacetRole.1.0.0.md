@@ -149,7 +149,7 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 * Link to the full reference value manifest for &rarr; [FacetRole](../../ReferenceValues/Manifests/reference-data/OPEN/FacetRole.1.json).
 * Link to the reference value workbook for &rarr; [FacetRole.1.xlsx](../../ReferenceValues/Published/FacetRole.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FacetRole:`|Code|Name|Alias|Description|AttributionAuthority|AttributionPublication|FacetTypeID|Source|CommitDate|InactiveIndicator|
+|`id` with prefix `namespace:reference-data--FacetRole:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|FacetTypeID|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Average|Average|Average|-|Linked to FacetType statistics: Indicates that property value defines statistically determined by Average.|OSDU|-|FacetType:statistics:|Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA c42e8a79.|2024-01-04T18:21:00+00:00|-|
 |average|~~average~~|~~average~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Average&quot; with Name=&quot;Average&quot; instead. Linked to FacetType statistics: Indicates that property value defines a average (i.e. average property)~~|~~Energistics~~|~~RESQML 2.2 Data Exchange format~~|~~FacetType:statistics:~~|~~Workbook ReferenceValues/Published/FacetRole.1.1.0.xlsx; commit SHA 613c0f5c.~~|~~2024-01-10T10:17:22+00:00~~|~~True~~|

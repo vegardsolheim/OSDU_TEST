@@ -147,7 +147,7 @@ References the consequence sub-category of the risk. Possible effects arising we
 * Link to the full reference value manifest for &rarr; [RiskConsequenceSubCategory](../../ReferenceValues/Manifests/reference-data/OPEN/RiskConsequenceSubCategory.1.json).
 * Link to the reference value workbook for &rarr; [RiskConsequenceSubCategory.1.xlsx](../../ReferenceValues/Published/RiskConsequenceSubCategory.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--RiskConsequenceSubCategory:`|Code|Name|Alias|Description|AttributionAuthority|RiskConsequenceCategoryID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--RiskConsequenceSubCategory:`|Code|Name|NameAlias|Description|AttributionAuthority|RiskConsequenceCategoryID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Asset-3rdParty|Asset-3rdParty|Asset - 3rd Party|-|Consequences related to Assets - 3rd Party, with examples of 3rd party: equipment leased from a 3rd party ...|Well Delivery Schema Group|RiskConsequenceCategory:Asset:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Asset-Computer|Asset-Computer|Asset - Computer|-|Consequences related to Assets - Computer, with examples of computer: laptops, PC&#x27;s ...|Well Delivery Schema Group|RiskConsequenceCategory:Asset:|Workbook Published/RiskConsequenceSubCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

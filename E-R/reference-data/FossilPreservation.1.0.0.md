@@ -146,7 +146,7 @@ Descriptive terms for the quality and condition of fossils within a sample.
 * Link to the full reference value manifest for &rarr; [FossilPreservation](../../ReferenceValues/Manifests/reference-data/OPEN/FossilPreservation.1.json).
 * Link to the reference value workbook for &rarr; [FossilPreservation.1.xlsx](../../ReferenceValues/Published/FossilPreservation.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FossilPreservation:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--FossilPreservation:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Good|Good|Good|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
 |Medium|Medium|Medium|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|

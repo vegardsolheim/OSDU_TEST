@@ -146,7 +146,7 @@ The data governance role a persona in data management can play as defined by the
 * Link to the full reference value manifest for &rarr; [DataGovernanceRoleType](../../ReferenceValues/Manifests/reference-data/FIXED/DataGovernanceRoleType.1.json).
 * Link to the reference value workbook for &rarr; [DataGovernanceRoleType.1.xlsx](../../ReferenceValues/Published/DataGovernanceRoleType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DataGovernanceRoleType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--DataGovernanceRoleType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |DataCustodian|DataCustodian|Data Custodian|-|One who loads, changes, and fixes the data preparing it for the end user.|Workbook ReferenceValues/Published/DataGovernanceRoleType.1.0.0.xlsx; commit SHA b3106a87.|2023-03-15T18:10:36+00:00|
 |DataDomainOwner|DataDomainOwner|Data Domain Owner|-|One who defines and owns data domain strategy for data quality management and data interoperability and acts as the data champions for their domain, inspiring users to follow the data governance framework.|Workbook ReferenceValues/Published/DataGovernanceRoleType.1.0.0.xlsx; commit SHA b3106a87.|2023-03-15T18:10:36+00:00|

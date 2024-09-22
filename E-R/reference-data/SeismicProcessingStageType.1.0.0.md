@@ -138,7 +138,7 @@ Describes what main process or workflow manipulated the data before arriving at 
 * The table below shows all 11 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicProcessingStageType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicProcessingStageType.1.json).
 
-|`id` with prefix `namespace:reference-data--SeismicProcessingStageType:`|Code|Name|Alias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|`id` with prefix `namespace:reference-data--SeismicProcessingStageType:`|Code|Name|NameAlias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Deconvolution|Deconvolution|Deconvolution|-|A process designed to restore a waveshape to the form it had before it underwent a linear filtering action (convolution)|SEG Wiki|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:58:52+00:00|-|
 |Demultiplex|Demultiplex|Demultiplex|-|Corrections applied to seismic data to compensate for the effects of variations in elevation, near-surface low-velocity-layer (weathering) thickness, weathering velocity, and/or reference to a datumTo separate the individual component channels that have been multiplexed.|SEG Wiki|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-10-24T21:58:52+00:00|-|

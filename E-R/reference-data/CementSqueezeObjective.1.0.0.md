@@ -146,7 +146,7 @@ Cement Squeeze Objective - Defines the objective of the Cement Squeeze job.
 * Link to the full reference value manifest for &rarr; [CementSqueezeObjective](../../ReferenceValues/Manifests/reference-data/OPEN/CementSqueezeObjective.1.json).
 * Link to the reference value workbook for &rarr; [CementSqueezeObjective.1.xlsx](../../ReferenceValues/Published/CementSqueezeObjective.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CementSqueezeObjective:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--CementSqueezeObjective:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |AbandonWell|AbandonWell|Abandon Well|-|Abandon Well|OSDU|Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
 |AbandonZone|AbandonZone|Abandon Zone|-|Abandon Zone|OSDU|Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
@@ -167,6 +167,7 @@ Cement Squeeze Objective - Defines the objective of the Cement Squeeze job.
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].SqueezeObjective | one |  |
 | Referred to by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | CementStages[].SqueezeObjective | one |  |
 | Referred to by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | CementStages[].SqueezeObjective | one |  |
+| Referred to by | [CementJob.1.3.0](../work-product-component/CementJob.1.3.0.md) | CementStages[].SqueezeObjective | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

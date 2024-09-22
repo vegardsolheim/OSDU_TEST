@@ -146,7 +146,7 @@ Type of product produced in context of the well site.
 * Link to the full reference value manifest for &rarr; [WellSiteProductType](../../ReferenceValues/Manifests/reference-data/OPEN/WellSiteProductType.1.json).
 * Link to the reference value workbook for &rarr; [WellSiteProductType.1.xlsx](../../ReferenceValues/Published/WellSiteProductType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellSiteProductType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellSiteProductType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |bha_lwd_not_in_standard_bha|bha_lwd_not_in_standard_bha|BHA: LWD not in standard BHA|-|The lower portion of the drillstring, consisting of (from the bottom up in a vertical well) the bit, bit sub, a mud motor (in certain cases), stabilizers, drill collar, heavy-weight drillpipe, jarring devices (&quot;jars&quot;), and crossovers for various threadforms. The bottomhole assembly must provide force for the bit to break the rock (weight on bit), survive a hostile mechanical environment, and provide the driller with directional control of the well. Oftentimes the assembly includes a mud motor, directional drilling and measuring equipment, measurements-while-drilling tools, logging-while-drilling tools and other specialized devices.|oilgasglossary.com|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
 |call_out|call_out|Call out|-|Call out resources to inspect, repair, maintain the well|OSDU|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|

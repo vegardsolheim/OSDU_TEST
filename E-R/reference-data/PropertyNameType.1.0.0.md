@@ -136,7 +136,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 * Link to the full reference value manifest for &rarr; [PropertyNameType](../../ReferenceValues/Manifests/reference-data/OPEN/PropertyNameType.1.json).
 * Link to the reference value workbook for &rarr; [PropertyNameType.1.xlsx](../../ReferenceValues/Published/PropertyNameType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PropertyNameType:`|Code|Name|Alias|Description|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PropertyNameType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Delta|Delta|Delta|-|Anisotropy parameter - near offset|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
 |Epsilon|Epsilon|Epsilon|-|Anisotropy parameter - horizontal versus vertical difference|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|

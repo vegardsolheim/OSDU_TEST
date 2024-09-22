@@ -146,7 +146,7 @@ Current wellhead connection
 * Link to the full reference value manifest for &rarr; [WellheadConnection](../../ReferenceValues/Manifests/reference-data/OPEN/WellheadConnection.1.json).
 * Link to the reference value workbook for &rarr; [WellheadConnection.1.xlsx](../../ReferenceValues/Published/WellheadConnection.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellheadConnection:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellheadConnection:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |2g_acme|2g_acme|2G Acme|-|2G Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
 |4g_acme|4g_acme|4G Acme|-|4G Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|

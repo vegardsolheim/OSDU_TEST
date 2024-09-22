@@ -2094,3 +2094,30 @@ Detailed report of changes _after_ [2024-06-17](./_ChangeReports/ChangeReport-20
 # Milestone M25.0 Tag v0.28.0
 
 Detailed report of changes _after_ [2024-07-19](./_ChangeReports/ChangeReport-2024-07-19.md).
+1. **Subsurface**
+    1. **Geophysics**
+       1. A **new** [SeismicHorizon.2.0.0](./work-product-component/SeismicHorizon.2.0.0.md) schema added, superseding the previous [SeismicHorizon.1.3.0.](./work-product-component/SeismicHorizon.1.3.0.md) Detailed changes, including **breaking changes**, can be found in the [M25 Migration Guide](../Guides/MigrationGuides/M25.0/work-product-component--SeismicHorizon.1.3.0.md).
+2. **Well**
+    1. [master-data--PlannedCementJob:1.4.0](./master-data/PlannedCementJob.1.4.0.md) was extended by `CementingFluid`
+       properties and an additional AnnularLength in
+       CementStages; [details in MigrationGuides](../Guides/MigrationGuides/M25.0/master-data--PlannedCementJob.1.3.0.md).
+    2. [work-product-component--CementJob:1.3.0](./work-product-component/CementJob.1.3.0.md) was extended with
+       additional properties and improved example values in `CementStages[].CementingFluid[].CementAdditives[]`,
+       `CementStages[].CementingFluid[]` and additional AnnularLength in
+       `CementStages[]`; [details in MigrationGuides](../Guides/MigrationGuides/M25.0/work-product-component--CementJob.1.2.0.md).
+
+
+# Milestone M25.1 Tag v0.28.1
+
+Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-2024-08-30.md).
+
+1. **Reference Values**
+    1. With M25.1 the distribution of ReferenceValueUpgradeLookUp.1 manifests (using the
+       deprecated [ReferenceValueUpgradeLookUp:1.0.0](./reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)) is stopped
+       as the record ids would conflict with the version 2.0.0. The last manifest for version 1.0.0 is published
+       with [M25.0, tag v0.28.0](https://community.opengroup.org/osdu/data/data-definitions/-/blob/v0.28.0/ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json?ref_type=tags).
+2. **Subsurface**
+   3. **Geology & Petrophysics**
+      4. `SlicklineConveyance` added as a **new** reference value for [ConveyanceMethod](reference-data/ConveyanceMethod.1.0.0.md)
+3. **Generic**
+   4. [Document.1.3.0](work-product-component/Document.1.3.0.md) was extended and several new properties added such as `RetentionPeriod`, `TableOfContents` and  `DocumentTaxonomyID`. The  previous `DocumentTypeID` property and associated PPDM governed reference values are **DEPRECATED**. A new [DocumentTaxonmy](reference-data/DocumentTaxonomy.1.0.0.md) reference-data schema and references values are added as an **OPEN** reference value list.

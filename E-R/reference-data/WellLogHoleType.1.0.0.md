@@ -146,7 +146,7 @@ Specifies the type of hole being logged in the wellbore.
 * Link to the full reference value manifest for &rarr; [WellLogHoleType](../../ReferenceValues/Manifests/reference-data/FIXED/WellLogHoleType.1.json).
 * Link to the reference value workbook for &rarr; [WellLogHoleType.1.xlsx](../../ReferenceValues/Published/WellLogHoleType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--WellLogHoleType:`|Code|Name|Alias|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellLogHoleType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |CasedHole|CasedHole|CasedHole|-|The section of the wellbore that was been lined with casing and cemented.|OSDU|Workbook ReferenceValues/Published/WellLogHoleType.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|
 |CementedHole|CementedHole|CementedHole|-|A previously drilled section that has been filled with cement slurry.|OSDU|Workbook ReferenceValues/Published/WellLogHoleType.1.xlsx; commit SHA 7ba976cd.|2024-07-17T08:46:31+00:00|

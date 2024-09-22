@@ -146,7 +146,7 @@ The airborne survey ground clearance method, for example, constant or drape.
 * Link to the full reference value manifest for &rarr; [AirborneClearanceMethod](../../ReferenceValues/Manifests/reference-data/OPEN/AirborneClearanceMethod.1.json).
 * Link to the reference value workbook for &rarr; [AirborneClearanceMethod.1.xlsx](../../ReferenceValues/Published/AirborneClearanceMethod.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--AirborneClearanceMethod:`|Code|Name|Alias|Description|ID|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--AirborneClearanceMethod:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Constant|Constant|Constant|-|Constant height relative to a datum such as mean sea level|Constant|OSDU|Workbook Published/AirborneClearanceMethod.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|
 |Drape|Drape|Drape|-|Flying height relative to the topography|Drape|OSDU|Workbook Published/AirborneClearanceMethod.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|

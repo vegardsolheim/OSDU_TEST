@@ -146,7 +146,7 @@ Provide additional details on which industrial/lab method used to conduct the sa
 * Link to the full reference value manifest for &rarr; [SamplePreparationMethod](../../ReferenceValues/Manifests/reference-data/OPEN/SamplePreparationMethod.1.json).
 * Link to the reference value workbook for &rarr; [SamplePreparationMethod.1.xlsx](../../ReferenceValues/Published/SamplePreparationMethod.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SamplePreparationMethod:`|Code|Name|Alias|Description|ID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--SamplePreparationMethod:`|Code|Name|NameAlias|Description|ID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |AcidWash|AcidWash|Acid Wash|-|The acid wash involves immersing the rock sample in a dilute acid solution, such as hydrochloric acid, to dissolve and remove soluble minerals, followed by thorough rinsing with distilled water.|AcidWash|Workbook Published/SamplePreparationMethod.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
 |AirDrying|AirDrying|Air Drying|-|The rock sample is left to air dry naturally, allowing moisture to evaporate slowly from its surface|AirDrying|Workbook Published/SamplePreparationMethod.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
