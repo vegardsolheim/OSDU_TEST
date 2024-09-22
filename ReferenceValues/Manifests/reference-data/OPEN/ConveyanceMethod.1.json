@@ -25,14 +25,14 @@
         "NameAlias": [
           {
             "AliasName": "EWL",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
           }
         ],
         "Description": "Electric Wireline conveyed (includes single and mono-strand cable)",
         "Code": "ElectricWirelineConveyed ",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ConveyanceMethod.1.0.0.xlsx; commit SHA 711e56a9.",
-        "CommitDate": "2023-03-14T11:05:40+00:00"
+        "Source": "Workbook ReferenceValues/Published/ConveyanceMethod.1.xlsx; commit SHA 5ec1e304.",
+        "CommitDate": "2024-09-10T13:29:59+00:00"
       }
     },
     {
@@ -59,14 +59,14 @@
         "NameAlias": [
           {
             "AliasName": "LWD",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
           }
         ],
         "Description": "Logging while drilling",
         "Code": "LoggingWhileDrilling",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ConveyanceMethod.1.0.0.xlsx; commit SHA 711e56a9.",
-        "CommitDate": "2023-03-14T11:05:40+00:00"
+        "Source": "Workbook ReferenceValues/Published/ConveyanceMethod.1.xlsx; commit SHA 5ec1e304.",
+        "CommitDate": "2024-09-10T13:29:59+00:00"
       }
     },
     {
@@ -93,14 +93,14 @@
         "NameAlias": [
           {
             "AliasName": "PCL",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
           }
         ],
         "Description": "Pipe conveyed logging",
         "Code": "PipeConveyedLogging",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ConveyanceMethod.1.0.0.xlsx; commit SHA 711e56a9.",
-        "CommitDate": "2023-03-14T11:05:40+00:00"
+        "Source": "Workbook ReferenceValues/Published/ConveyanceMethod.1.xlsx; commit SHA 5ec1e304.",
+        "CommitDate": "2024-09-10T13:29:59+00:00"
       }
     },
     {
@@ -127,14 +127,48 @@
         "NameAlias": [
           {
             "AliasName": "CT",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
           }
         ],
         "Description": "Coiled-Tubing conveyed",
         "Code": "CoiledTubingConveyed",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ConveyanceMethod.1.0.0.xlsx; commit SHA 711e56a9.",
-        "CommitDate": "2023-03-14T11:05:40+00:00"
+        "Source": "Workbook ReferenceValues/Published/ConveyanceMethod.1.xlsx; commit SHA 5ec1e304.",
+        "CommitDate": "2024-09-10T13:29:59+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ConveyanceMethod:SlicklineConveyed",
+      "kind": "osdu:wks:reference-data--ConveyanceMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Slickline Conveyed",
+        "NameAlias": [
+          {
+            "AliasName": "Slickline",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
+          }
+        ],
+        "Description": "A conveyance method using a thin, single-strand, non-electrical wire to lower and retrieve typically mechanical or battery-operated tools in a wellbore.",
+        "Code": "SlicklineConveyed",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/ConveyanceMethod.1.xlsx; commit SHA 5ec1e304.",
+        "CommitDate": "2024-09-10T13:29:59+00:00"
       }
     }
   ]

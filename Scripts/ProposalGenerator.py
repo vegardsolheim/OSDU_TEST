@@ -544,7 +544,7 @@ class ProposalGenerator(object):
         return result
 
     def __extract_entity_properties(self) -> dict:
-        title = Constants.kind_to_entity_name(Constants.path_to_kind(self.workbook_path))
+        title = Constants.kind_to_entity_name(Constants.path_to_kind(self.workbook_path))  # default title from file
         default_kind = 'ns:wks:<Group Type>--NoObjectName:NoVersion'
         kind = self.generated.get(Constants.X_SCHEMA_SOURCE, default_kind)
         side_car = self.generated.get(Constants.X_SIDE_CAR)

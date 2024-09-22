@@ -373,7 +373,10 @@ class CommunityRepo(object):
 
     @staticmethod
     def milestone_tag_as_float(milestone_tag: Tuple[str, str]) -> float:
-        tag = milestone_tag[1]
+        if milestone_tag[1]:
+            tag = milestone_tag[1]
+        else:  # likely no community repo clone defined, take the latest tag
+            tag = Constants.MILESTONE_NEXT_TAG
         parts = tag[1:].split('.')
         major = parts[0]
         fraction = ''.join(parts[1:])

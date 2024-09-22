@@ -11,6 +11,8 @@ A document can be any document that is required to be stored in an electronic fo
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * Supported formats: `pdf`, `csv`, `txt`, `docx`, `xlsx`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--Document:1.3.0`](Document.1.3.0.md)
+* **Migration Guide (M25.1)** [`osdu:wks:work-product-component--Document:1.2.0` &rarr; `osdu:wks:work-product-component--Document:1.3.0`](../../Guides/MigrationGuides/M25.1/work-product-component--Document.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--Document:1.1.0` &rarr; `osdu:wks:work-product-component--Document:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--Document.1.1.0.md)
 * Link to &rarr; Proposal workbook [Document.1.2.0.xlsx](../../Proposals/work-product-component/Document.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Document.1.2.0.json](../../Authoring/work-product-component/Document.1.2.0.json)
