@@ -20,6 +20,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 * Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Well Tie](../../Examples/WorkedExamples/SeismicWellTie/README.md)
 * Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality2/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
