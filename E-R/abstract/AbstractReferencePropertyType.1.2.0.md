@@ -87,7 +87,11 @@ The purpose of this schema is best understood in the context of a columnar datas
 | Included by | [ColumnBasedTableTemplate.1.0.0](../master-data/ColumnBasedTableTemplate.1.0.0.md) | Columns[] | many (as array) |  |
 | Included by | [ColumnBasedTableType.1.1.0](../reference-data/ColumnBasedTableType.1.1.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [ColumnBasedTableType.1.1.0](../reference-data/ColumnBasedTableType.1.1.0.md) | Columns[] | many (as array) |  |
+| Included by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | KeyColumns[] | many (as array) |  |
+| Included by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | Columns[] | many (as array) |  |
 | Included by | [GeoLabelType.1.0.0](../reference-data/GeoLabelType.1.0.0.md) | allOf | one |  |
+| Included by | [TabularData.1.0.0](../work-product-component/TabularData.1.0.0.md) | KeyColumns[] | many (as array) |  |
+| Included by | [TabularData.1.0.0](../work-product-component/TabularData.1.0.0.md) | Columns[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

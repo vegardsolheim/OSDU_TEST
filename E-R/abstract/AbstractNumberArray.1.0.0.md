@@ -8,7 +8,7 @@
 A schema fragment for an array of floating point numbers (IEEE 754 compatible, supporting NaN and +Infinity and -Infinity, as well as absent values (nullable floating point)".
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractNumberArray:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M25.0, tag v0.28.0
+* First deployed with milestone M25.1, tag v0.28.1
 * Link to &rarr; [Authoring Schema AbstractNumberArray.1.0.0.json](../../Authoring/abstract/AbstractNumberArray.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractNumberArray.1.0.0.json](../../Generated/abstract/AbstractNumberArray.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractNumberArray.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractNumberArray.1.0.0.json)

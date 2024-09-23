@@ -255,6 +255,7 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [StructuralOrganizationInterpretation.1.2.0](../work-product-component/StructuralOrganizationInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [SubRepresentation.1.1.0](../work-product-component/SubRepresentation.1.1.0.md) | allOf | one |  |
 | Included by | [SubRepresentation.1.2.0](../work-product-component/SubRepresentation.1.2.0.md) | allOf | one |  |
+| Included by | [TabularData.1.0.0](../work-product-component/TabularData.1.0.0.md) | allOf | one |  |
 | Included by | [TimeSeries.1.1.0](../work-product-component/TimeSeries.1.1.0.md) | allOf | one |  |
 | Included by | [TimeSeries.1.2.0](../work-product-component/TimeSeries.1.2.0.md) | allOf | one |  |
 | Included by | [TubularAssembly.1.1.0](../work-product-component/TubularAssembly.1.1.0.md) | allOf | one |  |

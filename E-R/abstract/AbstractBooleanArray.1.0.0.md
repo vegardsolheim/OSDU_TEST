@@ -8,7 +8,7 @@
 A schema fragment for an array of nullable boolean (tri-state), i.e., elements of type null or a valid true or false.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractBooleanArray:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M25.0, tag v0.28.0
+* First deployed with milestone M25.1, tag v0.28.1
 * Link to &rarr; [Authoring Schema AbstractBooleanArray.1.0.0.json](../../Authoring/abstract/AbstractBooleanArray.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractBooleanArray.1.0.0.json](../../Generated/abstract/AbstractBooleanArray.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractBooleanArray.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractBooleanArray.1.0.0.json)

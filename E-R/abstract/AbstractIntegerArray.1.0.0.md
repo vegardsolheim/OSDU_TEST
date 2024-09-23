@@ -8,7 +8,7 @@
 A schema fragment for an array of nullable integers, i.e., elements of type null or a valid integer.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractIntegerArray:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M25.0, tag v0.28.0
+* First deployed with milestone M25.1, tag v0.28.1
 * Link to &rarr; [Authoring Schema AbstractIntegerArray.1.0.0.json](../../Authoring/abstract/AbstractIntegerArray.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractIntegerArray.1.0.0.json](../../Generated/abstract/AbstractIntegerArray.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractIntegerArray.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractIntegerArray.1.0.0.json)

@@ -325,6 +325,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [File.SeismicHistogram.1.1.0](../dataset/File.SeismicHistogram.1.1.0.md) | allOf | one |  |
 | Included by | [File.SeismicLineGeometry.1.0.0](../dataset/File.SeismicLineGeometry.1.0.0.md) | allOf | one |  |
 | Included by | [File.SeismicLineGeometry.1.1.0](../dataset/File.SeismicLineGeometry.1.1.0.md) | allOf | one |  |
+| Included by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | allOf | one |  |
 | Included by | [File.WITSML.1.0.0](../dataset/File.WITSML.1.0.0.md) | allOf | one |  |
 | Included by | [File.WITSML.1.1.0](../dataset/File.WITSML.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.Bluware.OpenVDS.1.0.0](../dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) | allOf | one |  |
@@ -889,6 +890,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SurveyProgram.1.1.0](../master-data/SurveyProgram.1.1.0.md) | allOf | one |  |
 | Included by | [SurveyProgram.1.2.0](../master-data/SurveyProgram.1.2.0.md) | allOf | one |  |
 | Included by | [SurveyToolType.1.0.0](../reference-data/SurveyToolType.1.0.0.md) | allOf | one |  |
+| Included by | [TabularData.1.0.0](../work-product-component/TabularData.1.0.0.md) | allOf | one |  |
 | Included by | [TargetShape.1.0.0](../reference-data/TargetShape.1.0.0.md) | allOf | one |  |
 | Included by | [TargetType.1.0.0](../reference-data/TargetType.1.0.0.md) | allOf | one |  |
 | Included by | [TechnicalAssuranceType.1.0.0](../reference-data/TechnicalAssuranceType.1.0.0.md) | allOf | one |  |

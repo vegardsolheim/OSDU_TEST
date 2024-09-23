@@ -185,6 +185,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [StratigraphicUnitInterpretation.1.3.0](../work-product-component/StratigraphicUnitInterpretation.1.3.0.md) | allOf | one |  |
 | Included by | [StructuralOrganizationInterpretation.1.2.0](../work-product-component/StructuralOrganizationInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [SubRepresentation.1.2.0](../work-product-component/SubRepresentation.1.2.0.md) | allOf | one |  |
+| Included by | [TabularData.1.0.0](../work-product-component/TabularData.1.0.0.md) | allOf | one |  |
 | Included by | [TimeSeries.1.2.0](../work-product-component/TimeSeries.1.2.0.md) | allOf | one |  |
 | Included by | [TubularAssembly.1.3.0](../work-product-component/TubularAssembly.1.3.0.md) | allOf | one |  |
 | Included by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | allOf | one |  |

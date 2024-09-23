@@ -8,7 +8,7 @@
 A dataset record representing a column based table file, e.g., in JSON or Parquet format. The actual format is defined via data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID. Records of group-type work-product-component may refer to either an entire column based table file content or a selection, i.e., a part of the column based table. Selections are defined via zero or more conditions in data.Selections.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.ColumnBasedTable:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M25.0, tag v0.28.0
+* First deployed with milestone M25.1, tag v0.28.1
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [File.ColumnBasedTable.1.0.0.xlsx](../../Proposals/dataset/File.ColumnBasedTable.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.ColumnBasedTable.1.0.0.json](../../Authoring/dataset/File.ColumnBasedTable.1.0.0.json)
