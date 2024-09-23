@@ -26,7 +26,7 @@ skinparam class {
 }
 package "ColumnBasedTableTemplate Referenced-by View" <<rectangle>>
 {
-class "<size:16>ColumnBasedTableTemplate</size>" as ColumnBasedTableTemplate <<master-data>>
+class "<size:24>ColumnBasedTableTemplate</size>" as ColumnBasedTableTemplate <<master-data>>
 left to right direction
 class "ColumnBasedTableTemplate" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -38,13 +38,23 @@ WellboreIntervalSet  →  IntervalProperties.ColumnBasedTableTemplateID
 WellboreMarkerSet  →  MarkerProperties.ColumnBasedTableTemplateID
 }
 }
+package "dataset Entities" as Dataset <<frame>>
+{
+class "File·TabularData" <<dataset>> {
+ColumnBasedTableTemplateID
+}
+}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "ColumnBasedTable" <<work-product-component>> {
 ColumnBasedTableTemplateID
 }
+class "TabularData" <<work-product-component>> {
+ColumnBasedTableTemplateID
+}
 }
 "Abstract" -->  "ColumnBasedTableTemplate"
+"Dataset" -->  "ColumnBasedTableTemplate"
 "WorkProductComponent" -->  "ColumnBasedTableTemplate"
 abstract "AbstractCommonResources" <<Abstraction>>
 "ColumnBasedTableTemplate" -right-|>  "AbstractCommonResources"

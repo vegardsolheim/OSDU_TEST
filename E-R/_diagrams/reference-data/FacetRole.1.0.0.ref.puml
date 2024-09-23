@@ -48,8 +48,12 @@ ColumnBasedTableTemplate  →  Columns[].FacetIDs[].FacetRoleID
 ColumnBasedTableTemplate  →  KeyColumns[].FacetIDs[].FacetRoleID
 ColumnBasedTableType  →  Columns[].FacetIDs[].FacetRoleID
 ColumnBasedTableType  →  KeyColumns[].FacetIDs[].FacetRoleID
+File.TabularData  →  Columns[].FacetIDs[].FacetRoleID
+File.TabularData  →  KeyColumns[].FacetIDs[].FacetRoleID
 GenericProperty  →  FacetIDs[].FacetRoleID
 GeoLabelType  →  FacetIDs[].FacetRoleID
+TabularData  →  Columns[].FacetIDs[].FacetRoleID
+TabularData  →  KeyColumns[].FacetIDs[].FacetRoleID
 }
 }
 "Abstract" -->  "FacetRole"
