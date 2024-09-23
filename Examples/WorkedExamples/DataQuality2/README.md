@@ -574,18 +574,20 @@ following diagram:
 
 ![DataQualitySummary as Sidecar](./EntityRelationships/DataQualitySummary-Sidecar.png)
 
-The side car approach along with a deterministic reference to the side car from the original object enables a relationship without explicitly adding the reference in the original object. 
+The side car approach along with a deterministic reference to the side car from the original object enables a relationship without explicitly adding the reference in the original object.
 
 The relationship between the DataQualitySummary record and the evaluated WPC/Master Object is captured directly from the DataQualitySummary using the required EvaluatedRecordID field, and indirectly from the evaluated WPC/Master Object using a deterministically constructed DataQualitySummaryID that, although it isn't stored within the WPC/Master Object, can be dynamically constructed on the fly without requiring a search to discover it. Thus the relationship is cross-referenceable from both directions using direct navigation.   This mode of navigation between related objects avoids making schema changes on WPC/Master Objects to store references, it also avoids having to use search to discover the relationship from the child DataQualitySummary and enables direct navigation both ways, via 1) EvaluatedRecordID from the summary to evaluated record and 2) from the evaluated record via constructing the deterministic id to the summary record. See the Data Quality Summary Diagram below to further illustrate this concept.
 
 <details>
-<summary markdown="span"><code>Data Quality Summary Diagram</code> </summary>
+<summary markdown="span"><b>Data Quality Summary Diagram</b></summary>
+
 ![DataQualitySummary as a Sidecar Diagram](./EntityRelationships/SideCarApproach.jpg)
+
 </details>
 
 ### Data Quality Summary Worked Example - Well Log
 
-For our worked example we will use the Work Product Component WellLog with the following ID and Kind to construct our dynamic Data Quality Summary ID. 
+For our worked example we will use the Work Product Component WellLog with the following ID and Kind to construct our dynamic Data Quality Summary ID.
 
 WellLog
    * "id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
@@ -594,15 +596,13 @@ WellLog
 
 <summary markdown="span"><code>work-product-component--WellLog</code></summary>
 
-<OsduImportJSON>[`work-product-component-WellLog`, full record](work-product-component/WellLog.1.5.0.json)</OsduImportJSON>
+<OsduImportJSON>[`work-product-component-WellLog`, full record](work-product-component/WellLog01.json#only.id|kind|data)</OsduImportJSON>
 
 ```json
 {
   "id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
   "kind": "osdu:wks:work-product-component--WellLog:1.5.0",
-  "version": 1562066009929332,
-
- "data": {
+  "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
       "namespace:reference-data--OSDURegion:AWSEastUSA:"
@@ -616,7 +616,6 @@ WellLog
       "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
     ],
     "DDMSDatasets": [
-      "urn://wddms-3/uuid:20840361-adc0-4842-999b-5639bd07bb38",
       "eml://rddms-1/dataspace('demo/Volve')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
@@ -647,8 +646,7 @@ WellLog
         "CurveSampleTypeID": "namespace:reference-data--CurveSampleType:float:",
         "CurveDescription": "CBL Adjustment Factor, Resistivity Inversion Selection, Detector 1 Barite Constant"
       }
-    ],
-
+    ]
   }
 }
 ```
@@ -668,48 +666,67 @@ The Data Quality Summary "id": will be "namespace:work-product-component--DataQu
 
 ```json
 {
-  "id": "namespace:work-product-component--DataQualitySummary:osdu:wks:work-product-component--WellLog:1.5.0:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
-  "EvaluatedRecordID": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
-  "EvaluatedKind": "osdu:wks:work-product-component--WellLog:1.5.0",
+  "id": "namespace:work-product-component--DataQualitySummary:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
   "kind": "osdu:wks:work-product-component--DataQualitySummary:1.0.0",
-  "DataQualitySummarySet": [
-    {
-      "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:34jh45jk3hjsdfh8:",
-      "DataQualityRuleSetName": "Base line rule set",
-      "DataQualityID": "namespace:work-product-component--DataQuality:a8116688-1313-421c-9fdc-de9f75c3093c:",
-      "StartDateTime": "2023-10-26T07:15:51.518Z",
-      "TotalScore": 100,
-      "MethodID": "namespace:reference-data--QualityAssessmentMethod:AverageAssessment:",
-      "DimensionMetrics": [
-        {
-          "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
-          "Score": 100.0
-        },
-        {
-          "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
-          "Score": 100.0
-        }
-      ]
-    },
-    {
-      "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:4354knfdgdgjk3hjsdfh8:",
-      "DataQualityRuleSetName": "Gold rule set",
-      "DataQualityID": "namespace:work-product-component--DataQuality:vv34r877-1313-421c-9fdc-de9f75c3093c:",
-      "StartDateTime": "2023-10-30T07:15:51.518Z",
-      "TotalScore": 90,
-      "MethodID": "namespace:reference-data--QualityAssessmentMethod:AverageAssessment:",
-      "DimensionMetrics": [
-        {
-          "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
-          "Score": 90.0
-        },
-        {
-          "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
-          "Score": 90.0
-        }
-      ]
-    }
-  ]
+  "data": {
+    "EvaluatedRecordID": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414:",
+    "EvaluatedKind": "osdu:wks:work-product-component--WellLog:1.5.0",
+    "DataQualitySummarySet": [
+      {
+        "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:34jh45jk3hjsdfh8:",
+        "DataQualityRuleSetName": "Base line rule set",
+        "DataQualityID": "namespace:work-product-component--DataQuality:a8116688-1313-421c-9fdc-de9f75c3093c:",
+        "StartDateTime": "2023-10-26T07:15:51.518Z",
+        "TotalScore": 100,
+        "MethodID": "namespace:reference-data--QualityAssessmentMethod:AverageAssessment:",
+        "DimensionMetrics": [
+          {
+            "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
+            "Score": 100.0
+          },
+          {
+            "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+            "Score": 100.0
+          }
+        ]
+      },
+      {
+        "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:4354knfdgdgjk3hjsdfh8:",
+        "DataQualityRuleSetName": "Gold rule set",
+        "DataQualityID": "namespace:work-product-component--DataQuality:vv34r877-1313-421c-9fdc-de9f75c3093c:",
+        "StartDateTime": "2023-10-30T07:15:51.518Z",
+        "TotalScore": 90,
+        "MethodID": "namespace:reference-data--QualityAssessmentMethod:AverageAssessment:",
+        "DimensionMetrics": [
+          {
+            "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
+            "Score": 90.0
+          },
+          {
+            "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+            "Score": 90.0
+          }
+        ]
+      }
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@namespace.group"
+    ],
+    "owners": [
+      "data.default.owners@namespace.group"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "namespace-default-data-tag"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  }
 }
 
 ```
@@ -717,9 +734,9 @@ The Data Quality Summary "id": will be "namespace:work-product-component--DataQu
 </details>
 
 > * **Usage Guidelines**
->   * The Responsibility to properly create and maintain the DataQualitySummary for each record is on the creator and updater of DataQualitySummary records. It is critical that the ID's are properly constructed to ensure the DataQualitySummaryID has a deterministic ID with the infused relationship back to the parent so it can be accessed quickly if it exists. 
->   * There is only 1 DataQualitySummary per kind record, and there is an array of DataQualitySummaries contained in the DataQualitySummary. The unique key for each item in the DataQualitySummarySet is the DataQualityRuleSetID. 
->   * If you are adding additional rule sets that act on the same parent record, you will need to append your evaluation result to the DataQualitySummarySet[]. 
+>   * The Responsibility to properly create and maintain the DataQualitySummary for each record is on the creator and updater of DataQualitySummary records. It is critical that the ID's are properly constructed to ensure the DataQualitySummaryID has a deterministic ID with the infused relationship back to the parent so it can be accessed quickly if it exists.
+>   * There is only 1 DataQualitySummary per kind record, and there is an array of DataQualitySummaries contained in the DataQualitySummary. The unique key for each item in the DataQualitySummarySet is the DataQualityRuleSetID.
+>   * If you are adding additional rule sets that act on the same parent record, you will need to append your evaluation result to the DataQualitySummarySet[].
 >   * If you are updating an existing quality evaluation run, you will need to replace the record in DataQualitySummarySet[] with the latest results (Keep in mind that all the results are stored in the DataQuality objects, but you are only storing the latest and most up to date summary in the DataQualitySummary's DataQualitySummarySet)
 
 
