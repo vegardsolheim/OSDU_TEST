@@ -121,7 +121,7 @@ The principle is explained in the instance diagram below:
 ```json
 {
   "SchemaKind": "osdu:wks:content--ColumnBasedTable:1.0.0",
-  "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:ColumnBasedTableTemplateControlled:",
+  "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:AdHoc:",
   "Columns": [
     {
       "ColumnName": "RT",

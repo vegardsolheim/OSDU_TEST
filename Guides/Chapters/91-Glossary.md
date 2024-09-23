@@ -1044,6 +1044,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Seismic Line Geometry**<br>
   (OSDU entity type **File.SeismicLineGeometry** in group-type dataset) Description: _A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation._<br>
     &rarr; _OSDU types/schemas:_ [dataset--File.SeismicLineGeometry](../../E-R/dataset/File.SeismicLineGeometry.1.1.0.md)
+<a name="File-Tabular-Data"></a>
+* **File Tabular Data**<br>
+  (OSDU entity type **File.TabularData** in group-type dataset) Description: _A dataset record representing tabular data. The actual format is defined via data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID. Each data row contains all columns. Column metadata are_<br>
+    &rarr; _OSDU types/schemas:_ [dataset--File.TabularData](../../E-R/dataset/File.TabularData.1.0.0.md)
 <a name="File-WITSML"></a>
 * **File WITSML**<br>
   (OSDU entity type **File.WITSML** in group-type dataset) Description: _Schema describing a WITSML file resource._<br>
@@ -2935,6 +2939,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 
 ## T
 
+<a name="Tabular-Data"></a>
+* **Tabular Data**<br>
+  (OSDU entity type **TabularData** in group-type work-product-component) Description: _Similar to a ColumnBasedTable TabularData carry the column metadata for an associated dataset, which often follows external (non-OSDU standards) standards. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Column values are exclusively stored in the cloud dataset as dataset--File.TabularData._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--TabularData](../../E-R/work-product-component/TabularData.1.0.0.md)
 <a name="Target-Shape"></a>
 * **Target Shape**<br>
   (OSDU entity type **TargetShape** in group-type reference-data) Description: _Target shape such as point, rectangular etc._<br>
