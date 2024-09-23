@@ -525,7 +525,7 @@
     "kind": "reference-data--ConveyanceMethod:1.0.0",
     "Key": "ConveyanceMethod.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ConveyanceMethod.1.json",
-    "LastCommitDate": "2023-03-14T11:05:40+00:00"
+    "LastCommitDate": "2024-09-10T13:29:59+00:00"
   },
   {
     "kind": "Multiple kinds merged in this file",
@@ -658,6 +658,12 @@
     "Key": "DispositionType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DispositionType.1.json",
     "LastCommitDate": "2024-01-30T13:36:33+00:00"
+  },
+  {
+    "kind": "reference-data--DocumentTaxonomy:1.0.0",
+    "Key": "DocumentTaxonomy.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DocumentTaxonomy.1.json",
+    "LastCommitDate": "2024-09-13T02:18:39+00:00"
   },
   {
     "kind": "reference-data--DocumentType:1.0.1",
@@ -1485,7 +1491,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2020-09-01T12:00:00+00:00"
+    "LastCommitDate": "2024-09-13T04:07:57+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1845,13 +1851,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2024-08-29T08:08:57+00:00"
+    "LastCommitDate": "2024-09-13T03:08:05+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2024-08-29T08:08:57+00:00"
+    "LastCommitDate": "2024-09-13T03:08:05+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2595,6 +2601,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-08-29T08:08:57+00:00"
+    "LastCommitDate": "2024-09-13T03:08:05+00:00"
   }
 ]
