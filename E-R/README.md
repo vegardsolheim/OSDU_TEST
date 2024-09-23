@@ -157,7 +157,7 @@ Total number of schemas in this group-type: 1
 
 ## "dataset" Group-Type Schemas
 
-Total number of schemas in this group-type: 27
+Total number of schemas in this group-type: 28
 
 &rarr; [Usage Guide documentation for group type `dataset`, Chapter 2.3 Dataset](../Guides/Chapters/02-GroupType.md#23-dataset)
 
@@ -177,6 +177,7 @@ Total number of schemas in this group-type: 27
 * [File.PRODML.1.1.0](dataset/File.PRODML.1.1.0.md) &mdash; _A PRODML file is the expression of a PRODML Entity (Energistics industry-specific standard). PRODML is a set of standards for optimizing producing oil and gas wells, with a focus on data from the reservoir-wellbore boundary to the custody transfer point. PRODML files follow xml conventions._
 * [File.SeismicHistogram.1.1.0](dataset/File.SeismicHistogram.1.1.0.md) &mdash; _Typically an artefact of a SeismicTraceData or SeismicFieldTraceData record containing a statistical summary and one or more histograms._
 * [File.SeismicLineGeometry.1.1.0](dataset/File.SeismicLineGeometry.1.1.0.md) &mdash; _A dedicated dataset type referring to seismic 2D line geometry. The associated file format is content--TraceNavigation._
+* [File.TabularData.1.0.0](dataset/File.TabularData.1.0.0.md) &mdash; _A dataset record representing tabular data. The actual format is defined via data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID. Each data row contains all columns. Column metadata are_
 * [File.WITSML.1.1.0](dataset/File.WITSML.1.1.0.md) &mdash; _Schema describing a WITSML file resource._
 * [FileCollection.Bluware.OpenVDS.1.2.0](dataset/FileCollection.Bluware.OpenVDS.1.2.0.md) &mdash; _The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework._
 * [FileCollection.EPC.1.0.2](dataset/FileCollection.EPC.1.0.2.md) &mdash; _Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. This file collection allows to keep the EPC file with its external parts (in most cases a single HDF5 file) all together._
@@ -751,7 +752,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 77
+Total number of schemas in this group-type: 78
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -819,6 +820,7 @@ Total number of schemas in this group-type: 77
 * [StratigraphicUnitInterpretation.1.3.0](work-product-component/StratigraphicUnitInterpretation.1.3.0.md) &mdash; _One of potentially many boundary interpretations as a single consistent description of a local boundary feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members._
 * [StructuralOrganizationInterpretation.1.2.0](work-product-component/StructuralOrganizationInterpretation.1.2.0.md) &mdash; _Structural Model Interpretations related to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SubRepresentation.1.2.0](work-product-component/SubRepresentation.1.2.0.md) &mdash; _An ordered list of indexable elements and/or indexable element pairs of existing representations_
+* [TabularData.1.0.0](work-product-component/TabularData.1.0.0.md) &mdash; _Similar to a ColumnBasedTable TabularData carry the column metadata for an associated dataset, which often follows external (non-OSDU standards) standards. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Column values are exclusively stored in the cloud dataset as dataset--File.TabularData._
 * [TimeSeries.1.2.0](work-product-component/TimeSeries.1.2.0.md) &mdash; _Stores an ordered list of times, for example used for time-dependent properties (saturation) or geometries (varying reservoir geometry through time)._
 * [UnsealedSurfaceFramework.1.3.1](work-product-component/UnsealedSurfaceFramework.1.3.1.md) &mdash; _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [UnstructuredColumnLayerGridRepresentation.1.2.0](work-product-component/UnstructuredColumnLayerGridRepresentation.1.2.0.md) &mdash; _Definition of a collection of polyhedra which are only organized by column._
