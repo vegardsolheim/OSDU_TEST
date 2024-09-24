@@ -90,8 +90,13 @@
         "ColumnSeparator": {
           "type": "string",
           "title": "Column Separator",
-          "description": "If specified, a cells of a record row are separated by this character, e.g., ',' for comma separated columns.",
+          "description": "If specified, a cells of a record row are separated by this character, e.g., ',' for comma separated columns. For fixed format record rows the property is left absent or the value as empty string \"\".",
           "example": ","
+        },
+        "NumberOfRowsToSkip": {
+          "type": "integer",
+          "title": "Number of Rows to skip",
+          "description": "Sometimes the data file contains header records, which do not contain row data. NumberOfRowsToSkip avoids parsing header rows as data rows. If absent, the default value is 0."
         }
       }
     }

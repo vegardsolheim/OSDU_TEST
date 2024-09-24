@@ -127,7 +127,7 @@
             "KeyColumns": {
               "type": "array",
               "title": "Key columns",
-              "description": "A column whose values are considered as keys/indices.",
+              "description": "Column metadata: columns whose values are considered as keys/indices.",
               "items": {
                 "$ref": "../abstract/AbstractReferencePropertyType.1.2.0.json"
               }
@@ -135,7 +135,7 @@
             "Columns": {
               "type": "array",
               "title": "Common columns",
-              "description": "A common column storing values of a particular property kind.",
+              "description": "Column metadata: data columns storing values of a particular property kind.",
               "items": {
                 "$ref": "../abstract/AbstractReferencePropertyType.1.2.0.json"
               }
@@ -143,7 +143,7 @@
             "RowCount": {
               "type": "integer",
               "title": "Rowe Count",
-              "description": "The number of rows in the table.",
+              "description": "The number of rows in the table, excluding the rows to skip (NumberOfRowsToSkip).",
               "example": 5
             },
             "ColumnBasedTableTemplateID": {

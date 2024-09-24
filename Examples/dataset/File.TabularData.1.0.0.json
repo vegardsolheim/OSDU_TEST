@@ -112,6 +112,7 @@
       }
     ],
     "ColumnSeparator": ",",
+    "NumberOfRowsToSkip": 2,
     "ExtensionProperties": {}
   }
 }
