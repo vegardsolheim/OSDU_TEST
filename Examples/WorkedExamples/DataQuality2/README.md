@@ -730,6 +730,8 @@ The Data Quality Summary "id": will be "namespace:work-product-component--DataQu
 }
 
 ```
+</details>
+
 For an example, here is the DataQualityRuleSet that cooresponds with the "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff:"
 
 <details>
@@ -793,9 +795,9 @@ For an example, here is the DataQualityRuleSet that cooresponds with the "DataQu
 						"ruleName": "Required Properties Check"
 					}
 				},
+      }
     }
 	}
-}
 ```
 
 </details>
