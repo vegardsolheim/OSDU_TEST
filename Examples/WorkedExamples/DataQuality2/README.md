@@ -730,6 +730,73 @@ The Data Quality Summary "id": will be "namespace:work-product-component--DataQu
 }
 
 ```
+For an example, here is the DataQualityRuleSet that cooresponds with the "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff:"
+
+<details>
+
+<summary markdown="span"><code>work-product-component--DataQualityRuleSet</code></summary>
+
+<OsduImportJSON>[`namespace:reference-data--DataQualityRuleSet:`, full record](work-product-component/RuleSet.json)</OsduImportJSON>
+
+```json
+{
+	{
+		"id": "namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff",
+		"kind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.1",
+		"data": {
+			"Source": "Alloy",
+			"ID": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
+			"Description": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
+			"Code": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
+			"Name": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
+			"EvaluatedKind": "osdu:wks:work-product-component--WellLog:1.5.0",
+			"DataRules": [
+				{
+					"DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
+					"DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+					"ExtensionProperties": {
+						"ruleName": "Pattern Check"
+					}
+				},
+				{
+					"DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
+					"DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+					"ExtensionProperties": {
+						"ruleName": "Pattern Check"
+					}
+				},
+				{
+					"DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b:",
+					"DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+					"ExtensionProperties": {
+						"ruleName": "Natural Key Check"
+					}
+				},
+				{
+					"DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b:",
+					"DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+					"ExtensionProperties": {
+						"ruleName": "Natural Key Check"
+					}
+				},
+				{
+					"DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
+					"DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+					"ExtensionProperties": {
+						"ruleName": "Required Properties Check"
+					}
+				},
+				{
+					"DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
+					"DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+					"ExtensionProperties": {
+						"ruleName": "Required Properties Check"
+					}
+				},
+    }
+	}
+}
+```
 
 </details>
 
