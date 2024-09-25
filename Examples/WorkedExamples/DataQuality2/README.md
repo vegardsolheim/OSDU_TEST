@@ -794,7 +794,7 @@ For an example, here is the DataQualityRuleSet that cooresponds with the "DataQu
 					"ExtensionProperties": {
 						"ruleName": "Required Properties Check"
 					}
-				},
+				}
       }
     }
 	}
