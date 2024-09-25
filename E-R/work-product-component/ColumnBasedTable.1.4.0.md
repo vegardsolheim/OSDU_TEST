@@ -4,25 +4,35 @@
 
 [[_TOC_]]
 
-# TabularData [Status: Pending]
-Similar to a ColumnBasedTable TabularData carry the column metadata for an associated dataset, which often follows external (non-OSDU standards) standards. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Column values are exclusively stored in the cloud dataset as dataset--File.TabularData.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--TabularData:1.0.0`
+# ColumnBasedTable [Status: Pending]
+A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--ColumnBasedTable:1.4.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M25.1, tag v0.28.1
 * Governance Authorities: OSDU
-* Link to &rarr; Proposal workbook [TabularData.1.0.0.xlsx](../../Proposals/work-product-component/TabularData.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema TabularData.1.0.0.json](../../Authoring/work-product-component/TabularData.1.0.0.json)
-* Link to &rarr; [Generated Schema TabularData.1.0.0.json](../../Generated/work-product-component/TabularData.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource TabularData.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/TabularData.1.0.0.json)
-* Link to &rarr; [Example Record TabularData.1.0.0.json](../../Examples/work-product-component/TabularData.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* **Migration Guide (M25.1)** [`osdu:wks:work-product-component--ColumnBasedTable:1.3.0` &rarr; `osdu:wks:work-product-component--ColumnBasedTable:1.4.0`](../../Guides/MigrationGuides/M25.1/work-product-component--ColumnBasedTable.1.3.0.md)
+* Link to &rarr; Proposal workbook [ColumnBasedTable.1.4.0.xlsx](../../Proposals/work-product-component/ColumnBasedTable.1.4.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema ColumnBasedTable.1.4.0.json](../../Authoring/work-product-component/ColumnBasedTable.1.4.0.json)
+* Link to &rarr; [Generated Schema ColumnBasedTable.1.4.0.json](../../Generated/work-product-component/ColumnBasedTable.1.4.0.json)
+* Link to &rarr; [Community Schema Registration Resource ColumnBasedTable.1.4.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ColumnBasedTable.1.4.0.json)
+* Link to &rarr; [Example Record ColumnBasedTable.1.4.0.json](../../Examples/work-product-component/ColumnBasedTable.1.4.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams TabularData
+## Data Domain for work-product-component--ColumnBasedTable
+
+* Governing Domain: &rarr; [Subsurface Reservoir](../_SubDomains/Domain-Subsurface.Reservoir.md)
+* Back to [Domain overview](../Domains.md).
+* Back to [OSDU Forum Getting Started](https://osduforum.org/getting-started/osdu-data-definition-documentation).
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## Outgoing Relationships for TabularData
+# E-R Diagrams ColumnBasedTable
+
+
+## Outgoing Relationships for ColumnBasedTable
 
 <details><summary>Expand for Outgoing reference-data Relationships for included Fragments</summary>
 
@@ -35,15 +45,15 @@ Similar to a ColumnBasedTable TabularData carry the column metadata for an assoc
 
 </details>
 
-![TabularData](../_diagrams/work-product-component/TabularData.1.0.0.png)
+![ColumnBasedTable](../_diagrams/work-product-component/ColumnBasedTable.1.4.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## TabularData Referenced by other Entities
+## ColumnBasedTable Referenced by other Entities
 
-![TabularData](../_diagrams/work-product-component/TabularData.1.0.0.ref.png)
+![ColumnBasedTable](../_diagrams/work-product-component/ColumnBasedTable.1.4.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -57,14 +67,14 @@ Similar to a ColumnBasedTable TabularData carry the column metadata for an assoc
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# TabularData Properties
+# ColumnBasedTable Properties
 
-## 1. Table of TabularData System Properties (Version 1.0.0)
+## 1. Table of ColumnBasedTable System Properties (Version 1.4.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:work-product-component\-\-TabularData:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--TabularData:5456ef1c-aff9-57fd-b390-794df5054055|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:work-product-component--TabularData:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:work-product-component\-\-ColumnBasedTable:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--ColumnBasedTable:f73b9615-658b-5c25-a84e-5ad9db7fd4d7|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:work-product-component--ColumnBasedTable:1.4.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -86,7 +96,7 @@ Similar to a ColumnBasedTable TabularData carry the column metadata for an assoc
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of TabularData Data Properties, Section AbstractCommonResources
+## 2. Table of ColumnBasedTable Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -95,7 +105,7 @@ Similar to a ColumnBasedTable TabularData carry the column metadata for an assoc
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 3. Table of TabularData Data Properties, Section AbstractWPCGroupType
+## 3. Table of ColumnBasedTable Data Properties, Section AbstractWPCGroupType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -149,7 +159,7 @@ Similar to a ColumnBasedTable TabularData carry the column metadata for an assoc
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of TabularData Data Properties, Section AbstractWorkProductComponent
+## 4. Table of ColumnBasedTable Data Properties, Section AbstractWorkProductComponent
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -207,14 +217,14 @@ Similar to a ColumnBasedTable TabularData carry the column metadata for an assoc
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of TabularData Data Properties, Section IndividualProperties
+## 5. Table of ColumnBasedTable Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.MasterDataID| |string|optional|Master Data ID|The master-data record, e.g., project or survey, which provides further context to the tabular data.|<code>^[\w\-\.]+:master-data\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WorkProductComponentID| |string|optional|Work Product Component ID|The work-product-component record, e.g., activity, which provides further context to the tabular data.|<code>^[\w\-\.]+:work-product-component\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_data.KeyColumns[]_|_[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md)_|_object_|_optional_|_AbstractReferencePropertyType_|_Column metadata: columns whose values are considered as keys/indices. Fragment Description: The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.KeyColumns[]_|_[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md)_|_object_|_optional_|_AbstractReferencePropertyType_|_A column whose values are considered as keys/indices. Do not use this attribute if you want to follow a given ColumnBasedTableType. Fragment Description: The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.KeyColumns[].ValueType|[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md)|string|optional|Value Type|The type of value to expect for this reference property, either "number" (floating point number), "integer",  "string", or "boolean".|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|string|
 |data.KeyColumns[].ValueCount|[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md)|integer|optional|Value Count|The number of values in a tuple, e.g. For coordinates. The default is 1.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.KeyColumns[].UnitOfMeasureID<br> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md)|string|optional|Unit of Measure ID|Only populated of the ValueType is "number". It holds the UnitOfMeasure associated with this reference property type. It is a relationship to a UnitOfMeasure record. If the UnitQuantityID and/or PropertyType.PropertyTypeID are populated in addition to UnitOfMeasureID, the referenced records must finally share the same dimension code. See Schema Usage Guide 'Unit of Measure Foundation'.|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--UnitOfMeasure:dega:|
@@ -227,7 +237,7 @@ Similar to a ColumnBasedTable TabularData carry the column metadata for an assoc
 |data.KeyColumns[].FacetIDs[].FacetTypeID<br> &rarr; [FacetType](../reference-data/FacetType.1.0.0.md)|[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md) [AbstractFacet.1.0.0](../abstract/AbstractFacet.1.0.0.md)|string|required|Facet Type ID|FacetType: An 'enumeration' of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics).|<code>^[\w\-\.]+:reference-data\-\-FacetType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacetType](../reference-data/FacetType.1.0.0.md)|json-pointer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.KeyColumns[].FacetIDs[].FacetRoleID<br> &rarr; [FacetRole](../reference-data/FacetRole.1.1.0.md)|[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md) [AbstractFacet.1.0.0](../abstract/AbstractFacet.1.0.0.md)|string|required|Facet Role ID|Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as "maximum", "minimum" which apply to a lot of different property types.|<code>^[\w\-\.]+:reference-data\-\-FacetRole:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacetRole](../reference-data/FacetRole.1.1.0.md)|json-pointer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.KeyColumns[].ColumnName|[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md)|string|optional|Column Name|When describing a table column, e.g., in an associated dataset, this optional property allows the association of the record column definition(s) to dataset table column(s).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Dip|
-|_data.Columns[]_|_[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md)_|_object_|_optional_|_AbstractReferencePropertyType_|_Column metadata: data columns storing values of a particular property kind. Fragment Description: The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.Columns[]_|_[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md)_|_object_|_optional_|_AbstractReferencePropertyType_|_A common column storing values of a particular property kind. Do not use this attribute if you want to follow a given ColumnBasedTableType. Fragment Description: The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Columns[].ValueType|[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md)|string|optional|Value Type|The type of value to expect for this reference property, either "number" (floating point number), "integer",  "string", or "boolean".|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|string|
 |data.Columns[].ValueCount|[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md)|integer|optional|Value Count|The number of values in a tuple, e.g. For coordinates. The default is 1.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.Columns[].UnitOfMeasureID<br> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md)|string|optional|Unit of Measure ID|Only populated of the ValueType is "number". It holds the UnitOfMeasure associated with this reference property type. It is a relationship to a UnitOfMeasure record. If the UnitQuantityID and/or PropertyType.PropertyTypeID are populated in addition to UnitOfMeasureID, the referenced records must finally share the same dimension code. See Schema Usage Guide 'Unit of Measure Foundation'.|<code>^[\w\-\.]+:reference-data\-\-UnitOfMeasure:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [UnitOfMeasure](../reference-data/UnitOfMeasure.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--UnitOfMeasure:dega:|
@@ -240,13 +250,20 @@ Similar to a ColumnBasedTable TabularData carry the column metadata for an assoc
 |data.Columns[].FacetIDs[].FacetTypeID<br> &rarr; [FacetType](../reference-data/FacetType.1.0.0.md)|[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md) [AbstractFacet.1.0.0](../abstract/AbstractFacet.1.0.0.md)|string|required|Facet Type ID|FacetType: An 'enumeration' of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics).|<code>^[\w\-\.]+:reference-data\-\-FacetType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacetType](../reference-data/FacetType.1.0.0.md)|json-pointer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Columns[].FacetIDs[].FacetRoleID<br> &rarr; [FacetRole](../reference-data/FacetRole.1.1.0.md)|[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md) [AbstractFacet.1.0.0](../abstract/AbstractFacet.1.0.0.md)|string|required|Facet Role ID|Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as "maximum", "minimum" which apply to a lot of different property types.|<code>^[\w\-\.]+:reference-data\-\-FacetRole:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacetRole](../reference-data/FacetRole.1.1.0.md)|json-pointer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Columns[].ColumnName|[AbstractReferencePropertyType.1.2.0](../abstract/AbstractReferencePropertyType.1.2.0.md)|string|optional|Column Name|When describing a table column, e.g., in an associated dataset, this optional property allows the association of the record column definition(s) to dataset table column(s).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Dip|
-|data.RowCount| |integer|optional|Rowe Count|The number of rows in the table, excluding the rows to skip (NumberOfRowsToSkip).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|5|
-|data.ColumnBasedTableTemplateID<br> &rarr; [ColumnBasedTableTemplate](../master-data/ColumnBasedTableTemplate.1.0.0.md)| |string|optional|ID of the column based table template used|Optional relationship to a ColumnBasedTableTemplate record, which defines the KeyColumn and Column definitions. Some columns defined in the template may be omitted if not contained in the dataset, but the ones used must be exactly identical to the template's column definitions.|<code>^[\w\-\.]+:master-data\-\-ColumnBasedTableTemplate:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnBasedTableTemplate](../master-data/ColumnBasedTableTemplate.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ColumnSize| |integer|optional|Size of columns|The count of elements in each column, i.e. the number of rows in the ColumnBasedTable. All columns must have the same size, including placeholder values for the undefined cells identified by data.ColumnValues[].UndefinedValueRows[].|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|5|
+|_data.ColumnValues[]_| |_object_|_optional_|_Column values_|_First column values are related to first key column, second column values are related to the second key column, etc… Column values at index KeyColumns count are related to first (non key) column, Column values at index KeyColumns count + 1 are related to second (non key) column, etc... Fragment Description: Value of the column. Generally only one of the attribute should be instantiated._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.ColumnValues[].BooleanColumn[]| |boolean|optional|Boolean Column|A column of only boolean values|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[true, false, true, true, false]|
+|data.ColumnValues[].IntegerColumn[]| |integer|optional|Integer Column|A column of only integer values|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[0, 1, 2, 3, 4]|
+|data.ColumnValues[].NumberColumn[]| |number|optional|Number Column|A column of only number values|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[0.1, 2.3, 4.5, 6.7, 8.9]|
+|data.ColumnValues[].StringColumn[]| |string|optional|String Column|A column of only string values|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["foo", "bar", "foo again", "bar again", "foo bar"]|
+|data.ColumnValues[].UndefinedValueRows[]| |integer|optional|Undefined value rows|The row indexes for which the values are flagged as undefined. The first element has index 0.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[3, 4]|
+|data.ColumnBasedTableType<br> &rarr; [ColumnBasedTableType](../reference-data/ColumnBasedTableType.1.1.0.md)| |string|optional|The type of the column based table|Quickly indicate the type of the column based table (KrPc, PVT, Facies, ...) and its standard columns definition. It is supposed to be used when you don't use KeyColumns neither Columns as attributes of this WPC.|<code>^[\w\-\.]+:reference-data\-\-ColumnBasedTableType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnBasedTableType](../reference-data/ColumnBasedTableType.1.1.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ColumnBasedTableType:Facies:|
+|data.ColumnBasedTableTemplateID<br> &rarr; [ColumnBasedTableTemplate](../master-data/ColumnBasedTableTemplate.1.0.0.md)| |string|optional|ID of the column based table template used|Optional relationship to a ColumnBasedTableTemplate record, which defines the KeyColumn and Column definitions. Some columns defined in the template may be omitted if not contained in the ColumnValues, but the ones used must be exactly identical to the template's column definitions. If the ColumnBasedTableTemplateID is populated, the ColumnBasedTableType is expected to be ColumnBasedTableTemplateControlled.|<code>^[\w\-\.]+:master-data\-\-ColumnBasedTableTemplate:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ColumnBasedTableTemplate](../master-data/ColumnBasedTableTemplate.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of TabularData Data Properties, Section ExtensionProperties
+## 6. Table of ColumnBasedTable Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -255,7 +272,18 @@ Similar to a ColumnBasedTable TabularData carry the column metadata for an assoc
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# TabularData.1.0.0 Usage (Untyped References)
+# ColumnBasedTable.1.4.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [GenericProperty.1.0.0](GenericProperty.1.0.0.md) | ClassificationTableID | one |  |
+| Referred to by | [GenericProperty.1.1.0](GenericProperty.1.1.0.md) | ClassificationTableID | one |  |
+| Referred to by | [GenericProperty.1.2.0](GenericProperty.1.2.0.md) | ClassificationTableID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# ColumnBasedTable.1.4.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|

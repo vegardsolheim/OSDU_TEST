@@ -190,6 +190,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ColumnBasedTable.1.1.0](../work-product-component/ColumnBasedTable.1.1.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTable.1.2.0](../work-product-component/ColumnBasedTable.1.2.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTable.1.3.0](../work-product-component/ColumnBasedTable.1.3.0.md) | allOf | one |  |
+| Included by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableTemplate.1.0.0](../master-data/ColumnBasedTableTemplate.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTableType.1.1.0](../reference-data/ColumnBasedTableType.1.1.0.md) | allOf | one |  |
@@ -890,7 +891,6 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SurveyProgram.1.1.0](../master-data/SurveyProgram.1.1.0.md) | allOf | one |  |
 | Included by | [SurveyProgram.1.2.0](../master-data/SurveyProgram.1.2.0.md) | allOf | one |  |
 | Included by | [SurveyToolType.1.0.0](../reference-data/SurveyToolType.1.0.0.md) | allOf | one |  |
-| Included by | [TabularData.1.0.0](../work-product-component/TabularData.1.0.0.md) | allOf | one |  |
 | Included by | [TargetShape.1.0.0](../reference-data/TargetShape.1.0.0.md) | allOf | one |  |
 | Included by | [TargetType.1.0.0](../reference-data/TargetType.1.0.0.md) | allOf | one |  |
 | Included by | [TechnicalAssuranceType.1.0.0](../reference-data/TechnicalAssuranceType.1.0.0.md) | allOf | one |  |

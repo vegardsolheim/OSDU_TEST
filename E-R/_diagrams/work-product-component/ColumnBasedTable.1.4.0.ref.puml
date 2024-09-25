@@ -24,16 +24,23 @@ skinparam class {
     BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
-package "TabularData Referenced-by View" <<rectangle>>
+package "ColumnBasedTable Referenced-by View" <<rectangle>>
 {
-class "<size:16>TabularData</size>" as TabularData <<work-product-component>>
+class "<size:16>ColumnBasedTable</size>" as ColumnBasedTable <<work-product-component>>
 left to right direction
-class "TabularData" <<work-product-component>>
+class "ColumnBasedTable" <<work-product-component>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "GenericProperty" <<work-product-component>> {
+ClassificationTableID
+}
+}
+"WorkProductComponent" -->  "ColumnBasedTable"
 abstract "AbstractCommonResources" <<Abstraction>>
-"TabularData" -right-|>  "AbstractCommonResources"
+"ColumnBasedTable" -right-|>  "AbstractCommonResources"
 abstract "AbstractWPCGroupType" <<Abstraction>>
-"TabularData" -right-|>  "AbstractWPCGroupType"
+"ColumnBasedTable" -right-|>  "AbstractWPCGroupType"
 abstract "AbstractWorkProductComponent" <<Abstraction>>
-"TabularData" -right-|>  "AbstractWorkProductComponent"
+"ColumnBasedTable" -right-|>  "AbstractWorkProductComponent"
 }
 @enduml

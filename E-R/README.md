@@ -752,7 +752,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 78
+Total number of schemas in this group-type: 77
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -760,7 +760,7 @@ Total number of schemas in this group-type: 78
 * [AquiferInterpretation.1.2.0](work-product-component/AquiferInterpretation.1.2.0.md) &mdash; _An interpretation of a RockVolumeFeature as water-bearing rocks_
 * [CementJob.1.3.0](work-product-component/CementJob.1.3.0.md) &mdash; _An actual single cement job post-job report/description/summary._
 * [CollaborationProjectCollection.1.0.0](work-product-component/CollaborationProjectCollection.1.0.0.md) &mdash; _A collection of data references used in context of a CollaborationProject, often describing the content of a "system of engagement"._
-* [ColumnBasedTable.1.3.0](work-product-component/ColumnBasedTable.1.3.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
+* [ColumnBasedTable.1.4.0](work-product-component/ColumnBasedTable.1.4.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.2.0.0](work-product-component/DataQuality.2.0.0.md) &mdash; _This is used to store the result from a run of a Data Quality Metric Evaluation engine. Captures summary information, such as which rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed results may be associated with a dataset._
 * [Document.1.3.0](work-product-component/Document.1.3.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [DowntimeEvent.1.0.0](work-product-component/DowntimeEvent.1.0.0.md) &mdash; _A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event._
@@ -820,7 +820,6 @@ Total number of schemas in this group-type: 78
 * [StratigraphicUnitInterpretation.1.3.0](work-product-component/StratigraphicUnitInterpretation.1.3.0.md) &mdash; _One of potentially many boundary interpretations as a single consistent description of a local boundary feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members._
 * [StructuralOrganizationInterpretation.1.2.0](work-product-component/StructuralOrganizationInterpretation.1.2.0.md) &mdash; _Structural Model Interpretations related to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SubRepresentation.1.2.0](work-product-component/SubRepresentation.1.2.0.md) &mdash; _An ordered list of indexable elements and/or indexable element pairs of existing representations_
-* [TabularData.1.0.0](work-product-component/TabularData.1.0.0.md) &mdash; _Similar to a ColumnBasedTable TabularData carry the column metadata for an associated dataset, which often follows external (non-OSDU standards) standards. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Column values are exclusively stored in the cloud dataset as dataset--File.TabularData._
 * [TimeSeries.1.2.0](work-product-component/TimeSeries.1.2.0.md) &mdash; _Stores an ordered list of times, for example used for time-dependent properties (saturation) or geometries (varying reservoir geometry through time)._
 * [UnsealedSurfaceFramework.1.3.1](work-product-component/UnsealedSurfaceFramework.1.3.1.md) &mdash; _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [UnstructuredColumnLayerGridRepresentation.1.2.0](work-product-component/UnstructuredColumnLayerGridRepresentation.1.2.0.md) &mdash; _Definition of a collection of polyhedra which are only organized by column._

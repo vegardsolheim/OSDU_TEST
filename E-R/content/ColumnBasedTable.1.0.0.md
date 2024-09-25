@@ -9,7 +9,7 @@ Content schema for a generic, column based table.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:content--ColumnBasedTable:1.0.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M25.1, tag v0.28.1
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0`](../work-product-component/ColumnBasedTable.1.0.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.3.0`](../work-product-component/ColumnBasedTable.1.3.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0`](../work-product-component/ColumnBasedTable.1.0.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.4.0`](../work-product-component/ColumnBasedTable.1.4.0.md)
 * Link to &rarr; Proposal workbook [ColumnBasedTable.1.0.0.xlsx](../../Proposals/content/ColumnBasedTable.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnBasedTable.1.0.0.json](../../Authoring/content/ColumnBasedTable.1.0.0.json)
 * Link to &rarr; [Generated Schema ColumnBasedTable.1.0.0.json](../../Generated/content/ColumnBasedTable.1.0.0.json)

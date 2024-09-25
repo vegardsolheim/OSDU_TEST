@@ -1,6 +1,6 @@
 {
-  "id": "namespace:work-product-component--TabularData:5456ef1c-aff9-57fd-b390-794df5054055",
-  "kind": "osdu:wks:work-product-component--TabularData:1.0.0",
+  "id": "namespace:work-product-component--ColumnBasedTable:f73b9615-658b-5c25-a84e-5ad9db7fd4d7",
+  "kind": "osdu:wks:work-product-component--ColumnBasedTable:1.4.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -362,7 +362,44 @@
         "ColumnName": "Dip"
       }
     ],
-    "RowCount": 5,
+    "ColumnSize": 5,
+    "ColumnValues": [
+      {
+        "BooleanColumn": [
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "IntegerColumn": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "NumberColumn": [
+          0.1,
+          2.3,
+          4.5,
+          6.7,
+          8.9
+        ],
+        "StringColumn": [
+          "foo",
+          "bar",
+          "foo again",
+          "bar again",
+          "foo bar"
+        ],
+        "UndefinedValueRows": [
+          3,
+          4
+        ]
+      }
+    ],
+    "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:Facies:",
     "ColumnBasedTableTemplateID": "namespace:master-data--ColumnBasedTableTemplate:SomeUniqueColumnBasedTableTemplateID:",
     "ExtensionProperties": {}
   }

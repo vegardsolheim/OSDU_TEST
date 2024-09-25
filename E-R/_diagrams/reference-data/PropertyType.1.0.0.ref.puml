@@ -61,8 +61,6 @@ File.TabularData  →  KeyColumns[].PropertyType.PropertyTypeID
 GenericProperty  →  PropertyType.PropertyTypeID
 GeoLabelType  →  PropertyType.PropertyTypeID
 MarkerPropertyType  →  PropertyType.PropertyTypeID
-TabularData  →  Columns[].PropertyType.PropertyTypeID
-TabularData  →  KeyColumns[].PropertyType.PropertyTypeID
 TrajectoryStationPropertyType  →  PropertyType.PropertyTypeID
 }
 }

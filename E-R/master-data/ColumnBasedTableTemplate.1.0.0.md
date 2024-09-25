@@ -236,8 +236,8 @@ An instance of a ColumnBasedTableTemplate provides a re-usable set of column def
 | Referred to by | [AbstractColumnBasedTable.1.2.0](../abstract/AbstractColumnBasedTable.1.2.0.md) | ColumnBasedTableTemplateID | one |  |
 | Referred to by | [ColumnBasedTable.1.0.0](../content/ColumnBasedTable.1.0.0.md) | ColumnBasedTableTemplateID | one |  |
 | Referred to by | [ColumnBasedTable.1.3.0](../work-product-component/ColumnBasedTable.1.3.0.md) | ColumnBasedTableTemplateID | one |  |
+| Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | ColumnBasedTableTemplateID | one |  |
 | Referred to by | [File.TabularData.1.0.0](../dataset/File.TabularData.1.0.0.md) | ColumnBasedTableTemplateID | one |  |
-| Referred to by | [TabularData.1.0.0](../work-product-component/TabularData.1.0.0.md) | ColumnBasedTableTemplateID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -251,6 +251,7 @@ An instance of a ColumnBasedTableTemplate provides a re-usable set of column def
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.0](../abstract/AbstractWPCActivity.1.2.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.2.1](../abstract/AbstractWPCActivity.1.2.1.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [ColumnBasedTable.1.4.0](../work-product-component/ColumnBasedTable.1.4.0.md) | MasterDataID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.2.0](../work-product-component/DataQuality.1.2.0.md) | EvaluatedRecordID | one | Untyped relationship |
@@ -263,7 +264,6 @@ An instance of a ColumnBasedTableTemplate provides a re-usable set of column def
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.1.0](../work-product-component/PersistedCollection.1.1.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.2.0](../work-product-component/PersistedCollection.1.2.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [TabularData.1.0.0](../work-product-component/TabularData.1.0.0.md) | MasterDataID | one | Untyped relationship |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

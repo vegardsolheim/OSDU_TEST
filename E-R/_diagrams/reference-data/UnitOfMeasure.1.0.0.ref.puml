@@ -119,8 +119,6 @@ ColumnBasedTableType  →  KeyColumns[].UnitOfMeasureID
 File.TabularData  →  Columns[].UnitOfMeasureID
 File.TabularData  →  KeyColumns[].UnitOfMeasureID
 GeoLabelType  →  UnitOfMeasureID
-TabularData  →  Columns[].UnitOfMeasureID
-TabularData  →  KeyColumns[].UnitOfMeasureID
 }
 abstract "AbstractSpatialLocation" <<abstract>> {
 GeometricTargetSet  →  Targets[].Geometry.GeometrySections[].Location.AsIngestedCoordinates.VerticalUnitID

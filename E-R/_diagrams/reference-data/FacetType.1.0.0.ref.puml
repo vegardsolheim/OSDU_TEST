@@ -52,8 +52,6 @@ File.TabularData  →  Columns[].FacetIDs[].FacetTypeID
 File.TabularData  →  KeyColumns[].FacetIDs[].FacetTypeID
 GenericProperty  →  FacetIDs[].FacetTypeID
 GeoLabelType  →  FacetIDs[].FacetTypeID
-TabularData  →  Columns[].FacetIDs[].FacetTypeID
-TabularData  →  KeyColumns[].FacetIDs[].FacetTypeID
 }
 }
 package "reference-data Entities" as ReferenceData <<frame>>
