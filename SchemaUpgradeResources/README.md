@@ -335,7 +335,7 @@ There are 394 configurations defined.
 |[osdu:wks:work-product-component--SeismicHorizon:1.1.0](work-product-component/SeismicHorizon.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicHorizon:1.2.0](work-product-component/SeismicHorizon.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicHorizon:1.3.0](work-product-component/SeismicHorizon.1.3.0.json)|_Default_|
-|[osdu:wks:work-product-component--SeismicHorizon:2.0.0](work-product-component/SeismicHorizon.2.0.0.json)|_Default_|
+|[osdu:wks:work-product-component--SeismicHorizon:2.0.0](work-product-component/SeismicHorizon.2.0.0.json)|**Customized**|
 |[osdu:wks:work-product-component--SeismicLineGeometry:1.1.0](work-product-component/SeismicLineGeometry.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicLineGeometry:1.2.0](work-product-component/SeismicLineGeometry.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicTraceData:1.1.0](work-product-component/SeismicTraceData.1.1.0.json)|_Default_|
