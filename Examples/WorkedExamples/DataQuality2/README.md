@@ -673,7 +673,7 @@ The Data Quality Summary "id": will be "namespace:work-product-component--DataQu
     "EvaluatedKind": "osdu:wks:work-product-component--WellLog:1.5.0",
     "DataQualitySummarySet": [
       {
-        "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:34jh45jk3hjsdfh8:",
+        "DataQualityRuleSetID": "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff:",
         "DataQualityRuleSetName": "Base line rule set",
         "DataQualityID": "namespace:work-product-component--DataQuality:a8116688-1313-421c-9fdc-de9f75c3093c:",
         "StartDateTime": "2023-10-26T07:15:51.518Z",
