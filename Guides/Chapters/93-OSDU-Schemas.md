@@ -152,7 +152,7 @@ the DDMSs can return the combination of the bounded and shared contexts on queri
 **Example WellPlanningWellbore**
 
 An example side-car type documentation is given in
-[`master-data--WellPlanningWellbore`](../../E-R/master-data/WellPlanningWellbore.1.1.0.md).
+[`master-data--WellPlanningWellbore`](../../E-R/master-data/WellPlanningWellbore.1.2.0.md).
 
 The practicalities of defining side-car schemas are discussed in
 [Appendix C.3 SideCar](92-Proposals.md#appendix-c3-sidecar), the actual schema decoration is discussed below in
@@ -457,7 +457,7 @@ property name holding the relationship value.
 
 </details>
 
-For reference, here the documentation for [WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.1.0.md),
+For reference, here the documentation for [WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.2.0.md),
 which indicates the side-car status in the overview:
 
 ![SidecarDocumentationExample.png](Illustrations/90-Appendix/SidecarDocumentationExample.png)
@@ -536,7 +536,7 @@ OSDU data Definitions provides default schema upgrade configurations in the
 [SchemaUpgradeResources folder](../../SchemaUpgradeResources). Instructions are expressed as
 [JOLT operations](https://github.com/bazaarvoice/jolt#readme). The default transformation changes the record kind from
 the previous version to the next version. An expected value is added so that the data Definitions script can test that
-the values was actually transformed. Please refer to the [JOLT CheatSheet](../../SchemaUpgradeResources/CheatSheet.md) 
+the values was actually transformed. Please refer to the [JOLT CheatSheet](../../SchemaUpgradeResources/CheatSheet.md)
 for further help in context of OSDU JOLT configurations.
 
 OSDU data Definitions and Operators can augment the operations list - the JOLT operations are kept in
@@ -577,8 +577,8 @@ With milestone M19 a reference value list is introduced, which allows the defini
     service guarantees that breaking schema changes like removed properties or changes to required properties are
     rejected.
 > * Search queries should use wildcards for minor and patch version numbers.
-> * Nevertheless, platform owners/operators may want to constrain the usage of certain schema versions to achieve 
->   * homogenous record kind usage or  
+> * Nevertheless, platform owners/operators may want to constrain the usage of certain schema versions to achieve
+>   * homogenous record kind usage or
 >   * recognizing limitations or constraints by applications or services running on a given platform instance.
 
 This control is available via
@@ -596,7 +596,7 @@ owner/operator.
 ### Appendix D.6.1 Entity Schema versus Index Schema
 
 The [Indexer system service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/api.md)
-uses the schema definitions registered with the 
+uses the schema definitions registered with the
 [Schema service](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/docs/index.md)
 as the basis for the indexing schema. The index schema is not identical to the Storage record schema but a transformed
 version of the original schema. Notable differences are:
@@ -610,15 +610,15 @@ version of the original schema. Notable differences are:
 
 ### Appendix D.6.2 Index Extensibility
 
-From milestone M18 (v0.19.0) on, an index schema extension mechanism is introduced, initially as experimental feature, which has to be 
+From milestone M18 (v0.19.0) on, an index schema extension mechanism is introduced, initially as experimental feature, which has to be
 [enabled explicitly](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/PreviewFeatures.md#index-extension).
 
-Index extensibility is configurable by platform owners/operators via reference values, 
-[reference-data--IndexPropertyPathConfiguration](../../E-R/reference-data/IndexPropertyPathConfiguration.1.0.0.md). 
-The mechanism is explained with worked examples in the 
-[IndexExtensions section](../../Examples/WorkedExamples/IndexExtensions/README.md). For troubleshooting hints, please 
-refer to the 
-[Indexer Service API](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/api.md) or the dedicated section for 
+Index extensibility is configurable by platform owners/operators via reference values,
+[reference-data--IndexPropertyPathConfiguration](../../E-R/reference-data/IndexPropertyPathConfiguration.1.0.0.md).
+The mechanism is explained with worked examples in the
+[IndexExtensions section](../../Examples/WorkedExamples/IndexExtensions/README.md). For troubleshooting hints, please
+refer to the
+[Indexer Service API](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/api.md) or the dedicated section for
 [Index Augmentation](https://community.opengroup.org/osdu/platform/system/indexer-service/-/blob/master/docs/docs/IndexAugmenter.md).
 
 > **Note:**  Using regular expressions in `RelatedConditionMatches` is only supported in Milestone M21 (v0.24.*) and
@@ -630,7 +630,7 @@ Over time a large number of incremental schema versions accumulate. This growing
 resources and eventually costs. There are two opportunities for optimization:
 
 1. The rules of semantic versioning ([semver.org](https://semver.org)) adhered to in OSDU Data Definition and enforced
-   by the 
+   by the
    [OSDU Schema service](https://community.opengroup.org/osdu/platform/system/schema-service/-/tree/master/docs/docs)
    imply that the latest minor schema version in a series of minor or patch increments of the **_same_** major version
    can be used as the union of all defined properties. In minor increments no properties can be removed or change type (
