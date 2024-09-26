@@ -1,8 +1,4 @@
-{
-  "SourceKind": "osdu:wks:work-product-component--SeismicHorizon:1.3.0",
-  "TargetKind": "osdu:wks:work-product-component--SeismicHorizon:2.0.0",
-  "JoltConfigurations": [
-    {
+[{
     "operation": "remove",
     "spec": {
       "kind": "",
@@ -18,9 +14,7 @@
         "SeismicAttributes": "",
         "BinGridCoveragePercent": "",
         "Remark": "",
-        "SeismicTraceDataID": "",
-        "Role": "",
-        "Type": ""
+        "SeismicTraceDataID": ""
       }
     }
   },
@@ -28,7 +22,12 @@
     "operation": "shift",
     "spec": {
       "*": "&",
-      "#osdu:wks:work-product-component--SeismicHorizon:2\\.0\\.0": "kind"
+      "#osdu:wks:work-product-component--SeismicHorizon:2\\.0\\.0": "kind",
+      "data": {
+        "*": "data.&",
+        "Role": "data.RepresentationRole",
+        "Type": "data.RepresentationType"
+      }
     }
   },
   {
@@ -36,17 +35,10 @@
     "spec": {
       "data": {
         "DimensionMetrics[]": [],
-        "RepresentationRole": "",
-        "RepresentationType": "",
         "SeismicTraceDataIDs[]": [],
         "DomainTypeID": "",
         "SubjectiveClassificationRatingIDs[]": [],
         "Remark[]": []
       }
     }
-  }
-  ],
-  "ExpectedResults": {
-    "kind": "osdu:wks:work-product-component--SeismicHorizon:2.0.0"
-  }
-}
+  }]
