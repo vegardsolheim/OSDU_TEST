@@ -567,6 +567,8 @@ The activity record can also capture engine run specific parameters as shown in 
 
 # DataQualitySummary
 
+## Navigation Evaluated Object ↔︎ DataQualitySummary
+
 [DataQualitySummary](../../../E-R/work-product-component/DataQualitySummary.1.0.0.md) records are expected to be 1:1
 sidecar records to the evaluated object record (the motorbike). It is important to be able to navigate the relationship
 in both directions. This is achieved by using deterministic record ids for the DataQualitySummary as demonstrated in the
@@ -585,13 +587,16 @@ The relationship between the DataQualitySummary record and the evaluated WPC/Mas
 
 </details>
 
-### Data Quality Summary Worked Example - Well Log
+## Data Quality Summary Worked Example - Well Log
 
-For our worked example we will use the Work Product Component WellLog with the following ID and Kind to construct our dynamic Data Quality Summary ID.
+For our worked example we will use the Work Product Component WellLog with the following ID to construct our
+dynamic Data Quality Summary `id`.
 
-WellLog
-   * "id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
-   * "kind": "osdu:wks:work-product-component--WellLog:1.5.0"
+```text
+WellLog "id":            "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414"
+DataQualitySummary "id": "namespace:work-product-component--DataQualitySummary:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414"
+```
+
 <details>
 
 <summary markdown="span"><code>work-product-component--WellLog</code></summary>
@@ -653,10 +658,11 @@ WellLog
 
 </details>
 
-The Data Quality Summary "id": will be "namespace:work-product-component--DataQualitySummary:" with the appended kind and parent object ID, in this case for the WellLog record.
-  * "id": "namespace:work-product-component--DataQualitySummary:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414"
-  * "kind": "osdu:wks:work-product-component--DataQualitySummary:1.0.0"
-  * "EvaluatedRecordID": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414:"
+The DataQualitySummary record `id` will be `namespace:work-product-component--DataQualitySummary:` with the evaluated object `id` (with `namespace:` (=partition-id) removed), in this case for the WellLog record.
+```text
+"id": "namespace:work-product-component--DataQualitySummary:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414"
+"EvaluatedRecordID": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414:"
+```
 
 <details>
 
@@ -673,8 +679,8 @@ The Data Quality Summary "id": will be "namespace:work-product-component--DataQu
     "EvaluatedKind": "osdu:wks:work-product-component--WellLog:1.5.0",
     "DataQualitySummarySet": [
       {
-        "DataQualityRuleSetID": "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff:",
-        "DataQualityRuleSetName": "Base line rule set",
+        "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff:",
+        "DataQualityRuleSetName": "Base line RuleSet for WellLog",
         "DataQualityID": "namespace:work-product-component--DataQuality:a8116688-1313-421c-9fdc-de9f75c3093c:",
         "StartDateTime": "2023-10-26T07:15:51.518Z",
         "TotalScore": 100,
@@ -692,8 +698,8 @@ The Data Quality Summary "id": will be "namespace:work-product-component--DataQu
       },
       {
         "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:4354knfdgdgjk3hjsdfh8:",
-        "DataQualityRuleSetName": "Gold rule set",
-        "DataQualityID": "namespace:work-product-component--DataQuality:vv34r877-1313-421c-9fdc-de9f75c3093c:",
+        "DataQualityRuleSetName": "Gold RuleSet for WellLog",
+        "DataQualityID": "namespace:work-product-component--DataQuality:2d042b28-21b9-4eee-9d8e-42f800f6a627:",
         "StartDateTime": "2023-10-30T07:15:51.518Z",
         "TotalScore": 90,
         "MethodID": "namespace:reference-data--QualityAssessmentMethod:AverageAssessment:",
@@ -732,78 +738,130 @@ The Data Quality Summary "id": will be "namespace:work-product-component--DataQu
 ```
 </details>
 
-For an example, here is the DataQualityRuleSet that cooresponds with the "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff:"
+For an example, here is the DataQualityRuleSet that corresponds with the "DataQualityRuleSetID":
+"namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff:"
 
 <details>
 
-<summary markdown="span"><code>work-product-component--DataQualityRuleSet</code></summary>
+<summary markdown="span"><code>reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff</code></summary>
 
-<OsduImportJSON>[`namespace:reference-data--DataQualityRuleSet:`, full record](work-product-component/RuleSet.json)</OsduImportJSON>
+<OsduImportJSON>[`reference-data--DataQualityRuleSet`, full record](reference-data/WellLog-RuleSet.json)</OsduImportJSON>
 
 ```json
 {
-	{
-		"id": "namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff",
-		"kind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.1",
-		"data": {
-			"Source": "Alloy",
-			"ID": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
-			"Description": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
-			"Code": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
-			"Name": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
-			"EvaluatedKind": "osdu:wks:work-product-component--WellLog:1.5.0",
-			"DataRules": [
-				{
-					"DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
-					"DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
-					"ExtensionProperties": {
-						"ruleName": "Pattern Check"
-					}
-				},
-				{
-					"DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
-					"DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
-					"ExtensionProperties": {
-						"ruleName": "Pattern Check"
-					}
-				},
-				{
-					"DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b:",
-					"DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
-					"ExtensionProperties": {
-						"ruleName": "Natural Key Check"
-					}
-				},
-				{
-					"DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b:",
-					"DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
-					"ExtensionProperties": {
-						"ruleName": "Natural Key Check"
-					}
-				},
-				{
-					"DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
-					"DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
-					"ExtensionProperties": {
-						"ruleName": "Required Properties Check"
-					}
-				},
-				{
-					"DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
-					"DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
-					"ExtensionProperties": {
-						"ruleName": "Required Properties Check"
-					}
-				}
+  "id": "namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff",
+  "kind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.1",
+  "data": {
+    "Source": "Alloy",
+    "ID": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
+    "Description": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
+    "Code": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
+    "Name": "Base line RuleSet for WellLog",
+    "EvaluatedKind": "osdu:wks:work-product-component--WellLog:1.5.0",
+    "DataRules": [
+      {
+        "DataRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:"
+      },
+      {
+        "DataRuleID": "namespace:reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:"
+      },
+      {
+        "DataRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:"
+      }
+    ],
+    "ExtensionProperties": {
+      "RuleNames": [
+        {
+          "DataRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
+          "RuleName": "Pattern Check"
+        },
+        {
+          "DataRuleID": "namespace:reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b:",
+          "RuleName": "Natural Key Check"
+        },
+        {
+          "DataRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
+          "RuleName": "Required Properties Check"
+        }
       ]
     }
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@namespace.group"
+    ],
+    "owners": [
+      "data.default.owners@namespace.group"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "namespace-default-data-tag"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
   }
+}
+
+```
+
+</details>
+
+This DataQualityRuleSet, in turn refers to three individual rules. The example is presented as a reference value manifest. The individual rules are:
+
+<details>
+
+<summary markdown="span"><code>reference-data--DataQualityRule:6c6962-5061747465726e20436865636b</code></summary>
+
+<OsduImportJSON>[DataQualityRule Manifest, full record](reference-data/WellLog-Rules.json#only:ReferenceData[0])</OsduImportJSON>
+
+```json
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "data": {},
+  "only:ReferenceData": {}
+}
+```
+
+</details>
+<details>
+
+<summary markdown="span"><code>reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b</code></summary>
+
+<OsduImportJSON>[DataQualityRule Manifest, full record](reference-data/WellLog-Rules.json#only:ReferenceData[1])</OsduImportJSON>
+
+```json
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "data": {},
+  "only:ReferenceData": {}
+}
+```
+
+</details>
+<details>
+
+<summary markdown="span"><code>reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573</code></summary>
+
+<OsduImportJSON>[DataQualityRule Manifest, full record](reference-data/WellLog-Rules.json#only:ReferenceData[2])</OsduImportJSON>
+
+```json
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "data": {},
+  "only:ReferenceData": {}
 }
 ```
 
 </details>
 
-> * **Usage Guidelines**
+
+## `DataQualitySummary` Usage Guidelines
 >   * The Responsibility to properly create and maintain the DataQualitySummary for each record is on the creator and updater of DataQualitySummary records. It is critical that the ID's are properly constructed to ensure the DataQualitySummaryID has a deterministic ID with the infused relationship back to the parent so it can be accessed quickly if it exists.
 >   * There is only 1 DataQualitySummary per kind record, and there is an array of DataQualitySummaries contained in the DataQualitySummary. The unique key for each item in the DataQualitySummarySet is the DataQualityRuleSetID.
 >   * If you are adding additional rule sets that act on the same parent record, you will need to append your evaluation result to the DataQualitySummarySet[].
