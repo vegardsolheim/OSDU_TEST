@@ -812,19 +812,48 @@ For an example, here is the DataQualityRuleSet that corresponds with the "DataQu
 
 </details>
 
-This DataQualityRuleSet, in turn refers to three individual rules. The example is presented as a reference value manifest. The individual rules are:
+This DataQualityRuleSet, in turn refers to three individual rules. The example is presented as a reference value
+manifest. The individual rules are:
 
 <details>
 
 <summary markdown="span"><code>reference-data--DataQualityRule:6c6962-5061747465726e20436865636b</code></summary>
 
-<OsduImportJSON>[DataQualityRule Manifest, full record](reference-data/WellLog-Rules.json#only:ReferenceData[0])</OsduImportJSON>
+<OsduImportJSON>[DataQualityRule Manifest, full record](reference-data/WellLog-Rules.json#only.ReferenceData[0])</OsduImportJSON>
 
 ```json
 {
-  "kind": "osdu:wks:Manifest:1.0.0",
-  "data": {},
-  "only:ReferenceData": {}
+  "ReferenceData": [
+    {
+      "id": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "data": {
+        "Source": "Alloy",
+        "AttributionAuthority": "Alloy",
+        "ID": "Pattern Check",
+        "Code": "Pattern Check",
+        "DataRuleStatement": "Pattern Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:"
+      },
+      "acl": {
+        "viewers": [
+          "data.default.viewers@namespace.group"
+        ],
+        "owners": [
+          "data.default.owners@namespace.group"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "namespace-demo-legaltag"
+        ],
+        "otherRelevantDataCountries": [
+          "US"
+        ],
+        "status": "compliant"
+      }
+    }
+  ]
 }
 ```
 
@@ -833,13 +862,41 @@ This DataQualityRuleSet, in turn refers to three individual rules. The example i
 
 <summary markdown="span"><code>reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b</code></summary>
 
-<OsduImportJSON>[DataQualityRule Manifest, full record](reference-data/WellLog-Rules.json#only:ReferenceData[1])</OsduImportJSON>
+<OsduImportJSON>[DataQualityRule Manifest, full record](reference-data/WellLog-Rules.json#only.ReferenceData[1])</OsduImportJSON>
 
 ```json
 {
-  "kind": "osdu:wks:Manifest:1.0.0",
-  "data": {},
-  "only:ReferenceData": {}
+  "ReferenceData": [
+    {
+      "id": "namespace:reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "data": {
+        "Source": "Alloy",
+        "AttributionAuthority": "Alloy",
+        "ID": "Natural Key Check",
+        "Code": "Natural Key Check",
+        "DataRuleStatement": "Natural Key Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Uniqueness:"
+      },
+      "acl": {
+        "viewers": [
+          "data.default.viewers@namespace.group"
+        ],
+        "owners": [
+          "data.default.owners@namespace.group"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "namespace-demo-legaltag"
+        ],
+        "otherRelevantDataCountries": [
+          "US"
+        ],
+        "status": "compliant"
+      }
+    }
+  ]
 }
 ```
 
@@ -848,13 +905,41 @@ This DataQualityRuleSet, in turn refers to three individual rules. The example i
 
 <summary markdown="span"><code>reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573</code></summary>
 
-<OsduImportJSON>[DataQualityRule Manifest, full record](reference-data/WellLog-Rules.json#only:ReferenceData[2])</OsduImportJSON>
+<OsduImportJSON>[DataQualityRule Manifest, full record](reference-data/WellLog-Rules.json#only.ReferenceData[2])</OsduImportJSON>
 
 ```json
 {
-  "kind": "osdu:wks:Manifest:1.0.0",
-  "data": {},
-  "only:ReferenceData": {}
+  "ReferenceData": [
+    {
+      "id": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "data": {
+        "Source": "Alloy",
+        "AttributionAuthority": "Alloy",
+        "ID": "Required Properties Check",
+        "Code": "Required Properties Check",
+        "DataRuleStatement": "Required Properties Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:"
+      },
+      "acl": {
+        "viewers": [
+          "data.default.viewers@namespace.group"
+        ],
+        "owners": [
+          "data.default.owners@namespace.group"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "namespace-demo-legaltag"
+        ],
+        "otherRelevantDataCountries": [
+          "US"
+        ],
+        "status": "compliant"
+      }
+    }
+  ]
 }
 ```
 
