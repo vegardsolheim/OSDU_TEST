@@ -2117,7 +2117,7 @@ Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-20
        as the record ids would conflict with the version 2.0.0. The last manifest for version 1.0.0 is published
        with [M25.0, tag v0.28.0](https://community.opengroup.org/osdu/data/data-definitions/-/blob/v0.28.0/ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json?ref_type=tags).
     2. the new [DocumentTaxonomy](reference-data/DocumentTaxonomy.1.0.0.md) provides the new document classification 
-       scheme in conjunction with [Document:1.0.3](work-product-component/Document.1.3.0.md), see below.
+       scheme in conjunction with [Document:1.3.0](work-product-component/Document.1.3.0.md), see below.
 2. **Subsurface**
    1. **Geology & Petrophysics**
       1. `SlicklineConveyance` added as a **new** reference value for [ConveyanceMethod](reference-data/ConveyanceMethod.1.0.0.md)
