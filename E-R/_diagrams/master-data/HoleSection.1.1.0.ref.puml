@@ -48,6 +48,7 @@ HoleSectionId
 }
 class "WellPlanningWellbore" <<master-data>> {
 HoleSectionID
+PlannedHoleSections[]
 }
 class "WellboreArchitecture" <<master-data>> {
 HoleSectionIDs[]
