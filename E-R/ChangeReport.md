@@ -2119,5 +2119,7 @@ Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-20
 2. **Subsurface**
    3. **Geology & Petrophysics**
       4. `SlicklineConveyance` added as a **new** reference value for [ConveyanceMethod](reference-data/ConveyanceMethod.1.0.0.md)
+   5. **Geophysics**
+      6. Schema upgrade resource provided for the [SeismicHorizon.1.3.0](work-product-component/SeismicHorizon.1.3.0.md) to [SeismicHorizon.2.0.0](work-product-component/SeismicHorizon.2.0.0.md) migration with the [SeismicHorizon.2.0.0 jolt specification](../SchemaUpgradeResources/work-product-component/SeismicHorizon.2.0.0.json).
 3. **Generic**
    4. [Document.1.3.0](work-product-component/Document.1.3.0.md) was extended and several new properties added such as `RetentionPeriod`, `TableOfContents` and  `DocumentTaxonomyID`. The  previous `DocumentTypeID` property and associated PPDM governed reference values are **DEPRECATED**. A new [DocumentTaxonmy](reference-data/DocumentTaxonomy.1.0.0.md) reference-data schema and references values are added as an **OPEN** reference value list.
