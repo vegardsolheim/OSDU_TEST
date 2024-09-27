@@ -170,7 +170,7 @@ The diagram above tells multiple stories:
        appropriate work-product-component business object placeholders. Details can be captured by an
        [Activity](../../E-R/work-product-component/Activity.1.4.0.md) record.
     2. Paper prints and maps become discoverable as, e.g., generic
-       [work-product-component--Document](../../E-R/work-product-component/Document.1.2.0.md) records.
+       [work-product-component--Document](../../E-R/work-product-component/Document.1.3.0.md) records.
     3. Other physical media may be further classified into, e.g.,
        [work-product-component--Document--WellLog](../../E-R/work-product-component/WellLog.1.5.0.md) if the tape
        cassette is known to contain a LAS file, or, work-product-component--SeismicTraceData if the tape reels contain

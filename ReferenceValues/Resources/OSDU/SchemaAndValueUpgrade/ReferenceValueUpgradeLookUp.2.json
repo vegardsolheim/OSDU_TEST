@@ -2939,6 +2939,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--WellPlanningWellbore:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--WellSiteStructure:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -6610,6 +6618,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--WellPlanningWellbore:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--WellSiteStructure:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -10061,6 +10077,14 @@
         }
       ],
       "osdu:wks:master-data--WellPlanningWellbore:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--WellPlanningWellbore:1.2.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -13721,6 +13745,14 @@
         }
       ],
       "osdu:wks:master-data--WellPlanningWellbore:1.1.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--WellPlanningWellbore:1.2.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -19437,6 +19469,14 @@
         }
       ],
       "osdu:wks:master-data--WellPlanningWellbore:1.1.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--WellPlanningWellbore:1.2.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -27517,6 +27557,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--WellPlanningWellbore:1.2.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--WellSiteStructure:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -35581,6 +35629,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--WellPlanningWellbore:1.2.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--WellSiteStructure:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -43135,6 +43191,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--WellPlanningWellbore:1.2.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--WellSiteStructure:1.0.0": [
         {
           "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
@@ -43979,6 +44043,14 @@
         }
       ],
       "osdu:wks:master-data--WellPlanningWellbore:1.1.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--WellPlanningWellbore:1.2.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
           "SearchModeIDs": [

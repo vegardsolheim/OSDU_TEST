@@ -350,6 +350,7 @@
   "osdu:wks:master-data--WellPlanningWell:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--WellPlanningWellbore:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--WellPlanningWellbore:1.1.0": "PUBLISHED",
+  "osdu:wks:master-data--WellPlanningWellbore:1.2.0": "PUBLISHED",
   "osdu:wks:master-data--WellSiteStructure:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--Wellbore:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--Wellbore:1.1.0": "PUBLISHED",

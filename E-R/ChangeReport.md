@@ -2121,6 +2121,8 @@ Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-20
 2. **Subsurface**
    1. **Geology & Petrophysics**
       1. `SlicklineConveyance` added as a **new** reference value for [ConveyanceMethod](reference-data/ConveyanceMethod.1.0.0.md)
+   2. **Geophysics**
+      1. Schema upgrade resource provided for the [SeismicHorizon.1.3.0](work-product-component/SeismicHorizon.1.3.0.md) to [SeismicHorizon.2.0.0](work-product-component/SeismicHorizon.2.0.0.md) migration with the [SeismicHorizon.2.0.0 jolt specification](../SchemaUpgradeResources/work-product-component/SeismicHorizon.2.0.0.json).
 3. **Generic**
     1. **[Document.1.3.0](work-product-component/Document.1.3.0.md)** was extended and several new properties added such
        as `RetentionPeriod`, `TableOfContents` and  `DocumentTaxonomyID`. The previous `DocumentTypeID` property and
@@ -2134,3 +2136,8 @@ Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-20
        different [DataQualityRuleSets](../Examples/WorkedExamples/DataQuality2/README.md#5-dataqualityruleset-with-9-different-data-quality-rules),
        potentially performed by different data quality engines.
        A [worked example is provided](../Examples/WorkedExamples/DataQuality2/README.md#dataqualitysummary).
+4. **Well**
+    1. **Well Plan**
+        1. [master-data--WellPlanningWellbore:1.2.0](./master-data/WellPlanningWellbore.1.2.0.md) now contains an
+           optional list of `PlannedHoleSections` and an improved description;
+           see [details](../Guides/MigrationGuides/M25.1/master-data--WellPlanningWellbore.1.1.0.md).

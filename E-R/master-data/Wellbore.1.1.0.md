@@ -464,6 +464,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [WellPlanningWellbore.1.2.0](WellPlanningWellbore.1.2.0.md) | WellboreID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
