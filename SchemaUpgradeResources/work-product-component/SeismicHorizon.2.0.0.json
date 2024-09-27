@@ -7,7 +7,6 @@
       "spec": {
         "kind": "",
         "data": {
-          "SeismicDomainTypeID": "",
           "SeismicDomainUOM": "",
           "VerticalDatumOffset": "",
           "VerticalMeasurementTypeID": "",
@@ -30,7 +29,12 @@
         "data": {
           "*": "data.&",
           "Role": "data.RepresentationRole",
-          "Type": "data.RepresentationType"
+          "Type": "data.RepresentationType",
+          "SeismicDomainTypeID": {
+          "namespace:reference-data--SeismicDomainType:Time:": { "#namespace:reference-data--DomainType:Time:": "data.DomainTypeID" },
+          "namespace:reference-data--SeismicDomainType:Mixed:": { "#namespace:reference-data--DomainType:Mixed:": "data.DomainTypeID" },
+          "namespace:reference-data--SeismicDomainType:Depth:": { "#namespace:reference-data--DomainType:Depth:": "data.DomainTypeID" }
+        }
         }
       }
     },
@@ -45,26 +49,7 @@
           "Remark[]": []
         }
       }
-    },
-    {
-    "operation": "transform.ReferenceValueUpdate",
-    "spec": {
-      "lookup": [
-        {
-          "replace": "namespace:reference-data--SeismicDomainType:Time:",
-          "value": "namespace:reference-data--DomainType:Time:"
-        },
-        {
-          "replace": "namespace:reference-data--SeismicDomainType:Mixed:",
-          "value": "namespace:reference-data--DomainType:Mixed:"
-        },
-                {
-          "replace": "namespace:reference-data--SeismicDomainType:Depth:",
-          "value": "namespace:reference-data--DomainType:Depth:"
-        }
-      ]
     }
-  }
 
     ]
   ,
