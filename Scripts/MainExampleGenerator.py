@@ -172,8 +172,9 @@ class MainExampleGenerator(object):
 
     def validate(self, record_path: str):
         self.__errors = len(Logger.ERRORS)
+        context = Utility.get_relative_path(record_path, Constants.SCHEMA_ROOT)
         record = Utility.load_json(record_path)
-        self.__validate_one_json_record(record)
+        self.__validate_one_json_record(record, context=context)
 
     @property
     def had_validation_errors(self) -> bool:
@@ -205,14 +206,14 @@ class MainExampleGenerator(object):
                 msg = 'Error: invalid kind format, must be {namespace}:{context}:{entity}:{semantic-version}'
                 Logger.log_error_or_warning(msg)
 
-    def __validate_one_json_record(self, record: dict):
+    def __validate_one_json_record(self, record: dict, context=''):
         kind = EntityDependencies.determine_kind_from_json_record(record)
         if kind is None:
             Logger.log_error_or_warning('Error: kind not found in record.')
             return
-        path = self.__get_schema_path(kind)
-        if path is not None:
-            self.__validate_one(path, record)
+        Schema_path = self.__get_schema_path(kind)
+        if Schema_path is not None:
+            self.__validate_one(Schema_path, record, context=context)
         else:
             self.__log_resolution_error_for_kind(kind)
 
@@ -224,25 +225,26 @@ class MainExampleGenerator(object):
         MainExampleGenerator.RECORD_IN_CONTEXT = arguments.v
         return record if isinstance(record, list) else [record]
 
-    def __validate_one(self, path: str, record):
-        scs = SelfContainedSchema(Utility.load_json(path), {})
+    def __validate_one(self, schema_path: str, record, context=''):
+        scs = SelfContainedSchema(Utility.load_json(schema_path), {})
+        context = MainExampleGenerator.RECORD_IN_CONTEXT if not context else context
         schema = scs.create()
         record = self.__replace_curly_variables(record)
         self.__handle_surrogate_keys_dict(record)
         self.__match_generic_kind(schema, record)
         validator = ExampleValidator(schema, record, suppress_known_errors=self.__suppress_known_errors,
-                                     context=MainExampleGenerator.RECORD_IN_CONTEXT)
-        if validator.validate():
+                                     context=context)
+        if validator.validate(context=context):
             kind = EntityDependencies.determine_kind_from_json_record(record)
             kind = kind or ''
             if 'wks:Manifest' in kind:
                 print('Manifest schema validation passed, analysing manifest components.')
                 self.__validate_manifest(record)
             else:
-                self.__scan_for_gratuitous_properties(validator, schema, record, path)
-
+                self.__scan_for_gratuitous_properties(validator, schema, record, schema_path)
         else:
-            msg = f"Error in {path}; record id: {record.get(Constants.SYS_ID, 'No id found')}"
+            rel_path = Utility.get_relative_path(schema_path, Constants.SCHEMA_ROOT)
+            msg = f"Error validating schema {rel_path}; record id: {record.get(Constants.SYS_ID, 'No id found')}"
             Logger.log_error_or_warning(msg)
 
     @staticmethod

@@ -7,7 +7,7 @@ from Scripts.Utility import Utility
 
 
 class ExampleValidator(object):
-    __KNOWN_ERRORS = [ # __KNOWN_ERRORS are tuples of record_path and startswith error message
+    __KNOWN_ERRORS = [  # __KNOWN_ERRORS are tuples of record_path and startswith error message
         ("data.TubularComponentMaterialTypeID", "'namespace:reference-data--MaterialType:Water:' does not match"),
         ("data.SurveyToolTypeID", "'Example Type of the Survey Tool' does not match")
     ]
@@ -25,9 +25,10 @@ class ExampleValidator(object):
         self.__suppress_known_errors = suppress_known_errors
         self.__scan_for_geo_json_extensions(self.record)
 
-    def validate(self) -> bool:
+    def validate(self, context='') -> bool:
         validator = jsonschema.Draft7Validator(self.schema)
         messages = []
+        self.__context = context
         for err in validator.iter_errors(self.record):
             self.__process_error(err, messages)
         for kind, fragments in self.__fragments.items():
@@ -60,7 +61,7 @@ class ExampleValidator(object):
 
     def __scan_for_geo_json_extensions(self, item):
         if isinstance(item, dict):
-            for k,v in item.items():
+            for k, v in item.items():
                 if k == Constants.TYPE and v in self.__GJ_FEATURES:
                     self.__fish_geo_json_properties(item)
                 else:
