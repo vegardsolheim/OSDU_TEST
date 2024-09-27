@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--Document:Falcon_SurveyAcquisitionReport_NT-P66",
-  "kind": "osdu:wks:work-product-component--Document:1.2.0",
+  "kind": "osdu:wks:work-product-component--Document:1.3.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

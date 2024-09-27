@@ -120,7 +120,7 @@ analysis of a set of gathers would show a direct lineage to the Gathers object. 
 lineage to the `VelocityModeling` object used for migration.
 
 Files like 2D or 3D navigation, reports, observer notes, etc. can be loaded as
-[documents](../../E-R/work-product-component/Document.1.2.0.md) and related to the Acquisition project using Lineage
+[documents](../../E-R/work-product-component/Document.1.3.0.md) and related to the Acquisition project using Lineage
 Assertion. <a name="figure-2"></a>
 
 ![Figure2NotionalLine.png](Illustrations/09/Figure2NotionalLine.png)
