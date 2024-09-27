@@ -44,7 +44,6 @@
         "data": {
           "DimensionMetrics[]": [],
           "SeismicTraceDataIDs[]": [],
-          "DomainTypeID": "",
           "SubjectiveClassificationRatingIDs[]": [],
           "Remark[]": []
         }
