@@ -2129,6 +2129,13 @@ Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-20
        associated PPDM governed reference values are **DEPRECATED**. A new
        [DocumentTaxonomy](reference-data/DocumentTaxonomy.1.0.0.md) reference-data schema and references values are
        added as an **OPEN** reference value list.
+    2. **Data Quality**<br>A new entity [DataQualitySummary](./work-product-component/DataQualitySummary.1.0.0.md) is
+       introduced, which acts as a single, unique sidecar record to the evaluated record (using a deterministic id). The
+       summary aggregates the essential results of multiple
+       [DataQuality](../Examples/WorkedExamples/DataQuality2/README.md#dataquality) analyses based on
+       different [DataQualityRuleSets](../Examples/WorkedExamples/DataQuality2/README.md#5-dataqualityruleset-with-9-different-data-quality-rules),
+       potentially performed by different data quality engines.
+       A [worked example is provided](../Examples/WorkedExamples/DataQuality2/README.md#dataqualitysummary).
 4. **Well**
     1. **Well Plan**
         1. [master-data--WellPlanningWellbore:1.2.0](./master-data/WellPlanningWellbore.1.2.0.md) now contains an

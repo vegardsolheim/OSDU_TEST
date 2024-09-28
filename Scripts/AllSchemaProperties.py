@@ -94,6 +94,10 @@ class AllSchemaProperties(object):
                     'Wgs84Coordinates.features[].properties' in prefix or \
                     'AsIngestedCoordinates.features[].properties' in prefix:
                 return
+            if Constants.EXTENSION_PROPERTIES in prefix:  # check embedded ExtensionProperties in other places.
+                ext_prp = prefix[:prefix.index(Constants.EXTENSION_PROPERTIES) + len(Constants.EXTENSION_PROPERTIES)]
+                if ext_prp in self.all_properties:
+                    return
             for dictionary in self.all_dictionaries:
                 if prefix.startswith(dictionary):
                     return

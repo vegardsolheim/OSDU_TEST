@@ -564,3 +564,710 @@ The activity record can also capture engine run specific parameters as shown in 
 [Back to TOC](#TOC)
 
 ---
+
+# DataQualitySummary
+
+## Navigation Evaluated Object ↔︎ DataQualitySummary
+
+[DataQualitySummary](../../../E-R/work-product-component/DataQualitySummary.1.0.0.md) records are expected to be 1:1
+sidecar records to the evaluated object record (the motorbike). It is important to be able to navigate the relationship
+in both directions. This is achieved by using deterministic record ids for the DataQualitySummary as demonstrated in the
+following diagram:
+
+![DataQualitySummary as Sidecar](./EntityRelationships/DataQualitySummary-Sidecar.png)
+
+The side car approach along with a deterministic reference to the side car from the original object enables a relationship without explicitly adding the reference in the original object.
+
+The relationship between the DataQualitySummary record and the evaluated WPC/Master Object is captured directly from the DataQualitySummary using the required EvaluatedRecordID field, and indirectly from the evaluated WPC/Master Object using a deterministically constructed DataQualitySummaryID that, although it isn't stored within the WPC/Master Object, can be dynamically constructed on the fly without requiring a search to discover it. Thus the relationship is cross-referenceable from both directions using direct navigation.   This mode of navigation between related objects avoids making schema changes on WPC/Master Objects to store references, it also avoids having to use search to discover the relationship from the child DataQualitySummary and enables direct navigation both ways, via 1) EvaluatedRecordID from the summary to evaluated record and 2) from the evaluated record via constructing the deterministic id to the summary record. See the Data Quality Summary Diagram below to further illustrate this concept.
+
+<details>
+<summary markdown="span"><b>Data Quality Summary Diagram</b></summary>
+
+![DataQualitySummary as a Sidecar Diagram](./EntityRelationships/SideCarApproach.jpg)
+
+</details>
+
+## Data Quality Summary Worked Example - Well Log
+
+For our worked example we will use the Work Product Component WellLog with the following ID to construct our
+dynamic Data Quality Summary `id`.
+
+```text
+WellLog "id":            "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414"
+DataQualitySummary "id": "namespace:work-product-component--DataQualitySummary:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414"
+```
+
+<details>
+
+<summary markdown="span"><code>work-product-component--WellLog</code></summary>
+
+<OsduImportJSON>[`work-product-component-WellLog`, full record](work-product-component/WellLog01.json#only.id|kind|data)</OsduImportJSON>
+
+```json
+{
+  "id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
+  "kind": "osdu:wks:work-product-component--WellLog:1.5.0",
+  "data": {
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHostRegionIDs": [
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+    ],
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
+    "Source": "Example Data Source",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "Datasets": [
+      "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
+    ],
+    "DDMSDatasets": [
+      "eml://rddms-1/dataspace('demo/Volve')/resqml20.obj_ContinuousProperty(1615d8d2-2a2d-482c-885e-14225b89e90c)"
+    ],
+    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "WellLogClassID": "namespace:reference-data--WellLogClass:PetrophysicalLogs:",
+    "WellLogTypeID": "namespace:reference-data--LogType:Raw:",
+    "NullValue": "-999.25",
+    "LogServiceDateInterval": {
+      "StartDate": "2020-02-13T09:13:15.55Z",
+      "EndDate": "2020-02-13T09:13:15.55Z"
+    },
+    "Curves": [
+      {
+        "CurveID": "Example CurveID",
+        "DateStamp": "2020-02-13T09:13:15.55Z",
+        "CurveQuality": "Example CurveQuality",
+        "InterpreterName": "Example InterpreterName",
+        "IsRegularlySampled": true,
+        "NullValue": true,
+        "SamplingStart": 12345.6,
+        "SamplingStop": 12345.6,
+        "DepthUnit": "namespace:reference-data--UnitOfMeasure:m:",
+        "CurveUnit": "namespace:reference-data--UnitOfMeasure:m:",
+        "Mnemonic": "PRES_HDRB.BAR",
+        "LogCurveBusinessValueID": "namespace:reference-data--LogCurveBusinessValue:High:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Acoustic:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Acoustic%20Amplitude:",
+        "NumberOfColumns": 192,
+        "CurveSampleTypeID": "namespace:reference-data--CurveSampleType:float:",
+        "CurveDescription": "CBL Adjustment Factor, Resistivity Inversion Selection, Detector 1 Barite Constant"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+The DataQualitySummary record `id` will be `namespace:work-product-component--DataQualitySummary:` with the evaluated object `id` (with `namespace:` (=partition-id) removed), in this case for the WellLog record.
+```text
+"id": "namespace:work-product-component--DataQualitySummary:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414"
+"EvaluatedRecordID": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414:"
+```
+
+A quality assessment engine run will use the DataQualityRuleSet and produce a DataQuality record with the assessment
+results. An example is presented here:
+
+<details>
+
+<summary markdown="span"><code>work-product-component--DataQuality:a8116688-1313-421c-9fdc-de9f75c1071b</code></summary>
+
+<OsduImportJSON>[`work-product-component-DataQuality`, full record](work-product-component/WellLog-DataQuality.json)</OsduImportJSON>
+
+```json
+{
+  "id": "namespace:work-product-component--DataQuality:a8116688-1313-421c-9fdc-de9f75c1071b",
+  "kind": "osdu:wks:work-product-component--DataQuality:2.0.0",
+  "data": {
+    "IsExtendedLoad": true,
+    "IsDiscoverable": true,
+    "ExtensionProperties": {
+      "assessmentStatus": "osdu:reference-data--QualityAssessmentState:Passed:"
+    },
+    "EvaluatedRecordID": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414:",
+    "EvaluatedKind": "osdu:wks:work-product-component--WellLog:1.5.0",
+    "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff:",
+    "StartDateTime": "2024-06-25T04:50:10Z",
+    "DataRules": [
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Pattern Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "legal.otherRelevantDataCountries",
+              "message": "Pattern valid for legal.otherRelevantDataCountries",
+              "hint": "",
+              "attributeValue": "US"
+            }
+          }
+        ]
+      },
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Pattern Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "acl.viewers",
+              "message": "Pattern valid for acl.viewers",
+              "hint": "",
+              "attributeValue": "data.default.viewers@namespace.group"
+            }
+          }
+        ]
+      },
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Pattern Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "acl.owners",
+              "message": "Pattern valid for acl.owners",
+              "hint": "",
+              "attributeValue": "data.default.owners@namespace.group"
+            }
+          }
+        ]
+      },
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Pattern Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "legal.status",
+              "message": "Pattern valid for legal.status",
+              "hint": "",
+              "attributeValue": "compliant"
+            }
+          }
+        ]
+      },
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Pattern Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "kind",
+              "message": "Pattern valid for kind",
+              "hint": "",
+              "attributeValue": "osdu:wks:work-product-component--WellLog:1.5.0"
+            }
+          }
+        ]
+      },
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Pattern Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "id",
+              "message": "Pattern valid for id",
+              "hint": "",
+              "attributeValue": "namespace:work-product-component--WellLog"
+            }
+          }
+        ]
+      },
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Natural Key Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Uniqueness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "data.Name",
+              "message": "Value of data.Name is unique",
+              "hint": "",
+              "attributeValue": "Example Name"
+            }
+          }
+        ]
+      },
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Required Properties Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "acl",
+              "message": "Found required property acl",
+              "hint": "",
+              "attributeValue": "{viewers=[data.default.viewers@namespace.group], owners=[data.default.owners@namespace.group]}"
+            }
+          }
+        ]
+      },
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Required Properties Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "kind",
+              "message": "Found required property kind",
+              "hint": "",
+              "attributeValue": "osdu:wks:work-product-component--WellLog:1.5.0"
+            }
+          }
+        ]
+      },
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Required Properties Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "legal",
+              "message": "Found required property legal",
+              "hint": "",
+              "attributeValue": "{legaltags=[namespace-default-data-tag], status=compliant, otherRelevantDataCountries=[US]}"
+            }
+          }
+        ]
+      },
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Required Properties Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "legal.otherRelevantDataCountries",
+              "message": "Found required property legal.otherRelevantDataCountries",
+              "hint": "",
+              "attributeValue": "[US]"
+            }
+          }
+        ]
+      },
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Required Properties Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "acl.owners",
+              "message": "Found required property acl.owners",
+              "hint": "",
+              "attributeValue": "[data.default.owners@namespace.group]"
+            }
+          }
+        ]
+      },
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Required Properties Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "acl.viewers",
+              "message": "Found required property acl.viewers",
+              "hint": "",
+              "attributeValue": "[data.default.viewers@namespace.group]"
+            }
+          }
+        ]
+      },
+      {
+        "DataQualityRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:",
+        "DataRuleStatement": "Required Properties Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "DataQualityRuleStatusID": "namespace:reference-data--DataQualityRuleStatus:Active:",
+        "AssessmentResults": [
+          {
+            "QualityAssessmentStateID": "namespace:reference-data--QualityAssessmentState:Passed:",
+            "ExtensionProperties": {
+              "attribute": "legal.legaltags",
+              "message": "Found required property legal.legaltags",
+              "hint": "",
+              "attributeValue": "[namespace-default-data-tag]"
+            }
+          }
+        ]
+      }
+    ],
+    "MethodID": "namespace:reference-data--QualityAssessmentMethod:AverageAssessment:",
+    "TotalScore": 100.0,
+    "DimensionMetrics": [
+      {
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
+        "Score": 100.0
+      },
+      {
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+        "Score": 100.0
+      }
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@namespace.group"
+    ],
+    "owners": [
+      "data.default.owners@namespace.group"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "namespace-demo-legaltag"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  }
+}
+
+```
+</details>
+
+Contributions from potentially many data quality assessment runs are the summarized in the DataQualitySummary record,
+summary sidecar to the evaluated object, in this case the WellLog.
+
+<details>
+
+<summary markdown="span"><code>work-product-component--DataQualitySummary</code></summary>
+
+<OsduImportJSON>[`work-product-component-DataQualitySummary`, full record](work-product-component/DataQualitySummaryExample.json)</OsduImportJSON>
+
+```json
+{
+  "id": "namespace:work-product-component--DataQualitySummary:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
+  "kind": "osdu:wks:work-product-component--DataQualitySummary:1.0.0",
+  "data": {
+    "EvaluatedRecordID": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414:",
+    "EvaluatedKind": "osdu:wks:work-product-component--WellLog:1.5.0",
+    "DataQualitySummarySet": [
+      {
+        "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff:",
+        "DataQualityRuleSetName": "Base line RuleSet for WellLog",
+        "DataQualityID": "namespace:work-product-component--DataQuality:a8116688-1313-421c-9fdc-de9f75c3093c:",
+        "StartDateTime": "2023-10-26T07:15:51.518Z",
+        "TotalScore": 100,
+        "MethodID": "namespace:reference-data--QualityAssessmentMethod:AverageAssessment:",
+        "DimensionMetrics": [
+          {
+            "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
+            "Score": 100.0
+          },
+          {
+            "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+            "Score": 100.0
+          }
+        ]
+      },
+      {
+        "DataQualityRuleSetID": "namespace:reference-data--DataQualityRuleSet:4354knfdgdgjk3hjsdfh8:",
+        "DataQualityRuleSetName": "Gold RuleSet for WellLog",
+        "DataQualityID": "namespace:work-product-component--DataQuality:2d042b28-21b9-4eee-9d8e-42f800f6a627:",
+        "StartDateTime": "2023-10-30T07:15:51.518Z",
+        "TotalScore": 90,
+        "MethodID": "namespace:reference-data--QualityAssessmentMethod:AverageAssessment:",
+        "DimensionMetrics": [
+          {
+            "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Accuracy:",
+            "Score": 90.0
+          },
+          {
+            "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
+            "Score": 90.0
+          }
+        ]
+      }
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@namespace.group"
+    ],
+    "owners": [
+      "data.default.owners@namespace.group"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "namespace-default-data-tag"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  }
+}
+
+```
+</details>
+
+For an example, here is the DataQualityRuleSet that corresponds with the "DataQualityRuleSetID":
+"namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff:"
+
+<details>
+
+<summary markdown="span"><code>reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff</code></summary>
+
+<OsduImportJSON>[`reference-data--DataQualityRuleSet`, full record](reference-data/WellLog-RuleSet.json)</OsduImportJSON>
+
+```json
+{
+  "id": "namespace:reference-data--DataQualityRuleSet:6e658-f2a01-ffffffffffffffff",
+  "kind": "osdu:wks:reference-data--DataQualityRuleSet:1.0.1",
+  "data": {
+    "Source": "Alloy",
+    "ID": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
+    "Description": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
+    "Code": "Default Rule Set for osdu:wks:work-product-component--WellLog:1.5.0",
+    "Name": "Base line RuleSet for WellLog",
+    "EvaluatedKind": "osdu:wks:work-product-component--WellLog:1.5.0",
+    "DataRules": [
+      {
+        "DataRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:"
+      },
+      {
+        "DataRuleID": "namespace:reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:"
+      },
+      {
+        "DataRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
+        "DataRulePurposeTypeID": "namespace:reference-data--DataRulePurposeType:INFO:"
+      }
+    ],
+    "ExtensionProperties": {
+      "RuleNames": [
+        {
+          "DataRuleID": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b:",
+          "RuleName": "Pattern Check"
+        },
+        {
+          "DataRuleID": "namespace:reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b:",
+          "RuleName": "Natural Key Check"
+        },
+        {
+          "DataRuleID": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573:",
+          "RuleName": "Required Properties Check"
+        }
+      ]
+    }
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@namespace.group"
+    ],
+    "owners": [
+      "data.default.owners@namespace.group"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "namespace-default-data-tag"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  }
+}
+
+```
+
+</details>
+
+This DataQualityRuleSet, in turn refers to three individual rules. The example is presented as a reference value
+manifest. The individual rules are:
+
+<details>
+
+<summary markdown="span"><code>reference-data--DataQualityRule:6c6962-5061747465726e20436865636b</code></summary>
+
+<OsduImportJSON>[DataQualityRule Manifest, full record](reference-data/WellLog-Rules.json#only.ReferenceData[0])</OsduImportJSON>
+
+```json
+{
+  "ReferenceData": [
+    {
+      "id": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "data": {
+        "Source": "Alloy",
+        "AttributionAuthority": "Alloy",
+        "ID": "Pattern Check",
+        "Code": "Pattern Check",
+        "DataRuleStatement": "Pattern Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:"
+      },
+      "acl": {
+        "viewers": [
+          "data.default.viewers@namespace.group"
+        ],
+        "owners": [
+          "data.default.owners@namespace.group"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "namespace-demo-legaltag"
+        ],
+        "otherRelevantDataCountries": [
+          "US"
+        ],
+        "status": "compliant"
+      }
+    }
+  ]
+}
+```
+
+</details>
+<details>
+
+<summary markdown="span"><code>reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b</code></summary>
+
+<OsduImportJSON>[DataQualityRule Manifest, full record](reference-data/WellLog-Rules.json#only.ReferenceData[1])</OsduImportJSON>
+
+```json
+{
+  "ReferenceData": [
+    {
+      "id": "namespace:reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "data": {
+        "Source": "Alloy",
+        "AttributionAuthority": "Alloy",
+        "ID": "Natural Key Check",
+        "Code": "Natural Key Check",
+        "DataRuleStatement": "Natural Key Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Uniqueness:"
+      },
+      "acl": {
+        "viewers": [
+          "data.default.viewers@namespace.group"
+        ],
+        "owners": [
+          "data.default.owners@namespace.group"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "namespace-demo-legaltag"
+        ],
+        "otherRelevantDataCountries": [
+          "US"
+        ],
+        "status": "compliant"
+      }
+    }
+  ]
+}
+```
+
+</details>
+<details>
+
+<summary markdown="span"><code>reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573</code></summary>
+
+<OsduImportJSON>[DataQualityRule Manifest, full record](reference-data/WellLog-Rules.json#only.ReferenceData[2])</OsduImportJSON>
+
+```json
+{
+  "ReferenceData": [
+    {
+      "id": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "data": {
+        "Source": "Alloy",
+        "AttributionAuthority": "Alloy",
+        "ID": "Required Properties Check",
+        "Code": "Required Properties Check",
+        "DataRuleStatement": "Required Properties Check",
+        "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:"
+      },
+      "acl": {
+        "viewers": [
+          "data.default.viewers@namespace.group"
+        ],
+        "owners": [
+          "data.default.owners@namespace.group"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "namespace-demo-legaltag"
+        ],
+        "otherRelevantDataCountries": [
+          "US"
+        ],
+        "status": "compliant"
+      }
+    }
+  ]
+}
+```
+
+</details>
+
+
+## `DataQualitySummary` Usage Guidelines
+>   * The Responsibility to properly create and maintain the DataQualitySummary for each record is on the creator and updater of DataQualitySummary records. It is critical that the ID's are properly constructed to ensure the DataQualitySummaryID has a deterministic ID with the infused relationship back to the parent so it can be accessed quickly if it exists.
+>   * There is only 1 DataQualitySummary per kind record, and there is an array of DataQualitySummaries contained in the DataQualitySummary. The unique key for each item in the DataQualitySummarySet is the DataQualityRuleSetID.
+>   * If you are adding additional rule sets that act on the same parent record, you will need to append your evaluation result to the DataQualitySummarySet[].
+>   * If you are updating an existing quality evaluation run, you will need to replace the record in DataQualitySummarySet[] with the latest results (Keep in mind that all the results are stored in the DataQuality objects, but you are only storing the latest and most up to date summary in the DataQualitySummary's DataQualitySummarySet)
+
+
+[Back to TOC](#TOC)
+
+---
