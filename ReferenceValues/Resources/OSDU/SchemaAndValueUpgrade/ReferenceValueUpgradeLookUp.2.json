@@ -3262,9 +3262,7 @@
       "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeIDs": [
-            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-          ]
+          "SearchModeIDs": []
         }
       ],
       "osdu:wks:work-product-component--Document:1.0.0": [
@@ -6967,9 +6965,7 @@
       "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeIDs": [
-            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-          ]
+          "SearchModeIDs": []
         }
       ],
       "osdu:wks:work-product-component--Document:1.0.0": [
@@ -10443,9 +10439,7 @@
       "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
-          "SearchModeIDs": [
-            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-          ]
+          "SearchModeIDs": []
         }
       ],
       "osdu:wks:work-product-component--Document:1.0.0": [

@@ -7199,9 +7199,7 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.1.0": [
@@ -8690,9 +8688,7 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.Artefacts[].RoleID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.0.0": [
@@ -12324,9 +12320,7 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.0.0": [
@@ -17387,10 +17381,7 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.0.0": [
@@ -32223,10 +32214,7 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.1.0": [
@@ -35432,23 +35420,15 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].DataQualityRuleSetID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       },
       {
         "Path": "data.DataQualitySummarySet[].DataQualityRuleSetID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.2.0": [
@@ -36976,10 +36956,7 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.DataQualitySummarySet[].DimensionMetrics[].DataRuleDimensionTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-        ]
+        "SearchModeIDs": []
       }
     ]
   },
@@ -50672,9 +50649,7 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.0.0": [
@@ -54209,9 +54184,7 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.LineageAssertions[].LineageRelationshipType",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.0.0": [
@@ -75262,9 +75235,7 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.0.0": [
@@ -80099,9 +80070,7 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.0.0": [
@@ -87263,9 +87232,7 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.DataQualitySummarySet[].MethodID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-        ]
+        "SearchModeIDs": []
       }
     ]
   },
@@ -89226,17 +89193,11 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].QualityDataRuleSetID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.1.0": [
@@ -141483,9 +141444,7 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.1.0": [
@@ -151309,9 +151268,7 @@
       },
       {
         "Path": "data.TechnicalAssurances[].TechnicalAssuranceTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.0.0": [
@@ -164519,17 +164476,11 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].ValueChainStatusTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.1.0": [
@@ -176159,38 +176110,23 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersonaTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowPersona",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersonaTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.0.0": [
@@ -185742,31 +185678,19 @@
     "osdu:wks:work-product-component--DataQualitySummary:1.0.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       },
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsage",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsageTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       },
       {
         "Path": "data.TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:",
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:"
-        ]
+        "SearchModeIDs": []
       }
     ],
     "osdu:wks:work-product-component--Document:1.0.0": [
