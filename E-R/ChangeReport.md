@@ -2118,6 +2118,12 @@ Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-20
        with [M25.0, tag v0.28.0](https://community.opengroup.org/osdu/data/data-definitions/-/blob/v0.28.0/ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json?ref_type=tags).
     2. the new [DocumentTaxonomy](reference-data/DocumentTaxonomy.1.0.0.md) provides the new document classification 
        scheme in conjunction with [Document:1.3.0](work-product-component/Document.1.3.0.md), see below.
+    3. BlowoutPreventer related reference value types (see also Well, Well Equipment domain below) all under OSDU Open
+       governance:
+        1. [reference-data--BlowoutPreventerComponentType:1.0.0](./reference-data/BlowoutPreventerComponentType.1.0.0.md)
+        2. [reference-data--BlowoutPreventerConnectionType:1.0.0](./reference-data/BlowoutPreventerConnectionType.1.0.0.md)
+        3. [reference-data--ChokeManifoldType:1.0.0](./reference-data/ChokeManifoldType.1.0.0.md)
+        4. [reference-data--ControlManifoldType:1.0.0](./reference-data/ControlManifoldType.1.0.0.md)
 2. **Subsurface**
    1. **Geology & Petrophysics**
       1. `SlicklineConveyance` added as a **new** reference value for [ConveyanceMethod](reference-data/ConveyanceMethod.1.0.0.md)
@@ -2142,5 +2148,8 @@ Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-20
            optional list of `PlannedHoleSections` and an improved description;
            see [details](../Guides/MigrationGuides/M25.1/master-data--WellPlanningWellbore.1.1.0.md).
     2. **Well Equipment**<br>New Blowout Preventer types:
-        1. [master-data--BlowoutPreventer:1.0.0](./master-data/BlowoutPreventer.1.0.0.md) _Information related to a Blowout Preventer actually or planned to be installed during well operations._
-        2. [master-data--BlowoutPreventerComponent:1.0.0](./master-data/BlowoutPreventerComponent.1.0.0.md) _Information related to a component associated with a blowout preventer._
+        1. [master-data--BlowoutPreventer:1.0.0](./master-data/BlowoutPreventer.1.0.0.md) _Information related to a
+           Blowout Preventer actually or planned to be installed during well operations._
+        2. [master-data--BlowoutPreventerComponent:1.0.0](./master-data/BlowoutPreventerComponent.1.0.0.md) _Information
+           related to a component associated with a blowout preventer._
+        3. Additionally, 4 new reference value lists, see list under Reference Values.
