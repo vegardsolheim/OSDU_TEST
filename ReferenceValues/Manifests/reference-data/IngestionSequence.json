@@ -216,6 +216,18 @@
     "LastCommitDate": "2023-10-24T21:58:21+00:00"
   },
   {
+    "kind": "reference-data--BlowoutPreventerComponentType:1.0.0",
+    "Key": "BlowoutPreventerComponentType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BlowoutPreventerComponentType.1.json",
+    "LastCommitDate": "2024-09-27T17:20:23+00:00"
+  },
+  {
+    "kind": "reference-data--BlowoutPreventerConnectionType:1.0.0",
+    "Key": "BlowoutPreventerConnectionType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BlowoutPreventerConnectionType.1.json",
+    "LastCommitDate": "2024-09-27T17:20:23+00:00"
+  },
+  {
     "kind": "reference-data--BottomHolePressureType:1.0.0",
     "Key": "BottomHolePressureType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BottomHolePressureType.1.json",
@@ -426,6 +438,12 @@
     "LastCommitDate": "2023-08-15T05:28:53+00:00"
   },
   {
+    "kind": "reference-data--ChokeManifoldType:1.0.0",
+    "Key": "ChokeManifoldType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ChokeManifoldType.1.json",
+    "LastCommitDate": "2024-09-27T17:20:23+00:00"
+  },
+  {
     "kind": "reference-data--ChronoStratigraphy:1.1.0",
     "Key": "ChronoStratigraphy.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphy.1.json",
@@ -514,6 +532,12 @@
     "Key": "ContractorType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ContractorType.1.json",
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
+  },
+  {
+    "kind": "reference-data--ControlManifoldType:1.0.0",
+    "Key": "ControlManifoldType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ControlManifoldType.1.json",
+    "LastCommitDate": "2024-09-27T17:20:23+00:00"
   },
   {
     "kind": "reference-data--ConventionalCoreType:1.0.1",
@@ -1491,7 +1515,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2024-09-26T13:12:03+00:00"
+    "LastCommitDate": "2024-09-28T06:19:16+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -2601,6 +2625,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-09-26T13:12:03+00:00"
+    "LastCommitDate": "2024-09-28T06:19:16+00:00"
   }
 ]
