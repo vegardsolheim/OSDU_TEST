@@ -203,7 +203,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 67
+Total number of schemas in this group-type: 69
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -213,6 +213,8 @@ Total number of schemas in this group-type: 67
 * [Agreement.1.1.0](master-data/Agreement.1.1.0.md) &mdash; _A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._
 * [Basin.1.2.0](master-data/Basin.1.2.0.md) &mdash; _A natural geographic area covering a single depositional system._
 * [BHARun.1.2.0](master-data/BHARun.1.2.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
+* [BlowoutPreventer.1.0.0](master-data/BlowoutPreventer.1.0.0.md) &mdash; _Information related to a Blowout Preventer actually or planned to be installed during well operations._
+* [BlowoutPreventerComponent.1.0.0](master-data/BlowoutPreventerComponent.1.0.0.md) &mdash; _Information related to a component associated with a blowout preventer._
 * [BoundaryFeature.1.1.0](master-data/BoundaryFeature.1.1.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
 * [BusinessAssociate.1.0.0](master-data/BusinessAssociate.1.0.0.md) &mdash; _A legal or administrative body, person, institution, or company, or any of its divisions._
 * [BusinessDecision.1.0.0](master-data/BusinessDecision.1.0.0.md) &mdash; _The record of a technical or business decision capturing the context of the decision._
@@ -281,7 +283,7 @@ Total number of schemas in this group-type: 67
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 444
+Total number of schemas in this group-type: 448
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -319,6 +321,8 @@ Total number of schemas in this group-type: 444
 * [BitDullCode.1.0.0](reference-data/BitDullCode.1.0.0.md) &mdash; _The IADC bit dull codes_
 * [BitReasonPulled.1.0.0](reference-data/BitReasonPulled.1.0.0.md) &mdash; _The IADC list of reasons why a bit might have been pulled_
 * [BitType.1.0.2](reference-data/BitType.1.0.2.md) &mdash; _The general type of drilling bit used to create a wellbore interval._ **(PPDM governed)**
+* [BlowoutPreventerComponentType.1.0.0](reference-data/BlowoutPreventerComponentType.1.0.0.md) &mdash; _Types of components associated with a blowout preventer stack._
+* [BlowoutPreventerConnectionType.1.0.0](reference-data/BlowoutPreventerConnectionType.1.0.0.md) &mdash; _Types of connections associated with a blowout preventer._
 * [BottomHolePressureType.1.0.0](reference-data/BottomHolePressureType.1.0.0.md) &mdash; _The Method used to calculate or measure bottomhole pressure during perforation job._
 * [BoundaryRelationType.1.0.0](reference-data/BoundaryRelationType.1.0.0.md) &mdash; _Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable_
 * [BusinessAssociateServiceQualityType.1.0.0](reference-data/BusinessAssociateServiceQualityType.1.0.0.md) &mdash; _Service Quality is the perspective of the customer on the reliability or other factors about the performance of a business associate._
@@ -354,6 +358,7 @@ Total number of schemas in this group-type: 444
 * [CementStageType.1.0.0](reference-data/CementStageType.1.0.0.md) &mdash; _Defines the Cement job stage(s). Allows combination of several stages for one Cement Job. Most conventional jobs constitute one stage._
 * [CementTOCLocateMethod.1.0.0](reference-data/CementTOCLocateMethod.1.0.0.md) &mdash; _Method of determining/measuring or estimating/calculating the Top Of Cement (TOC). TOC is the top of the Cement column._
 * [CementToolType.1.0.0](reference-data/CementToolType.1.0.0.md) &mdash; _Tool type used during Cementing._
+* [ChokeManifoldType.1.0.0](reference-data/ChokeManifoldType.1.0.0.md) &mdash; _Types of choke manifolds used in well operations._
 * [ChronoStratigraphicScheme.1.0.0](reference-data/ChronoStratigraphicScheme.1.0.0.md) &mdash; _ChronoStratigraphicScheme defines a scheme, which groups ChronoStratigraphy records into a consistent set. The schemes are associated to well-known publications._
 * [ChronoStratigraphy.1.1.0](reference-data/ChronoStratigraphy.1.1.0.md) &mdash; _The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent._
 * [CollaborationProjectLifecycleStatus.1.0.0](reference-data/CollaborationProjectLifecycleStatus.1.0.0.md) &mdash; _The well-known lifecycle states for a CollaborationProject._
@@ -363,6 +368,7 @@ Total number of schemas in this group-type: 444
 * [CompressionMethodType.1.0.1](reference-data/CompressionMethodType.1.0.1.md) &mdash; _A scheme for packing data into a smaller digital space._ **(PPDM governed)**
 * [ContactRoleType.1.0.0](reference-data/ContactRoleType.1.0.0.md) &mdash; _Role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer._
 * [ContractorType.1.0.0](reference-data/ContractorType.1.0.0.md) &mdash; _The role of a contractor providing services, such as Recording, Line Clearing, Positioning, Data Processing._
+* [ControlManifoldType.1.0.0](reference-data/ControlManifoldType.1.0.0.md) &mdash; _Types of control manifolds used in well operations._
 * [ConventionalCoreType.1.0.1](reference-data/ConventionalCoreType.1.0.1.md) &mdash; _An interval of rock core extracted from the bottom of a wellbore._ **(PPDM governed)**
 * [ConveyanceMethod.1.0.0](reference-data/ConveyanceMethod.1.0.0.md) &mdash; _The conveyance method captures the method used to acquire and convey the log information._
 * [CoordinateReferenceSystem.1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.md) &mdash; _Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
