@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/BlowoutPreventer.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "BlowoutPreventer",
@@ -163,7 +163,7 @@
           "title": "Weight",
           "description": "The weight of the blowout preventer.",
           "example": "195044.719 kg",
-          "x-osdu-frame-of-reference": "UOM:force",
+          "x-osdu-frame-of-reference": "UOM:mass",
           "x-osdu-attribution-authority": "OSDU",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "Evergreen"

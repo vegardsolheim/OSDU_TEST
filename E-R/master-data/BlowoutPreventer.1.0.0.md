@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# BlowoutPreventer [Status: Pending]
+# BlowoutPreventer [Status: Accepted]
 Information related to a Blowout Preventer actually or planned to be installed during well operations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--BlowoutPreventer:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.1, tag v0.28.1
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [BlowoutPreventer.1.0.0.xlsx](../../Proposals/master-data/BlowoutPreventer.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
@@ -200,7 +200,7 @@ Information related to a Blowout Preventer actually or planned to be installed d
 |data.IsRotating| |boolean|optional|Is Rotating|Is this a rotating blowout preventer?|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TopClearance| |number|optional|Top Clearance|The vertical space required above the blowout preventer stack to allow for safe and efficient operation, maintenance,  and components.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|25.52 m|
 |data.Height| |number|optional|Height|The height of the blowout preventer|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|19.5 m|
-|data.Weight| |number|optional|Weight|The weight of the blowout preventer.|(No pattern)|(No format)|UOM:force|(No indexing hint)|(Not derived)|(No natural key)|195044.719 kg|
+|data.Weight| |number|optional|Weight|The weight of the blowout preventer.|(No pattern)|(No format)|UOM:mass|(No indexing hint)|(Not derived)|(No natural key)|195044.719 kg|
 |data.PressureRating| |number|optional|Pressure Rating|Maximum pressure rating of the blowout preventer.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|5000 psi|
 |data.OperatingPressureRating| |number|optional|Operating Pressure Rating|Maximum pressure at which the blowout preventer is expected to operate under normal conditions. It is typically set below the pressure rating to provide a safety margin.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|15000 psi|
 |data.HydraulicOperatingPressure| |number|optional|Hydraulic Operating Pressure|The pressure required to operate the blowout preventer's hydraulic system, which includes opening and closing the preventer. It is typically lower than the maximum operating pressure.|(No pattern)|(No format)|UOM:pressure|(No indexing hint)|(Not derived)|(No natural key)|1000 psi|

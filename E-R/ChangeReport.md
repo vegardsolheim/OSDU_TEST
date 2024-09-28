@@ -2134,3 +2134,6 @@ Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-20
         1. [master-data--WellPlanningWellbore:1.2.0](./master-data/WellPlanningWellbore.1.2.0.md) now contains an
            optional list of `PlannedHoleSections` and an improved description;
            see [details](../Guides/MigrationGuides/M25.1/master-data--WellPlanningWellbore.1.1.0.md).
+    2. **Well Equipment**<br>New Blowout Preventer types:
+        1. [master-data--BlowoutPreventer:1.0.0](./master-data/BlowoutPreventer.1.0.0.md) _Information related to a Blowout Preventer actually or planned to be installed during well operations._
+        2. [master-data--BlowoutPreventerComponent:1.0.0](./master-data/BlowoutPreventerComponent.1.0.0.md) _Information related to a component associated with a blowout preventer._

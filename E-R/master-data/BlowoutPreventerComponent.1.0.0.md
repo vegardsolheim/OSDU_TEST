@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# BlowoutPreventerComponent [Status: Pending]
+# BlowoutPreventerComponent [Status: Accepted]
 Information related to a component associated with a blowout preventer.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--BlowoutPreventerComponent:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.1, tag v0.28.1
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [BlowoutPreventerComponent.1.0.0.xlsx](../../Proposals/master-data/BlowoutPreventerComponent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
