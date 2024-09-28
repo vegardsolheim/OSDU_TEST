@@ -40,7 +40,14 @@ All Entities including AbstractWPCGroupType  →  TechnicalAssurances[].Acceptab
 All Entities including AbstractWPCGroupType  →  TechnicalAssurances[].UnacceptableUsage[].DataQualityID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "DataQualitySummary" <<work-product-component>> {
+DataQualitySummarySet[].DataQualityID
+}
+}
 "Abstract" -->  "DataQuality"
+"WorkProductComponent" -->  "DataQuality"
 abstract "AbstractCommonResources" <<Abstraction>>
 "DataQuality" -right-|>  "AbstractCommonResources"
 abstract "AbstractWPCGroupType" <<Abstraction>>

@@ -26,7 +26,7 @@ skinparam class {
 }
 package "DataQualityRuleSet Referenced-by View" <<rectangle>>
 {
-class "<size:16>DataQualityRuleSet</size>" as DataQualityRuleSet <<reference-data>>
+class "<size:24>DataQualityRuleSet</size>" as DataQualityRuleSet <<reference-data>>
 left to right direction
 class "DataQualityRuleSet" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -50,6 +50,9 @@ package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "DataQuality" <<work-product-component>> {
 DataQualityRuleSetID
+}
+class "DataQualitySummary" <<work-product-component>> {
+DataQualitySummarySet[].DataQualityRuleSetID
 }
 }
 "Abstract" -->  "DataQualityRuleSet"

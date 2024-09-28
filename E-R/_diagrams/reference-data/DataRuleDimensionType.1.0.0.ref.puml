@@ -44,6 +44,9 @@ class "DataQuality" <<work-product-component>> {
 DataRules[].DataRuleDimensionTypeID
 DimensionMetrics[].DataRuleDimensionTypeID
 }
+class "DataQualitySummary" <<work-product-component>> {
+DataQualitySummarySet[].DimensionMetrics[].DataRuleDimensionTypeID
+}
 }
 "ReferenceData" -->  "DataRuleDimensionType"
 "WorkProductComponent" -->  "DataRuleDimensionType"
