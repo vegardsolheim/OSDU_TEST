@@ -245,6 +245,7 @@
     "BlowoutPreventerID": "namespace:master-data--BlowoutPreventer:11000091175501:",
     "WellID": "namespace:master-data--WellPlanningWell:SomeUniqueWellPlanningWellID:",
     "BlowoutPreventerComponentTypeID": "namespace:reference-data--BlowoutPreventerComponentType:AnnularPreventer:",
+    "Name": "Example Name",
     "Description": "Example Description",
     "IsVertical": true,
     "IsVariable": true,

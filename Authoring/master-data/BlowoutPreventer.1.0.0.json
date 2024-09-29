@@ -43,6 +43,14 @@
           "description": "The ID of the well associated with the blowout preventer.",
           "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-Well|master-data\\-\\-WellPlanningWell):[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name of the blowout preventer.",
+          "x-osdu-attribution-authority": "OSDU",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
+        },
         "Description": {
           "type": "string",
           "title": "Description",
@@ -162,8 +170,8 @@
           "type": "number",
           "title": "Weight",
           "description": "The weight of the blowout preventer.",
-          "example": "195044.719 kg",
-          "x-osdu-frame-of-reference": "UOM:mass",
+          "example": "430000 lbf",
+          "x-osdu-frame-of-reference": "UOM:force",
           "x-osdu-attribution-authority": "OSDU",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "Evergreen"

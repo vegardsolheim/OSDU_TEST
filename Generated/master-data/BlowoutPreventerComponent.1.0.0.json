@@ -144,6 +144,14 @@
                 }
               ]
             },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "The name of the blowout preventer component.",
+              "x-osdu-attribution-authority": "OSDU",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "Evergreen"
+            },
             "Description": {
               "type": "string",
               "title": "Description",

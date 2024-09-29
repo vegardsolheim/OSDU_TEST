@@ -56,9 +56,9 @@
     },
     {
       "kind": "Unit",
-      "name": "kg",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg:",
+      "name": "lbf",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":4.4482216152605,\"c\":1.0,\"d\":0.0},\"symbol\":\"lbf\",\"baseMeasurement\":{\"ancestry\":\"LM/T2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:lbf:",
       "propertyNames": [
         "Weight"
       ]
@@ -278,6 +278,7 @@
     ],
     "RigUtilizationID": "namespace:master-data--RigUtilization:patterson123:",
     "WellID": "namespace:master-data--WellPlanningWell:SomeUniqueWellPlanningWellID:",
+    "Name": "Example Name",
     "Description": "Example Description",
     "IdentificationTag": "123644089-1",
     "InstallationDateTime": "2022-10-15T15:00:00",
@@ -290,7 +291,7 @@
     "IsRotating": true,
     "TopClearance": 25.52,
     "Height": 19.5,
-    "Weight": 195044.719,
+    "Weight": 430000.0,
     "PressureRating": 5000.0,
     "OperatingPressureRating": 15000.0,
     "HydraulicOperatingPressure": 1000.0,
