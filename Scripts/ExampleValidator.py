@@ -25,7 +25,7 @@ class ExampleValidator(object):
         self.__suppress_known_errors = suppress_known_errors
         self.__scan_for_geo_json_extensions(self.record)
 
-    def validate(self, context='') -> bool:
+    def validate(self, context: str) -> bool:
         validator = jsonschema.Draft7Validator(self.schema)
         messages = []
         self.__context = context

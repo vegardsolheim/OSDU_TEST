@@ -96,9 +96,10 @@ class MainExampleGenerator(object):
                 if arguments.file:
                     print(f'...validating file File {file}')
                 record = Utility.load_json(file)
+                context = Utility.get_relative_path(file, Constants.SCHEMA_ROOT)
                 Logger.stage_info_push(os.path.basename(file))
                 MainExampleGenerator.RECORD_IN_CONTEXT = file
-                self.__validate_one_json_record(record)
+                self.__validate_one_json_record(record, context)
                 Progress.increment_examples()
                 Logger.stage_info_pop()
             Logger.stage_info_pop()
@@ -107,6 +108,8 @@ class MainExampleGenerator(object):
         else:
             entities = self.__selected_entities(arguments.e)
         if arguments.v is not None:
+            if arguments.file:
+                print(f'...validating file File {arguments.v}')
             self.__validate(arguments)
         else:
             if len(entities) == 0:
@@ -119,14 +122,14 @@ class MainExampleGenerator(object):
 
     def __auto_generate_entities(self, arguments, entities):
         Logger.stage_info_push('Auto-generated example')
-        skip = not (arguments.auto_generate_examples and arguments.validate_worked_examples) # thorough if both flags
+        skip = not (arguments.auto_generate_examples and arguments.validate_worked_examples)  # thorough if both flags
         for entity in entities:
             kind = Constants.path_to_kind(entity)
             if SchemaInfo.is_in_remote(kind) and skip:
                 Progress.increment_examples()
                 continue
             print(f"Working with {os.path.basename(entity).replace(Constants.JSON_EXTENSION, '')}")
-            Logger.stage_info_push(os.path.basename(entity).replace(Constants.JSON_EXTENSION, ''))
+            Logger.stage_info_push(str(os.path.basename(entity).replace(Constants.JSON_EXTENSION, '')))
             scs = SelfContainedSchema(Utility.load_json(entity), {})
             schema = scs.create()
             p = entity.replace('Generated', 'SelfContainedSchemas')
@@ -139,11 +142,12 @@ class MainExampleGenerator(object):
             p = os.path.splitext(p)[0]
             for key, example in generator.example.items():
                 path = f'{p}.{key}{Constants.JSON_EXTENSION}' if key else f'{p}{Constants.JSON_EXTENSION}'
+                context = Utility.get_relative_path(path, Constants.SCHEMA_ROOT)
                 example = self.__replace_curly_variables(example)
                 Utility.save_json(example, path)
                 app.scan_record(example, path)
-                validator = ExampleValidator(schema, example, context=path)
-                if validator.validate():
+                validator = ExampleValidator(schema, example, context=context)
+                if validator.validate(context):
                     ItemsRequiringUpdates.done_with_required_update(ItemsRequiringUpdates.GENERATED_EXAMPLES,
                                                                     p + Constants.JSON_EXTENSION)
                 else:
@@ -162,7 +166,7 @@ class MainExampleGenerator(object):
             suppress = Constants.SUPERSEDED_BY in dependency
         generator = ExampleGenerator(schema, schema_id)
         generator.suppress_warnings(suppress)
-        return  generator
+        return generator
 
     @classmethod
     def multi_record_validator(cls):
@@ -170,11 +174,11 @@ class MainExampleGenerator(object):
         arguments.just_initialize = True
         return cls(arguments)
 
-    def validate(self, record_path: str):
+    def validate_record_path(self, record_path: str, context: str):
         self.__errors = len(Logger.ERRORS)
-        context = Utility.get_relative_path(record_path, Constants.SCHEMA_ROOT)
+        context = context if context else Utility.get_relative_path(record_path, Constants.SCHEMA_ROOT)
         record = Utility.load_json(record_path)
-        self.__validate_one_json_record(record, context=context)
+        self.__validate_one_json_record(record, context)
 
     @property
     def had_validation_errors(self) -> bool:
@@ -189,6 +193,7 @@ class MainExampleGenerator(object):
 
     def __validate(self, arguments: argparse.Namespace):
         records = self.__extract_records(arguments)
+        context = Utility.get_relative_path(arguments.v, Constants.SCHEMA_ROOT)
         for record in records:
             kind = EntityDependencies.determine_kind_from_json_record(record)
             if kind is None:
@@ -199,21 +204,21 @@ class MainExampleGenerator(object):
                 search = f'{entity}.{version}.*'
                 paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, search)
                 if len(paths) > 0:
-                    self.__validate_one(paths[0], record)
+                    self.__validate_one(paths[0], record, context)
                 else:
                     self.__log_resolution_error_for_kind(kind)
             except IndexError:
                 msg = 'Error: invalid kind format, must be {namespace}:{context}:{entity}:{semantic-version}'
                 Logger.log_error_or_warning(msg)
 
-    def __validate_one_json_record(self, record: dict, context=''):
+    def __validate_one_json_record(self, record: dict, context: str):
         kind = EntityDependencies.determine_kind_from_json_record(record)
         if kind is None:
             Logger.log_error_or_warning('Error: kind not found in record.')
             return
-        Schema_path = self.__get_schema_path(kind)
-        if Schema_path is not None:
-            self.__validate_one(Schema_path, record, context=context)
+        schema_path = self.__get_schema_path(kind)
+        if schema_path is not None:
+            self.__validate_one(schema_path, record, context)
         else:
             self.__log_resolution_error_for_kind(kind)
 
@@ -225,21 +230,20 @@ class MainExampleGenerator(object):
         MainExampleGenerator.RECORD_IN_CONTEXT = arguments.v
         return record if isinstance(record, list) else [record]
 
-    def __validate_one(self, schema_path: str, record, context=''):
+    def __validate_one(self, schema_path: str, record: dict, context: str):
         scs = SelfContainedSchema(Utility.load_json(schema_path), {})
-        context = MainExampleGenerator.RECORD_IN_CONTEXT if not context else context
         schema = scs.create()
         record = self.__replace_curly_variables(record)
         self.__handle_surrogate_keys_dict(record)
         self.__match_generic_kind(schema, record)
         validator = ExampleValidator(schema, record, suppress_known_errors=self.__suppress_known_errors,
                                      context=context)
-        if validator.validate(context=context):
+        if validator.validate(context):
             kind = EntityDependencies.determine_kind_from_json_record(record)
             kind = kind or ''
             if 'wks:Manifest' in kind:
                 print('Manifest schema validation passed, analysing manifest components.')
-                self.__validate_manifest(record)
+                self.__validate_manifest(record, context)
             else:
                 self.__scan_for_gratuitous_properties(validator, schema, record, schema_path)
         else:
@@ -268,33 +272,33 @@ class MainExampleGenerator(object):
             parts = [Constants.SRN_NAMESPACE_PREFIX_P, record_kind.split(':')[2], Constants.ANY_PATTERN]
             schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN] = ':'.join(parts) + '$'
 
-    def __validate_manifest(self, manifest: dict):
-        for record in manifest.get(Constants.MANIFEST_REF_DATA, []):
+    def __validate_manifest(self, manifest: dict, context: str):
+        for i, record in enumerate(manifest.get(Constants.MANIFEST_REF_DATA, [])):
             kind = record.get(Constants.SYS_KIND)
             path = self.__get_schema_path(kind)
-            self.__validate_one(path, record)
-        for record in manifest.get("MasterData", []):
+            self.__validate_one(path, record, f'{context} {Constants.MANIFEST_REF_DATA}[{i}]')
+        for i, record in enumerate(manifest.get("MasterData", [])):
             kind = record.get(Constants.SYS_KIND)
             path = self.__get_schema_path(kind)
-            self.__validate_one(path, record)
+            self.__validate_one(path, record, f'{context} MasterData[{i}]')
         data = manifest.get('Data')
         if data is not None:
-            self.__validate_manifest_wpc(data)
+            self.__validate_manifest_wpc(data, context)
 
-    def __validate_manifest_wpc(self, data: dict):
+    def __validate_manifest_wpc(self, data: dict, context: str):
         record = data.get('WorkProduct')
         if record is not None:
             kind = record.get(Constants.SYS_KIND)
             path = self.__get_schema_path(kind)
-            self.__validate_one(path, record)
-        for record in data.get('WorkProductComponents', []):
+            self.__validate_one(path, record, f'{context} WorkProduct')
+        for i, record in enumerate(data.get('WorkProductComponents', [])):
             kind = record.get(Constants.SYS_KIND)
             path = self.__get_schema_path(kind)
-            self.__validate_one(path, record)
-        for record in data.get('Datasets', []):
+            self.__validate_one(path, record, f'{context} WorkProductComponents[{i}]')
+        for i, record in enumerate(data.get('Datasets', [])):
             kind = record.get(Constants.SYS_KIND)
             path = self.__get_schema_path(kind)
-            self.__validate_one(path, record)
+            self.__validate_one(path, record, f'{context} Datasets[{i}]')
 
     @staticmethod
     def __get_schema_path(kind: str) -> Union[str, None]:
@@ -354,11 +358,13 @@ class MainExampleGenerator(object):
     def __validate_a_manifest(self, p, entity, schema):
         if os.path.isfile(p):
             manifest = Utility.load_json(p)
-            for record in manifest.get(Constants.MANIFEST_REF_DATA, []):
+            rel_path = Utility.get_relative_path(p, Constants.SCHEMA_ROOT)
+            for i, record in enumerate(manifest.get(Constants.MANIFEST_REF_DATA, [])):
                 cleaned = self.__replace_curly_variables(record)
                 MainExampleGenerator.__handle_surrogate_keys_dict(cleaned)
-                validator = ExampleValidator(schema, cleaned, context=p)
-                is_ok = validator.validate()
+                validator = ExampleValidator(schema, cleaned, context=rel_path)
+                code = str(cleaned.get(Constants.SYS_DATA, {}).get('Code', f'[{i}]'))
+                is_ok = validator.validate(f'{rel_path}:{code}')
                 if not is_ok:
                     Logger.log_error_or_warning(MainExampleGenerator.VAL_ERROR.format(entity))
 

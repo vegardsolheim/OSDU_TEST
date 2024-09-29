@@ -96,15 +96,16 @@ class SchemaUpgradeConfigurationTester(object):
         record_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
                                    self.__TEMP, f'{entity_version}.upgrade_record{Constants.JSON_EXTENSION}')
         Utility.save_json(record, record_path, sort_keys=True)
-        SchemaUpgradeConfigurationTester.__VALIDATOR.validate(record_path)
+        context = Utility.get_relative_path(record_path, Constants.SCHEMA_ROOT)
+        SchemaUpgradeConfigurationTester.__VALIDATOR.validate_record_path(record_path, context)
         had_errors = SchemaUpgradeConfigurationTester.__VALIDATOR.had_validation_errors
         if had_errors or self.__KEEP_FILES is not None:
             source_record = Utility.load_json(source_path)
-            source_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
-                                       self.__TEMP, f'{entity_version}.source_record{Constants.JSON_EXTENSION}')
+            source_path = str(os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
+                                           self.__TEMP, f'{entity_version}.source_record{Constants.JSON_EXTENSION}'))
             Utility.save_json(source_record, source_path, sort_keys=True)
-            target_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
-                                       self.__TEMP, f'{entity_version}.jolt_spec{Constants.JSON_EXTENSION}')
+            target_path = str(os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
+                                           self.__TEMP, f'{entity_version}.jolt_spec{Constants.JSON_EXTENSION}'))
             shutil.move(spec_path, target_path)
         else:  # remove the successful files
             os.remove(spec_path)
