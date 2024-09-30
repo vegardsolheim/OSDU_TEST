@@ -78,6 +78,7 @@ class MainExampleGenerator(object):
             self.__suppress_known_errors = True
         else:
             arguments = ExampleGeneratorArguments()
+        ExampleValidator.load_known_errors()  # refresh/reload
         self.__cache_geo_json_properties_schemas()
         AllSchemaProperties.reset()
         ReferenceValueExamples.reset()
