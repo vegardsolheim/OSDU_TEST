@@ -129,7 +129,7 @@ Total number of schemas in this group-type: 32
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 110
+Total number of schemas in this group-type: 111
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -243,6 +243,7 @@ Total number of schemas in this group-type: 110
 * [WellboreOpening.1.1.0](master-data/WellboreOpening.1.1.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellPlanningWell.1.0.0](master-data/WellPlanningWell.1.0.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
 * [WellPlanningWellbore.1.0.0](master-data/WellPlanningWellbore.1.0.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
+* [WellPlanningWellbore.1.1.0](master-data/WellPlanningWellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 
 ---
 

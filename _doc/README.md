@@ -8,6 +8,73 @@ Install a local git client to interact with the GitLab repositories.
 Installation details can be found on
 https://git-scm.com/book/en/v2/Getting-Started-Installing-Git.
 
+### Known `git` Issue Buffer Size
+
+Over time some files in the schema repo have grown, e.g., generated reports, reference value manifests, etc. If you
+encounter the following git error on push requests, this is due to buffer size issue:
+
+<details>
+
+<summary markdown="span">Failed git push command, log and error message "error: RPC failed; HTTP 500 curl 22 The requested URL returned error: 500"</summary>
+
+```shell
+11:54:40.012: [schema] git -c core.quotepath=false -c log.showSignature=false push --progress --porcelain origin {{some-commit-id}}:refs/heads/{{some-branch-name}}
+Enumerating objects: 9, done.
+Counting objects:  11% (1/9)
+Counting objects:  22% (2/9)
+Counting objects:  33% (3/9)
+Counting objects:  44% (4/9)
+Counting objects:  55% (5/9)
+Counting objects:  66% (6/9)
+Counting objects:  77% (7/9)
+Counting objects:  88% (8/9)
+Counting objects: 100% (9/9)
+Counting objects: 100% (9/9), done.
+Delta compression using up to 8 threads
+Compressing objects:  20% (1/5)
+Compressing objects:  40% (2/5)
+Compressing objects:  60% (3/5)
+Compressing objects:  80% (4/5)
+Compressing objects: 100% (5/5)
+Compressing objects: 100% (5/5), done.
+Writing objects:  20% (1/5)
+Writing objects:  40% (2/5)
+Writing objects:  60% (3/5)
+Writing objects:  80% (4/5)
+error: RPC failed; HTTP 500 curl 22 The requested URL returned error: 500
+send-pack: unexpected disconnect while reading sideband packet
+Writing objects: 100% (5/5), 1.07 MiB | 1.38 MiB/s
+Writing objects: 100% (5/5), 1.33 MiB | 1.63 MiB/s, done.
+Total 5 (delta 3), reused 0 (delta 0), pack-reused 0
+fatal: the remote end hung up unexpectedly
+Done
+```
+</details>
+
+As with so many other cases, searching for the error message returns
+a [stackexchange post](https://stackoverflow.com/questions/44780221/git-push-failing-http-500-curl-22-the-requested-url-returned-error-500-internal).
+The recommendation is to run this command for a repo specific update
+
+```shell
+git config http.postBuffer 157286400 
+```
+
+or a global buffer setting
+
+```shell
+git config --global http.postBuffer 524288000
+```
+
+### Known `git` Issue, 'Secrets'
+
+This issue does not yet appear on OSDU Member GitLab repos, but OSDU Community GitLab repos are set up to prevent 
+'secrets' from being published accidentally. Push operations will then fail by default, if a secret code, e.g., a
+checksum code is found and mistaken for a secret. The default push command can be overridden by:
+
+```shell
+`git push -o ignoreSecrets`
+```
+
 ## Python
 Install Python with the guidance of https://www.python.org/downloads/.
 The code **_requires_** Python 3.9 or higher to run but has only been tested with 3.9.

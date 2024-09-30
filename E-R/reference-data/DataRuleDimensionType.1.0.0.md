@@ -170,6 +170,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataRules[].DataRuleDimensionTypeID | one |  |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DimensionMetrics[].DataRuleDimensionTypeID | one |  |
 | Referred to by | [DataQualityRule.1.0.0](DataQualityRule.1.0.0.md) | DataRuleDimensionTypeID | one |  |
+| Referred to by | [DataQualitySummary.1.0.0](../work-product-component/DataQualitySummary.1.0.0.md) | DataQualitySummarySet[].DimensionMetrics[].DataRuleDimensionTypeID | one |  |
 | Referred to by | [QualityDataRule.1.1.0](QualityDataRule.1.1.0.md) | DataRuleDimensionTypeID | one |  |
 | Referred to by | [QualityDataRule.1.1.1](QualityDataRule.1.1.1.md) | DataRuleDimensionTypeID | one | Deprecated |
 
