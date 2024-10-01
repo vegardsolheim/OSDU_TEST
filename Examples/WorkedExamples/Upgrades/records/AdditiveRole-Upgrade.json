@@ -1,6 +1,6 @@
 {
   "id": "partition-id:reference-data--ReferenceValueUpgradeLookUp:AdditiveRole",
-  "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+  "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
   "acl": {
     "owners": [
       "someone@company.com"
@@ -22,15 +22,94 @@
     "Name": "AdditiveRole",
     "Description": "Reference value upgrade look-up table and usage references for AdditiveRole.",
     "Code": "AdditiveRole",
+    "IsComplexUpgrade": false,
     "UsingKinds": {
+      "osdu:wks:master-data--PlannedCementJob:1.1.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--PlannedCementJob:1.2.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--PlannedCementJob:1.4.0": [
         {
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
-          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--FluidAdditiveName:1.0.0": [
+        {
+          "Path": "data.AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.0.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.1.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.2.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.3.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
         }
       ]
     },
-    "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 09b61b0f.",
-    "CommitDate": "2022-10-23T15:33:59+02:00"
+    "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA d701738a.",
+    "CommitDate": "2024-09-27T16:19:40+00:00"
   }
 }

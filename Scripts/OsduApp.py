@@ -1254,7 +1254,7 @@ class OsduApp(wx.Frame):
         Logger.stage_info_pop()
         Logger.stage_info_push('Schema Upgrade Configuration Testing')
         SchemaUpgradeTester(configuration, not self.skip_md.GetValue() or self.force.GetValue())
-        Logger.report(report_spelling=False, what='Schema Upgrade/Reverence Value Look-Up')
+        Logger.report(report_spelling=False, what='Schema Upgrade/Reference Value Look-Up')
         Progress.increment_schema_upgrade(finish=True)
         Logger.stage_info_pop()
 

@@ -22,6 +22,7 @@ ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated
 * Link to &rarr; [Generated Schema ReferenceValueUpgradeLookUp.2.0.0.json](../../Generated/reference-data/ReferenceValueUpgradeLookUp.2.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ReferenceValueUpgradeLookUp.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReferenceValueUpgradeLookUp.2.0.0.json)
 * Link to &rarr; [Example Record ReferenceValueUpgradeLookUp.2.0.0.json](../../Examples/reference-data/ReferenceValueUpgradeLookUp.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Upgrades](../../Examples/WorkedExamples/Upgrades/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
