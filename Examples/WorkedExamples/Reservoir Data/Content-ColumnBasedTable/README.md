@@ -20,6 +20,8 @@ Common for all variants is the complete metadata definition in the `data` block 
 
 ## 1. Small Look-up Tables
 
+![Tabular Data](./illustrations/wpc-cbt-embedded.drawio.png)
+
 For small tables, often look-up tables, the tabular content can be embedded in the
 work-product-component--ColumnBasedTable. A [Facies table](../ColumnBasedTable/README.md#facies-table) is demonstrated
 in a related page.
@@ -28,6 +30,8 @@ Embedded content is placed inside the Storage record inside the `data` block und
 columns defined under `KeyColumns` and `Columns` reappear as data arrays.
 
 ## 2. Size-Unlimited, Raw Data
+
+![Tabular Data](./illustrations/wpc-cbt-File.TabularData.drawio.png)
 
 Work product component records (Storage records) are size limited. Large data are then handled by the
 [Dataset Service](https://community.opengroup.org/osdu/platform/system/dataset/-/tree/master/docs/docs). Data files in
