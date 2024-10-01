@@ -122,6 +122,12 @@ package "master-data Entities" as MasterData <<frame>>
 class "Agreement" <<master-data>> {
 Counterparties[]
 }
+class "BlowoutPreventer" <<master-data>> {
+ManufacturerID
+}
+class "BlowoutPreventerComponent" <<master-data>> {
+ManufacturerID
+}
 class "BusinessAssociate" <<master-data>> {
 OrganisationID
 }

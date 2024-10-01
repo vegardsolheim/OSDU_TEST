@@ -227,6 +227,22 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Bit Type**<br>
   (OSDU entity type **BitType** in group-type reference-data) Description: _The general type of drilling bit used to create a wellbore interval._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BitType](../../E-R/reference-data/BitType.1.0.2.md)
+<a name="Blowout-Preventer"></a>
+* **Blowout Preventer**<br>
+  (OSDU entity type **BlowoutPreventer** in group-type master-data) Description: _Information related to a Blowout Preventer actually or planned to be installed during well operations._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--BlowoutPreventer](../../E-R/master-data/BlowoutPreventer.1.0.0.md)
+<a name="Blowout-Preventer-Component"></a>
+* **Blowout Preventer Component**<br>
+  (OSDU entity type **BlowoutPreventerComponent** in group-type master-data) Description: _Information related to a component associated with a blowout preventer._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--BlowoutPreventerComponent](../../E-R/master-data/BlowoutPreventerComponent.1.0.0.md)
+<a name="Blowout-Preventer-Component-Type"></a>
+* **Blowout Preventer Component Type**<br>
+  (OSDU entity type **BlowoutPreventerComponentType** in group-type reference-data) Description: _Types of components associated with a blowout preventer stack._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BlowoutPreventerComponentType](../../E-R/reference-data/BlowoutPreventerComponentType.1.0.0.md)
+<a name="Blowout-Preventer-Connection-Type"></a>
+* **Blowout Preventer Connection Type**<br>
+  (OSDU entity type **BlowoutPreventerConnectionType** in group-type reference-data) Description: _Types of connections associated with a blowout preventer._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BlowoutPreventerConnectionType](../../E-R/reference-data/BlowoutPreventerConnectionType.1.0.0.md)
 <a name="Borehole"></a>
 * **Borehole**<br>
   (Wellbore) Borehole is a subset of Wellbore. Borehole is represented as Wellbore in OSDU.
@@ -432,6 +448,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Channel**<br>
   (ProspectType) Reservoir is sand fill in a river channel. Channel is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.1.0.md)
+<a name="Choke-Manifold-Type"></a>
+* **Choke Manifold Type**<br>
+  (OSDU entity type **ChokeManifoldType** in group-type reference-data) Description: _Types of choke manifolds used in well operations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ChokeManifoldType](../../E-R/reference-data/ChokeManifoldType.1.0.0.md)
 <a name="Chrono-Stratigraphic-Scheme"></a>
 * **Chrono Stratigraphic Scheme**<br>
   (OSDU entity type **ChronoStratigraphicScheme** in group-type reference-data) Description: _ChronoStratigraphicScheme defines a scheme, which groups ChronoStratigraphy records into a consistent set. The schemes are associated to well-known publications._<br>
@@ -540,6 +560,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Contractor Type**<br>
   (OSDU entity type **ContractorType** in group-type reference-data) Description: _The role of a contractor providing services, such as Recording, Line Clearing, Positioning, Data Processing._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ContractorType](../../E-R/reference-data/ContractorType.1.0.0.md)
+<a name="Control-Manifold-Type"></a>
+* **Control Manifold Type**<br>
+  (OSDU entity type **ControlManifoldType** in group-type reference-data) Description: _Types of control manifolds used in well operations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ControlManifoldType](../../E-R/reference-data/ControlManifoldType.1.0.0.md)
 <a name="Conventional"></a>
 * **Conventional**<br>
   (PlayType) An intention or development to produce hydrocarbons from a typical, porous and permeable reservoir. Conventional is represented as PlayType in OSDU.<br>

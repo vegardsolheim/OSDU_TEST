@@ -660,6 +660,22 @@
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.BasinNameAliases[]": "object"
   },
+  "osdu:wks:master-data--BlowoutPreventer:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
+  },
+  "osdu:wks:master-data--BlowoutPreventerComponent:1.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
+  },
   "osdu:wks:master-data--BoundaryFeature:1.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested"
@@ -2570,6 +2586,12 @@
   "osdu:wks:reference-data--BitType:1.0.2": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--BlowoutPreventerComponentType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--BlowoutPreventerConnectionType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--BottomHolePressureType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2675,6 +2697,9 @@
   "osdu:wks:reference-data--CementToolType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ChokeManifoldType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--ChronoStratigraphicScheme:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -2717,6 +2742,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ContractorType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ControlManifoldType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ConventionalCoreType:1.0.0": {
