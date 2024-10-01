@@ -9585,6 +9585,150 @@
       }
     ]
   },
+  "master-data--BlowoutPreventer.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "BlowoutPreventer",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--BlowoutPreventer:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "RigUtilizationID",
+        "targetEntity": "RigUtilization",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "WellPlanningWell",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ControlManifoldTypeID",
+        "targetEntity": "ControlManifoldType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ChokeManifoldTypeID",
+        "targetEntity": "ChokeManifoldType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BlowoutPreventerConnectionTypeID",
+        "targetEntity": "BlowoutPreventerConnectionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "master-data--BlowoutPreventerComponent.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0"
+    ],
+    "entity_name": "BlowoutPreventerComponent",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--BlowoutPreventerComponent:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BlowoutPreventerID",
+        "targetEntity": "BlowoutPreventer",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "WellPlanningWell",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BlowoutPreventerComponentTypeID",
+        "targetEntity": "BlowoutPreventerComponentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "master-data--BoundaryFeature.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -25807,6 +25951,68 @@
       }
     ]
   },
+  "reference-data--BlowoutPreventerComponentType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "BlowoutPreventerComponentType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--BlowoutPreventerComponentType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--BlowoutPreventerConnectionType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "BlowoutPreventerConnectionType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--BlowoutPreventerConnectionType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--BottomHolePressureType.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -26899,6 +27105,37 @@
       }
     ]
   },
+  "reference-data--ChokeManifoldType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ChokeManifoldType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ChokeManifoldType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--ChronoStratigraphicScheme.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -27325,6 +27562,37 @@
       }
     ],
     "kind": "osdu:wks:reference-data--ContractorType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--ControlManifoldType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ControlManifoldType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ControlManifoldType:1.0.0",
     "relations": [
       {
         "cardinality": "1",

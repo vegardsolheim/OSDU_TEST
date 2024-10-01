@@ -74,6 +74,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [BlowoutPreventer.1.0.0](../master-data/BlowoutPreventer.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | VerticalMeasurement | one |  |

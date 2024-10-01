@@ -22,6 +22,8 @@
 ## Types Consumed by the "Well" Data Domain
 
 * **master-data--Basin** &mdash; [osdu:wks:master-data--Basin:1.2.0](../master-data/Basin.1.2.0.md)<br>_A natural geographic area covering a single depositional system._
+* **master-data--BlowoutPreventer** &mdash; [osdu:wks:master-data--BlowoutPreventer:1.0.0](../master-data/BlowoutPreventer.1.0.0.md)<br>_Information related to a Blowout Preventer actually or planned to be installed during well operations._
+* **master-data--BlowoutPreventerComponent** &mdash; [osdu:wks:master-data--BlowoutPreventerComponent:1.0.0](../master-data/BlowoutPreventerComponent.1.0.0.md)<br>_Information related to a component associated with a blowout preventer._
 * **master-data--CollaborationProject** &mdash; [osdu:wks:master-data--CollaborationProject:1.0.0](../master-data/CollaborationProject.1.0.0.md)<br>_The context for a collaboration project, a multi-user collaboration space, also known as "system of engagement" with references to data in the "system of record"._
 * **master-data--Field** &mdash; [osdu:wks:master-data--Field:1.1.0](../master-data/Field.1.1.0.md)<br>_A mineral deposit that has been exploited for commercial purposes._
 * **master-data--GeoPoliticalEntity** &mdash; [osdu:wks:master-data--GeoPoliticalEntity:1.1.0](../master-data/GeoPoliticalEntity.1.1.0.md)<br>_A named geographical area which is defined and administered by an official entity._
