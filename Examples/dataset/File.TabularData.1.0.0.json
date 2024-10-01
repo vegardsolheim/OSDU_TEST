@@ -107,7 +107,9 @@
     "ColumnSpecifications": [
       {
         "ColumnName": "Example Column Name",
-        "CellFormat": "F10.2",
+        "ColumnFormat": "F10.2",
+        "ColumnSize": 16,
+        "ColumnStart": 10,
         "AbsentValue": "-999.25"
       }
     ],

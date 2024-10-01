@@ -3,7 +3,604 @@
 
 [[_TOC_]]
 
-# content--ColumnBasedTable
+# Tabular Data
+
+## ColumnBasedTable Work Product Component
+
+The [work-product-component--ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.4.0.md) serves
+as a 'Swiss army knife' for tabular data. There are multiple ways table content can be represented:
+
+Common for all variants is the complete metadata definition in the `data` block of the work-product-component, specifically:
+* `KeyColumns`, mandatory for look-up tables, absent or empty for generic tabular data.
+* `Columns`, all non-key data columns.
+* `ColumnSize`, the number of 'rows' in the table.
+* Since version 1.4.0, the ColumnBasedTable can refer explicitly to its context, either
+  * via `MasterDataID` to projects or surveys or
+  * via `WorkProductComponentID` to other work-product-components, e.g., Activity records.
+
+## 1. Small Look-up Tables
+
+For small tables, often look-up tables, the tabular content can be embedded in the
+work-product-component--ColumnBasedTable. A [Facies table](../ColumnBasedTable/README.md#facies-table) is demonstrated
+in a related page.
+
+Embedded content is placed inside the Storage record inside the `data` block under the `ColumnValues` array. Here the
+columns defined under `KeyColumns` and `Columns` reappear as data arrays.
+
+## 2. Size-Unlimited, Raw Data
+
+Work product component records (Storage records) are size limited. Large data are then handled by the
+[Dataset Service](https://community.opengroup.org/osdu/platform/system/dataset/-/tree/master/docs/docs). Data files in
+cloud storage are represented by the dataset group-type in the Storage Service.
+
+Tabular data can conveniently use the [dataset--File.TabularData](../../../../E-R/dataset/File.TabularData.1.0.0.md).
+This record repeats the column metadata but adds properties relevant to parsing the raw file data.
+
+This is demonstrated with a Gravity/Magnetic dataset, which is truncated for the purpose of
+the [example](./content/NT66-AGG-Data.truncated.dat). This is the file, which is subjected to registering with the
+Dataset Service. Originally, the data were accompanied by [metadata](./content/NT66-AGG-Metadata.dfn), here following
+the ASEG GDF2 standard.
+
+<details>
+
+<summary>File.TabularData Column Metadata</summary>
+
+<OsduImportJSON>[Full TabularData content record](./dataset/File.TabularData.NT66-AGG.json#only.data.ColumnBasedTableTemplateID|Columns)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ColumnBasedTableTemplateID": "namespace:master-data--ColumnBasedTableTemplate:ASEG-GDF2-NT66-AGD:",
+    "Columns": [
+      {
+        "ColumnName": "RT",
+        "ValueType": "string",
+        "ValueCount": 1
+      },
+      {
+        "ColumnName": "FLTLINE: Line number",
+        "ValueType": "number",
+        "ValueCount": 1
+      },
+      {
+        "ColumnName": "ALTITUDE: Sensor Height above WGS84 ellipsoid with Geoid (EGM96) correcti",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:"
+      },
+      {
+        "ColumnName": "Clearance_Bath: Aircraft Clearance above Bathymetry surface (m)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:"
+      },
+      {
+        "ColumnName": "DEM: Terrain Height above WGS84 ellipsoid with Geoid (EGM96) correct",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:"
+      },
+      {
+        "ColumnName": "DRAPESURFACE_EQUIV_120M: Drape surface for equivalent source construction (m)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:"
+      },
+      {
+        "ColumnName": "DRAPESURFACE_FOURIER_120M: Drape surface for fourier reconstruction (m)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:"
+      },
+      {
+        "ColumnName": "EAST: WGS84 SUTM55 Easting",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:"
+      },
+      {
+        "ColumnName": "FIDUCIAL: Fiducial (seconds)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:time:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:s:"
+      },
+      {
+        "ColumnName": "gD_EQUIV_2p2: Equivalent source derived vertical gravity (mGal)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:linear%20acceleration:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:mGal:"
+      },
+      {
+        "ColumnName": "gD_EQUIV_2p2_120M_GG: Equivalent source derived vertical gravity (mGal)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:linear%20acceleration:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:mGal:"
+      },
+      {
+        "ColumnName": "gD_FOURIER_0p0_1000_LWT_C120_ML: Fourier derived vertical Gravity(mGal)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:linear%20acceleration:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:mGal:"
+      },
+      {
+        "ColumnName": "gD_FOURIER_2p2_1000_LWT_C120_ML: Fourier derived vertical Gravity(mGal)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:linear%20acceleration:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:mGal:"
+      },
+      {
+        "ColumnName": "GDD_EQUIV_2p2: Equivalent source derived vertical gravity gradient(Eotvos)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "GDD_EQUIV_2p2_120M_GG: Equivalent source derived vertical gravity gradient(Eotvos)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "GDD_FOURIER_0p0_1000_LWT_C120_ML: Fourier derived vertical gravity gradient(Eotvos)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "GDD_FOURIER_2p2_1000_LWT_C120_ML: Fourier derived vertical gravity gradient(Eotvos)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "GDD_SPATIAL_2p2_2000x2800: Spatially derived vertical gravity gradient",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "GDD_SPATIAL_2p2_DT_2000x2800: 1D Detrended Spatially derived vertical gravity gradient",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "GNE_EQUIV_2p2: Equivalent source derived Gne curvature gradient(Eotvos)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "GNE_EQUIV_2p2_120M_GG: Equivalent source derived Gne curvature gradient(Eotvos)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "GNE_FOURIER_0p0_1000_LWT_C120_ML: Fourier derived Gne curvature gradient(Eotvos)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "GNE_FOURIER_2p2_1000_LWT_C120_ML: Fourier derived Gne curvature gradient(Eotvos)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "GUV_EQUIV_2p2: Equivalent source derived Guv curvature gradient(Eotvos)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "GUV_EQUIV_2p2_120M_GG: Equivalent source derived Guv curvature gradient(Eotvos)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "GUV_FOURIER_0p0_1000_LWT_C120_ML: Fourier derived Guv curvature gradient(Eotvos)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "GUV_FOURIER_2p2_1000_LWT_C120_ML: Fourier derived Guv curvature gradient(Eotvos)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "LATITUDE: WGS84 Latitude",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:plane%20angle:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:dega:"
+      },
+      {
+        "ColumnName": "LONGITUD: WGS84 Longitude",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:plane%20angle:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:dega:"
+      },
+      {
+        "ColumnName": "NORTH: WGS84 SUTM55 Northing",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:"
+      },
+      {
+        "ColumnName": "ON_LINE: AGG on line indicator",
+        "ValueType": "boolean",
+        "ValueCount": 1
+      },
+      {
+        "ColumnName": "RADAR: Radar Altimeter (m)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:"
+      },
+      {
+        "ColumnName": "surf_grv_plus_trend: surf_grv_plus_trend",
+        "ValueType": "number",
+        "ValueCount": 1
+      },
+      {
+        "ColumnName": "T_DD: SeaLevel Terrain effect calculated for DD(assumes density corre",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "T_NE: SeaLevel Terrain effect calculated for NE(assumes density corre",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "T_UV: SeaLevel Terrain effect calculated for UV(assumes density corre",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:reciprocal%20time%20squared:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:eotvos:"
+      },
+      {
+        "ColumnName": "TURBULENCE: Estimated vertical platform turbulence (mg)",
+        "ValueType": "number",
+        "ValueCount": 1,
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:linear%20acceleration:",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:mGal:"
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary>File.TabularData ColumnSpecifications</summary>
+
+<OsduImportJSON>[Full TabularData content record](./dataset/File.TabularData.NT66-AGG.json#only.data.ColumnSpecifications)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ColumnSpecifications": [
+      {
+        "ColumnName": "RT",
+        "ColumnFormat": "A4",
+        "ColumnSize": 4,
+        "ColumnStart": 0
+      },
+      {
+        "ColumnName": "FLTLINE: Line number",
+        "ColumnFormat": "F10.1",
+        "ColumnSize": 10,
+        "ColumnStart": 4
+      },
+      {
+        "ColumnName": "ALTITUDE: Sensor Height above WGS84 ellipsoid with Geoid (EGM96) correcti",
+        "ColumnFormat": "F7.2",
+        "ColumnSize": 7,
+        "ColumnStart": 14,
+        "AbsentValue": "-99.99"
+      },
+      {
+        "ColumnName": "Clearance_Bath: Aircraft Clearance above Bathymetry surface (m)",
+        "ColumnFormat": "F18.2",
+        "ColumnSize": 18,
+        "ColumnStart": 21,
+        "AbsentValue": "-9999999999999.99"
+      },
+      {
+        "ColumnName": "DEM: Terrain Height above WGS84 ellipsoid with Geoid (EGM96) correct",
+        "ColumnFormat": "F8.2",
+        "ColumnSize": 8,
+        "ColumnStart": 39,
+        "AbsentValue": "-999.99"
+      },
+      {
+        "ColumnName": "DRAPESURFACE_EQUIV_120M: Drape surface for equivalent source construction (m)",
+        "ColumnFormat": "F7.2",
+        "ColumnSize": 7,
+        "ColumnStart": 47,
+        "AbsentValue": "-99.99"
+      },
+      {
+        "ColumnName": "DRAPESURFACE_FOURIER_120M: Drape surface for fourier reconstruction (m)",
+        "ColumnFormat": "F7.2",
+        "ColumnSize": 7,
+        "ColumnStart": 54,
+        "AbsentValue": "-99.99"
+      },
+      {
+        "ColumnName": "EAST: WGS84 SUTM55 Easting",
+        "ColumnFormat": "F20.2",
+        "ColumnSize": 20,
+        "ColumnStart": 61,
+        "AbsentValue": "-999999999999999.99"
+      },
+      {
+        "ColumnName": "FIDUCIAL: Fiducial (seconds)",
+        "ColumnFormat": "F14.1",
+        "ColumnSize": 14,
+        "ColumnStart": 81,
+        "AbsentValue": "-9999999999.9"
+      },
+      {
+        "ColumnName": "gD_EQUIV_2p2: Equivalent source derived vertical gravity (mGal)",
+        "ColumnFormat": "F20.2",
+        "ColumnSize": 20,
+        "ColumnStart": 95,
+        "AbsentValue": "-999999999999999.99"
+      },
+      {
+        "ColumnName": "gD_EQUIV_2p2_120M_GG: Equivalent source derived vertical gravity (mGal)",
+        "ColumnFormat": "F20.2",
+        "ColumnSize": 20,
+        "ColumnStart": 115,
+        "AbsentValue": "-999999999999999.99"
+      },
+      {
+        "ColumnName": "gD_FOURIER_0p0_1000_LWT_C120_ML: Fourier derived vertical Gravity(mGal)",
+        "ColumnFormat": "F20.2",
+        "ColumnSize": 20,
+        "ColumnStart": 135,
+        "AbsentValue": "-999999999999999.99"
+      },
+      {
+        "ColumnName": "gD_FOURIER_2p2_1000_LWT_C120_ML: Fourier derived vertical Gravity(mGal)",
+        "ColumnFormat": "F20.2",
+        "ColumnSize": 20,
+        "ColumnStart": 155,
+        "AbsentValue": "-999999999999999.99"
+      },
+      {
+        "ColumnName": "GDD_EQUIV_2p2: Equivalent source derived vertical gravity gradient(Eotvos)",
+        "ColumnFormat": "F20.2",
+        "ColumnSize": 20,
+        "ColumnStart": 175,
+        "AbsentValue": "-999999999999999.99"
+      },
+      {
+        "ColumnName": "GDD_EQUIV_2p2_120M_GG: Equivalent source derived vertical gravity gradient(Eotvos)",
+        "ColumnFormat": "F20.2",
+        "ColumnSize": 20,
+        "ColumnStart": 195,
+        "AbsentValue": "-999999999999999.99"
+      },
+      {
+        "ColumnName": "GDD_FOURIER_0p0_1000_LWT_C120_ML: Fourier derived vertical gravity gradient(Eotvos)",
+        "ColumnFormat": "F6.2",
+        "ColumnSize": 6,
+        "ColumnStart": 215,
+        "AbsentValue": "-9.99"
+      },
+      {
+        "ColumnName": "GDD_FOURIER_2p2_1000_LWT_C120_ML: Fourier derived vertical gravity gradient(Eotvos)",
+        "ColumnFormat": "F20.2",
+        "ColumnSize": 20,
+        "ColumnStart": 221,
+        "AbsentValue": "-999999999999999.99"
+      },
+      {
+        "ColumnName": "GDD_SPATIAL_2p2_2000x2800: Spatially derived vertical gravity gradient",
+        "ColumnFormat": "F20.2",
+        "ColumnSize": 20,
+        "ColumnStart": 241,
+        "AbsentValue": "-999999999999999.99"
+      },
+      {
+        "ColumnName": "GDD_SPATIAL_2p2_DT_2000x2800: 1D Detrended Spatially derived vertical gravity gradient",
+        "ColumnFormat": "F20.2",
+        "ColumnSize": 20,
+        "ColumnStart": 261,
+        "AbsentValue": "-999999999999999.99"
+      },
+      {
+        "ColumnName": "GNE_EQUIV_2p2: Equivalent source derived Gne curvature gradient(Eotvos)",
+        "ColumnFormat": "F17.2",
+        "ColumnSize": 17,
+        "ColumnStart": 281,
+        "AbsentValue": "-999999999999.99"
+      },
+      {
+        "ColumnName": "GNE_EQUIV_2p2_120M_GG: Equivalent source derived Gne curvature gradient(Eotvos)",
+        "ColumnFormat": "F20.2",
+        "ColumnSize": 20,
+        "ColumnStart": 298,
+        "AbsentValue": "-999999999999999.99"
+      },
+      {
+        "ColumnName": "GNE_FOURIER_0p0_1000_LWT_C120_ML: Fourier derived Gne curvature gradient(Eotvos)",
+        "ColumnFormat": "F6.2",
+        "ColumnSize": 6,
+        "ColumnStart": 318,
+        "AbsentValue": "-9.99"
+      },
+      {
+        "ColumnName": "GNE_FOURIER_2p2_1000_LWT_C120_ML: Fourier derived Gne curvature gradient(Eotvos)",
+        "ColumnFormat": "F6.2",
+        "ColumnSize": 6,
+        "ColumnStart": 324,
+        "AbsentValue": "-9.99"
+      },
+      {
+        "ColumnName": "GUV_EQUIV_2p2: Equivalent source derived Guv curvature gradient(Eotvos)",
+        "ColumnFormat": "F6.2",
+        "ColumnSize": 6,
+        "ColumnStart": 330,
+        "AbsentValue": "-9.99"
+      },
+      {
+        "ColumnName": "GUV_EQUIV_2p2_120M_GG: Equivalent source derived Guv curvature gradient(Eotvos)",
+        "ColumnFormat": "F20.2",
+        "ColumnSize": 20,
+        "ColumnStart": 336,
+        "AbsentValue": "-999999999999999.99"
+      },
+      {
+        "ColumnName": "GUV_FOURIER_0p0_1000_LWT_C120_ML: Fourier derived Guv curvature gradient(Eotvos)",
+        "ColumnFormat": "F6.2",
+        "ColumnSize": 6,
+        "ColumnStart": 356,
+        "AbsentValue": "-9.99"
+      },
+      {
+        "ColumnName": "GUV_FOURIER_2p2_1000_LWT_C120_ML: Fourier derived Guv curvature gradient(Eotvos)",
+        "ColumnFormat": "F6.2",
+        "ColumnSize": 6,
+        "ColumnStart": 362,
+        "AbsentValue": "-9.99"
+      },
+      {
+        "ColumnName": "LATITUDE: WGS84 Latitude",
+        "ColumnFormat": "F10.6",
+        "ColumnSize": 10,
+        "ColumnStart": 368,
+        "AbsentValue": "-9.999999"
+      },
+      {
+        "ColumnName": "LONGITUD: WGS84 Longitude",
+        "ColumnFormat": "F10.6",
+        "ColumnSize": 10,
+        "ColumnStart": 378,
+        "AbsentValue": "-9.999999"
+      },
+      {
+        "ColumnName": "NORTH: WGS84 SUTM55 Northing",
+        "ColumnFormat": "F11.2",
+        "ColumnSize": 11,
+        "ColumnStart": 388,
+        "AbsentValue": "-999999.99"
+      },
+      {
+        "ColumnName": "ON_LINE: AGG on line indicator",
+        "ColumnFormat": "F11.0",
+        "ColumnSize": 11,
+        "ColumnStart": 399,
+        "AbsentValue": "-99999999."
+      },
+      {
+        "ColumnName": "RADAR: Radar Altimeter (m)",
+        "ColumnFormat": "F7.2",
+        "ColumnSize": 7,
+        "ColumnStart": 410,
+        "AbsentValue": "-99.99"
+      },
+      {
+        "ColumnName": "surf_grv_plus_trend: surf_grv_plus_trend",
+        "ColumnFormat": "F20.2",
+        "ColumnSize": 20,
+        "ColumnStart": 417,
+        "AbsentValue": "-999999999999999.99"
+      },
+      {
+        "ColumnName": "T_DD: SeaLevel Terrain effect calculated for DD(assumes density corre",
+        "ColumnFormat": "F5.1",
+        "ColumnSize": 5,
+        "ColumnStart": 437,
+        "AbsentValue": "-9.9"
+      },
+      {
+        "ColumnName": "T_NE: SeaLevel Terrain effect calculated for NE(assumes density corre",
+        "ColumnFormat": "F4.1",
+        "ColumnSize": 4,
+        "ColumnStart": 442,
+        "AbsentValue": "-.9"
+      },
+      {
+        "ColumnName": "T_UV: SeaLevel Terrain effect calculated for UV(assumes density corre",
+        "ColumnFormat": "F9.1",
+        "ColumnSize": 9,
+        "ColumnStart": 446,
+        "AbsentValue": "-99999.9"
+      },
+      {
+        "ColumnName": "TURBULENCE: Estimated vertical platform turbulence (mg)",
+        "ColumnFormat": "F6.2",
+        "ColumnSize": 6,
+        "ColumnStart": 455,
+        "AbsentValue": "-9.99"
+      }
+    ]
+  }
+}
+```
+</details>
+
+The example is using a fixed columnar format with format specifications provided by `ColumnSpecifications`. For datasets, which use a separator, e.g., comma, tab or |, `ColumnSpecifications` can be omitted. in this case the `ColumnSeparator` becomes mandatory.
+
+If explicit undefined value definitions are used, they must be defined per column in `ColumnSpecifications`. 
+
+Elements in the `ColumnSpecifications` are keyed to `KeyColumns[]` and `Columns[]` arrays by `ColumnName`.
+
+## 3. Size-Unlimited, Structured Data (JSON, XML)
+
+### Energistics EML as XML
+
+Example [EML 2.3 ColumnBasedTable as XML](./content/EML23-ColumnBasedTable.xml)
+
+### JSON Content
+
+#### Energistics EML as JSON
+
+Example [EML 2.3 ColumnBasedTable as JSON](./content/EML23-ColumnBasedTable.json)
+
+#### OSDU JSON
 
 This content schema, [content--ColumnBasedTable](../../../../E-R/content/ColumnBasedTable.1.0.0.md), reuses
 the [column metadata](../../../../E-R/abstract/AbstractReferencePropertyType.1.2.0.md) from
@@ -18,93 +615,6 @@ including `NaN`, `+Infinity`, `-Infinity`. The arrays are defined via
 
 This simplification avoids the use of the separate `UndefinedValueRows[]` as in
 work-product-component--ColumnBasedTable.
-
----
-
-[Back to TOC](#TOC)
-
-# work-product-components addressing Subsets of content-ColumnBasedTable
-
-A single cloud-based content representation may be referred to by multiple work-product-components,
-e.g., [GenericRepresentation](../../../../E-R/work-product-component/GenericRepresentation.1.2.0.md)
-and/or [GenericProperty](../../../../E-R/work-product-component/GenericProperty.1.2.0.md). The subset selection
-mechanism is contained in a
-dedicated [dataset--File.ColumnBasedTable](../../../../E-R/dataset/File.ColumnBasedTable.1.0.0.md).
-
-The principle is explained in the instance diagram below:
-
-![work-product-component to dataset to content](./illustrations/wpc-dataset-cbt.drawio.png)
-
-<details>
-
-<summary>File.ColumnBasedTable selecting two columns, Longitude and Latitude — example for GenericRepresentation usage</summary>
-
-<OsduImportJSON>[Full dataset--File.ColumnBasedTable record](./dataset/File.ColumnBasedTable.Representation.json#only.data.DatasetProperties|Selections)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "DatasetProperties": {
-      "FileSourceInfo": {
-        "FileSource": "s3://default_bucket/r1/data/provided/documents/NT66-AGG.json",
-        "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/NT66-AGG.json",
-        "PreloadFileCreateUser": "somebody@acme.org",
-        "PreloadFileCreateDate": "2019-12-16T11:46:20.163Z",
-        "PreloadFileModifyUser": "somebody.else@acme.org",
-        "PreloadFileModifyDate": "2019-12-20T17:20:05.356Z",
-        "Name": "NT66-AGG.json",
-        "FileSize": "459895122",
-        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fjson:",
-        "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
-        "ChecksumAlgorithm": "SHA-256"
-      }
-    },
-    "Selections": [
-      {
-        "ColumnName": "LONGITUD: WGS84 Longitude"
-      },
-      {
-        "ColumnName": "LATITUDE: WGS84 Latitude"
-      }
-    ]
-  }
-}
-```
-</details>
-
-<details>
-
-<summary>File.ColumnBasedTable selecting a gravity property column,  — example for GenericProperty usage of a single column</summary>
-
-<OsduImportJSON>[Full dataset--File.ColumnBasedTable record](./dataset/File.ColumnBasedTable.Property10.json#only.data.DatasetProperties|Selections)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "DatasetProperties": {
-      "FileSourceInfo": {
-        "FileSource": "s3://default_bucket/r1/data/provided/documents/NT66-AGG.json",
-        "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/NT66-AGG.json",
-        "PreloadFileCreateUser": "somebody@acme.org",
-        "PreloadFileCreateDate": "2019-12-16T11:46:20.163Z",
-        "PreloadFileModifyUser": "somebody.else@acme.org",
-        "PreloadFileModifyDate": "2019-12-20T17:20:05.356Z",
-        "Name": "NT66-AGG.json",
-        "FileSize": "459895122",
-        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fjson:",
-        "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
-        "ChecksumAlgorithm": "SHA-256"
-      }
-    },
-    "Selections": [
-      {
-        "ColumnName": "gD_EQUIV_2p2_120M_GG: Equivalent source derived vertical gravity (mGal)"
-      }
-    ]
-  }
-}
-```
-</details>
 
 ---
 

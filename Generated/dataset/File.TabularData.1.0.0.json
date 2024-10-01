@@ -157,12 +157,24 @@
                     "title": "Column Name",
                     "description": "The unique name of the column as defined in the column metadata, e.g., the work-product-component--TabularData record. ColumnName is mandatory."
                   },
-                  "CellFormat": {
+                  "ColumnFormat": {
                     "type": "string",
-                    "title": "Cell Format",
+                    "title": "Column Format",
                     "description": "The fixed format code, I for integer, A for string, F for floating point numbers, followed by a n integer number describing the field length. For floating point numbers (F), the number of decimals is indicated after the decimal point, i.e., F9.2 meaning field length 9 characters including sign and 2 characters behind the decimal point. The value type is defined in the column  metadata.",
                     "example": "F10.2",
                     "pattern": "^(F\\d+.\\d)|(A\\d+)|(I\\d+)$"
+                  },
+                  "ColumnSize": {
+                    "type": "integer",
+                    "title": "Column Size",
+                    "description": "Only used for fixed format parsing, i.e., when ColumnFormat is populated. It described the length (in bytes) of the column in the table row.",
+                    "example": 16
+                  },
+                  "ColumnStart": {
+                    "type": "integer",
+                    "title": "Column Start",
+                    "description": "Only used for fixed format parsing, i.e., when ColumnFormat is populated. It defined the start byte (starting with 0) to read the table cell value from.",
+                    "example": 10
                   },
                   "AbsentValue": {
                     "type": "string",

@@ -14,7 +14,7 @@ The purpose of this schema is best understood in the context of a columnar datas
 * Link to &rarr; [Authoring Schema AbstractReferencePropertyType.1.2.0.json](../../Authoring/abstract/AbstractReferencePropertyType.1.2.0.json)
 * Link to &rarr; [Generated Schema AbstractReferencePropertyType.1.2.0.json](../../Generated/abstract/AbstractReferencePropertyType.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractReferencePropertyType.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractReferencePropertyType.1.2.0.json)
-* Link to worked examples in context &rarr; [Topic: content--ColumnBasedTable](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
+* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--ColumnBasedTable:1.*`](../../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

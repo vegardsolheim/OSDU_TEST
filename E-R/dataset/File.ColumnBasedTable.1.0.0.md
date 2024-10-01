@@ -15,7 +15,7 @@ A dataset record representing a column based table file, e.g., in JSON or Parque
 * Link to &rarr; [Generated Schema File.ColumnBasedTable.1.0.0.json](../../Generated/dataset/File.ColumnBasedTable.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource File.ColumnBasedTable.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.ColumnBasedTable.1.0.0.json)
 * Link to &rarr; [Example Record File.ColumnBasedTable.1.0.0.json](../../Examples/dataset/File.ColumnBasedTable.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: content--ColumnBasedTable](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
+* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

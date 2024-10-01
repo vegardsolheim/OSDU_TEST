@@ -474,7 +474,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Column-Based-Table"></a>
 * **Column Based Table**<br>
   (OSDU entity type **ColumnBasedTable** in group-type work-product-component) Description: _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--ColumnBasedTable](../../E-R/work-product-component/ColumnBasedTable.1.3.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--ColumnBasedTable](../../E-R/work-product-component/ColumnBasedTable.1.4.0.md)
 <a name="Column-Based-Table-Template"></a>
 * **Column Based Table Template**<br>
   (OSDU entity type **ColumnBasedTableTemplate** in group-type master-data) Description: _An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself._<br>
@@ -2939,10 +2939,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 
 ## T
 
-<a name="Tabular-Data"></a>
-* **Tabular Data**<br>
-  (OSDU entity type **TabularData** in group-type work-product-component) Description: _Similar to a ColumnBasedTable TabularData carry the column metadata for an associated dataset, which often follows external (non-OSDU standards) standards. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Column values are exclusively stored in the cloud dataset as dataset--File.TabularData._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--TabularData](../../E-R/work-product-component/TabularData.1.0.0.md)
 <a name="Target-Shape"></a>
 * **Target Shape**<br>
   (OSDU entity type **TargetShape** in group-type reference-data) Description: _Target shape such as point, rectangular etc._<br>

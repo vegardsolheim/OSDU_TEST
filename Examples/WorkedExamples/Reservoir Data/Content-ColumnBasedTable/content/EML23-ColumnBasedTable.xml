@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml23:ColumnBasedTable xmlns:eml23="http://www.energistics.org/energyml/data/commonv2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" schemaVersion="2.3" uuid="62245eb4-dbf4-4871-97de-de9e4f4597be" xsi:type="eml23:ColumnBasedTable">
+	<eml23:Citation xsi:type="eml23:Citation">
+		<eml23:Title xsi:type="eml23:String256">My String Table Lookup</eml23:Title>
+		<eml23:Originator xsi:type="eml23:String64">philippe</eml23:Originator>
+		<eml23:Creation xsi:type="eml23:TimeStamp">2024-09-23T16:27:47Z</eml23:Creation>
+		<eml23:Format xsi:type="eml23:String2000">F2I-CONSULTING:FESAPI Example:3.0.0.0</eml23:Format>
+	</eml23:Citation>
+	<eml23:Column xsi:type="eml23:Column">
+		<eml23:ValueCountPerRow xsi:type="eml23:PositiveLong">1</eml23:ValueCountPerRow>
+		<eml23:PropertyKind xsi:type="eml23:DataObjectReference">
+			<eml23:Uuid xsi:type="eml23:UuidString">838b1a9b-2fca-4e2e-aae3-323ef1bc59c7</eml23:Uuid>
+			<eml23:QualifiedType xsi:type="eml23:QualifiedType">eml23.PropertyKind</eml23:QualifiedType>
+			<eml23:Title xsi:type="eml23:String2000">facies type</eml23:Title>
+		</eml23:PropertyKind>
+		<eml23:Values xsi:type="eml23:StringXmlArray">
+			<eml23:CountPerValue xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:long">1</eml23:CountPerValue>
+			<eml23:Values xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:string">sandstone</eml23:Values>
+			<eml23:Values xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:string">clay</eml23:Values>
+			<eml23:Values xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:string">limestone</eml23:Values>
+		</eml23:Values>
+	</eml23:Column>
+	<eml23:KeyColumn xsi:type="eml23:Column">
+		<eml23:ValueCountPerRow xsi:type="eml23:PositiveLong">1</eml23:ValueCountPerRow>
+		<eml23:PropertyKind xsi:type="eml23:DataObjectReference">
+			<eml23:Uuid xsi:type="eml23:UuidString">323df361-784e-4062-a346-ff4ba80a78f0</eml23:Uuid>
+			<eml23:QualifiedType xsi:type="eml23:QualifiedType">eml23.PropertyKind</eml23:QualifiedType>
+			<eml23:Title xsi:type="eml23:String2000">ordinal number</eml23:Title>
+		</eml23:PropertyKind>
+		<eml23:Values xsi:type="eml23:IntegerXmlArray">
+			<eml23:CountPerValue xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:long">1</eml23:CountPerValue>
+			<eml23:NullValue xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="xsd:long">0</eml23:NullValue>
+			<eml23:Values xsi:type="eml23:IntegerXmlArrayList">1 2 3</eml23:Values>
+		</eml23:Values>
+	</eml23:KeyColumn>
+</eml23:ColumnBasedTable>
