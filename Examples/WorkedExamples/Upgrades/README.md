@@ -114,8 +114,6 @@ Figure 1 shows the upgrade chain specification to the kind `osdu:wks:work-produc
 
 <summary>Example Chain for <code>WellboreMarkerSet:1.2.0</code>.</summary>
 
-<OsduImportJSON>[SchemaUpgradeChain Specification, WellboreMarkerSet:1.2.0](./records/WellboreMarkerSet-SchemaUpgradeChain.json#only.data)</OsduImportJSON>
-
 ```json
 {
   "data": {
@@ -185,8 +183,6 @@ The ReferenceValueUpgradeLookUp for BitType (and other reference value types) co
 
 <summary>Reference Value Upgrade LookUp for <code>BitType</code> in <code>data.LookUp</code>.</summary>
 
-<OsduImportJSON>[Reference Value Upgrade Specification, BitType](./records/BitType-Upgrade.json#only.data.LookUp)</OsduImportJSON>
-
 ```json
 {
   "data": {
@@ -233,8 +229,6 @@ indicates usage in arrays.
 <details>
 
 <summary>Reference Value Usage of <code>BitType</code> in <code>data.UsingKinds</code>.</summary>
-
-<OsduImportJSON>[Reference Value Usage, BitType](./records/BitType-Upgrade.json#only.data.UsingKinds)</OsduImportJSON>
 
 ```json
 {
@@ -313,8 +307,6 @@ multiple lists or deprecated and renamed to another reference value list. Such c
 
 <summary>Reference Value LookUp of <code>AdditiveType</code>, Complex Reassignment.</summary>
 
-<OsduImportJSON>[Reference Value LookUp, AdditiveType, complex reassignment, full record](./records/AdditiveType-Upgrade.json#only.data.Code|Description|IsComplexUpgrade)</OsduImportJSON>
-
 ```json
 {
   "data": {
@@ -352,8 +344,6 @@ designated for upgrade are found.
 <details>
 
 <summary>Reference Value Usage of <code>AdditiveType</code> in <code>data.UsingKinds</code>.</summary>
-
-<OsduImportJSON>[Reference Value Usage, AdditiveType](./records/AdditiveType-Upgrade.json#only.data.UsingKinds)</OsduImportJSON>
 
 ```json
 {
@@ -496,8 +486,6 @@ whether any of the values needs to be replaced anr transformed.
 
 <summary>Reference Value LookUp of <code>AdditiveType</code> in <code>data.LookUp</code>, simple swap.</summary>
 
-<OsduImportJSON>[Reference Value LookUp, AdditiveType, simple swap, full record](./records/AdditiveType-Upgrade.json#only.data.LookUp.partition-id:reference-data--AdditiveType:Mutual%20Solvent:)</OsduImportJSON>
-
 ```json
 {
   "data": {
@@ -514,8 +502,6 @@ whether any of the values needs to be replaced anr transformed.
 <details>
 
 <summary>Reference Value LookUp of <code>AdditiveType</code> in <code>data.LookUp</code>, Complex Reassignment.</summary>
-
-<OsduImportJSON>[Reference Value LookUp, AdditiveType, complex reassignment, full record](./records/AdditiveType-Upgrade.json#only.data.LookUp.partition-id:reference-data--AdditiveType:Corrosion%20Inhibitor:)</OsduImportJSON>
 
 ```json
 {
@@ -548,7 +534,6 @@ to place the `SupersededBy` value. This is done by looking up the ReferenceValue
 
 <summary>Reference Property LookUp of <code>AdditiveRole</code> in <code>data.UsingKinds</code>, Complex Reassignment.</summary>
 
-<OsduImportJSON>[Reference Property LookUp, AdditiveRole, complex reassignment, full record](./records/AdditiveRole-Upgrade.json#only.data.UsingKinds)</OsduImportJSON>
 
 ```json
 {
