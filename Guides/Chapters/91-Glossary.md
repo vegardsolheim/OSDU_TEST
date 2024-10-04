@@ -227,6 +227,22 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Bit Type**<br>
   (OSDU entity type **BitType** in group-type reference-data) Description: _The general type of drilling bit used to create a wellbore interval._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BitType](../../E-R/reference-data/BitType.1.0.2.md)
+<a name="Blowout-Preventer"></a>
+* **Blowout Preventer**<br>
+  (OSDU entity type **BlowoutPreventer** in group-type master-data) Description: _Information related to a Blowout Preventer actually or planned to be installed during well operations._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--BlowoutPreventer](../../E-R/master-data/BlowoutPreventer.1.0.0.md)
+<a name="Blowout-Preventer-Component"></a>
+* **Blowout Preventer Component**<br>
+  (OSDU entity type **BlowoutPreventerComponent** in group-type master-data) Description: _Information related to a component associated with a blowout preventer._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--BlowoutPreventerComponent](../../E-R/master-data/BlowoutPreventerComponent.1.0.0.md)
+<a name="Blowout-Preventer-Component-Type"></a>
+* **Blowout Preventer Component Type**<br>
+  (OSDU entity type **BlowoutPreventerComponentType** in group-type reference-data) Description: _Types of components associated with a blowout preventer stack._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BlowoutPreventerComponentType](../../E-R/reference-data/BlowoutPreventerComponentType.1.0.0.md)
+<a name="Blowout-Preventer-Connection-Type"></a>
+* **Blowout Preventer Connection Type**<br>
+  (OSDU entity type **BlowoutPreventerConnectionType** in group-type reference-data) Description: _Types of connections associated with a blowout preventer._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BlowoutPreventerConnectionType](../../E-R/reference-data/BlowoutPreventerConnectionType.1.0.0.md)
 <a name="Borehole"></a>
 * **Borehole**<br>
   (Wellbore) Borehole is a subset of Wellbore. Borehole is represented as Wellbore in OSDU.
@@ -432,6 +448,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Channel**<br>
   (ProspectType) Reservoir is sand fill in a river channel. Channel is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.1.0.md)
+<a name="Choke-Manifold-Type"></a>
+* **Choke Manifold Type**<br>
+  (OSDU entity type **ChokeManifoldType** in group-type reference-data) Description: _Types of choke manifolds used in well operations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ChokeManifoldType](../../E-R/reference-data/ChokeManifoldType.1.0.0.md)
 <a name="Chrono-Stratigraphic-Scheme"></a>
 * **Chrono Stratigraphic Scheme**<br>
   (OSDU entity type **ChronoStratigraphicScheme** in group-type reference-data) Description: _ChronoStratigraphicScheme defines a scheme, which groups ChronoStratigraphy records into a consistent set. The schemes are associated to well-known publications._<br>
@@ -540,6 +560,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Contractor Type**<br>
   (OSDU entity type **ContractorType** in group-type reference-data) Description: _The role of a contractor providing services, such as Recording, Line Clearing, Positioning, Data Processing._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ContractorType](../../E-R/reference-data/ContractorType.1.0.0.md)
+<a name="Control-Manifold-Type"></a>
+* **Control Manifold Type**<br>
+  (OSDU entity type **ControlManifoldType** in group-type reference-data) Description: _Types of control manifolds used in well operations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ControlManifoldType](../../E-R/reference-data/ControlManifoldType.1.0.0.md)
 <a name="Conventional"></a>
 * **Conventional**<br>
   (PlayType) An intention or development to produce hydrocarbons from a typical, porous and permeable reservoir. Conventional is represented as PlayType in OSDU.<br>
@@ -652,6 +676,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Data Quality Rule Status**<br>
   (OSDU entity type **DataQualityRuleStatus** in group-type reference-data) Description: _The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DataQualityRuleStatus](../../E-R/reference-data/DataQualityRuleStatus.1.0.0.md)
+<a name="Data-Quality-Summary"></a>
+* **Data Quality Summary**<br>
+  (OSDU entity type **DataQualitySummary** in group-type work-product-component) Description: _This is used to store the latest summary of data quality evaluation results for each RuleSet and is associated by reference to a work product component or master data object. Only 1 DataQualitySummary per WPC/Master Object_<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--DataQualitySummary](../../E-R/work-product-component/DataQualitySummary.1.0.0.md)
 <a name="Data-Rule-Dimension-Type"></a>
 * **Data Rule Dimension Type**<br>
   (OSDU entity type **DataRuleDimensionType** in group-type reference-data) Description: _A set of data quality rules to assess a specific aspect in the trustworthiness of data._<br>
@@ -742,10 +770,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Document"></a>
 * **Document**<br>
   (OSDU entity type **Document** in group-type work-product-component) Description: _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--Document](../../E-R/work-product-component/Document.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--Document](../../E-R/work-product-component/Document.1.3.0.md)
 <a name="Document-Store"></a>
 * **Document Store**<br>
   A Document Store is a document-oriented database is designed for storing, retrieving, and managing semi-structured data.
+<a name="Document-Taxonomy"></a>
+* **Document Taxonomy**<br>
+  (OSDU entity type **DocumentTaxonomy** in group-type reference-data) Description: _The Document Taxonomy provides a structured taxonomy for categorising document types. This taxonomy adheres to a consistent naming convention of a DISCIPLINE followed by a relevant DocumentType. In the practical implementation it uses a dot-based nomenclature e.g., <DISCIPLINE>.<DocumentType>, allowing for a two level hierarchy of the document type to support classification and search._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DocumentTaxonomy](../../E-R/reference-data/DocumentTaxonomy.1.0.0.md)
 <a name="Document-Type"></a>
 * **Document Type**<br>
   (OSDU entity type **DocumentType** in group-type reference-data) Description: _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._<br>
@@ -2722,7 +2754,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Side-car"></a>
 * **Side-car**<br>
   (OSDU) A OSDU design pattern to define domain specific extensions to frequently used, cross-domain relevant schemas. An example is WellPlanningWellbore extending (=being the side-car) Wellbore ('motorbike').<br>
-    &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.1.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.1.md)
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.2.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.5.1.md)
 <a name="Sidewall-Core-Type"></a>
 * **Sidewall Core Type**<br>
   (OSDU entity type **SidewallCoreType** in group-type reference-data) Description: _A type of sidewall core based on the method of collection._<br>
@@ -3393,8 +3425,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [master-data--WellPlanningWell](../../E-R/master-data/WellPlanningWell.1.1.0.md)
 <a name="Well-Planning-Wellbore"></a>
 * **Well Planning Wellbore**<br>
-  (OSDU entity type **WellPlanningWellbore** in group-type master-data) Description: _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.1.0.md)
+  (OSDU entity type **WellPlanningWellbore** in group-type master-data) Description: _A planned wellbore extending from a point at the earth's surface to the maximum point of penetration (planned total depth)._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.2.0.md)
 <a name="Well-Product-Type"></a>
 * **Well Product Type**<br>
   (OSDU entity type **WellProductType** in group-type reference-data) Description: _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._<br>

@@ -121,14 +121,17 @@ Figure 1 shows the upgrade chain specification to the kind `osdu:wks:work-produc
     "Description": "Schema upgrade chain(s) for Storage records from and to kind osdu:wks:work-product-component--WellboreMarkerSet:1.2.0. SourceKinds specify the sourced, from which upgrades are possible (empty for initial versions). SchemaUpgradeSpecificationIDs specify the upgrade record IDs, wo which upgrade specifications are available (empty for latest schema versions).",
     "Code": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0",
     "SchemaUpgradeSpecificationIDs": [
-      "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--WellboreMarkerSet:1.2.1:"
+      "partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--WellboreMarkerSet:1.2.1:",
+      "partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--WellboreMarkerSet:1.3.0:",
+      "partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--WellboreMarkerSet:1.4.0:",
+      "partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--WellboreMarkerSet:1.5.0:"
     ],
     "SourceKinds": [
       "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0",
       "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0"
     ],
-    "Source": "Workbook Authoring/SchemaUpgradeChain.1.0.0.xlsx; commit SHA c7b28504.",
-    "CommitDate": "2022-09-10T13:56:50+02:00"
+    "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 100f3dcb.",
+    "CommitDate": "2024-09-26T13:12:03+00:00"
   }
 }
 ```
@@ -180,8 +183,6 @@ The ReferenceValueUpgradeLookUp for BitType (and other reference value types) co
 
 <summary>Reference Value Upgrade LookUp for <code>BitType</code> in <code>data.LookUp</code>.</summary>
 
-<OsduImportJSON>[Reference Value Upgrade Specification, BitType](./records/BitType-Upgrade.json#only.data.LookUp)</OsduImportJSON>
-
 ```json
 {
   "data": {
@@ -229,16 +230,56 @@ indicates usage in arrays.
 
 <summary>Reference Value Usage of <code>BitType</code> in <code>data.UsingKinds</code>.</summary>
 
-<OsduImportJSON>[Reference Value Usage, BitType](./records/BitType-Upgrade.json#only.data.UsingKinds)</OsduImportJSON>
-
 ```json
 {
   "data": {
     "UsingKinds": {
+      "osdu:wks:master-data--OperationsReport:1.0.0": [
+        {
+          "Path": "data.BitRecord[].TypeBit",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--OperationsReport:1.1.0": [
+        {
+          "Path": "data.BitRecord[].TypeBit",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--OperationsReport:1.2.0": [
+        {
+          "Path": "data.BitRecord[].TypeBit",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--OperationsReport:1.3.0": [
+        {
+          "Path": "data.BitRecord[].TypeBit",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--OperationsReport:1.4.0": [
         {
           "Path": "data.BitRecord[].TypeBit",
-          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
+        {
+          "Path": "data.BitRecord[].TypeBit",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
         }
       ]
     }
@@ -265,8 +306,6 @@ multiple lists or deprecated and renamed to another reference value list. Such c
 <details>
 
 <summary>Reference Value LookUp of <code>AdditiveType</code>, Complex Reassignment.</summary>
-
-<OsduImportJSON>[Reference Value LookUp, AdditiveType, complex reassignment, full record](./records/AdditiveType-Upgrade.json#only.data.Code|Description|IsComplexUpgrade)</OsduImportJSON>
 
 ```json
 {
@@ -306,16 +345,101 @@ designated for upgrade are found.
 
 <summary>Reference Value Usage of <code>AdditiveType</code> in <code>data.UsingKinds</code>.</summary>
 
-<OsduImportJSON>[Reference Value Usage, AdditiveType](./records/AdditiveType-Upgrade.json#only.data.UsingKinds)</OsduImportJSON>
-
 ```json
 {
   "data": {
     "UsingKinds": {
+      "osdu:wks:master-data--PlannedCementJob:1.0.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--PlannedCementJob:1.1.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--PlannedCementJob:1.2.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--PlannedCementJob:1.4.0": [
         {
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
-          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--FluidAdditiveName:1.0.0": [
+        {
+          "Path": "data.AdditiveTypeID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.0.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.1.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.2.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.3.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveTypeID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
         }
       ]
     }
@@ -328,7 +452,7 @@ designated for upgrade are found.
 the values identify the cumulative `Path` to the property holding the AdditiveType value and a `SearchModeID`. In the
 example, the using kinds are two versions of `PlannedCementJob`. The `Path` is the same for both because the property
 was part of the initial schema definition. The `[]` symbol denotes usage in arrays. In such cases it becomes critical
-to inspect the `SearchModeID`. There are four different possible values:
+to inspect the `SearchModeIDs`. There are four different possible values:
 
 | `id`                                                                | Name            | Description                                                                                                                                                                                                                               |
 |---------------------------------------------------------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -337,7 +461,7 @@ to inspect the `SearchModeID`. There are four different possible values:
 | partition-id:reference-data--DiscoverabilityBySearch:QueryNested    | Query Nested    | The property in context is located in an object inside an array, which is indexed as 'nested', see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#nested-queries.      |
 | partition-id:reference-data--DiscoverabilityBySearch:QuerySimple    | Query Simple    | The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/api.md#text-queries.     |
 
-In the AdditiveType example, `SearchModeID` is set to `partition-id:reference-data--DiscoverabilityBySearch:None:`,
+In the AdditiveType example, `SearchModeIDs` is set to `partition-id:reference-data--DiscoverabilityBySearch:None:`,
 which means the values to be treated cannot be found via Search at all. The upgrade must crawl through all records of
 kind `osdu:wks:master-data--PlannedCementJob:1.0.0` and `osdu:wks:master-data--PlannedCementJob:1.1.0` and check whether
 a value in the cumulative path and nested arrays
@@ -362,15 +486,11 @@ whether any of the values needs to be replaced anr transformed.
 
 <summary>Reference Value LookUp of <code>AdditiveType</code> in <code>data.LookUp</code>, simple swap.</summary>
 
-<OsduImportJSON>[Reference Value LookUp, AdditiveType, simple swap, full record](./records/AdditiveType-Upgrade.json#only.data.LookUp.partition-id:reference-data--AdditiveType:Mutual%20Solvent:)</OsduImportJSON>
-
 ```json
 {
   "data": {
     "LookUp": {
-      "partition-id:reference-data--AdditiveType:Mutual%20Solvent:": {
-        "SupersededBy": "partition-id:reference-data--AdditiveType:MutualSolvent:"
-      }
+      "partition-id:reference-data--AdditiveType:Mutual%20Solvent:": {}
     }
   }
 }
@@ -382,8 +502,6 @@ whether any of the values needs to be replaced anr transformed.
 <details>
 
 <summary>Reference Value LookUp of <code>AdditiveType</code> in <code>data.LookUp</code>, Complex Reassignment.</summary>
-
-<OsduImportJSON>[Reference Value LookUp, AdditiveType, complex reassignment, full record](./records/AdditiveType-Upgrade.json#only.data.LookUp.partition-id:reference-data--AdditiveType:Corrosion%20Inhibitor:)</OsduImportJSON>
 
 ```json
 {
@@ -416,16 +534,93 @@ to place the `SupersededBy` value. This is done by looking up the ReferenceValue
 
 <summary>Reference Property LookUp of <code>AdditiveRole</code> in <code>data.UsingKinds</code>, Complex Reassignment.</summary>
 
-<OsduImportJSON>[Reference Property LookUp, AdditiveRole, complex reassignment, full record](./records/AdditiveRole-Upgrade.json#only.data.UsingKinds)</OsduImportJSON>
 
 ```json
 {
   "data": {
     "UsingKinds": {
+      "osdu:wks:master-data--PlannedCementJob:1.1.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--PlannedCementJob:1.2.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--PlannedCementJob:1.3.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--PlannedCementJob:1.4.0": [
         {
           "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
-          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--FluidAdditiveName:1.0.0": [
+        {
+          "Path": "data.AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.0.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.1.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.2.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--CementJob:1.3.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid[].CementAdditives[].AdditiveRoleID",
+          "SearchModeIDs": [
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:",
+            "partition-id:reference-data--DiscoverabilityBySearch:None:"
+          ]
         }
       ]
     }

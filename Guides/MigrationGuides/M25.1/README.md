@@ -4,6 +4,14 @@
 
 # Milestone M25.1 Migration
 
+## master-data Group Type
+
+* [Migration from osdu:wks:master-data--WellPlanningWellbore:1.1.0 &rarr; osdu:wks:master-data--WellPlanningWellbore:1.2.0](master-data--WellPlanningWellbore.1.1.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ## reference-data Group Type
 
 * [Content change in osdu:wks:reference-data--ConveyanceMethod:1.0.0](reference-data--ConveyanceMethod.1.0.0.md)
@@ -18,7 +26,7 @@
 
 ## work-product-component Group Type
 
-* [Migration from osdu:wks:work-product-component--VelocityModeling:1.3.0 &rarr; osdu:wks:work-product-component--VelocityModeling:1.4.0](work-product-component--VelocityModeling.1.3.0.md)
+* [Migration from osdu:wks:work-product-component--Document:1.2.0 &rarr; osdu:wks:work-product-component--Document:1.3.0](work-product-component--Document.1.2.0.md)
 
 ---
 

@@ -1,0 +1,8 @@
+{
+  "Description": "This parameter file contains known errors occurring during the schema validation of schema-upgraded, auto-generated example records.",
+  "KnownErrors": {
+    "data.TubularComponentMaterialTypeID": "'namespace:reference-data--MaterialType:Water:' does not match",
+    "data.SurveyToolTypeID": "'Example Type of the Survey Tool' does not match",
+    "data.InterpretationID": "'namespace:work-product-component--AquiferInterpretation:AquiferInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:' does not match"
+  }
+}

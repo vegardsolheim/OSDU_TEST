@@ -243,6 +243,7 @@ The utilization of a rig during the drilling phase of a section
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [BlowoutPreventer.1.0.0](BlowoutPreventer.1.0.0.md) | RigUtilizationID | one |  |
 | Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | RigUtilizationID | one |  |
 | Referred to by | [WellBarrierElementTest.1.1.0](WellBarrierElementTest.1.1.0.md) | RigUtilizationID | one |  |
 | Referred to by | [WellBarrierElementTest.1.2.0](WellBarrierElementTest.1.2.0.md) | RigUtilizationID | one |  |

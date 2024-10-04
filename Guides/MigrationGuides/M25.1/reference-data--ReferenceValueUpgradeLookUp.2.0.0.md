@@ -26,8 +26,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceCurationStatus | ResourceCurationStatus | Reference value upgrade look-up table and usage references for ResourceCurationStatus. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceLifecycleStatus | ResourceLifecycleStatus | Reference value upgrade look-up table and usage references for ResourceLifecycleStatus. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceSecurityClassification | ResourceSecurityClassification | Reference value upgrade look-up table and usage references for ResourceSecurityClassification. | Changes in UsingKinds |
-| partition-id:reference-data--ReferenceValueUpgradeLookUp:VelocityAnalysisMethod | VelocityAnalysisMethod | Reference value upgrade look-up table and usage references for VelocityAnalysisMethod. | Changes in UsingKinds |
-| partition-id:reference-data--ReferenceValueUpgradeLookUp:VelocityType | VelocityType | Reference value upgrade look-up table and usage references for VelocityType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementPath | VerticalMeasurementPath | Reference value upgrade look-up table and usage references for VerticalMeasurementPath. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementType | VerticalMeasurementType | Reference value upgrade look-up table and usage references for VerticalMeasurementType. | Changes in UsingKinds |
 
 # Value Spreadsheet and Manifest

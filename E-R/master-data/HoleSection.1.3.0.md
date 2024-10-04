@@ -258,6 +258,8 @@ A section of a wellbore drilled with a constant bit and/or under-reamer diameter
 | Referred to by | [WellboreArchitecture.1.2.0](WellboreArchitecture.1.2.0.md) | HoleSectionIDs[] | many (as array) |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | HoleSectionID | one |  |
+| Referred to by | [WellPlanningWellbore.1.2.0](WellPlanningWellbore.1.2.0.md) | HoleSectionID | one |  |
+| Referred to by | [WellPlanningWellbore.1.2.0](WellPlanningWellbore.1.2.0.md) | PlannedHoleSections[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

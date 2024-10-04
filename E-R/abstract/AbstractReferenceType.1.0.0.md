@@ -116,6 +116,8 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [BitType.1.0.0](../reference-data/BitType.1.0.0.md) | allOf | one |  |
 | Included by | [BitType.1.0.1](../reference-data/BitType.1.0.1.md) | allOf | one |  |
 | Included by | [BitType.1.0.2](../reference-data/BitType.1.0.2.md) | allOf | one |  |
+| Included by | [BlowoutPreventerComponentType.1.0.0](../reference-data/BlowoutPreventerComponentType.1.0.0.md) | allOf | one |  |
+| Included by | [BlowoutPreventerConnectionType.1.0.0](../reference-data/BlowoutPreventerConnectionType.1.0.0.md) | allOf | one |  |
 | Included by | [BottomHolePressureType.1.0.0](../reference-data/BottomHolePressureType.1.0.0.md) | allOf | one |  |
 | Included by | [BoundaryRelationType.1.0.0](../reference-data/BoundaryRelationType.1.0.0.md) | allOf | one |  |
 | Included by | [BusinessAssociateServiceQualityType.1.0.0](../reference-data/BusinessAssociateServiceQualityType.1.0.0.md) | allOf | one |  |
@@ -151,6 +153,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [CementStageType.1.0.0](../reference-data/CementStageType.1.0.0.md) | allOf | one |  |
 | Included by | [CementTOCLocateMethod.1.0.0](../reference-data/CementTOCLocateMethod.1.0.0.md) | allOf | one |  |
 | Included by | [CementToolType.1.0.0](../reference-data/CementToolType.1.0.0.md) | allOf | one |  |
+| Included by | [ChokeManifoldType.1.0.0](../reference-data/ChokeManifoldType.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphicScheme.1.0.0](../reference-data/ChronoStratigraphicScheme.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphy.1.0.0](../reference-data/ChronoStratigraphy.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphy.1.1.0](../reference-data/ChronoStratigraphy.1.1.0.md) | allOf | one |  |
@@ -163,6 +166,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [CompressionMethodType.1.0.1](../reference-data/CompressionMethodType.1.0.1.md) | allOf | one |  |
 | Included by | [ContactRoleType.1.0.0](../reference-data/ContactRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [ContractorType.1.0.0](../reference-data/ContractorType.1.0.0.md) | allOf | one |  |
+| Included by | [ControlManifoldType.1.0.0](../reference-data/ControlManifoldType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreType.1.0.0](../reference-data/ConventionalCoreType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreType.1.0.1](../reference-data/ConventionalCoreType.1.0.1.md) | allOf | one |  |
 | Included by | [ConveyanceMethod.1.0.0](../reference-data/ConveyanceMethod.1.0.0.md) | allOf | one |  |
@@ -193,6 +197,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DiscoverabilityBySearch.1.0.0](../reference-data/DiscoverabilityBySearch.1.0.0.md) | allOf | one |  |
 | Included by | [DiscretisationSchemeType.1.0.0](../reference-data/DiscretisationSchemeType.1.0.0.md) | allOf | one |  |
 | Included by | [DispositionType.1.0.0](../reference-data/DispositionType.1.0.0.md) | allOf | one |  |
+| Included by | [DocumentTaxonomy.1.0.0](../reference-data/DocumentTaxonomy.1.0.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.1](../reference-data/DocumentType.1.0.1.md) | allOf | one |  |
 | Included by | [DomainType.1.0.0](../reference-data/DomainType.1.0.0.md) | allOf | one |  |

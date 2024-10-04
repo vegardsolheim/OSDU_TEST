@@ -31,6 +31,12 @@ left to right direction
 class "WellPlanningWell" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "BlowoutPreventer" <<master-data>> {
+WellID
+}
+class "BlowoutPreventerComponent" <<master-data>> {
+WellID
+}
 class "WellPlanningWellbore" <<master-data>> {
 WellPlanningWellID
 }

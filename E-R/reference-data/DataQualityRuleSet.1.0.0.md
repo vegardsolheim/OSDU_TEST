@@ -172,6 +172,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 | Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | UnacceptableUsage[].DataQualityRuleSetID | one |  |
 | Referred to by | [DataQuality.2.0.0](../work-product-component/DataQuality.2.0.0.md) | DataQualityRuleSetID | one |  |
 | Referred to by | [DataQualityRuleSet.1.0.1](DataQualityRuleSet.1.0.1.md) | DataRuleSetIDs[] | many (as array) |  |
+| Referred to by | [DataQualitySummary.1.0.0](../work-product-component/DataQualitySummary.1.0.0.md) | DataQualitySummarySet[].DataQualityRuleSetID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
