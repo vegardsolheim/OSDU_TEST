@@ -4,10 +4,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 716-blowout-preventer</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2024-08-30T15:00:25+00:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Thomas Gehrmann [InvitedE]|_To be updated manually when publishing to the community repository._|
-|Commit SHA|47a9f0731d401ab0e8a7c0e6936072d4cca9d721|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2024-08-30T15:00:25+00:00|2024-10-03T09:04:11+00:00|
+|Last changed by|Thomas Gehrmann [InvitedE]|Chris Hough|
+|Commit SHA|47a9f0731d401ab0e8a7c0e6936072d4cca9d721|35bee911a0a2306f0d116eb944b7d3852da926d9|
 
 
 # `abstract` Schemas
