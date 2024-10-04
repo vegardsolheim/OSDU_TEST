@@ -2116,7 +2116,7 @@ Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-20
        deprecated [ReferenceValueUpgradeLookUp:1.0.0](./reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)) is stopped
        as the record ids would conflict with the version 2.0.0. The last manifest for version 1.0.0 is published
        with [M25.0, tag v0.28.0](https://community.opengroup.org/osdu/data/data-definitions/-/blob/v0.28.0/ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json?ref_type=tags).
-    2. the new [DocumentTaxonomy](reference-data/DocumentTaxonomy.1.0.0.md) provides the new document classification 
+    2. the new [DocumentTaxonomy](reference-data/DocumentTaxonomy.1.0.0.md) provides the new document classification
        scheme in conjunction with [Document:1.3.0](work-product-component/Document.1.3.0.md), see below.
     3. BlowoutPreventer related reference value types (see also Well, Well Equipment domain below) all under OSDU Open
        governance:
@@ -2153,3 +2153,8 @@ Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-20
         2. [master-data--BlowoutPreventerComponent:1.0.0](./master-data/BlowoutPreventerComponent.1.0.0.md) _Information
            related to a component associated with a blowout preventer._
         3. Additionally, 4 new reference value lists, see list under Reference Values.
+
+
+# Milestone M25.2 Tag v0.28.2
+
+Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-2024-10-04.md).
