@@ -339,7 +339,7 @@ Total number of schemas in this group-type: 77
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 175
+Total number of schemas in this group-type: 176
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 

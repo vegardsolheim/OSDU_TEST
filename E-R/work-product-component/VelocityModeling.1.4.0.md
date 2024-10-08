@@ -8,7 +8,7 @@
 An earth model describing seismic velocities.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--VelocityModeling:1.4.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M25.1, tag v0.28.1
+* First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`, `SEGY`, `OpenVDS`, `OpenZGY`
 * **Migration Guide (M25.1)** [`osdu:wks:work-product-component--VelocityModeling:1.3.0` &rarr; `osdu:wks:work-product-component--VelocityModeling:1.4.0`](../../Guides/MigrationGuides/M25.1/work-product-component--VelocityModeling.1.3.0.md)
