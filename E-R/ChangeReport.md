@@ -2158,3 +2158,7 @@ Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-20
 # Milestone M25.2 Tag v0.28.2
 
 Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-2024-10-04.md).
+
+1. **Subsurface**
+   1. **Geophysics**
+      1. Updated [VelocityModelling.1.4.0](work-product-component/VelocityModeling.1.4.0.md) adding four new properties of `SeismicAcquisitionSurveyID`, `SeismicProcessingProjectID`, `Seismic2DInterpretationSetID` & `Seismic3DInterpretationSetID`
