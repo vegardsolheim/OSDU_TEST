@@ -52,6 +52,9 @@ PrincipalAcquisitionProjectID
 class "SeismicTraceData" <<work-product-component>> {
 PrincipalAcquisitionProjectID
 }
+class "VelocityModeling" <<work-product-component>> {
+SeismicAcquisitionSurveyID
+}
 }
 "MasterData" -->  "SeismicAcquisitionSurvey"
 "WorkProductComponent" -->  "SeismicAcquisitionSurvey"
