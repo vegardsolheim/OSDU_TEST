@@ -4,6 +4,14 @@
 
 # Milestone M25.2 Migration
 
+## master-data Group Type
+
+* [Migration from osdu:wks:master-data--PerforationInterval:1.1.0 &rarr; osdu:wks:master-data--PerforationInterval:1.2.0](master-data--PerforationInterval.1.1.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ## reference-data Group Type
 
 * [Content change in osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data--PreferredSchemaVersion.1.0.0.md)
