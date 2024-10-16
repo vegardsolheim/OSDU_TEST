@@ -62,6 +62,9 @@ HoleSectionID
 class "FormationIntegrityTest" <<work-product-component>> {
 HoleSectionID
 }
+class "StimulationJob" <<work-product-component>> {
+HoleSectionID
+}
 class "StimulationStage" <<work-product-component>> {
 HoleSectionID
 }

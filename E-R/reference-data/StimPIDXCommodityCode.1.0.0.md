@@ -189,6 +189,7 @@ PIDX Commodity Codes associated to a Stimulation Job.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | PIDXCommodityCodeID | one |  |
+| Referred to by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | PIDXCommodityCodeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
