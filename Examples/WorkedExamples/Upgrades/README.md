@@ -50,6 +50,8 @@ the kind. Any further specifications must be hand-crafted. The specifications ar
 
 <summary>Handcrafted example for for <code>RockSampleAnalysis:1.1.0</code> to default a new property..</summary>
 
+Note: The example uses `{{NAMESPACE}}` as variable for the data partition-id, which has to be substituted.
+
 <OsduImportJSON>[UpgradeSpecification, RockSampleAnalysis:1.1.0](../../../SchemaUpgradeResources/work-product-component/RockSampleAnalysis.1.1.0.json)</OsduImportJSON>
 
 ```json
@@ -114,6 +116,8 @@ Figure 1 shows the upgrade chain specification to the kind `osdu:wks:work-produc
 
 <summary>Example Chain for <code>WellboreMarkerSet:1.2.0</code>.</summary>
 
+Note: The example uses `{{NAMESPACE}}` as variable for the data partition-id, which has to be substituted.
+
 <OsduImportJSON>[SchemaUpgradeChain; open in Reference Value Manifest](../../../ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json#only.ReferenceData[id={{NAMESPACE}}:reference-data--SchemaUpgradeChain:osdu:wks:work-product-component--WellboreMarkerSet:1.2.0].data)</OsduImportJSON>
 
 ```json
@@ -133,8 +137,8 @@ Figure 1 shows the upgrade chain specification to the kind `osdu:wks:work-produc
         "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0",
         "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0"
       ],
-      "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 100f3dcb.",
-      "CommitDate": "2024-09-26T13:12:03+00:00"
+      "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 0378e936.",
+      "CommitDate": "2024-10-08T13:48:32+00:00"
     }
   }
 }
@@ -187,6 +191,8 @@ The ReferenceValueUpgradeLookUp for BitType (and other reference value types) co
 
 <summary>Reference Value Upgrade LookUp for <code>BitType</code> in <code>data.LookUp</code>.</summary>
 
+Note: The example uses `{{NAMESPACE}}` as variable for the data partition-id, which has to be substituted.
+
 <OsduImportJSON>[Reference Value Upgrade Specification, BitType; open in Reference Value Manifest](../../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json#only.ReferenceData[id={{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:BitType].data.LookUp)</OsduImportJSON>
 
 ```json
@@ -237,6 +243,8 @@ indicates usage in arrays.
 <details>
 
 <summary>Reference Value Usage of <code>BitType</code> in <code>data.UsingKinds</code>.</summary>
+
+Note: The example uses `{{NAMESPACE}}` as variable for the data partition-id, which has to be substituted.
 
 <OsduImportJSON>[Reference Value Usage, BitType; open in Reference Value Manifest](../../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json#only.ReferenceData[id={{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:BitType].data.UsingKinds)</OsduImportJSON>
 
@@ -360,6 +368,8 @@ designated for upgrade are found.
 <details>
 
 <summary>Reference Value Usage of <code>AdditiveType</code> in <code>data.UsingKinds</code>.</summary>
+
+Note: The example uses `{{NAMESPACE}}` as variable for the data partition-id, which has to be substituted.
 
 <OsduImportJSON>[Reference Value Usage, AdditiveType; open in Reference Value Manifest](../../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json#only.ReferenceData[id={{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:AdditiveType].data.UsingKinds)</OsduImportJSON>
 
@@ -506,6 +516,8 @@ whether any of the values needs to be replaced.
 
 <summary>Reference Value LookUp of <code>AgreementType</code> in <code>data.LookUp</code>, simple swap.</summary>
 
+Note: The example uses `{{NAMESPACE}}` as variable for the data partition-id, which has to be substituted.
+
 <OsduImportJSON>[Reference Value Lookup, AgreementType; open in Reference Value Manifest](../../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json#only.ReferenceData[id={{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:AgreementType].data.LookUp[{{NAMESPACE}}:reference-data--AgreementType:AssetSalePurchase:])</OsduImportJSON>
 
 ```json
@@ -569,6 +581,8 @@ to place the `SupersededBy` value. This is done by looking up the ReferenceValue
 <details>
 
 <summary>Reference Property LookUp of <code>AdditiveRole</code> in <code>data.UsingKinds</code>, Complex Reassignment.</summary>
+
+Note: The example uses `{{NAMESPACE}}` as variable for the data partition-id, which has to be substituted.
 
 <OsduImportJSON>[Reference Value Lookup, AdditiveType; open in Reference Value Manifest](../../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json#only.ReferenceData[id={{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:AdditiveRole].data.UsingKinds)</OsduImportJSON>
 
@@ -671,7 +685,7 @@ to place the `SupersededBy` value. This is done by looking up the ReferenceValue
 This time there not all versions of PlannedCementJob are listed because the AdditiveRoleID was only introduced with
 version 1.1.0. The cumulative property path to which the new value
 `partition-id:reference-data--AdditiveRole:Chelant` is to be assigned is then
-`data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID`. Similarly, for other entities referring to old 
+`data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID`. Similarly, for other entities referring to old
 `AdditiveType` values
 
 This concludes the upgrade of `AdditiveType` for this particular record. The upgrade can proceed to the next record.
