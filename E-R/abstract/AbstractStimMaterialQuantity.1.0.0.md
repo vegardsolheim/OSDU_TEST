@@ -68,6 +68,7 @@ Usage and maximum mass or flow rates for a material used in the Stage.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | MaterialUsed[] | many (as array) |  |
+| Included by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | MaterialUsed[] | many (as array) |  |
 | Included by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | JobStep[].Fluid.AdditiveConcentration[] | many (as array) |  |
 | Included by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | JobStep[].MaterialUsed[] | many (as array) |  |
 | Included by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | JobStep[].MaterialUsedRateStart[] | many (as array) |  |

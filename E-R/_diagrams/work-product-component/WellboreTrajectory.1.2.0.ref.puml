@@ -48,6 +48,7 @@ RockSampleAnalysis  →  VerticalMeasurement.WellboreTVDTrajectoryID
 Sample  →  SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.WellboreTVDTrajectoryID
 SampleImage  →  VerticalMeasurement.WellboreTVDTrajectoryID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.WellboreTVDTrajectoryID
+StimulationJob  →  VerticalMeasurement.WellboreTVDTrajectoryID
 SurveyProgram  →  VerticalMeasurement.WellboreTVDTrajectoryID
 TubularAssembly  →  VerticalMeasurement.WellboreTVDTrajectoryID
 Well  →  VerticalMeasurements[].WellboreTVDTrajectoryID
