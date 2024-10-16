@@ -54,7 +54,7 @@ are via - for example:
 * [`FaultSystem data.HorizontalCRSID`](../../../E-R/work-product-component/FaultSystem.1.4.1.md)
 * [`SeismicLineGeometry data.HorizontalCRSID`](../../../E-R/work-product-component/SeismicLineGeometry.1.2.0.md)
 * [`SeismicTraceData data.HorizontalCRSID`](../../../E-R/work-product-component/SeismicTraceData.1.5.1.md)
-* [`VelocityModeling data.HorizontalCRSID`](../../../E-R/work-product-component/VelocityModeling.1.3.0.md)
+* [`VelocityModeling data.HorizontalCRSID`](../../../E-R/work-product-component/VelocityModeling.1.4.0.md)
 
 The above list is not complete. For a complete list of usage, please refer to the
 [`CoordinateReferenceSystem` documentation, Usage table](../../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md#coordinatereferencesystem110-usage)

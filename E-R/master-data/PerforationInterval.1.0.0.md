@@ -10,7 +10,7 @@ A Perforation Interval is associated to a Perforation Job. An interval is the To
 * Schema status: PUBLISHED
 * First deployed with milestone M13, tag v0.16.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--PerforationInterval:1.1.0`](PerforationInterval.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--PerforationInterval:1.1.0`](PerforationInterval.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--PerforationInterval:1.2.0`](PerforationInterval.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--PerforationInterval:1.0.0` &rarr; `osdu:wks:master-data--PerforationInterval:1.1.0`](../../Guides/MigrationGuides/M19/master-data--PerforationInterval.1.0.0.md)
 * Link to &rarr; Proposal workbook [PerforationInterval.1.0.0.xlsx](../../Proposals/master-data/PerforationInterval.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationInterval.1.0.0.json](../../Authoring/master-data/PerforationInterval.1.0.0.json)

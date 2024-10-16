@@ -174,6 +174,15 @@ Stimulation Job Types and associated Sub-types.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# StimJobType.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | JobTypeID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # StimJobType.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

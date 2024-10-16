@@ -1906,8 +1906,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--PerforationGunPhasingType](../../E-R/reference-data/PerforationGunPhasingType.1.0.1.md)
 <a name="Perforation-Interval"></a>
 * **Perforation Interval**<br>
-  (OSDU entity type **PerforationInterval** in group-type master-data) Description: _A Perforation Interval is associated to a Perforation Job. An interval is the Top & Base depth range that a specific Perforating Gun suite was fired in unison to produce Openings. An interval should be created for each Gun suite fired. A interval should also be created for a specific Tubing Punch firing also._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--PerforationInterval](../../E-R/master-data/PerforationInterval.1.1.0.md)
+  (OSDU entity type **PerforationInterval** in group-type master-data) Description: _A Perforation Interval is associated to a Perforation Job. An interval is the Top & Base depth range that a specific Perforating Gun suite was fired in unison to produce Openings. An interval should be created for each Gun suite fired. A interval should also be created for a specific Tubing Punch firing events also._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--PerforationInterval](../../E-R/master-data/PerforationInterval.1.2.0.md)
 <a name="Perforation-Interval-Reason"></a>
 * **Perforation Interval Reason**<br>
   (OSDU entity type **PerforationIntervalReason** in group-type reference-data) Description: _Reason why the perforation interval was constructed._<br>
@@ -2874,7 +2874,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Stimulation-Job"></a>
 * **Stimulation Job**<br>
   (OSDU entity type **StimulationJob** in group-type work-product-component) Description: _Parent object for all the information for one Frac / Stimulation Job within a Well/Wellbore. A Stimulation Job can be associated to one or more Stimulation Stages with each Stage having one or more Job Steps._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--StimulationJob](../../E-R/work-product-component/StimulationJob.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--StimulationJob](../../E-R/work-product-component/StimulationJob.1.1.0.md)
 <a name="Stimulation-Stage"></a>
 * **Stimulation Stage**<br>
   (OSDU entity type **StimulationStage** in group-type work-product-component) Description: _A Stage treated during a Stimulation Job._<br>

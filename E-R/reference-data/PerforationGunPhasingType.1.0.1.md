@@ -179,6 +179,7 @@ The angle between shots of a well perforation tool.
 |-----|-----|-----|-----|-----|
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunCarrierPhasing | one |  |
 | Referred to by | [PerforationInterval.1.1.0](../master-data/PerforationInterval.1.1.0.md) | GunCarrierPhasing | one |  |
+| Referred to by | [PerforationInterval.1.2.0](../master-data/PerforationInterval.1.2.0.md) | GunCarrierPhasing | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

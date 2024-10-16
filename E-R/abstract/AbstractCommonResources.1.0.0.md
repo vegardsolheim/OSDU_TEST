@@ -572,6 +572,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [PerforationGunPhasingType.1.0.1](../reference-data/PerforationGunPhasingType.1.0.1.md) | allOf | one |  |
 | Included by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationInterval.1.1.0](../master-data/PerforationInterval.1.1.0.md) | allOf | one |  |
+| Included by | [PerforationInterval.1.2.0](../master-data/PerforationInterval.1.2.0.md) | allOf | one |  |
 | Included by | [PerforationIntervalReason.1.0.0](../reference-data/PerforationIntervalReason.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationIntervalType.1.0.0](../reference-data/PerforationIntervalType.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationIntervalWLSize.1.0.0](../reference-data/PerforationIntervalWLSize.1.0.0.md) | allOf | one |  |
@@ -864,6 +865,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [StimPIDXCommodityCode.1.0.0](../reference-data/StimPIDXCommodityCode.1.0.0.md) | allOf | one |  |
 | Included by | [StimProppantAgentType.1.0.0](../reference-data/StimProppantAgentType.1.0.0.md) | allOf | one |  |
 | Included by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | allOf | one |  |
+| Included by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | allOf | one |  |
 | Included by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | allOf | one |  |
 | Included by | [StorageFacility.1.0.0](../master-data/StorageFacility.1.0.0.md) | allOf | one |  |
 | Included by | [StorageFacility.1.1.0](../master-data/StorageFacility.1.1.0.md) | allOf | one |  |

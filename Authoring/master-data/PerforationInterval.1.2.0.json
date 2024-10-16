@@ -1,0 +1,420 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/PerforationInterval.1.2.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PerforationInterval",
+  "description": "A Perforation Interval is associated to a Perforation Job. An interval is the Top & Base depth range that a specific Perforating Gun suite was fired in unison to produce Openings. An interval should be created for each Gun suite fired. A interval should also be created for a specific Tubing Punch firing events also.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.2.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore",
+          "description": "Business natural key or code of the parent Wellbore to which this record belongs",
+          "example": "osdu:master-data--Wellbore:11000091148902:",
+          "x-osdu-existing-standard": "Y",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "PerforationJobID": {
+          "type": "string",
+          "title": "Perforation Job ID",
+          "description": "SRN to Job performed to construct the Perf Intervals",
+          "example": "osdu:master-data--PerforationJob:11000091148902.lhq5d:",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-PerforationJob:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "SequenceNumber": {
+          "type": "integer",
+          "title": "Sequence Number",
+          "description": "Sequence Number (guns fired sequence)",
+          "example": 1
+        },
+        "ClusterRefNo": {
+          "type": "number",
+          "title": "Cluster Reference #",
+          "description": "Cluster reference number",
+          "example": 1
+        },
+        "IntervalDateTime": {
+          "type": "string",
+          "title": "Perforation Interval Date/Time",
+          "description": "Perforation interval date/time",
+          "format": "date-time",
+          "example": "2024-03-03T00:00:00.00Z",
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "IntervalTypeID": {
+          "type": "string",
+          "title": "Perforation Interval Type",
+          "description": "Perforated interval type",
+          "example": "osdu:reference-data--PerforationIntervalType:JetPerforate:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationIntervalType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "title": "Depth Reference Elevation",
+          "description": "ID to the Zero Depth Point elevation for depths contained in the perf job incl intervals, depth correction used to correlate MDs to original drilling rig MD. References an entry in the Vertical Measurement array for the Well parented by the wellbore via WellboreID.",
+          "example": {
+            "VerticalReferenceEntityID": "osdu:master-data--Well:110000911489:",
+            "VerticalReferenceID": "5iePi"
+          },
+          "x-osdu-existing-standard": "Y"
+        },
+        "IntervalTopMD": {
+          "type": "number",
+          "title": "Perforation Interval Top MD",
+          "description": "MD at top of perfed interval",
+          "example": "18938 ft",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "IntervalBaseMD": {
+          "type": "number",
+          "title": "Perforation Interval Base MD",
+          "description": "MD at base of perfed interval",
+          "example": "19050 ft",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "IntervalLength": {
+          "type": "number",
+          "title": "Interval Length",
+          "description": "Distance between MD top and base of interval (net distance) aka 'Top Shot to Bottom Shot' Interval.",
+          "example": "112 ft",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "WirelineDiameterTypeID": {
+          "type": "string",
+          "title": "Wireline Diameter",
+          "description": "Wireline diameter",
+          "example": "osdu:reference-data--PerforationIntervalWLSize:0.082-in:",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationIntervalWLSize:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "IntervalReasonTypeID": {
+          "type": "string",
+          "title": "Reason",
+          "description": "Interval Reason",
+          "example": "osdu:reference-data--PerforationIntervalReason:Production:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationIntervalReason:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "GunDiameter": {
+          "type": "number",
+          "title": "Gun Diameter",
+          "description": "Gun diameter",
+          "example": "5 in",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "GunCarrierManufacturerID": {
+          "type": "string",
+          "title": "Gun Carrier Manufacturer",
+          "description": "Gun Carrier Manufacturer",
+          "example": "osdu:master-data--Organisation:SLB:",
+          "x-osdu-existing-standard": "Y",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "GunCarrierTypeID": {
+          "type": "string",
+          "title": "Gun Carrier Type",
+          "description": "Gun Carrier Type",
+          "example": "osdu:reference-data--PerforationGunCarrierType:HollowCarrier:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationGunCarrierType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "GunCarrierModelID": {
+          "type": "string",
+          "title": "Gun Carrier Model",
+          "description": "Gun Carrier Model",
+          "example": "osdu:reference-data--PerforationGunCarrierModel:PowerjetOmega2906-HMX-HSD:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationGunCarrierModel:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "GunCarrierCategoryTypeID": {
+          "type": "string",
+          "title": "Gun Carrier Category",
+          "description": "Gun Carrier Category",
+          "example": "osdu:reference-data--PerforationGunCarrierCategory:Retrievable:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationGunCarrierCategory:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "GunCarrierPhasing": {
+          "type": "string",
+          "title": "Gun Carrier Phasing",
+          "description": "Gun Carrier Phasing (angle between perfs). Implemented via a reference list in order to standardize the values.",
+          "example": "osdu:reference-data--PerforationGunPhasingType:60-deg:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationGunPhasingType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "GunCarrierDescription": {
+          "type": "string",
+          "title": "Gun Carrier Description",
+          "description": "Gun Carrier Description",
+          "example": "SLB PowerJet 2906 Omega",
+          "x-osdu-existing-standard": "N"
+        },
+        "GunFiringHeadTypeID": {
+          "type": "string",
+          "title": "Gun Firing Head Type",
+          "description": "Gun Firing Head Type",
+          "example": "osdu:reference-data--PerforationGunFiringHeadType:Electronic:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationGunFiringHeadType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "GunMetallurgyTypeID": {
+          "type": "string",
+          "title": "Gun Metallurgy Type",
+          "description": "Metallurgy of the gun",
+          "example": "osdu:reference-data--PerforationGunMetallurgyType:30CrMo:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationGunMetallurgyType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ChargeManufacturerID": {
+          "type": "string",
+          "title": "Charge Manufacturer",
+          "description": "Charge Make/Manufacturer",
+          "example": "osdu:master-data--Organisation:SLB:",
+          "x-osdu-existing-standard": "Y",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ChargeTypeID": {
+          "type": "string",
+          "title": "Charge Type",
+          "description": "Charge Type",
+          "example": "osdu:reference-data--PerforationGunChargeType:ResearchDepartmentCompositionX:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationGunChargeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ChargeShapeID": {
+          "type": "string",
+          "title": "Charge Shape",
+          "description": "Charge Shape",
+          "example": "osdu:reference-data--PerforationGunChargeShape:BigHole:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationGunChargeShape:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ChargeSize": {
+          "type": "string",
+          "title": "Charge Size",
+          "description": "Charge Size",
+          "example": "osdu:reference-data--PerforationGunChargeSize:28-gm:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationGunChargeSize:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ChargeDescription": {
+          "type": "string",
+          "title": "Charge Description",
+          "description": "Charge Description",
+          "example": "Power Jet Omega 2906 RDX 28.0g with 0.35\" entrance hole.",
+          "x-osdu-existing-standard": "N"
+        },
+        "GunSwellDiameter": {
+          "type": "number",
+          "title": "Gun Swell Diameter",
+          "description": "Gun Swell Diameter",
+          "example": "0.1 in",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "ShotDensity": {
+          "type": "number",
+          "title": "Shot Density",
+          "description": "Gun Shot Density (shots per foot)",
+          "example": 18,
+          "x-osdu-frame-of-reference": "UOM:reciprocal length"
+        },
+        "EntranceHoleDiameter": {
+          "type": "number",
+          "title": "Perforation Entrance Hole Diameter",
+          "description": "Perforation Entrance Hole Diameter",
+          "example": "0.35 in",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "PenetrationDepth": {
+          "type": "number",
+          "title": "Perforation Penetration Depth",
+          "description": "Estimated perforation penetration distance",
+          "example": "7.5 ft",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "IsAdditionalShot": {
+          "type": "boolean",
+          "title": "Additional Shot",
+          "description": "Additional shot Y/N (+1 to Tot Shots calc)",
+          "example": false
+        },
+        "Misfires": {
+          "type": "integer",
+          "title": "Misfires",
+          "description": "Total number of gun / charge misfires",
+          "example": 0
+        },
+        "ReservoirTemperature": {
+          "type": "number",
+          "title": "Reservoir Temperature",
+          "description": "Reservoir Temperature",
+          "example": "168 degC",
+          "x-osdu-frame-of-reference": "UOM:thermodynamic temperature"
+        },
+        "CasingCollarLocatorMD": {
+          "type": "number",
+          "title": "Casing Collar Locator MD",
+          "description": "Measured Depth of the Casing Collar Locator used to align perforating guns on depth",
+          "example": "18750 ft",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "CCLTopShotDistance": {
+          "type": "number",
+          "title": "CCL Top Shot Distance",
+          "description": "Distance from CCL to Interval Top",
+          "example": "188 ft",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "FluidBeforeMD": {
+          "type": "number",
+          "title": "Fluid Depth Before Shot",
+          "description": "Static fluid level before perforating",
+          "example": "16500 ft",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "FluidAfterMD": {
+          "type": "number",
+          "title": "Fluid Depth After Shot",
+          "description": "Static fluid level after perforating",
+          "example": "16000 ft",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "GaugeMD": {
+          "type": "number",
+          "title": "Gauge Measured Depth",
+          "description": "Depth of gauge(s) run while perforating.",
+          "example": "18678 ft",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "BHPressureTypeID": {
+          "type": "string",
+          "title": "BH Pressure Type",
+          "description": "How was the bottom hole pressure determined?  Measured, estimated, etc.",
+          "example": "osdu:reference-data--BottomHolePressureType:Gauge:",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BottomHolePressureType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "DuringPerfGaugePressure": {
+          "type": "number",
+          "title": "Gauge Pressure During Perforation",
+          "description": "Pressure during perforation",
+          "example": "1355 psi",
+          "x-osdu-frame-of-reference": "UOM:pressure"
+        },
+        "InitialSurfPressure": {
+          "type": "number",
+          "title": "Initial Surface Pressure",
+          "description": "Initial surface pressure",
+          "example": "14.5 psi",
+          "x-osdu-frame-of-reference": "UOM:pressure"
+        },
+        "FinalSurfPressure": {
+          "type": "number",
+          "title": "Final Surface Pressure",
+          "description": "Final surface pressure",
+          "example": "245 psi",
+          "x-osdu-frame-of-reference": "UOM:pressure"
+        },
+        "MPPPressure": {
+          "type": "number",
+          "title": "MPP Pressure",
+          "description": "Mid point perf pressure",
+          "example": "14400 psi",
+          "x-osdu-frame-of-reference": "UOM:pressure"
+        },
+        "FluidLossBeforeRate": {
+          "type": "number",
+          "title": "Fluid Rate Before Shot",
+          "description": "Fluid loss rate  before perforating",
+          "example": "0 bbl/min",
+          "x-osdu-frame-of-reference": "UOM:volume per time"
+        },
+        "FluidLossAfterRate": {
+          "type": "number",
+          "title": "Fluid Rate After Shot",
+          "description": "Fluid lossrate after perforating",
+          "example": "0 bbl/min",
+          "x-osdu-frame-of-reference": "UOM:volume per time"
+        },
+        "FrictionFactor": {
+          "type": "number",
+          "title": "Friction Factor",
+          "description": "Friction Factor"
+        },
+        "FrictionPressure": {
+          "type": "number",
+          "title": "Friction Pressure",
+          "description": "Friction Pressure",
+          "x-osdu-frame-of-reference": "UOM:pressure"
+        },
+        "DischargeCoefficient": {
+          "type": "number",
+          "title": "Initial Discharge Coefficient",
+          "description": "Initial discharge coefficient after perforating but prior to hydraulic fracturing.  A coefficient used in the equation for calculation of pressure drop\nacross a perforation set."
+        },
+        "CrushZoneDiameter": {
+          "type": "number",
+          "title": "Crush Zone Diameter",
+          "description": "Crush Zone Diameter",
+          "example": "3.5 in",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "CrushDamageRatio": {
+          "type": "number",
+          "title": "Crush Damage Ratio",
+          "description": "Crush Damage Ratio"
+        },
+        "TechnicalResult": {
+          "type": "string",
+          "title": "Technical Result",
+          "description": "Technical Result",
+          "example": "OK"
+        },
+        "IntervalComments": {
+          "type": "string",
+          "title": "Interval Comments",
+          "description": "Interval Comments",
+          "example": "Production 5\\\" 18 SPF 28gr RDX Steel Charges Phasing at 60/120\\u00b0"
+        },
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name under which this perforation interval is known.",
+          "example": "1: 18938ft - 19050ft PERFORATED"
+        }
+      },
+      "required": [
+        "WellboreID",
+        "PerforationJobID",
+        "SequenceNumber",
+        "IntervalDateTime",
+        "IntervalTypeID",
+        "IntervalTopMD"
+      ]
+    }
+  ]
+}
