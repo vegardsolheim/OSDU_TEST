@@ -265,6 +265,7 @@
   "osdu:wks:master-data--Organisation:1.2.0": "PUBLISHED",
   "osdu:wks:master-data--PerforationInterval:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--PerforationInterval:1.1.0": "PUBLISHED",
+  "osdu:wks:master-data--PerforationInterval:1.2.0": "PUBLISHED",
   "osdu:wks:master-data--PerforationJob:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--PerforationJob:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--PerforationJob:1.2.0": "PUBLISHED",
