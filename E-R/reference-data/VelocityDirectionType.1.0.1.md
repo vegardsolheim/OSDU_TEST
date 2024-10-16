@@ -155,6 +155,7 @@ The assumed direction of the stacking geometry in a velocity model.
 | Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | VelocityDirectionType | one |  |
 | Referred to by | [VelocityModeling.1.2.0](../work-product-component/VelocityModeling.1.2.0.md) | VelocityDirectionType | one |  |
 | Referred to by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | VelocityDirectionType | one |  |
+| Referred to by | [VelocityModeling.1.4.0](../work-product-component/VelocityModeling.1.4.0.md) | VelocityDirectionType | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -3203,7 +3203,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Velocity-Modeling"></a>
 * **Velocity Modeling**<br>
   (OSDU entity type **VelocityModeling** in group-type work-product-component) Description: _An earth model describing seismic velocities._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--VelocityModeling](../../E-R/work-product-component/VelocityModeling.1.3.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--VelocityModeling](../../E-R/work-product-component/VelocityModeling.1.4.0.md)
 <a name="Velocity-Type"></a>
 * **Velocity Type**<br>
   (OSDU entity type **VelocityType** in group-type reference-data) Description: _A descriptive term applied to a seismic velocity to indicate the type of calculation applied to the seismic data._<br>
