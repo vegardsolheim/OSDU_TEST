@@ -4499,6 +4499,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--StimulationJob:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--StimulationStage:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -8228,6 +8236,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--StimulationJob:1.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--StimulationStage:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -11713,6 +11729,14 @@
         }
       ],
       "osdu:wks:work-product-component--StimulationJob:1.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--StimulationJob:1.1.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -16719,6 +16743,20 @@
         }
       ],
       "osdu:wks:work-product-component--StimulationJob:1.0.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--StimulationJob:1.1.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -25376,6 +25414,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--StimulationJob:1.1.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--StimulationStage:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -33521,6 +33567,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--StimulationJob:1.1.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--StimulationStage:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -41657,6 +41711,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--StimulationJob:1.1.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--StimulationStage:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -43827,6 +43889,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--StimulationJob:1.1.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--TubularAssembly:1.1.0": [
         {
           "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
@@ -44881,6 +44951,14 @@
       "osdu:wks:work-product-component--SeismicTraceData:1.5.1": [
         {
           "Path": "data.VerticalMeasurementTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--StimulationJob:1.1.0": [
+        {
+          "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
           "SearchModeIDs": [
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
           ]
