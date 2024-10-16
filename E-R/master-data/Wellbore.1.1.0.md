@@ -342,6 +342,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [HoleSection.1.1.0](HoleSection.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [HoleSection.1.2.0](HoleSection.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [HoleSection.1.3.0](HoleSection.1.3.0.md) | WellboreID | one |  |
+| Referred to by | [HoleSection.1.4.0](HoleSection.1.4.0.md) | WellboreID | one |  |
 | Referred to by | [IsolatedInterval.1.0.0](IsolatedInterval.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [IsolatedInterval.1.0.0](IsolatedInterval.1.0.0.md) | IsolatedIntervalBases[].WellboreID | one |  |
 | Referred to by | [IsolatedInterval.1.1.0](IsolatedInterval.1.1.0.md) | WellboreID | one |  |
