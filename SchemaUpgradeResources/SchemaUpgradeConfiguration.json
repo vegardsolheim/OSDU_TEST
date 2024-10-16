@@ -275,6 +275,10 @@
   "osdu:wks:master-data--PerforationInterval:1.1.0": [
     "osdu:wks:master-data--PerforationInterval:1.0.0"
   ],
+  "osdu:wks:master-data--PerforationInterval:1.2.0": [
+    "osdu:wks:master-data--PerforationInterval:1.0.0",
+    "osdu:wks:master-data--PerforationInterval:1.1.0"
+  ],
   "osdu:wks:master-data--PerforationJob:1.1.0": [
     "osdu:wks:master-data--PerforationJob:1.0.0"
   ],
@@ -1247,6 +1251,9 @@
   ],
   "osdu:wks:work-product-component--SoilGasMonitoring:1.1.0": [
     "osdu:wks:work-product-component--SoilGasMonitoring:1.0.0"
+  ],
+  "osdu:wks:work-product-component--StimulationJob:1.1.0": [
+    "osdu:wks:work-product-component--StimulationJob:1.0.0"
   ],
   "osdu:wks:work-product-component--StratigraphicColumn:1.1.0": [
     "osdu:wks:work-product-component--StratigraphicColumn:1.0.0"
