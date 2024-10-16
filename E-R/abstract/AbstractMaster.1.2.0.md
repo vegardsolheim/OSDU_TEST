@@ -167,6 +167,7 @@ Properties shared with all master-data schema instances.
 | Included by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | allOf | one |  |
 | Included by | [Organisation.1.2.0](../master-data/Organisation.1.2.0.md) | allOf | one |  |
 | Included by | [PerforationInterval.1.1.0](../master-data/PerforationInterval.1.1.0.md) | allOf | one |  |
+| Included by | [PerforationInterval.1.2.0](../master-data/PerforationInterval.1.2.0.md) | allOf | one |  |
 | Included by | [PerforationJob.1.1.0](../master-data/PerforationJob.1.1.0.md) | allOf | one |  |
 | Included by | [PerforationJob.1.2.0](../master-data/PerforationJob.1.2.0.md) | allOf | one |  |
 | Included by | [PlannedCementJob.1.2.0](../master-data/PlannedCementJob.1.2.0.md) | allOf | one |  |

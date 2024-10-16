@@ -165,6 +165,7 @@ The Perforating Gun Charge Shape used in a perforation interval.
 |-----|-----|-----|-----|-----|
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | ChargeShapeID | one |  |
 | Referred to by | [PerforationInterval.1.1.0](../master-data/PerforationInterval.1.1.0.md) | ChargeShapeID | one |  |
+| Referred to by | [PerforationInterval.1.2.0](../master-data/PerforationInterval.1.2.0.md) | ChargeShapeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

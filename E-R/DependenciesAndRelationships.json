@@ -14949,7 +14949,7 @@
       }
     ],
     "superseded_by": "master-data--PerforationInterval.1.1.0",
-    "superseded_by_latest": "master-data--PerforationInterval.1.1.0"
+    "superseded_by_latest": "master-data--PerforationInterval.1.2.0"
   },
   "master-data--PerforationInterval.1.1.0": {
     "dependencies": [
@@ -14961,6 +14961,161 @@
     "group": "master-data",
     "inherited_from": [],
     "kind": "osdu:wks:master-data--PerforationInterval:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PerforationJobID",
+        "targetEntity": "PerforationJob",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "IntervalTypeID",
+        "targetEntity": "PerforationIntervalType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WirelineDiameterTypeID",
+        "targetEntity": "PerforationIntervalWLSize",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "IntervalReasonTypeID",
+        "targetEntity": "PerforationIntervalReason",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GunCarrierManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GunCarrierTypeID",
+        "targetEntity": "PerforationGunCarrierType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GunCarrierModelID",
+        "targetEntity": "PerforationGunCarrierModel",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GunCarrierCategoryTypeID",
+        "targetEntity": "PerforationGunCarrierCategory",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GunCarrierPhasing",
+        "targetEntity": "PerforationGunPhasingType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GunFiringHeadTypeID",
+        "targetEntity": "PerforationGunFiringHeadType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GunMetallurgyTypeID",
+        "targetEntity": "PerforationGunMetallurgyType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ChargeManufacturerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ChargeTypeID",
+        "targetEntity": "PerforationGunChargeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ChargeShapeID",
+        "targetEntity": "PerforationGunChargeShape",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ChargeSize",
+        "targetEntity": "PerforationGunChargeSize",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BHPressureTypeID",
+        "targetEntity": "BottomHolePressureType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "master-data--PerforationInterval.1.2.0",
+    "superseded_by_latest": "master-data--PerforationInterval.1.2.0"
+  },
+  "master-data--PerforationInterval.1.2.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "PerforationInterval",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--PerforationInterval:1.2.0",
     "relations": [
       {
         "cardinality": "1",

@@ -163,6 +163,7 @@ The Perforating Gun Metallurgy Type used in a perforation interval.
 |-----|-----|-----|-----|-----|
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunMetallurgyTypeID | one |  |
 | Referred to by | [PerforationInterval.1.1.0](../master-data/PerforationInterval.1.1.0.md) | GunMetallurgyTypeID | one |  |
+| Referred to by | [PerforationInterval.1.2.0](../master-data/PerforationInterval.1.2.0.md) | GunMetallurgyTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

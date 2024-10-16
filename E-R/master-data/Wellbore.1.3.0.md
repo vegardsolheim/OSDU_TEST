@@ -371,6 +371,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [OperationsReport.1.4.0](OperationsReport.1.4.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationInterval.1.1.0](PerforationInterval.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [PerforationInterval.1.2.0](PerforationInterval.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationJob.1.0.0](PerforationJob.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationJob.1.1.0](PerforationJob.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [PerforationJob.1.2.0](PerforationJob.1.2.0.md) | WellboreID | one |  |
