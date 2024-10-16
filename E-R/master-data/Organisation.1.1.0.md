@@ -288,6 +288,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | ChargeManufacturerID | one |  |
 | Referred to by | [PerforationInterval.1.1.0](PerforationInterval.1.1.0.md) | GunCarrierManufacturerID | one |  |
 | Referred to by | [PerforationInterval.1.1.0](PerforationInterval.1.1.0.md) | ChargeManufacturerID | one |  |
+| Referred to by | [PerforationInterval.1.2.0](PerforationInterval.1.2.0.md) | GunCarrierManufacturerID | one |  |
+| Referred to by | [PerforationInterval.1.2.0](PerforationInterval.1.2.0.md) | ChargeManufacturerID | one |  |
 | Referred to by | [PerforationJob.1.0.0](PerforationJob.1.0.0.md) | ContractorID | one |  |
 | Referred to by | [PerforationJob.1.1.0](PerforationJob.1.1.0.md) | ContractorID | one |  |
 | Referred to by | [PerforationJob.1.2.0](PerforationJob.1.2.0.md) | ContractorID | one |  |
