@@ -197,6 +197,7 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
 |-----|-----|-----|-----|-----|
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | ChargeSize | one |  |
 | Referred to by | [PerforationInterval.1.1.0](../master-data/PerforationInterval.1.1.0.md) | ChargeSize | one |  |
+| Referred to by | [PerforationInterval.1.2.0](../master-data/PerforationInterval.1.2.0.md) | ChargeSize | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -3,7 +3,7 @@
   "MasterData": [
     {
       "id": "partition-id:master-data--PerforationInterval:11000091175501.B.1",
-      "kind": "osdu:wks:master-data--PerforationInterval:1.1.0",
+      "kind": "osdu:wks:master-data--PerforationInterval:1.2.0",
       "version": 1,
       "acl": {
         "owners": [
@@ -181,7 +181,7 @@
     },
     {
       "id": "partition-id:master-data--PerforationInterval:11000091175501.B.2",
-      "kind": "osdu:wks:master-data--PerforationInterval:1.1.0",
+      "kind": "osdu:wks:master-data--PerforationInterval:1.2.0",
       "version": 1,
       "acl": {
         "owners": [
@@ -359,7 +359,7 @@
     },
     {
       "id": "partition-id:master-data--PerforationInterval:11000091175501.B.3",
-      "kind": "osdu:wks:master-data--PerforationInterval:1.1.0",
+      "kind": "osdu:wks:master-data--PerforationInterval:1.2.0",
       "version": 1,
       "acl": {
         "owners": [
@@ -537,7 +537,7 @@
     },
     {
       "id": "partition-id:master-data--PerforationInterval:11000091175501.B.4",
-      "kind": "osdu:wks:master-data--PerforationInterval:1.1.0",
+      "kind": "osdu:wks:master-data--PerforationInterval:1.2.0",
       "version": 1,
       "acl": {
         "owners": [

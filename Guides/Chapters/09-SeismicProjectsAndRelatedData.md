@@ -115,7 +115,7 @@ be deemed to be more “correct” and identified as preferred by association wi
   represented
 
 It will usually be related to the appropriate trace datasets through Lineage Assertions. In particular,
-a [`VelocityModeling`](../../E-R/work-product-component/VelocityModeling.1.3.0.md) object that is created by velocity
+a [`VelocityModeling`](../../E-R/work-product-component/VelocityModeling.1.4.0.md) object that is created by velocity
 analysis of a set of gathers would show a direct lineage to the Gathers object. A migrated volume would show an indirect
 lineage to the `VelocityModeling` object used for migration.
 

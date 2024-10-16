@@ -107,7 +107,7 @@ as shown in [Figure 1](#LifeCycleFigure).
 
 ## PerforationInterval (1.2)
 
-The PerforationInterval documentation [can be found here](../../../E-R/master-data/PerforationInterval.1.1.0.md). The
+The PerforationInterval documentation [can be found here](../../../E-R/master-data/PerforationInterval.1.2.0.md). The
 four intervals also correspond to step number
 "_2. First set of perforations added during first perforation gun run_"  in "_1. Initial Completion_"
 as shown in [Figure 1](#LifeCycleFigure). There are four separate `PerforationInterval` record instances created to
