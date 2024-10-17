@@ -408,6 +408,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [SoilGasMonitoring.1.0.0](../work-product-component/SoilGasMonitoring.1.0.0.md) | WellboreIDs[] | many (as array) |  |
 | Referred to by | [SoilGasMonitoring.1.1.0](../work-product-component/SoilGasMonitoring.1.1.0.md) | WellboreIDs[] | many (as array) |  |
 | Referred to by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [SurveyProgram.1.1.0](SurveyProgram.1.1.0.md) | WellboreID | one |  |

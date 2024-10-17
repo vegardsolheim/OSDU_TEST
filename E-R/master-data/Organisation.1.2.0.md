@@ -362,6 +362,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | ContractorID | one |  |
+| Referred to by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | ContractorID | one |  |
 | Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | JobStep[].Fluid.SupplierID | one |  |
 | Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | SurveySections[].SurveyCompanyID | one |  |
 | Referred to by | [SurveyProgram.1.1.0](SurveyProgram.1.1.0.md) | SurveySections[].SurveyCompanyID | one |  |

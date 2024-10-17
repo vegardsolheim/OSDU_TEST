@@ -97,6 +97,7 @@ Defines the properties of a Proppant and it's test values.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | MaterialCatalog[].ProppantAgents[] | many (as array) |  |
+| Included by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | MaterialCatalog[].ProppantAgents[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

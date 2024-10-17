@@ -6077,6 +6077,24 @@
     "data.MaterialCatalog[].ProppantAgents[].ISO13503_5Point[]": "object",
     "data.MaterialUsed[]": "object"
   },
+  "osdu:wks:work-product-component--StimulationJob:1.1.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.MaterialCatalog[]": "object",
+    "data.MaterialCatalog[].Additives[]": "object",
+    "data.MaterialCatalog[].ProppantAgents[]": "object",
+    "data.MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[]": "object",
+    "data.MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[].CrushTestData[]": "object",
+    "data.MaterialCatalog[].ProppantAgents[].ISO13503_2Properties[].SieveAnalysisData[]": "object",
+    "data.MaterialCatalog[].ProppantAgents[].ISO13503_5Point[]": "object",
+    "data.MaterialUsed[]": "object"
+  },
   "osdu:wks:work-product-component--StimulationStage:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",

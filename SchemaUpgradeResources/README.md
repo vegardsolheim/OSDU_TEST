@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 397 configurations defined.
+There are 398 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -78,7 +78,6 @@ There are 397 configurations defined.
 |[osdu:wks:master-data--HoleSection:1.1.0](master-data/HoleSection.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--HoleSection:1.2.0](master-data/HoleSection.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--HoleSection:1.3.0](master-data/HoleSection.1.3.0.json)|_Default_|
-|[osdu:wks:master-data--HoleSection:1.4.0](master-data/HoleSection.1.4.0.json)|_Default_|
 |[osdu:wks:master-data--IsolatedInterval:1.1.0](master-data/IsolatedInterval.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--IsolatedInterval:1.2.0](master-data/IsolatedInterval.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--ModelFeature:1.1.0](master-data/ModelFeature.1.1.0.json)|_Default_|
@@ -89,6 +88,7 @@ There are 397 configurations defined.
 |[osdu:wks:master-data--Organisation:1.1.0](master-data/Organisation.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Organisation:1.2.0](master-data/Organisation.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--PerforationInterval:1.1.0](master-data/PerforationInterval.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--PerforationInterval:1.2.0](master-data/PerforationInterval.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--PerforationJob:1.1.0](master-data/PerforationJob.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--PerforationJob:1.2.0](master-data/PerforationJob.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--PlannedCementJob:1.1.0](master-data/PlannedCementJob.1.1.0.json)|_Default_|
@@ -351,6 +351,7 @@ There are 397 configurations defined.
 |[osdu:wks:work-product-component--SeismicTraceData:1.5.0](work-product-component/SeismicTraceData.1.5.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicTraceData:1.5.1](work-product-component/SeismicTraceData.1.5.1.json)|_Default_|
 |[osdu:wks:work-product-component--SoilGasMonitoring:1.1.0](work-product-component/SoilGasMonitoring.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--StimulationJob:1.1.0](work-product-component/StimulationJob.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--StratigraphicColumn:1.1.0](work-product-component/StratigraphicColumn.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--StratigraphicColumn:1.2.0](work-product-component/StratigraphicColumn.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0](work-product-component/StratigraphicColumnRankInterpretation.1.1.0.json)|_Default_|
