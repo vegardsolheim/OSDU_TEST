@@ -17,6 +17,7 @@ class ReferenceValueExamples(object):
     DEFAULT_HDR = ['List_kind', 'Value_id', 'Value_Name', 'Value_Code']
     COL_WIDTH = [40, 80, 50, 50]
     MERGED_LISTS = []
+    DROP_LISTS = ['PreferredSchemaVersion.1', 'SchemaUpgradeChain.1', 'SchemaUpgradeSpecification.1']
     MESSAGE = ''
     SHEET_NAME = 'OSDU_ReferenceValues'
 
@@ -69,7 +70,7 @@ class ReferenceValueExamples(object):
         files = ReferenceValueExamples.__find_manifest_files(path)
         for file in sorted(files):
             list_name = os.path.splitext(os.path.basename(file))[0]
-            if list_name in ReferenceValueExamples.MERGED_LISTS:
+            if list_name in ReferenceValueExamples.MERGED_LISTS or list_name in ReferenceValueExamples.DROP_LISTS:
                 continue
             if records := ReferenceValueExamples.__scan_one_file(file):
                 all_records.extend(records)
