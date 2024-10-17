@@ -39,7 +39,7 @@ Changes between [osdu:wks:work-product-component--StimulationJob:1.0.0](../../..
 |data.VerticalMeasurement.VerticalReferenceEntityID<br> &rarr; [Wellbore](../../../E-R/master-data/Wellbore.1.5.1.md)<br> &rarr; [Well](../../../E-R/master-data/Well.1.4.0.md)<br> &rarr; [Rig](../../../E-R/master-data/Rig.1.2.0.md)|string|Vertical Reference Entity Id|This relationship identifies the entity (aka record) in which the VerticalReferenceID is found; It could be a different OSDU entity or a self-reference. For example, a Wellbore VerticalMeasurement may reference a member of a VerticalMeasurements[] array in its parent Well record. Alternatively, VerticalReferenceEntityID may be populated with the ID of its own Wellbore record to make explicit that VerticalReferenceID is intended to be found in this record, not another.|Added property|
 |data.VerticalMeasurement.VerticalMeasurementDescription|string|Vertical Measurement Description|Text which describes a vertical measurement in detail.|Added property|
 |data.WellboreTubularID<br> &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.1.0.md)|string|Tubular Assembly|Installed tubular through which the stimulation job is performed.|Added property|
-|data.HoleSectionID<br> &rarr; [HoleSection](../../../E-R/master-data/HoleSection.1.3.0.md)|string|Hole Section Identifier|Hole Section stimulation job performed in.|Added property|
+|data.HoleSectionID<br> &rarr; [HoleSection](../../../E-R/master-data/HoleSection.1.4.0.md)|string|Hole Section Identifier|Hole Section stimulation job performed in.|Added property|
 |data.JobTypeID<br> &rarr; [StimJobType](../../../E-R/reference-data/StimJobType.1.0.0.md)|string|Job Type ID|Identifier of the type of well stimulation job|Added property|
 
 [Back to TOC](#TOC)
