@@ -247,6 +247,7 @@ A document can be any document that is required to be stored in an electronic fo
 | Referred to by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | TestSteps[].SchematicID | one |  |
 | Referred to by | [WellBarrierElementTest.1.1.0](../master-data/WellBarrierElementTest.1.1.0.md) | TestSteps[].SchematicID | one |  |
 | Referred to by | [WellBarrierElementTest.1.2.0](../master-data/WellBarrierElementTest.1.2.0.md) | TestSteps[].SchematicID | one |  |
+| Referred to by | [WellBarrierElementTest.1.3.0](../master-data/WellBarrierElementTest.1.3.0.md) | TestSteps[].SchematicID | one |  |
 | Referred to by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].SensorOffsetDocumentID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
 

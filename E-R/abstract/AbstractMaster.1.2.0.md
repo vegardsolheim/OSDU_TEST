@@ -215,6 +215,7 @@ Properties shared with all master-data schema instances.
 | Included by | [WellActivityProgram.1.1.0](../master-data/WellActivityProgram.1.1.0.md) | allOf | one |  |
 | Included by | [WellBarrierElementTest.1.1.0](../master-data/WellBarrierElementTest.1.1.0.md) | allOf | one |  |
 | Included by | [WellBarrierElementTest.1.2.0](../master-data/WellBarrierElementTest.1.2.0.md) | allOf | one |  |
+| Included by | [WellBarrierElementTest.1.3.0](../master-data/WellBarrierElementTest.1.3.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.4.0](../master-data/Wellbore.1.4.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.5.0](../master-data/Wellbore.1.5.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.5.1](../master-data/Wellbore.1.5.1.md) | allOf | one |  |

@@ -187,6 +187,7 @@ Type of drilling or completions fluid.
 | Referred to by | [FluidsProgram.1.2.0](../master-data/FluidsProgram.1.2.0.md) | FluidIntervals[].FluidTypeID | one |  |
 | Referred to by | [TubularAssembly.2.1.0](../master-data/TubularAssembly.2.1.0.md) | FluidBehindTypeID | one |  |
 | Referred to by | [WellBarrierElementTest.1.2.0](../master-data/WellBarrierElementTest.1.2.0.md) | TestSteps[].TestFluids[].TestFluidTypeID | one |  |
+| Referred to by | [WellBarrierElementTest.1.3.0](../master-data/WellBarrierElementTest.1.3.0.md) | TestSteps[].TestFluids[].TestFluidTypeID | one |  |
 | Referred to by | [WellFluidsReport.2.0.0](../work-product-component/WellFluidsReport.2.0.0.md) | Fluid[].Type | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

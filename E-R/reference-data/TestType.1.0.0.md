@@ -12,6 +12,8 @@ Well Barrier Element test types
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Reference value workbook [TestType.1.xlsx](../../ReferenceValues/Published/TestType.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--TestType:1.0.1`](TestType.1.0.1.md)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--TestType:1.0.0` &rarr; `osdu:wks:reference-data--TestType:1.0.1`](../../Guides/MigrationGuides/M25.2/reference-data--TestType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-TestType.1.0.0.xlsx](../../Proposals/reference-data/schema-TestType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TestType.1.0.0.json](../../Authoring/reference-data/TestType.1.0.0.json)
 * Link to &rarr; [Generated Schema TestType.1.0.0.json](../../Generated/reference-data/TestType.1.0.0.json)
@@ -140,33 +142,56 @@ Well Barrier Element test types
 
 # Reference Values for TestType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--TestType:1.0.1`.
 * Status: Published
-* Governance: FIXED
-* The table below shows all 19 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [TestType](../../ReferenceValues/Manifests/reference-data/FIXED/TestType.1.json).
+* Governance: OPEN
+* The table below shows all 41 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [TestType](../../ReferenceValues/Manifests/reference-data/OPEN/TestType.1.json).
 * Link to the reference value workbook for &rarr; [TestType.1.xlsx](../../ReferenceValues/Published/TestType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TestType:`|Code|Name|NameAlias|Description|AttributionAuthority|ID|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--TestType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|ID|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Annulus%20Access%20Valve|Annulus Access Valve|Annulus Access Valve|-|Annulus Access Valve|Shell|Annulus%20Access%20Valve|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Annulus|Annulus|Annulus|-|Annulus|Shell|Annulus|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|BOP%20-%20Stump|BOP - Stump|BOP - Stump|-|BOP (Stump)|IPTGlobal|BOP%20-%20Stump|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|BOP%20-%20SubSea|BOP - SubSea|BOP - SubSea|-|BOP (SubSea)|IPTGlobal|BOP%20-%20SubSea|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Casing|Casing|Casing|-|Casing|IPTGlobal|Casing|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Coil%20Tubing|Coil Tubing|Coil Tubing|-|Coil Tubing|IPTGlobal|Coil%20Tubing|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Completion|Completion|Completion|-|Completion|IPTGlobal|Completion|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Control%20Line|Control Line|Control Line|-|Control Line|Shell|Control%20Line|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Deck|Deck|Deck|-|Deck|IPTGlobal|Deck|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Fluid%20Isolation%20Valve|Fluid Isolation Valve|Fluid Isolation Valve|-|Fluid Isolation Valve|Shell|Fluid%20Isolation%20Valve|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Function|Function|Function|-|Function|IPTGlobal|Function|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Inflow|Inflow|Inflow|-|Inflow|IPTGlobal|Inflow|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Liner%20Top|Liner Top|Liner Top|-|Liner Top|Shell|Liner%20Top|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Lower%20Completions%20Packer|Lower Completions Packer|Lower Completions Packer|-|Lower Completions Packer|Shell|Lower%20Completions%20Packer|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Pressure%20Record|Pressure Record|Pressure Record|-|Pressure Record|IPTGlobal|Pressure%20Record|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Production%20Tubing|Production Tubing|Production Tubing|-|Production Tubing|Shell|Production%20Tubing|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Tubing%20Hanger|Tubing Hanger|Tubing Hanger|-|Tubing Hanger|Shell|Tubing%20Hanger|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Upper%20Completions%20Packer|Upper Completions Packer|Upper Completions Packer|-|Upper Completions Packer|Shell|Upper%20Completions%20Packer|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Wellbore%20Component|Wellbore Component|Wellbore Component|-|Wellbore Component|IPTGlobal|Wellbore%20Component|Workbook Published/TestType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Annulus%20Access%20Valve|Annulus Access Valve|Annulus Access Valve|-|DEPRECATED: Please use Code=&quot;AnnulusAccessValveTest&quot; with Name &quot;Annulus Access Valve Test&quot; instead. Annulus Access Valve|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|AnnulusAccessValveTest|AnnulusAccessValveTest|Annulus Access Valve Test|-|Test to verify that the annulus access valve can effectively seal and control pressure within the annulus, preventing fluid migration and maintaining well integrity.|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|AnnulusAccessValveTest|
+|AnnulusTest|AnnulusTest|Annulus Test|-|Test that checks annular space between different casing strings to detect any leaks or pressure anomalies that could compromise the well’s structural integrity. The primary goal is to ensure that the well’s barriers are intact and there is no communication between different zones that could lead to uncontrolled fluid migration.|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|AnnulusTest|
+|Annulus|Annulus|Annulus|-|DEPRECATED: Please use Code=&quot;AnnulusTest&quot; with Name &quot;Annulus Test&quot; instead. Annulus|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|BlowoutPreventerStumpTest|BlowoutPreventerStumpTest|Blowout Preventer Stump Test|-|Test to verify the functionality and integrity of the blowout preventer system in a controlled environment, ensuring it can effectively seal the wellbore and control well pressure. Conducted on surface before a blowout preventer is deployed subsea.|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|BlowoutPreventerStumpTest|
+|BlowoutPreventerSubSeaTest|BlowoutPreventerSubSeaTest|Blowout Preventer SubSea Test|-|Test to verify a subsea blowout preventer can effectively seal the wellbore and control well pressure under operational conditions after it is installed on the sea floor.|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|BlowoutPreventerSubSeaTest|
+|BOP%20-%20Stump|BOP - Stump|BOP - Stump|-|DEPRECATED: Please use Code=&quot;BlowoutPreventerStumpTest&quot; with Name &quot;Blowout Preventer Stump Test&quot; instead. BOP (Stump)|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|BOP%20-%20SubSea|BOP - SubSea|BOP - SubSea|-|DEPRECATED: Please use Code=&quot;BlowoutPreventerSubSeaTest&quot; with Name &quot;Blowout Preventer SubSea Test&quot; instead. BOP (SubSea)|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|CasingTest|CasingTest|Casing Test|-|Test to ensure the integrity of a well casing, ensuring there are no significant leaks or weaknesses that could compromise well safety.|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|CasingTest|
+|Casing|Casing|Casing|-|DEPRECATED: Please use Code=&quot;CasingTest&quot; with Name &quot;Casing Test&quot; instead. Casing|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|CavityTest|CavityTest|Cavity Test|-|Test conducted to verify integrity of well components in areas where fluids can accumulate and be pressurized.|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|CavityTest|
+|Coil%20Tubing|Coil Tubing|Coil Tubing|-|DEPRECATED: Please use Code=&quot;CoilTubingTest&quot; with Name &quot;Coil Tubing Test&quot; instead. Coil Tubing|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|CoilTubingTest|CoilTubingTest|Coil Tubing Test|-|Test to verify that coiled tubing can with stand the pressures and mechanical stresses it will encounter during operations.|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|CoilTubingTest|
+|CompletionTest|CompletionTest|Completion Test|-|Test to ensure the integrity of a well completion.|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|CompletionTest|
+|Completion|Completion|Completion|-|DEPRECATED: Please use Code=&quot;CompletionTest&quot; with Name &quot;Completion Test&quot; instead. Completion|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|Control%20Line|Control Line|Control Line|-|DEPRECATED: Please use Code=&quot;ControlLineTest&quot; with Name &quot;Control Line Test&quot; instead. Control Line|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|ControlLineTest|ControlLineTest|Control Line Test|-|Test to verify that the control lines can withstand operational pressures and maintain their integrity without leaks.|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|ControlLineTest|
+|DeckTest|DeckTest|Deck Test|-|Test conducted on the deck of an offshore platform to ensure safety and integrity.|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|DeckTest|
+|Deck|Deck|Deck|-|DEPRECATED: Please use Code=&quot;DeckTest&quot; with Name &quot;Deck Test&quot; instead. Deck|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|Fluid%20Isolation%20Valve|Fluid Isolation Valve|Fluid Isolation Valve|-|DEPRECATED: Please use Code=&quot;FluidIsolationValveTest&quot; with Name &quot;Fluid Isolation Valve Test&quot; instead. Fluid Isolation Valve|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|FluidIsolationValveTest|FluidIsolationValveTest|Fluid Isolation Valve Test|-|Test to verify that the fluid isolation valve can effectively seal and control the flow of fluids, preventing leaks and maintaining system integrity.|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|FluidIsolationValveTest|
+|FunctionTest|FunctionTest|Function Test|-|Test to verify components of a well are operating correctly and safely.|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|FunctionTest|
+|Function|Function|Function|-|DEPRECATED: Please use Code=&quot;FunctionTest&quot; with Name &quot;Function Test&quot; instead. Function|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|InflowTest|InflowTest|Inflow Test|-|Test to check for any leaks or communication between the wellbore and the formation. This helps ensure that the well’s barriers, such as casing, cement, and plugs, are intact and can prevent unwanted fluid migration.|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|InflowTest|
+|Inflow|Inflow|Inflow|-|DEPRECATED: Please use Code=&quot;InflowTest&quot; with Name &quot;Inflow Test&quot; instead. Inflow|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|Liner%20Top|Liner Top|Liner Top|-|DEPRECATED: Please use Code=&quot;LinerTopTest&quot; with Name &quot;Liner Top Test&quot; instead. Liner Top|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|LinerTopTest|LinerTopTest|Liner Top Test|-|Test to ensure that the liner top is properly sealed and can withstand the pressures and mechanical stresses it will encounter during well operations.|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|LinerTopTest|
+|Lower%20Completions%20Packer|Lower Completions Packer|Lower Completions Packer|-|DEPRECATED: Please use Code=&quot;LowerCompletionsPackerTest&quot; with Name &quot;Lower Completions PackerTest&quot; instead. Lower Completions Packer|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|LowerCompletionsPackerTest|LowerCompletionsPackerTest|Lower Completions Packer Test|-|Test to verify that a lower packer can effectively isolate different zones within the wellbore, maintaining well integrity and preventing fluid migration.|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|LowerCompletionsPackerTest|
+|Pressure%20Record|Pressure Record|Pressure Record|-|DEPRECATED: Please use Code=&quot;PressureRecordTest&quot; with Name &quot;Pressure Record Test&quot; instead. Pressure Record|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|PressureRecordTest|PressureRecordTest|Pressure Record Test|-|Test to ensure that the well can withstand the pressures it will encounter during its lifecycle. The primary goal is to verify the integrity of the well’s barriers, such as casing and cement, to prevent any leaks or uncontrolled fluid flow.|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|PressureRecordTest|
+|Production%20Tubing|Production Tubing|Production Tubing|-|DEPRECATED: Please use Code=&quot;ProductionTubingTest&quot; with Name &quot;Production Tubing Test&quot; instead. Production Tubing|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|ProductionTubingTest|ProductionTubingTest|Production Tubing Test|-|Test to verity the integrity of production tubing, ensuring it can safely transport fluids from the reservoir to the surface without leaks or failures.|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|ProductionTubingTest|
+|Tubing%20Hanger|Tubing Hanger|Tubing Hanger|-|DEPRECATED: Please use Code=&quot;TubingHangerTest&quot; with Name &quot;Tubing Hanger Test&quot; instead. Tubing Hanger|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|TubingHangerTest|TubingHangerTest|Tubing Hanger Test|-|Test to verify a tubing hanger can support the weight of the tubing string and maintain a proper seal to prevent fluid migration.|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|TubingHangerTest|
+|Upper%20Completions%20Packer|Upper Completions Packer|Upper Completions Packer|-|DEPRECATED: Please use Code=&quot;UpperCompletionsPackerTest&quot; with Name &quot;Upper Completions Packer Test&quot; instead. Upper Completions Packer|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|UpperCompletionsPackerTest|UpperCompletionsPackerTest|Upper Completions Packer Test|-|Test to verify that an upper packer can effectively isolate different zones within the wellbore, maintaining well integrity and preventing fluid migration.|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|UpperCompletionsPackerTest|
+|UserDefinedTest|UserDefinedTest|User Defined Test|-|A user defined test.|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|UserDefinedTest|
+|VoidTest|VoidTest|Void Test|-|Test to identify and assess voids or gaps in the cement or other barriers.|Shell|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|VoidTest|
+|Wellbore%20Component|Wellbore Component|Wellbore Component|-|DEPRECATED: Please use Code=&quot;WellboreComponentTest&quot; with Name &quot;Wellbore Component Test&quot; instead.Wellbore Component|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|-|
+|WellboreComponentTest|WellboreComponentTest|Wellbore Component Test|-|Test to verify that wellbore components, such as casing, tubing, and wellhead equipment, can withstand operational pressures and mechanical stresses.|IPTGlobal|Workbook ReferenceValues/Published/TestType.1.xlsx; commit SHA 66816fa3.|2024-10-18T09:14:32+00:00|WellboreComponentTest|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -179,6 +204,7 @@ Well Barrier Element test types
 | Referred to by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | TestTypeID | one |  |
 | Referred to by | [WellBarrierElementTest.1.1.0](../master-data/WellBarrierElementTest.1.1.0.md) | TestTypeID | one |  |
 | Referred to by | [WellBarrierElementTest.1.2.0](../master-data/WellBarrierElementTest.1.2.0.md) | TestTypeID | one |  |
+| Referred to by | [WellBarrierElementTest.1.3.0](../master-data/WellBarrierElementTest.1.3.0.md) | TestTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
