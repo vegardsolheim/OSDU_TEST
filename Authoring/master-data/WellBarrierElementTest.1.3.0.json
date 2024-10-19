@@ -314,7 +314,7 @@
                     "Pressure": {
                       "type": "number",
                       "title": "Pressure",
-                      "description": "Value for planned pressure",
+                      "description": "Value for planned pressure.",
                       "example": "3000 psi",
                       "x-osdu-frame-of-reference": "UOM:pressure",
                       "x-osdu-attribution-authority": "The Open Group",
@@ -324,7 +324,7 @@
                     "MinimumVolume": {
                       "type": "number",
                       "title": "Minimum Cumulative Volume Pumped",
-                      "description": "Minimum expected  volume pumped at specified pressure",
+                      "description": "Minimum expected  volume pumped at specified pressure.",
                       "example": "20 bbl",
                       "x-osdu-frame-of-reference": "UOM:volume",
                       "x-osdu-attribution-authority": "The Open Group",
@@ -344,7 +344,7 @@
                     "MaximumVolume": {
                       "type": "number",
                       "title": "Maximum Cumulative Volume Pumped",
-                      "description": "Maximum expected volume pumped at specified pressure",
+                      "description": "Maximum expected volume pumped at specified pressure.",
                       "example": "100 bbl",
                       "x-osdu-frame-of-reference": "UOM:volume",
                       "x-osdu-attribution-authority": "The Open Group",
@@ -379,7 +379,7 @@
                     "Pressure": {
                       "type": "number",
                       "title": "Pressure",
-                      "description": "Value for planned pressure",
+                      "description": "Value for planned pressure.",
                       "example": "3000 psi",
                       "x-osdu-frame-of-reference": "UOM:pressure",
                       "x-osdu-attribution-authority": "The Open Group",
@@ -389,7 +389,7 @@
                     "MinimumVolume": {
                       "type": "number",
                       "title": "Minimum Cumulative Volume Pumped",
-                      "description": "Minimum expected  volume pumped at specified pressure",
+                      "description": "Minimum expected  volume pumped at specified pressure.",
                       "example": "20 bbl",
                       "x-osdu-frame-of-reference": "UOM:volume",
                       "x-osdu-attribution-authority": "The Open Group",
@@ -399,7 +399,7 @@
                     "Volume": {
                       "type": "number",
                       "title": "Expected Cumulative Volume Pumped",
-                      "description": "Expected volume pumped at specified pressure",
+                      "description": "Expected volume pumped at specified pressure.",
                       "example": "40 bbl",
                       "x-osdu-frame-of-reference": "UOM:volume",
                       "x-osdu-attribution-authority": "The Open Group",
@@ -409,7 +409,7 @@
                     "MaximumVolume": {
                       "type": "number",
                       "title": "Maximum Cumulative Volume Pumped",
-                      "description": "Maximum expected volume pumped at specified pressure",
+                      "description": "Maximum expected volume pumped at specified pressure.",
                       "example": "100 bbl",
                       "x-osdu-frame-of-reference": "UOM:volume",
                       "x-osdu-attribution-authority": "The Open Group",
@@ -504,7 +504,7 @@
                     "Pressure": {
                       "type": "number",
                       "title": "Pressure",
-                      "description": "Value for planned pressure",
+                      "description": "Value for planned pressure.",
                       "example": "3000 psi",
                       "x-osdu-frame-of-reference": "UOM:pressure",
                       "x-osdu-attribution-authority": "The Open Group",
@@ -514,7 +514,7 @@
                     "MinimumVolume": {
                       "type": "number",
                       "title": "Minimum Cumulative Volume Pumped",
-                      "description": "Minimum expected  volume pumped at specified pressure",
+                      "description": "Minimum expected  volume pumped at specified pressure.",
                       "example": "20 bbl",
                       "x-osdu-frame-of-reference": "UOM:volume",
                       "x-osdu-attribution-authority": "The Open Group",
@@ -534,7 +534,7 @@
                     "MaximumVolume": {
                       "type": "number",
                       "title": "Maximum Cumulative Volume Pumped",
-                      "description": "Maximum expected volume pumped at specified pressure",
+                      "description": "Maximum expected volume pumped at specified pressure.",
                       "example": "100 bbl",
                       "x-osdu-frame-of-reference": "UOM:volume",
                       "x-osdu-attribution-authority": "The Open Group",
@@ -569,7 +569,7 @@
                     "Pressure": {
                       "type": "number",
                       "title": "Pressure",
-                      "description": "Value for planned pressure",
+                      "description": "Value for planned pressure.",
                       "example": "3000 psi",
                       "x-osdu-frame-of-reference": "UOM:pressure",
                       "x-osdu-attribution-authority": "The Open Group",
@@ -579,7 +579,7 @@
                     "MinimumVolume": {
                       "type": "number",
                       "title": "Minimum Cumulative Volume Pumped",
-                      "description": "Minimum expected  volume pumped at specified pressure",
+                      "description": "Minimum expected  volume pumped at specified pressure.",
                       "example": "20 bbl",
                       "x-osdu-frame-of-reference": "UOM:volume",
                       "x-osdu-attribution-authority": "The Open Group",
@@ -589,7 +589,7 @@
                     "Volume": {
                       "type": "number",
                       "title": "Expected Cumulative Volume Pumped",
-                      "description": "Expected volume pumped at specified pressure",
+                      "description": "Expected volume pumped at specified pressure.",
                       "example": "40 bbl",
                       "x-osdu-frame-of-reference": "UOM:volume",
                       "x-osdu-attribution-authority": "The Open Group",
@@ -599,7 +599,7 @@
                     "MaximumVolume": {
                       "type": "number",
                       "title": "Maximum Cumulative Volume Pumped",
-                      "description": "Maximum expected volume pumped at specified pressure",
+                      "description": "Maximum expected volume pumped at specified pressure.",
                       "example": "100 bbl",
                       "x-osdu-frame-of-reference": "UOM:volume",
                       "x-osdu-attribution-authority": "The Open Group",

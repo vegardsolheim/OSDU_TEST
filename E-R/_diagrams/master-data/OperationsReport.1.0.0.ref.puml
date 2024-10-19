@@ -29,19 +29,12 @@ package "OperationsReport Referenced-by View" <<rectangle>>
 class "<size:16>OperationsReport</size>" as OperationsReport <<master-data>>
 left to right direction
 class "OperationsReport" <<master-data>>
-package "master-data Entities" as MasterData <<frame>>
-{
-class "WellBarrierElementTest" <<master-data>> {
-OperationsReportID
-}
-}
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "FormationIntegrityTest" <<work-product-component>> {
 OperationsReportID
 }
 }
-"MasterData" -->  "OperationsReport"
 "WorkProductComponent" -->  "OperationsReport"
 abstract "AbstractCommonResources" <<Abstraction>>
 "OperationsReport" -right-|>  "AbstractCommonResources"

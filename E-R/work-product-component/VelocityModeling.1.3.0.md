@@ -12,6 +12,7 @@ An earth model describing seismic velocities.
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`, `SEGY`, `OpenVDS`, `OpenZGY`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--VelocityModeling:1.4.0`](VelocityModeling.1.4.0.md)
+* **Migration Guide (M25.2)** [`osdu:wks:work-product-component--VelocityModeling:1.3.0` &rarr; `osdu:wks:work-product-component--VelocityModeling:1.4.0`](../../Guides/MigrationGuides/M25.2/work-product-component--VelocityModeling.1.3.0.md)
 * **Migration Guide (M25.1)** [`osdu:wks:work-product-component--VelocityModeling:1.3.0` &rarr; `osdu:wks:work-product-component--VelocityModeling:1.4.0`](../../Guides/MigrationGuides/M25.1/work-product-component--VelocityModeling.1.3.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--VelocityModeling:1.2.0` &rarr; `osdu:wks:work-product-component--VelocityModeling:1.3.0`](../../Guides/MigrationGuides/M19/work-product-component--VelocityModeling.1.2.0.md)
 * Link to &rarr; Proposal workbook [VelocityModeling.1.3.0.xlsx](../../Proposals/work-product-component/VelocityModeling.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)

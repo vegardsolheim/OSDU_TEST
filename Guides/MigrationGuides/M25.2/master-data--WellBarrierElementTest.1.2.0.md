@@ -29,31 +29,31 @@ Changes between [osdu:wks:master-data--WellBarrierElementTest:1.2.0](../../../E-
 |data.OperationalProcedureDescription|string|Operational Procedure Description|Textual description of the operational procedure and decision points.|Changes in: Description|
 |_data.TestSteps[]_|_object_|_W.B.E. Test Step_|_One or more test steps, their parameters and their criteria. Fragment Description: Description of an individual step of the overall Well Barrier Element Test_|Changes in: Description|
 |_data.TestSteps[].ExpectedVolumesPumped[]_|_object_|_Expected Volume_|_A list of pressures and the expected volume pumped at the given pressure. Fragment Description: Individual description, for a given pressure, of the expected volume pumped for a single step of the test._|Changes in: Description|
-|data.TestSteps[].ExpectedVolumesPumped[].Pressure|number|Pressure|Value for planned pressure|Changes in: Example|
-|data.TestSteps[].ExpectedVolumesPumped[].MinimumVolume|number|Minimum Cumulative Volume Pumped|Minimum expected  volume pumped at specified pressure|Changes in: Example|
+|data.TestSteps[].ExpectedVolumesPumped[].Pressure|number|Pressure|Value for planned pressure.|Changes in: Description, Example|
+|data.TestSteps[].ExpectedVolumesPumped[].MinimumVolume|number|Minimum Cumulative Volume Pumped|Minimum expected  volume pumped at specified pressure.|Changes in: Description, Example|
 |data.TestSteps[].ExpectedVolumesPumped[].Volume|number|Expected Cumulative Volume Pumped|Expected volume pumped at specified pressure|Changes in: Example|
-|data.TestSteps[].ExpectedVolumesPumped[].MaximumVolume|number|Maximum Cumulative Volume Pumped|Maximum expected volume pumped at specified pressure|Changes in: Example|
+|data.TestSteps[].ExpectedVolumesPumped[].MaximumVolume|number|Maximum Cumulative Volume Pumped|Maximum expected volume pumped at specified pressure.|Changes in: Description, Example|
 |data.TestSteps[].ExpectedVolumesPumped[].PumpingRate|number|Pumping Rate|The pumping rate for the expected volume pumped at a specified pressure.|Added property|
 |_data.TestSteps[].ExpectedVolumesBledBack[]_|_object_|_Expected Volume_|_A list of pressures and the expected volume bled back at the given pressure. Fragment Description: Individual description, for a given pressure, of the expected bled back volume for a single step of the test._|Changes in: Description|
-|data.TestSteps[].ExpectedVolumesBledBack[].Pressure|number|Pressure|Value for planned pressure|Changes in: Example|
-|data.TestSteps[].ExpectedVolumesBledBack[].MinimumVolume|number|Minimum Cumulative Volume Pumped|Minimum expected  volume pumped at specified pressure|Changes in: Example|
-|data.TestSteps[].ExpectedVolumesBledBack[].Volume|number|Expected Cumulative Volume Pumped|Expected volume pumped at specified pressure|Changes in: Example|
-|data.TestSteps[].ExpectedVolumesBledBack[].MaximumVolume|number|Maximum Cumulative Volume Pumped|Maximum expected volume pumped at specified pressure|Changes in: Example|
+|data.TestSteps[].ExpectedVolumesBledBack[].Pressure|number|Pressure|Value for planned pressure.|Changes in: Description, Example|
+|data.TestSteps[].ExpectedVolumesBledBack[].MinimumVolume|number|Minimum Cumulative Volume Pumped|Minimum expected  volume pumped at specified pressure.|Changes in: Description, Example|
+|data.TestSteps[].ExpectedVolumesBledBack[].Volume|number|Expected Cumulative Volume Pumped|Expected volume pumped at specified pressure.|Changes in: Description, Example|
+|data.TestSteps[].ExpectedVolumesBledBack[].MaximumVolume|number|Maximum Cumulative Volume Pumped|Maximum expected volume pumped at specified pressure.|Changes in: Description, Example|
 |data.TestSteps[].ExpectedVolumesBledBack[].PumpingRate|number|Pumping Rate|The pumping rate for the expected volume pumped at a specified pressure.|Added property|
 |data.TestSteps[].TestFluids[].TestFluidTypeID<br> &rarr; [WellFluidType](../../../E-R/reference-data/WellFluidType.1.0.0.md)<br> &rarr; [FluidType](../../../E-R/reference-data/FluidType.1.0.2.md)|string|Test Fluid Type ID|Same type reference list as used in Fluids Program|Changes in: Example|
 |data.TestSteps[].TestFluids[].FluidDensityTest|number|Test Fluid Density|Density value for the test fluid|Changes in: Example|
 |data.TestSteps[].TestFluids[].FluidDensitySystem|number|System Fluid Density|Density value for the system fluid|Changes in: Example|
 |_data.TestSteps[].ActualVolumesPumped[]_|_object_|_Expected Volume_|_A list of pressures and the actual volume pumped at the given pressure. Fragment Description: Individual description, for a given pressure, of the expected volume pumped for a single step of the test._|Added property|
-|data.TestSteps[].ActualVolumesPumped[].Pressure|number|Pressure|Value for planned pressure|Added property|
-|data.TestSteps[].ActualVolumesPumped[].MinimumVolume|number|Minimum Cumulative Volume Pumped|Minimum expected  volume pumped at specified pressure|Added property|
+|data.TestSteps[].ActualVolumesPumped[].Pressure|number|Pressure|Value for planned pressure.|Added property|
+|data.TestSteps[].ActualVolumesPumped[].MinimumVolume|number|Minimum Cumulative Volume Pumped|Minimum expected  volume pumped at specified pressure.|Added property|
 |data.TestSteps[].ActualVolumesPumped[].Volume|number|Expected Cumulative Volume Pumped|Expected volume pumped at specified pressure|Added property|
-|data.TestSteps[].ActualVolumesPumped[].MaximumVolume|number|Maximum Cumulative Volume Pumped|Maximum expected volume pumped at specified pressure|Added property|
+|data.TestSteps[].ActualVolumesPumped[].MaximumVolume|number|Maximum Cumulative Volume Pumped|Maximum expected volume pumped at specified pressure.|Added property|
 |data.TestSteps[].ActualVolumesPumped[].PumpingRate|number|Pumping Rate|The pumping rate for the expected volume pumped at a specified pressure.|Added property|
 |_data.TestSteps[].ActualVolumesBledBack[]_|_object_|_Expected Volume_|_A list of pressures and the actual volume bled back at the given pressure. Fragment Description: Individual description, for a given pressure, of the expected bled back volume for a single step of the test._|Added property|
-|data.TestSteps[].ActualVolumesBledBack[].Pressure|number|Pressure|Value for planned pressure|Added property|
-|data.TestSteps[].ActualVolumesBledBack[].MinimumVolume|number|Minimum Cumulative Volume Pumped|Minimum expected  volume pumped at specified pressure|Added property|
-|data.TestSteps[].ActualVolumesBledBack[].Volume|number|Expected Cumulative Volume Pumped|Expected volume pumped at specified pressure|Added property|
-|data.TestSteps[].ActualVolumesBledBack[].MaximumVolume|number|Maximum Cumulative Volume Pumped|Maximum expected volume pumped at specified pressure|Added property|
+|data.TestSteps[].ActualVolumesBledBack[].Pressure|number|Pressure|Value for planned pressure.|Added property|
+|data.TestSteps[].ActualVolumesBledBack[].MinimumVolume|number|Minimum Cumulative Volume Pumped|Minimum expected  volume pumped at specified pressure.|Added property|
+|data.TestSteps[].ActualVolumesBledBack[].Volume|number|Expected Cumulative Volume Pumped|Expected volume pumped at specified pressure.|Added property|
+|data.TestSteps[].ActualVolumesBledBack[].MaximumVolume|number|Maximum Cumulative Volume Pumped|Maximum expected volume pumped at specified pressure.|Added property|
 |data.TestSteps[].ActualVolumesBledBack[].PumpingRate|number|Pumping Rate|The pumping rate for the expected volume pumped at a specified pressure.|Added property|
 |data.TestSteps[].StepDescription|string|Step Description|A description of the individual test step.|Added property|
 |data.TubularAssemblyID<br> &rarr; [TubularAssembly](../../../E-R/master-data/TubularAssembly.2.1.0.md)|string|Tubular Assembly ID|The ID of the Tubular Assembly associated with the test.|Added property|
