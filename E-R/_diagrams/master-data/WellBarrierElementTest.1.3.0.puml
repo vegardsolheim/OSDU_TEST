@@ -84,6 +84,8 @@ class "Document" <<work-product-component>>
 abstract "TestSteps[]" <<nested array>>
 "WellBarrierElementTest" *-- "*" "TestSteps[]"
 "TestSteps[]" --> "1" "Document" : "SchematicID"
+class "WellOperationsReport" <<work-product-component>>
+"WellBarrierElementTest" --> "1" "WellOperationsReport" : "WellOperationsReportID"
 
 class "Reference Data Relationships" <<reference-data>> {
 "data.TestSteps[].TestFluids[].TestFluidTypeID" → FluidType

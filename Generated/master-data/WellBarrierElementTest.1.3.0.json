@@ -635,13 +635,13 @@
                     "description": "A list of pressures and the actual volume pumped at the given pressure.",
                     "items": {
                       "type": "object",
-                      "title": "Expected Volume",
-                      "description": "Individual description, for a given pressure, of the expected volume pumped for a single step of the test.",
+                      "title": "Actual Volume",
+                      "description": "Individual description, for a given pressure, of the actual volume pumped for a single step of the test.",
                       "properties": {
                         "Pressure": {
                           "type": "number",
                           "title": "Pressure",
-                          "description": "Value for planned pressure.",
+                          "description": "Value for actual pressure.",
                           "example": "3000 psi",
                           "x-osdu-frame-of-reference": "UOM:pressure",
                           "x-osdu-attribution-authority": "The Open Group",
@@ -651,7 +651,7 @@
                         "MinimumVolume": {
                           "type": "number",
                           "title": "Minimum Cumulative Volume Pumped",
-                          "description": "Minimum expected  volume pumped at specified pressure.",
+                          "description": "Minimum actual volume pumped at specified pressure.",
                           "example": "20 bbl",
                           "x-osdu-frame-of-reference": "UOM:volume",
                           "x-osdu-attribution-authority": "The Open Group",
@@ -660,8 +660,8 @@
                         },
                         "Volume": {
                           "type": "number",
-                          "title": "Expected Cumulative Volume Pumped",
-                          "description": "Expected volume pumped at specified pressure",
+                          "title": "Actual Cumulative Volume Pumped",
+                          "description": "Actual volume pumped at specified pressure",
                           "example": "40 bbl",
                           "x-osdu-frame-of-reference": "UOM:volume",
                           "x-osdu-attribution-authority": "The Open Group",
@@ -671,7 +671,7 @@
                         "MaximumVolume": {
                           "type": "number",
                           "title": "Maximum Cumulative Volume Pumped",
-                          "description": "Maximum expected volume pumped at specified pressure.",
+                          "description": "Maximum actual volume pumped at specified pressure.",
                           "example": "100 bbl",
                           "x-osdu-frame-of-reference": "UOM:volume",
                           "x-osdu-attribution-authority": "The Open Group",
@@ -681,17 +681,14 @@
                         "PumpingRate": {
                           "type": "number",
                           "title": "Pumping Rate",
-                          "description": "The pumping rate for the expected volume pumped at a specified pressure.",
+                          "description": "The pumping rate for the actual volume pumped at a specified pressure.",
                           "example": "0.75 bbl/min",
                           "x-osdu-frame-of-reference": "UOM:volume per time",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
                         }
-                      },
-                      "required": [
-                        "Pressure"
-                      ]
+                      }
                     }
                   },
                   "ActualVolumesBledBack": {
@@ -700,13 +697,13 @@
                     "description": "A list of pressures and the actual volume bled back at the given pressure.",
                     "items": {
                       "type": "object",
-                      "title": "Expected Volume",
-                      "description": "Individual description, for a given pressure, of the expected bled back volume for a single step of the test.",
+                      "title": "Actual Volume",
+                      "description": "Individual description, for a given pressure, of the actual bled back volume for a single step of the test.",
                       "properties": {
                         "Pressure": {
                           "type": "number",
                           "title": "Pressure",
-                          "description": "Value for planned pressure.",
+                          "description": "Value for actual pressure",
                           "example": "3000 psi",
                           "x-osdu-frame-of-reference": "UOM:pressure",
                           "x-osdu-attribution-authority": "The Open Group",
@@ -716,7 +713,7 @@
                         "MinimumVolume": {
                           "type": "number",
                           "title": "Minimum Cumulative Volume Pumped",
-                          "description": "Minimum expected  volume pumped at specified pressure.",
+                          "description": "Minimum actual  volume pumped at specified pressure.",
                           "example": "20 bbl",
                           "x-osdu-frame-of-reference": "UOM:volume",
                           "x-osdu-attribution-authority": "The Open Group",
@@ -726,7 +723,7 @@
                         "Volume": {
                           "type": "number",
                           "title": "Expected Cumulative Volume Pumped",
-                          "description": "Expected volume pumped at specified pressure.",
+                          "description": "Actual volume pumped at specified pressure.",
                           "example": "40 bbl",
                           "x-osdu-frame-of-reference": "UOM:volume",
                           "x-osdu-attribution-authority": "The Open Group",
@@ -736,7 +733,7 @@
                         "MaximumVolume": {
                           "type": "number",
                           "title": "Maximum Cumulative Volume Pumped",
-                          "description": "Maximum expected volume pumped at specified pressure.",
+                          "description": "Maximum actual  volume pumped at specified pressure.",
                           "example": "100 bbl",
                           "x-osdu-frame-of-reference": "UOM:volume",
                           "x-osdu-attribution-authority": "The Open Group",
@@ -746,17 +743,14 @@
                         "PumpingRate": {
                           "type": "number",
                           "title": "Pumping Rate",
-                          "description": "The pumping rate for the expected volume pumped at a specified pressure.",
+                          "description": "The pumping rate for the actual volume pumped at a specified pressure.",
                           "example": "0.75 bbl/min",
                           "x-osdu-frame-of-reference": "UOM:volume per time",
                           "x-osdu-attribution-authority": "The Open Group",
                           "x-osdu-attribution-publication": "The OSDU Data Platform",
                           "x-osdu-attribution-revision": "evergreen"
                         }
-                      },
-                      "required": [
-                        "Pressure"
-                      ]
+                      }
                     }
                   },
                   "StepDescription": {
