@@ -2181,13 +2181,13 @@
     "kind": "reference-data--TestSubType:1.0.1",
     "Key": "TestSubType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TestSubType.1.json",
-    "LastCommitDate": "2024-10-18T09:14:32+00:00"
+    "LastCommitDate": "2024-10-24T15:32:09+00:00"
   },
   {
     "kind": "reference-data--TestType:1.0.1",
     "Key": "TestType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TestType.1.json",
-    "LastCommitDate": "2024-10-18T09:14:32+00:00"
+    "LastCommitDate": "2024-10-24T15:32:09+00:00"
   },
   {
     "kind": "reference-data--TrajectoryStationPropertyType:1.0.0",
