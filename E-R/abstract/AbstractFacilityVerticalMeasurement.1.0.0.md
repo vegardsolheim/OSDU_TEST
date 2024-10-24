@@ -88,6 +88,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [HoleSection.1.1.0](../master-data/HoleSection.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [HoleSection.1.2.0](../master-data/HoleSection.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [HoleSection.1.3.0](../master-data/HoleSection.1.3.0.md) | VerticalMeasurement | one |  |
+| Included by | [HoleSection.1.4.0](../master-data/HoleSection.1.4.0.md) | VerticalMeasurement | one |  |
 | Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [IsolatedInterval.1.1.0](../master-data/IsolatedInterval.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [IsolatedInterval.1.2.0](../master-data/IsolatedInterval.1.2.0.md) | VerticalMeasurement | one |  |

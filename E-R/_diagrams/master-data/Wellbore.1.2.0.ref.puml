@@ -139,6 +139,9 @@ ParentWellboreID
 class "WellActivityProgram" <<master-data>> {
 Phases[].WellboreID
 }
+class "WellBarrierElementTest" <<master-data>> {
+WellboreID
+}
 class "WellLicense" <<master-data>> {
 ApprovedWellboreIDs[]
 }

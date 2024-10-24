@@ -6,7 +6,9 @@
 
 ## master-data Group Type
 
+* [Migration from osdu:wks:master-data--HoleSection:1.3.0 &rarr; osdu:wks:master-data--HoleSection:1.4.0](master-data--HoleSection.1.3.0.md)
 * [Migration from osdu:wks:master-data--PerforationInterval:1.1.0 &rarr; osdu:wks:master-data--PerforationInterval:1.2.0](master-data--PerforationInterval.1.1.0.md)
+* [Migration from osdu:wks:master-data--WellBarrierElementTest:1.2.0 &rarr; osdu:wks:master-data--WellBarrierElementTest:1.3.0](master-data--WellBarrierElementTest.1.2.0.md)
 
 ---
 
@@ -18,6 +20,8 @@
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeChain:1.0.0](reference-data--SchemaUpgradeChain.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](reference-data--SchemaUpgradeSpecification.1.0.0.md)
+* [Migration from osdu:wks:reference-data--TestSubType:1.0.0 &rarr; osdu:wks:reference-data--TestSubType:1.0.1](reference-data--TestSubType.1.0.0.md)
+* [Migration from osdu:wks:reference-data--TestType:1.0.0 &rarr; osdu:wks:reference-data--TestType:1.0.1](reference-data--TestType.1.0.0.md)
 
 ---
 
@@ -26,6 +30,7 @@
 ## work-product-component Group Type
 
 * [Migration from osdu:wks:work-product-component--StimulationJob:1.0.0 &rarr; osdu:wks:work-product-component--StimulationJob:1.1.0](work-product-component--StimulationJob.1.0.0.md)
+* [Migration from osdu:wks:work-product-component--VelocityModeling:1.3.0 &rarr; osdu:wks:work-product-component--VelocityModeling:1.4.0](work-product-component--VelocityModeling.1.3.0.md)
 
 ---
 

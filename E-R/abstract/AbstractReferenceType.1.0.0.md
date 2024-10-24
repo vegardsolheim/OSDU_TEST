@@ -512,7 +512,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [TectonicSettingType.1.0.0](../reference-data/TectonicSettingType.1.0.0.md) | allOf | one |  |
 | Included by | [TestApprovalStatus.1.0.0](../reference-data/TestApprovalStatus.1.0.0.md) | allOf | one |  |
 | Included by | [TestSubType.1.0.0](../reference-data/TestSubType.1.0.0.md) | allOf | one |  |
+| Included by | [TestSubType.1.0.1](../reference-data/TestSubType.1.0.1.md) | allOf | one |  |
 | Included by | [TestType.1.0.0](../reference-data/TestType.1.0.0.md) | allOf | one |  |
+| Included by | [TestType.1.0.1](../reference-data/TestType.1.0.1.md) | allOf | one |  |
 | Included by | [TrajectoryStationPropertyType.1.0.0](../reference-data/TrajectoryStationPropertyType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularAssemblyActivityType.1.0.0](../reference-data/TubularAssemblyActivityType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularAssemblyStatusType.1.0.0](../reference-data/TubularAssemblyStatusType.1.0.0.md) | allOf | one |  |

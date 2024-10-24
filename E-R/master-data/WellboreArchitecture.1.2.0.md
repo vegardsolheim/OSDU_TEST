@@ -186,7 +186,7 @@ Describes the physical structures for a borehole
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellboreID<br> &rarr; [Wellbore](Wellbore.1.5.1.md)| |string|required|Wellbore ID|A reference to the wellbore that is the subject of this activity plan|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.HoleSectionIDs[]<br> &rarr; [HoleSection](HoleSection.1.3.0.md)| |string|required|Hole Section IDs|Description of the Hole Sections for this architecture|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.HoleSectionIDs[]<br> &rarr; [HoleSection](HoleSection.1.4.0.md)| |string|required|Hole Section IDs|Description of the Hole Sections for this architecture|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.InstalledTubulars[]_| |_object_|_required_|_Installed Tubular_|_Description of the Installed tubular associated to this architecture Fragment Description: Geometrical Description of tubular assembly as installed in the wellbore_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.InstalledTubulars[].MeasuredDepthTop| |number|optional|Measured Depth Tubular Top|The measured depth at the top of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.InstalledTubulars[].MeasuredDepthBase| |number|optional|Measured Depth Tubular Base|The measured depth at the base of the tubular|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -221,6 +221,7 @@ Describes the physical structures for a borehole
 | Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | WellboreArchitectureID | one |  |
 | Referred to by | [WellBarrierElementTest.1.1.0](WellBarrierElementTest.1.1.0.md) | WellboreArchitectureID | one |  |
 | Referred to by | [WellBarrierElementTest.1.2.0](WellBarrierElementTest.1.2.0.md) | WellboreArchitectureID | one |  |
+| Referred to by | [WellBarrierElementTest.1.3.0](WellBarrierElementTest.1.3.0.md) | WellboreArchitectureID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

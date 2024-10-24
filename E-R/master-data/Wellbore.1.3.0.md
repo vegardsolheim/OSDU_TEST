@@ -353,6 +353,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [HoleSection.1.1.0](HoleSection.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [HoleSection.1.2.0](HoleSection.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [HoleSection.1.3.0](HoleSection.1.3.0.md) | WellboreID | one |  |
+| Referred to by | [HoleSection.1.4.0](HoleSection.1.4.0.md) | WellboreID | one |  |
 | Referred to by | [IsolatedInterval.1.0.0](IsolatedInterval.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [IsolatedInterval.1.0.0](IsolatedInterval.1.0.0.md) | IsolatedIntervalBases[].WellboreID | one |  |
 | Referred to by | [IsolatedInterval.1.1.0](IsolatedInterval.1.1.0.md) | WellboreID | one |  |
@@ -435,6 +436,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ParentWellboreID | one |  |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].WellboreID | one |  |
 | Referred to by | [WellActivityProgram.1.1.0](WellActivityProgram.1.1.0.md) | Phases[].WellboreID | one |  |
+| Referred to by | [WellBarrierElementTest.1.3.0](WellBarrierElementTest.1.3.0.md) | WellboreID | one |  |
 | Referred to by | [Wellbore.1.0.0](Wellbore.1.0.0.md) | KickOffWellbore | one |  |
 | Referred to by | [Wellbore.1.1.0](Wellbore.1.1.0.md) | KickOffWellbore | one |  |
 | Referred to by | [Wellbore.1.1.1](Wellbore.1.1.1.md) | KickOffWellbore | one |  |

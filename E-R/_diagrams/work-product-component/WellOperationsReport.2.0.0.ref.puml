@@ -29,6 +29,13 @@ package "WellOperationsReport Referenced-by View" <<rectangle>>
 class "<size:16>WellOperationsReport</size>" as WellOperationsReport <<work-product-component>>
 left to right direction
 class "WellOperationsReport" <<work-product-component>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "WellBarrierElementTest" <<master-data>> {
+WellOperationsReportID
+}
+}
+"MasterData" -->  "WellOperationsReport"
 abstract "AbstractCommonResources" <<Abstraction>>
 "WellOperationsReport" -right-|>  "AbstractCommonResources"
 abstract "AbstractWPCGroupType" <<Abstraction>>
