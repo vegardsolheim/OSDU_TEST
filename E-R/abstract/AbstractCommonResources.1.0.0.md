@@ -461,6 +461,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [HoleSection.1.1.0](../master-data/HoleSection.1.1.0.md) | allOf | one |  |
 | Included by | [HoleSection.1.2.0](../master-data/HoleSection.1.2.0.md) | allOf | one |  |
 | Included by | [HoleSection.1.3.0](../master-data/HoleSection.1.3.0.md) | allOf | one |  |
+| Included by | [HoleSection.1.4.0](../master-data/HoleSection.1.4.0.md) | allOf | one |  |
 | Included by | [HorizonInterpretation.1.0.0](../work-product-component/HorizonInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [HorizonInterpretation.1.1.0](../work-product-component/HorizonInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [HorizonInterpretation.1.2.0](../work-product-component/HorizonInterpretation.1.2.0.md) | allOf | one |  |

@@ -160,6 +160,7 @@ Properties shared with all master-data schema instances.
 | Included by | [GeoPoliticalEntity.1.1.0](../master-data/GeoPoliticalEntity.1.1.0.md) | allOf | one |  |
 | Included by | [GravityMagneticAcquisitionSurvey.1.0.0](../master-data/GravityMagneticAcquisitionSurvey.1.0.0.md) | allOf | one |  |
 | Included by | [HoleSection.1.3.0](../master-data/HoleSection.1.3.0.md) | allOf | one |  |
+| Included by | [HoleSection.1.4.0](../master-data/HoleSection.1.4.0.md) | allOf | one |  |
 | Included by | [IsolatedInterval.1.1.0](../master-data/IsolatedInterval.1.1.0.md) | allOf | one |  |
 | Included by | [IsolatedInterval.1.2.0](../master-data/IsolatedInterval.1.2.0.md) | allOf | one |  |
 | Included by | [ModelFeature.1.1.0](../master-data/ModelFeature.1.1.0.md) | allOf | one |  |

@@ -12651,7 +12651,7 @@
       }
     ],
     "superseded_by": "master-data--HoleSection.1.1.0",
-    "superseded_by_latest": "master-data--HoleSection.1.3.0"
+    "superseded_by_latest": "master-data--HoleSection.1.4.0"
   },
   "master-data--HoleSection.1.1.0": {
     "dependencies": [
@@ -12694,7 +12694,7 @@
       }
     ],
     "superseded_by": "master-data--HoleSection.1.2.0",
-    "superseded_by_latest": "master-data--HoleSection.1.3.0"
+    "superseded_by_latest": "master-data--HoleSection.1.4.0"
   },
   "master-data--HoleSection.1.2.0": {
     "dependencies": [
@@ -12744,7 +12744,7 @@
       }
     ],
     "superseded_by": "master-data--HoleSection.1.3.0",
-    "superseded_by_latest": "master-data--HoleSection.1.3.0"
+    "superseded_by_latest": "master-data--HoleSection.1.4.0"
   },
   "master-data--HoleSection.1.3.0": {
     "dependencies": [
@@ -12756,6 +12756,56 @@
     "group": "master-data",
     "inherited_from": [],
     "kind": "osdu:wks:master-data--HoleSection:1.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellActivityID",
+        "targetEntity": "WellActivity",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "master-data--HoleSection.1.4.0",
+    "superseded_by_latest": "master-data--HoleSection.1.4.0"
+  },
+  "master-data--HoleSection.1.4.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "HoleSection",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--HoleSection:1.4.0",
     "relations": [
       {
         "cardinality": "1",

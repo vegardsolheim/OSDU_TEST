@@ -3996,8 +3996,8 @@
         "Name": "HoleSection",
         "Description": "A section of a wellbore drilled with a constant bit and/or under-reamer diameter",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/HoleSection.1.3.0.json",
-        "SchemaKind": "osdu:wks:master-data--HoleSection:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/HoleSection.1.4.0.json",
+        "SchemaKind": "osdu:wks:master-data--HoleSection:1.4.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -4028,8 +4028,8 @@
         "Name": "HoleSection.1",
         "Description": "A section of a wellbore drilled with a constant bit and/or under-reamer diameter",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/HoleSection.1.3.0.json",
-        "SchemaKind": "osdu:wks:master-data--HoleSection:1.3.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/HoleSection.1.4.0.json",
+        "SchemaKind": "osdu:wks:master-data--HoleSection:1.4.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

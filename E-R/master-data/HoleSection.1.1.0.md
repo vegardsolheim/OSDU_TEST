@@ -10,7 +10,7 @@ A section of a wellbore of a constant diameter
 * Schema status: PUBLISHED
 * First deployed with milestone M15, tag v0.18.1
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--HoleSection:1.2.0`](HoleSection.1.2.0.md); **latest version**  &rarr; [`osdu:wks:master-data--HoleSection:1.3.0`](HoleSection.1.3.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--HoleSection:1.2.0`](HoleSection.1.2.0.md); **latest version**  &rarr; [`osdu:wks:master-data--HoleSection:1.4.0`](HoleSection.1.4.0.md)
 * **Migration Guide (M17)** [`osdu:wks:master-data--HoleSection:1.1.0` &rarr; `osdu:wks:master-data--HoleSection:1.2.0`](../../Guides/MigrationGuides/M17/HoleSection.1.1.0.md)
 * **Migration Guide (M15)** [`osdu:wks:master-data--HoleSection:1.0.0` &rarr; `osdu:wks:master-data--HoleSection:1.1.0`](../../Guides/MigrationGuides/M15/HoleSection.1.0.0.md)
 * Link to &rarr; Proposal workbook [HoleSection.1.1.0.xlsx](../../Proposals/master-data/HoleSection.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
