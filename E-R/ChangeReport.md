@@ -2166,6 +2166,6 @@ Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-20
    1. **Well Activity**
       1. [work-product-component--StimulationJob:1.1.0](./work-product-component/StimulationJob.1.1.0.md) lacked a number of properties defined in the proposal, which had incomplete definitions and thus did not end up in the 1.0.0 schema. The `JobTypeID` was incorrectly declared as a string without constraints, however, as the name indicates, it holds a string with the relationship to reference-data--StimJobType; differences are detailed [here](../Guides/MigrationGuides/M25.2/work-product-component--StimulationJob.1.0.0.md). 
    2. **Wellbore**
-      1. [master-data--HoleSection:1.4.0](./master-data/HoleSection.1.4.0.md) updated with improved example values and descriptions; differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--HoleSection.1.3.0.md). 
+      1. [master-data--HoleSection:1.4.0](./master-data/HoleSection.1.4.0.md) with added convention to circumvent the unknown yet mandatory `MeasuredDepthBase` during drilling; updated with improved example values and descriptions; differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--HoleSection.1.3.0.md). 
    3. **Well Completions**
       1. [master-data--PerforationInterval:1.2.0](./master-data/PerforationInterval.1.2.0.md) updated with new `ChargeDescription` and `GunCarrierDescription` properties and numerous improved examples; differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--PerforationInterval.1.1.0.md).

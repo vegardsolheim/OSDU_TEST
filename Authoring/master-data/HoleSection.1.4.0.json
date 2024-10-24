@@ -96,7 +96,7 @@
         "MeasuredDepthBase": {
           "type": "number",
           "title": "Measured Depth End",
-          "description": "The Measured depth at the base ('TD') of the hole section. For actual wellbores use data.VerticalMeasurement as wellbore ZDP. For planned wellbores, navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in. data.VerticalMeasurement.",
+          "description": "The Measured depth at the base ('TD') of the hole section. For actual wellbores use data.VerticalMeasurement as wellbore ZDP. For planned wellbores, navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement. This property is required, which is inconvenient under drilling of the HoleSection. In such a case IsBeingDrilled is set to true and, by convention, MeasuredDepthBase is set to MeasuredDepthTop.",
           "example": "20400 ft",
           "x-osdu-frame-of-reference": "UOM:length",
           "x-osdu-attribution-authority": "OSDU",
@@ -169,6 +169,12 @@
           "x-osdu-attribution-authority": "OSDU",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "Evergreen"
+        },
+        "IsBeingDrilled": {
+          "type": "boolean",
+          "title": "Is Section under Drilling?",
+          "description": "Boolean flag to indicate whether the HoleSection is in the process of being drilled (true) or completed (false or absent). During drilling (IsBeingDrilled=true) the MeasuredDepthBase value is set to MeasuredDepthTop.",
+          "example": false
         }
       },
       "required": [
