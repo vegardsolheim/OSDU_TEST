@@ -236,6 +236,7 @@
     "PlannedTrueVerticalDepthBase": 19200.0,
     "DrillingActivityCode": "PROD",
     "Comment": "8-1/2\" hole section drilled 400' deeper than plan.",
+    "IsBeingDrilled": false,
     "ExtensionProperties": {}
   }
 }

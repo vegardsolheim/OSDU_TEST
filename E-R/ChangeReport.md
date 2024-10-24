@@ -2169,6 +2169,6 @@ Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-20
          1. [reference-data--TestType:1.0.1](./reference-data/TestType.1.0.1.md), with cleaned codes, superseding a number of newly deprecated codes. Details [here](../Guides/MigrationGuides/M25.2/reference-data--TestType.1.0.0.md). 
          2. [reference-data--TestSubType:1.0.1](./reference-data/TestSubType.1.0.1.md), with cleaned codes, superseding a number of newly deprecated codes. Details [here](../Guides/MigrationGuides/M25.2/reference-data--TestSubType.1.0.0.md). 
    2. **Wellbore**
-      1. [master-data--HoleSection:1.4.0](./master-data/HoleSection.1.4.0.md) updated with improved example values and descriptions; differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--HoleSection.1.3.0.md). 
+      1. [master-data--HoleSection:1.4.0](./master-data/HoleSection.1.4.0.md) with added convention to circumvent the unknown yet mandatory `MeasuredDepthBase` during drilling; updated with improved example values and descriptions; differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--HoleSection.1.3.0.md). 
    3. **Well Completions**
       1. [master-data--PerforationInterval:1.2.0](./master-data/PerforationInterval.1.2.0.md) updated with new `ChargeDescription` and `GunCarrierDescription` properties and numerous improved examples; differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--PerforationInterval.1.1.0.md).
