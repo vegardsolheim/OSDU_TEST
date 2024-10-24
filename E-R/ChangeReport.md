@@ -2161,10 +2161,13 @@ Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-20
 
 1. **Subsurface**
    1. **Geophysics**
-      1. Updated [VelocityModelling.1.4.0](work-product-component/VelocityModeling.1.4.0.md) adding four new properties of `SeismicAcquisitionSurveyID`, `SeismicProcessingProjectID`, `Seismic2DInterpretationSetID` & `Seismic3DInterpretationSetID`
+      1. Updated [VelocityModelling.1.4.0](work-product-component/VelocityModeling.1.4.0.md) adding four new properties of `SeismicAcquisitionSurveyID`, `SeismicProcessingProjectID`, `Seismic2DInterpretationSetID` & `Seismic3DInterpretationSetID`.
 2. **Well**
    1. **Well Activity**
-      1. [work-product-component--StimulationJob:1.1.0](./work-product-component/StimulationJob.1.1.0.md) lacked a number of properties defined in the proposal, which had incomplete definitions and thus did not end up in the 1.0.0 schema. The `JobTypeID` was incorrectly declared as a string without constraints, however, as the name indicates, it holds a string with the relationship to reference-data--StimJobType; differences are detailed [here](../Guides/MigrationGuides/M25.2/work-product-component--StimulationJob.1.0.0.md). 
+      1. [master-data--WellBarrierElementTest:1.3.0](./master-data/WellBarrierElementTest.1.3.0.md) is extended by a relationships to well activities and number of new properties in the `data.TestSteps[]` subcomponents. For details, please check [the details](../Guides/MigrationGuides/M25.2/master-data--WellBarrierElementTest.1.2.0.md).
+      2. [work-product-component--StimulationJob:1.1.0](./work-product-component/StimulationJob.1.1.0.md) lacked a number of properties defined in the proposal, which had incomplete definitions and thus did not end up in the 1.0.0 schema. The `JobTypeID` was incorrectly declared as a string without constraints, however, as the name indicates, it is supposed to hold a string with the relationship to reference-data--StimJobType; differences are detailed [here](../Guides/MigrationGuides/M25.2/work-product-component--StimulationJob.1.0.0.md). <br>Related to these changes are revisions to the following reference value lists, which have been changed to OPEN governance (from FIXED):
+         1. [reference-data--TestType:1.0.1](./reference-data/TestType.1.0.1.md), with cleaned codes, superseding a number of newly deprecated codes. Details [here](../Guides/MigrationGuides/M25.2/reference-data--TestType.1.0.0.md). 
+         2. [reference-data--TestSubType:1.0.1](./reference-data/TestSubType.1.0.1.md), with cleaned codes, superseding a number of newly deprecated codes. Details [here](../Guides/MigrationGuides/M25.2/reference-data--TestSubType.1.0.0.md). 
    2. **Wellbore**
       1. [master-data--HoleSection:1.4.0](./master-data/HoleSection.1.4.0.md) with added convention to circumvent the unknown yet mandatory `MeasuredDepthBase` during drilling; updated with improved example values and descriptions; differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--HoleSection.1.3.0.md). 
    3. **Well Completions**

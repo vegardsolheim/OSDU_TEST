@@ -46,6 +46,9 @@ FluidIntervals[].HoleSectionID
 class "RigUtilization" <<master-data>> {
 HoleSectionId
 }
+class "WellBarrierElementTest" <<master-data>> {
+HoleSectionID
+}
 class "WellPlanningWellbore" <<master-data>> {
 HoleSectionID
 PlannedHoleSections[]

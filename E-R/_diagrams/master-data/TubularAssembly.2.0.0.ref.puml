@@ -59,6 +59,9 @@ ParentAssemblyID
 class "TubularUmbilical" <<master-data>> {
 ParentAssemblyID
 }
+class "WellBarrierElementTest" <<master-data>> {
+TubularAssemblyID
+}
 class "WellboreArchitecture" <<master-data>> {
 InstalledTubulars[].TubularAssemblyID
 }

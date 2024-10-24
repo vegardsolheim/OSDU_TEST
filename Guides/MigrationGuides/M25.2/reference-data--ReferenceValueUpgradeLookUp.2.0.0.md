@@ -19,6 +19,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:FluidType | FluidType | Reference value upgrade look-up table and usage references for FluidType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:GeoPoliticalEntityType | GeoPoliticalEntityType | Reference value upgrade look-up table and usage references for GeoPoliticalEntityType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:PerforationGunPhasingType | PerforationGunPhasingType | Reference value upgrade look-up table and usage references for PerforationGunPhasingType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:PlayType | PlayType | Reference value upgrade look-up table and usage references for PlayType. | Changes in UsingKinds |
@@ -31,6 +32,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VelocityType | VelocityType | Reference value upgrade look-up table and usage references for VelocityType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementPath | VerticalMeasurementPath | Reference value upgrade look-up table and usage references for VerticalMeasurementPath. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:VerticalMeasurementType | VerticalMeasurementType | Reference value upgrade look-up table and usage references for VerticalMeasurementType. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:WellFluidType | WellFluidType | Reference value upgrade look-up table and usage references for WellFluidType. | Changes in UsingKinds |
 
 # Value Spreadsheet and Manifest
 

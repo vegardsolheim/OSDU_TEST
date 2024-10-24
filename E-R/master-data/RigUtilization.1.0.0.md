@@ -247,6 +247,7 @@ The utilization of a rig during the drilling phase of a section
 | Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | RigUtilizationID | one |  |
 | Referred to by | [WellBarrierElementTest.1.1.0](WellBarrierElementTest.1.1.0.md) | RigUtilizationID | one |  |
 | Referred to by | [WellBarrierElementTest.1.2.0](WellBarrierElementTest.1.2.0.md) | RigUtilizationID | one |  |
+| Referred to by | [WellBarrierElementTest.1.3.0](WellBarrierElementTest.1.3.0.md) | RigUtilizationID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

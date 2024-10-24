@@ -2985,12 +2985,12 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--TestApprovalStatus](../../E-R/reference-data/TestApprovalStatus.1.0.0.md)
 <a name="Test-Sub-Type"></a>
 * **Test Sub Type**<br>
-  (OSDU entity type **TestSubType** in group-type reference-data) Description: _Well Barrier Element test sub-types for the barrier component being tested such as Subsea BOP interval test, Surface BOP test, Surface PCE test, Wireline PCE Test_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--TestSubType](../../E-R/reference-data/TestSubType.1.0.0.md)
+  (OSDU entity type **TestSubType** in group-type reference-data) Description: _Well Barrier Element test sub-types for the barrier component being tested such as Abandoned Test, Plug Test, Manifold Test, etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--TestSubType](../../E-R/reference-data/TestSubType.1.0.1.md)
 <a name="Test-Type"></a>
 * **Test Type**<br>
-  (OSDU entity type **TestType** in group-type reference-data) Description: _Well Barrier Element test types_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--TestType](../../E-R/reference-data/TestType.1.0.0.md)
+  (OSDU entity type **TestType** in group-type reference-data) Description: _Well Barrier Element test types._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--TestType](../../E-R/reference-data/TestType.1.0.1.md)
 <a name="Tiered-Storage"></a>
 * **Tiered Storage**<br>
   Tiered storage is the assignment of different categories of data to different types of storage media in order to reduce total storage cost. Categories may be based on levels of protection needed, performance requirements, frequency of use, and other considerations.
@@ -3281,8 +3281,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--WellActivityType](../../E-R/reference-data/WellActivityType.1.0.0.md)
 <a name="Well-Barrier-Element-Test"></a>
 * **Well Barrier Element Test**<br>
-  (OSDU entity type **WellBarrierElementTest** in group-type master-data) Description: _Describes a complete sequence to test for the Well Integrity_<br>
-    &rarr; _OSDU types/schemas:_ [master-data--WellBarrierElementTest](../../E-R/master-data/WellBarrierElementTest.1.2.0.md)
+  (OSDU entity type **WellBarrierElementTest** in group-type master-data) Description: _Describes a complete sequence tested or planned to be tested for Well Integrity._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--WellBarrierElementTest](../../E-R/master-data/WellBarrierElementTest.1.3.0.md)
 <a name="Well-Business-Intention"></a>
 * **Well Business Intention**<br>
   (OSDU entity type **WellBusinessIntention** in group-type reference-data) Description: _Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s)._<br>
