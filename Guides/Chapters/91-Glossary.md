@@ -2666,8 +2666,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [work-product-component--SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.2.0.0.md)
 <a name="Seismic-Horizon-Type"></a>
 * **Seismic Horizon Type**<br>
-  (OSDU entity type **SeismicHorizonType** in group-type reference-data) Description: _The position on a seismic waveform where a reflection horizon is picked._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SeismicHorizonType](../../E-R/reference-data/SeismicHorizonType.1.0.1.md)
+  (OSDU entity type **SeismicHorizonType** in group-type reference-data) Description: _The position on a seismic waveform where a reflection or refraction horizon is picked in order to investigate a subsurface formation definition._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SeismicHorizonType](../../E-R/reference-data/SeismicHorizonType.1.0.2.md)
 <a name="Seismic-Line-Geometry"></a>
 * **Seismic Line Geometry**<br>
   (OSDU entity type **SeismicLineGeometry** in group-type work-product-component) Description: _The 2D processing geometry of a 2D seismic line.  This is not the navigation (acquisition surface geometry). The fully sampled geometry is contained in the work product component's file.  This shows the relationship between CMP, X, Y, and station label. The ends and bends version for mapping purposes is in the work product component's spatial area.  The Name universal property is essential for describing the Line Name._<br>

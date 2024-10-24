@@ -51,13 +51,13 @@
     "kind": "reference-data--AdditiveRole:1.0.0",
     "Key": "AdditiveRole.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AdditiveRole.1.json",
-    "LastCommitDate": "2023-10-24T22:02:29+00:00"
+    "LastCommitDate": "2024-08-13T19:15:51+00:00"
   },
   {
     "kind": "reference-data--AdditiveType:1.0.1",
     "Key": "AdditiveType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AdditiveType.1.json",
-    "LastCommitDate": "2023-10-24T22:01:08+00:00"
+    "LastCommitDate": "2024-08-13T19:15:31+00:00"
   },
   {
     "kind": "reference-data--AddressType:1.0.0",
@@ -1515,7 +1515,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2024-10-08T13:48:32+00:00"
+    "LastCommitDate": "2024-10-24T16:20:34+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1950,10 +1950,10 @@
     "LastCommitDate": "2023-11-09T16:22:36+00:00"
   },
   {
-    "kind": "reference-data--SeismicHorizonType:1.0.1",
+    "kind": "reference-data--SeismicHorizonType:1.0.2",
     "Key": "SeismicHorizonType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.json",
-    "LastCommitDate": "2023-10-24T21:55:42+00:00"
+    "LastCommitDate": "2024-10-15T18:23:59+00:00"
   },
   {
     "kind": "reference-data--SeismicMigrationType:1.0.1",
@@ -2301,7 +2301,7 @@
     "kind": "reference-data--VelocityAnalysisMethod:1.0.1",
     "Key": "VelocityAnalysisMethod.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VelocityAnalysisMethod.1.json",
-    "LastCommitDate": "2023-11-09T16:11:28+00:00"
+    "LastCommitDate": "2024-07-03T19:53:20+00:00"
   },
   {
     "kind": "reference-data--VelocityDirectionType:1.0.1",
@@ -2625,6 +2625,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-10-18T09:16:24+00:00"
+    "LastCommitDate": "2024-10-24T16:14:01+00:00"
   }
 ]

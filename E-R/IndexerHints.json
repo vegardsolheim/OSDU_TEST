@@ -3708,6 +3708,9 @@
   "osdu:wks:reference-data--SeismicHorizonType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--SeismicHorizonType:1.0.2": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--SeismicMigrationType:1.0.0": {
     "data.NameAlias[]": "nested"
   },

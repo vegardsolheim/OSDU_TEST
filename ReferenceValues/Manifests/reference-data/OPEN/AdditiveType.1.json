@@ -27,7 +27,7 @@
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -56,7 +56,7 @@
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -84,7 +84,7 @@
         "Description": "A manufactured substance used to form a solid binder and sealer.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -112,7 +112,7 @@
         "Description": "A surfactant with cleansing properties.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -140,7 +140,7 @@
         "Description": "A colored substance that chemically bonds to the substrate to which it is applied.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -168,7 +168,7 @@
         "Description": "A natural or manufactured substance that is significantly longer than it is wide.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -197,7 +197,7 @@
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -225,7 +225,7 @@
         "Description": "Carbon dioxide under pressure in the liquid phase.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -254,7 +254,7 @@
         "AttributionPublication": "https://ihsmarkit.com/products/oil-gas-reference-materials.html",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -282,7 +282,7 @@
         "Description": "A synthetic gelling agent.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -310,7 +310,7 @@
         "Description": "A substance that will dissolve a solid.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -339,7 +339,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Accelerator\" with Name=\"Accelerator\" instead. A chemical that speeds up the rate of a reaction, especially in cement.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -368,7 +368,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Antifoam\" with Name=\"Antifoam\" instead. A material that destabilizes a foam.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -397,7 +397,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:AntiGelation\" with Name=\"AntiGelation\" instead. A substance that prevents or retards the formation of a gel.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -426,7 +426,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:AntiSettling\" with Name=\"AntiSettling\" instead. A substance that prevents or retards the gravity separation of a solid from a liquid.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -455,7 +455,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Antistatic\" with Name=\"Antistatic\" instead. A substance that reduces or eliminates the buildup of static electricity.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -484,7 +484,7 @@
         "AttributionAuthority": "PPDM Association",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Antifoam\" with Name=\"Antifoam\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -513,7 +513,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Biocide\" with Name=\"Biocide\" instead. A product that kills bacteria in the water or on the surface of the pipe.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -542,7 +542,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:BondAccelerator\" with Name=\"BondAccelerator\" instead. A substance that reduces the reaction time for materials to bond together, especially in cement.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -571,7 +571,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:BondingAgent\" with Name=\"BondingAgent\" instead. A substance that induces materials to bond together, especially in cement.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -600,7 +600,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:CorrosionInhibitor\" with Name=\"CorrosionInhibitor\" instead. A substance to prevent or slow down the reaction of a metal with a fluid.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -629,7 +629,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Defoamer\" with Name=\"Defoamer\" instead. A chemical that reduces the stability of the bubble skin in a foam and cause the foam to break.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -658,7 +658,7 @@
         "AttributionAuthority": "PPDM Association",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Dispersant\" with Name=\"Dispersant\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -688,7 +688,7 @@
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Dispersant",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -717,7 +717,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Emulsifier\" with Name=\"Emulsifier\" instead. A substance that creates or stabilizes an emulsion.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -746,7 +746,7 @@
         "AttributionAuthority": "PPDM Association",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Expansion\" with Name=\"Expansion\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -775,7 +775,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Extender\" with Name=\"Extender\" instead. A substance that decreasing the density of a cement slurry.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -804,7 +804,7 @@
         "AttributionAuthority": "PPDM Association",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Chelant\" with Name=\"Chelant\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -833,7 +833,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:FlowEnhancer\" with Name=\"FlowEnhancer\" instead. A substance that improves the rate of flow of a liquid.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -862,7 +862,7 @@
         "AttributionAuthority": "PPDM Association",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:FluidLoss\" with Name=\"FluidLoss\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -891,7 +891,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:FoamingAgent\" with Name=\"FoamingAgent\" instead. A substance that encourages an emulsion, being the suspension of a gas in a liquid.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -920,7 +920,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:FormationSealer\" with Name=\"FormationSealer\" instead. A substance that improves the ability of a fluid to close a formation zone, thereby preventing lost circulation or improving zone abandonment.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -949,7 +949,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:FreeWaterControl\" with Name=\"FreeWaterControl\" instead. Water that is not in an emulsion or not chemically bonded.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -978,7 +978,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:FreeWaterControl\" with Name=\"FreeWaterControl\" instead. An additive to the cement slurry to address the potential problem of particle sedimentation.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1008,7 +1008,7 @@
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Friction_reducer",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1037,7 +1037,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:GasMigration\" with Name=\"GasMigration\" instead. Primarily used as an additive in a cement slurry",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1066,7 +1066,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Gellant\" with Name=\"Gellant\" instead. A substance that increases the viscosity of a liquid.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1095,7 +1095,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Lightweight\" with Name=\"Lightweight\" instead. A substance that decreasing the density of a cement slurry.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1124,7 +1124,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:LiquidExtender\" with Name=\"LiquidExtender\" instead. A substance that decreasing the density of a liquid.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1153,7 +1153,7 @@
         "AttributionAuthority": "PPDM Association",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:LostCirculation\" with Name=\"LostCirculation\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1182,7 +1182,7 @@
         "AttributionAuthority": "PPDM Association",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:MixingFluid\" with Name=\"MixingFluid\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1211,7 +1211,7 @@
         "Description": "A chemical that have some common solvency for both water and oil materials.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1240,7 +1240,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Preflush\" with Name=\"Preflush\" instead. A substance to dissolve carbonate or to displace and isolate incompatible formation fluids.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1269,7 +1269,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Retarder\" with Name=\"Retarder\" instead. A chemical that slows a reaction, such as the set time of cement.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1298,7 +1298,7 @@
         "AttributionAuthority": "PPDM Association",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Retarder\" with Name=\"Retarder\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1327,7 +1327,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:ScaleInhibitor\" with Name=\"ScaleInhibitor\" instead. A substance that prevents the formation of iron scale.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1357,7 +1357,7 @@
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Spacer",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1387,7 +1387,7 @@
         "AttributionPublication": "https://petrowiki.spe.org/Glossary:Emulsion_stabilizer",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1415,7 +1415,7 @@
         "InactiveIndicator": true,
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1451,7 +1451,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Surfactant\" with Name=\"Surfactant\" instead. A chemical that modifies the surface tension of a liquid.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1480,7 +1480,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:SuspendingAgent\" with Name=\"SuspendingAgent\" instead. A surfactant used in acid-treating solutions and fracturing fluids to suspend insoluble fines.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1509,7 +1509,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Thixotropic\" with Name=\"Thixotropic\" instead. A substance that changes the thixotropic property of a fluid.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1538,7 +1538,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:Viscosifier\" with Name=\"Viscosifier\" instead. A substance that increases the viscosity of a fluid.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1567,7 +1567,7 @@
         "AttributionAuthority": "PPDM Association",
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:ClayStabilizer\" with Name=\"ClayStabilizer\" instead. ",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     },
     {
@@ -1596,7 +1596,7 @@
         "Description": "DEPRECATED: Please use Code=\"AdditiveRole:WeightingAgent\" with Name=\"WeightingAgent\" instead. A substance that increases the density of a fluid.",
         "AttributionAuthority": "PPDM Association",
         "Source": "Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).",
-        "CommitDate": "2023-10-24T22:01:08+00:00"
+        "CommitDate": "2024-08-13T19:15:31+00:00"
       }
     }
   ]
