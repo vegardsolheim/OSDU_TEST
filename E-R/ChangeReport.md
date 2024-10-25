@@ -2168,6 +2168,9 @@ Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-20
       2. [work-product-component--StimulationJob:1.1.0](./work-product-component/StimulationJob.1.1.0.md) lacked a number of properties defined in the proposal, which had incomplete definitions and thus did not end up in the 1.0.0 schema. The `JobTypeID` was incorrectly declared as a string without constraints, however, as the name indicates, it is supposed to hold a string with the relationship to reference-data--StimJobType; differences are detailed [here](../Guides/MigrationGuides/M25.2/work-product-component--StimulationJob.1.0.0.md). <br>Related to these changes are revisions to the following reference value lists, which have been changed to OPEN governance (from FIXED):
          1. [reference-data--TestType:1.0.1](./reference-data/TestType.1.0.1.md), with cleaned codes, superseding a number of newly deprecated codes. Details [here](../Guides/MigrationGuides/M25.2/reference-data--TestType.1.0.0.md). 
          2. [reference-data--TestSubType:1.0.1](./reference-data/TestSubType.1.0.1.md), with cleaned codes, superseding a number of newly deprecated codes. Details [here](../Guides/MigrationGuides/M25.2/reference-data--TestSubType.1.0.0.md). 
+      3. [work-product.component--WellOperationsReport:2.1.0](./work-product-component/WellOperationsReport.2.1.0.md), now with relationships to IADC reference value lists in `data.BitRecord[]` instead of free text and some new properties and relationships; [details are presented here](../Guides/MigrationGuides/M25.2/work-product-component--WellOperationsReport.2.0.0.md).
+         1. Updates to IADC BitDullCode (see Reference Values below).
+         2. 5 new IADC reference value lists (see Reference Values below).
    2. **Wellbore**
       1. [master-data--HoleSection:1.4.0](./master-data/HoleSection.1.4.0.md) with added convention to circumvent the unknown yet mandatory `MeasuredDepthBase` during drilling; updated with improved example values and descriptions; differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--HoleSection.1.3.0.md). 
    3. **Well Completions**
@@ -2177,3 +2180,10 @@ Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-20
    2. Well Activity related (as mentioned above)
       1. [reference-data--TestType:1.0.1](./reference-data/TestType.1.0.1.md), with cleaned codes, superseding a number of newly deprecated codes. Details [here](../Guides/MigrationGuides/M25.2/reference-data--TestType.1.0.0.md). 
       2. [reference-data--TestSubType:1.0.1](./reference-data/TestSubType.1.0.1.md), with cleaned codes, superseding a number of newly deprecated codes. Details [here](../Guides/MigrationGuides/M25.2/reference-data--TestSubType.1.0.0.md). 
+      3. IADC lists:
+         1. [reference-data--BitDullCode:1.0.1](./reference-data/BitDullCode.1.0.1.md), [changes](../Guides/MigrationGuides/M25.2/reference-data--BitDullCode.1.0.0.md)
+         2. New [reference-data--BitDullBearingCode:1.0.0](./reference-data/BitDullBearingCode.1.0.0.md)
+         3. New [reference-data--BitDullGaugeCode:1.0.0](./reference-data/BitDullGaugeCode.1.0.0.md)
+         4. New [reference-data--BitDullInnerOuter:1.0.0](./reference-data/BitDullInnerOuter.1.0.0.md)
+         5. New [reference-data--BitDullLocationCode:1.0.0](./reference-data/BitDullLocationCode.1.0.0.md)
+         6. New [reference-data--BitReasonPulledCode:1.0.0](./reference-data/BitReasonPulledCode.1.0.0.md)
