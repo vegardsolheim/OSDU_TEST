@@ -9246,6 +9246,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:BitDullBearingCode",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitDullBearingCode",
+        "Description": "IADC Dull Grade Bearing Codes for Roller Cone and Fixed Cutter Bit Types.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitDullBearingCode.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitDullBearingCode:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitDullBearingCode.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitDullBearingCode.1",
+        "Description": "IADC Dull Grade Bearing Codes for Roller Cone and Fixed Cutter Bit Types.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitDullBearingCode.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitDullBearingCode:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:BitDullCode",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -9266,10 +9340,10 @@
       },
       "data": {
         "Name": "BitDullCode",
-        "Description": "The IADC bit dull codes",
+        "Description": "IADC Dull Grade Bearing Codes for Roller Cone and Fixed Cutter Bit Types.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitDullCode.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--BitDullCode:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitDullCode.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--BitDullCode:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -9279,7 +9353,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -9303,10 +9377,10 @@
       },
       "data": {
         "Name": "BitDullCode.1",
-        "Description": "The IADC bit dull codes",
+        "Description": "IADC Dull Grade Bearing Codes for Roller Cone and Fixed Cutter Bit Types.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitDullCode.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--BitDullCode:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitDullCode.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--BitDullCode:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -9316,7 +9390,229 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitDullGaugeCode",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitDullGaugeCode",
+        "Description": "IADC Dull Grade Gauge Codes for Roller Cone and Fixed Cutter Bit Types.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitDullGaugeCode.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitDullGaugeCode:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitDullGaugeCode.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitDullGaugeCode.1",
+        "Description": "IADC Dull Grade Gauge Codes for Roller Cone and Fixed Cutter Bit Types.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitDullGaugeCode.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitDullGaugeCode:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitDullInnerOuter",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitDullInnerOuter",
+        "Description": "IADC Dull Grade Gauge Codes for Roller Cone and Fixed Cutter Bit Types.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitDullInnerOuter.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitDullInnerOuter:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitDullInnerOuter.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitDullInnerOuter.1",
+        "Description": "IADC Dull Grade Gauge Codes for Roller Cone and Fixed Cutter Bit Types.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitDullInnerOuter.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitDullInnerOuter:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitDullLocationCode",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitDullLocationCode",
+        "Description": "IADC Dull Grade Location Codes for Roller Cone and Fixed Cutter Bit Types.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitDullLocationCode.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitDullLocationCode:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitDullLocationCode.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitDullLocationCode.1",
+        "Description": "IADC Dull Grade Location Codes for Roller Cone and Fixed Cutter Bit Types.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitDullLocationCode.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitDullLocationCode:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -9391,6 +9687,80 @@
           "data.Name"
         ],
         "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitReasonPulledCode",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitReasonPulledCode",
+        "Description": "IADC Dull Grade Reason Pulled or Run Terminated Codes for Roller Cone and Fixed Cutter Bit Types.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitReasonPulledCode.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitReasonPulledCode:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitReasonPulledCode.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitReasonPulledCode.1",
+        "Description": "IADC Dull Grade Reason Pulled or Run Terminated Codes for Roller Cone and Fixed Cutter Bit Types.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitReasonPulledCode.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitReasonPulledCode:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -45207,10 +45577,10 @@
       },
       "data": {
         "Name": "WellOperationsReport",
-        "Description": "A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone.",
+        "Description": "A standard report of all drilling, completion or other well work operations conducted on a well during a given reporting period, usually a 24-hour day, not necessarily aligned with the local time zone.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellOperationsReport.2.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellOperationsReport:2.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellOperationsReport.2.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellOperationsReport:2.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -45239,10 +45609,10 @@
       },
       "data": {
         "Name": "WellOperationsReport.2",
-        "Description": "A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone.",
+        "Description": "A standard report of all drilling, completion or other well work operations conducted on a well during a given reporting period, usually a 24-hour day, not necessarily aligned with the local time zone.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellOperationsReport.2.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellOperationsReport:2.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellOperationsReport.2.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellOperationsReport:2.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

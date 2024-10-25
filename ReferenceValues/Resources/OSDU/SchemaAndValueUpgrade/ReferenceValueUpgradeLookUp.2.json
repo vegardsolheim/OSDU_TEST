@@ -529,6 +529,14 @@
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
           ]
         }
+      ],
+      "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [
+        {
+          "Path": "data.BitRecord[].TypeBit",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        }
       ]
     }
   },
@@ -5028,6 +5036,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -8781,6 +8797,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -12290,6 +12314,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -17711,6 +17743,20 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -20191,6 +20237,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--BitDullBearingCode:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--BitDullCode:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -20199,7 +20253,47 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--BitDullCode:1.0.1": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitDullGaugeCode:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitDullInnerOuter:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitDullLocationCode:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--BitReasonPulled:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitReasonPulledCode:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -26024,6 +26118,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -28384,6 +28486,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--BitDullBearingCode:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--BitDullCode:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -28392,7 +28502,47 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--BitDullCode:1.0.1": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitDullGaugeCode:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitDullInnerOuter:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitDullLocationCode:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--BitReasonPulled:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitReasonPulledCode:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -34217,6 +34367,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -36568,6 +36726,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--BitDullBearingCode:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--BitDullCode:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -36576,7 +36742,47 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--BitDullCode:1.0.1": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitDullGaugeCode:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitDullInnerOuter:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitDullLocationCode:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--BitReasonPulled:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--BitReasonPulledCode:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -42401,6 +42607,14 @@
         }
       ],
       "osdu:wks:work-product-component--WellOperationsReport:2.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--WellOperationsReport:2.1.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [

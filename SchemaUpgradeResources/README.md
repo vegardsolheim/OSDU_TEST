@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 402 configurations defined.
+There are 405 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -164,6 +164,7 @@ There are 402 configurations defined.
 |[osdu:wks:reference-data--AdditiveType:1.0.1](reference-data/AdditiveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--AgreementType:1.0.1](reference-data/AgreementType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ArtefactRole:1.0.1](reference-data/ArtefactRole.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--BitDullCode:1.0.1](reference-data/BitDullCode.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--BitType:1.0.1](reference-data/BitType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--BitType:1.0.2](reference-data/BitType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--ChronoStratigraphy:1.1.0](reference-data/ChronoStratigraphy.1.1.0.json)|_Default_|
@@ -218,6 +219,7 @@ There are 402 configurations defined.
 |[osdu:wks:reference-data--SeismicGeometryType:1.0.1](reference-data/SeismicGeometryType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicGeometryType:1.0.2](reference-data/SeismicGeometryType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--SeismicHorizonType:1.0.1](reference-data/SeismicHorizonType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--SeismicHorizonType:1.0.2](reference-data/SeismicHorizonType.1.0.2.json)|_Default_|
 |[osdu:wks:reference-data--SeismicMigrationType:1.0.1](reference-data/SeismicMigrationType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicPickingType:1.0.1](reference-data/SeismicPickingType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicProcessingStageType:1.0.1](reference-data/SeismicProcessingStageType.1.0.1.json)|_Default_|
@@ -413,3 +415,4 @@ There are 402 configurations defined.
 |[osdu:wks:work-product-component--WellLog:1.4.0](work-product-component/WellLog.1.4.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellLog:1.5.0](work-product-component/WellLog.1.5.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellOperationsReport:2.0.0](work-product-component/WellOperationsReport.2.0.0.json)|_Default_|
+|[osdu:wks:work-product-component--WellOperationsReport:2.1.0](work-product-component/WellOperationsReport.2.1.0.json)|_Default_|
