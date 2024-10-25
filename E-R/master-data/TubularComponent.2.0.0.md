@@ -239,6 +239,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [PlannedCementJob.1.3.0](PlannedCementJob.1.3.0.md) | CementToolTubularComponentID | one |  |
 | Referred to by | [PlannedCementJob.1.4.0](PlannedCementJob.1.4.0.md) | CementToolTubularComponentID | one |  |
 | Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ConnectedTubularComponentID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].TubularComponentID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

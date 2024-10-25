@@ -379,6 +379,10 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].ServiceProviderID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | Personnel[].OrganizationID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | Incident[].OrganisationID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | OperationsActivity[].OperatorID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | OperationsActivity[].ServiceProviderID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | Personnel[].OrganizationID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | Incident[].OrganisationID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

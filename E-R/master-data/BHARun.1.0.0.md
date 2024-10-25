@@ -483,6 +483,8 @@ A single bottom hole assembly run. This represents the period beginning when the
 |-----|-----|-----|-----|-----|
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].BHARunIDs[] | many (as array) |  |
 | Referred to by | [WellActivityProgram.1.1.0](WellActivityProgram.1.1.0.md) | Phases[].BHARunIDs[] | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].BHARunID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | StatusInfo[].BHARunID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

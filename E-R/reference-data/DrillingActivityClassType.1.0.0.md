@@ -171,6 +171,7 @@ The type of drilling activity classes
 | Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | DrillActivity[].TypeActivityClassID | one | Deprecated |
 | Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | OperationsActivity[].TypeActivityClassID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].TypeActivityClassID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | OperationsActivity[].TypeActivityClassID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

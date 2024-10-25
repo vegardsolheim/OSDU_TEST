@@ -89,8 +89,15 @@ class "Wellbore" <<master-data>> {
 VerticalMeasurements[].RigID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellOperationsReport" <<work-product-component>> {
+StatusInfo[].RigID
+}
+}
 "Abstract" -->  "Rig"
 "MasterData" -->  "Rig"
+"WorkProductComponent" -->  "Rig"
 abstract "AbstractCommonResources" <<Abstraction>>
 "Rig" -right-|>  "AbstractCommonResources"
 abstract "AbstractMaster" <<Abstraction>>
