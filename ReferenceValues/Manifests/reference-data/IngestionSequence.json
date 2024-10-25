@@ -198,16 +198,46 @@
     "LastCommitDate": "2023-08-17T17:04:06+00:00"
   },
   {
-    "kind": "reference-data--BitDullCode:1.0.0",
+    "kind": "reference-data--BitDullBearingCode:1.0.0",
+    "Key": "BitDullBearingCode.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitDullBearingCode.1.json",
+    "LastCommitDate": "2024-10-25T11:50:52+00:00"
+  },
+  {
+    "kind": "reference-data--BitDullCode:1.0.1",
     "Key": "BitDullCode.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/BitDullCode.1.json",
-    "LastCommitDate": "2022-01-10T17:09:39+01:00"
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitDullCode.1.json",
+    "LastCommitDate": "2024-10-25T11:50:52+00:00"
+  },
+  {
+    "kind": "reference-data--BitDullGaugeCode:1.0.0",
+    "Key": "BitDullGaugeCode.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitDullGaugeCode.1.json",
+    "LastCommitDate": "2024-10-25T11:50:52+00:00"
+  },
+  {
+    "kind": "reference-data--BitDullInnerOuter:1.0.0",
+    "Key": "BitDullInnerOuter.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitDullInnerOuter.1.json",
+    "LastCommitDate": "2024-10-25T11:50:52+00:00"
+  },
+  {
+    "kind": "reference-data--BitDullLocationCode:1.0.0",
+    "Key": "BitDullLocationCode.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitDullLocationCode.1.json",
+    "LastCommitDate": "2024-10-25T11:50:52+00:00"
   },
   {
     "kind": "reference-data--BitReasonPulled:1.0.0",
     "Key": "BitReasonPulled.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/BitReasonPulled.1.json",
     "LastCommitDate": "2022-01-10T17:09:39+01:00"
+  },
+  {
+    "kind": "reference-data--BitReasonPulledCode:1.0.0",
+    "Key": "BitReasonPulledCode.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitReasonPulledCode.1.json",
+    "LastCommitDate": "2024-10-25T11:50:52+00:00"
   },
   {
     "kind": "reference-data--BitType:1.0.2",
@@ -1515,7 +1545,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2024-10-24T16:20:34+00:00"
+    "LastCommitDate": "2024-10-25T13:48:59+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1875,13 +1905,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2024-10-18T09:16:24+00:00"
+    "LastCommitDate": "2024-10-25T12:29:37+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2024-10-18T09:16:24+00:00"
+    "LastCommitDate": "2024-10-25T12:29:37+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2625,6 +2655,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-10-24T16:14:01+00:00"
+    "LastCommitDate": "2024-10-25T12:29:37+00:00"
   }
 ]
