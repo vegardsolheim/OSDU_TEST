@@ -16,6 +16,7 @@
 
 ## reference-data Group Type
 
+* [Migration from osdu:wks:reference-data--BitDullCode:1.0.0 &rarr; osdu:wks:reference-data--BitDullCode:1.0.1](reference-data--BitDullCode.1.0.0.md)
 * [Content change in osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data--PreferredSchemaVersion.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * [Content change in osdu:wks:reference-data--SchemaUpgradeChain:1.0.0](reference-data--SchemaUpgradeChain.1.0.0.md)
@@ -32,6 +33,7 @@
 
 * [Migration from osdu:wks:work-product-component--StimulationJob:1.0.0 &rarr; osdu:wks:work-product-component--StimulationJob:1.1.0](work-product-component--StimulationJob.1.0.0.md)
 * [Migration from osdu:wks:work-product-component--VelocityModeling:1.3.0 &rarr; osdu:wks:work-product-component--VelocityModeling:1.4.0](work-product-component--VelocityModeling.1.3.0.md)
+* [Migration from osdu:wks:work-product-component--WellOperationsReport:2.0.0 &rarr; osdu:wks:work-product-component--WellOperationsReport:2.1.0](work-product-component--WellOperationsReport.2.0.0.md)
 
 ---
 

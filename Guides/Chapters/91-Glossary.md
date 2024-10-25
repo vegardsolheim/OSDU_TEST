@@ -215,14 +215,34 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Biozone**<br>
   (OSDU entity type **Biozone** in group-type reference-data) Description: _Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-events. Reference list of published biozones with defined age per zone. Various biozone schemas can be assigned per region._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--Biozone](../../E-R/reference-data/Biozone.1.0.0.md)
+<a name="Bit-Dull-Bearing-Code"></a>
+* **Bit Dull Bearing Code**<br>
+  (OSDU entity type **BitDullBearingCode** in group-type reference-data) Description: _IADC Dull Grade Bearing Codes for Roller Cone and Fixed Cutter Bit Types._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BitDullBearingCode](../../E-R/reference-data/BitDullBearingCode.1.0.0.md)
 <a name="Bit-Dull-Code"></a>
 * **Bit Dull Code**<br>
-  (OSDU entity type **BitDullCode** in group-type reference-data) Description: _The IADC bit dull codes_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--BitDullCode](../../E-R/reference-data/BitDullCode.1.0.0.md)
+  (OSDU entity type **BitDullCode** in group-type reference-data) Description: _IADC Dull Grade Bearing Codes for Roller Cone and Fixed Cutter Bit Types._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BitDullCode](../../E-R/reference-data/BitDullCode.1.0.1.md)
+<a name="Bit-Dull-Gauge-Code"></a>
+* **Bit Dull Gauge Code**<br>
+  (OSDU entity type **BitDullGaugeCode** in group-type reference-data) Description: _IADC Dull Grade Gauge Codes for Roller Cone and Fixed Cutter Bit Types._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BitDullGaugeCode](../../E-R/reference-data/BitDullGaugeCode.1.0.0.md)
+<a name="Bit-Dull-Inner-Outer"></a>
+* **Bit Dull Inner Outer**<br>
+  (OSDU entity type **BitDullInnerOuter** in group-type reference-data) Description: _IADC Dull Grade Gauge Codes for Roller Cone and Fixed Cutter Bit Types._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BitDullInnerOuter](../../E-R/reference-data/BitDullInnerOuter.1.0.0.md)
+<a name="Bit-Dull-Location-Code"></a>
+* **Bit Dull Location Code**<br>
+  (OSDU entity type **BitDullLocationCode** in group-type reference-data) Description: _IADC Dull Grade Location Codes for Roller Cone and Fixed Cutter Bit Types._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BitDullLocationCode](../../E-R/reference-data/BitDullLocationCode.1.0.0.md)
 <a name="Bit-Reason-Pulled"></a>
 * **Bit Reason Pulled**<br>
   (OSDU entity type **BitReasonPulled** in group-type reference-data) Description: _The IADC list of reasons why a bit might have been pulled_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BitReasonPulled](../../E-R/reference-data/BitReasonPulled.1.0.0.md)
+<a name="Bit-Reason-Pulled-Code"></a>
+* **Bit Reason Pulled Code**<br>
+  (OSDU entity type **BitReasonPulledCode** in group-type reference-data) Description: _IADC Dull Grade Reason Pulled or Run Terminated Codes for Roller Cone and Fixed Cutter Bit Types._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BitReasonPulledCode](../../E-R/reference-data/BitReasonPulledCode.1.0.0.md)
 <a name="Bit-Type"></a>
 * **Bit Type**<br>
   (OSDU entity type **BitType** in group-type reference-data) Description: _The general type of drilling bit used to create a wellbore interval._<br>
@@ -3417,8 +3437,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [work-product-component--WellMAASP](../../E-R/work-product-component/WellMAASP.1.0.0.md)
 <a name="Well-Operations-Report"></a>
 * **Well Operations Report**<br>
-  (OSDU entity type **WellOperationsReport** in group-type work-product-component) Description: _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellOperationsReport](../../E-R/work-product-component/WellOperationsReport.2.0.0.md)
+  (OSDU entity type **WellOperationsReport** in group-type work-product-component) Description: _A standard report of all drilling, completion or other well work operations conducted on a well during a given reporting period, usually a 24-hour day, not necessarily aligned with the local time zone._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellOperationsReport](../../E-R/work-product-component/WellOperationsReport.2.1.0.md)
 <a name="Well-Planning-Well"></a>
 * **Well Planning Well**<br>
   (OSDU entity type **WellPlanningWell** in group-type master-data) Description: _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._<br>
