@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 730-WellBarrierElementTest</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 740-ppdm-update</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2024-10-04T10:21:26+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
 |Commit SHA|63dc35b02ac1806eaf320fda9379e28e8bc40dad|_To be updated manually when publishing to the community repository._|
@@ -809,6 +809,7 @@
 |&rarr; [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](../reference-data/SeismicGeometryType.1.0.2.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicHorizonType:1.0.0`](../reference-data/SeismicHorizonType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicHorizonType:1.0.1`](../reference-data/SeismicHorizonType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--SeismicHorizonType:1.0.2`](../reference-data/SeismicHorizonType.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SeismicMigrationType:1.0.0`](../reference-data/SeismicMigrationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicMigrationType:1.0.1`](../reference-data/SeismicMigrationType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicPhase:1.0.0`](../reference-data/SeismicPhase.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1220,13 +1221,14 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 7**
+**Number of new Schemas: 8**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:master-data--HoleSection:1.4.0`](../master-data/HoleSection.1.4.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--PerforationInterval:1.2.0`](../master-data/PerforationInterval.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.3.0`](../master-data/WellBarrierElementTest.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SeismicHorizonType:1.0.2`](../reference-data/SeismicHorizonType.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--TestSubType:1.0.1`](../reference-data/TestSubType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--TestType:1.0.1`](../reference-data/TestType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--StimulationJob:1.1.0`](../work-product-component/StimulationJob.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

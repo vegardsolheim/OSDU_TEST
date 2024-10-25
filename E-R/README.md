@@ -617,7 +617,7 @@ Total number of schemas in this group-type: 448
 * [SeismicFilteringType.1.0.0](reference-data/SeismicFilteringType.1.0.0.md) &mdash; _Class of final applied filters, for ex. high cut, low cut, spiking deconvolution, multiple elimination._
 * [SeismicGatherType.1.0.0](reference-data/SeismicGatherType.1.0.0.md) &mdash; _The type of gathers represented in seismic pre-stack datasets._
 * [SeismicGeometryType.1.0.2](reference-data/SeismicGeometryType.1.0.2.md) &mdash; _The general geometrical layout of sources and receivers in a seismic acquisition survey._ **(PPDM governed)**
-* [SeismicHorizonType.1.0.1](reference-data/SeismicHorizonType.1.0.1.md) &mdash; _The position on a seismic waveform where a reflection horizon is picked._ **(PPDM governed)**
+* [SeismicHorizonType.1.0.2](reference-data/SeismicHorizonType.1.0.2.md) &mdash; _The position on a seismic waveform where a reflection or refraction horizon is picked in order to investigate a subsurface formation definition._ **(PPDM governed)**
 * [SeismicMigrationType.1.0.1](reference-data/SeismicMigrationType.1.0.1.md) &mdash; _Methods to rearrange seismic information elements so that reflections and diffractions are plotted at their true locations._ **(PPDM governed)**
 * [SeismicPhase.1.0.0](reference-data/SeismicPhase.1.0.0.md) &mdash; _Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet contains a broad range of frequencies. A zero phase wavelet is symmetric around  time zero, while mixed phase or minimum-phase are asymmetric._
 * [SeismicPickingType.1.0.1](reference-data/SeismicPickingType.1.0.1.md) &mdash; _The method that is used to make the seismic picks._ **(PPDM governed)**

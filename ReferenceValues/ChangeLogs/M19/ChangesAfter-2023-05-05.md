@@ -214,3 +214,25 @@
 |OilSandsDeposit|2024-06-20|Applies to multiple types|Conventional|Unconventional|Mineable|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--SeismicHorizonType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|FirstArrival|2024-10-08|new value| |
+|ZeroDown|2024-10-08|corrected definition| |
+|ZeroUp|2024-10-08|corrected definition| |
+|Env|2024-10-08|Superceded by another value|Envelope|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--SeismicHorizonType:1.0.2`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|FirstArrival|2024-10-08|new value| |
+|ZeroDown|2024-10-08|corrected definition| |
+|ZeroUp|2024-10-08|corrected definition| |
+|Env|2024-10-08|Superceded by another value|Envelope|
+
+[Back to TOC](#TOC)

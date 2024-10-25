@@ -254,7 +254,7 @@ Total number of schemas in this group-type: 114
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 79
+Total number of schemas in this group-type: 80
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -317,6 +317,7 @@ Total number of schemas in this group-type: 79
 * [SeismicGeometryType.1.0.0](reference-data/SeismicGeometryType.1.0.0.md) &mdash; _Standard values for the general geometrical layout of the seismic acquisition survey.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell._
 * [SeismicGeometryType.1.0.1](reference-data/SeismicGeometryType.1.0.1.md) &mdash; _Standard values for the general geometrical layout of the seismic acquisition survey.  This can be a hierarchical value (via data.ParentID).  The top value is like 2D, 3D, Borehole, Passive.  More specific values are constructed like 3D.NarrowAzimuth, 3D.WideAzimuth._
 * [SeismicHorizonType.1.0.0](reference-data/SeismicHorizonType.1.0.0.md) &mdash; _Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plus to Minus Zero Crossing, Minus to Plus Zero Crossing, Envelope (env)._
+* [SeismicHorizonType.1.0.1](reference-data/SeismicHorizonType.1.0.1.md) &mdash; _The position on a seismic waveform where a reflection horizon is picked._
 * [SeismicMigrationType.1.0.0](reference-data/SeismicMigrationType.1.0.0.md) &mdash; _Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse Time. May be qualified with domain like depth|time and prestack|poststack._
 * [SeismicPickingType.1.0.0](reference-data/SeismicPickingType.1.0.0.md) &mdash; _Picking method used for horizons, faults, and other feature types, such as Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed._
 * [SeismicProcessingStageType.1.0.0](reference-data/SeismicProcessingStageType.1.0.0.md) &mdash; _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation._

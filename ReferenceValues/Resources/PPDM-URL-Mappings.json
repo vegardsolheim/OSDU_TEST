@@ -112,7 +112,7 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Geometry_Type"
   ],
   "SeismicHorizonType.1": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Horizon_Type"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Horizon_Picking_Location"
   ],
   "SeismicMigrationType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Migration_Method"

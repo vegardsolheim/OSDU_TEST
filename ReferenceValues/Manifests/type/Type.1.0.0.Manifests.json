@@ -31473,14 +31473,14 @@
       },
       "data": {
         "Name": "SeismicHorizonType",
-        "Description": "The position on a seismic waveform where a reflection horizon is picked.",
+        "Description": "The position on a seismic waveform where a reflection or refraction horizon is picked in order to investigate a subsurface formation definition.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicHorizonType.1.0.1.json",
-        "SchemaKind": "osdu:wks:reference-data--SeismicHorizonType:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicHorizonType.1.0.2.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicHorizonType:1.0.2",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -31510,14 +31510,14 @@
       },
       "data": {
         "Name": "SeismicHorizonType.1",
-        "Description": "The position on a seismic waveform where a reflection horizon is picked.",
+        "Description": "The position on a seismic waveform where a reflection or refraction horizon is picked in order to investigate a subsurface formation definition.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicHorizonType.1.0.1.json",
-        "SchemaKind": "osdu:wks:reference-data--SeismicHorizonType:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicHorizonType.1.0.2.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicHorizonType:1.0.2",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",

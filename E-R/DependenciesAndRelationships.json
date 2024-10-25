@@ -37897,7 +37897,7 @@
       }
     ],
     "superseded_by": "reference-data--SeismicHorizonType.1.0.1",
-    "superseded_by_latest": "reference-data--SeismicHorizonType.1.0.1"
+    "superseded_by_latest": "reference-data--SeismicHorizonType.1.0.2"
   },
   "reference-data--SeismicHorizonType.1.0.1": {
     "dependencies": [
@@ -37913,6 +37913,39 @@
       }
     ],
     "kind": "osdu:wks:reference-data--SeismicHorizonType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "reference-data--SeismicHorizonType.1.0.2",
+    "superseded_by_latest": "reference-data--SeismicHorizonType.1.0.2"
+  },
+  "reference-data--SeismicHorizonType.1.0.2": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SeismicHorizonType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SeismicHorizonType:1.0.2",
     "relations": [
       {
         "cardinality": "1",
