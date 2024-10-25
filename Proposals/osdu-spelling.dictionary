@@ -13473,6 +13473,7 @@ runinwirelinetodepthinsidedrillstring
 runinwirelinewithtractortodepth
 runlinerotheractivities
 runlinerwithlowercompletionotheractivities
+runnable
 runsinglestringuppercompletionotheractivities
 runsum
 runtubingconveyedcompletionotheractivities
@@ -14536,6 +14537,7 @@ spacecount
 spaceout
 spacings
 spagw
+spalled
 spap
 sparc
 sparitic
