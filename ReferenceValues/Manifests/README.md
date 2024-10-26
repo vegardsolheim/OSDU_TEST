@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2024-10-25T13:48:59+00:00 UTC**
+**Youngest commit date for all manifests: 2024-10-26T07:49:28+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -363,7 +363,7 @@ There are some interdependencies between different reference value types, which 
 |SoilGasSamplingMethod:1.0.0|OPEN|Published|6|`56f7c736`|Committed|&rarr; [SoilGasSamplingMethod.1.xlsx](../Published/SoilGasSamplingMethod.1.xlsx)|&rarr; [SoilGasSamplingMethod.1.json](reference-data/OPEN/SoilGasSamplingMethod.1.json) [347]|<tt>2023&#8209;04&#8209;28T06:45:37</tt>|
 |SpatialGeometryType:1.0.0|OPEN|Published|10|`56f7c736`|Committed|&rarr; [SpatialGeometryType.1.xlsx](../Published/SpatialGeometryType.1.xlsx)|&rarr; [SpatialGeometryType.1.json](reference-data/OPEN/SpatialGeometryType.1.json) [348]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |SpatialParameterType:1.0.0|OPEN|Published|4|`56f7c736`|Committed|&rarr; [SpatialParameterType.1.xlsx](../Published/SpatialParameterType.1.xlsx)|&rarr; [SpatialParameterType.1.json](reference-data/OPEN/SpatialParameterType.1.json) [349]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
-|StandardsOrganisation:1.0.0|OPEN|Published|30|`56f7c736`|Committed|&rarr; [StandardsOrganisation.1.xlsx](../Published/StandardsOrganisation.1.xlsx)|&rarr; [StandardsOrganisation.1.json](reference-data/OPEN/StandardsOrganisation.1.json)<br>merged into<br>&rarr; [ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json](reference-data/OPEN/ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json) [0]|<tt>2021&#8209;12&#8209;22T08:23:30</tt>|
+|StandardsOrganisation:1.0.0|OPEN|Published|31|`bbb16449`|Committed|&rarr; [StandardsOrganisation.1.xlsx](../Published/StandardsOrganisation.1.xlsx)|&rarr; [StandardsOrganisation.1.json](reference-data/OPEN/StandardsOrganisation.1.json)<br>merged into<br>&rarr; [ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json](reference-data/OPEN/ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json) [0]|<tt>2024&#8209;10&#8209;26T07:49:28</tt>|
 |StimAdditiveType:1.0.0|OPEN|Authoring|22|`bdc4f034`|Committed|&rarr; [StimAdditiveType.1.xlsx](../Authoring/StimAdditiveType.1.xlsx)|&rarr; [StimAdditiveType.1.json](reference-data/OPEN/StimAdditiveType.1.json) [350]|<tt>2024&#8209;03&#8209;05T18:01:26</tt>|
 |StimFETestAnalysisMethod:1.0.0|OPEN|Authoring|15|`bdc4f034`|Committed|&rarr; [StimFETestAnalysisMethod.1.xlsx](../Authoring/StimFETestAnalysisMethod.1.xlsx)|&rarr; [StimFETestAnalysisMethod.1.json](reference-data/OPEN/StimFETestAnalysisMethod.1.json) [351]|<tt>2024&#8209;03&#8209;05T18:01:26</tt>|
 |StimFlowPathType:1.0.0|OPEN|Authoring|6|`bdc4f034`|Committed|&rarr; [StimFlowPathType.1.xlsx](../Authoring/StimFlowPathType.1.xlsx)|&rarr; [StimFlowPathType.1.json](reference-data/OPEN/StimFlowPathType.1.json) [352]|<tt>2024&#8209;03&#8209;05T18:01:26</tt>|
