@@ -21,18 +21,11 @@ Changes between [osdu:wks:reference-data--SeismicHorizonType:1.0.1](../../../E-R
 
 # Reference Data Changes
 
-| `id` | Name | Description | Change Notes |
-| ----- | ----- | ----- | ----- |
-| partition-id:reference-data--SeismicHorizonType:Envelope | Envelope | Defined on amplitude envelope. | Changes in Description |
-| partition-id:reference-data--SeismicHorizonType:FirstArrival | First arrival | The first recorded change in amplitude as a result of a seismic wave travel from a known source. | Value added. |
-| partition-id:reference-data--SeismicHorizonType:Peak | Peak | Picked on amplitude maximum. | Changes in Description, AttributionPublication |
-| partition-id:reference-data--SeismicHorizonType:Trough | Trough | Picked on amplitude minimum. | Changes in Description, AttributionPublication |
-| partition-id:reference-data--SeismicHorizonType:ZeroDown | Plus to minus zero crossing | Picked on zero crossing, high to low amplitude. | Changes in Name, Description |
-| partition-id:reference-data--SeismicHorizonType:ZeroUp | Minus to plus zero crossing | Picked on zero crossing, low to high amplitude. | Changes in Name, Description |
+**_No Reference Value Changes._**
 
 # Value Spreadsheet and Manifest
 
-* &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Horizon_Picking_Location)
+* &rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Horizon_Type)
 * &rarr; [Manifest record SeismicHorizonType.1.json](../../../ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.json)
 
 [Back to TOC](#TOC)

@@ -346,7 +346,7 @@ Total number of schemas in this group-type: 81
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 178
+Total number of schemas in this group-type: 179
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -439,6 +439,7 @@ Total number of schemas in this group-type: 178
 * [RockImage.1.0.0](work-product-component/RockImage.1.0.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
 * [RockImage.1.1.0](work-product-component/RockImage.1.1.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
 * [RockImage.1.2.0](work-product-component/RockImage.1.2.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
+* [RockImage.1.3.0](work-product-component/RockImage.1.3.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
 * [RockSampleAnalysis.1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
 * [RockSampleAnalysis.1.1.0](work-product-component/RockSampleAnalysis.1.1.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
 * [RockSampleAnalysis.1.2.0](work-product-component/RockSampleAnalysis.1.2.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._

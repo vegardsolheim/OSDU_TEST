@@ -725,6 +725,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | allOf | one |  |
 | Included by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | allOf | one |  |
 | Included by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | allOf | one |  |
+| Included by | [RockImage.1.3.1](../work-product-component/RockImage.1.3.1.md) | allOf | one |  |
 | Included by | [RockImageType.1.0.0](../reference-data/RockImageType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | allOf | one |  |
 | Included by | [RockSample.1.1.0](../master-data/RockSample.1.1.0.md) | allOf | one |  |

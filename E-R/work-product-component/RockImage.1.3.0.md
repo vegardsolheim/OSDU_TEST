@@ -11,6 +11,8 @@ An image taken of a rock sample such as a core, sidewall core or thin section sl
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
 * Supported formats: `JPEG`, `PNG`, `TIFF`, `DICOM`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--RockImage:1.3.1`](RockImage.1.3.1.md)
+* **Migration Guide (M25.2)** [`osdu:wks:work-product-component--RockImage:1.3.0` &rarr; `osdu:wks:work-product-component--RockImage:1.3.1`](../../Guides/MigrationGuides/M25.2/work-product-component--RockImage.1.3.0.md)
 * **Migration Guide (M21)** [`osdu:wks:work-product-component--RockImage:1.2.0` &rarr; `osdu:wks:work-product-component--RockImage:1.3.0`](../../Guides/MigrationGuides/M21/work-product-component--RockImage.1.2.0.md)
 * Link to &rarr; Proposal workbook [RockImage.1.3.0.xlsx](../../Proposals/work-product-component/RockImage.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema RockImage.1.3.0.json](../../Authoring/work-product-component/RockImage.1.3.0.json)

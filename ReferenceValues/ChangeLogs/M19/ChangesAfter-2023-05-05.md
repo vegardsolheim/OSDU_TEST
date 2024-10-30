@@ -231,8 +231,5 @@
 |Record `id` | Date | Change Note | Superseded by Name |
 |---|---|---|---|
 |FirstArrival|2024-10-08|new value| |
-|ZeroDown|2024-10-08|corrected definition| |
-|ZeroUp|2024-10-08|corrected definition| |
-|Env|2024-10-08|Superceded by another value|Envelope|
 
 [Back to TOC](#TOC)

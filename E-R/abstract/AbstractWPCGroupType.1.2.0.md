@@ -161,6 +161,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [RockFluidUnitInterpretation.1.3.0](../work-product-component/RockFluidUnitInterpretation.1.3.0.md) | allOf | one |  |
 | Included by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | allOf | one |  |
 | Included by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | allOf | one |  |
+| Included by | [RockImage.1.3.1](../work-product-component/RockImage.1.3.1.md) | allOf | one | Deprecated |
 | Included by | [RockSampleAnalysis.1.3.0](../work-product-component/RockSampleAnalysis.1.3.0.md) | allOf | one |  |
 | Included by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | allOf | one |  |
 | Included by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | allOf | one |  |

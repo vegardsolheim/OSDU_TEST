@@ -135,18 +135,17 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
 * Status: Published by PPDM
 * Governance: OPEN, governed by PPDM
 * This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Horizon Picking Location**", PPDM List Name "**Seismic Horizon Type**", PPDM Table Name "**R_PICK_LOCATION**"
-* The table below shows all 7 values in the reference-values repository's manifest.
+* The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicHorizonType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.json).
 
-|`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|InactiveIndicator|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Envelope|Envelope|Envelope|-|Defined on amplitude envelope.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-10-15T18:23:59+00:00|-|-|
-|Env|~~Env~~|~~Envelope~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Envelope&quot; with Name=&quot;Envelope&quot; instead. Picked on peak of energy envelope.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2024-10-15T18:23:59+00:00~~|~~-~~|~~True~~|
-|FirstArrival|FirstArrival|First arrival|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"First&nbsp;break",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|The first recorded change in amplitude as a result of a seismic wave travel from a known source.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-10-15T18:23:59+00:00|-|-|
-|Peak|Peak|Peak|-|Picked on amplitude maximum.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-10-15T18:23:59+00:00|https://glossary.slb.com/en/terms/s/seismic|-|
-|Trough|Trough|Trough|-|Picked on amplitude minimum.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-10-15T18:23:59+00:00|https://glossary.slb.com/en/terms/s/seismic|-|
-|ZeroDown|ZeroDown|Plus to minus zero crossing|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Zero&nbsp;down",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|Picked on zero crossing, high to low amplitude.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-10-15T18:23:59+00:00|-|-|
-|ZeroUp|ZeroUp|Minus to plus zero crossing|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Zero&nbsp;up",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|Picked on zero crossing, low to high amplitude.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-10-15T18:23:59+00:00|-|-|
+|`id` with prefix `namespace:reference-data--SeismicHorizonType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Envelope|Envelope|Envelope|-|Picked on peak of energy envelope.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-10-15T18:23:59+00:00|-|
+|Env|~~Env~~|~~Envelope~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Envelope&quot; with Name=&quot;Envelope&quot; instead. Picked on peak of energy envelope.~~|~~PPDM Association~~|~~Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).~~|~~2024-10-15T18:23:59+00:00~~|~~True~~|
+|Peak|Peak|Peak|-|Picked on local maximum.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-10-15T18:23:59+00:00|-|
+|Trough|Trough|Trough|-|Picked on local minimum.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-10-15T18:23:59+00:00|-|
+|ZeroDown|ZeroDown|Minus to plus zero crossing|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Zero&nbsp;down",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|Picked on zero crossing, low to high.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-10-15T18:23:59+00:00|-|
+|ZeroUp|ZeroUp|Plus to minus zero crossing|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Zero&nbsp;up",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:ShortName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|Picked on zero crossing, high to low.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-10-15T18:23:59+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

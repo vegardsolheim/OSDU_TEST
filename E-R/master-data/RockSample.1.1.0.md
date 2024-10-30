@@ -255,6 +255,7 @@ A rock sample retrieved from an outcrop or Well.  It can be core, sample cut fro
 | Referred to by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | RockSampleIDs[] | many (as array) |  |
 | Referred to by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | RockSampleIDs[] | many (as array) |  |
 | Referred to by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | RockSampleIDs[] | many (as array) |  |
+| Referred to by | [RockImage.1.3.1](../work-product-component/RockImage.1.3.1.md) | RockSampleIDs[] | many (as array) | Deprecated |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | ParentSampleID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RockSampleID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RockSampleID | one |  |

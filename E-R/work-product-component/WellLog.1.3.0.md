@@ -331,6 +331,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [RockImage.1.1.0](RockImage.1.1.0.md) | DepthShiftID | one |  |
 | Referred to by | [RockImage.1.2.0](RockImage.1.2.0.md) | DepthShiftID | one |  |
 | Referred to by | [RockImage.1.3.0](RockImage.1.3.0.md) | DepthShiftID | one |  |
+| Referred to by | [RockImage.1.3.1](RockImage.1.3.1.md) | DepthShiftID | one | Deprecated |
 | Referred to by | [RockSampleAnalysis.1.0.0](RockSampleAnalysis.1.0.0.md) | DepthShiftsID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](RockSampleAnalysis.1.1.0.md) | DepthShiftsID | one |  |
 | Referred to by | [RockSampleAnalysis.1.2.0](RockSampleAnalysis.1.2.0.md) | DepthShiftsID | one |  |

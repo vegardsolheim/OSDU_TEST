@@ -33,6 +33,7 @@
 
 ## work-product-component Group Type
 
+* [Migration from osdu:wks:work-product-component--RockImage:1.3.0 &rarr; osdu:wks:work-product-component--RockImage:1.3.1](work-product-component--RockImage.1.3.0.md)
 * [Migration from osdu:wks:work-product-component--StimulationJob:1.0.0 &rarr; osdu:wks:work-product-component--StimulationJob:1.1.0](work-product-component--StimulationJob.1.0.0.md)
 * [Migration from osdu:wks:work-product-component--VelocityModeling:1.3.0 &rarr; osdu:wks:work-product-component--VelocityModeling:1.4.0](work-product-component--VelocityModeling.1.3.0.md)
 * [Migration from osdu:wks:work-product-component--WellOperationsReport:2.0.0 &rarr; osdu:wks:work-product-component--WellOperationsReport:2.1.0](work-product-component--WellOperationsReport.2.0.0.md)

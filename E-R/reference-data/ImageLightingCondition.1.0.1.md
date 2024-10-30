@@ -166,6 +166,7 @@ The light used to illuminate a rock sample.
 | Referred to by | [RockImage.1.1.0](../work-product-component/RockImage.1.1.0.md) | LightingConditionID | one |  |
 | Referred to by | [RockImage.1.2.0](../work-product-component/RockImage.1.2.0.md) | LightingConditionID | one |  |
 | Referred to by | [RockImage.1.3.0](../work-product-component/RockImage.1.3.0.md) | LightingConditionID | one |  |
+| Referred to by | [RockImage.1.3.1](../work-product-component/RockImage.1.3.1.md) | LightingConditionID | one | Deprecated |
 | Referred to by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | LightingConditionID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
