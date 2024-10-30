@@ -43433,7 +43433,7 @@
       },
       "data": {
         "Name": "RockImage",
-        "Description": "DEPRECATED: Please use SampleImage WPC schema instead. An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.",
+        "Description": "DEPRECATED: Please use SampleImage WPC schema instead. ~~An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.~~",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockImage.1.3.1.json",
         "SchemaKind": "osdu:wks:work-product-component--RockImage:1.3.1",
@@ -43465,7 +43465,7 @@
       },
       "data": {
         "Name": "RockImage.1",
-        "Description": "DEPRECATED: Please use SampleImage WPC schema instead. An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.",
+        "Description": "DEPRECATED: Please use SampleImage WPC schema instead. ~~An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.~~",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockImage.1.3.1.json",
         "SchemaKind": "osdu:wks:work-product-component--RockImage:1.3.1",

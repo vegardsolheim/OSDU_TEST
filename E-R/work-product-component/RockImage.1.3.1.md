@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # RockImage [Status: Accepted]
-DEPRECATED: Please use SampleImage WPC schema instead. An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.
+DEPRECATED: Please use SampleImage WPC schema instead. ~~An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.~~
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--RockImage:1.3.1`
 * Schema status: PUBLISHED
