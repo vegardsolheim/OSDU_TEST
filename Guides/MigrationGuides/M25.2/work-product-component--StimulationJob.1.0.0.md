@@ -16,7 +16,7 @@ Changes between [osdu:wks:work-product-component--StimulationJob:1.0.0](../../..
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|data.JobTypeID|string|Job Type ID|Identifier of the type of well stimulation job| **_Changed from free text to relationship_** |
+|data.JobTypeID|string|Job Type ID|Identifier of the type of well stimulation job| **_Free text replaced by pattern-constrained relationship._** |
 
 [Back to TOC](#TOC)
 

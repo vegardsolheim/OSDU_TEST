@@ -2610,10 +2610,28 @@
   "osdu:wks:reference-data--Biozone:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--BitDullBearingCode:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--BitDullCode:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--BitDullCode:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--BitDullGaugeCode:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--BitDullInnerOuter:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--BitDullLocationCode:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--BitReasonPulled:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--BitReasonPulledCode:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--BitType:1.0.0": {
@@ -6765,6 +6783,33 @@
     "data.Remarks[]": "object"
   },
   "osdu:wks:work-product-component--WellOperationsReport:2.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.BitRecord[]": "object",
+    "data.OperationsActivity[]": "object",
+    "data.OperationsActivity[].ProprietaryActivityCode[]": "object",
+    "data.WellboreAlias[]": "object",
+    "data.StatusInfo[]": "object",
+    "data.TimedComments[]": "object",
+    "data.Weather[]": "object",
+    "data.Personnel[]": "object",
+    "data.PumpOp[]": "object",
+    "data.MudVolume[]": "object",
+    "data.Inventory[]": "object",
+    "data.Cost[]": "object",
+    "data.HSE[]": "object",
+    "data.Incident[]": "object",
+    "data.MudLosses[]": "object",
+    "data.JobContact[]": "object",
+    "data.GasReading[]": "object"
+  },
+  "osdu:wks:work-product-component--WellOperationsReport:2.1.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",

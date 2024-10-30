@@ -19,6 +19,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:BitType | BitType | Reference value upgrade look-up table and usage references for BitType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:FluidType | FluidType | Reference value upgrade look-up table and usage references for FluidType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:GeoPoliticalEntityType | GeoPoliticalEntityType | Reference value upgrade look-up table and usage references for GeoPoliticalEntityType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:PerforationGunPhasingType | PerforationGunPhasingType | Reference value upgrade look-up table and usage references for PerforationGunPhasingType. | Changes in UsingKinds |

@@ -283,7 +283,7 @@ Total number of schemas in this group-type: 69
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 448
+Total number of schemas in this group-type: 453
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -318,8 +318,13 @@ Total number of schemas in this group-type: 448
 * [BiostratigraphicDiscipline.1.0.0](reference-data/BiostratigraphicDiscipline.1.0.0.md) &mdash; _List of biostratigraphic disciplines which are defined by the fossil group analysed, e.g., palynology._
 * [BiostratigraphicEventType.1.0.0](reference-data/BiostratigraphicEventType.1.0.0.md) &mdash; _Definitions of various types of biostratigraphic events, such as the first downhole occurrence of an event taxa._
 * [Biozone.1.0.0](reference-data/Biozone.1.0.0.md) &mdash; _Biostratigraphically defined type of WellboreIntervalSet defined by marker bio-events. Reference list of published biozones with defined age per zone. Various biozone schemas can be assigned per region._
-* [BitDullCode.1.0.0](reference-data/BitDullCode.1.0.0.md) &mdash; _The IADC bit dull codes_
+* [BitDullBearingCode.1.0.0](reference-data/BitDullBearingCode.1.0.0.md) &mdash; _IADC Dull Grade Bearing Codes for Roller Cone and Fixed Cutter Bit Types._
+* [BitDullCode.1.0.1](reference-data/BitDullCode.1.0.1.md) &mdash; _IADC Dull Grade Bearing Codes for Roller Cone and Fixed Cutter Bit Types._
+* [BitDullGaugeCode.1.0.0](reference-data/BitDullGaugeCode.1.0.0.md) &mdash; _IADC Dull Grade Gauge Codes for Roller Cone and Fixed Cutter Bit Types._
+* [BitDullInnerOuter.1.0.0](reference-data/BitDullInnerOuter.1.0.0.md) &mdash; _IADC Dull Grade Gauge Codes for Roller Cone and Fixed Cutter Bit Types._
+* [BitDullLocationCode.1.0.0](reference-data/BitDullLocationCode.1.0.0.md) &mdash; _IADC Dull Grade Location Codes for Roller Cone and Fixed Cutter Bit Types._
 * [BitReasonPulled.1.0.0](reference-data/BitReasonPulled.1.0.0.md) &mdash; _The IADC list of reasons why a bit might have been pulled_
+* [BitReasonPulledCode.1.0.0](reference-data/BitReasonPulledCode.1.0.0.md) &mdash; _IADC Dull Grade Reason Pulled or Run Terminated Codes for Roller Cone and Fixed Cutter Bit Types._
 * [BitType.1.0.2](reference-data/BitType.1.0.2.md) &mdash; _The general type of drilling bit used to create a wellbore interval._ **(PPDM governed)**
 * [BlowoutPreventerComponentType.1.0.0](reference-data/BlowoutPreventerComponentType.1.0.0.md) &mdash; _Types of components associated with a blowout preventer stack._
 * [BlowoutPreventerConnectionType.1.0.0](reference-data/BlowoutPreventerConnectionType.1.0.0.md) &mdash; _Types of connections associated with a blowout preventer._
@@ -832,7 +837,7 @@ Total number of schemas in this group-type: 78
 * [WellFluidsReport.2.0.0](work-product-component/WellFluidsReport.2.0.0.md) &mdash; _Used to capture an analysis of the drilling mud, completion fluid or other fluids pumped during well construction. Printed snapshots, e.g. PDF files, are captured via data.Artefacts[]._
 * [WellLog.1.5.0](work-product-component/WellLog.1.5.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
 * [WellMAASP.1.0.0](work-product-component/WellMAASP.1.0.0.md) &mdash; _Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._
-* [WellOperationsReport.2.0.0](work-product-component/WellOperationsReport.2.0.0.md) &mdash; _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day, not necessarily aligned with the local time zone._
+* [WellOperationsReport.2.1.0](work-product-component/WellOperationsReport.2.1.0.md) &mdash; _A standard report of all drilling, completion or other well work operations conducted on a well during a given reporting period, usually a 24-hour day, not necessarily aligned with the local time zone._
 
 ---
 

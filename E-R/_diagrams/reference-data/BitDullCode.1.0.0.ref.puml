@@ -33,7 +33,9 @@ package "work-product-component Entities" as WorkProductComponent <<frame>>
 {
 class "WellOperationsReport" <<work-product-component>> {
 BitRecord[].FinalConditionDull
+BitRecord[].FinalConditionOther
 BitRecord[].InitialConditionDull
+BitRecord[].InitialConditionOther
 }
 }
 "WorkProductComponent" -->  "BitDullCode"

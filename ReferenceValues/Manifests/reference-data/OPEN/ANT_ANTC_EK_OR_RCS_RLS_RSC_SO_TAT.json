@@ -1486,8 +1486,8 @@
         "Description": "The International Organization for Standardization is an international standard-setting body composed of representatives from various national standards organizations.",
         "Code": "ISO",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1514,8 +1514,8 @@
         "Description": "The Professional Petroleum Data Management  is an interprofessional standard-setting body composed of representatives from various Oil & Gas Producers and Services companies aiming to provide a unified data model, reference value lists, and standardized data management practices for Oil & Gas activities",
         "Code": "PPDM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1542,8 +1542,8 @@
         "Description": "Energistics an interprofessional standard-setting body composed of representatives from various Oil & Gas Producers and Services companies aiming to provide standardized format and protocols for Data Exchanges ",
         "Code": "Energistics",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1572,8 +1572,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "http://w3.energistics.org/PWLS/pwls_10.htm",
         "AttributionRevision": "1.0.1",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1602,8 +1602,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "http://w3.energistics.org/PWLS/pwls_20.htm",
         "AttributionRevision": "2.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1632,8 +1632,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "https://www.energistics.org/practical-well-log-standard-v3/",
         "AttributionRevision": "3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1662,8 +1662,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "https://www.energistics.org/wp-content/uploads/2017/03/RESQML_TECHNICAL_REFERENCE_Guide_v201.pdf",
         "AttributionRevision": "2.0.1",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1690,8 +1690,8 @@
         "Description": "EPSG was a scientific organization with ties to the European petroleum industry consisting of specialists working in applied geodesy, surveying, and cartography related to oil exploration.",
         "Code": "EPSG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1718,8 +1718,8 @@
         "Description": "The International Association of Oil & Gas Producers (IOGP) is the petroleum industry's global forum in which members identify and share best practices to achieve improvements in health, safety, the environment, security, social responsibility, engineering and operations",
         "Code": "IOGP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1746,8 +1746,8 @@
         "Description": "The American Petroleum Institute (API) is the largest U.S. trade association for the oil and natural gas industry. Its mission is to promote safety across the industry globally and influence public policy in support of a strong, viable U.S. oil and natural gas industry.",
         "Code": "API",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1774,8 +1774,8 @@
         "Description": "Used for so-called industry standard aliases.",
         "Code": "Industry",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1807,8 +1807,8 @@
         "Description": "ASTM International, formerly known as American Society for Testing and Materials, is an international standards organization that develops and publishes voluntary consensus technical standards for a wide range of materials, products, systems, and services. ",
         "Code": "ASTM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1844,8 +1844,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1886,8 +1886,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1923,8 +1923,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1960,8 +1960,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -1990,8 +1990,8 @@
         "AttributionAuthority": "Schlumberger",
         "AttributionPublication": "http://w3.energistics.org/LIS/lis-79.pdf",
         "AttributionRevision": "1986",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -2019,8 +2019,8 @@
         "Code": "ISCWSA",
         "AttributionAuthority": "ISCWSA",
         "AttributionPublication": "https://www.iscwsa.net",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -2049,8 +2049,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -2079,8 +2079,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -2109,8 +2109,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "PWLS",
         "AttributionRevision": "V3.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -2146,8 +2146,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "Energistics Unit of Measure Dictionary",
         "AttributionRevision": "V1.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -2183,8 +2183,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "Energistics Unit of Measure Dictionary",
         "AttributionRevision": "V1.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -2220,8 +2220,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "Energistics Unit of Measure Dictionary",
         "AttributionRevision": "V1.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -2257,8 +2257,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "Energistics Unit of Measure Dictionary",
         "AttributionRevision": "V1.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -2294,8 +2294,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "Energistics Unit of Measure Dictionary",
         "AttributionRevision": "V1.0",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -2324,8 +2324,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://osduforum.org",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -2353,8 +2353,8 @@
         "Code": "ICS",
         "AttributionAuthority": "ICS",
         "AttributionPublication": "https://stratigraphy.org",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -2381,8 +2381,37 @@
         "Description": "Equinor as organisation contributing to OSDU standards.",
         "Code": "EQN",
         "AttributionAuthority": "Equinor",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 83d41052.",
-        "CommitDate": "2021-12-22T09:23:30+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StandardsOrganisation:IADC",
+      "kind": "osdu:wks:reference-data--StandardsOrganisation:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "International Association of Drilling Contractors",
+        "Description": "IADC (International Association of Drilling Contractors) is a non-profit trade association that is the global leader in advancing the drilling industry. IADC is recognized worldwide for their accreditation programs, conferences, advocacy efforts, and industry news.",
+        "Code": "IADC",
+        "AttributionAuthority": "IADC",
+        "AttributionPublication": "https://iadc.org",
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     },
     {
@@ -2836,8 +2865,8 @@
         "Code": "CWLS",
         "AttributionAuthority": "CWLS",
         "AttributionPublication": "https://www.cwls.org",
-        "Source": "Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.",
-        "CommitDate": "2021-11-22T09:20:33+01:00"
+        "Source": "Workbook ReferenceValues/Published/StandardsOrganisation.1.xlsx; commit SHA bbb16449.",
+        "CommitDate": "2024-10-26T07:49:28+00:00"
       }
     }
   ]

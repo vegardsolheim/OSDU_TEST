@@ -251,6 +251,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [TubularUmbilical.1.0.0](TubularUmbilical.1.0.0.md) | ConnectedTubularComponentID | one |  |
 | Referred to by | [TubularUmbilical.1.1.0](TubularUmbilical.1.1.0.md) | ConnectedTubularComponentID | one |  |
 | Referred to by | [TubularUmbilical.1.2.0](TubularUmbilical.1.2.0.md) | ConnectedTubularComponentID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](WellOperationsReport.2.1.0.md) | BitRecord[].TubularComponentID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

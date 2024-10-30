@@ -111,8 +111,14 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [BiostratigraphicDiscipline.1.0.0](../reference-data/BiostratigraphicDiscipline.1.0.0.md) | allOf | one |  |
 | Included by | [BiostratigraphicEventType.1.0.0](../reference-data/BiostratigraphicEventType.1.0.0.md) | allOf | one |  |
 | Included by | [Biozone.1.0.0](../reference-data/Biozone.1.0.0.md) | allOf | one |  |
+| Included by | [BitDullBearingCode.1.0.0](../reference-data/BitDullBearingCode.1.0.0.md) | allOf | one |  |
 | Included by | [BitDullCode.1.0.0](../reference-data/BitDullCode.1.0.0.md) | allOf | one |  |
+| Included by | [BitDullCode.1.0.1](../reference-data/BitDullCode.1.0.1.md) | allOf | one |  |
+| Included by | [BitDullGaugeCode.1.0.0](../reference-data/BitDullGaugeCode.1.0.0.md) | allOf | one |  |
+| Included by | [BitDullInnerOuter.1.0.0](../reference-data/BitDullInnerOuter.1.0.0.md) | allOf | one |  |
+| Included by | [BitDullLocationCode.1.0.0](../reference-data/BitDullLocationCode.1.0.0.md) | allOf | one |  |
 | Included by | [BitReasonPulled.1.0.0](../reference-data/BitReasonPulled.1.0.0.md) | allOf | one |  |
+| Included by | [BitReasonPulledCode.1.0.0](../reference-data/BitReasonPulledCode.1.0.0.md) | allOf | one |  |
 | Included by | [BitType.1.0.0](../reference-data/BitType.1.0.0.md) | allOf | one |  |
 | Included by | [BitType.1.0.1](../reference-data/BitType.1.0.1.md) | allOf | one |  |
 | Included by | [BitType.1.0.2](../reference-data/BitType.1.0.2.md) | allOf | one |  |
