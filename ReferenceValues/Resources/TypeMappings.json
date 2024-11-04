@@ -271,6 +271,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "WellboreOpeningType"
   },
+  "R_PICK_LOCATION": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "SeismicHorizonType"
+  },
   "R_PPDM_QC_QUALITY": {
     "AliasName": "PPDM Table Name",
     "OSDU": "QuantitativeAccuracyBand"
@@ -374,6 +378,10 @@
   "Seismic Geometry Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "SeismicGeometryType"
+  },
+  "Seismic Horizon Picking Location": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicHorizonType"
   },
   "Seismic Horizon Type": {
     "AliasName": "PPDM List Name",

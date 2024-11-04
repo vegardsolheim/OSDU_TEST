@@ -39,7 +39,7 @@ Total number of PPDM governed reference value lists: 56.
 * [SeismicEnergySourceType.1.0.1](reference-data/SeismicEnergySourceType.1.0.1.md) &mdash; _The method of introducing seismic energy  into the earth. This list is about types of sources, not about types of seismic energy._
 * [SeismicFaultType.1.0.1](reference-data/SeismicFaultType.1.0.1.md) &mdash; _The geological type of fault that creates a seismic reflection._
 * [SeismicGeometryType.1.0.2](reference-data/SeismicGeometryType.1.0.2.md) &mdash; _The general geometrical layout of sources and receivers in a seismic acquisition survey._
-* [SeismicHorizonType.1.0.1](reference-data/SeismicHorizonType.1.0.1.md) &mdash; _The position on a seismic waveform where a reflection horizon is picked._
+* [SeismicHorizonType.1.0.2](reference-data/SeismicHorizonType.1.0.2.md) &mdash; _The position on a seismic waveform where a reflection or refraction horizon is picked in order to investigate a subsurface formation definition._
 * [SeismicMigrationType.1.0.1](reference-data/SeismicMigrationType.1.0.1.md) &mdash; _Methods to rearrange seismic information elements so that reflections and diffractions are plotted at their true locations._
 * [SeismicPickingType.1.0.1](reference-data/SeismicPickingType.1.0.1.md) &mdash; _The method that is used to make the seismic picks._
 * [SeismicProcessingStageType.1.0.1](reference-data/SeismicProcessingStageType.1.0.1.md) &mdash; _A set of activities in a workflow for processing seismic data in preparation for interpretation._

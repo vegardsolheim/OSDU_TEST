@@ -276,6 +276,7 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
 | Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | DrillActivity[].ActivityCodeID | one | Deprecated |
 | Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | OperationsActivity[].ActivityCodeID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].ActivityCodeID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | OperationsActivity[].ActivityCodeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

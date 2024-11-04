@@ -209,6 +209,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md) | StorageOrganisationID | one |  |
 | Referred to by | [Agreement.1.0.0](Agreement.1.0.0.md) | Counterparties[] | many (as array) |  |
 | Referred to by | [Agreement.1.1.0](Agreement.1.1.0.md) | Counterparties[] | many (as array) |  |
+| Referred to by | [BlowoutPreventer.1.0.0](BlowoutPreventer.1.0.0.md) | ManufacturerID | one |  |
+| Referred to by | [BlowoutPreventerComponent.1.0.0](BlowoutPreventerComponent.1.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [BusinessAssociate.1.0.0](BusinessAssociate.1.0.0.md) | OrganisationID | one |  |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | ContractorID | one |  |
 | Referred to by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | CementStages[].CementingFluid[].FluidSupplier | one |  |
@@ -286,6 +288,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | ChargeManufacturerID | one |  |
 | Referred to by | [PerforationInterval.1.1.0](PerforationInterval.1.1.0.md) | GunCarrierManufacturerID | one |  |
 | Referred to by | [PerforationInterval.1.1.0](PerforationInterval.1.1.0.md) | ChargeManufacturerID | one |  |
+| Referred to by | [PerforationInterval.1.2.0](PerforationInterval.1.2.0.md) | GunCarrierManufacturerID | one |  |
+| Referred to by | [PerforationInterval.1.2.0](PerforationInterval.1.2.0.md) | ChargeManufacturerID | one |  |
 | Referred to by | [PerforationJob.1.0.0](PerforationJob.1.0.0.md) | ContractorID | one |  |
 | Referred to by | [PerforationJob.1.1.0](PerforationJob.1.1.0.md) | ContractorID | one |  |
 | Referred to by | [PerforationJob.1.2.0](PerforationJob.1.2.0.md) | ContractorID | one |  |
@@ -328,6 +332,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | LaboratoryIDs[] | many (as array) |  |
 | Referred to by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | ContractorID | one |  |
+| Referred to by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | ContractorID | one |  |
 | Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | JobStep[].Fluid.SupplierID | one |  |
 | Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | SurveySections[].SurveyCompanyID | one |  |
 | Referred to by | [SurveyProgram.1.1.0](SurveyProgram.1.1.0.md) | SurveySections[].SurveyCompanyID | one |  |
@@ -374,6 +379,10 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].ServiceProviderID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | Personnel[].OrganizationID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | Incident[].OrganisationID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | OperationsActivity[].OperatorID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | OperationsActivity[].ServiceProviderID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | Personnel[].OrganizationID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | Incident[].OrganisationID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

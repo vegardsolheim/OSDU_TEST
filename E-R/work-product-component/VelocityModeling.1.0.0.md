@@ -11,7 +11,7 @@ An earth model describing seismic velocities.
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`, `SEGY`, `OpenVDS`, `OpenZGY`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--VelocityModeling:1.1.0`](VelocityModeling.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--VelocityModeling:1.3.0`](VelocityModeling.1.3.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--VelocityModeling:1.1.0`](VelocityModeling.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--VelocityModeling:1.4.0`](VelocityModeling.1.4.0.md)
 * **Migration Guide (M13)** [`osdu:wks:work-product-component--VelocityModeling:1.0.0` &rarr; `osdu:wks:work-product-component--VelocityModeling:1.1.0`](../../Guides/MigrationGuides/M13/VelocityModeling.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityModeling.1.0.0.json](../../Authoring/work-product-component/VelocityModeling.1.0.0.json)
 * Link to &rarr; [Generated Schema VelocityModeling.1.0.0.json](../../Generated/work-product-component/VelocityModeling.1.0.0.json)

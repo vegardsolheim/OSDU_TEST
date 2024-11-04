@@ -10,6 +10,8 @@ A standard report of all drilling, completion or well work events conducted on a
 * Schema status: PUBLISHED
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.1.0`](WellOperationsReport.2.1.0.md)
+* **Migration Guide (M25.2)** [`osdu:wks:work-product-component--WellOperationsReport:2.0.0` &rarr; `osdu:wks:work-product-component--WellOperationsReport:2.1.0`](../../Guides/MigrationGuides/M25.2/work-product-component--WellOperationsReport.2.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:master-data--OperationsReport:1.4.0` &rarr; `osdu:wks:work-product-component--WellOperationsReport:2.0.0`](../../Guides/MigrationGuides/M22/master-data--OperationsReport.1.4.0.md)
 * Link to &rarr; Proposal workbook [WellOperationsReport.2.0.0.xlsx](../../Proposals/work-product-component/WellOperationsReport.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellOperationsReport.2.0.0.json](../../Authoring/work-product-component/WellOperationsReport.2.0.0.json)
@@ -238,7 +240,7 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.BitRecord[].IADCCode| |string|optional|IADC code|IADC bit code.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].InitialConditionInner| |number|optional|Initial Inner Condition|Condition of inner tooth rows (inner 2/3 of bit) (0-8).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].InitialConditionOuter| |number|optional|Initial Outer Condition|Condition of outer tooth rows (outer 1/3 of bit) (0-8).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.BitRecord[].InitialConditionDull<br> &rarr; [BitDullCode](../reference-data/BitDullCode.1.0.0.md)| |string|optional|Initial Dull Condition|Overall dull condition from IADC bit wear 2 character codes.|<code>^[\w\-\.]+:reference-data\-\-BitDullCode:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BitDullCode](../reference-data/BitDullCode.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BitRecord[].InitialConditionDull<br> &rarr; [BitDullCode](../reference-data/BitDullCode.1.0.1.md)| |string|optional|Initial Dull Condition|Overall dull condition from IADC bit wear 2 character codes.|<code>^[\w\-\.]+:reference-data\-\-BitDullCode:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BitDullCode](../reference-data/BitDullCode.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].InitialConditionLocation| |string|optional|Initial Condition Location|Row and cone numbers for items which need location information (e.g. Cracked Cone, Lost Cone etc).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].InitialConditionBearing| |string|optional|Initial Condition Bearing|Condition of bit bearings (integer 0-8 or E, F, N or X)).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].InitialConditionGauge| |string|optional|Initial Condition Gauge|Condition of bit gauge in 1/16 of an inch. I = in gauge, else number of 16ths out of gauge.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -246,7 +248,7 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.BitRecord[].InitialConditionReason<br> &rarr; [BitReasonPulled](../reference-data/BitReasonPulled.1.0.0.md)| |string|optional|Initial Condition Reason|Reason bit was pulled from IADC codes.|<code>^[\w\-\.]+:reference-data\-\-BitReasonPulled:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BitReasonPulled](../reference-data/BitReasonPulled.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].FinalConditionInner| |number|optional|Final Condition Inner|Condition of inner tooth rows (inner 2/3 of bit) (0-8).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].FinalConditionOuter| |number|optional|Final Condition Outer|Condition of outer tooth rows (outer 1/3 of bit) (0-8).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.BitRecord[].FinalConditionDull<br> &rarr; [BitDullCode](../reference-data/BitDullCode.1.0.0.md)| |string|optional|Final Condition Dull|Overall dull condition from IADC bit wear 2 character codes.|<code>^[\w\-\.]+:reference-data\-\-BitDullCode:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BitDullCode](../reference-data/BitDullCode.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BitRecord[].FinalConditionDull<br> &rarr; [BitDullCode](../reference-data/BitDullCode.1.0.1.md)| |string|optional|Final Condition Dull|Overall dull condition from IADC bit wear 2 character codes.|<code>^[\w\-\.]+:reference-data\-\-BitDullCode:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BitDullCode](../reference-data/BitDullCode.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].FinalConditionLocation| |string|optional|Final Condition Location|Row and cone numbers for items which need location information (e.g. Cracked Cone, Lost Cone etc).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].FinalConditionBearing| |string|optional|Final Condition Bearing|Condition of bit bearings (integer 0-8 or E, F, N or X).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].FinalConditionGauge| |string|optional|Final Condition Gauge|Condition of bit gauge in 1/16 of a inch. I = in gauge, else number of 16ths out of gauge.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -290,7 +292,7 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.OperationsActivity[].PlannedDuration| |number|optional|Planned Duration|The planned duration for the activity.|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].TargetDepth| |number|optional|Target Depth|The target depth of the activity|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].OperationalNotes| |string|optional|Operational Notes|Notes associated with the operation|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.OperationsActivity[].AttachmentIDs[]<br> &rarr; [Document](Document.1.2.0.md)| |string|optional|Attachment IDs|Attachments associated with the activity|<code>^[\w\-\.]+:work-product-component\-\-Document:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Document](Document.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.OperationsActivity[].AttachmentIDs[]<br> &rarr; [Document](Document.1.3.0.md)| |string|optional|Attachment IDs|Attachments associated with the activity|<code>^[\w\-\.]+:work-product-component\-\-Document:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Document](Document.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].SectionDiameter| |number|optional|Section Diameter|The Diameter of the section in which the activity took place|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].ObjectReference| |string|optional|Object Reference|link to an external object or document. For example Regulatory submission, Tour sheet.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].WellboreID<br> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)| |string|optional|Wellbore ID|A Reference to the wellbore in which the activities take place.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -593,6 +595,15 @@ A standard report of all drilling, completion or well work events conducted on a
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# WellOperationsReport.2.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [WellBarrierElementTest.1.3.0](../master-data/WellBarrierElementTest.1.3.0.md) | WellOperationsReportID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -176,6 +176,7 @@ Detailed outcomes from a drilling activity
 | Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | DrillActivity[].ActivityOutcomeDetailID | one | Deprecated |
 | Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | OperationsActivity[].ActivityOutcomeDetailID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | OperationsActivity[].ActivityOutcomeDetailID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | OperationsActivity[].ActivityOutcomeDetailID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

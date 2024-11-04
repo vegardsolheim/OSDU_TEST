@@ -38,6 +38,7 @@ SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.Coordinate
 SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+BlowoutPreventer  →  VerticalMeasurement.VerticalCRSID
 CementJob  →  VerticalMeasurement.VerticalCRSID
 Coring  →  VerticalMeasurement.VerticalCRSID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalCRSID
@@ -53,6 +54,7 @@ RockSampleAnalysis  →  VerticalMeasurement.VerticalCRSID
 Sample  →  SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalCRSID
 SampleImage  →  VerticalMeasurement.VerticalCRSID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
+StimulationJob  →  VerticalMeasurement.VerticalCRSID
 SurveyProgram  →  VerticalMeasurement.VerticalCRSID
 TubularAssembly  →  VerticalMeasurement.VerticalCRSID
 Well  →  VerticalMeasurements[].VerticalCRSID

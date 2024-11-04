@@ -1,0 +1,19 @@
+{
+  "Description": "This parameter file contains known errors occurring during the schema validation of schema-upgraded, auto-generated example records.",
+  "KnownErrors": {
+    "data.TubularComponentMaterialTypeID": "'namespace:reference-data--MaterialType:Water:' does not match",
+    "data.SurveyToolTypeID": "'Example Type of the Survey Tool' does not match",
+    "data.InterpretationID": "'namespace:work-product-component--AquiferInterpretation:AquiferInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:' does not match",
+    "data.JobTypeID": "'Plug & Perf Chemical Frac' does not match",
+    "data.BitRecord[0].InitialConditionLocation": "'Example Initial Condition Location' does not match",
+    "data.BitRecord[0].InitialConditionBearing": "'Example Initial Condition Bearing' does not match",
+    "data.BitRecord[0].InitialConditionGauge": "'Example Initial Condition Gauge' does not match",
+    "data.BitRecord[0].InitialConditionOther": "'Example Initial Condition Other' does not match",
+    "data.BitRecord[0].InitialConditionReason": "'namespace:reference-data--BitReasonPulled:BHA:' does not match",
+    "data.BitRecord[0].FinalConditionLocation": "'Example Final Condition Location' does not match",
+    "data.BitRecord[0].FinalConditionBearing": "'Example Final Condition Bearing' does not match",
+    "data.BitRecord[0].FinalConditionGauge": "'Example Final Condition Gauge' does not match",
+    "data.BitRecord[0].FinalConditionOther": "'Example Final Condition Other' does not match",
+    "data.BitRecord[0].FinalConditionReason": "'namespace:reference-data--BitReasonPulled:BHA:' does not match"
+  }
+}

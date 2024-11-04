@@ -10,7 +10,7 @@ A section of a wellbore of a constant diameter
 * Schema status: PUBLISHED
 * First deployed with milestone M10, tag v0.13.0
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--HoleSection:1.1.0`](HoleSection.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--HoleSection:1.3.0`](HoleSection.1.3.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--HoleSection:1.1.0`](HoleSection.1.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--HoleSection:1.4.0`](HoleSection.1.4.0.md)
 * **Migration Guide (M15)** [`osdu:wks:master-data--HoleSection:1.0.0` &rarr; `osdu:wks:master-data--HoleSection:1.1.0`](../../Guides/MigrationGuides/M15/HoleSection.1.0.0.md)
 * Link to &rarr; Proposal workbook [HoleSection.1.0.0.xlsx](../../Proposals/master-data/HoleSection.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema HoleSection.1.0.0.json](../../Authoring/master-data/HoleSection.1.0.0.json)
@@ -201,12 +201,16 @@ A section of a wellbore of a constant diameter
 | Referred to by | [FormationIntegrityTest.1.2.0](../work-product-component/FormationIntegrityTest.1.2.0.md) | HoleSectionID | one |  |
 | Referred to by | [RigUtilization.1.0.0](RigUtilization.1.0.0.md) | HoleSectionId | one |  |
 | Referred to by | [RigUtilization.1.1.0](RigUtilization.1.1.0.md) | HoleSectionId | one |  |
+| Referred to by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | HoleSectionID | one |  |
 | Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | HoleSectionID | one |  |
+| Referred to by | [WellBarrierElementTest.1.3.0](WellBarrierElementTest.1.3.0.md) | HoleSectionID | one |  |
 | Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | HoleSectionIDs[] | many (as array) |  |
 | Referred to by | [WellboreArchitecture.1.1.0](WellboreArchitecture.1.1.0.md) | HoleSectionIDs[] | many (as array) |  |
 | Referred to by | [WellboreArchitecture.1.2.0](WellboreArchitecture.1.2.0.md) | HoleSectionIDs[] | many (as array) |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | HoleSectionID | one |  |
 | Referred to by | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | HoleSectionID | one |  |
+| Referred to by | [WellPlanningWellbore.1.2.0](WellPlanningWellbore.1.2.0.md) | HoleSectionID | one |  |
+| Referred to by | [WellPlanningWellbore.1.2.0](WellPlanningWellbore.1.2.0.md) | PlannedHoleSections[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -40,6 +40,9 @@ Seismic3DInterpretationSetID
 class "SeismicTraceData" <<work-product-component>> {
 Preferred3DInterpretationSetID
 }
+class "VelocityModeling" <<work-product-component>> {
+Seismic3DInterpretationSetID
+}
 }
 "WorkProductComponent" -->  "Seismic3DInterpretationSet"
 abstract "AbstractCommonResources" <<Abstraction>>

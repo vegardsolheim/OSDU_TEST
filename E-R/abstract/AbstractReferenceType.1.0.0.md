@@ -111,11 +111,19 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [BiostratigraphicDiscipline.1.0.0](../reference-data/BiostratigraphicDiscipline.1.0.0.md) | allOf | one |  |
 | Included by | [BiostratigraphicEventType.1.0.0](../reference-data/BiostratigraphicEventType.1.0.0.md) | allOf | one |  |
 | Included by | [Biozone.1.0.0](../reference-data/Biozone.1.0.0.md) | allOf | one |  |
+| Included by | [BitDullBearingCode.1.0.0](../reference-data/BitDullBearingCode.1.0.0.md) | allOf | one |  |
 | Included by | [BitDullCode.1.0.0](../reference-data/BitDullCode.1.0.0.md) | allOf | one |  |
+| Included by | [BitDullCode.1.0.1](../reference-data/BitDullCode.1.0.1.md) | allOf | one |  |
+| Included by | [BitDullGaugeCode.1.0.0](../reference-data/BitDullGaugeCode.1.0.0.md) | allOf | one |  |
+| Included by | [BitDullInnerOuter.1.0.0](../reference-data/BitDullInnerOuter.1.0.0.md) | allOf | one |  |
+| Included by | [BitDullLocationCode.1.0.0](../reference-data/BitDullLocationCode.1.0.0.md) | allOf | one |  |
 | Included by | [BitReasonPulled.1.0.0](../reference-data/BitReasonPulled.1.0.0.md) | allOf | one |  |
+| Included by | [BitReasonPulledCode.1.0.0](../reference-data/BitReasonPulledCode.1.0.0.md) | allOf | one |  |
 | Included by | [BitType.1.0.0](../reference-data/BitType.1.0.0.md) | allOf | one |  |
 | Included by | [BitType.1.0.1](../reference-data/BitType.1.0.1.md) | allOf | one |  |
 | Included by | [BitType.1.0.2](../reference-data/BitType.1.0.2.md) | allOf | one |  |
+| Included by | [BlowoutPreventerComponentType.1.0.0](../reference-data/BlowoutPreventerComponentType.1.0.0.md) | allOf | one |  |
+| Included by | [BlowoutPreventerConnectionType.1.0.0](../reference-data/BlowoutPreventerConnectionType.1.0.0.md) | allOf | one |  |
 | Included by | [BottomHolePressureType.1.0.0](../reference-data/BottomHolePressureType.1.0.0.md) | allOf | one |  |
 | Included by | [BoundaryRelationType.1.0.0](../reference-data/BoundaryRelationType.1.0.0.md) | allOf | one |  |
 | Included by | [BusinessAssociateServiceQualityType.1.0.0](../reference-data/BusinessAssociateServiceQualityType.1.0.0.md) | allOf | one |  |
@@ -151,6 +159,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [CementStageType.1.0.0](../reference-data/CementStageType.1.0.0.md) | allOf | one |  |
 | Included by | [CementTOCLocateMethod.1.0.0](../reference-data/CementTOCLocateMethod.1.0.0.md) | allOf | one |  |
 | Included by | [CementToolType.1.0.0](../reference-data/CementToolType.1.0.0.md) | allOf | one |  |
+| Included by | [ChokeManifoldType.1.0.0](../reference-data/ChokeManifoldType.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphicScheme.1.0.0](../reference-data/ChronoStratigraphicScheme.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphy.1.0.0](../reference-data/ChronoStratigraphy.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphy.1.1.0](../reference-data/ChronoStratigraphy.1.1.0.md) | allOf | one |  |
@@ -163,6 +172,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [CompressionMethodType.1.0.1](../reference-data/CompressionMethodType.1.0.1.md) | allOf | one |  |
 | Included by | [ContactRoleType.1.0.0](../reference-data/ContactRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [ContractorType.1.0.0](../reference-data/ContractorType.1.0.0.md) | allOf | one |  |
+| Included by | [ControlManifoldType.1.0.0](../reference-data/ControlManifoldType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreType.1.0.0](../reference-data/ConventionalCoreType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreType.1.0.1](../reference-data/ConventionalCoreType.1.0.1.md) | allOf | one |  |
 | Included by | [ConveyanceMethod.1.0.0](../reference-data/ConveyanceMethod.1.0.0.md) | allOf | one |  |
@@ -193,6 +203,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DiscoverabilityBySearch.1.0.0](../reference-data/DiscoverabilityBySearch.1.0.0.md) | allOf | one |  |
 | Included by | [DiscretisationSchemeType.1.0.0](../reference-data/DiscretisationSchemeType.1.0.0.md) | allOf | one |  |
 | Included by | [DispositionType.1.0.0](../reference-data/DispositionType.1.0.0.md) | allOf | one |  |
+| Included by | [DocumentTaxonomy.1.0.0](../reference-data/DocumentTaxonomy.1.0.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.1](../reference-data/DocumentType.1.0.1.md) | allOf | one |  |
 | Included by | [DomainType.1.0.0](../reference-data/DomainType.1.0.0.md) | allOf | one |  |
@@ -459,6 +470,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SeismicGeometryType.1.0.2](../reference-data/SeismicGeometryType.1.0.2.md) | allOf | one |  |
 | Included by | [SeismicHorizonType.1.0.0](../reference-data/SeismicHorizonType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicHorizonType.1.0.1](../reference-data/SeismicHorizonType.1.0.1.md) | allOf | one |  |
+| Included by | [SeismicHorizonType.1.0.2](../reference-data/SeismicHorizonType.1.0.2.md) | allOf | one |  |
 | Included by | [SeismicMigrationType.1.0.0](../reference-data/SeismicMigrationType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicMigrationType.1.0.1](../reference-data/SeismicMigrationType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicPhase.1.0.0](../reference-data/SeismicPhase.1.0.0.md) | allOf | one |  |
@@ -507,7 +519,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [TectonicSettingType.1.0.0](../reference-data/TectonicSettingType.1.0.0.md) | allOf | one |  |
 | Included by | [TestApprovalStatus.1.0.0](../reference-data/TestApprovalStatus.1.0.0.md) | allOf | one |  |
 | Included by | [TestSubType.1.0.0](../reference-data/TestSubType.1.0.0.md) | allOf | one |  |
+| Included by | [TestSubType.1.0.1](../reference-data/TestSubType.1.0.1.md) | allOf | one |  |
 | Included by | [TestType.1.0.0](../reference-data/TestType.1.0.0.md) | allOf | one |  |
+| Included by | [TestType.1.0.1](../reference-data/TestType.1.0.1.md) | allOf | one |  |
 | Included by | [TrajectoryStationPropertyType.1.0.0](../reference-data/TrajectoryStationPropertyType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularAssemblyActivityType.1.0.0](../reference-data/TubularAssemblyActivityType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularAssemblyStatusType.1.0.0](../reference-data/TubularAssemblyStatusType.1.0.0.md) | allOf | one |  |

@@ -128,11 +128,21 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [BiostratigraphicDiscipline.1.0.0](../reference-data/BiostratigraphicDiscipline.1.0.0.md) | allOf | one |  |
 | Included by | [BiostratigraphicEventType.1.0.0](../reference-data/BiostratigraphicEventType.1.0.0.md) | allOf | one |  |
 | Included by | [Biozone.1.0.0](../reference-data/Biozone.1.0.0.md) | allOf | one |  |
+| Included by | [BitDullBearingCode.1.0.0](../reference-data/BitDullBearingCode.1.0.0.md) | allOf | one |  |
 | Included by | [BitDullCode.1.0.0](../reference-data/BitDullCode.1.0.0.md) | allOf | one |  |
+| Included by | [BitDullCode.1.0.1](../reference-data/BitDullCode.1.0.1.md) | allOf | one |  |
+| Included by | [BitDullGaugeCode.1.0.0](../reference-data/BitDullGaugeCode.1.0.0.md) | allOf | one |  |
+| Included by | [BitDullInnerOuter.1.0.0](../reference-data/BitDullInnerOuter.1.0.0.md) | allOf | one |  |
+| Included by | [BitDullLocationCode.1.0.0](../reference-data/BitDullLocationCode.1.0.0.md) | allOf | one |  |
 | Included by | [BitReasonPulled.1.0.0](../reference-data/BitReasonPulled.1.0.0.md) | allOf | one |  |
+| Included by | [BitReasonPulledCode.1.0.0](../reference-data/BitReasonPulledCode.1.0.0.md) | allOf | one |  |
 | Included by | [BitType.1.0.0](../reference-data/BitType.1.0.0.md) | allOf | one |  |
 | Included by | [BitType.1.0.1](../reference-data/BitType.1.0.1.md) | allOf | one |  |
 | Included by | [BitType.1.0.2](../reference-data/BitType.1.0.2.md) | allOf | one |  |
+| Included by | [BlowoutPreventer.1.0.0](../master-data/BlowoutPreventer.1.0.0.md) | allOf | one |  |
+| Included by | [BlowoutPreventerComponent.1.0.0](../master-data/BlowoutPreventerComponent.1.0.0.md) | allOf | one |  |
+| Included by | [BlowoutPreventerComponentType.1.0.0](../reference-data/BlowoutPreventerComponentType.1.0.0.md) | allOf | one |  |
+| Included by | [BlowoutPreventerConnectionType.1.0.0](../reference-data/BlowoutPreventerConnectionType.1.0.0.md) | allOf | one |  |
 | Included by | [BottomHolePressureType.1.0.0](../reference-data/BottomHolePressureType.1.0.0.md) | allOf | one |  |
 | Included by | [BoundaryFeature.1.0.0](../master-data/BoundaryFeature.1.0.0.md) | allOf | one |  |
 | Included by | [BoundaryFeature.1.1.0](../master-data/BoundaryFeature.1.1.0.md) | allOf | one |  |
@@ -179,6 +189,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [CementStageType.1.0.0](../reference-data/CementStageType.1.0.0.md) | allOf | one |  |
 | Included by | [CementTOCLocateMethod.1.0.0](../reference-data/CementTOCLocateMethod.1.0.0.md) | allOf | one |  |
 | Included by | [CementToolType.1.0.0](../reference-data/CementToolType.1.0.0.md) | allOf | one |  |
+| Included by | [ChokeManifoldType.1.0.0](../reference-data/ChokeManifoldType.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphicScheme.1.0.0](../reference-data/ChronoStratigraphicScheme.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphy.1.0.0](../reference-data/ChronoStratigraphy.1.0.0.md) | allOf | one |  |
 | Included by | [ChronoStratigraphy.1.1.0](../reference-data/ChronoStratigraphy.1.1.0.md) | allOf | one |  |
@@ -212,6 +223,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ConnectedSourceRegistryEntry.1.4.0](../master-data/ConnectedSourceRegistryEntry.1.4.0.md) | allOf | one |  |
 | Included by | [ContactRoleType.1.0.0](../reference-data/ContactRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [ContractorType.1.0.0](../reference-data/ContractorType.1.0.0.md) | allOf | one |  |
+| Included by | [ControlManifoldType.1.0.0](../reference-data/ControlManifoldType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreType.1.0.0](../reference-data/ConventionalCoreType.1.0.0.md) | allOf | one |  |
 | Included by | [ConventionalCoreType.1.0.1](../reference-data/ConventionalCoreType.1.0.1.md) | allOf | one |  |
 | Included by | [ConveyanceMethod.1.0.0](../reference-data/ConveyanceMethod.1.0.0.md) | allOf | one |  |
@@ -237,6 +249,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [DataQualityRuleSet.1.0.0](../reference-data/DataQualityRuleSet.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRuleSet.1.0.1](../reference-data/DataQualityRuleSet.1.0.1.md) | allOf | one |  |
 | Included by | [DataQualityRuleStatus.1.0.0](../reference-data/DataQualityRuleStatus.1.0.0.md) | allOf | one |  |
+| Included by | [DataQualitySummary.1.0.0](../work-product-component/DataQualitySummary.1.0.0.md) | allOf | one |  |
 | Included by | [DataRuleDimensionType.1.0.0](../reference-data/DataRuleDimensionType.1.0.0.md) | allOf | one |  |
 | Included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |  |
 | Included by | [DecisionApprovalStatus.1.0.0](../reference-data/DecisionApprovalStatus.1.0.0.md) | allOf | one |  |
@@ -252,6 +265,8 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [Document.1.0.0](../work-product-component/Document.1.0.0.md) | allOf | one |  |
 | Included by | [Document.1.1.0](../work-product-component/Document.1.1.0.md) | allOf | one |  |
 | Included by | [Document.1.2.0](../work-product-component/Document.1.2.0.md) | allOf | one |  |
+| Included by | [Document.1.3.0](../work-product-component/Document.1.3.0.md) | allOf | one |  |
+| Included by | [DocumentTaxonomy.1.0.0](../reference-data/DocumentTaxonomy.1.0.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.1](../reference-data/DocumentType.1.0.1.md) | allOf | one |  |
 | Included by | [DomainType.1.0.0](../reference-data/DomainType.1.0.0.md) | allOf | one |  |
@@ -452,6 +467,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [HoleSection.1.1.0](../master-data/HoleSection.1.1.0.md) | allOf | one |  |
 | Included by | [HoleSection.1.2.0](../master-data/HoleSection.1.2.0.md) | allOf | one |  |
 | Included by | [HoleSection.1.3.0](../master-data/HoleSection.1.3.0.md) | allOf | one |  |
+| Included by | [HoleSection.1.4.0](../master-data/HoleSection.1.4.0.md) | allOf | one |  |
 | Included by | [HorizonInterpretation.1.0.0](../work-product-component/HorizonInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [HorizonInterpretation.1.1.0](../work-product-component/HorizonInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [HorizonInterpretation.1.2.0](../work-product-component/HorizonInterpretation.1.2.0.md) | allOf | one |  |
@@ -563,6 +579,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [PerforationGunPhasingType.1.0.1](../reference-data/PerforationGunPhasingType.1.0.1.md) | allOf | one |  |
 | Included by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationInterval.1.1.0](../master-data/PerforationInterval.1.1.0.md) | allOf | one |  |
+| Included by | [PerforationInterval.1.2.0](../master-data/PerforationInterval.1.2.0.md) | allOf | one |  |
 | Included by | [PerforationIntervalReason.1.0.0](../reference-data/PerforationIntervalReason.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationIntervalType.1.0.0](../reference-data/PerforationIntervalType.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationIntervalWLSize.1.0.0](../reference-data/PerforationIntervalWLSize.1.0.0.md) | allOf | one |  |
@@ -803,6 +820,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | allOf | one |  |
 | Included by | [SeismicHorizonType.1.0.0](../reference-data/SeismicHorizonType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicHorizonType.1.0.1](../reference-data/SeismicHorizonType.1.0.1.md) | allOf | one |  |
+| Included by | [SeismicHorizonType.1.0.2](../reference-data/SeismicHorizonType.1.0.2.md) | allOf | one |  |
 | Included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicLineGeometry.1.1.0](../work-product-component/SeismicLineGeometry.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicLineGeometry.1.2.0](../work-product-component/SeismicLineGeometry.1.2.0.md) | allOf | one |  |
@@ -855,6 +873,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [StimPIDXCommodityCode.1.0.0](../reference-data/StimPIDXCommodityCode.1.0.0.md) | allOf | one |  |
 | Included by | [StimProppantAgentType.1.0.0](../reference-data/StimProppantAgentType.1.0.0.md) | allOf | one |  |
 | Included by | [StimulationJob.1.0.0](../work-product-component/StimulationJob.1.0.0.md) | allOf | one |  |
+| Included by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | allOf | one |  |
 | Included by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | allOf | one |  |
 | Included by | [StorageFacility.1.0.0](../master-data/StorageFacility.1.0.0.md) | allOf | one |  |
 | Included by | [StorageFacility.1.1.0](../master-data/StorageFacility.1.1.0.md) | allOf | one |  |
@@ -892,7 +911,9 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [TectonicSettingType.1.0.0](../reference-data/TectonicSettingType.1.0.0.md) | allOf | one |  |
 | Included by | [TestApprovalStatus.1.0.0](../reference-data/TestApprovalStatus.1.0.0.md) | allOf | one |  |
 | Included by | [TestSubType.1.0.0](../reference-data/TestSubType.1.0.0.md) | allOf | one |  |
+| Included by | [TestSubType.1.0.1](../reference-data/TestSubType.1.0.1.md) | allOf | one |  |
 | Included by | [TestType.1.0.0](../reference-data/TestType.1.0.0.md) | allOf | one |  |
+| Included by | [TestType.1.0.1](../reference-data/TestType.1.0.1.md) | allOf | one |  |
 | Included by | [TimeSeries.1.0.0](../work-product-component/TimeSeries.1.0.0.md) | allOf | one |  |
 | Included by | [TimeSeries.1.1.0](../work-product-component/TimeSeries.1.1.0.md) | allOf | one |  |
 | Included by | [TimeSeries.1.2.0](../work-product-component/TimeSeries.1.2.0.md) | allOf | one |  |
@@ -957,6 +978,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | allOf | one |  |
 | Included by | [VelocityModeling.1.2.0](../work-product-component/VelocityModeling.1.2.0.md) | allOf | one |  |
 | Included by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | allOf | one |  |
+| Included by | [VelocityModeling.1.4.0](../work-product-component/VelocityModeling.1.4.0.md) | allOf | one |  |
 | Included by | [VelocityType.1.0.0](../reference-data/VelocityType.1.0.0.md) | allOf | one |  |
 | Included by | [VelocityType.1.0.1](../reference-data/VelocityType.1.0.1.md) | allOf | one |  |
 | Included by | [VerticalMeasurementPath.1.0.0](../reference-data/VerticalMeasurementPath.1.0.0.md) | allOf | one |  |
@@ -986,6 +1008,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | allOf | one |  |
 | Included by | [WellBarrierElementTest.1.1.0](../master-data/WellBarrierElementTest.1.1.0.md) | allOf | one |  |
 | Included by | [WellBarrierElementTest.1.2.0](../master-data/WellBarrierElementTest.1.2.0.md) | allOf | one |  |
+| Included by | [WellBarrierElementTest.1.3.0](../master-data/WellBarrierElementTest.1.3.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | allOf | one |  |
@@ -1063,8 +1086,10 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [WellLogToolCode.1.0.0](../reference-data/WellLogToolCode.1.0.0.md) | allOf | one |  |
 | Included by | [WellMAASP.1.0.0](../work-product-component/WellMAASP.1.0.0.md) | allOf | one |  |
 | Included by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | allOf | one |  |
+| Included by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | allOf | one |  |
 | Included by | [WellPlanningWell.1.1.0](../master-data/WellPlanningWell.1.1.0.md) | allOf | one |  |
 | Included by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | allOf | one |  |
+| Included by | [WellPlanningWellbore.1.2.0](../master-data/WellPlanningWellbore.1.2.0.md) | allOf | one |  |
 | Included by | [WellProductType.1.0.0](../reference-data/WellProductType.1.0.0.md) | allOf | one |  |
 | Included by | [WellRole.1.0.0](../reference-data/WellRole.1.0.0.md) | allOf | one |  |
 | Included by | [WellSiteProductType.1.0.0](../reference-data/WellSiteProductType.1.0.0.md) | allOf | one |  |

@@ -96,19 +96,24 @@ class MarkdownJsonFragmentMerger(object):
     def __recursive_extract(some_json: dict, cumulative_path: str) -> Union[dict, list]:
         if cumulative_path.startswith(MarkdownJsonFragmentMerger.__ONLY):
             cumulative_path = cumulative_path[len(MarkdownJsonFragmentMerger.__ONLY):]
-        address_block = cumulative_path.split('.', 1)[0]
+        address_block = MarkdownJsonFragmentMerger.__split_first_address_part(cumulative_path)
         addresses = MarkdownJsonFragmentMerger.__multi_address(address_block)
         final_result = {}
         for address in addresses:
-            rest = cumulative_path.split('.', 1)[1] if '.' in cumulative_path else None
+            rest = cumulative_path.split(address, 1)[1]
+            rest = rest.split('.', 1)[1] if '.' in rest else None
             array = '[' in address and ']' in address
             if array:
                 n_address = address.split('[')[0]
                 js = MarkdownJsonFragmentMerger.__extract_from_list_or_dict(some_json, n_address)
-                if '[]' not in address:
-                    idx = int(address.split('[')[1].split(']')[0])
-                    if isinstance(js, list):
-                        js = [js[idx]]
+                if '[]' not in address:  # [] means: take all elements in the array, so here only take one
+                    idx_as_string = address.split('[')[1].split(']')[0]
+                    if idx_as_string.isdecimal():
+                        idx = int(address.split('[')[1].split(']')[0])
+                        if isinstance(js, list):
+                            js = [js[idx]]
+                    else:
+                        js = MarkdownJsonFragmentMerger.__extract_from_list_by_property_value(js, idx_as_string)
                 address = n_address
             else:
                 js = MarkdownJsonFragmentMerger.__extract_from_list_or_dict(some_json, address)
@@ -119,6 +124,30 @@ class MarkdownJsonFragmentMerger(object):
             else:
                 final_result[address] = js
         return final_result
+
+    @staticmethod
+    def __extract_from_list_by_property_value(some_json: Union[list, dict], property_spec: str) -> Union[list, dict]:
+        if isinstance(some_json, list):
+            key = property_spec.split('=')[0]
+            value_to_match = property_spec.split('=')[1]
+            for member in some_json:
+                if member.get(key, '') == value_to_match:
+                    return [member]
+        elif isinstance(some_json, dict) and property_spec in some_json:
+            return {property_spec: some_json[property_spec]}
+        return some_json
+
+    @staticmethod
+    def __split_first_address_part(cumulative_path: str) -> str:
+        address = cumulative_path.split('.', 1)[0]
+        if '=' in cumulative_path and \
+                '.' in cumulative_path and \
+                '[' in cumulative_path and \
+                ']' in cumulative_path and \
+                cumulative_path.index('.') > cumulative_path.index('[') :
+            # this is a query, which can contain other dots as part of the query
+            address = cumulative_path[:cumulative_path.index(']') + 1]
+        return address
 
     @staticmethod
     def __multi_address(address: str) -> list:

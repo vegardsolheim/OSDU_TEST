@@ -55,6 +55,9 @@ class Constants(object):
     PROPOSALS_FOLDER = ['Proposals']
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
+    SCHEMA_UPGRADE_RESOURCES = 'SchemaUpgradeResources'
+    SCHEMA_UPGRADE_RESOURCES_FOLDER = str(os.path.join(SCHEMA_ROOT, SCHEMA_UPGRADE_RESOURCES))
+    SCHEMA_UPGRADE_KNOWN_ERRORS = 'KnownValidationErrors.json'
     # Reference Value Workbook Cell Tags:
     UNPACK_JSON = 'UNPACK_JSON:'
     UNPACK_LOOK_UP_JSON = 'UNPACK_LOOKUP_JSON:'

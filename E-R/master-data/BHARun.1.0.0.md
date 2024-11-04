@@ -206,7 +206,7 @@ A single bottom hole assembly run. This represents the period beginning when the
 |data.WellboreID<br> &rarr; [Wellbore](Wellbore.1.5.1.md)| |string|optional|Wellbore ID|Unique identifier for the wellbore.  This uniquely represents     the wellbore referenced by the (possibly non-unique) nameWellbore.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Name| |string|required|Name|Human recognizable context for the run.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TubularID<br> &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.3.0.md)| |string|required|Tubular ID|This represents a foreign key to the tubular (assembly)       that was utilized in this run.|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.HoleSectionID<br> &rarr; [HoleSection](HoleSection.1.3.0.md)| |string|optional|Hole Section ID|This represents a foreign key to the Hole Section in which this BHA Run was performed.|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.HoleSectionID<br> &rarr; [HoleSection](HoleSection.1.4.0.md)| |string|optional|Hole Section ID|This represents a foreign key to the Hole Section in which this BHA Run was performed.|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ActivityStartDateTime| |string|optional|Activity Start Date-Time|Date and time that activities started.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ActivityStopDateTime| |string|optional|Activity Stop Date-Time|Date and time that activities stopped.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DrillingStartDateTime| |string|optional|Drilling Start Date-Time|Start on bottom - date and time.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -483,6 +483,8 @@ A single bottom hole assembly run. This represents the period beginning when the
 |-----|-----|-----|-----|-----|
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].BHARunIDs[] | many (as array) |  |
 | Referred to by | [WellActivityProgram.1.1.0](WellActivityProgram.1.1.0.md) | Phases[].BHARunIDs[] | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].BHARunID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | StatusInfo[].BHARunID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

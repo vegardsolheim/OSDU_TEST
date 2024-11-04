@@ -3,7 +3,7 @@
     "kind": "Multiple kinds merged in this file",
     "Key": "ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ANT_ANTC_EK_OR_RCS_RLS_RSC_SO_TAT.json",
-    "LastCommitDate": "2023-11-22T11:20:38+00:00"
+    "LastCommitDate": "2024-10-26T07:49:28+00:00"
   },
   {
     "kind": "reference-data--ActivityLevel:1.0.0",
@@ -51,13 +51,13 @@
     "kind": "reference-data--AdditiveRole:1.0.0",
     "Key": "AdditiveRole.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AdditiveRole.1.json",
-    "LastCommitDate": "2023-10-24T22:02:29+00:00"
+    "LastCommitDate": "2024-08-13T19:15:51+00:00"
   },
   {
     "kind": "reference-data--AdditiveType:1.0.1",
     "Key": "AdditiveType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/AdditiveType.1.json",
-    "LastCommitDate": "2023-10-24T22:01:08+00:00"
+    "LastCommitDate": "2024-08-13T19:15:31+00:00"
   },
   {
     "kind": "reference-data--AddressType:1.0.0",
@@ -198,10 +198,34 @@
     "LastCommitDate": "2023-08-17T17:04:06+00:00"
   },
   {
-    "kind": "reference-data--BitDullCode:1.0.0",
+    "kind": "reference-data--BitDullBearingCode:1.0.0",
+    "Key": "BitDullBearingCode.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitDullBearingCode.1.json",
+    "LastCommitDate": "2024-10-25T11:50:52+00:00"
+  },
+  {
+    "kind": "reference-data--BitDullCode:1.0.1",
     "Key": "BitDullCode.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/BitDullCode.1.json",
-    "LastCommitDate": "2022-01-10T17:09:39+01:00"
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitDullCode.1.json",
+    "LastCommitDate": "2024-10-25T11:50:52+00:00"
+  },
+  {
+    "kind": "reference-data--BitDullGaugeCode:1.0.0",
+    "Key": "BitDullGaugeCode.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitDullGaugeCode.1.json",
+    "LastCommitDate": "2024-10-25T11:50:52+00:00"
+  },
+  {
+    "kind": "reference-data--BitDullInnerOuter:1.0.0",
+    "Key": "BitDullInnerOuter.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitDullInnerOuter.1.json",
+    "LastCommitDate": "2024-10-25T11:50:52+00:00"
+  },
+  {
+    "kind": "reference-data--BitDullLocationCode:1.0.0",
+    "Key": "BitDullLocationCode.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitDullLocationCode.1.json",
+    "LastCommitDate": "2024-10-25T11:50:52+00:00"
   },
   {
     "kind": "reference-data--BitReasonPulled:1.0.0",
@@ -210,10 +234,28 @@
     "LastCommitDate": "2022-01-10T17:09:39+01:00"
   },
   {
+    "kind": "reference-data--BitReasonPulledCode:1.0.0",
+    "Key": "BitReasonPulledCode.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitReasonPulledCode.1.json",
+    "LastCommitDate": "2024-10-25T11:50:52+00:00"
+  },
+  {
     "kind": "reference-data--BitType:1.0.2",
     "Key": "BitType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BitType.1.json",
     "LastCommitDate": "2023-10-24T21:58:21+00:00"
+  },
+  {
+    "kind": "reference-data--BlowoutPreventerComponentType:1.0.0",
+    "Key": "BlowoutPreventerComponentType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BlowoutPreventerComponentType.1.json",
+    "LastCommitDate": "2024-09-27T17:20:23+00:00"
+  },
+  {
+    "kind": "reference-data--BlowoutPreventerConnectionType:1.0.0",
+    "Key": "BlowoutPreventerConnectionType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/BlowoutPreventerConnectionType.1.json",
+    "LastCommitDate": "2024-09-27T17:20:23+00:00"
   },
   {
     "kind": "reference-data--BottomHolePressureType:1.0.0",
@@ -426,6 +468,12 @@
     "LastCommitDate": "2023-08-15T05:28:53+00:00"
   },
   {
+    "kind": "reference-data--ChokeManifoldType:1.0.0",
+    "Key": "ChokeManifoldType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ChokeManifoldType.1.json",
+    "LastCommitDate": "2024-09-27T17:20:23+00:00"
+  },
+  {
     "kind": "reference-data--ChronoStratigraphy:1.1.0",
     "Key": "ChronoStratigraphy.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ChronoStratigraphy.1.json",
@@ -514,6 +562,12 @@
     "Key": "ContractorType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ContractorType.1.json",
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
+  },
+  {
+    "kind": "reference-data--ControlManifoldType:1.0.0",
+    "Key": "ControlManifoldType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ControlManifoldType.1.json",
+    "LastCommitDate": "2024-09-27T17:20:23+00:00"
   },
   {
     "kind": "reference-data--ConventionalCoreType:1.0.1",
@@ -658,6 +712,12 @@
     "Key": "DispositionType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DispositionType.1.json",
     "LastCommitDate": "2024-01-30T13:36:33+00:00"
+  },
+  {
+    "kind": "reference-data--DocumentTaxonomy:1.0.0",
+    "Key": "DocumentTaxonomy.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/DocumentTaxonomy.1.json",
+    "LastCommitDate": "2024-09-13T02:18:39+00:00"
   },
   {
     "kind": "reference-data--DocumentType:1.0.1",
@@ -1485,7 +1545,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2020-09-01T12:00:00+00:00"
+    "LastCommitDate": "2024-10-25T13:48:59+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1845,13 +1905,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2024-08-29T08:08:57+00:00"
+    "LastCommitDate": "2024-10-25T12:29:37+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2024-08-29T08:08:57+00:00"
+    "LastCommitDate": "2024-10-25T12:29:37+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -1920,10 +1980,10 @@
     "LastCommitDate": "2023-11-09T16:22:36+00:00"
   },
   {
-    "kind": "reference-data--SeismicHorizonType:1.0.1",
+    "kind": "reference-data--SeismicHorizonType:1.0.2",
     "Key": "SeismicHorizonType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SeismicHorizonType.1.json",
-    "LastCommitDate": "2023-10-24T21:55:42+00:00"
+    "LastCommitDate": "2024-10-15T18:23:59+00:00"
   },
   {
     "kind": "reference-data--SeismicMigrationType:1.0.1",
@@ -2148,16 +2208,16 @@
     "LastCommitDate": "2024-01-29T19:18:55+00:00"
   },
   {
-    "kind": "reference-data--TestSubType:1.0.0",
+    "kind": "reference-data--TestSubType:1.0.1",
     "Key": "TestSubType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/TestSubType.1.json",
-    "LastCommitDate": "2021-12-06T11:34:44+01:00"
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TestSubType.1.json",
+    "LastCommitDate": "2024-10-24T15:32:09+00:00"
   },
   {
-    "kind": "reference-data--TestType:1.0.0",
+    "kind": "reference-data--TestType:1.0.1",
     "Key": "TestType.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/TestType.1.json",
-    "LastCommitDate": "2021-12-06T11:34:44+01:00"
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TestType.1.json",
+    "LastCommitDate": "2024-10-24T15:32:09+00:00"
   },
   {
     "kind": "reference-data--TrajectoryStationPropertyType:1.0.0",
@@ -2271,7 +2331,7 @@
     "kind": "reference-data--VelocityAnalysisMethod:1.0.1",
     "Key": "VelocityAnalysisMethod.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VelocityAnalysisMethod.1.json",
-    "LastCommitDate": "2023-11-09T16:11:28+00:00"
+    "LastCommitDate": "2024-07-03T19:53:20+00:00"
   },
   {
     "kind": "reference-data--VelocityDirectionType:1.0.1",
@@ -2595,6 +2655,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-08-29T08:08:57+00:00"
+    "LastCommitDate": "2024-10-25T12:29:37+00:00"
   }
 ]

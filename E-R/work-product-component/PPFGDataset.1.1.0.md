@@ -283,8 +283,10 @@ Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predict
 | Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | PorePressure[] | many (as array) |  |
 | Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | PorePressure[] | many (as array) |  |
 | Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | PorePressure[] | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.1.0](WellOperationsReport.2.1.0.md) | PorePressure[] | many (as array) |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | PPFGDatasetID | one |  |
 | Referred to by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | PPFGDatasetID | one |  |
+| Referred to by | [WellPlanningWellbore.1.2.0](../master-data/WellPlanningWellbore.1.2.0.md) | PPFGDatasetID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

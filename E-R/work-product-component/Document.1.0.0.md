@@ -11,7 +11,7 @@ A document can be any document that is required to be stored in an electronic fo
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Supported formats: `pdf`, `csv`, `txt`, `docx`, `xlsx`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--Document:1.1.0`](Document.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--Document:1.2.0`](Document.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--Document:1.1.0`](Document.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--Document:1.3.0`](Document.1.3.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--Document:1.0.0` &rarr; `osdu:wks:work-product-component--Document:1.1.0`](../../Guides/MigrationGuides/M17/Document.1.0.0.md)
 * Link to &rarr; [Authoring Schema Document.1.0.0.json](../../Authoring/work-product-component/Document.1.0.0.json)
 * Link to &rarr; [Generated Schema Document.1.0.0.json](../../Generated/work-product-component/Document.1.0.0.json)
@@ -247,8 +247,10 @@ A document can be any document that is required to be stored in an electronic fo
 | Referred to by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | TestSteps[].SchematicID | one |  |
 | Referred to by | [WellBarrierElementTest.1.1.0](../master-data/WellBarrierElementTest.1.1.0.md) | TestSteps[].SchematicID | one |  |
 | Referred to by | [WellBarrierElementTest.1.2.0](../master-data/WellBarrierElementTest.1.2.0.md) | TestSteps[].SchematicID | one |  |
+| Referred to by | [WellBarrierElementTest.1.3.0](../master-data/WellBarrierElementTest.1.3.0.md) | TestSteps[].SchematicID | one |  |
 | Referred to by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].SensorOffsetDocumentID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
+| Referred to by | [WellOperationsReport.2.1.0](WellOperationsReport.2.1.0.md) | OperationsActivity[].AttachmentIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

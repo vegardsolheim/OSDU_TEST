@@ -11,6 +11,8 @@ from Scripts.Utility import Utility
 from Scripts.Progress import Progress
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, JoltConfiguration
 from Scripts.MainExampleGenerator import MainExampleGenerator
+from Scripts.ExampleValidator import ExampleValidator
+
 
 class SchemaUpgradeConfigurationTester(object):
     __COMMAND_FMT = 'java -classpath "_jar/json-migration.jar" org.osdu.Migrate {} {}'
@@ -23,7 +25,7 @@ class SchemaUpgradeConfigurationTester(object):
             SchemaUpgradeConfigurationTester.__VALIDATOR = MainExampleGenerator.multi_record_validator()
         self.__errors = len(Logger.ERRORS)
         search_for = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
-        spec_files = Utility.find_files([SchemaUpgradeConfiguration.MIGRATION_RESOURCES], Constants.SCHEMA_ROOT,
+        spec_files = Utility.find_files([Constants.SCHEMA_UPGRADE_RESOURCES], Constants.SCHEMA_ROOT,
                                         search_for + Constants.JSON_EXTENSION)
         for file in spec_files:
             group = os.path.basename(os.path.dirname(file))
@@ -49,8 +51,7 @@ class SchemaUpgradeConfigurationTester(object):
         SchemaUpgradeConfigurationTester.__VALIDATOR = None
 
     def __validate_one(self, entity_version, jolt_configuration, record_path: str):
-        spec_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
-                                 self.__TEMP, 'spec.json')
+        spec_path = str(os.path.join(Constants.SCHEMA_UPGRADE_RESOURCES_FOLDER, self.__TEMP, 'spec.json'))
         Utility.save_json(jolt_configuration.jolt_operations, spec_path)
         self.__errors = len(Logger.ERRORS)
         record = self.__run_tester(spec_path, record_path)
@@ -93,18 +94,19 @@ class SchemaUpgradeConfigurationTester(object):
             self.__validate_list(actual_value, expected_value)
 
     def __validate_against_schema(self, entity_version: str, record: dict, source_path: str, spec_path: str):
-        record_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
+        record_path = os.path.join(Constants.SCHEMA_UPGRADE_RESOURCES_FOLDER,
                                    self.__TEMP, f'{entity_version}.upgrade_record{Constants.JSON_EXTENSION}')
         Utility.save_json(record, record_path, sort_keys=True)
-        SchemaUpgradeConfigurationTester.__VALIDATOR.validate(record_path)
+        context = Utility.get_relative_path(record_path, Constants.SCHEMA_ROOT)
+        SchemaUpgradeConfigurationTester.__VALIDATOR.validate_record_path(record_path, context)
         had_errors = SchemaUpgradeConfigurationTester.__VALIDATOR.had_validation_errors
         if had_errors or self.__KEEP_FILES is not None:
             source_record = Utility.load_json(source_path)
-            source_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
-                                       self.__TEMP, f'{entity_version}.source_record{Constants.JSON_EXTENSION}')
+            source_path = str(os.path.join(Constants.SCHEMA_UPGRADE_RESOURCES_FOLDER,
+                                           self.__TEMP, f'{entity_version}.source_record{Constants.JSON_EXTENSION}'))
             Utility.save_json(source_record, source_path, sort_keys=True)
-            target_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
-                                       self.__TEMP, f'{entity_version}.jolt_spec{Constants.JSON_EXTENSION}')
+            target_path = str(os.path.join(Constants.SCHEMA_UPGRADE_RESOURCES_FOLDER,
+                                           self.__TEMP, f'{entity_version}.jolt_spec{Constants.JSON_EXTENSION}'))
             shutil.move(spec_path, target_path)
         else:  # remove the successful files
             os.remove(spec_path)
@@ -113,6 +115,7 @@ class SchemaUpgradeConfigurationTester(object):
 
 class SchemaUpgradeTester(object):
     def __init__(self, configuration: SchemaUpgradeConfiguration, test_all=True):
+        ExampleValidator.load_known_errors()
         for entity_version in configuration.entity_versions_to_upgrade:
             if test_all or configuration.new_in_milestone(entity_version):
                 SchemaUpgradeConfigurationTester(entity_version)

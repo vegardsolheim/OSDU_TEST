@@ -74,6 +74,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [BlowoutPreventer.1.0.0](../master-data/BlowoutPreventer.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [CementJob.1.0.0](../work-product-component/CementJob.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [CementJob.1.1.0](../work-product-component/CementJob.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [CementJob.1.2.0](../work-product-component/CementJob.1.2.0.md) | VerticalMeasurement | one |  |
@@ -87,11 +88,13 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [HoleSection.1.1.0](../master-data/HoleSection.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [HoleSection.1.2.0](../master-data/HoleSection.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [HoleSection.1.3.0](../master-data/HoleSection.1.3.0.md) | VerticalMeasurement | one |  |
+| Included by | [HoleSection.1.4.0](../master-data/HoleSection.1.4.0.md) | VerticalMeasurement | one |  |
 | Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [IsolatedInterval.1.1.0](../master-data/IsolatedInterval.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [IsolatedInterval.1.2.0](../master-data/IsolatedInterval.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [PerforationInterval.1.1.0](../master-data/PerforationInterval.1.1.0.md) | VerticalMeasurement | one |  |
+| Included by | [PerforationInterval.1.2.0](../master-data/PerforationInterval.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [PerforationJob.1.1.0](../master-data/PerforationJob.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [PerforationJob.1.2.0](../master-data/PerforationJob.1.2.0.md) | VerticalMeasurement | one |  |
@@ -111,6 +114,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.3.0](../master-data/SeismicAcquisitionSurvey.1.3.0.md) | VerticalMeasurement | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.4.0](../master-data/SeismicAcquisitionSurvey.1.4.0.md) | VerticalMeasurement | one |  |
+| Included by | [StimulationJob.1.1.0](../work-product-component/StimulationJob.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [SurveyProgram.1.2.0](../master-data/SurveyProgram.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [TubularAssembly.1.1.0](../work-product-component/TubularAssembly.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [TubularAssembly.1.2.0](../work-product-component/TubularAssembly.1.2.0.md) | VerticalMeasurement | one |  |
@@ -164,6 +168,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellPlanningWellbore.1.2.0](../master-data/WellPlanningWellbore.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellSiteStructure.1.0.0](../master-data/WellSiteStructure.1.0.0.md) | VerticalMeasurements[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

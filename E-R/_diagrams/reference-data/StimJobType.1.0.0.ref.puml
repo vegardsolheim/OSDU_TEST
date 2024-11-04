@@ -29,6 +29,13 @@ package "StimJobType Referenced-by View" <<rectangle>>
 class "<size:16>StimJobType</size>" as StimJobType <<reference-data>>
 left to right direction
 class "StimJobType" <<reference-data>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "StimulationJob" <<work-product-component>> {
+JobTypeID
+}
+}
+"WorkProductComponent" -->  "StimJobType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "StimJobType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

@@ -274,6 +274,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | AcceptableUsage[].DataQualityID | one |  |
 | Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | UnacceptableUsage[].DataQualityID | one |  |
+| Referred to by | [DataQualitySummary.1.0.0](DataQualitySummary.1.0.0.md) | DataQualitySummarySet[].DataQualityID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

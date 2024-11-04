@@ -237,7 +237,7 @@ The utilization of a rig during the drilling phase of a section
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.HoleSectionId<br> &rarr; [HoleSection](HoleSection.1.3.0.md)| |string|optional|Hole Section ID|Identifier of the Hole Section that is being drilled|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.HoleSectionId<br> &rarr; [HoleSection](HoleSection.1.4.0.md)| |string|optional|Hole Section ID|Identifier of the Hole Section that is being drilled|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.RigID<br> &rarr; [Rig](Rig.1.2.0.md)| |string|optional|Rig ID|The rig that is being utilized to drill this depth range of this section.|<code>^[\w\-\.]+:master-data\-\-Rig:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Rig](Rig.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.StartHoleDepth| |number|optional|Start Hole Depth|Measured depth of the wellbore when operations performed with this rig started. Depth relative to Planned wellbore ZDP. Navigate via HoleSectionId and WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EndHoleDepth| |number|optional|End Hole Depth|Measured depth of the wellbore when operations performed with this rig ended. Depth relative to Planned wellbore ZDP. Navigate via HoleSectionId and WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -274,9 +274,11 @@ The utilization of a rig during the drilling phase of a section
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [BlowoutPreventer.1.0.0](BlowoutPreventer.1.0.0.md) | RigUtilizationID | one |  |
 | Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | RigUtilizationID | one |  |
 | Referred to by | [WellBarrierElementTest.1.1.0](WellBarrierElementTest.1.1.0.md) | RigUtilizationID | one |  |
 | Referred to by | [WellBarrierElementTest.1.2.0](WellBarrierElementTest.1.2.0.md) | RigUtilizationID | one |  |
+| Referred to by | [WellBarrierElementTest.1.3.0](WellBarrierElementTest.1.3.0.md) | RigUtilizationID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

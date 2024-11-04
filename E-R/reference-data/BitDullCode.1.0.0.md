@@ -12,6 +12,8 @@ The IADC bit dull codes
 * Governance Authorities: IADC
 * Reference value type, governance model: FIXED
 * Reference value workbook [BitDullCode.1.xlsx](../../ReferenceValues/Published/BitDullCode.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--BitDullCode:1.0.1`](BitDullCode.1.0.1.md)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--BitDullCode:1.0.0` &rarr; `osdu:wks:reference-data--BitDullCode:1.0.1`](../../Guides/MigrationGuides/M25.2/reference-data--BitDullCode.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-BitDullCode.1.0.0.xlsx](../../Proposals/reference-data/schema-BitDullCode.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BitDullCode.1.0.0.json](../../Authoring/reference-data/BitDullCode.1.0.0.json)
 * Link to &rarr; [Generated Schema BitDullCode.1.0.0.json](../../Generated/reference-data/BitDullCode.1.0.0.json)
@@ -140,41 +142,48 @@ The IADC bit dull codes
 
 # Reference Values for BitDullCode
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--BitDullCode:1.0.1`.
 * Status: Published
-* Governance: FIXED
-* The table below shows all 27 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [BitDullCode](../../ReferenceValues/Manifests/reference-data/FIXED/BitDullCode.1.json).
+* Governance: OPEN
+* The table below shows all 33 values in the reference-values repository's manifest.
+* Link to the full reference value manifest for &rarr; [BitDullCode](../../ReferenceValues/Manifests/reference-data/OPEN/BitDullCode.1.json).
 * Link to the reference value workbook for &rarr; [BitDullCode.1.xlsx](../../ReferenceValues/Published/BitDullCode.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--BitDullCode:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|BC|BC|BC|-|Broken Cone|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|BT|BT|BT|-|Broken teeth/cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|BU|BU|BU|-|Balled Up|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CC|CC|CC|-|Cracked Cone|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CD|CD|CD|-|Cone Dragged|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CI|CI|CI|-|Cone Interference|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CR|CR|CR|-|Cored|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CT|CT|CT|-|Chipped Teeth|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|ER|ER|ER|-|Erosion|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|FC|FC|FC|-|Flat Crested Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|HC|HC|HC|-|Heat Checking|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|JD|JD|JD|-|Junk Damage|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|LC|LC|LC|-|Lost Cone|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|LN|LN|LN|-|Lost Nozzle|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|LT|LT|LT|-|Lost Teeth/Cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|NO|NO|NO|-|No Dull/No Other Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|OC|OC|OC|-|Off-Center Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|PB|PB|PB|-|Pinched Bit|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|PN|PN|PN|-|Plugged Nozzle|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|RG|RG|RG|-|Rounded Gauge|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|RO|RO|RO|-|Ring Out|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|SD|SD|SD|-|Shirttail Damage|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|SS|SS|SS|-|Self-Sharpening Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|TR|TR|TR|-|Tracking|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|unknown|unknown|unknown|-|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|WO|WO|WO|-|WashOut on Bit|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|WT|WT|WT|-|Worn Teeth/Cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|`id` with prefix `namespace:reference-data--BitDullCode:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|BB|BB|BB|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Broken Blade|BB|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|BC|BC|BC|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Broken Cone|BC|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|BF|BF|BF|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Bond Failure|BF|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|BT|BT|BT|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Broken teeth/cutters|BT|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|BU|BU|BU|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Balled Up|BU|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|CC|CC|CC|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Cracked Cone|CC|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|CD|CD|CD|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Cone Dragged|CD|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|CI|CI|CI|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Cone Interference|CI|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|CR|CR|CR|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Cored|CR|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|CT|CT|CT|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Chipped Teeth/Cutters|CT|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|DL|DL|DL|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Delamination|DL|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|ER|ER|ER|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Erosion|ER|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|FC|FC|FC|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Flat Crested Wear|FC|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|HC|HC|HC|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Heat Checking|HC|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|JD|JD|JD|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Junk Damage|JD|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|LC|LC|LC|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Lost Cone|LC|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|LN|LN|LN|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Lost Nozzle|LN|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|LT|LT|LT|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Lost Teeth/Cutters|LT|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|NO|NO|NO|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|No Dull/No Other Wear|NO|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|NT|NT|NT|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Not re-runnable|NT|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|OC|OC|OC|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Off-Center Wear|OC|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|PB|PB|PB|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Pinched Bit|PB|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|PN|PN|PN|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Plugged Nozzle/Flow Passage|PN|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|RG|RG|RG|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Rounded Gauge|RG|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|RO|RO|RO|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Ring Out|RO|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|RR|RR|RR|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Re-runnable|RR|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|SD|SD|SD|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Shirttail Damage|SD|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|SP|SP|SP|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Spalled Cutter|SP|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|SS|SS|SS|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Self-Sharpening Wear|SS|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|TR|TR|TR|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Tracking|TR|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|unknown|unknown|unknown|-|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|unknown|-|-|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|WO|WO|WO|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Washed Out Bit|WO|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
+|WT|WT|WT|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:IADC:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"EffectiveDateTime":&nbsp;"1992"<br>&nbsp;&nbsp;}<br>]|Worn Teeth/Cutters|WT|IADC|SPE/IADC 23938, SPE/IADC23939|Workbook ReferenceValues/Published/BitDullCode.1.xlsx; commit SHA b2c463aa.|2024-10-25T11:50:52+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -196,6 +205,10 @@ The IADC bit dull codes
 | Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | BitRecord[].FinalConditionDull | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | BitRecord[].InitialConditionDull | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | BitRecord[].FinalConditionDull | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].InitialConditionDull | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].InitialConditionOther | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].FinalConditionDull | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].FinalConditionOther | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

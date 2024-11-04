@@ -46,8 +46,12 @@ FluidIntervals[].HoleSectionID
 class "RigUtilization" <<master-data>> {
 HoleSectionId
 }
+class "WellBarrierElementTest" <<master-data>> {
+HoleSectionID
+}
 class "WellPlanningWellbore" <<master-data>> {
 HoleSectionID
+PlannedHoleSections[]
 }
 class "WellboreArchitecture" <<master-data>> {
 HoleSectionIDs[]
@@ -59,6 +63,9 @@ class "CementJob" <<work-product-component>> {
 HoleSectionID
 }
 class "FormationIntegrityTest" <<work-product-component>> {
+HoleSectionID
+}
+class "StimulationJob" <<work-product-component>> {
 HoleSectionID
 }
 class "StimulationStage" <<work-product-component>> {

@@ -62,7 +62,9 @@ class MigrationGuide(object):
             else Constants.ABSTRACT
         fn = self.__kind_to_md_path(self.__old_kind)
         self.milestone_folder = self.get_milestone_folder()
-        previous = self.__find_existing_migration_guide(fn)
+        milestone, _ = CommunityRepo.milestone_for_kind(self.__new_kind)
+        force_template = milestone == os.path.basename(self.milestone_folder)
+        previous = self.__find_existing_migration_guide(fn, force_template)
         if not previous:
             self.migration_guide = self.__create_template(fn, MigrationGuide.__kind_to_md_path(self.__new_kind))
         else:
@@ -72,14 +74,21 @@ class MigrationGuide(object):
     def reset():
         MigrationGuide.CURRENT_MILESTONE = ''
 
-    @staticmethod
-    def __find_existing_migration_guide(entity_version_md: str) -> str:
-        fns = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, entity_version_md)
-        if fns and os.path.isfile(fns[0]):
-            return fns[0]
-        fns = Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT,
-                                 entity_version_md.split(Constants.SEPARATOR_UNESCAPED)[-1])
-        return fns[0] if fns else ''
+    def __find_existing_migration_guide(self, entity_version_md: str, force_template: bool) -> str:
+        if force_template:
+            folders = [*Constants.MIGRATION_FOLDER, os.path.basename(self.milestone_folder)]
+        else:
+            folders = Constants.MIGRATION_FOLDER
+        fns = Utility.find_files(folders, Constants.SCHEMA_ROOT, entity_version_md)
+
+        if not fns:
+            fns = Utility.find_files(folders, Constants.SCHEMA_ROOT,
+                                     entity_version_md.split(Constants.SEPARATOR_UNESCAPED)[-1])
+        fns = reversed(sorted(fns))
+        for fn in fns:
+            if os.path.isfile(fn):
+                return fn
+        return ''
 
     @staticmethod
     def __kind_to_md_path(kind: str) -> str:
