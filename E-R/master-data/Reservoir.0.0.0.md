@@ -10,7 +10,7 @@ Preliminary placeholder for the Reservoir schema.
 * Schema status: DEVELOPMENT - Experimental schema, which will be updated in place and require re-indexing of data.
 * First deployed with milestone M14, tag v0.17.1
 * Governance Authorities: OSDU
-* **Superseded by** &rarr; [`osdu:wks:master-data--Reservoir:1.0.0`](Reservoir.1.0.0.md); **latest version**  &rarr; [`osdu:wks:master-data--Reservoir:1.2.0`](Reservoir.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:master-data--Reservoir:1.0.0`](Reservoir.1.0.0.md); **latest version**  &rarr; [`osdu:wks:master-data--Reservoir:2.0.0`](Reservoir.2.0.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--Reservoir:0.0.0` &rarr; `osdu:wks:master-data--Reservoir:1.0.0`](../../Guides/MigrationGuides/M19/master-data--Reservoir.0.0.0.md)
 * Link to &rarr; Proposal workbook [Reservoir.0.0.0.xlsx](../../Proposals/master-data/Reservoir.0.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Reservoir.0.0.0.json](../../Authoring/master-data/Reservoir.0.0.0.json)
@@ -227,6 +227,7 @@ Preliminary placeholder for the Reservoir schema.
 | Referred to by | [ReservoirSegment.0.0.0](ReservoirSegment.0.0.0.md) | ReservoirID | one |  |
 | Referred to by | [ReservoirSegment.1.1.0](ReservoirSegment.1.1.0.md) | ParentReservoirEntityID | one |  |
 | Referred to by | [ReservoirSegment.1.2.0](ReservoirSegment.1.2.0.md) | ParentReservoirEntityID | one |  |
+| Referred to by | [ReservoirSegment.2.0.0](ReservoirSegment.2.0.0.md) | ParentReservoirEntityID | one |  |
 | Referred to by | [StimulationStage.1.0.0](../work-product-component/StimulationStage.1.0.0.md) | ReservoirID | one |  |
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | ReservoirIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | ReservoirIDs[] | many (as array) |  |

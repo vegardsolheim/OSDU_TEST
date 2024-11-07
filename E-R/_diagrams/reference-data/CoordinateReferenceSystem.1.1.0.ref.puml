@@ -70,6 +70,10 @@ WellboreMarkerSet  →  VerticalMeasurement.VerticalCRSID
 WellboreOpening  →  VerticalMeasurement.VerticalCRSID
 WellboreTrajectory  →  VerticalMeasurement.VerticalCRSID
 }
+abstract "AbstractGenericReservoirUnit" <<abstract>> {
+Reservoir  →  VerticalCRSID
+ReservoirSegment  →  VerticalCRSID
+}
 abstract "AbstractMaster" <<Abstraction>> {
 All Entities including AbstractMaster  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
 All Entities including AbstractMaster  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
