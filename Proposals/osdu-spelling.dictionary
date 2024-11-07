@@ -4581,6 +4581,7 @@ eop
 eopf
 eor
 eosd
+epam
 epb
 epc
 epdc
@@ -15100,6 +15101,7 @@ subnodes
 subns
 subparallel
 subperiod
+subphase
 subplate
 subrepresentation
 subsalt
