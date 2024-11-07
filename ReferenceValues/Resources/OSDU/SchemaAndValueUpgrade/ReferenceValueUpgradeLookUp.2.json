@@ -2452,6 +2452,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -2477,6 +2485,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -6205,6 +6221,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -6230,6 +6254,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -9737,6 +9769,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -9762,6 +9802,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -13471,6 +13519,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -13496,6 +13552,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -17983,6 +18047,152 @@
       ]
     }
   },
+  "ReservoirLifeCycleStatus": {
+    "Code": "ReservoirLifeCycleStatus",
+    "Description": "Reference value upgrade look-up table and usage references for ReservoirLifeCycleStatus.",
+    "IsComplexUpgrade": false,
+    "Name": "ReservoirLifeCycleStatus",
+    "UsingKinds": {
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.CurrentLifeCycleStatusID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.LifeCycleStatuses[].LifeCycleStatusID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
+        {
+          "Path": "data.CurrentLifeCycleStatusID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.LifeCycleStatuses[].LifeCycleStatusID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ]
+    }
+  },
+  "ReservoirStatusType": {
+    "Code": "ReservoirStatusType",
+    "Description": "Reference value upgrade look-up table and usage references for ReservoirStatusType.",
+    "IsComplexUpgrade": true,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--ReservoirStatusType:Abandoned:": {
+        "MigrateToKind": "osdu:wks:reference-data--ReservoirLifeCycleStatus:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirLifeCycleStatus:Abandoned:"
+      },
+      "{{NAMESPACE}}:reference-data--ReservoirStatusType:Discovery:": {
+        "MigrateToKind": "osdu:wks:reference-data--ReservoirLifeCycleStatus:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirLifeCycleStatus:Appraising:"
+      },
+      "{{NAMESPACE}}:reference-data--ReservoirStatusType:FirstInjection:": {
+        "MigrateToKind": "osdu:wks:reference-data--ReservoirLifeCycleStatus:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirLifeCycleStatus:Developing.Producing:"
+      },
+      "{{NAMESPACE}}:reference-data--ReservoirStatusType:FirstProduction:": {
+        "MigrateToKind": "osdu:wks:reference-data--ReservoirLifeCycleStatus:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirLifeCycleStatus:Developing.Producing:"
+      }
+    },
+    "Name": "ReservoirStatusType",
+    "UsingKinds": {
+      "osdu:wks:master-data--Reservoir:1.0.0": [
+        {
+          "Path": "data.Status[].StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.CurrentStatus.StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Reservoir:1.1.0": [
+        {
+          "Path": "data.Status[].StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.CurrentStatus.StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Reservoir:1.2.0": [
+        {
+          "Path": "data.Status[].StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.CurrentStatus.StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:1.0.0": [
+        {
+          "Path": "data.Status[].StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.CurrentStatus.StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:1.1.0": [
+        {
+          "Path": "data.Status[].StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.CurrentStatus.StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.Status[].StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.CurrentStatus.StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
   "ReservoirType": {
     "Code": "ReservoirType",
     "Description": "Reference value upgrade look-up table and usage references for ReservoirType.",
@@ -18011,6 +18221,14 @@
         }
       ],
       "osdu:wks:master-data--Reservoir:1.2.0": [
+        {
+          "Path": "data.ReservoirTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
         {
           "Path": "data.ReservoirTypeID",
           "SearchModeIDs": [
@@ -19277,6 +19495,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -19302,6 +19528,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -22573,6 +22807,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--ReservoirLifeCycleStatus:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--ReservoirSegmentType:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -22590,6 +22832,14 @@
         }
       ],
       "osdu:wks:reference-data--ReservoirStatusType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--ReservoirStatusType:1.0.1": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -27526,6 +27776,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -27551,6 +27809,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -30822,6 +31088,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--ReservoirLifeCycleStatus:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--ReservoirSegmentType:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -30839,6 +31113,14 @@
         }
       ],
       "osdu:wks:reference-data--ReservoirStatusType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--ReservoirStatusType:1.0.1": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -35766,6 +36048,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -35791,6 +36081,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -39062,6 +39360,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--ReservoirLifeCycleStatus:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--ReservoirSegmentType:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -39079,6 +39385,14 @@
         }
       ],
       "osdu:wks:reference-data--ReservoirStatusType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--ReservoirStatusType:1.0.1": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
