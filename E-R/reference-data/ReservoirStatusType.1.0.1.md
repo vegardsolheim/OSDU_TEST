@@ -4,11 +4,11 @@
 
 [[_TOC_]]
 
-# ReservoirStatusType [Status: Pending]
+# ReservoirStatusType [Status: Accepted]
 DEPRECATED: Use ReservoirLifeCycleStatus and IsActiveCondition property instead; List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection).
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirStatusType:1.0.1`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN

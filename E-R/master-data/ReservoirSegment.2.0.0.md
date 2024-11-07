@@ -4,11 +4,11 @@
 
 [[_TOC_]]
 
-# ReservoirSegment [Status: Pending]
+# ReservoirSegment [Status: Accepted]
 A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.
 A comprehensive set of Segments can be built with a PersistedCollection.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ReservoirSegment:2.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: OSDU
 * **Migration Guide (M25.2)** [`osdu:wks:master-data--ReservoirSegment:1.2.0` &rarr; `osdu:wks:master-data--ReservoirSegment:2.0.0`](../../Guides/MigrationGuides/M25.2/master-data--ReservoirSegment.1.2.0.md)
