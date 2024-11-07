@@ -271,7 +271,8 @@ class MainExampleGenerator(object):
         schema_kind = Constants.get_kind(schema)
         if record_kind != schema_kind:
             parts = [Constants.SRN_NAMESPACE_PREFIX_P, record_kind.split(':')[2], Constants.ANY_PATTERN]
-            schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN] = ':'.join(parts) + '$'
+            if Constants.PROPERTIES in schema:
+               schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN] = ':'.join(parts) + '$'
 
     def __validate_manifest(self, manifest: dict, context: str):
         for i, record in enumerate(manifest.get(Constants.MANIFEST_REF_DATA, [])):
