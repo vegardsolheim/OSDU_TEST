@@ -1686,16 +1686,22 @@
     "LastCommitDate": "2023-06-29T05:47:19+00:00"
   },
   {
+    "kind": "reference-data--ReservoirLifeCycleStatus:1.0.0",
+    "Key": "ReservoirLifeCycleStatus.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirLifeCycleStatus.1.json",
+    "LastCommitDate": "2024-11-07T12:57:06+00:00"
+  },
+  {
     "kind": "reference-data--ReservoirSegmentType:1.0.1",
     "Key": "ReservoirSegmentType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirSegmentType.1.json",
     "LastCommitDate": "2024-05-29T13:36:27+00:00"
   },
   {
-    "kind": "reference-data--ReservoirStatusType:1.0.0",
+    "kind": "reference-data--ReservoirStatusType:1.0.1",
     "Key": "ReservoirStatusType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirStatusType.1.json",
-    "LastCommitDate": "2023-05-18T15:13:24+00:00"
+    "LastCommitDate": "2024-11-07T13:05:52+00:00"
   },
   {
     "kind": "reference-data--ReservoirTrappingMechanismType:1.0.0",
@@ -1905,13 +1911,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2024-10-25T12:29:37+00:00"
+    "LastCommitDate": "2024-11-07T13:09:25+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2024-10-25T12:29:37+00:00"
+    "LastCommitDate": "2024-11-07T13:09:25+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2655,6 +2661,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-10-25T12:29:37+00:00"
+    "LastCommitDate": "2024-11-07T13:09:25+00:00"
   }
 ]
