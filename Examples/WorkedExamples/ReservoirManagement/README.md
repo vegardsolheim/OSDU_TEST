@@ -5,8 +5,14 @@
 # Reservoir Management
 
 ## Overview
+Old E-R Diagram:
 
 ![OverviewER.png](Illustrations/OverviewER.png)
+
+New E-R Diagram, without links to Earth Model Domain
+
+![OverviewER.png](Illustrations/OverviewER.drawio.png)
+
 
 * [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.2.0.md)
   and/or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.2.0.md) are referred to by the
