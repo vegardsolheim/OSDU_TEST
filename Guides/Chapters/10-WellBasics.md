@@ -48,7 +48,7 @@ Multiple **"Measurements"** (with different orientations/Azimuths) can be made a
 
 The diagram describes those concepts:
 
-| ![WPTPhases.PNG](WPTPhases.PNG) |
+| ![./Illustrations/10/WPTPhases.PNG](WPTPhases.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
 |                  Overview of Acquisition Phases while acquiring Well Pressure Tests               |
 
@@ -71,7 +71,7 @@ The events of a well logging project including the mobilising of resources (fina
 
 The tools **Run** in the hole for the purpose of acquiring well logging measurements. A log run may consist of one or many log **Passes** - which can be defined as an independent, unitary delivery of data/measurements acquired during a log run, typically a set of measurements and derived properties, all sharing one common time and/or depth reference, e.g. a "well log delivery".
 
-| ![LogPhases.PNG](LogPhases.PNG) |
+| ![./Illustrations/10/LogPhases.PNG](LogPhases.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
 |                  Overview of Acquisition Phases while acquiring WellLogs                          |
 
@@ -111,7 +111,7 @@ More precisely, in the case of an MWD/LWD logging operation a run is initiated w
             - A Summary File Created using LAS standard [Here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-5/FM_PRESS_RAW_RUN5_MWD_1-8_INF_1.ASC)
             - A Final Report [Here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-5/FM_PRESS_MWD_REPORT_1.PDF)
         
-| ![ComparisonsPhases.PNG](ComparisonsPhases.PNG) |
+| ![./Illustrations/10/ComparisonsPhases.PNG](ComparisonsPhases.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
 |    Main Conceptual Differences in "Phasing Acquisition" between Well Pressure Tests Acquisition & Well Logs Acquistions    |
 
@@ -122,7 +122,7 @@ More precisely, in the case of an MWD/LWD logging operation a run is initiated w
     + **A WellLog Curve stands along the borehole trajectory**
     + **A Well Pressure Test Curve stands orthogonoally to the borehole trajectory**
 
-| ![ComparisonsDATA.PNG](ComparisonsDATA.PNG) |
+| ![./Illustrations/10/ComparisonsDATA.PNG](ComparisonsDATA.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
 |    Main Dimensional Differences between Well Pressure Tests Acquisition & Well Logs Acquistions    |
 
