@@ -19,7 +19,7 @@ This is a placeholder for a more detailed introduction into the Well and Wellbor
 please refer to the following worked examples:
 3. [WellboreMarkerSet](../../Examples/WorkedExamples/WellboreMarkerSet)
 
-## 10.4 Well Pressure Tests
+## 10.4 WellboreIntervalSet
 This is a placeholder for a more detailed introduction into the Well and Wellbore related schemas. For the time being,
 please refer to the following worked examples:
 4. [WellboreIntervalSet](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md#wellboreintervalset)
