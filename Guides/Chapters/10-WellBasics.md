@@ -25,7 +25,38 @@ please refer to the following worked examples:
 4. [WellboreIntervalSet](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md#wellboreintervalset)
 
 ## 10.5 Well Pressure Tests
+
+At this stage of the development - the Well Pressure Tests schemas are aiming at covering the following type of tests:
+    * Flow Tests (to be checked with Production Team)
+    * Formation Tests 
+    * Transient Tests
+    * Transient Interference Tests 
+Formation Integrity Tests have been already delivered from Well Delivery Team.
+
+As of today - the delivered schemas have been tested and validated agains Formation Tests. Other categories have still to be tested (with potential updates to come).
+
+The example (happy pass) of data used has been built on the top of the [Vovle OpenTest DataSet 15_9-F-1](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/tree/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1)
+Some more complex use cases have been illustrated on the top of AkerBP corporate dataset.
+
 ### 10.5.1 Process Management
+
+The first set of deliveries are aiming at supporting the most common workflow - without any derivatives interpretations - meaning:
+- Acquisition Description
+- Raw Measurements 
+- Basic Processing - consisting on selecting a subset of stations - subset of pre-test to compute derived measurements (pressure, mobilities,...) at those stations.
+
+This will involve 2 new schemas and 2 previously existing ones.
+- A newly created master-data to capture Acquisition Description
+- A newly created work-product-component to capture Raw Measurements
+- The existing WellLog WPC schema to capture the output from basic Processing
+- The existing Document WPC schema to capture the acquisition & processing report.
+
+This can be summarized as below
+
+| ![WPTPhases.PNG](./Illustrations/10/ProcessingWPT.PNG) |
+|:-------------------------------------------------------------------------------------------------:|
+|                  Basic Well Pressure Test Workflow and related involved OSDU entities             |
+
 ### 10.5.2 Wellbore Data Acquisition
 
 **WARNING:** Wellbore Data Acquistions are currently being designed per type of data - and will be reworked early 2025 to be more genericized.
