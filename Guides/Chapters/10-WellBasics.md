@@ -296,7 +296,7 @@ Accomodating the acquisition schema - it's designed as follow:
     
 **The schema support the following Relationships:**<br>
 **[1]Job > [1..N] Measurements > [0..N] PreTests**<br>
-**      > [1..N] Curves**
+**[1]    > [1..N] Curves**
                                                             
 ##### Illustrating the implementation using Volve 15_9-F-1 Dataset
 
