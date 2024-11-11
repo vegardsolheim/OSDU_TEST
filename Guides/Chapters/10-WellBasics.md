@@ -193,12 +193,49 @@ The main Summary Las File is displayed below
 
 | ![RunRawAggregation.PNG](./Illustrations/10/WPT/RunRawAggregation.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
-|    Main Dimensional Differences between Well Pressure Tests Acquisition & Well Logs Acquistions    |
+|    Raw LAS file describing the acquisition parameter of 15_9-F-1 Acquisition DataSet               |
+
+This shows a couple of information - such as:
+- Start Dates
+- Contracting Company
+- Tested Wellbore
+- 6 Stations and their respective depths.
+- Service Company (BHI - eg. Baker Hugues)
+- Main service applied.
+- Link to specific raw measurements LAS Files (from which we can derive additional informations - such as end dates, installed equipments,....)
+
 ##### Schema Usage
 
-##### Schema Simplification using AbstractActivityProject.
+The Image below shows the way the WellPressureTestAcquisitionJob json file should be filled up to create the ingestion manifest (please note that small updates has been applied after this picture - see next section).
+
+| ![AcqauisitionUsage.PNG](./Illustrations/10/WPT/AcqauisitionUsage.PNG) |
+|:-------------------------------------------------------------------------------------------------:|
+|    Excel Example of attributes to be filled up into the JSON payload - accomodateing 15_9-F-1 Dataset              |
 
 
+##### Schema Simplification (inclding AbstractProject).
+Some schema simplifications has been applied - and can be seen on the final JSON schemas - among which we can quote the following.
+
+** At the JOB level**
+- The WellPressureAcquisitionJob is - de facto - an activity from the type project. The schema has been updated to integrate the AbstractProject - implying:
+    * Using of "Purpose" attribute (instead of identified Objective)
+    * Using of "ProjectBeginDate" attribute (instead of identified JobStartDate)
+    * Using of "ProjectEndDate" attribute (instead of identified JobEndDate)
+    * Using of "Operator" attribute (instead of identified ContractingCompanyID)
+    * Using of "Contractors" attribute (instead of identified ServiceCompanyID)
+- The WellBusinessIntention has been removed in favor of using the child to parent Wellbore/Well relationship.
+- The ID of resulting WellLog has been renamed "ReferencePressureProcessedLogID" to accomodate the semantic updates from interpretation to processing of the resulting derivative values recording WellLog.
+- In order to give flexibility in capturing the prognosed elements used to define the acquisition setting - the "PrognosedMarkerSetID" has been renamed "PrognosedInterpretationSetID" to allow both Markers and Intervals.
+
+** At the RUN level**
+- RunNumber has been changed to RunIdentifier (gives the flexibility of using GUUID)
+- RunEndDate has been added.
+- A Reference Point for Vertical Measurements has been added.
+- An identifier to the Assembly the run has been going through has been added.
+
+** At the STATION level**
+- As for the Job - the PrognosedMarkerName has been switched to PrognosedInterpretationName
+- As for the Run - the StationNumber has been updated to StationIdentifier
 ##### Worked Example
 A Detailed work example (JSON payload) accomodating the overall tunings (abstractions, minor updates,...) for version 1.0.0 is accessible [Here: ADD LINK TO WORKED EXAMPLE]()
 
