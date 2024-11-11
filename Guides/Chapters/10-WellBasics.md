@@ -51,7 +51,14 @@ This will involve 2 new schemas and 2 previously existing ones.
 - The existing WellLog WPC schema to capture the output from basic Processing
 - The existing Document WPC schema to capture the acquisition & processing report.
 
-This can be summarized as below
+This can be summarized as below - either from an "Acquisition to Data Processing" point of view....
+
+| ![ProcessingData.PNG](./Illustrations/10/WPT/ProcessingData.PNG) |
+|:-------------------------------------------------------------------------------------------------:|
+|                  Understanding the relationhsips and aggregation from Station to Station Acquisition - to a single Log resulting Processed Data.            |
+
+
+.... Or from a Workflow/Schema usage perspective:
 
 | ![WPTPhases.PNG](./Illustrations/10/WPT/ProcessingWPT.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
