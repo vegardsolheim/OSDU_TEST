@@ -94,6 +94,11 @@ The Acquisition String can change between two different runs - and at each stati
 - **"A Well Pressure Test Acquisition Pass"**:_A Pass is a subset of a run - composed by a continuous, single direction wise, travel of the acquisition string into within the Well/Wellbore._
 
 - **"A Well Pressure Test Acquisition Station"**:_A Station is defined as a static point within the pass - where one or many tests can be tried out._
+    * It worth knowing that specific cases with two different gauges, at two different depths, contributing to the measurement at a single "stop" within the run - will be considered as a single depth. The Master gauge will be used as reference for the station depth - while the acquisition string setting will be captured in the measurement WPC (see below)
+
+| ![./Illustrations/10/LogPhases.PNG](./Illustrations/10/MultiSetting.PNG) |
+|:-------------------------------------------------------------------------------------------------:|
+|                  Overview of Complex Acquisition Setting - Acquisition Station @3665.84m          |
 
 #### 10.5.2.2 WellLogs Design
 ##### Generalities
