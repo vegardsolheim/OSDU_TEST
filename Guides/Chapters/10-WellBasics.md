@@ -294,8 +294,9 @@ Accomodating the acquisition schema - it's designed as follow:
     - An Array of PreTest - netsted under measurements - describing Index, StartTime & EndTime of each individual Pre-Test within the measurement.
     - An Array of Curve - describing the main information constituting the curve (Null Value, Discrete, Regular,...)
     
-**The schema support the following Relationships:  [1]Job > [1..N] Measurements > [0..N] PreTests**
-                                                            **>  [1..N] Curves**
+**The schema support the following Relationships:**
+**[1]Job > [1..N] Measurements > [0..N] PreTests**
+**      > [1..N] Curves**
                                                             
 ##### Illustrating the implementation using Volve 15_9-F-1 Dataset
 
