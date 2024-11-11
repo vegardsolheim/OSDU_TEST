@@ -212,6 +212,42 @@ The Image below shows the way the WellPressureTestAcquisitionJob json file shoul
 |:-------------------------------------------------------------------------------------------------:|
 |    Excel Example of attributes to be filled up into the JSON payload - accomodateing 15_9-F-1 Dataset              |
 
+This shows the following information (**From Information above**) to be used (and derived to accomodate OSDU syntax) to create the JSON Payload
+- **JOB**
+    - ServiceCompanyID: **BakerHughues**
+    - JobStartDate: **18/08/2013**
+    - JobStartDate: **19/08/2013**
+    - WellboreID: **osdu:master-data--Wellbore;WB456123**
+    - ContractingCompanyID: **Statoil**
+    - ReferencePressureInterpretationLogID: _ToBeFilledUp At the End of the Processing Phase_
+    - **RUN 1**
+        - InstalledProbeTypeIDs: **[{TestTrak}]**
+        - InstalledGaugeTypeIDs: **[{"DD_PRESS"}; {"DD_VOL"}; {"TEMP"}]**
+        - ConveyanceMethodIDs: **MWD**
+        - ToolStringDescription: **TTK**
+        - PressureCategoryType: **FormationPressure**
+        - RunNumber: **1**
+        - RunName: **4**
+        - ToolNameID; **TESTRAK PresTests**
+        - VerticalMeasurement: **AnyVerticalReference - either point on parentWellbore OR detailed CRS here**
+        - **STATION 1**
+            - StationNumber: **1**
+            - PressurePointMeasuredDepth: **3462.6**
+        - **STATION 2**
+            - StationNumber: **2**
+            - PressurePointMeasuredDepth: **3451.9**
+        - **STATION 3**
+            - StationNumber: **3**
+            - PressurePointMeasuredDepth: **3360.8**
+        - **STATION 4**
+            - StationNumber: **4**
+            - PressurePointMeasuredDepth: **3337.2**
+        - **STATION 5**
+            - StationNumber: **5**
+            - PressurePointMeasuredDepth: **3332.4**
+        - **STATION 6**
+            - StationNumber: **6**
+            - PressurePointMeasuredDepth: **3320.8**
 
 ##### Schema Simplification (inclding AbstractProject).
 Some schema simplifications has been applied - and can be seen on the final JSON schemas - among which we can quote the following.
