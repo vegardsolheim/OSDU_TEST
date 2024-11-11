@@ -314,6 +314,8 @@ Those two elements can be seen below:
 
 ##### Schema Usage - Specific Case of Multi-Gauge/Multi-Depth at a signle Station Management
 
+##### Schema Updates
+
 ##### Worked Example
 A Detailed work example (JSON payload) accomodating the overall tunings (abstractions, minor updates,...) for version 1.0.0 is accessible [LINK TO WORKED EXAMPLE]()
 
