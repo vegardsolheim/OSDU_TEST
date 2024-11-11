@@ -53,7 +53,7 @@ This will involve 2 new schemas and 2 previously existing ones.
 
 This can be summarized as below
 
-| ![WPTPhases.PNG](./Illustrations/10/ProcessingWPT.PNG) |
+| ![WPTPhases.PNG](./Illustrations/10/WPT/ProcessingWPT.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
 |                  Basic Well Pressure Test Workflow and related involved OSDU entities             |
 
@@ -79,7 +79,7 @@ Multiple **"Measurements"** (with different orientations/Azimuths) can be made a
 
 The diagram describes those concepts:
 
-| ![WPTPhases.PNG](./Illustrations/10/WPTPhases.PNG) |
+| ![WPTPhases.PNG](./Illustrations/10/WPT/WPTPhases.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
 |                  Overview of Acquisition Phases while acquiring Well Pressure Tests               |
 
@@ -96,7 +96,7 @@ The Acquisition String can change between two different runs - and at each stati
 - **"A Well Pressure Test Acquisition Station"**:_A Station is defined as a static point within the pass - where one or many tests can be tried out._
     * It worth knowing that specific cases with two different gauges, at two different depths, contributing to the measurement at a single "stop" within the run - will be considered as a single depth. The Master gauge will be used as reference for the station depth - while the acquisition string setting will be captured in the measurement WPC (see below)
 
-| ![./Illustrations/10/LogPhases.PNG](./Illustrations/10/MultiSetting.PNG) |
+| ![LogPhases.PNG](./Illustrations/10/WPT/MultiSetting.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
 |                  Overview of Complex Acquisition Setting - Acquisition Station @3665.84m          |
 
@@ -107,7 +107,7 @@ The events of a well logging project including the mobilising of resources (fina
 
 The tools **Run** in the hole for the purpose of acquiring well logging measurements. A log run may consist of one or many log **Passes** - which can be defined as an independent, unitary delivery of data/measurements acquired during a log run, typically a set of measurements and derived properties, all sharing one common time and/or depth reference, e.g. a "well log delivery".
 
-| ![./Illustrations/10/LogPhases.PNG](./Illustrations/10/LogPhases.PNG) |
+| ![LogPhases.PNG](./Illustrations/10/WPT/LogPhases.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
 |                  Overview of Acquisition Phases while acquiring WellLogs                          |
 
@@ -148,7 +148,7 @@ More precisely, in the case of an MWD/LWD logging operation a run is initiated w
             - A Summary File Created using LAS standard [Here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_1-6_INF_1.ASC),
             - A Final Report [Here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_REPORT_1.PDF)
         
-| ![./Illustrations/10/ComparisonsPhases.PNG](./Illustrations/10/ComparisonsPhases.PNG) |
+| ![ComparisonsPhases.PNG](./Illustrations/10/WPT/ComparisonsPhases.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
 |    Main Conceptual Differences in "Phasing Acquisition" between Well Pressure Tests Acquisition & Well Logs Acquistions    |
 
@@ -159,7 +159,7 @@ More precisely, in the case of an MWD/LWD logging operation a run is initiated w
     + **A WellLog Curve stands along the borehole trajectory**
     + **A Well Pressure Test Curve stands orthogonoally to the borehole trajectory**
 
-| ![./Illustrations/10/ComparisonsDATA.PNG](./Illustrations/10/ComparisonsDATA.PNG) |
+| ![ComparisonsDATA.PNG](./Illustrations/10/WPT/ComparisonsDATA.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
 |    Main Dimensional Differences between Well Pressure Tests Acquisition & Well Logs Acquistions    |
 
@@ -191,7 +191,7 @@ According to the description above, the Acquisition parameter of a Well Pressure
 
 The main Summary Las File is displayed below
 
-| ![./Illustrations/10/RunRawAggregation.PNG](./Illustrations/10/RunRawAggregation.PNG) |
+| ![RunRawAggregation.PNG](./Illustrations/10/WPT/RunRawAggregation.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
 |    Main Dimensional Differences between Well Pressure Tests Acquisition & Well Logs Acquistions    |
 ##### Schema Usage
