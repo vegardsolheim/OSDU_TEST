@@ -495,6 +495,8 @@ DDMS internal types can be based on
 
 This optional documentation is provided in the array `AuthorityToContentTypes[]`.
 
+Please refer to a [worked example as well](../../Examples/WorkedExamples/Capabilities/README.md).
+
 ## 2.5 Work Product
 
 A work product is a set of work product components brought together to the data platform for ingestion. This set may
