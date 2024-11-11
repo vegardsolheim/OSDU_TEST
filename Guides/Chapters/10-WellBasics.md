@@ -306,6 +306,10 @@ Some information related to the Pre-Tests are also shared in the Final Report.
 
 Those two elements can be seen below:
 
+| ![RawMeasurementMateirals.PNG](./Illustrations/10/WPT/RawMeasurementMateirals.PNG) |
+|:-------------------------------------------------------------------------------------------------:|
+|                  Overview of both Station #3 recording LAS File and its report's counterpart      |
+
 ##### Schema Usage
 
 ##### Schema Usage - Specific Case of Multi-Gauge/Multi-Depth at a signle Station Management
