@@ -151,7 +151,7 @@ More precisely, in the case of an MWD/LWD logging operation a run is initiated w
         * (_Despite we may have multiple stations recorded in a single dataset file_)
         * A Typical Exemple can be seen from Volve Dataset [Here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/tree/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1)
             - This is a subset of a Multiwellbores-MultiRuns Campaign.
-            - 6 Different Stations - with their individual raw LAS files [1], [2], [3], [4](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_6.LAS), [5](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_5.LAS), [6](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_6.LAS)
+            - 6 Different Stations - with their individual raw LAS files [1](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_1.LAS), [2](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_2.LAS), [3](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_3.LAS), [4](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_4.LAS), [5](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_5.LAS), [6](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_6.LAS)
             - A Summary File Created using LAS standard [Here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_1-6_INF_1.ASC),
             - A Final Report [Here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_REPORT_1.PDF)
         
@@ -259,7 +259,7 @@ This shows the following information (**From Information above**) to be used (an
 ##### Schema Simplification (inclding AbstractProject).
 Some schema simplifications has been applied - and can be seen on the final JSON schemas - among which we can quote the following.
 
-** At the JOB level**
+**At the JOB level**
 - The WellPressureAcquisitionJob is - de facto - an activity from the type project. The schema has been updated to integrate the AbstractProject - implying:
     * Using of "Purpose" attribute (instead of identified Objective)
     * Using of "ProjectBeginDate" attribute (instead of identified JobStartDate)
@@ -270,22 +270,49 @@ Some schema simplifications has been applied - and can be seen on the final JSON
 - The ID of resulting WellLog has been renamed "ReferencePressureProcessedLogID" to accomodate the semantic updates from interpretation to processing of the resulting derivative values recording WellLog.
 - In order to give flexibility in capturing the prognosed elements used to define the acquisition setting - the "PrognosedMarkerSetID" has been renamed "PrognosedInterpretationSetID" to allow both Markers and Intervals.
 
-** At the RUN level**
+**At the RUN level**
 - RunNumber has been changed to RunIdentifier (gives the flexibility of using GUUID)
 - RunEndDate has been added.
 - A Reference Point for Vertical Measurements has been added.
 - An identifier to the Assembly the run has been going through has been added.
 
-** At the STATION level**
+**At the STATION level**
 - As for the Job - the PrognosedMarkerName has been switched to PrognosedInterpretationName
 - As for the Run - the StationNumber has been updated to StationIdentifier
+
 ##### Worked Example
 A Detailed work example (JSON payload) accomodating the overall tunings (abstractions, minor updates,...) for version 1.0.0 is accessible [Here: ADD LINK TO WORKED EXAMPLE]()
 
 ##### TO BE CREATED : Complex Case with complete 15_9 campaign
 
 ### 10.5.4 Well Pressure Test Raw Measurement - Work-Product-Component
-[LINK TO WORKED EXAMPLE]()
+##### General Introduction
+The schema aims at indexing Raw Measurements - where we know we have a single LAS file being recorded at each individual Station.
+Accomodating the acquisition schema - it's designed as follow:
+    - The main recording description - capturing first of all required informations to map to the releavant acquisition station (Job ID, Run Identifier and Station Identifier) + specific information specific to the station (Tool Geometry, Dates,....
+    - An Array of Measurements - Each Individual Measurement describing the parameter related to the recording probe and gauge identifier and depths + References for Vertical Measurements - and a couple of related informations (validity,....)
+    - An Array of PreTest - netsted under measurements - describing Index, StartTime & EndTime of each individual Pre-Test within the measurement.
+    - An Array of Curve - describing the main information constituting the curve (Null Value, Discrete, Regular,...)
+    
+**The schema support the following Relationships:  [1]Job > [1..N] Measurements > [0..N] PreTests**
+                                                            **>  [1..N] Curves**
+                                                            
+##### Illustrating the implementation using Volve 15_9-F-1 Dataset
+
+At this stage - we'll focus on the Station #3 related WPC.
+The Measurement is decribed in this LAS file [Station 3](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_3.LAS)
+Some information related to the Pre-Tests are also shared in the Final Report.
+
+Those two elements can be seen below:
+
+##### Schema Usage
+
+##### Schema Usage - Specific Case of Multi-Gauge/Multi-Depth at a signle Station Management
+
+##### Worked Example
+A Detailed work example (JSON payload) accomodating the overall tunings (abstractions, minor updates,...) for version 1.0.0 is accessible [LINK TO WORKED EXAMPLE]()
+
+
 ### 10.5.3 Well Pressure Test Processed WellLog - Work-Product Component
 [LINK TO WORKED EXAMPLE]()
 
