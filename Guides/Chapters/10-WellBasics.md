@@ -181,9 +181,9 @@ More precisely, in the case of an MWD/LWD logging operation a run is initiated w
 ### 10.5.3 Well Pressure Test Acquisition - Master-Data
 ##### General Introduction
 According to the description above, the Acquisition parameter of a Well Pressure Test Survey will be captured in a specific schema (called WellPressureTestAcquisitionJob) and which is splitted in 3 different level:
-    - The Job itself - capturing a set of general information about the job itself
-    - An array of Runs - capturing general informations about each run & describing the complete set of installed equipments, 
-    - An array of Stations - capturing general informations about each station & describing depth and prognosed objectives.
+- The Job itself - capturing a set of general information about the job itself
+- An array of Runs - capturing general informations about each run & describing the complete set of installed equipments, 
+- An array of Stations - capturing general informations about each station & describing depth and prognosed objectives.
 
 **The schema support the following Relationships:  [1]Job > [1..N] Runs > [1..N] Stations.**
 
@@ -289,10 +289,10 @@ A Detailed work example (JSON payload) accomodating the overall tunings (abstrac
 ##### General Introduction
 The schema aims at indexing Raw Measurements - where we know we have a single LAS file being recorded at each individual Station.
 Accomodating the acquisition schema - it's designed as follow:
-    - The main recording description - capturing first of all required informations to map to the releavant acquisition station (Job ID, Run Identifier and Station Identifier) + specific information specific to the station (Tool Geometry, Dates,....
-    - An Array of Measurements - Each Individual Measurement describing the parameter related to the recording probe and gauge identifier and depths + References for Vertical Measurements - and a couple of related informations (validity,....)
-    - An Array of PreTest - netsted under measurements - describing Index, StartTime & EndTime of each individual Pre-Test within the measurement.
-    - An Array of Curve - describing the main information constituting the curve (Null Value, Discrete, Regular,...)
+- The main recording description - capturing first of all required informations to map to the releavant acquisition station (Job ID, Run Identifier and Station Identifier) + specific information specific to the station (Tool Geometry, Dates,....
+- An Array of Measurements - Each Individual Measurement describing the parameter related to the recording probe and gauge identifier and depths + References for Vertical Measurements - and a couple of related informations (validity,....)
+- An Array of PreTest - netsted under measurements - describing Index, StartTime & EndTime of each individual Pre-Test within the measurement.
+- An Array of Curve - describing the main information constituting the curve (Null Value, Discrete, Regular,...)
     
 **The schema support the following Relationships:**<br>
 **[1]Job > [1..N] Measurements > [0..N] PreTests**<br>
