@@ -142,10 +142,11 @@ More precisely, in the case of an MWD/LWD logging operation a run is initiated w
         * Multiplpe measurements....
         * ...made at a unique depth
         * (_Despite we may have multiple stations recorded in a single dataset file_)
-        * A Typical Exemple can be seen from Volve Dataset [Here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/tree/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-5)
-            - 8 Different Stations - with their individual raw LAS files [1](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-5/FM_PRESS_RAW_RUN5_MWD_1.LAS), [2](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-5/FM_PRESS_RAW_RUN5_MWD_2.LAS), [3](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-5/FM_PRESS_RAW_RUN5_MWD_3.LAS), [4](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-5/FM_PRESS_RAW_RUN5_MWD_4.LAS), [5](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-5/FM_PRESS_RAW_RUN5_MWD_5.LAS), [6](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-5/FM_PRESS_RAW_RUN5_MWD_6.LAS), [7](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-5/FM_PRESS_RAW_RUN5_MWD_7.LAS), [8](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-5/FM_PRESS_RAW_RUN5_MWD_8.LAS)
-            - A Summary File Created using LAS standard [Here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-5/FM_PRESS_RAW_RUN5_MWD_1-8_INF_1.ASC)
-            - A Final Report [Here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-5/FM_PRESS_MWD_REPORT_1.PDF)
+        * A Typical Exemple can be seen from Volve Dataset [Here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/tree/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1)
+            - This is a subset of a Multiwellbores-MultiRuns Campaign.
+            - 6 Different Stations - with their individual raw LAS files [1], [2], [3], [4](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_6.LAS), [5](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_5.LAS), [6](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_6.LAS)
+            - A Summary File Created using LAS standard [Here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_1-6_INF_1.ASC),
+            - A Final Report [Here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/blob/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1/FM_PRESS_RAW_RUN4_MWD_REPORT_1.PDF)
         
 | ![./Illustrations/10/ComparisonsPhases.PNG](./Illustrations/10/ComparisonsPhases.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
@@ -171,8 +172,38 @@ More precisely, in the case of an MWD/LWD logging operation a run is initiated w
 
 
 ### 10.5.3 Well Pressure Test Acquisition - Master-Data
+##### General Introduction
+According to the description above, the Acquisition parameter of a Well Pressure Test Survey will be captured in a specific schema (called WellPressureTestAcquisitionJob) and which is splitted in 3 different level:
+    - The Job itself - capturing a set of general information about the job itself
+    - An array of Runs - capturing general informations about each run & describing the complete set of installed equipments, 
+    - An array of Stations - capturing general informations about each station & describing depth and prognosed objectives.
 
-[LINK TO WORKED EXAMPLE]()
+**The schema support the following Relationships:  [1]Job > [1..N] Runs > [1..N] Stations.**
+
+##### Illustrating the implementation using Volve 15_9-F-1 Dataset
+
+- The following will gives you an illustration of usage - based on the Open Test Volve Dataset [15_9-F-5](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/well-delivery/docs/-/tree/master/Design%20Documents/WellLogExtensions/Volve_WellLog_examples/formation_pressure/Formation_Pressure_Raw_Time_Depth/15_9-F-1) which has 6 different stations
+
+- **This Dataset is a subset of a broader, multi-wellbores and multi-run campaign. OSDU schemas are design for mono-wellbore campaign - which implies the following assumptions:**
+    - Each Wellbore Subset of the campaign will be considered as an individual acquisition (here we'll consider 15_9-F-1 as an individual acquisition from a signle run)
+    - We could oterhwise capture 15_9 as the complete acquisition - and each tested wellbore as a run (see future worked example)
+- **A a summary - the basic illustration below shows the usage of 15_9-F-1 as an individual campaign with a single run**
+
+The main Summary Las File is displayed below
+
+| ![./Illustrations/10/RunRawAggregation.PNG](./Illustrations/10/RunRawAggregation.PNG) |
+|:-------------------------------------------------------------------------------------------------:|
+|    Main Dimensional Differences between Well Pressure Tests Acquisition & Well Logs Acquistions    |
+##### Schema Usage
+
+##### Schema Simplification using AbstractActivityProject.
+
+
+##### Worked Example
+A Detailed work example (JSON payload) accomodating the overall tunings (abstractions, minor updates,...) for version 1.0.0 is accessible [Here: ADD LINK TO WORKED EXAMPLE]()
+
+##### TO BE CREATED : Complex Case with complete 15_9 campaign
+
 ### 10.5.4 Well Pressure Test Raw Measurement - Work-Product-Component
 [LINK TO WORKED EXAMPLE]()
 ### 10.5.3 Well Pressure Test Processed WellLog - Work-Product Component
