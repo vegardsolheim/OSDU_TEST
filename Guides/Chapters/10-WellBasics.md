@@ -311,6 +311,16 @@ Those two elements can be seen below:
 |                  Overview of both Station #3 recording LAS File and its report's counterpart      |
 
 ##### Schema Usage
+The Image below shows the way the WellPressureTestAcquisitionJob json file should be filled up to create the ingestion manifest (please note that small updates has been applied after this picture - see next section).
+
+| ![MeasruementUsageUPd.PNG](./Illustrations/10/WPT/MeasruementUsageUPd.PNG) |
+|:-------------------------------------------------------------------------------------------------:|
+|    Excel Example of attributes to be filled up into the JSON payload - accomodateing 15_9-F-1 Dataset              |
+
+This shows the following information (**From Information above**) to be used (and derived to accomodate OSDU syntax) to create the JSON Payload
+
+- **TO BE RESTARTED FROM HERE**
+
 
 ##### Schema Usage - Specific Case of Multi-Gauge/Multi-Depth at a signle Station Management
 
