@@ -313,7 +313,7 @@ Those two elements can be seen below:
 ##### Schema Usage
 The Image below shows the way the WellPressureTestAcquisitionJob json file should be filled up to create the ingestion manifest (please note that small updates has been applied after this picture - see next section).
 
-| ![MeasruementUsageUPd.PNG](./Illustrations/10/WPT/MeasruementUsageUPd.PNG) |
+| ![MeasruementUsageUPd.png](./Illustrations/10/WPT/MeasruementUsageUPd.png) |
 |:-------------------------------------------------------------------------------------------------:|
 |    Excel Example of attributes to be filled up into the JSON payload - accomodateing 15_9-F-1 Dataset              |
 
