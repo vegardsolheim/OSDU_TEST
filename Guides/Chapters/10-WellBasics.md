@@ -9,7 +9,7 @@ This is a placeholder for a more detailed introduction into the Well and Wellbor
 please refer to the following worked examples:
 1. [Well, Wellbore, Trajectory](../../Examples/WorkedExamples/WellboreTrajectory)
 
-## 10.2WellLog
+## 10.2 WellLog
 This is a placeholder for a more detailed introduction into the Well and Wellbore related schemas. For the time being,
 please refer to the following worked examples:
 2. [WellLog](../../Examples/WorkedExamples/WellLog)
@@ -433,20 +433,71 @@ Some schema simplifications has been applied - and can be seen on the final JSON
 - The notions of Primary & Secondary Products has been removed - in favor of referring to the parent Well & Wellbore - already capturing the information.
 - The processed measurement (EndBuildUpPressure & RadialMobility) have been taken out - will be captured in the processed welllog.
 - PressureTestEndDate & Duration has been taken out.
+- The Curve array has been promoted here from Measurement level.
+
 **At the MEASURMENT level**
 - The ActiveGaugeID has been moved up there from CurveDescription.
 - The boolean "IsTestValid" has been updated to "TestReliabilityID" - capturing a relationship to a reference object.
 - The boolean "HasPreTest" has been removed - presence/absence of records in the PreTest array is acting as boolean de facto.
+- The Curve array as been promoted upward
+
 **At the CURVE level**
-- **TO BE RESTARTED HERE**
+- The curve level has been simplied from "settings" information - ActiveGaugeID and ActiveGaugeMD - upscaled at measurmeent level.
 
 ##### Worked Example
+
 A Detailed work example (JSON payload) accomodating the overall tunings (abstractions, minor updates,...) for version 1.0.0 is accessible [LINK TO WORKED EXAMPLE]()
 
 
 ### 10.5.3 Well Pressure Test Processed WellLog - Work-Product Component
-[LINK TO WORKED EXAMPLE]()
+##### General Process
+After Processing - Tests Selection & Computations - a set of discrete curves can be computed, such as:
+- End Build-Up Pressure
+- Radial Mobility
+- 60 Second Slopes,....
 
+Those curves are recorded as "Pressure vs. Depth" and not "vs. time" anymore - they will be stored in a "traditional" WellLog (some reference data still needs to be updated to enable this properly).
+
+**This Resulting WellLog - once created - will gets an OSDU id - which must be referred on the AcquisitionMasterData - within the "ReferencePressureInterpretationLogID" attribute.**
+
+##### Schema Usage
+1) The WellLog will have to be created following the regular usage (see here [WellLog](../../Examples/WorkedExamples/WellLog)) - considering some updated reference data such as:
+- WellLogClass
+- CurveMainFamily
+- CurveFamily
+-...
+
+| ![ResultingWellLog.PNG](./Illustrations/10/WPT/ResultingWellLog.PNG) |
+|:-------------------------------------------------------------------------------------------------:|
+|                  Overview of the processed LAS File showing the resulting WellLog for 15_9-F-1    |
+
+2) Once created - we must update the Acquisition Master Data as follow:
+
+| ![UpdateAcquisition.PNG](./Illustrations/10/WPT/UpdateAcquisition.PNG) |
+|:-------------------------------------------------------------------------------------------------:|
+|                  Update of Acquisition Job to capture Processed Log Identifier                    |
+
+
+##### Content Management - DDMS Usage
+In order to properly tie each station of the resulting WellLog to its corresponding raw measurement - we recommend to add a string curve in the WellLog Content where we'll capture for each station either:
+- The Raw Measurement WPC id
+OR - the combination of:
+- Run Identifier
+- Station Identifier
+
+As described below - based on AkerBP Worked Example
+
+| ![RefInContent.PNG](./Illustrations/10/WPT/RefInContent.PNG) |
+|:-------------------------------------------------------------------------------------------------:|
+|                  Update of Acquisition Job to capture Processed Log Identifier                    |
+
+##### Worked Example
+
+A Detailed work example (JSON payload) accomodating the overall tunings (abstractions, minor updates,...) for version 1.0.0 is accessible [LINK TO WORKED EXAMPLE]()
+
+### 10.5.4 Final Report Document - Work-Product Component
+
+[LINK TO WORKED EXAMPLE]()
 ---
 
 ## Links
