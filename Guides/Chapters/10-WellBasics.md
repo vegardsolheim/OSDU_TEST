@@ -281,7 +281,8 @@ Some schema simplifications has been applied - and can be seen on the final JSON
 - As for the Run - the StationNumber has been updated to StationIdentifier
 
 ##### Worked Example
-A Detailed work example (JSON payload) accomodating the overall tunings (abstractions, minor updates,...) for version 1.0.0 is accessible [Here: ADD LINK TO WORKED EXAMPLE]()
+A Detailed work example (JSON payload) accomodating the overall tunings (abstractions, minor updates,...) for version 1.0.0 is accessible
+[Here](../../Examples/WorkedExamples/WellPressureTest/README.md)
 
 ##### TO BE CREATED : Complex Case with complete 15_9 campaign
 
