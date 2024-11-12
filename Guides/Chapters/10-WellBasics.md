@@ -319,6 +319,70 @@ The Image below shows the way the WellPressureTestAcquisitionJob json file shoul
 
 This shows the following information (**From Information above**) to be used (and derived to accomodate OSDU syntax) to create the JSON Payload
 
+
+- **MEASUREMENT**
+    - WellPressureTestAcquisitionJobID: **osdu:master-data--WellPressureTestAcquisitionJob:GUID** -_Capturing the OSDU identifier of the Acquisition job_
+    - WellPressureTestAcquisitionRunNb: **1** -_Capturing the identifier of the Run in the acquisition Job._
+    - IsTestSuccess: **Yes**
+    - AcquisitionStringToolFace: **81.2** -_Capturing the angle of rotation of the acquisition string compared to the drilling rig_
+    - PressureTestStartDate: **2013-08-18::23:03:51** -_Capturing the actual start time of the measurement indexed in the WPC_
+    - PressureTestEndDate: **2013-08-18::23:13:25**
+    - PressureTestDuration: **00:09:34**
+    - **MEASURMENT**
+        - WellPressureTestAcquisitionStationNb: **3** -_Capturing the identifier of the Station in the acquisition Job.Run_
+        - IsStationary: **Yes** -_Aiming at capturing the differences between nominal tests from cases when the acquisition string is moving over the borehole_
+        - PressureTestMeasuredDepth: **3360.8** _Actual Measured Depth from Master Gauge - mono gauge & stationary cases_
+        - PressureTestTopMeasuredDepth: EMPTY _Used when capturing multi-gauges at multiple depth OR for non stationary measurements_
+        - PressureTestBottomMeasuredDepth: EMPTY _Used when capturing multi-gauges at multiple depth OR for non stationary measurements_
+        - TestNumber: **3** _Test Number in the acquisition job... Different from station number when failed tests have happened and stations have to be tested multiple time._
+        - ActiveProbeTypeIDs: **[{TestTrak}]** _Capturing ONLY the active probe - in the overall array of installed ones._
+        - DetailedTestType: **osdu:reference-data--DetailedWellPressureTestType:"Low Mobility"** - _Identifier of the reference data reflecting the detailed test run - beyond FormationTest,..._
+        - HasPreTest: **Y** _Capturing the fact this test has some pretest (see report)._
+         - **PRETEST 1**
+            - PreTestNumber: **1**
+            - PreTestStartTime: **0:0:0:050** _Time, in the Pressure vs. Time curve, of the beginning of the pretest._
+            - PreTestEndTime: **0:0:0:200** _Time, in the Pressure vs. Time curve, of the beginning of the pretest._
+         - **PRETEST 2**
+            - PreTestNumber: **2**
+            - PreTestStartTime: **0:0:0:210** _Time, in the Pressure vs. Time curve, of the beginning of the pretest._
+            - PreTestEndTime: **0:0:0:475** _Time, in the Pressure vs. Time curve, of the beginning of the pretest._
+        - **PRETEST 3**
+            - PreTestNumber: **3**
+            - PreTestStartTime: **0:0:0:500** _Time, in the Pressure vs. Time curve, of the beginning of the pretest._
+            - PreTestEndTime: **0:0:0:550** _Time, in the Pressure vs. Time curve, of the beginning of the pretest._
+
+
+            - PressurePointMeasuredDepth: **3462.6**       
+
+
+        - InstalledProbeTypeIDs: **[{TestTrak}]**
+        - InstalledGaugeTypeIDs: **[{"DD_PRESS"}; {"DD_VOL"}; {"TEMP"}]**
+        - ConveyanceMethodIDs: **MWD**
+        - ToolStringDescription: **TTK**
+        - PressureCategoryType: **FormationPressure**
+        - RunNumber: **1**
+        - RunName: **4**
+        - ToolNameID; **TESTRAK PresTests**
+        - VerticalMeasurement: **AnyVerticalReference - either point on parentWellbore OR detailed CRS here**
+        - **STATION 1**
+            - StationNumber: **1**
+            - PressurePointMeasuredDepth: **3462.6**
+        - **STATION 2**
+            - StationNumber: **2**
+            - PressurePointMeasuredDepth: **3451.9**
+        - **STATION 3**
+            - StationNumber: **3**
+            - PressurePointMeasuredDepth: **3360.8**
+        - **STATION 4**
+            - StationNumber: **4**
+            - PressurePointMeasuredDepth: **3337.2**
+        - **STATION 5**
+            - StationNumber: **5**
+            - PressurePointMeasuredDepth: **3332.4**
+        - **STATION 6**
+            - StationNumber: **6**
+            - PressurePointMeasuredDepth: **3320.8**
+
 - **TO BE RESTARTED FROM HERE**
 
 
