@@ -321,7 +321,7 @@ The Image below shows the way the WellPressureTestAcquisitionJob json file shoul
 This shows the following information (**From Information above**) to be used (and derived to accomodate OSDU syntax) to create the JSON Payload
 
 
-- **MEASUREMENT**
+- **MEASUREMENT WPC**
     - WellPressureTestAcquisitionJobID: **osdu:master-data--WellPressureTestAcquisitionJob:GUID** -_Capturing the OSDU identifier of the Acquisition job_
     - WellPressureTestAcquisitionRunNb: **1** -_Capturing the identifier of the Run in the acquisition Job._
     - IsTestSuccess: **Yes**
@@ -329,7 +329,7 @@ This shows the following information (**From Information above**) to be used (an
     - PressureTestStartDate: **2013-08-18::23:03:51** -_Capturing the actual start time of the measurement indexed in the WPC_
     - PressureTestEndDate: **2013-08-18::23:13:25**
     - PressureTestDuration: **00:09:34**
-    - **MEASURMENT**
+    - **MEASURMENT 1**
         - WellPressureTestAcquisitionStationNb: **3** -_Capturing the identifier of the Station in the acquisition Job.Run_
         - IsStationary: **Yes** -_Aiming at capturing the differences between nominal tests from cases when the acquisition string is moving over the borehole_
         - PressureTestMeasuredDepth: **3360.8** _Actual Measured Depth from Master Gauge - mono gauge & stationary cases_
@@ -406,6 +406,22 @@ Which gives the following:
 |:-------------------------------------------------------------------------------------------------:|
 |                  Overview of Complex Acquisition Setting - Implementation in WPC         |
 
+In that case - the key elements to look at are:
+- **MEASUREMENT WPC**
+    - **MEASURMENT1**
+        - WellPressureTestAcquisitionStationNb: **2** -_Unique Station for the whole WPC_
+        - PressureTestMeasuredDepth: **3665.84** _Actual Measured Depth from Master Gauge_
+        - IsStationary: **N** _Flagged as yes in the screenshot - as a typo_
+        - PressureTestTopMeasuredDepth: **3665.21** _Top Depth of the master gauge_
+        - PressureTestBottomMeasuredDepth: **3666.22** _Bottom Depth of the master gauge
+        - ActiveProbeTypeID: **PAQP** _Identifier of the master active probe in the installed probes array_
+    - **MEASURMENT2**
+        - WellPressureTestAcquisitionStationNb: **2** -_Unique Station for the whole WPC - **same as above**_
+        - PressureTestMeasuredDepth: **3663.84** _Actual Measured Depth from Auxiliary Gauge_
+        - IsStationary: **Y** 
+        - ActiveProbeTypeID: **PQQP1** _Identifier of the active auxyliary probe in the installed probes array_
+    - **CURVE1 to 5** _Description of the curves recorded by Probe PAQP
+    - **CURVE6 to 8** _Description of the curves recorded by Auxiliary Probe PQQP1
 
 ##### Schema Updates
 
