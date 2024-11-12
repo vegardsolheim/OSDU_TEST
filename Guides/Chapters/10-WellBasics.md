@@ -424,6 +424,21 @@ In that case - the key elements to look at are:
     - **CURVE6 to 8** _Description of the curves recorded by Auxiliary Probe PQQP1
 
 ##### Schema Updates
+Some schema simplifications has been applied - and can be seen on the final JSON schemas - among which we can quote the following.
+
+**At the WPC level**
+- The notion of "FlowDescription" has been postponed to later developments
+- The "RunNumber" attribute has been switched to "RunIdentifier" confirming to the change in the acquisition job.
+- The "IsTestSucces" has been deferred to Measurement - and updated (see below).
+- The notions of Primary & Secondary Products has been removed - in favor of referring to the parent Well & Wellbore - already capturing the information.
+- The processed measurement (EndBuildUpPressure & RadialMobility) have been taken out - will be captured in the processed welllog.
+- PressureTestEndDate & Duration has been taken out.
+**At the MEASURMENT level**
+- The ActiveGaugeID has been moved up there from CurveDescription.
+- The boolean "IsTestValid" has been updated to "TestReliabilityID" - capturing a relationship to a reference object.
+- The boolean "HasPreTest" has been removed - presence/absence of records in the PreTest array is acting as boolean de facto.
+**At the CURVE level**
+- **TO BE RESTARTED HERE**
 
 ##### Worked Example
 A Detailed work example (JSON payload) accomodating the overall tunings (abstractions, minor updates,...) for version 1.0.0 is accessible [LINK TO WORKED EXAMPLE]()
