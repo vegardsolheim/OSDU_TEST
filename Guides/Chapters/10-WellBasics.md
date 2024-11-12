@@ -350,39 +350,19 @@ This shows the following information (**From Information above**) to be used (an
             - PreTestNumber: **3**
             - PreTestStartTime: **0:0:0:500** _Time, in the Pressure vs. Time curve, of the beginning of the pretest._
             - PreTestEndTime: **0:0:0:550** _Time, in the Pressure vs. Time curve, of the beginning of the pretest._
-
-
-            - PressurePointMeasuredDepth: **3462.6**       
-
-
-        - InstalledProbeTypeIDs: **[{TestTrak}]**
-        - InstalledGaugeTypeIDs: **[{"DD_PRESS"}; {"DD_VOL"}; {"TEMP"}]**
-        - ConveyanceMethodIDs: **MWD**
-        - ToolStringDescription: **TTK**
-        - PressureCategoryType: **FormationPressure**
-        - RunNumber: **1**
-        - RunName: **4**
-        - ToolNameID; **TESTRAK PresTests**
-        - VerticalMeasurement: **AnyVerticalReference - either point on parentWellbore OR detailed CRS here**
-        - **STATION 1**
-            - StationNumber: **1**
-            - PressurePointMeasuredDepth: **3462.6**
-        - **STATION 2**
-            - StationNumber: **2**
-            - PressurePointMeasuredDepth: **3451.9**
-        - **STATION 3**
-            - StationNumber: **3**
-            - PressurePointMeasuredDepth: **3360.8**
-        - **STATION 4**
-            - StationNumber: **4**
-            - PressurePointMeasuredDepth: **3337.2**
-        - **STATION 5**
-            - StationNumber: **5**
-            - PressurePointMeasuredDepth: **3332.4**
-        - **STATION 6**
-            - StationNumber: **6**
-            - PressurePointMeasuredDepth: **3320.8**
-
+    - **CURVE1**
+        - CurveID: **1** - _Index of the Curve in the Content Storage Curve array_.
+        - NullValue: **NULL** _Gives the Standard String used - in the content storage - to indicate there is no value at a given curve index_
+        - Interpolate:  **N** 
+        - TimeUnit:  **osdu:reference-data--UnitOfMeasure:".s"** - _Identifier of the reference data record giving the unit of time in the Pressure vs. Time curves._
+        - CurveUnit:  **osdu:reference-data--UnitOfMeasure:".s"** - _Identifier of the reference data record giving the unit of records in the Pressure vs. Time curves._
+        - Mnemonic:  **osdu:reference-data--PressureTestMnemonic:"TIME"** - _Identifier of the reference data record giving the mnemonic of the recording channel._
+        - NumberOfColumns:  **1** - _Allows complex curve records with multiple columns - when a tool is recording different informations OR when we aggregate different informations in the content storage._
+        - CurveSampleTypeID:  **osdu:reference-data--SampleType:"double"** - _Identifier of the reference data record giving the type of the recorded sample - such as double, integer, string,....._
+        - CurveDescription:  **TimeCurve** - _Free Text describing the recorded information in the curve._
+        - ActiveGaugeTypeID: **TIME** _Capturing ONLY the active gauge - in the overall array of installed ones._
+        - ActiveGaugeMeasuredDepth: **3360.8** _Capturing the actual measured depth of the active gauge._
+        
 - **TO BE RESTARTED FROM HERE**
 
 
