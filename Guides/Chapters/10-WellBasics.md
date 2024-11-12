@@ -331,7 +331,7 @@ This shows the following information (**From Information above**) to be used (an
     - PressureTestStartDate: **2013-08-18::23:03:51** -_Capturing the actual start time of the measurement indexed in the WPC_
     - PressureTestEndDate: **2013-08-18::23:13:25**
     - PressureTestDuration: **00:09:34**
-    - **MEASURMENT 1**
+    - **MEASUREMENT 1**
         - WellPressureTestAcquisitionStationNb: **3** -_Capturing the identifier of the Station in the acquisition Job.Run_
         - IsStationary: **Yes** -_Aiming at capturing the differences between nominal tests from cases when the acquisition string is moving over the borehole_
         - PressureTestMeasuredDepth: **3360.8** _Actual Measured Depth from Master Gauge - mono gauge & stationary cases_
@@ -410,14 +410,14 @@ Which gives the following:
 
 In that case - the key elements to look at are:
 - **MEASUREMENT WPC**
-    - **MEASURMENT1**
+    - **MEASUREMENT1**
         - WellPressureTestAcquisitionStationNb: **2** -_Unique Station for the whole WPC_
         - PressureTestMeasuredDepth: **3665.84** _Actual Measured Depth from Master Gauge_
         - IsStationary: **N** _Flagged as yes in the screenshot - as a typo_
         - PressureTestTopMeasuredDepth: **3665.21** _Top Depth of the master gauge_
         - PressureTestBottomMeasuredDepth: **3666.22** _Bottom Depth of the master gauge
         - ActiveProbeTypeID: **PAQP** _Identifier of the master active probe in the installed probes array_
-    - **MEASURMENT2**
+    - **MEASUREMENT2**
         - WellPressureTestAcquisitionStationNb: **2** -_Unique Station for the whole WPC - **same as above**_
         - PressureTestMeasuredDepth: **3663.84** _Actual Measured Depth from Auxiliary Gauge_
         - IsStationary: **Y** 
@@ -437,14 +437,14 @@ Some schema simplifications has been applied - and can be seen on the final JSON
 - PressureTestEndDate & Duration has been taken out.
 - The Curve array has been promoted here from Measurement level.
 
-**At the MEASURMENT level**
+**At the MEASUREMENT level**
 - The ActiveGaugeID has been moved up there from CurveDescription.
 - The boolean "IsTestValid" has been updated to "TestReliabilityID" - capturing a relationship to a reference object.
 - The boolean "HasPreTest" has been removed - presence/absence of records in the PreTest array is acting as boolean de facto.
 - The Curve array as been promoted upward
 
 **At the CURVE level**
-- The curve level has been simplied from "settings" information - ActiveGaugeID and ActiveGaugeMD - upscaled at measurmeent level.
+- The curve level has been simplied from "settings" information - ActiveGaugeID and ActiveGaugeMD - upscaled at measuremeent level.
 
 ##### Worked Example
 
