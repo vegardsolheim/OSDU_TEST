@@ -103,7 +103,7 @@ The Acquisition String can change between two different runs - and at each stati
 - **"A Well Pressure Test Acquisition Station"**:_A Station is defined as a static point within the pass - where one or many tests can be tried out._
     * It worth knowing that specific cases with two different gauges, at two different depths, contributing to the measurement at a single "stop" within the run - will be considered as a single depth. The Master gauge will be used as reference for the station depth - while the acquisition string setting will be captured in the measurement WPC (see below)
 
-| ![LogPhases.PNG](./Illustrations/10/WPT/MultiSetting.PNG) |
+| ![MultiSetting.PNG](./Illustrations/10/WPT/MultiSetting.PNG) |
 |:-------------------------------------------------------------------------------------------------:|
 |                  Overview of Complex Acquisition Setting - Acquisition Station @3665.84m          |
 
@@ -285,6 +285,7 @@ A Detailed work example (JSON payload) accomodating the overall tunings (abstrac
 
 ##### TO BE CREATED : Complex Case with complete 15_9 campaign
 
+
 ### 10.5.4 Well Pressure Test Raw Measurement - Work-Product-Component
 ##### General Introduction
 The schema aims at indexing Raw Measurements - where we know we have a single LAS file being recorded at each individual Station.
@@ -382,6 +383,29 @@ This shows the following information (**From Information above**) to be used (an
         - .....
 
 ##### Schema Usage - Specific Case of Multi-Gauge/Multi-Depth at a signle Station Management
+In the specific case mentioned above - of a single station with mutliple gauges at different depths - reminder below:
+
+| ![MultiSetting.PNG](./Illustrations/10/WPT/MultiSetting.PNG) |
+|:-------------------------------------------------------------------------------------------------:|
+|                  Overview of Complex Acquisition Setting - Acquisition Station @3665.84m          |
+
+In that case we have:
+- One probe PAQP - stopped @ 3665.84 m of measured depth - considered as Master
+- One probe PQQP1 - stopped @ 3663.84 m of measured depth.
+
+The WPC will be built with:
+- Identifier of a station #2 - itself referenced at 3665.84m
+- 2 Measurements - on per probe
+    - One for the PAQP - at a measured depth of 3665.84 m (with intervals - as it moves during the recording)
+    - One for the PQQP1 - at a measured depth of 3663.84 m - which is static
+- A single array of curve - describing in the right order - the recording of each individual sequence in the curves array.
+
+Which gives the following:
+
+| ![MultiSettingWPCUsage.PNG](./Illustrations/10/WPT/MultiSettingWPCUsage.PNG) |
+|:-------------------------------------------------------------------------------------------------:|
+|                  Overview of Complex Acquisition Setting - Implementation in WPC         |
+
 
 ##### Schema Updates
 
