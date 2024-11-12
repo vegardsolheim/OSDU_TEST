@@ -496,8 +496,8 @@ As described below - based on AkerBP Worked Example
 A Detailed work example (JSON payload) accomodating the overall tunings (abstractions, minor updates,...) for version 1.0.0 is accessible [LINK TO WORKED EXAMPLE]()
 
 ### 10.5.4 Final Report Document - Work-Product Component
+The final report will be stored using a Document WPC - according to the relevant taxonomy - see dedicated section.
 
-[LINK TO WORKED EXAMPLE]()
 ---
 
 ## Links
