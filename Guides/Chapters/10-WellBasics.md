@@ -450,7 +450,7 @@ Some schema simplifications has been applied - and can be seen on the final JSON
 
 A Detailed work example (JSON payload) accomodating the overall tunings (abstractions, minor updates,...) for version 1.0.0 is accessible [Here - 102 - 302](../../Examples/WorkedExamples/WellPressureTest/README.md)
 
-### 10.5.3 Well Pressure Test Processed WellLog - Work-Product Component
+### 10.5.5 Well Pressure Test Processed WellLog - Work-Product Component
 ##### General Process
 After Processing - Tests Selection & Computations - a set of discrete curves can be computed, such as:
 - End Build-Up Pressure
@@ -496,7 +496,7 @@ As described below - based on AkerBP Worked Example
 
 A Detailed work example (JSON payload) accomodating the overall tunings (abstractions, minor updates,...) for version 1.0.0 is accessible [Here - 103/104](../../Examples/WorkedExamples/WellPressureTest/README.md)
 
-### 10.5.4 Final Report Document - Work-Product Component
+### 10.5.6 Final Report Document - Work-Product Component
 The final report will be stored using a Document WPC - according to the relevant taxonomy - see dedicated section.
 
 ---
