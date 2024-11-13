@@ -5,7 +5,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:AbstractGenericReservoirUnit:2.0.0",
   "title": "Abstract Generic Reservoir Unit",
-  "description": "This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,\u2026.)",
+  "description": "This abstract entity gathers all the properties universally required to describe any kind of reservoir - at multiple levels of granularity (e.g. Reservoir or Reservoir Segment).",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
@@ -130,8 +130,8 @@
       },
       "items": {
         "type": "object",
-        "title": "Life Cycle Status",
-        "description": "The operational or legal status of the reservoir",
+        "title": "Life Cycle Statuses",
+        "description": "Set of attributes capturing the Life Cycle Statuses of the Reservoir, a concept which is typically chronological.",
         "properties": {
           "LifeCycleStatusID": {
             "type": "string",

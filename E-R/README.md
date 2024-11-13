@@ -69,7 +69,7 @@ Total number of schemas in this group-type: 85
 * [AbstractFileCollection.1.0.1](abstract/AbstractFileCollection.1.0.1.md) &mdash; _The schema fragment representing file collections._
 * [AbstractFileSourceInfo.1.0.1](abstract/AbstractFileSourceInfo.1.0.1.md) &mdash; _A schema fragment to describe file source information._
 * [AbstractFluidAdditive.1.0.0](abstract/AbstractFluidAdditive.1.0.0.md) &mdash; _Properties of an additive mixed into a Drilling, Stimulation or other type of Wellbore Fluid._
-* [AbstractGenericReservoirUnit.2.0.0](abstract/AbstractGenericReservoirUnit.2.0.0.md) &mdash; _This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,….)_
+* [AbstractGenericReservoirUnit.2.0.0](abstract/AbstractGenericReservoirUnit.2.0.0.md) &mdash; _This abstract entity gathers all the properties universally required to describe any kind of reservoir - at multiple levels of granularity (e.g. Reservoir or Reservoir Segment)._
 * [AbstractGeoBasinContext.1.0.0](abstract/AbstractGeoBasinContext.1.0.0.md) &mdash; _A single, typed basin entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
 * [AbstractGeoContext.1.0.0](abstract/AbstractGeoContext.1.0.0.md) &mdash; _A geographic context to an entity. It can be either a reference to a GeoPoliticalEntity, Basin, Field, Play or Prospect._
 * [AbstractGeoFieldContext.1.0.0](abstract/AbstractGeoFieldContext.1.0.0.md) &mdash; _A single, typed field entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
