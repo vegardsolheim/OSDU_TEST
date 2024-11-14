@@ -1,0 +1,521 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:StandardQuartz",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Standard Quartz",
+        "ID": "StandardQuartz",
+        "Code": "StandardQuartz",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:ImprovedQuartz",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Improved Quartz",
+        "ID": "ImprovedQuartz",
+        "Code": "ImprovedQuartz",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:SaphireStrain",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Saphire Strain",
+        "ID": "SaphireStrain",
+        "Code": "SaphireStrain",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:ImprovedStrain",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Improved Strain",
+        "ID": "ImprovedStrain",
+        "Code": "ImprovedStrain",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:Capacitance",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Capacitance",
+        "ID": "Capacitance",
+        "Code": "Capacitance",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:Strain",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Strain",
+        "ID": "Strain",
+        "Code": "Strain",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:Mechanical",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mechanical",
+        "ID": "Mechanical",
+        "Code": "Mechanical",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:Unkwown",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unkwown",
+        "ID": "Unkwown",
+        "Code": "Unkwown",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:Time",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Time",
+        "ID": "Time",
+        "Code": "Time",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:DD%20Pressure",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DD Pressure",
+        "ID": "DD Pressure",
+        "Code": "DD Pressure",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:DD%20Volume",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DD Volume",
+        "ID": "DD Volume",
+        "Code": "DD Volume",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:Pumpout",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pumpout",
+        "ID": "Pumpout",
+        "Code": "Pumpout",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:Depth",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Depth",
+        "ID": "Depth",
+        "Code": "Depth",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:PAQP",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PAQP",
+        "ID": "PAQP",
+        "Code": "PAQP",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:MRPQ",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MRPQ",
+        "ID": "MRPQ",
+        "Code": "MRPQ",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:PQQP",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PQQP",
+        "ID": "PQQP",
+        "Code": "PQQP",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:BourdonTube",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bourdon Tube",
+        "ID": "BourdonTube",
+        "Description": "A bourdon tube gauge measures pressure by using a curved tube that straightens under pressure and shows the reading on a dial",
+        "Code": "BourdonTube",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:DeadWeight",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dead Weight",
+        "ID": "DeadWeight",
+        "Description": "A deadweight tester is a calibration standard that uses the principle of a pressure balance to calibrate pressure measuring instruments",
+        "Code": "DeadWeight",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureGaugeType:Piezoresistive",
+      "kind": "",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Piezoresistive",
+        "ID": "Piezoresistive",
+        "Description": "Piezoelectric transducers are a type of electroacoustic transducer that convert the electrical charges produced by some forms of solid materials into energy.",
+        "Code": "Piezoresistive",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureGaugeType.1.xlsx; commit SHA 4f59b122.",
+        "CommitDate": "2024-11-14T10:08:27+00:00"
+      }
+    }
+  ]
+}
