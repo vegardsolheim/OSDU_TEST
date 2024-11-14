@@ -107,6 +107,8 @@ class SchemaInfo(object):
 
     @staticmethod
     def is_in_remote(kind: str) -> bool:
+        if not kind:
+            return False
         en = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         if en in SchemaInfo.__GENERICS:
             return True

@@ -112,7 +112,7 @@ class OsduSchemaComposer(object):
             changed = ItemsRequiringUpdates.is_update_required(ItemsRequiringUpdates.SCHEMAS, target)
             skip = SchemaInfo.is_in_remote(kind) and not changed and not self.__force  # force means not skipping
             if not self.entity_info.is_ok():
-                Logger.error_abort(f'Essential properties are missing in the schema: {path}')
+                Logger.error_abort(f'Essential properties are missing or invalid in the schema: {path}')
             if skip:
                 status = 'Skipped   '
                 self.__register_type(target)
