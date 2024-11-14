@@ -87,10 +87,10 @@
     "Purpose": "Example Purpose",
     "ProjectBeginDate": "2013-08-18T21:42:06.411Z",
     "ProjectEndDate": "2013-08-19T00:43:15.411Z",
-    "Operator": "namespace:master-data--Organisation:SomeUniqueOrganisationID:Statoin",
+    "Operator": "namespace:master-data--Organisation:Statoil",
     "Contractors": [
       {
-        "ContractorOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:BakerHugues"
+        "ContractorOrganisationID": "namespace:master-data--Organisation:BakerHugues"
       }
     ],
     "Remarks": "Example Remarks",
@@ -99,21 +99,21 @@
         "RunIdentifier": 1,
         "RunName": "Run #4",
         "InstalledProbeTypeIDs": [
-          "namespace:reference-data--WellPressureTestProbeType:SomeUniqueWellPressureTestProbeTypeID:TestTrak"
+          "namespace:reference-data--WellPressureTestProbeType:TestTrak"
         ],
         "InstalledGaugeTypeIDs": [
-          "namespace:reference-data--WellPressureTestGaugeType:SomeUniqueWellPressureTestGaugeTypeID:DD_Pressure",
-          "namespace:reference-data--WellPressureTestGaugeType:SomeUniqueWellPressureTestGaugeTypeID:DD_Volume",
-          "namespace:reference-data--WellPressureTestGaugeType:SomeUniqueWellPressureTestGaugeTypeID:Temperature"
+          "namespace:reference-data--WellPressureTestGaugeType:DD_Pressure",
+          "namespace:reference-data--WellPressureTestGaugeType:DD_Volume",
+          "namespace:reference-data--WellPressureTestGaugeType:Temperature"
         ],
         "ConveyanceMethodIDs": [
-          "namespace:reference-data--ConveyanceMethod:ElectricWirelineConveyed:MWD"
+          "namespace:reference-data--ConveyanceMethod:MWD"
         ],
         "ToolStringDescription": "TTK",
         "RunStartDate": "2013-08-18T21:42:06.411Z",
         "RunEndDate": "2013-08-19T00:43:15.411Z",
         "PressureTestCategoryID": [
-          "namespace:reference-data--WellPressureTestCategory:SomeUniqueWellPressureTestCategoryID:Formation_Test"
+          "namespace:reference-data--WellPressureTestCategory:Formation_Test"
         ],
         "PressureTestsAcquisitionStations": [
           {
@@ -152,8 +152,8 @@
       }
         }
     ],
-    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:WB15-9-F-1",
-    "ReferencePressureProcessedLogID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "WellboreID": "namespace:master-data--Wellbore:WB15-9-F-1",
+    "ReferencePressureProcessedLogID": "",
     "ExtensionProperties": {}
   }
 }
