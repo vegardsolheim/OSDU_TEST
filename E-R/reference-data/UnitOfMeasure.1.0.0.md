@@ -493,6 +493,8 @@ Used to describe the unit of measures.
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | Curves[].CurveUnit | one |  |
 | Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | Curves[].DepthUnit | one |  |
 | Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | Curves[].CurveUnit | one |  |
+| Referred to by | [WellPressureTestRawMeasurement.1.0.0](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md) | Curves[].TimeUnitID | one |  |
+| Referred to by | [WellPressureTestRawMeasurement.1.0.0](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md) | Curves[].CurveUnitID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

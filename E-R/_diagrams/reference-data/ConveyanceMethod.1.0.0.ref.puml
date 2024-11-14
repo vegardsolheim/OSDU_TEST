@@ -34,6 +34,9 @@ package "master-data Entities" as MasterData <<frame>>
 class "WellLogAcquisition" <<master-data>> {
 LogRuns[].ConveyanceMethodID
 }
+class "WellPressureTestAcquisitionJob" <<master-data>> {
+PressureTestsAcquisitionRuns[].ConveyanceMethodIDs[]
+}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {

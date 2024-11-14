@@ -57,6 +57,8 @@ WellLog  →  SeismicReferenceElevation.VerticalMeasurementTypeID
 WellLog  →  VerticalMeasurement.VerticalMeasurementTypeID
 WellLogAcquisition  →  VerticalMeasurement.VerticalMeasurementTypeID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementTypeID
+WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementTypeID
+WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalMeasurementTypeID
 WellSiteStructure  →  VerticalMeasurements[].VerticalMeasurementTypeID
 Wellbore  →  VerticalMeasurements[].VerticalMeasurementTypeID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalMeasurementTypeID

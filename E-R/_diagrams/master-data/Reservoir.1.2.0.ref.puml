@@ -42,6 +42,9 @@ class "ReservoirSegment" <<master-data>> {
 ParentReservoirEntityID
 ReservoirID
 }
+class "WellPressureTestAcquisitionJob" <<master-data>> {
+PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[]
+}
 class "WellboreOpening" <<master-data>> {
 ReservoirIDs[]
 }

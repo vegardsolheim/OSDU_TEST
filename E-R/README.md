@@ -203,7 +203,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 69
+Total number of schemas in this group-type: 70
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -275,6 +275,7 @@ Total number of schemas in this group-type: 69
 * [WellLogAcquisition.1.0.0](master-data/WellLogAcquisition.1.0.0.md) &mdash; _A well log acquisition project includes the mobilization of resources i.e. financial, equipment and people, to the well site to conduct a well logging activity and acquisition of well log information. May be referred to as a Logging Job._
 * [WellPlanningWell.1.1.0](master-data/WellPlanningWell.1.1.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
 * [WellPlanningWellbore.1.2.0](master-data/WellPlanningWellbore.1.2.0.md) &mdash; _A planned wellbore extending from a point at the earth's surface to the maximum point of penetration (planned total depth)._
+* [WellPressureTestAcquisitionJob.1.0.0](master-data/WellPressureTestAcquisitionJob.1.0.0.md) &mdash; _A Well Pressure Test Acquisition Job is a subset of a Well Pressure Test Acquisition Program - usually assigned to a single contracting company and summarizing the overall testing phases (multiple measurement stations, run over multiple passes from one or more runs).The Acquisition String can change between two different runs - and at each station, only a subset of the "in place" string can be activated - which subset can evolve from 1 measurement to the other._
 * [WellSiteStructure.1.0.0](master-data/WellSiteStructure.1.0.0.md) &mdash; _A fixed location hosting one or more wells e.g. a Pad, Platform, Subsea Template for the purpose of oil and gas development. A WellSiteStructure can host an array of one or more Well Slot Locations. The WellSiteStructure schema is not intended to describe equipments and non-well facilities also present on location._
 
 ---
@@ -283,7 +284,7 @@ Total number of schemas in this group-type: 69
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 453
+Total number of schemas in this group-type: 460
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -731,12 +732,19 @@ Total number of schemas in this group-type: 453
 * [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md) &mdash; _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._
 * [WellLogToolClass.1.0.0](reference-data/WellLogToolClass.1.0.0.md) &mdash; _A list of well log tool class codes and a description of each code. It is used for classifications in context of the Energistics Practical Well Log Standard (PWLS)._
 * [WellLogToolCode.1.0.0](reference-data/WellLogToolCode.1.0.0.md) &mdash; _A reference value list of well log tool codes and associated information, including LogCurveType references typically expected to be present._
+* [WellPressureDetailedTestCategory.1.0.0](reference-data/WellPressureDetailedTestCategory.1.0.0.md) &mdash; _Indicates which detailed type of test (DST, miniDST, sampling,…) has been conducted within a well pressure test_
+* [WellPressureTestCategory.1.0.0](reference-data/WellPressureTestCategory.1.0.0.md) &mdash; _Main Type of Well Pressure Test - as agreed per OSDU work group April 2024_
+* [WellPressureTestGaugeType.1.0.0](reference-data/WellPressureTestGaugeType.1.0.0.md) &mdash; _Describes the specific type of gauge installed in an acquisition string and usable to run WellPressureTests_
+* [WellPressureTestProbeType.1.0.0](reference-data/WellPressureTestProbeType.1.0.0.md) &mdash; _Type of the probe installed or active in the acquisition tool string_
+* [WellPressureTestToolName.1.0.0](reference-data/WellPressureTestToolName.1.0.0.md) &mdash; _Long Name of the Tool used for a Well Pressure Test_
+* [WellPressureTestValidityType.1.0.0](reference-data/WellPressureTestValidityType.1.0.0.md) &mdash; _List of Validity Status for any kind of Well Pressure Test (basically Failed or Valid)_
 * [WellProductType.1.0.0](reference-data/WellProductType.1.0.0.md) &mdash; _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._ **(PPDM governed)**
 * [WellRole.1.0.0](reference-data/WellRole.1.0.0.md) &mdash; _Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well’s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle._ **(PPDM governed)**
 * [WellSiteProductType.1.0.0](reference-data/WellSiteProductType.1.0.0.md) &mdash; _Type of product produced in context of the well site._
 * [WellSiteStructureType.1.0.0](reference-data/WellSiteStructureType.1.0.0.md) &mdash; _A classification of a Well Site Structure instance, often in a structured way using a hierarchical code convention, e.g., generic 'Platform' and 'Platform (Gravity Base)'._
 * [WellStatusSummary.1.0.0](reference-data/WellStatusSummary.1.0.0.md) &mdash; _Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition._
 * [WellTechnologyApplied.1.0.0](reference-data/WellTechnologyApplied.1.0.0.md) &mdash; _Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc._
+* [WellTreatmentType.1.0.0](reference-data/WellTreatmentType.1.0.0.md) &mdash; _Describes the type of treatment applied to a specific well or wellbore (such as acidizing,… )_
 * [WordFormatType.1.0.0](reference-data/WordFormatType.1.0.0.md) &mdash; _Reference data for primitive data format types which describe the computer interpretation of a storage word, such as Integer, Float._
 * [WorkflowPersonaType.1.0.1](reference-data/WorkflowPersonaType.1.0.1.md) &mdash; _Name of the role or personas that the record is technical assurance value is valid or not valid for._
 * [WorkflowUsageType.1.0.1](reference-data/WorkflowUsageType.1.0.1.md) &mdash; _Describes the workflows that the technical assurance value is valid or not valid for._
@@ -756,7 +764,7 @@ Total number of schemas in this group-type: 1
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 78
+Total number of schemas in this group-type: 79
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -838,6 +846,7 @@ Total number of schemas in this group-type: 78
 * [WellLog.1.5.0](work-product-component/WellLog.1.5.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
 * [WellMAASP.1.0.0](work-product-component/WellMAASP.1.0.0.md) &mdash; _Calculated Maximum Allowable Annulus Surface Pressures for a set of Wellhead Annuli appropriate for a specific timeframe of the well to support Well integrity Annular pressure management._
 * [WellOperationsReport.2.1.0](work-product-component/WellOperationsReport.2.1.0.md) &mdash; _A standard report of all drilling, completion or other well work operations conducted on a well during a given reporting period, usually a 24-hour day, not necessarily aligned with the local time zone._
+* [WellPressureTestRawMeasurement.1.0.0](work-product-component/WellPressureTestRawMeasurement.1.0.0.md) &mdash; _Entity aiming to capture raw measurements from Well Pressure Tests. It aims to capture single test file gathering raw measurements before any kind of processing, composing, interpretation or analysis_
 
 ---
 

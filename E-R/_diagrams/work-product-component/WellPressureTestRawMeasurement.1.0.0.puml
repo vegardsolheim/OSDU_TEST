@@ -1,0 +1,104 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
+    packageStyle rectangle
+}
+package "WellPressureTestRawMeasurement Outgoing Relationships View" <<rectangle>>
+{
+class "<size:36>WellPressureTestRawMeasurement</size>" as WellPressureTestRawMeasurement <<work-product-component>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "LineageAssertions[]" <<nested array>>
+"WellPressureTestRawMeasurement" *-- "*" "LineageAssertions[]"
+"LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
+class "AnyDataset" <<dataset>>
+abstract "Artefacts[]" <<nested array>>
+"WellPressureTestRawMeasurement" *-- "*" "Artefacts[]"
+"Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
+"WellPressureTestRawMeasurement" --> "*" "AnyDataset" : "Datasets[]"
+class "Basin" <<master-data>>
+abstract "GeoContexts[]" <<nested array>>
+"WellPressureTestRawMeasurement" *-- "*" "GeoContexts[]"
+"GeoContexts[]" --> "1" "Basin" : "BasinID"
+class "Field" <<master-data>>
+"GeoContexts[]" --> "1" "Field" : "FieldID"
+class "GeoPoliticalEntity" <<master-data>>
+"GeoContexts[]" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+class "Organisation" <<master-data>>
+abstract "NameAliases[]" <<nested array>>
+"WellPressureTestRawMeasurement" *-- "*" "NameAliases[]"
+"NameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "TechnicalAssurances[]" <<nested array>>
+"WellPressureTestRawMeasurement" *-- "*" "TechnicalAssurances[]"
+abstract "Reviewers[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "Reviewers[]"
+"Reviewers[]" --> "1" "Organisation" : "OrganisationID"
+class "Play" <<master-data>>
+"GeoContexts[]" --> "1" "Play" : "PlayID"
+class "Prospect" <<master-data>>
+"GeoContexts[]" --> "1" "Prospect" : "ProspectID"
+class "Rig" <<master-data>>
+abstract "Measurements[]" <<nested array>>
+"WellPressureTestRawMeasurement" *-- "*" "Measurements[]"
+abstract "DepthReference" <<nested>>
+"Measurements[]" *-- "1" "DepthReference"
+"DepthReference" --> "1" "Rig" : "VerticalReferenceEntityID"
+class "Well" <<master-data>>
+"DepthReference" --> "1" "Well" : "VerticalReferenceEntityID"
+class "Wellbore" <<master-data>>
+"DepthReference" --> "1" "Wellbore" : "VerticalReferenceEntityID"
+class "DataQuality" <<work-product-component>>
+abstract "AcceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
+"AcceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+abstract "UnacceptableUsage[]" <<nested array>>
+"TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
+"UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "WellboreTrajectory" <<work-product-component>>
+"DepthReference" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+
+class "Reference Data Relationships" <<reference-data>> {
+"data.Curves[].CurveSampleTypeID" → CurveSampleType
+"data.Curves[].CurveUnitID" → UnitOfMeasure
+"data.Curves[].TimeUnitID" → UnitOfMeasure
+==
+"data.Measurements[].ActiveGaugeID" → WellPressureTestGaugeType
+"data.Measurements[].ActiveProbeTypeID" → WellPressureTestProbeType
+==
+"data.Measurements[].DepthReference.VerticalCRSID" → CoordinateReferenceSystem
+"data.Measurements[].DepthReference.VerticalMeasurementPathID" → VerticalMeasurementPath
+"data.Measurements[].DepthReference.VerticalMeasurementSourceID" → VerticalMeasurementSource
+"data.Measurements[].DepthReference.VerticalMeasurementTypeID" → VerticalMeasurementType
+"data.Measurements[].DepthReference.VerticalMeasurementUnitOfMeasureID" → UnitOfMeasure
+==
+"data.Measurements[].DetailedTestTypeID" → WellPressureDetailedTestCategory
+}
+"WellPressureTestRawMeasurement" .up.> "Reference Data Relationships"
+abstract "AbstractCommonResources" <<Abstraction>>
+"WellPressureTestRawMeasurement" -right-|>  "AbstractCommonResources"
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"WellPressureTestRawMeasurement" -right-|>  "AbstractWPCGroupType"
+abstract "AbstractWorkProductComponent" <<Abstraction>>
+"WellPressureTestRawMeasurement" -right-|>  "AbstractWorkProductComponent"
+}
+@enduml
