@@ -104,7 +104,7 @@
     "Curves": [
       {
         "CurveID": "1",
-        "NullValue": False,
+        "NullValue": false,
         "TimeUnitID": "namespace:reference-data--UnitOfMeasure:m:",
         "CurveUnitID": "namespace:reference-data--UnitOfMeasure:s:",
         "Mnemonic": "TIME",
@@ -114,7 +114,7 @@
       },
       {
         "CurveID": "2",
-        "NullValue": False,
+        "NullValue": false,
         "TimeUnitID": "namespace:reference-data--UnitOfMeasure:m:",
         "CurveUnitID": "namespace:reference-data--UnitOfMeasure:bar:",
         "Mnemonic": "DD_PRESS",
@@ -124,7 +124,7 @@
       },
       { 
         "CurveID": "3",
-        "NullValue": False,
+        "NullValue": false,
         "TimeUnitID": "namespace:reference-data--UnitOfMeasure:m:",
         "CurveUnitID": "namespace:reference-data--UnitOfMeasure:cm3:",
         "Mnemonic": "DD_VOLUME",
@@ -134,7 +134,7 @@
       },
       {
         "CurveID": "4",
-        "NullValue": False,
+        "NullValue": false,
         "TimeUnitID": "namespace:reference-data--UnitOfMeasure:m:",
         "CurveUnitID": "namespace:reference-data--UnitOfMeasure:bar:",
         "Mnemonic": "DD_PRESS_MOD1000",
@@ -144,7 +144,7 @@
       },
       {
         "CurveID": "5",
-        "NullValue": False,
+        "NullValue": false,
         "TimeUnitID": "namespace:reference-data--UnitOfMeasure:m:",
         "CurveUnitID": "namespace:reference-data--UnitOfMeasure:bar:",
         "Mnemonic": "DD_PRESS_MOD100",
@@ -154,7 +154,7 @@
       },
       {
         "CurveID": "6",
-        "NullValue": False,
+        "NullValue": false,
         "TimeUnitID": "namespace:reference-data--UnitOfMeasure:m:",
         "CurveUnitID": "namespace:reference-data--UnitOfMeasure:bar:",
         "Mnemonic": "DD_PRESS_MOD10",
@@ -164,7 +164,7 @@
       },
       {
         "CurveID": "7",
-        "NullValue": False,
+        "NullValue": false,
         "TimeUnitID": "namespace:reference-data--UnitOfMeasure:m:",
         "CurveUnitID": "namespace:reference-data--UnitOfMeasure:bar:",
         "Mnemonic": "DD_PRESS_MOD1",
@@ -174,7 +174,7 @@
       },
       {
         "CurveID": "8",
-        "NullValue": False,
+        "NullValue": false,
         "TimeUnitID": "namespace:reference-data--UnitOfMeasure:m:",
         "CurveUnitID": "namespace:reference-data--UnitOfMeasure:bar:",
         "Mnemonic": "DD_PRESS_MOD01",
@@ -184,7 +184,7 @@
       },
       {
         "CurveID": "9",
-        "NullValue": False,
+        "NullValue": false,
         "TimeUnitID": "namespace:reference-data--UnitOfMeasure:m:",
         "CurveUnitID": "namespace:reference-data--UnitOfMeasure:bar:",
         "Mnemonic": "DD_PRESS_MOD001",
@@ -194,7 +194,7 @@
       },
       {
         "CurveID": "10",
-        "NullValue": False,
+        "NullValue": false,
         "TimeUnitID": "namespace:reference-data--UnitOfMeasure:m:",
         "CurveUnitID": "namespace:reference-data--UnitOfMeasure:bar:",
         "Mnemonic": "DD_PRESS_MOD0001",
