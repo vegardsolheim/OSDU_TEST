@@ -2562,12 +2562,6 @@
     "LastCommitDate": "2024-07-17T18:39:08+00:00"
   },
   {
-    "kind": "reference-data--WellPressureTestValidityStatus:1.0.0",
-    "Key": "WellPressureTestValidityStatus.1",
-    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestValidityStatus.1.json",
-    "LastCommitDate": "2024-11-14T11:37:26+00:00"
-  },
-  {
     "kind": "reference-data--WellProductType:1.0.0",
     "Key": "WellProductType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.json",
