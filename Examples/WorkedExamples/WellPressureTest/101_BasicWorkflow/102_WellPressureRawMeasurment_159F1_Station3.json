@@ -68,8 +68,8 @@
         "WellPressureTestAcquisitionStationIdentifier": 3,
         "PressurePointMeasuredDepth": 3360.7,
         "TestNumber": 2,
-        "ActiveProbeTypeID": "namespace:reference-data--WellPressureTestProbeType:SomeUniqueWellPressureTestProbeTypeID:TestTrak",
-        "ActiveGaugeID": "namespace:reference-data--WellPressureTestGaugeType:SomeUniqueWellPressureTestGaugeTypeID:TTK",
+        "ActiveProbeTypeID": "namespace:reference-data--WellPressureTestProbeType:TestTrak",
+        "ActiveGaugeID": "namespace:reference-data--WellPressureTestGaugeType:TTK",
         "PreTests": [
           {
             "PreTestNumber": 1,
