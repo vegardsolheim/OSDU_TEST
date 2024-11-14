@@ -13,13 +13,13 @@ As the OSDU schemas have been developped to consider "mono wellbore" job - we'll
 
 See Here the corresponding links to Worked Examples:
 - 10x "Simple Example":
-    + [WellPressureTestAcquisitionJob]() Master-data - version 1
-    + [WellPressureTestRawMeasurement]() WorkProductComponent - example of Station #3
-    + [WellLog]()
-    + [WellPressureTestAcquisitionJob]() Master-data - version 2 with updates of WellLog Reference
+    + [WellPressureTestAcquisitionJob](./101_BasicWorkflow/101_WellPressureAcquisitionJob_159F1.json) Master-data - version 1
+    + [WellPressureTestRawMeasurement](./101_BasicWorkflow/102_WellPressureRawMeasurment_159F1_Station3.json) WorkProductComponent - example of Station #3
+    + [WellLog]() - _To Be Constructed_
+    + [WellPressureTestAcquisitionJob]() Master-data - version 2 with updates of WellLog Reference - _Awaiting for WellLog_
 - 20x "Complex Example":
-    + [WellPressureTestAcquisitionJob]() Master-data - version 1
-    + [WellPressureTestRawMeasurement]() WorkProductComponent - example of Run #4 / Station #3
+    + [WellPressureTestAcquisitionJob]() Master-data - version 1 - _To Be Constructed_
+    + [WellPressureTestRawMeasurement]() WorkProductComponent - example of Run #4 / Station #3 - _To Be Constructed_
 - 30x "Multi-Gauge / MultiDepth Example":
-    + [WellPressureTestAcquisitionJob]() Master-data - version 1
-    + [WellPressureTestRawMeasurement]() WorkProductComponent - example of Station #3
+    + [WellPressureTestAcquisitionJob]() Master-data - version 1 - _To Be Constructed_
+    + [WellPressureTestRawMeasurement]() WorkProductComponent - example of Station #3 - _To Be Constructed_
