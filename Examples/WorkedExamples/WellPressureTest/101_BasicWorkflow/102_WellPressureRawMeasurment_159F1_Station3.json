@@ -89,7 +89,7 @@
           
         ],
         "IsTubular": true,
-        "DetailedTestTypeID": "namespace:reference-data--WellPressureDetailedTestCategory:SomeUniqueWellPressureDetailedTestCategoryID:LowMobility",
+        "DetailedTestTypeID": "namespace:reference-data--WellPressureDetailedTestCategory:LowMobility",
         "DepthReference": {
         "VerticalMeasurement": 866.2,
         "VerticalMeasurementPathID": "osduprod-opendes:reference-data--VerticalMeasurementPath:ELEV:",
