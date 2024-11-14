@@ -39550,7 +39550,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -39587,7 +39587,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -39624,7 +39624,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -39661,7 +39661,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -39698,7 +39698,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -39735,7 +39735,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -39772,7 +39772,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -39809,7 +39809,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -39846,7 +39846,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -39883,11 +39883,11 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:WellPressureTestValidityType",
+      "id": "{{NAMESPACE}}:type--Type:WellPressureTestValidityStatus",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -39906,11 +39906,11 @@
         ]
       },
       "data": {
-        "Name": "WellPressureTestValidityType",
+        "Name": "WellPressureTestValidityStatus",
         "Description": "List of Validity Status for any kind of Well Pressure Test (basically Failed or Valid)",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellPressureTestValidityType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--WellPressureTestValidityType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellPressureTestValidityStatus.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellPressureTestValidityStatus:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -39920,11 +39920,11 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:WellPressureTestValidityType.1",
+      "id": "{{NAMESPACE}}:type--Type:WellPressureTestValidityStatus.1",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -39943,11 +39943,11 @@
         ]
       },
       "data": {
-        "Name": "WellPressureTestValidityType.1",
+        "Name": "WellPressureTestValidityStatus.1",
         "Description": "List of Validity Status for any kind of Well Pressure Test (basically Failed or Valid)",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellPressureTestValidityType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--WellPressureTestValidityType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellPressureTestValidityStatus.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellPressureTestValidityStatus:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -39957,7 +39957,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -40438,7 +40438,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -40475,7 +40475,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {

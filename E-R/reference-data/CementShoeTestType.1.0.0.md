@@ -148,8 +148,8 @@ Type of (pressure) test to determine the strength of the Cement surrounding the 
 
 |`id` with prefix `namespace:reference-data--CementShoeTestType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|FIT|FIT|Formation Integrity Test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FIT"<br>&nbsp;&nbsp;}<br>]|Formation Integrity Test|OSDU|Workbook Published/CementShoeTestType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|LOT|LOT|Leak Off Test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LOT"<br>&nbsp;&nbsp;}<br>]|Leak Off Test|OSDU|Workbook Published/CementShoeTestType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|FIT|FIT|Formation Integrity Test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FIT"<br>&nbsp;&nbsp;}<br>]|Formation Integrity Test|OSDU|Workbook ReferenceValues/Published/CementShoeTestType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LOT|LOT|Leak Off Test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LOT"<br>&nbsp;&nbsp;}<br>]|Leak Off Test|OSDU|Workbook ReferenceValues/Published/CementShoeTestType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

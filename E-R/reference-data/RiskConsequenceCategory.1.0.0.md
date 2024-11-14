@@ -148,11 +148,11 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 
 |`id` with prefix `namespace:reference-data--RiskConsequenceCategory:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Asset|Asset|Asset|-|Consequences to physical assets such as equipment, products, computing infrastructure|Well Delivery Schema Group|Workbook Published/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|BusinessAndReputation|BusinessAndReputation|Business &amp; Reputation|-|Business consequences should the risk occur. for example: Financial consequences; consequences related to financial audit findings and/or incorrect financial reporting; media and reputational consequences; government, legal and or regulatory consequences; consequences related to damaged relationships with key stakeholders|Well Delivery Schema Group|Workbook Published/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Environment|Environment|Environment|-|Environmental consequences should the risk occur|Well Delivery Schema Group|Workbook Published/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|HealthAndSafety|HealthAndSafety|Health &amp; Safety|-|Health and or safety consequences should the risk occur|Well Delivery Schema Group|Workbook Published/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Information|Information|Information|-|Consequences related damage to or loss of data and information|Well Delivery Schema Group|Workbook Published/RiskConsequenceCategory.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Asset|Asset|Asset|-|Consequences to physical assets such as equipment, products, computing infrastructure|Well Delivery Schema Group|Workbook ReferenceValues/Published/RiskConsequenceCategory.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|BusinessAndReputation|BusinessAndReputation|Business &amp; Reputation|-|Business consequences should the risk occur. for example: Financial consequences; consequences related to financial audit findings and/or incorrect financial reporting; media and reputational consequences; government, legal and or regulatory consequences; consequences related to damaged relationships with key stakeholders|Well Delivery Schema Group|Workbook ReferenceValues/Published/RiskConsequenceCategory.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Environment|Environment|Environment|-|Environmental consequences should the risk occur|Well Delivery Schema Group|Workbook ReferenceValues/Published/RiskConsequenceCategory.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HealthAndSafety|HealthAndSafety|Health &amp; Safety|-|Health and or safety consequences should the risk occur|Well Delivery Schema Group|Workbook ReferenceValues/Published/RiskConsequenceCategory.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Information|Information|Information|-|Consequences related damage to or loss of data and information|Well Delivery Schema Group|Workbook ReferenceValues/Published/RiskConsequenceCategory.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

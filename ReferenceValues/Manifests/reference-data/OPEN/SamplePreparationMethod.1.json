@@ -25,8 +25,8 @@
         "ID": "WaterWash",
         "Description": "Washing rock samples involves thorough rinsing with distilled water to remove loose particles, dust, and contaminants, often complemented by gentle scrubbing and, if necessary, ultrasonic or acid treatments.",
         "Code": "WaterWash",
-        "Source": "Workbook Published/SamplePreparationMethod.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "ID": "AcidWash",
         "Description": "The acid wash involves immersing the rock sample in a dilute acid solution, such as hydrochloric acid, to dissolve and remove soluble minerals, followed by thorough rinsing with distilled water.",
         "Code": "AcidWash",
-        "Source": "Workbook Published/SamplePreparationMethod.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "ID": "AirDrying",
         "Description": "The rock sample is left to air dry naturally, allowing moisture to evaporate slowly from its surface",
         "Code": "AirDrying",
-        "Source": "Workbook Published/SamplePreparationMethod.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "ID": "OvenDrying",
         "Description": "Involves placing the washed samples in an oven at a low temperature to facilitate efficient and controlled removal of moisture",
         "Code": "OvenDrying",
-        "Source": "Workbook Published/SamplePreparationMethod.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "ID": "WaterJetCutting",
         "Description": "Water jet cutting uses a high-pressure stream of water mixed with abrasive particles to cut through rock samples",
         "Code": "WaterJetCutting",
-        "Source": "Workbook Published/SamplePreparationMethod.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SamplePreparationMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

@@ -4118,7 +4118,7 @@
   "osdu:wks:reference-data--WellPressureTestToolName:1.0.0": {
     "data.NameAlias[]": "nested"
   },
-  "osdu:wks:reference-data--WellPressureTestValidityType:1.0.0": {
+  "osdu:wks:reference-data--WellPressureTestValidityStatus:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--WellProductType:1.0.0": {

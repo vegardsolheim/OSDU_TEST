@@ -148,8 +148,8 @@ The airborne survey ground clearance method, for example, constant or drape.
 
 |`id` with prefix `namespace:reference-data--AirborneClearanceMethod:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Constant|Constant|Constant|-|Constant height relative to a datum such as mean sea level|Constant|OSDU|Workbook Published/AirborneClearanceMethod.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|
-|Drape|Drape|Drape|-|Flying height relative to the topography|Drape|OSDU|Workbook Published/AirborneClearanceMethod.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|
+|Constant|Constant|Constant|-|Constant height relative to a datum such as mean sea level|Constant|OSDU|Workbook ReferenceValues/Published/AirborneClearanceMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Drape|Drape|Drape|-|Flying height relative to the topography|Drape|OSDU|Workbook ReferenceValues/Published/AirborneClearanceMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

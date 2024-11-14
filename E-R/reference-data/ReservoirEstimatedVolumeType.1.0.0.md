@@ -148,8 +148,8 @@ The discriminator type to scope work-product-component--ReservoirEstimatedVolume
 
 |`id` with prefix `namespace:reference-data--ReservoirEstimatedVolumeType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|EstimatedInPlaceVolumes|EstimatedInPlaceVolumes|Estimated In-Place Volumes|-|The estimated volumes that exist(ed) before first production.|OSDU|Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.0.0.xlsx; commit SHA 2de28457.|2023-06-29T05:47:19+00:00|
-|EstimatedUltimateRecoverableVolumes|EstimatedUltimateRecoverableVolumes|Estimated Ultimate Recoverable Volumes|-|The estimated volumes expected to be economically recovered from a reservoir or field by the end of its producing life.|OSDU|Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.0.0.xlsx; commit SHA 2de28457.|2023-06-29T05:47:19+00:00|
+|EstimatedInPlaceVolumes|EstimatedInPlaceVolumes|Estimated In-Place Volumes|-|The estimated volumes that exist(ed) before first production.|OSDU|Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|EstimatedUltimateRecoverableVolumes|EstimatedUltimateRecoverableVolumes|Estimated Ultimate Recoverable Volumes|-|The estimated volumes expected to be economically recovered from a reservoir or field by the end of its producing life.|OSDU|Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

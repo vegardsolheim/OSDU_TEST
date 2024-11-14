@@ -148,8 +148,8 @@ Fluid Additive Formulation Type - Whether wet or dry.
 
 |`id` with prefix `namespace:reference-data--FluidAdditiveFormulationType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Dry|Dry|Dry|-|Additive is a powder or other solid form|OSDU|Workbook Published/FluidAdditiveFormulationType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Wet|Wet|Wet|-|Additive is a liquid|OSDU|Workbook Published/FluidAdditiveFormulationType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Dry|Dry|Dry|-|Additive is a powder or other solid form|OSDU|Workbook ReferenceValues/Published/FluidAdditiveFormulationType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Wet|Wet|Wet|-|Additive is a liquid|OSDU|Workbook ReferenceValues/Published/FluidAdditiveFormulationType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

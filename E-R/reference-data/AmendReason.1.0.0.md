@@ -148,10 +148,10 @@ The reason why a production amendment was posted, such as instrument calibration
 
 |`id` with prefix `namespace:reference-data--AmendReason:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|InputError|Input Error|Input Error|-|-|InputError|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|
-|MeterAdjustment|Meter Adjustment|Meter Adjustment|-|-|MeterAdjustment|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|
-|ProductAnalysis|Product Analysis|Product Analysis|-|-|ProductAnalysis|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|
-|RegulatoryCorrection|Regulatory Correction|Regulatory Correction|-|-|RegulatoryCorrection|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|
+|InputError|Input Error|Input Error|-|-|InputError|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|MeterAdjustment|Meter Adjustment|Meter Adjustment|-|-|MeterAdjustment|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ProductAnalysis|Product Analysis|Product Analysis|-|-|ProductAnalysis|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|RegulatoryCorrection|Regulatory Correction|Regulatory Correction|-|-|RegulatoryCorrection|Halliburton|Workbook ReferenceValues/Authoring/AmendReason.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

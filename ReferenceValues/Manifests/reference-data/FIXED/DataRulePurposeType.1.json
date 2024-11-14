@@ -29,8 +29,8 @@
         ],
         "Description": "Failing to pass the DataQualityRule causes an error.",
         "Code": "Error",
-        "Source": "Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA f38f7004.",
-        "CommitDate": "2023-06-20T16:41:18+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataRulePurposeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -61,8 +61,8 @@
         ],
         "Description": "Failing to pass the DataQualityRule causes a warning.",
         "Code": "Warning",
-        "Source": "Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA f38f7004.",
-        "CommitDate": "2023-06-20T16:41:18+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataRulePurposeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -93,8 +93,8 @@
         ],
         "Description": "Failing to pass the DataQualityRule is informational only.",
         "Code": "Information",
-        "Source": "Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA f38f7004.",
-        "CommitDate": "2023-06-20T16:41:18+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataRulePurposeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -120,8 +120,8 @@
         "Name": "Critical",
         "Description": "Failing to pass the DataQualityRule causes a critical concern on the record in question.",
         "Code": "Critical",
-        "Source": "Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA f38f7004.",
-        "CommitDate": "2023-06-20T16:41:18+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataRulePurposeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

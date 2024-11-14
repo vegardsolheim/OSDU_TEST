@@ -1,0 +1,61 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestValidityStatus:Failed",
+      "kind": "osdu:wks:reference-data--WellPressureTestValidityStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Failed",
+        "Description": "Used to flag a failed test - not to be used for processing and interpretation. Can result from many causes - such as unsuccessfull/uncomplete/uncohesive joint between the acquisition string and the borehole/completion",
+        "Code": "Failed",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestValidityStatus.1.xlsx; commit SHA f848814e.",
+        "CommitDate": "2024-11-14T11:37:26+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestValidityStatus:Valid",
+      "kind": "osdu:wks:reference-data--WellPressureTestValidityStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Valid",
+        "Description": "Flag a valid test - usable for processing, interpretation.",
+        "Code": "Valid",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestValidityStatus.1.xlsx; commit SHA f848814e.",
+        "CommitDate": "2024-11-14T11:37:26+00:00"
+      }
+    }
+  ]
+}

@@ -26,8 +26,8 @@
         "Description": "A synthetic sample is one that is created by a recombination of fluids that are not necessary collected from production stream directly. For example if you replace a separator gas sample with a mixture of pure component gas such as C1, C2, C3 in the lab to mimic the separator gas sample, then you will end up with a synthetic fluid. In other words, if you create mixtures of pure gases and liquids in the lab to either mimic the any production streams for recombination work ,then you will end up with a synthetic sample",
         "Code": "Synthetic",
         "AttributionAuthority": "OpenGroup",
-        "Source": "Workbook Published/SampleOriginType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Description": "This describes samples that are created through a recombination process involving 2 or more samples.",
         "Code": "Recombined",
         "AttributionAuthority": "OpenGroup",
-        "Source": "Workbook Published/SampleOriginType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -84,8 +84,8 @@
         "Description": "This describes samples which are obtained from the commingling of production streams from multiple reservoirs",
         "Code": "Commingled",
         "AttributionAuthority": "OpenGroup",
-        "Source": "Workbook Published/SampleOriginType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -113,8 +113,8 @@
         "Description": "This describes samples which are obtained from sub-sampling process into child samples.",
         "Code": "SubSampled",
         "AttributionAuthority": "OpenGroup",
-        "Source": "Workbook Published/SampleOriginType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -142,8 +142,8 @@
         "Description": "This describes hydrocarbon sample that originated as a slick (unintentional spill) on any environmental surface.",
         "Code": "Slick",
         "AttributionAuthority": "OpenGroup",
-        "Source": "Workbook Published/SampleOriginType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

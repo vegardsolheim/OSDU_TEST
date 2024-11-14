@@ -10,7 +10,7 @@ Main Type of Well Pressure Test - as agreed per OSDU work group April 2024
 * Schema status: PUBLISHED
 * First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: OSDU
-* Reference value type, governance model: FIXED
+* Reference value type, governance model: OPEN
 * Link to &rarr; Proposal workbook [schema-WellPressureTestCategory.1.0.0.xlsx](../../Proposals/reference-data/schema-WellPressureTestCategory.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPressureTestCategory.1.0.0.json](../../Authoring/reference-data/WellPressureTestCategory.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPressureTestCategory.1.0.0.json](../../Generated/reference-data/WellPressureTestCategory.1.0.0.json)

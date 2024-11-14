@@ -66,8 +66,8 @@
         "AttributionAuthority": "UKOOA",
         "AttributionPublication": "https://www.iogp.org/wp-content/uploads/2016/12/P1.pdf",
         "AttributionRevision": "1990-06-28 00:00:00",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -101,8 +101,8 @@
         "AttributionAuthority": "IOGP",
         "AttributionPublication": "https://www.iogp.org/bookstore/product/ogp-p111-geophysical-position-data-exchange-format/",
         "AttributionRevision": "2012-11-01 00:00:00",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -136,8 +136,8 @@
         "AttributionAuthority": "IOGP",
         "AttributionPublication": "https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/",
         "AttributionRevision": "2017-07-01 00:00:00",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -171,8 +171,8 @@
         "AttributionAuthority": "CWLS",
         "AttributionPublication": "https://www.cwls.org/wp-content/uploads/2014/09/LAS_20_Update_Jan2014.pdf",
         "AttributionRevision": "2014-01-01 00:00:00",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -206,8 +206,8 @@
         "AttributionAuthority": "CWLS",
         "AttributionPublication": "https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf",
         "AttributionRevision": "2000-06-06 00:00:00",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
-        "CommitDate": "2021-08-16T07:46:09+02:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -236,8 +236,8 @@
         "AttributionAuthority": "Esri",
         "AttributionPublication": "https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf",
         "AttributionRevision": "ESRI Shapefile Technical Description, July 1998",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
-        "CommitDate": "2021-08-16T07:46:09+02:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -265,8 +265,8 @@
         "Code": "GeoJSON.FeatureCollection",
         "AttributionAuthority": "geojson.org",
         "AttributionPublication": "https://geojson.org/schema/FeatureCollection.json",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
-        "CommitDate": "2021-08-16T07:46:09+02:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -338,8 +338,8 @@
         "AttributionAuthority": "OGC",
         "AttributionPublication": "https://www.ogc.org/standards/geotiff",
         "AttributionRevision": "OGC GeoTIFF 1.1 2019-09-14",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
-        "CommitDate": "2021-08-16T07:46:09+02:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -387,8 +387,8 @@
         "Code": "Image.JPEG",
         "AttributionPublication": "http://www.jpeg.org/jpeg/",
         "AttributionRevision": "JPEG 1, 1994",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
-        "CommitDate": "2021-08-16T07:46:09+02:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -424,8 +424,8 @@
         "Code": "Image.PNG",
         "AttributionPublication": "https://www.rfc-editor.org/info/rfc2083",
         "AttributionRevision": "PNG Version 1.0, 1997-06",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
-        "CommitDate": "2021-08-16T07:46:09+02:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -462,8 +462,8 @@
         "AttributionAuthority": "Adobe",
         "AttributionPublication": "www.iso.org/standard/75839.html",
         "AttributionRevision": "ISO 32000-2:2020, December 2020",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
-        "CommitDate": "2021-08-16T07:46:09+02:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -661,8 +661,8 @@
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://library.seg.org/seg-technical-standards",
         "AttributionRevision": "1975-",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 5f5763b9.",
-        "CommitDate": "2022-06-15T20:21:07+02:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {
@@ -696,8 +696,8 @@
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://library.seg.org/seg-technical-standards",
         "AttributionRevision": "1975-",
-        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 5f5763b9.",
-        "CommitDate": "2022-06-15T20:21:07+02:00"
+        "Source": "Workbook ReferenceValues/Published/SchemaFormatType.1.xlsx; commit SHA 960cd764.",
+        "CommitDate": "2024-03-25T09:13:40+00:00"
       }
     },
     {

@@ -940,7 +940,7 @@
 |&rarr; [`osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0`](../reference-data/WellPressureTestGaugeType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellPressureTestProbeType:1.0.0`](../reference-data/WellPressureTestProbeType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellPressureTestToolName:1.0.0`](../reference-data/WellPressureTestToolName.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellPressureTestValidityType:1.0.0`](../reference-data/WellPressureTestValidityType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--WellPressureTestValidityStatus:1.0.0`](../reference-data/WellPressureTestValidityStatus.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellProductType:1.0.0`](../reference-data/WellProductType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellRole:1.0.0`](../reference-data/WellRole.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellSiteProductType:1.0.0`](../reference-data/WellSiteProductType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1259,7 +1259,7 @@
 |&rarr; [`osdu:wks:reference-data--WellPressureTestGaugeType:1.0.0`](../reference-data/WellPressureTestGaugeType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellPressureTestProbeType:1.0.0`](../reference-data/WellPressureTestProbeType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellPressureTestToolName:1.0.0`](../reference-data/WellPressureTestToolName.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--WellPressureTestValidityType:1.0.0`](../reference-data/WellPressureTestValidityType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--WellPressureTestValidityStatus:1.0.0`](../reference-data/WellPressureTestValidityStatus.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WellTreatmentType:1.0.0`](../reference-data/WellTreatmentType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--StimulationJob:1.1.0`](../work-product-component/StimulationJob.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--VelocityModeling:1.4.0`](../work-product-component/VelocityModeling.1.4.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

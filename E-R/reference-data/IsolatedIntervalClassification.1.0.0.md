@@ -148,15 +148,15 @@ Isolated interval classification, for example, Single Completion, Dual Completio
 
 |`id` with prefix `namespace:reference-data--IsolatedIntervalClassification:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CondensateProduction|CondensateProduction|Condensate Production|-|Completion created to enable production of Condensate|OSDU|Workbook Published/IsolatedIntervalClassification.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
-|MixedWaterInjection|MixedWaterInjection|Mixed Water Injection|-|Completion created to inject fluid into the reservoir|OSDU|Workbook Published/IsolatedIntervalClassification.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
-|ProducedWaterInjection|ProducedWaterInjection|Produced Water Injection|-|Completion created to inject Produced Water into the reservoir|OSDU|Workbook Published/IsolatedIntervalClassification.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
-|ReservoirSurveillance|ReservoirSurveillance|Reservoir Surveillance|-|Completion created to enable monitoring of the reservoir (pressure, temperature)|OSDU|Workbook Published/IsolatedIntervalClassification.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
-|SourGasProduction|SourGasProduction|Sour Gas Production|-|Completion created to support production of Sour Gas|OSDU|Workbook Published/IsolatedIntervalClassification.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
-|SourOilProduction|SourOilProduction|Sour Oil Production|-|Completion created to enable production of Sour Oil|OSDU|Workbook Published/IsolatedIntervalClassification.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
-|SweetGasProduction|SweetGasProduction|Sweet Gas Production|-|Completion created to enable production of Sweet Gas|OSDU|Workbook Published/IsolatedIntervalClassification.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
-|SweetOilProduction|SweetOilProduction|Sweet Oil Production|-|Completion created to enable production of Sweet Oil|OSDU|Workbook Published/IsolatedIntervalClassification.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
-|WaterProduction|WaterProduction|Water Production|-|Completion created to enable production of water (e.g. utility well)|OSDU|Workbook Published/IsolatedIntervalClassification.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|CondensateProduction|CondensateProduction|Condensate Production|-|Completion created to enable production of Condensate|OSDU|Workbook ReferenceValues/Published/IsolatedIntervalClassification.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|MixedWaterInjection|MixedWaterInjection|Mixed Water Injection|-|Completion created to inject fluid into the reservoir|OSDU|Workbook ReferenceValues/Published/IsolatedIntervalClassification.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ProducedWaterInjection|ProducedWaterInjection|Produced Water Injection|-|Completion created to inject Produced Water into the reservoir|OSDU|Workbook ReferenceValues/Published/IsolatedIntervalClassification.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ReservoirSurveillance|ReservoirSurveillance|Reservoir Surveillance|-|Completion created to enable monitoring of the reservoir (pressure, temperature)|OSDU|Workbook ReferenceValues/Published/IsolatedIntervalClassification.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SourGasProduction|SourGasProduction|Sour Gas Production|-|Completion created to support production of Sour Gas|OSDU|Workbook ReferenceValues/Published/IsolatedIntervalClassification.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SourOilProduction|SourOilProduction|Sour Oil Production|-|Completion created to enable production of Sour Oil|OSDU|Workbook ReferenceValues/Published/IsolatedIntervalClassification.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SweetGasProduction|SweetGasProduction|Sweet Gas Production|-|Completion created to enable production of Sweet Gas|OSDU|Workbook ReferenceValues/Published/IsolatedIntervalClassification.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SweetOilProduction|SweetOilProduction|Sweet Oil Production|-|Completion created to enable production of Sweet Oil|OSDU|Workbook ReferenceValues/Published/IsolatedIntervalClassification.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|WaterProduction|WaterProduction|Water Production|-|Completion created to enable production of water (e.g. utility well)|OSDU|Workbook ReferenceValues/Published/IsolatedIntervalClassification.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

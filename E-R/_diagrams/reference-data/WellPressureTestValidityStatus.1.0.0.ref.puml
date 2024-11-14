@@ -24,16 +24,14 @@ skinparam class {
     BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
-package "WellPressureTestValidityType Outgoing Relationships View" <<rectangle>>
+package "WellPressureTestValidityStatus Referenced-by View" <<rectangle>>
 {
-class "<size:16>WellPressureTestValidityType</size>" as WellPressureTestValidityType <<reference-data>>
-class "Organisation" <<master-data>>
-abstract "NameAlias[]" <<nested array>>
-"WellPressureTestValidityType" *-- "*" "NameAlias[]"
-"NameAlias[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+class "<size:16>WellPressureTestValidityStatus</size>" as WellPressureTestValidityStatus <<reference-data>>
+left to right direction
+class "WellPressureTestValidityStatus" <<reference-data>>
 abstract "AbstractCommonResources" <<Abstraction>>
-"WellPressureTestValidityType" -right-|>  "AbstractCommonResources"
+"WellPressureTestValidityStatus" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>
-"WellPressureTestValidityType" -right-|>  "AbstractReferenceType"
+"WellPressureTestValidityStatus" -right-|>  "AbstractReferenceType"
 }
 @enduml

@@ -25,8 +25,8 @@
         "Description": "Dataset computed within a compressional tectonic context",
         "Code": "Compressional",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TectonicSettingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Dataset computed within a StrikeSlip tectonic context",
         "Code": "StrikeSlip",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TectonicSettingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Dataset computed within an extensional tectonic context",
         "Code": "Extensional",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TectonicSettingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Dataset computed within a transpressional tectonic context",
         "Code": "Transpressional",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TectonicSettingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Dataset computed within a transtensional tectonic context",
         "Code": "Transtensional",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TectonicSettingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "Dataset computed within a inversion tectonic context",
         "Code": "Inversion",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.",
-        "CommitDate": "2021-07-30T08:33:57+02:00"
+        "Source": "Workbook ReferenceValues/Published/TectonicSettingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "Dataset computed within a salt-tectonic context",
         "Code": "SaltTectonics",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.",
-        "CommitDate": "2021-07-30T08:33:57+02:00"
+        "Source": "Workbook ReferenceValues/Published/TectonicSettingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

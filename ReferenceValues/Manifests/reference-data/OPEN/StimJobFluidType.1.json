@@ -257,9 +257,9 @@
         "Description": "Acid",
         "Code": "Acid.Acid",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
         "(COMPANY: insert comment)": "Shell",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -320,9 +320,9 @@
         "Description": "Carbon Dioxide",
         "Code": "Gas.CO2",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
         "(COMPANY: insert comment)": "Shell",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -349,9 +349,9 @@
         "Description": "Carbon Dioxide And Nitrogen",
         "Code": "Gas.CO2N2",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
         "(COMPANY: insert comment)": "Shell",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -378,9 +378,9 @@
         "Description": "Carbon Dioxide And Water",
         "Code": "Gas.CO2Water",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
         "(COMPANY: insert comment)": "Shell",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -436,9 +436,9 @@
         "Description": "Condensate",
         "Code": "Condensate",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
         "(COMPANY: insert comment)": "Shell",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     },
     {
@@ -1118,8 +1118,8 @@
         "Description": "Slick Water",
         "Code": "Water.Slick",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.",
-        "CommitDate": "2024-03-05T18:01:26+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.",
+        "CommitDate": "2024-03-13T18:58:29+00:00"
       }
     }
   ]

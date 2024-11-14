@@ -26,8 +26,8 @@
         "Description": "Optimization / Construction",
         "Code": "01_CONSTRUCT",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Description": "Curtailment",
         "Code": "02_CURTAILMENT",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -84,8 +84,8 @@
         "Description": "Data Acquisition / Survey / Inspection",
         "Code": "03_DATA",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -113,8 +113,8 @@
         "Description": "Facility Constrained",
         "Code": "04_CONSTRAIN",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -142,8 +142,8 @@
         "Description": "Flow Assurance - Proactive",
         "Code": "05_FLOW",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -171,8 +171,8 @@
         "Description": "Flow Restoration - Reactive",
         "Code": "06_FLOW",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -200,8 +200,8 @@
         "Description": "HES - Proactive or Simops",
         "Code": "07_HES",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -229,8 +229,8 @@
         "Description": "HES - Reactive",
         "Code": "08_HES",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -258,8 +258,8 @@
         "Description": "Industrial Action / 3rd Party",
         "Code": "09_3RD",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -287,8 +287,8 @@
         "Description": "Optimization",
         "Code": "10_OPTIMIZE",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -316,8 +316,8 @@
         "Description": "Preventative Maintenance / Integrity Preservation",
         "Code": "11_PREV",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -345,8 +345,8 @@
         "Description": "Process Upset",
         "Code": "12_PROCESS",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -374,8 +374,8 @@
         "Description": "Repair / Failure",
         "Code": "13_FAILURE",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -403,8 +403,8 @@
         "Description": "Reservoir Issues",
         "Code": "14_RESERVOIR",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -432,8 +432,8 @@
         "Description": "Turnaround",
         "Code": "15_TURNAROUND",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -461,8 +461,8 @@
         "Description": "Weather / Seas / Natural Events",
         "Code": "16_EXTERNAL",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -490,8 +490,8 @@
         "Description": "Third Party Frac Hit",
         "Code": "17_3RD",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -519,8 +519,8 @@
         "Description": "Third Party Frac Hit - Protect Against",
         "Code": "18_3RD",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -548,8 +548,8 @@
         "Description": "COOP Frac Hit",
         "Code": "19_COOP",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -577,8 +577,8 @@
         "Description": "COOP Frac Hit - Protect Against",
         "Code": "20_COOP",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -606,8 +606,8 @@
         "Description": "Trouble-shooting Failure - Awaiting Checkout            ",
         "Code": "21_DIAG",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeReasonType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

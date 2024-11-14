@@ -148,9 +148,9 @@ A reservoir trapping mechanism refers to the geological processes and conditions
 
 |`id` with prefix `namespace:reference-data--ReservoirTrappingMechanismType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Combination|Combination|Combination|-|Hydrocarbon trap where the trapping element combines more than one type of trap|OSDU|Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.0.0.xlsx; commit SHA f78f29f9.|2023-12-20T15:07:00+00:00|
-|Stratigraphic|Stratigraphic|Stratigraphic|-|Hydrocarbon trap where the trapping element is controled by depositional, erosional, or diagenetic configuration of reservoir and/or sealing units|OSDU|Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.0.0.xlsx; commit SHA f78f29f9.|2023-12-20T15:07:00+00:00|
-|Structural|Structural|Structural|-|Hydrocarbon trap where the trapping element is controled by post- or syndepositional deformation or displacement of reservoir and/or sealing units|OSDU|Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.0.0.xlsx; commit SHA f78f29f9.|2023-12-20T15:07:00+00:00|
+|Combination|Combination|Combination|-|Hydrocarbon trap where the trapping element combines more than one type of trap|OSDU|Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Stratigraphic|Stratigraphic|Stratigraphic|-|Hydrocarbon trap where the trapping element is controled by depositional, erosional, or diagenetic configuration of reservoir and/or sealing units|OSDU|Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Structural|Structural|Structural|-|Hydrocarbon trap where the trapping element is controled by post- or syndepositional deformation or displacement of reservoir and/or sealing units|OSDU|Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

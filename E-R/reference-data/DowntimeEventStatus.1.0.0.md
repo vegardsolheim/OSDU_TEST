@@ -148,12 +148,12 @@ Specifies the downtime event status, such as is 'suspended' or 'complete'.
 
 |`id` with prefix `namespace:reference-data--DowntimeEventStatus:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Complete|Complete|Complete|-|-|Complete|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|
-|Evaluation|Evaluation|Evaluation|-|-|Evaluation|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|
-|Open|Open|Open|-|-|Open|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|
-|ShutIn|ShutIn|Shut In|-|-|ShutIn|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|
-|Suspended|Suspended|Suspended|-|-|Suspended|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|
-|Testing|Testing|Testing|-|-|Testing|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.0.0.xlsx; commit SHA 8bd53391.|2024-02-02T09:57:24+00:00|
+|Complete|Complete|Complete|-|-|Complete|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Evaluation|Evaluation|Evaluation|-|-|Evaluation|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Open|Open|Open|-|-|Open|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ShutIn|ShutIn|Shut In|-|-|ShutIn|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Suspended|Suspended|Suspended|-|-|Suspended|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Testing|Testing|Testing|-|-|Testing|HAL|Workbook ReferenceValues/Authoring/DowntimeEventStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

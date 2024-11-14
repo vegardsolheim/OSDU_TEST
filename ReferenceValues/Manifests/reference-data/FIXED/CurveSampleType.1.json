@@ -24,8 +24,8 @@
         "Name": "Integer",
         "Description": "Curve samples are represented as integer numbers.",
         "Code": "int",
-        "Source": "Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.",
-        "CommitDate": "2022-03-04T06:15:00-06:00"
+        "Source": "Workbook ReferenceValues/Published/CurveSampleType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Floating Point",
         "Description": "Curve samples are represented as floating point numbers.",
         "Code": "float",
-        "Source": "Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.",
-        "CommitDate": "2022-03-04T06:15:00-06:00"
+        "Source": "Workbook ReferenceValues/Published/CurveSampleType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Double Precision Floating Point",
         "Description": "Curve samples are represented as double precision numbers.",
         "Code": "double",
-        "Source": "Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.",
-        "CommitDate": "2022-03-04T06:15:00-06:00"
+        "Source": "Workbook ReferenceValues/Published/CurveSampleType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "String",
         "Description": "Curve samples are represented as text strings.",
         "Code": "string",
-        "Source": "Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.",
-        "CommitDate": "2022-03-04T06:15:00-06:00"
+        "Source": "Workbook ReferenceValues/Published/CurveSampleType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Date-Time",
         "Description": "Curve samples are represented as date-time values.",
         "Code": "datetime",
-        "Source": "Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.",
-        "CommitDate": "2022-03-04T06:15:00-06:00"
+        "Source": "Workbook ReferenceValues/Published/CurveSampleType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "Boolean",
         "Description": "Curve samples are represented as boolean values.",
         "Code": "boolean",
-        "Source": "Workbook Published/CurveSampleType.1.0.0.xlsx; commit SHA b1a6b16e.",
-        "CommitDate": "2022-03-04T06:15:00-06:00"
+        "Source": "Workbook ReferenceValues/Published/CurveSampleType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

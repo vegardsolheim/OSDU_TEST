@@ -3476,10 +3476,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Pressure Test Tool Name**<br>
   (OSDU entity type **WellPressureTestToolName** in group-type reference-data) Description: _Long Name of the Tool used for a Well Pressure Test_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellPressureTestToolName](../../E-R/reference-data/WellPressureTestToolName.1.0.0.md)
-<a name="Well-Pressure-Test-Validity-Type"></a>
-* **Well Pressure Test Validity Type**<br>
-  (OSDU entity type **WellPressureTestValidityType** in group-type reference-data) Description: _List of Validity Status for any kind of Well Pressure Test (basically Failed or Valid)_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--WellPressureTestValidityType](../../E-R/reference-data/WellPressureTestValidityType.1.0.0.md)
+<a name="Well-Pressure-Test-Validity-Status"></a>
+* **Well Pressure Test Validity Status**<br>
+  (OSDU entity type **WellPressureTestValidityStatus** in group-type reference-data) Description: _List of Validity Status for any kind of Well Pressure Test (basically Failed or Valid)_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellPressureTestValidityStatus](../../E-R/reference-data/WellPressureTestValidityStatus.1.0.0.md)
 <a name="Well-Product-Type"></a>
 * **Well Product Type**<br>
   (OSDU entity type **WellProductType** in group-type reference-data) Description: _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._<br>

@@ -10,7 +10,7 @@ Describes the type of treatment applied to a specific well or wellbore (such as 
 * Schema status: PUBLISHED
 * First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: OSDU
-* Reference value type, governance model: FIXED
+* Reference value type, governance model: OPEN
 * Reference value workbook [WellTreatmentType.1.xlsx](../../ReferenceValues/Authoring/WellTreatmentType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-WellTreatmentType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellTreatmentType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellTreatmentType.1.0.0.json](../../Authoring/reference-data/WellTreatmentType.1.0.0.json)
@@ -141,9 +141,9 @@ Describes the type of treatment applied to a specific well or wellbore (such as 
 # Reference Values for WellTreatmentType
 
 * Status: Authoring
-* Governance: FIXED
+* Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
-* Link to the full reference value manifest for &rarr; [WellTreatmentType](../../ReferenceValues/Manifests/reference-data/FIXED/WellTreatmentType.1.json).
+* Link to the full reference value manifest for &rarr; [WellTreatmentType](../../ReferenceValues/Manifests/reference-data/OPEN/WellTreatmentType.1.json).
 * Link to the reference value workbook for &rarr; [WellTreatmentType.1.xlsx](../../ReferenceValues/Authoring/WellTreatmentType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--WellTreatmentType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|

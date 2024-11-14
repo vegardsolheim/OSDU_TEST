@@ -1,6 +1,6 @@
 {
   "x-osdu-review-status": "Accepted",
-  "x-osdu-governance-model": "FIXED",
+  "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "OSDU"
   ],

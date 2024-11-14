@@ -25,8 +25,8 @@
         "Description": "Gas Production",
         "Code": "GasProduction",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementSqueezeObjective.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "H2O Production",
         "Code": "H2OProduction",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementSqueezeObjective.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Repair Casing",
         "Code": "RepairCasing",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementSqueezeObjective.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Repair Leak",
         "Code": "RepairLeak",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementSqueezeObjective.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Abandon Well",
         "Code": "AbandonWell",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementSqueezeObjective.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "Abandon Zone",
         "Code": "AbandonZone",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementSqueezeObjective.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "Close Perforation",
         "Code": "ClosePerforation",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementSqueezeObjective.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementSqueezeObjective.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

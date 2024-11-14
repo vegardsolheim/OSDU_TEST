@@ -148,11 +148,11 @@ High-level type definition of the main fluid types used during a Cement job (inc
 
 |`id` with prefix `namespace:reference-data--CementFluidType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Cement|Cement|Cement|-|Cement Slurry|OSDU|Workbook Published/CementFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|DisplacementFluid|DisplacementFluid|Displacement Fluid|-|Displacement Fluid|OSDU|Workbook Published/CementFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|OriginalMud|OriginalMud|Original Mud|-|Original Mud in hole at start of Cement Job|OSDU|Workbook Published/CementFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Spacer|Spacer|Spacer|-|Spacer fluid to separate slurry from mud|OSDU|Workbook Published/CementFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Wash|Wash|Wash|-|Wash fluid to clean/stabilise wellbore before cement placement|OSDU|Workbook Published/CementFluidType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Cement|Cement|Cement|-|Cement Slurry|OSDU|Workbook ReferenceValues/Published/CementFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DisplacementFluid|DisplacementFluid|Displacement Fluid|-|Displacement Fluid|OSDU|Workbook ReferenceValues/Published/CementFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|OriginalMud|OriginalMud|Original Mud|-|Original Mud in hole at start of Cement Job|OSDU|Workbook ReferenceValues/Published/CementFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Spacer|Spacer|Spacer|-|Spacer fluid to separate slurry from mud|OSDU|Workbook ReferenceValues/Published/CementFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Wash|Wash|Wash|-|Wash fluid to clean/stabilise wellbore before cement placement|OSDU|Workbook ReferenceValues/Published/CementFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

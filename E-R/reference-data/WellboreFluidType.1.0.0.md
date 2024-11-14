@@ -148,13 +148,13 @@ The type of fluid present in the wellbore at the time of the wellbore activity, 
 
 |`id` with prefix `namespace:reference-data--WellboreFluidType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Gas|Gas|Gas|-|Formation gas in the wellbore, as experienced during production logging|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.|2023-03-14T11:05:40+00:00|
-|OilBasedMud|OilBasedMud|Oil-Based Mud|-|Synthetic or mineral oil-based mud in the wellbore|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.|2023-03-14T11:05:40+00:00|
-|Oil|Oil|Oil|-|Formation oil in the wellbore, as experienced during production logging|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.|2023-03-14T11:05:40+00:00|
-|UndifferentiatedFluid|UndifferentiatedFluid|Undifferentiated Fluid|-|Any combination of oil, gas, and water (common, but not limited to, cased-hole logging)|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.|2023-03-14T11:05:40+00:00|
-|UnidentifiedMud|UnidentifiedMud|Unidentified Mud|-|Unidentified mud.  Could be a mixture of oil-based mud, water-based mud, and formation material.|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.|2023-03-14T11:05:40+00:00|
-|WaterBasedMud|WaterBasedMud|Water-Based Mud|-|Water-based mud in the wellbore|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.|2023-03-14T11:05:40+00:00|
-|Water|Water|Water|-|Formation water in the wellbore, as experienced during production logging|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.|2023-03-14T11:05:40+00:00|
+|Gas|Gas|Gas|-|Formation gas in the wellbore, as experienced during production logging|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|OilBasedMud|OilBasedMud|Oil-Based Mud|-|Synthetic or mineral oil-based mud in the wellbore|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Oil|Oil|Oil|-|Formation oil in the wellbore, as experienced during production logging|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|UndifferentiatedFluid|UndifferentiatedFluid|Undifferentiated Fluid|-|Any combination of oil, gas, and water (common, but not limited to, cased-hole logging)|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|UnidentifiedMud|UnidentifiedMud|Unidentified Mud|-|Unidentified mud.  Could be a mixture of oil-based mud, water-based mud, and formation material.|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|WaterBasedMud|WaterBasedMud|Water-Based Mud|-|Water-based mud in the wellbore|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Water|Water|Water|-|Formation water in the wellbore, as experienced during production logging|OSDU|Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

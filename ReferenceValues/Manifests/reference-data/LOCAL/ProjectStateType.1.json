@@ -24,8 +24,8 @@
         "Name": "Proposal",
         "Description": "Under consideration for action.",
         "Code": "Prop",
-        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
-        "CommitDate": "2020-09-29T12:40:17-04:00"
+        "Source": "Workbook ReferenceValues/Published/ProjectStateType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Planning",
         "Description": "Provisionally accepted while details are fleshed out.",
         "Code": "Plan",
-        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
-        "CommitDate": "2020-09-29T12:40:17-04:00"
+        "Source": "Workbook ReferenceValues/Published/ProjectStateType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Procurement",
         "Description": "Funding approved and materiel and personnel getting acquired.",
         "Code": "Proc",
-        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
-        "CommitDate": "2020-09-29T12:40:17-04:00"
+        "Source": "Workbook ReferenceValues/Published/ProjectStateType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Regulatory",
         "Description": "Government approvals in progress.",
         "Code": "Reg",
-        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
-        "CommitDate": "2020-09-29T12:40:17-04:00"
+        "Source": "Workbook ReferenceValues/Published/ProjectStateType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Mobilization",
         "Description": "Execution approved and getting staged.",
         "Code": "Mob",
-        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
-        "CommitDate": "2020-09-29T12:40:17-04:00"
+        "Source": "Workbook ReferenceValues/Published/ProjectStateType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "Execution",
         "Description": "Project underway.",
         "Code": "Exec",
-        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
-        "CommitDate": "2020-09-29T12:40:17-04:00"
+        "Source": "Workbook ReferenceValues/Published/ProjectStateType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -186,8 +186,8 @@
         "Name": "Demobilization",
         "Description": "Project goals completed or terminated and execution components getting removed.",
         "Code": "Demob",
-        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
-        "CommitDate": "2020-09-29T12:40:17-04:00"
+        "Source": "Workbook ReferenceValues/Published/ProjectStateType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -213,8 +213,8 @@
         "Name": "Postmortem",
         "Description": "Execution completed and under review.",
         "Code": "Postmort",
-        "Source": "Workbook Published/ProjectStateType.1.0.0.xlsx; commit SHA 10cfd82a.",
-        "CommitDate": "2020-09-29T12:40:17-04:00"
+        "Source": "Workbook ReferenceValues/Published/ProjectStateType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

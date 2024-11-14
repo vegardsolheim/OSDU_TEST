@@ -148,11 +148,11 @@ Reference list of facet names, includes items such as such as  Minimum, Maximum 
 
 |`id` with prefix `namespace:reference-data--FluidPropertyFacetName:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Average|Average|Average|-|The average value of the property measured over the period of time or depth|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Estimated|Estimated|Estimated|-|The estimated value of the property|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Maximum|Maximum|Maximum|-|The maximum value of the property measured over the period of time or depth|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Measured|Measured|Measured|-|The measured value of the property|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Minimum|Minimum|Minimum|-|The minimum value of the property measured over the period of time or depth|OSDU|Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Average|Average|Average|-|The average value of the property measured over the period of time or depth|OSDU|Workbook ReferenceValues/Published/FluidPropertyFacetName.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Estimated|Estimated|Estimated|-|The estimated value of the property|OSDU|Workbook ReferenceValues/Published/FluidPropertyFacetName.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Maximum|Maximum|Maximum|-|The maximum value of the property measured over the period of time or depth|OSDU|Workbook ReferenceValues/Published/FluidPropertyFacetName.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Measured|Measured|Measured|-|The measured value of the property|OSDU|Workbook ReferenceValues/Published/FluidPropertyFacetName.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Minimum|Minimum|Minimum|-|The minimum value of the property measured over the period of time or depth|OSDU|Workbook ReferenceValues/Published/FluidPropertyFacetName.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

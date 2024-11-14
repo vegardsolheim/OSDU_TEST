@@ -25,9 +25,8 @@
         "Description": "A point at the location specified",
         "Code": "Point",
         "AttributionAuthority": "OSDU",
-        "ID": "Point",
-        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/TargetShape.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -54,9 +53,8 @@
         "Description": "A circle or a semicircle or a pie-slice",
         "Code": "Circle",
         "AttributionAuthority": "OSDU",
-        "ID": "Circle",
-        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/TargetShape.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -83,9 +81,8 @@
         "Description": "An ellipse or a semi-ellipse",
         "Code": "Ellipse",
         "AttributionAuthority": "OSDU",
-        "ID": "Ellipse",
-        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/TargetShape.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -112,9 +109,8 @@
         "Description": "A square or rectangle",
         "Code": "Rectangle",
         "AttributionAuthority": "OSDU",
-        "ID": "Rectangle",
-        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/TargetShape.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -141,9 +137,8 @@
         "Description": "User defined shape",
         "Code": "Polygon",
         "AttributionAuthority": "OSDU",
-        "ID": "Polygon",
-        "Source": "Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/TargetShape.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

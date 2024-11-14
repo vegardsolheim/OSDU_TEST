@@ -12,6 +12,7 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReasonTripType.1.xlsx](../../ReferenceValues/Published/ReasonTripType.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--ReasonTripType:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--ReasonTripType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ReasonTripType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReasonTripType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReasonTripType.1.0.0.json](../../Authoring/reference-data/ReasonTripType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReasonTripType.1.0.0.json](../../Generated/reference-data/ReasonTripType.1.0.0.json)
@@ -146,28 +147,28 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
 * Link to the full reference value manifest for &rarr; [ReasonTripType](../../ReferenceValues/Manifests/reference-data/OPEN/ReasonTripType.1.json).
 * Link to the reference value workbook for &rarr; [ReasonTripType.1.xlsx](../../ReferenceValues/Published/ReasonTripType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ReasonTripType:`|Code|Name|NameAlias|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BHA|BHA|Change Bottomhole Assembly|-|Change Bottomhole Assembly|IADC|BHA|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|CM|CM|Condition Mud|-|Condition Mud|IADC|CM|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|CP|CP|Core Point|-|Core Point|IADC|CP|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|DMF|DMF|Downhole Motor Failure|-|Downhole Motor Failure|IADC|DMF|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|DP|DP|Drill Plug|-|Drill Plug|IADC|DP|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|DSF|DSF|Drillstring Fatigue|-|Drillstring Fatigue|IADC|DSF|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|DST|DST|Drill Stem Failure|-|Drill Stem Failure|IADC|DST|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|DTF|DTF|Downhole Tool Failure|-|Downhole Tool Failure|IADC|DTF|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|FM|FM|Formation Change|-|Formation Change|IADC|FM|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|HP|HP|Hole Problems|-|Hole Problems|IADC|HP|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|HR|HR|Hours|-|Hours|IADC|HR|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|LOG|LOG|Run Logs|-|Run Logs|IADC|LOG|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|PP|PP|Pump Pressure|-|Pump Pressure|IADC|PP|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|PR|PR|Penetration Rate|-|Penetration Rate|IADC|PR|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|RIG|RIG|Rig Repair|-|Rig Repair|IADC|RIG|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|TD|TD|Total Depth/CSG. Depth|-|Total Depth/CSG. Depth|IADC|TD|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|TQ|TQ|Torque|-|Torque|IADC|TQ|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|TW|TW|Twist-Off|-|Twist-Off|IADC|TW|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|WC|WC|Weather Conditions|-|Weather Conditions|IADC|WC|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|WO|WO|Washout-Drillstring|-|Washout-Drillstring|IADC|WO|Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--ReasonTripType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|BHA|BHA|Change Bottomhole Assembly|-|Change Bottomhole Assembly|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CM|CM|Condition Mud|-|Condition Mud|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CP|CP|Core Point|-|Core Point|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DMF|DMF|Downhole Motor Failure|-|Downhole Motor Failure|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DP|DP|Drill Plug|-|Drill Plug|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DSF|DSF|Drillstring Fatigue|-|Drillstring Fatigue|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DST|DST|Drill Stem Failure|-|Drill Stem Failure|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DTF|DTF|Downhole Tool Failure|-|Downhole Tool Failure|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FM|FM|Formation Change|-|Formation Change|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HP|HP|Hole Problems|-|Hole Problems|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HR|HR|Hours|-|Hours|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LOG|LOG|Run Logs|-|Run Logs|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PP|PP|Pump Pressure|-|Pump Pressure|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PR|PR|Penetration Rate|-|Penetration Rate|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|RIG|RIG|Rig Repair|-|Rig Repair|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TD|TD|Total Depth/CSG. Depth|-|Total Depth/CSG. Depth|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TQ|TQ|Torque|-|Torque|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TW|TW|Twist-Off|-|Twist-Off|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|WC|WC|Weather Conditions|-|Weather Conditions|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|WO|WO|Washout-Drillstring|-|Washout-Drillstring|IADC|Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -148,8 +148,8 @@ Type of well activity program. Can be "Primary" or "Contingency"
 
 |`id` with prefix `namespace:reference-data--WellActivityProgramType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CONT|CONT|Contingency|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Backup"<br>&nbsp;&nbsp;}<br>]|Secondary or Backup program|OSDU|Workbook Published/WellActivityProgramType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|PRIM|PRIM|Primary|-|Primary or Principal program|OSDU|Workbook Published/WellActivityProgramType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|CONT|CONT|Contingency|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Backup"<br>&nbsp;&nbsp;}<br>]|Secondary or Backup program|OSDU|Workbook ReferenceValues/Published/WellActivityProgramType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PRIM|PRIM|Primary|-|Primary or Principal program|OSDU|Workbook ReferenceValues/Published/WellActivityProgramType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

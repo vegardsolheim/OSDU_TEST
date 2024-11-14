@@ -25,8 +25,8 @@
         "Description": "WBM - PAD Mud",
         "Code": "WBM-PADMud",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "WBM - Flocculated",
         "Code": "WBM-Flocculated",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "WBM - Gel",
         "Code": "WBM-Gel",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "WBM - Salt Saturated",
         "Code": "WBM-SaltSaturated",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "WBM - KCl/Polymer",
         "Code": "WBM-KCl_Polymer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "WBM - Silicate",
         "Code": "WBM-Silicate",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "WBM - High Performance",
         "Code": "WBM-HighPerformance",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         "Description": "WBM - RDF",
         "Code": "WBM-RDF",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -249,8 +249,8 @@
         "Description": "Invert Emulsion - Synthetic",
         "Code": "InvertEmulsion-Synthetic",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -277,8 +277,8 @@
         "Description": "Invert Emulsion - Mineral Oil",
         "Code": "InvertEmulsion-MineralOil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -305,8 +305,8 @@
         "Description": "Invert Emulsion - RDF",
         "Code": "InvertEmulsion-RDF",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -333,8 +333,8 @@
         "Description": "Invert Emulsion - Diesel",
         "Code": "InvertEmulsion-Diesel",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -361,8 +361,8 @@
         "Description": "Direct Emulsion Fluid",
         "Code": "DirectEmulsionFluid",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -389,8 +389,8 @@
         "Description": "Foam",
         "Code": "Foam",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -417,8 +417,8 @@
         "Description": "Seawater",
         "Code": "Seawater",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -445,8 +445,8 @@
         "Description": "Fresh Water",
         "Code": "FreshWater",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -473,8 +473,8 @@
         "Description": "Completion Brine NaCl, KCl",
         "Code": "CompletionBrineNaCl_KCl",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -501,8 +501,8 @@
         "Description": "Completion Brine CaCl2",
         "Code": "CompletionBrineCaCl2",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -529,8 +529,8 @@
         "Description": "Completion Brine CaBr2",
         "Code": "CompletionBrineCaBr2",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -557,8 +557,8 @@
         "Description": "Completion Brine NaBr",
         "Code": "CompletionBrineNaBr",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -585,8 +585,8 @@
         "Description": "Completion Brine ZnBr2",
         "Code": "CompletionBrineZnBr2",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -613,8 +613,8 @@
         "Description": "Completion Brine Na Formate",
         "Code": "CompletionBrineNaFormate",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -641,8 +641,8 @@
         "Description": "Completion Brine K Formate",
         "Code": "CompletionBrineKFormate",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -669,8 +669,8 @@
         "Description": "Completion Brine Cs Formate",
         "Code": "CompletionBrineCsFormate",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -697,8 +697,8 @@
         "Description": "MonoethyleneGlycol",
         "Code": "MonoethyleneGlycol",
         "AttributionAuthority": "IPTGlobal",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -725,8 +725,8 @@
         "Description": "BOP Fluid",
         "Code": "BopFluid",
         "AttributionAuthority": "IPTGlobal",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -753,8 +753,8 @@
         "Description": "Hydraulic Fluid",
         "Code": "HydraulicFluid",
         "AttributionAuthority": "IPTGlobal",
-        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

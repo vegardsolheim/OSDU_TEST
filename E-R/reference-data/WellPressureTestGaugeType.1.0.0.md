@@ -10,7 +10,7 @@ Describes the specific type of gauge installed in an acquisition string and usab
 * Schema status: PUBLISHED
 * First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: OSDU
-* Reference value type, governance model: FIXED
+* Reference value type, governance model: OPEN
 * Link to &rarr; Proposal workbook [schema-WellPressureTestGaugeType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellPressureTestGaugeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPressureTestGaugeType.1.0.0.json](../../Authoring/reference-data/WellPressureTestGaugeType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPressureTestGaugeType.1.0.0.json](../../Generated/reference-data/WellPressureTestGaugeType.1.0.0.json)
@@ -142,7 +142,6 @@ Describes the specific type of gauge installed in an acquisition string and usab
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](../master-data/WellPressureTestAcquisitionJob.1.0.0.md) | PressureTestsAcquisitionRuns[].InstalledGaugeTypeIDs[] | many (as array) |  |
-| Referred to by | [WellPressureTestRawMeasurement.1.0.0](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md) | Measurements[].ActiveGaugeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -24,8 +24,8 @@
         "Name": "Full Stack",
         "Description": "All traces in depth point gather are summed",
         "Code": "Stk",
-        "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
-        "CommitDate": "2020-09-30T18:02:36-04:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Partial Stack",
         "Description": "A limited range of traces in depth point gather are summed",
         "Code": "PartStk",
-        "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
-        "CommitDate": "2020-09-30T18:02:36-04:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Partial Stack - Offset",
         "Description": "A limited range of traces in depth point gather - defined by shot-receiver offset - are summed",
         "Code": "OffStk",
-        "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
-        "CommitDate": "2020-09-30T18:02:36-04:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Partial Stack - Angle",
         "Description": "A limited range of traces in depth point gather - defined by incident angle - are summed",
         "Code": "AngStk",
-        "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
-        "CommitDate": "2020-09-30T18:02:36-04:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Partial Stack - Azimuth",
         "Description": "A limited range of traces in depth point gather - defined by shot-receiver azimuth - are summed",
         "Code": "AzmStk",
-        "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
-        "CommitDate": "2020-09-30T18:02:36-04:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "Diversity Stack",
         "Description": "Traces are summed using diversity algorithm (weighting by inverse energy level)",
         "Code": "DivStk",
-        "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
-        "CommitDate": "2020-09-30T18:02:36-04:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -186,8 +186,8 @@
         "Name": "Median Stack",
         "Description": "Trace average of gather based on median rather than mean",
         "Code": "MedStk",
-        "Source": "Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.",
-        "CommitDate": "2020-09-30T18:02:36-04:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

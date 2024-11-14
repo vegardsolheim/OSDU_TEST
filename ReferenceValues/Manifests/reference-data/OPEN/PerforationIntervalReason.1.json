@@ -24,8 +24,8 @@
         "Name": "Cement Squeeze",
         "Description": "Perforations created to enable cement squeeze behind casing.",
         "Code": "CementSqueeze",
-        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationIntervalReason.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Chemical Injection",
         "Description": "Perforations created to enable Chemical Injection.",
         "Code": "ChemicalInjection",
-        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationIntervalReason.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Circulation",
         "Description": "Perforations created to enable circulation behind pipe.",
         "Code": "Circulation",
-        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationIntervalReason.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Gas Lift",
         "Description": "Perforations created to support Gas Lift.",
         "Code": "GasLift",
-        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationIntervalReason.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Injection",
         "Description": "Perforations created to enable injection into reservoir.",
         "Code": "Injection",
-        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationIntervalReason.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "Production",
         "Description": "Perforations created to enable production from reservoir.",
         "Code": "Production",
-        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationIntervalReason.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -186,8 +186,8 @@
         "Name": "Re-Perforation",
         "Description": "Perforations created to re-perforate an interval.",
         "Code": "RePerforation",
-        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationIntervalReason.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

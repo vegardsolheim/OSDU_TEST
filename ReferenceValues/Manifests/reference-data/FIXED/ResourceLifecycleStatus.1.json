@@ -25,8 +25,8 @@
         "Description": "When the ingestion process received a request to create a resource and loading is in progress. This lifecycle stage is applicable to all group-types.",
         "Code": "Loading",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
-        "CommitDate": "2023-07-19T09:09:36+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "The content related to a work-product-component is unavailable for consumption but ordered. This status is applicable to a number scenarios like 1) content uploads for large datasets, 2) content replication via, e.g., from connected data sources, or 3) commercial transactions, where data delivery has not been completed.",
         "Code": "Ordered",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
-        "CommitDate": "2023-07-19T09:09:36+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -82,8 +82,8 @@
         "Description": "DEPRECATED: Please use Code=\"Completed\" with Name=\"Completed\" instead. After 'Received', the resource records are created and the content file is placed into storage. This lifecycle stage is applicable only to work-product-component group-type records.",
         "Code": "Received",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
-        "CommitDate": "2023-07-19T09:09:36+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -110,8 +110,8 @@
         "Description": "When the ingestion process has completed successfully and any associated content is ready for consumption. This status is applicable to all group-type records.",
         "Code": "Completed",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
-        "CommitDate": "2023-07-19T09:09:36+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -138,8 +138,8 @@
         "Description": "The content has been placed in optimized storage, i.e., in Domain Data Management Services (DDMS). This status is applicable to work-product-component group-type records.",
         "Code": "Optimized",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
-        "CommitDate": "2023-07-19T09:09:36+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -167,8 +167,8 @@
         "Description": "DEPRECATED: This status is never documented because 'soft' deletes remove the record from the index which means that the  deleted record is no longer discoverable. Records removed with the purge operation will be removed completely, i.e., not discoverable. Previous definition: When a resource is logically deleted from the data platform.\u00a0 This means that the data, metadata, and content (e.g. file(s) and/or DDMS content) should not be used. ",
         "Code": "Rescinded",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
-        "CommitDate": "2023-07-19T09:09:36+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -196,8 +196,8 @@
         "Description": "DEPRECATED: Please use Code=\"Loading\" with Name=\"Loading\" instead. When the ingestion process received a request to create a resource.",
         "Code": "LOADING",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
-        "CommitDate": "2023-06-19T05:55:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -225,8 +225,8 @@
         "Description": "DEPRECATED: Please use Code=\"Received\" with Name=\"Received\" instead. After RECEIVED, the resource records are created and the content file is placed into storage. ",
         "Code": "RECIEVED",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
-        "CommitDate": "2023-06-19T05:55:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -254,8 +254,8 @@
         "Description": "DEPRECATED: Please use Code=\"Completed\" with Name=\"Completed\" instead. When the ingestion process has completed successfully.",
         "Code": "ACCEPTED",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA c2df1ed4.",
-        "CommitDate": "2023-07-19T09:09:36+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -283,8 +283,8 @@
         "Description": "DEPRECATED: Please use Code=\"Rescinded\" with Name=\"Rescinded\" instead. When a resource is logically deleted from the data platform.\u00a0 This means that the data, metadata, and content file(s) should not be used. ",
         "Code": "RESCINDED",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA f3843496.",
-        "CommitDate": "2023-06-19T05:55:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceLifecycleStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

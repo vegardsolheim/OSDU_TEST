@@ -42246,12 +42246,12 @@
       }
     ]
   },
-  "reference-data--WellPressureTestValidityType.1.0.0": {
+  "reference-data--WellPressureTestValidityStatus.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
       "AbstractReferenceType.1.0.0"
     ],
-    "entity_name": "WellPressureTestValidityType",
+    "entity_name": "WellPressureTestValidityStatus",
     "group": "reference-data",
     "inherited_from": [
       {
@@ -42259,7 +42259,7 @@
         "name": "ReferenceType"
       }
     ],
-    "kind": "osdu:wks:reference-data--WellPressureTestValidityType:1.0.0",
+    "kind": "osdu:wks:reference-data--WellPressureTestValidityStatus:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -67590,21 +67590,21 @@
       {
         "cardinality": "1",
         "name": "Measurements[].ActiveProbeTypeID",
-        "targetEntity": "WellPressureTestProbeType",
+        "targetEntity": "PressureTestProbeType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "Measurements[].ActiveGaugeID",
-        "targetEntity": "WellPressureTestGaugeType",
+        "targetEntity": "PressureTestGaugeType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "Measurements[].DetailedTestTypeID",
-        "targetEntity": "WellPressureDetailedTestCategory",
+        "targetEntity": "WellPressureDetailedTest",
         "targetGroup": "reference-data",
         "type": "relation"
       },

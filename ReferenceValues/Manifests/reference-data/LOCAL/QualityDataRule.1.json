@@ -24,15 +24,15 @@
         "Name": "If the well status indicates production, the on-production date must not be null",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellProducing-ProductionDateDefined\" with Name=\"If the well status indicates production, the on-production date must not be null\" instead. If a well or wellbore has reported production, there must be a date for the start of this production",
+        "Code": "If the well status indicates production, the on-production date must not be null",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "If WELLBORE.FacilityState indicates production then FacilityEventType.ON_PRODUCTION must be not be null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "5",
-        "Code": "If the well status indicates production, the on-production date must not be null",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -58,15 +58,15 @@
         "Name": "The name of the company that conducted a seismic survey should not be null",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.SeismicAcquisitionSurveyingCompanyDefined\" with Name=\"The name of the company that conducted a seismic survey should not be null\" instead. The company that acquired the seismic data in the field is valuable information",
+        "Code": "The name of the company that conducted a seismic survey should not be null",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "SeismicAcquisitionProject.Contractors.ContractorOrganisationID is not null and SeismicAcquisitionProject.ContractorsContractorTypeID = Recording",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "27",
-        "Code": "The name of the company that conducted a seismic survey should not be null",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -92,15 +92,15 @@
         "Name": "The seismic survey client company should not be null",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.SeismicAcquisitionClientCompanyDefined\" with Name=\"The seismic survey client company should not be null\" instead. The company that contracted for the seismic survey is valuable information",
+        "Code": "The seismic survey client company should not be null",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "SeismicAcquisitionProject.Operator is not null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "28",
-        "Code": "The seismic survey client company should not be null",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -126,15 +126,15 @@
         "Name": "If a well has a status of completed, the completion date must not be null",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellCompleted-CompletionDateDefined\" with Name=\"If a well has a status of completed, the completion date must not be null\" instead. A completion date is necessary information for any completed well",
+        "Code": "If a well has a status of completed, the completion date must not be null",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "If WELLBORE.FacilityState indicates production then FacilityEventType.LAST_COMPLETION must be not be null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "53",
-        "Code": "If a well has a status of completed, the completion date must not be null",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -167,8 +167,8 @@
         "DataRuleStatement": "GeoPoliticalContext must not be NULL.",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "60",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
-        "CommitDate": "2024-01-25T15:19:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -201,8 +201,8 @@
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 50,000 feet or 15240 meters when VerticalMeasurementType is Total Depth",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "66",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
-        "CommitDate": "2024-01-25T15:19:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -235,8 +235,8 @@
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be between  1 meter and 40 meters if OperatingEnvironment indicates offshore and VerticalMeasurementType is Derrick Floor, Kelly Bushing, or Rotary Table",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "76",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
-        "CommitDate": "2024-01-25T15:19:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -269,8 +269,8 @@
         "DataRuleStatement": "For a well facility the name or code for AbstractGeoBasinContext must not be null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "92",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
-        "CommitDate": "2024-01-25T15:19:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -303,8 +303,8 @@
         "DataRuleStatement": "VerticalMeasurementType Ground Level must be less than VerticalMeasurementType Kelly Bushing ",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "95",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
-        "CommitDate": "2024-01-25T15:19:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -330,15 +330,15 @@
         "Name": "Ground elevation should be less than 2000 m. Remark: Make it a bigger number, to be on the safe side",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellGroundLevelIsReasonable\" with Name=\"Ground elevation should be less than 2000 m. Remark: Make it a bigger number, to be on the safe side\" instead. The elevation must be reasonable for the well's geographic locality",
+        "Code": "Ground elevation should be less than 2000 m. Remark: Make it a bigger number, to be on the safe side",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 2000 meters when VerticalMeasurementType is Ground Level",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "100",
-        "Code": "Ground elevation should be less than 2000 m. Remark: Make it a bigger number, to be on the safe side",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -364,15 +364,15 @@
         "Name": "Well location type should not be null. Remark: with enum = INFORMATION",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellLocationTypeDefined\" with Name=\"Well location type should not be null. Remark: with enum = INFORMATION\" instead. A location associated with a well could be any point in 3D space, on the surface or in the subsurface. The geographic coordinates or other survey information for a well should be explicitly connected to a type of location e.g. well origin, subsea slot.",
+        "Code": "Well location type should not be null. Remark: with enum = INFORMATION",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a well AbstractSpatialLocation must be populated",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "117",
-        "Code": "Well location type should not be null. Remark: with enum = INFORMATION",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -398,15 +398,15 @@
         "Name": "Well profile type should not be null. Remark: with enum = INFORMATION",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellboreProfileTypeDefined\" with Name=\"Well profile type should not be null. Remark: with enum = INFORMATION\" instead. The well profile described the general construction of a well or wellbore, e.g. vertical, deviated, horizontal",
+        "Code": "Well profile type should not be null. Remark: with enum = INFORMATION",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a wellbore TrajectoryType must not be null for drilled wellbores",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "127",
-        "Code": "Well profile type should not be null. Remark: with enum = INFORMATION",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -439,8 +439,8 @@
         "DataRuleStatement": "For a well FacilityEventType any date must not be before year 1900 and not later than year 2100",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "145",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
-        "CommitDate": "2024-01-25T15:19:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -466,15 +466,15 @@
         "Name": "Spud date must be less than current date",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellSpudDateIsReasonable\" with Name=\"Spud date must be less than current date\" instead. The start of drilling (spud) is always a past event, unless predicted at the planning stage",
+        "Code": "Spud date must be less than current date",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a well FacilityEventType Spud must not be later than current date",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "146",
-        "Code": "Spud date must be less than current date",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -507,8 +507,8 @@
         "DataRuleStatement": "For a well FacilityEventType Spud must be less than FacilityEventType Rig Release ",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "151",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
-        "CommitDate": "2024-01-25T15:19:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -534,15 +534,15 @@
         "Name": "Well final drill date should be greater than 1900",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellFinalDrillDateLaterThan1900\" with Name=\"Well final drill date should be greater than 1900\" instead. A date that is too old is an indicator of bad data. The date should be adjusted to the locality of interest",
+        "Code": "Well final drill date should be greater than 1900",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "For a well FacilityEventType TD Reached must be later than 1900 ",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "183",
-        "Code": "Well final drill date should be greater than 1900",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -568,15 +568,15 @@
         "Name": "Well name should not be null",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.WellNameIsDefined\" with Name=\"Well name should not be null\" instead. Most wells are labelled with a name even if they also have other identifiers",
+        "Code": "Well name should not be null",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "FacilityName must not be null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "188",
-        "Code": "Well name should not be null",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -602,15 +602,15 @@
         "Name": "Seismic acquisition start date is less than completed date",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.SeismicAcquisitionDatesConsistent\" with Name=\"Seismic acquisition start date is less than completed date\" instead. As in all date pairs, the start date is less than the end date",
+        "Code": "Seismic acquisition start date is less than completed date",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "SeismicAcquisitionProject.ProjectBeginDate < SeismicAcquisitionProject.ProjectEndDate ",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "904",
-        "Code": "Seismic acquisition start date is less than completed date",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -643,8 +643,8 @@
         "DataRuleStatement": "if SeismicTraceData.VerticalDatumOffset is not null then SeismicTraceData.VerticalMeasurementTypeID is not null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "1852",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
-        "CommitDate": "2024-01-25T15:19:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -670,15 +670,15 @@
         "Name": "In defining a seismic bin grid each corner must have a latitude and a longitude",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.SeismicBinGridCornerPointsDefined\" with Name=\"In defining a seismic bin grid each corner must have a latitude and a longitude\" instead. As a minimum set of spatial information about a geographic area, the key locations should be reported. A rectangular bin grid can be defined by 3 corners. The details of the shape and extent may be stored elsewhere.",
+        "Code": "In defining a seismic bin grid each corner must have a latitude and a longitude",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "Count( SeismicBinGrid.ABCDBinGridSpatialLocation.Coordinates ) = 4",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2357",
-        "Code": "In defining a seismic bin grid each corner must have a latitude and a longitude",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -711,8 +711,8 @@
         "DataRuleStatement": "if match (SeismicProcessingProject.ProjectEndDate, \"T\") then match( SeismicProcessingProject.ProjectEndDate, \"T*[Z-]\" )",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2421",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
-        "CommitDate": "2024-01-25T15:19:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -738,15 +738,15 @@
         "Name": "The inline minimum number for a seismic bin grid is less than the inline maximum number",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"DataQualityRule:PPDM.SeismicBinGridMinInlineLessThanMaxInline\" with Name=\"The inline minimum number for a seismic bin grid is less than the inline maximum number\" instead. For any value tracked, the minimum should be less than the average which is less than the maximum",
+        "Code": "The inline minimum number for a seismic bin grid is less than the inline maximum number",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[0] = SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[2] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[2] = SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[3] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[0] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[1] > SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[2] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[0] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[2] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[3]",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2618",
-        "Code": "The inline minimum number for a seismic bin grid is less than the inline maximum number",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -779,8 +779,8 @@
         "DataRuleStatement": "SeismicBinGrid.P6MapGridBearingOfBinGridJAxis >=0 and SeismicBinGrid.P6MapGridBearingOfBinGridJAxis < 360",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "3052",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 4230ec65.",
-        "CommitDate": "2024-01-25T15:19:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -806,14 +806,14 @@
         "Name": "PPDM",
         "InactiveIndicator": true,
         "Description": "DEPRECATED: this is an unusable rule.",
+        "Code": "PPDM",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "PPDM Rules Library",
         "DataRuleCreatedBy": "OSDU",
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 3000 meters if OperatingEnvironment indicates onshore and VerticalMeasurementType is Derrick Floor, Kelly Bushing, or Rotary Table",
         "DataRuleStatus": "Preliminary",
-        "Code": "PPDM",
-        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.1.1.xlsx; commit SHA 1ce85c27.",
-        "CommitDate": "2023-06-20T07:45:40+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityDataRule.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

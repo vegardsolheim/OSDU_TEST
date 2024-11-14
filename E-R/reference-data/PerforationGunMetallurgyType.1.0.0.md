@@ -148,10 +148,10 @@ The Perforating Gun Metallurgy Type used in a perforation interval.
 
 |`id` with prefix `namespace:reference-data--PerforationGunMetallurgyType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|25Mn2V|25Mn2V|25Mn2V|-|25Mn2V|Workbook Published/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|30CrMo|30CrMo|30CrMo|-|30CrMo|Workbook Published/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|32CrMo4|32CrMo4|32CrMo4|-|32CrMo4|Workbook Published/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|JST110Q|JST110Q|JST110Q|-|JST110Q|Workbook Published/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|25Mn2V|25Mn2V|25Mn2V|-|25Mn2V|Workbook ReferenceValues/Published/PerforationGunMetallurgyType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|30CrMo|30CrMo|30CrMo|-|30CrMo|Workbook ReferenceValues/Published/PerforationGunMetallurgyType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|32CrMo4|32CrMo4|32CrMo4|-|32CrMo4|Workbook ReferenceValues/Published/PerforationGunMetallurgyType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|JST110Q|JST110Q|JST110Q|-|JST110Q|Workbook ReferenceValues/Published/PerforationGunMetallurgyType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -30,8 +30,8 @@
         "Description": "In Situ field measurements Continuous CO2 Monitor-data logger ",
         "Code": "ContinuousCO2",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -63,8 +63,8 @@
         "Description": "In Situ field measurements Ground gas analyser",
         "Code": "GroundGA",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -96,8 +96,8 @@
         "Description": "In Situ field measurements Greenhouse Gas Analyser",
         "Code": "GreenhouseGA",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -129,8 +129,8 @@
         "Description": "In Situ field measurements Photoionisation detector",
         "Code": "PhotoionisationDetector",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA d972b6b3.",
-        "CommitDate": "2023-04-28T06:45:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -162,8 +162,8 @@
         "Description": "Laboratory analysis soil gas tubes",
         "Code": "SoilGasTubes",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -195,8 +195,8 @@
         "Description": "Laboratory analysis soil gas cylinders",
         "Code": "SoilGasCylinders",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasSamplingMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

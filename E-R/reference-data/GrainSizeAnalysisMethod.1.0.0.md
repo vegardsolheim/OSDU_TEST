@@ -148,8 +148,8 @@ A reference-value record describing a GrainSizeAnalysis method.
 
 |`id` with prefix `namespace:reference-data--GrainSizeAnalysisMethod:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|LPSA|LPSA|LPSA|-|Laser particle size analysis, LPSA, is an optical sieve technique.|Workbook Published/GrainSizeAnalysisMethod.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
-|SieveAnalysis|SieveAnalysis|Sieve Analysis|-|A method using a set of sieves with decreasing opening sizes, simply shaking the sample in sieves until the amount retained becomes more or less constant.|Workbook Published/GrainSizeAnalysisMethod.1.0.0.xlsx; commit SHA cab01380.|2022-08-18T10:39:13+02:00|
+|LPSA|LPSA|LPSA|-|Laser particle size analysis, LPSA, is an optical sieve technique.|Workbook ReferenceValues/Published/GrainSizeAnalysisMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SieveAnalysis|SieveAnalysis|Sieve Analysis|-|A method using a set of sieves with decreasing opening sizes, simply shaking the sample in sieves until the amount retained becomes more or less constant.|Workbook ReferenceValues/Published/GrainSizeAnalysisMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

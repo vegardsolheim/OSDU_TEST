@@ -10,7 +10,7 @@ Indicates which detailed type of test (DST, miniDST, sampling,…) has been cond
 * Schema status: PUBLISHED
 * First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: OSDU
-* Reference value type, governance model: FIXED
+* Reference value type, governance model: OPEN
 * Link to &rarr; Proposal workbook [schema-WellPressureDetailedTestCategory.1.0.0.xlsx](../../Proposals/reference-data/schema-WellPressureDetailedTestCategory.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPressureDetailedTestCategory.1.0.0.json](../../Authoring/reference-data/WellPressureDetailedTestCategory.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPressureDetailedTestCategory.1.0.0.json](../../Generated/reference-data/WellPressureDetailedTestCategory.1.0.0.json)
@@ -133,15 +133,6 @@ Indicates which detailed type of test (DST, miniDST, sampling,…) has been cond
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
-# WellPressureDetailedTestCategory.1.0.0 Usage
-
-|Usage Kind|Target Entity|Target Property|Cardinality|Note|
-|-----|-----|-----|-----|-----|
-| Referred to by | [WellPressureTestRawMeasurement.1.0.0](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md) | Measurements[].DetailedTestTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

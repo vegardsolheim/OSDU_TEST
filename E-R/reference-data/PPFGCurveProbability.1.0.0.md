@@ -138,16 +138,16 @@ The PPFG Curve Family reflects the level of probability associated to the Curve 
 
 |`id` with prefix `namespace:reference-data--PPFGCurveProbability:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|High|High|High|-|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Low|Low|Low|-|Lowest scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Maximum|Maximum|Maximum|-|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Mean|Mean|Mean|-|Mean scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Mid|Mid|Mid|-|Average scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Minimum|Minimum|Minimum|-|Minimum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Most%20Likely|Most Likely|Most Likely|-|Most Likely scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|P10|P10|P10|-|Curve estimated with a 10% probability of occurrence (Monte Carlo Analysis)|OSDU|Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|P50|P50|P50|-|Curve estimated with a 50% probability of occurrence (Monte Carlo Analysis)|OSDU|Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|P90|P90|P90|-|Curve estimated with a 90% probability of occurrence (Monte Carlo Analysis)|OSDU|Workbook Published/PPFGCurveProbability.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|High|High|High|-|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook ReferenceValues/Published/PPFGCurveProbability.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Low|Low|Low|-|Lowest scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook ReferenceValues/Published/PPFGCurveProbability.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Maximum|Maximum|Maximum|-|Maximum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook ReferenceValues/Published/PPFGCurveProbability.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Mean|Mean|Mean|-|Mean scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook ReferenceValues/Published/PPFGCurveProbability.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Mid|Mid|Mid|-|Average scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook ReferenceValues/Published/PPFGCurveProbability.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Minimum|Minimum|Minimum|-|Minimum scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook ReferenceValues/Published/PPFGCurveProbability.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Most%20Likely|Most Likely|Most Likely|-|Most Likely scenario estimated curve resulting the the Monte Carlo Analysis|OSDU|Workbook ReferenceValues/Published/PPFGCurveProbability.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|P10|P10|P10|-|Curve estimated with a 10% probability of occurrence (Monte Carlo Analysis)|OSDU|Workbook ReferenceValues/Published/PPFGCurveProbability.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|P50|P50|P50|-|Curve estimated with a 50% probability of occurrence (Monte Carlo Analysis)|OSDU|Workbook ReferenceValues/Published/PPFGCurveProbability.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|P90|P90|P90|-|Curve estimated with a 90% probability of occurrence (Monte Carlo Analysis)|OSDU|Workbook ReferenceValues/Published/PPFGCurveProbability.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -82,16 +82,11 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.Curves[].CurveUnitID" → UnitOfMeasure
 "data.Curves[].TimeUnitID" → UnitOfMeasure
 ==
-"data.Measurements[].ActiveGaugeID" → WellPressureTestGaugeType
-"data.Measurements[].ActiveProbeTypeID" → WellPressureTestProbeType
-==
 "data.Measurements[].DepthReference.VerticalCRSID" → CoordinateReferenceSystem
 "data.Measurements[].DepthReference.VerticalMeasurementPathID" → VerticalMeasurementPath
 "data.Measurements[].DepthReference.VerticalMeasurementSourceID" → VerticalMeasurementSource
 "data.Measurements[].DepthReference.VerticalMeasurementTypeID" → VerticalMeasurementType
 "data.Measurements[].DepthReference.VerticalMeasurementUnitOfMeasureID" → UnitOfMeasure
-==
-"data.Measurements[].DetailedTestTypeID" → WellPressureDetailedTestCategory
 }
 "WellPressureTestRawMeasurement" .up.> "Reference Data Relationships"
 abstract "AbstractCommonResources" <<Abstraction>>

@@ -24,8 +24,8 @@
         "Name": "Free Water Contact",
         "Description": "Water, lower level.",
         "Code": "FreeWaterContact",
-        "Source": "Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.",
-        "CommitDate": "2023-01-27T11:34:12+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidContactType.1.xlsx; commit SHA 50429bc0.",
+        "CommitDate": "2024-02-13T07:24:24+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Gas Oil Contact",
         "Description": "The separation level between gas and oil.",
         "Code": "GasOilContact",
-        "Source": "Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.",
-        "CommitDate": "2023-01-27T11:34:12+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidContactType.1.xlsx; commit SHA 50429bc0.",
+        "CommitDate": "2024-02-13T07:24:24+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Oil Water Contact",
         "Description": "The separation level between oil and water.",
         "Code": "OilWaterContact",
-        "Source": "Workbook ReferenceValues/Published/FluidContactType.1.0.0.xlsx; commit SHA 51c893fe.",
-        "CommitDate": "2024-02-06T16:07:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidContactType.1.xlsx; commit SHA 50429bc0.",
+        "CommitDate": "2024-02-13T07:24:24+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Gas Water Contact",
         "Description": "The separation level between water and gas.",
         "Code": "GasWaterContact",
-        "Source": "Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.",
-        "CommitDate": "2023-01-27T11:34:12+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidContactType.1.xlsx; commit SHA 50429bc0.",
+        "CommitDate": "2024-02-13T07:24:24+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Seal",
         "Description": "The sealing level.",
         "Code": "Seal",
-        "Source": "Workbook Published/FluidContactType.1.0.0.xlsx; commit SHA 192570de.",
-        "CommitDate": "2023-01-27T11:34:12+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidContactType.1.xlsx; commit SHA 50429bc0.",
+        "CommitDate": "2024-02-13T07:24:24+00:00"
       }
     },
     {
@@ -160,8 +160,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"OilWaterContact\" with Name=\"Oil Water Contact\" instead. The separation level between water and oil.",
         "Code": "WaterOilContact",
-        "Source": "Workbook ReferenceValues/Published/FluidContactType.1.0.0.xlsx; commit SHA 51c893fe.",
-        "CommitDate": "2024-02-06T16:07:03+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidContactType.1.xlsx; commit SHA 50429bc0.",
+        "CommitDate": "2024-02-13T07:24:24+00:00"
       }
     }
   ]

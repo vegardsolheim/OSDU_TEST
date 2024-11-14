@@ -25,8 +25,8 @@
         "Description": "A powder, consisting of alumina, silica, lime, and other substances that hardens when mixed with water.  Extensively used in the oil industry to bond casing to the walls of the wellbore.",
         "Code": "cement",
         "AttributionAuthority": "oilgasglossary.com",
-        "Source": "Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.",
-        "CommitDate": "2022-01-10T17:09:15+01:00"
+        "Source": "Workbook ReferenceValues/Published/WellSiteProductType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "A specially compounded liquid circulated through the wellbore during rotary drilling operations.",
         "Code": "mud",
         "AttributionAuthority": "oilgasglossary.com",
-        "Source": "Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.",
-        "CommitDate": "2022-01-10T17:09:15+01:00"
+        "Source": "Workbook ReferenceValues/Published/WellSiteProductType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "The lower portion of the drillstring, consisting of (from the bottom up in a vertical well) the bit, bit sub, a mud motor (in certain cases), stabilizers, drill collar, heavy-weight drillpipe, jarring devices (\"jars\"), and crossovers for various threadforms. The bottomhole assembly must provide force for the bit to break the rock (weight on bit), survive a hostile mechanical environment, and provide the driller with directional control of the well. Oftentimes the assembly includes a mud motor, directional drilling and measuring equipment, measurements-while-drilling tools, logging-while-drilling tools and other specialized devices.",
         "Code": "bha_lwd_not_in_standard_bha",
         "AttributionAuthority": "oilgasglossary.com",
-        "Source": "Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.",
-        "CommitDate": "2022-01-10T17:09:15+01:00"
+        "Source": "Workbook ReferenceValues/Published/WellSiteProductType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "A cylindrical sample of\u00a0geologic\u00a0formation, usually\u00a0reservoir\u00a0rock, taken during or after drilling a well. Cores can be full-diameter cores (that is, they are nearly as large in diameter as the\u00a0drill bit) taken at the time of drilling the zone, or\u00a0sidewall\u00a0cores (generally less than 1 in. [2.5 cm] in diameter) taken after a hole has been drilled.",
         "Code": "core",
         "AttributionAuthority": "glossary.oilfield.slb.com",
-        "Source": "Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.",
-        "CommitDate": "2022-01-10T17:09:15+01:00"
+        "Source": "Workbook ReferenceValues/Published/WellSiteProductType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Call out resources to inspect, repair, maintain the well",
         "Code": "call_out",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.",
-        "CommitDate": "2022-01-10T17:09:15+01:00"
+        "Source": "Workbook ReferenceValues/Published/WellSiteProductType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "Anything that requires transport to a well location.",
         "Code": "logistics",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.",
-        "CommitDate": "2022-01-10T17:09:15+01:00"
+        "Source": "Workbook ReferenceValues/Published/WellSiteProductType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

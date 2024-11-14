@@ -148,7 +148,7 @@ List of higher level grouping terms for rock and fluid sample analyses that are 
 
 |`id` with prefix `namespace:reference-data--SamplesAnalysisCategoryTag:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|GreenCompany.SCAL|GreenCompany.SCAL|GreenCompany&#x27;s SCAL Tag|-|SCAL has a specific meaning for the GreenCompany. It is expected that GreenCompany explains the expected content of Special Core Analysis here in this description. Since the term SCAL is used by other organizations the Code is prefixed by the organization&#x27;s name.|Workbook Published/SamplesAnalysisCategoryTag.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|GreenCompany.SCAL|GreenCompany.SCAL|GreenCompany&#x27;s SCAL Tag|-|SCAL has a specific meaning for the GreenCompany. It is expected that GreenCompany explains the expected content of Special Core Analysis here in this description. Since the term SCAL is used by other organizations the Code is prefixed by the organization&#x27;s name.|Workbook ReferenceValues/Published/SamplesAnalysisCategoryTag.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

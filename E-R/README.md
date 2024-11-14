@@ -737,7 +737,7 @@ Total number of schemas in this group-type: 460
 * [WellPressureTestGaugeType.1.0.0](reference-data/WellPressureTestGaugeType.1.0.0.md) &mdash; _Describes the specific type of gauge installed in an acquisition string and usable to run WellPressureTests_
 * [WellPressureTestProbeType.1.0.0](reference-data/WellPressureTestProbeType.1.0.0.md) &mdash; _Type of the probe installed or active in the acquisition tool string_
 * [WellPressureTestToolName.1.0.0](reference-data/WellPressureTestToolName.1.0.0.md) &mdash; _Long Name of the Tool used for a Well Pressure Test_
-* [WellPressureTestValidityType.1.0.0](reference-data/WellPressureTestValidityType.1.0.0.md) &mdash; _List of Validity Status for any kind of Well Pressure Test (basically Failed or Valid)_
+* [WellPressureTestValidityStatus.1.0.0](reference-data/WellPressureTestValidityStatus.1.0.0.md) &mdash; _List of Validity Status for any kind of Well Pressure Test (basically Failed or Valid)_
 * [WellProductType.1.0.0](reference-data/WellProductType.1.0.0.md) &mdash; _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._ **(PPDM governed)**
 * [WellRole.1.0.0](reference-data/WellRole.1.0.0.md) &mdash; _Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well’s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle._ **(PPDM governed)**
 * [WellSiteProductType.1.0.0](reference-data/WellSiteProductType.1.0.0.md) &mdash; _Type of product produced in context of the well site._

@@ -25,8 +25,8 @@
         "Description": "Isolated Interval is cemented requiring perforations to create a flowpath between the formation/reservoir and the production annulus",
         "Code": "Cemented",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalCementOption.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalCementOption.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Isolated Interval is not cemented so using natural flowpath from the formation/reservoir into the production annulus",
         "Code": "Uncemented",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalCementOption.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalCementOption.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

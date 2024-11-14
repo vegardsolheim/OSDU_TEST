@@ -25,8 +25,8 @@
         "Description": "Collaboration Project has been created but not Opened for contribution.",
         "Code": "Created",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.0.0.xlsx; commit SHA f6bedaaa.",
-        "CommitDate": "2023-12-14T10:04:34+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.xlsx; commit SHA ef2094b5.",
+        "CommitDate": "2024-03-12T06:45:13+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Collaboration Project is ready for contribution and publishing to System of Record.",
         "Code": "Open",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.0.0.xlsx; commit SHA f6bedaaa.",
-        "CommitDate": "2023-12-14T10:04:34+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.xlsx; commit SHA ef2094b5.",
+        "CommitDate": "2024-03-12T06:45:13+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Collaboration Project is closed for contribution and publishing.",
         "Code": "Closed",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.0.0.xlsx; commit SHA f6bedaaa.",
-        "CommitDate": "2023-12-14T10:04:34+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.xlsx; commit SHA ef2094b5.",
+        "CommitDate": "2024-03-12T06:45:13+00:00"
       }
     }
   ]

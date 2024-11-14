@@ -10,7 +10,7 @@ Type of the probe installed or active in the acquisition tool string
 * Schema status: PUBLISHED
 * First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: OSDU
-* Reference value type, governance model: FIXED
+* Reference value type, governance model: OPEN
 * Link to &rarr; Proposal workbook [schema-WellPressureTestProbeType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellPressureTestProbeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellPressureTestProbeType.1.0.0.json](../../Authoring/reference-data/WellPressureTestProbeType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellPressureTestProbeType.1.0.0.json](../../Generated/reference-data/WellPressureTestProbeType.1.0.0.json)
@@ -142,7 +142,6 @@ Type of the probe installed or active in the acquisition tool string
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [WellPressureTestAcquisitionJob.1.0.0](../master-data/WellPressureTestAcquisitionJob.1.0.0.md) | PressureTestsAcquisitionRuns[].InstalledProbeTypeIDs[] | many (as array) |  |
-| Referred to by | [WellPressureTestRawMeasurement.1.0.0](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md) | Measurements[].ActiveProbeTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

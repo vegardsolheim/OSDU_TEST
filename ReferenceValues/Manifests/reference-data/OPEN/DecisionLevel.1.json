@@ -29,8 +29,8 @@
         ],
         "Description": "Management Authority 3 - Decision at a manager level with close association with the technical team.",
         "Code": "ManagementAuthority3",
-        "Source": "Workbook ReferenceValues/Authoring/DecisionLevel.1.0.0.xlsx; commit SHA d0a9255c.",
-        "CommitDate": "2023-10-01T14:22:00+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DecisionLevel.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -61,8 +61,8 @@
         ],
         "Description": "Management Authority 2 - Decision at a broader manager level - integrators (risks, cross function).",
         "Code": "ManagementAuthority2",
-        "Source": "Workbook ReferenceValues/Authoring/DecisionLevel.1.0.0.xlsx; commit SHA d0a9255c.",
-        "CommitDate": "2023-10-01T14:22:00+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DecisionLevel.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -93,8 +93,8 @@
         ],
         "Description": "Management Authority 1 - Decision at a portfolio level - program level (cross functional / cross company).",
         "Code": "ManagementAuthority1",
-        "Source": "Workbook ReferenceValues/Authoring/DecisionLevel.1.0.0.xlsx; commit SHA d0a9255c.",
-        "CommitDate": "2023-10-01T14:22:00+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DecisionLevel.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -125,8 +125,8 @@
         ],
         "Description": "Management Authority 0 - VP or SVP - strategy, partners, who give ultimate guidance and approval.",
         "Code": "ManagementAuthority0",
-        "Source": "Workbook ReferenceValues/Authoring/DecisionLevel.1.0.0.xlsx; commit SHA d0a9255c.",
-        "CommitDate": "2023-10-01T14:22:00+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DecisionLevel.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

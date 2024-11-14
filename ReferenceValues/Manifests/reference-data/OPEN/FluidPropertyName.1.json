@@ -23,10 +23,9 @@
       "data": {
         "Name": "Type",
         "Description": "Type",
-        "ID": "Type",
         "Code": "Type",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,10 +50,9 @@
       "data": {
         "Name": "Density",
         "Description": "Density",
-        "ID": "Density",
         "Code": "Density",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -79,10 +77,9 @@
       "data": {
         "Name": "Pv",
         "Description": "Pv",
-        "ID": "Pv",
         "Code": "Pv",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -107,10 +104,9 @@
       "data": {
         "Name": "Yp",
         "Description": "Yp",
-        "ID": "Yp",
         "Code": "Yp",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -135,10 +131,9 @@
       "data": {
         "Name": "6 rpm",
         "Description": "6 rpm",
-        "ID": "6%20rpm",
         "Code": "6 rpm",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -163,10 +158,9 @@
       "data": {
         "Name": "Gel10Sec",
         "Description": "Gel10Sec",
-        "ID": "Gel10Sec",
         "Code": "Gel10Sec",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -191,10 +185,9 @@
       "data": {
         "Name": "Gel10Min",
         "Description": "Gel10Min",
-        "ID": "Gel10Min",
         "Code": "Gel10Min",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -219,10 +212,9 @@
       "data": {
         "Name": "Gel30Min",
         "Description": "Gel30Min",
-        "ID": "Gel30Min",
         "Code": "Gel30Min",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -247,10 +239,9 @@
       "data": {
         "Name": "Filtrate API FL",
         "Description": "Filtrate API FL",
-        "ID": "Filtrate%20API%20FL",
         "Code": "Filtrate API FL",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -275,10 +266,9 @@
       "data": {
         "Name": "FiltrateHthp",
         "Description": "FiltrateHthp",
-        "ID": "FiltrateHthp",
         "Code": "FiltrateHthp",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -303,10 +293,9 @@
       "data": {
         "Name": "HTHP Temp (Deg F)",
         "Description": "HTHP Temp (Deg F)",
-        "ID": "HTHP%20Temp%20%28Deg%20F%29",
         "Code": "HTHP Temp (Deg F)",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -331,10 +320,9 @@
       "data": {
         "Name": "Oil/Water Ratio",
         "Description": "Oil/Water Ratio",
-        "ID": "Oil%2FWater%20Ratio",
         "Code": "Oil/Water Ratio",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -359,10 +347,9 @@
       "data": {
         "Name": "Chlorides",
         "Description": "Chlorides",
-        "ID": "Chlorides",
         "Code": "Chlorides",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -387,10 +374,9 @@
       "data": {
         "Name": "Lime",
         "Description": "Lime",
-        "ID": "Lime",
         "Code": "Lime",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -415,10 +401,9 @@
       "data": {
         "Name": "ElectStab",
         "Description": "ElectStab",
-        "ID": "ElectStab",
         "Code": "ElectStab",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -443,10 +428,9 @@
       "data": {
         "Name": "Ph",
         "Description": "Ph",
-        "ID": "Ph",
         "Code": "Ph",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -471,10 +455,9 @@
       "data": {
         "Name": "Potassium",
         "Description": "Potassium",
-        "ID": "Potassium",
         "Code": "Potassium",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -499,10 +482,9 @@
       "data": {
         "Name": "TSS",
         "Description": "TSS",
-        "ID": "TSS",
         "Code": "TSS",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -527,10 +509,9 @@
       "data": {
         "Name": "TCT",
         "Description": "TCT",
-        "ID": "TCT",
         "Code": "TCT",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -555,10 +536,9 @@
       "data": {
         "Name": "Tau0",
         "Description": "Tau0",
-        "ID": "Tau0",
         "Code": "Tau0",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -583,10 +563,9 @@
       "data": {
         "Name": "Comments",
         "Description": "Comments",
-        "ID": "Comments",
         "Code": "Comments",
-        "Source": "Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

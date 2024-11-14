@@ -138,12 +138,12 @@ Reflects the lithological unit a PPFG curve is representing
 
 |`id` with prefix `namespace:reference-data--PPFGCurveLithoType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Carbonate|Carbonate|Carbonate|-|Curve associated to a carbonate dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Composite|Composite|Composite|-|Curve associated to a composite lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Igneous|Igneous|Igneous|-|Curve associated to a igneous rock dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Salt|Salt|Salt|-|Curve associated to a salt dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Sand|Sand|Sand|-|Curve associated to a sand dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Shale|Shale|Shale|-|Curve associated to a shale dominant lithology|OSDU|Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Carbonate|Carbonate|Carbonate|-|Curve associated to a carbonate dominant lithology|OSDU|Workbook ReferenceValues/Published/PPFGCurveLithoType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Composite|Composite|Composite|-|Curve associated to a composite lithology|OSDU|Workbook ReferenceValues/Published/PPFGCurveLithoType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Igneous|Igneous|Igneous|-|Curve associated to a igneous rock dominant lithology|OSDU|Workbook ReferenceValues/Published/PPFGCurveLithoType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Salt|Salt|Salt|-|Curve associated to a salt dominant lithology|OSDU|Workbook ReferenceValues/Published/PPFGCurveLithoType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Sand|Sand|Sand|-|Curve associated to a sand dominant lithology|OSDU|Workbook ReferenceValues/Published/PPFGCurveLithoType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Shale|Shale|Shale|-|Curve associated to a shale dominant lithology|OSDU|Workbook ReferenceValues/Published/PPFGCurveLithoType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

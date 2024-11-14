@@ -36,8 +36,8 @@
         "Code": "ClasticContinental",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -75,8 +75,8 @@
         "Code": "ClasticParalicShallowMarine",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -114,8 +114,8 @@
         "Code": "ClasticDeepMarine",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -153,8 +153,8 @@
         "Code": "CarbonateContinental",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -192,8 +192,8 @@
         "Code": "CarbonateParalicShallowMarine",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -231,8 +231,8 @@
         "Code": "CarbonateDeepMarine",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -270,8 +270,8 @@
         "Code": "IgneousVolcanic",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -309,8 +309,8 @@
         "Code": "IgneousIntrusive",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -348,8 +348,8 @@
         "Code": "Metamorphic",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -387,8 +387,8 @@
         "Code": "EvaporiteContinental",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -426,8 +426,8 @@
         "Code": "EvaporitePlatform ",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -465,8 +465,8 @@
         "Code": "EvaporiteSlopeAndBasin ",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -504,8 +504,8 @@
         "Code": "Alpine",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -543,8 +543,8 @@
         "Code": "Lowland",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -582,8 +582,8 @@
         "Code": "Shelf",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -621,8 +621,8 @@
         "Code": "Slope",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -660,8 +660,8 @@
         "Code": "BasinFloor",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "2023",
-        "Source": "Workbook Published/DepositionalGrossEnvironment.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/DepositionalGrossEnvironment.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

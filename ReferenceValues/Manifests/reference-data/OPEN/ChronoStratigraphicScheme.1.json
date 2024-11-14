@@ -27,8 +27,8 @@
         "AttributionAuthority": "ICS https://stratigraphy.org",
         "AttributionPublication": "Originally from https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets - now defunct; 2017/02",
         "AttributionRevision": "2017",
-        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.0.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -56,8 +56,8 @@
         "Code": "GTS2012",
         "AttributionPublication": "Felix Gradstein, J.G. Ogg, Mark D. Schmitz, Gabi M. Ogg; The Geologic Time Scale 2012; ISBN: 9780444594259; eBook ISBN: 9780444594488",
         "AttributionRevision": "2012",
-        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.0.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -85,8 +85,8 @@
         "Code": "GTS2016",
         "AttributionPublication": "J.G. Ogg, Gabi M. Ogg, Felix Gradstein;  A Concise Geologic Time Scale 2016; ISBN: 9780444637710 eBook ISBN: 9780444594686",
         "AttributionRevision": "2016",
-        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.0.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -114,8 +114,8 @@
         "Code": "GTS2020",
         "AttributionPublication": "Felix Gradstein, James G. Ogg, Mark D. Schmitz, Gabi M. Ogg; Geologic Time Scale 2020; ISBN: 9780128243602 eBook ISBN: 9780128243619",
         "AttributionRevision": "2020",
-        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.0.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -143,8 +143,8 @@
         "Code": "Hardenbol1998",
         "AttributionPublication": "Hardenbol, Jan & Thierry, Jacques & Farley, Martin & Jacquin, Thierry & Graciansky, P.C.h & Vail, Peter. (1998). Mesozoic and Cenozoic Sequence Stratigraphy of Europen Basins.",
         "AttributionRevision": "1998",
-        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.0.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -172,8 +172,8 @@
         "Code": "Harland1989",
         "AttributionPublication": "W. B. Harland, R. L. Armstong. A. V. Cox. L. E. Craig, A. G. Smith and D. G. Smith; A geologic time scale 1989; Cambridge University Press, Cambridge. 1989",
         "AttributionRevision": "1989",
-        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.0.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/ChronoStratigraphicScheme.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

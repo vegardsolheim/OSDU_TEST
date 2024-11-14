@@ -12,6 +12,7 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Reference value workbook [ActivityLevel.1.xlsx](../../ReferenceValues/Published/ActivityLevel.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--ActivityLevel:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--ActivityLevel.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ActivityLevel.1.0.0.xlsx](../../Proposals/reference-data/schema-ActivityLevel.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ActivityLevel.1.0.0.json](../../Authoring/reference-data/ActivityLevel.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityLevel.1.0.0.json](../../Generated/reference-data/ActivityLevel.1.0.0.json)
@@ -146,18 +147,18 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
 * Link to the full reference value manifest for &rarr; [ActivityLevel](../../ReferenceValues/Manifests/reference-data/FIXED/ActivityLevel.1.json).
 * Link to the reference value workbook for &rarr; [ActivityLevel.1.xlsx](../../ReferenceValues/Published/ActivityLevel.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ActivityLevel:`|Code|Name|NameAlias|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|L10|L10|L10|-|Spare4|SLB|L10|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L1|L1|L1|-|Value Stream|SLB|L1|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L2|L2|L2|-|Process|SLB|L2|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L3|L3|L3|-|Sub-Process|SLB|L3|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L4|L4|L4|-|Activity|SLB|L4|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L5|L5|L5|-|Activity Pond|SLB|L5|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L6|L6|L6|-|Task Pond|SLB|L6|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L7|L7|L7|-|Spare1|SLB|L7|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L8|L8|L8|-|Spare2|SLB|L8|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|L9|L9|L9|-|Spare3|SLB|L9|Workbook Published/ActivityLevel.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--ActivityLevel:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|L10|L10|L10|-|Spare4|SLB|Workbook ReferenceValues/Published/ActivityLevel.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|L1|L1|L1|-|Value Stream|SLB|Workbook ReferenceValues/Published/ActivityLevel.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|L2|L2|L2|-|Process|SLB|Workbook ReferenceValues/Published/ActivityLevel.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|L3|L3|L3|-|Sub-Process|SLB|Workbook ReferenceValues/Published/ActivityLevel.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|L4|L4|L4|-|Activity|SLB|Workbook ReferenceValues/Published/ActivityLevel.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|L5|L5|L5|-|Activity Pond|SLB|Workbook ReferenceValues/Published/ActivityLevel.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|L6|L6|L6|-|Task Pond|SLB|Workbook ReferenceValues/Published/ActivityLevel.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|L7|L7|L7|-|Spare1|SLB|Workbook ReferenceValues/Published/ActivityLevel.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|L8|L8|L8|-|Spare2|SLB|Workbook ReferenceValues/Published/ActivityLevel.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|L9|L9|L9|-|Spare3|SLB|Workbook ReferenceValues/Published/ActivityLevel.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

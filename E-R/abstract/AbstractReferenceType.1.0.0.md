@@ -602,7 +602,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellPressureTestGaugeType.1.0.0](../reference-data/WellPressureTestGaugeType.1.0.0.md) | allOf | one |  |
 | Included by | [WellPressureTestProbeType.1.0.0](../reference-data/WellPressureTestProbeType.1.0.0.md) | allOf | one |  |
 | Included by | [WellPressureTestToolName.1.0.0](../reference-data/WellPressureTestToolName.1.0.0.md) | allOf | one |  |
-| Included by | [WellPressureTestValidityType.1.0.0](../reference-data/WellPressureTestValidityType.1.0.0.md) | allOf | one |  |
+| Included by | [WellPressureTestValidityStatus.1.0.0](../reference-data/WellPressureTestValidityStatus.1.0.0.md) | allOf | one |  |
 | Included by | [WellProductType.1.0.0](../reference-data/WellProductType.1.0.0.md) | allOf | one |  |
 | Included by | [WellRole.1.0.0](../reference-data/WellRole.1.0.0.md) | allOf | one |  |
 | Included by | [WellSiteProductType.1.0.0](../reference-data/WellSiteProductType.1.0.0.md) | allOf | one |  |

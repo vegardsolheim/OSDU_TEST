@@ -138,9 +138,9 @@ This reference table describes the type of liner used in the borehole. For examp
 
 |`id` with prefix `namespace:reference-data--LinerType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|GravelPacked|GravelPacked|Gravel Packed|-|Gravel Packed Liner|Workbook Published/LinerType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|PrePerforated|PrePerforated|Pre-Perforated|-|Pre-Perforated Liner|Workbook Published/LinerType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Slotted|Slotted|Slotted|-|Slotted Liner|Workbook Published/LinerType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|GravelPacked|GravelPacked|Gravel Packed|-|Gravel Packed Liner|Workbook ReferenceValues/Published/LinerType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PrePerforated|PrePerforated|Pre-Perforated|-|Pre-Perforated Liner|Workbook ReferenceValues/Published/LinerType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Slotted|Slotted|Slotted|-|Slotted Liner|Workbook ReferenceValues/Published/LinerType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

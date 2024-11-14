@@ -138,8 +138,8 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
 
 |`id` with prefix `namespace:reference-data--LegalStatus:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|compliant|compliant|Compliant|-|The Storage record status is compliant.|OSDU|R3|Workbook Published/LegalStatus.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|incompliant|incompliant|Incompliant|-|The record fails to comply with the legal rules associated with the record&#x27;s legal tag, see Compliance Service.|OSDU|R3|Workbook Published/LegalStatus.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|compliant|compliant|Compliant|-|The Storage record status is compliant.|OSDU|R3|Workbook ReferenceValues/Published/LegalStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|incompliant|incompliant|Incompliant|-|The record fails to comply with the legal rules associated with the record&#x27;s legal tag, see Compliance Service.|OSDU|R3|Workbook ReferenceValues/Published/LegalStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

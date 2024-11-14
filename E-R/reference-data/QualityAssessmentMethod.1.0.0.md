@@ -148,8 +148,8 @@ Platform-known assessment method types with their descriptions.
 
 |`id` with prefix `namespace:reference-data--QualityAssessmentMethod:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|DimensionWeightedAverageAssessment|DimensionWeightedAverageAssessment|Dimension Weighted Average Assessment|-|Quality score is the weighted average of passed QualityDataRule by dimension.|Workbook Published/QualityAssessmentMethod.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
-|WeightedAverageAssessment|WeightedAverageAssessment|Weighted Average Assessment|-|Quality score is the weighted average of passed QualityDataRule.|Workbook Published/QualityAssessmentMethod.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
+|DimensionWeightedAverageAssessment|DimensionWeightedAverageAssessment|Dimension Weighted Average Assessment|-|Quality score is the weighted average of passed QualityDataRule by dimension.|Workbook ReferenceValues/Published/QualityAssessmentMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|WeightedAverageAssessment|WeightedAverageAssessment|Weighted Average Assessment|-|Quality score is the weighted average of passed QualityDataRule.|Workbook ReferenceValues/Published/QualityAssessmentMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

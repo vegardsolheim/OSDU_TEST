@@ -25,8 +25,8 @@
         "Description": "Generic Geopolitical Entity type",
         "Code": "Area",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Area governed by a Associated State-like related system",
         "Code": "AssociatedState",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Area governed by a Autonomous Community-like related system",
         "Code": "AutonomousCommunity",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Area governed by a Barony-like related system",
         "Code": "Barony",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Area governed by a Canton-like related system",
         "Code": "Canton",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "Area governed by a Capital City-like related system",
         "Code": "CapitalCity",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "Area governed by a City-like related system",
         "Code": "City",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         "Description": "Area governed by a Community-like related system",
         "Code": "Community",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -249,8 +249,8 @@
         "Description": "Area governed by a Confederated State-like related system",
         "Code": "ConfederatedState",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -277,8 +277,8 @@
         "Description": "Area governed by a Constituency-like related system",
         "Code": "Constituency",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -305,8 +305,8 @@
         "Description": "Area governed by a Country-like related system",
         "Code": "Country",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -333,8 +333,8 @@
         "Description": "Area governed by a County-like related system",
         "Code": "County",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -361,8 +361,8 @@
         "Description": "Area governed by a Crown Dependency-like related system",
         "Code": "CrownDependency",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -389,8 +389,8 @@
         "Description": "Area governed by a Department-like related system",
         "Code": "Department",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -417,8 +417,8 @@
         "Description": "Area governed by a District-like related system",
         "Code": "District",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -445,8 +445,8 @@
         "Description": "Area governed by a Division-like related system",
         "Code": "Division",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -473,8 +473,8 @@
         "Description": "Area governed by a Duchy-like related system",
         "Code": "Duchy",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -501,8 +501,8 @@
         "Description": "Area governed by a Empire-like related system",
         "Code": "Empire",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -529,8 +529,8 @@
         "Description": "Area governed by a Entity-like related system",
         "Code": "Entity",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -557,8 +557,8 @@
         "Description": "Area governed by a Federated state-like related system",
         "Code": "FederatedState",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -585,8 +585,8 @@
         "Description": "Area governed by a Governorate-like related system",
         "Code": "Governorate",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -613,8 +613,8 @@
         "Description": "Area governed by a Hundred-like related system",
         "Code": "Hundred",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -641,8 +641,8 @@
         "Description": "Area governed by a Indian Reservation-like related system",
         "Code": "IndianReservation",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -669,8 +669,8 @@
         "Description": "Area governed by a Insular Area-like related system",
         "Code": "InsularArea",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -697,8 +697,8 @@
         "Description": "Area governed by a Kingdom-like related system",
         "Code": "Kingdom",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -725,8 +725,8 @@
         "Description": "Area governed by a Local Council-like related system",
         "Code": "LocalCouncil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -753,8 +753,8 @@
         "Description": "Area governed by a Local Government Area-like related system",
         "Code": "LocalGovernmentArea",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -781,8 +781,8 @@
         "Description": "Area governed by a Metropolitan Area-like related system",
         "Code": "MetropolitanArea",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -809,8 +809,8 @@
         "Description": "Area governed by a Municipality-like related system",
         "Code": "Municipality",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -837,8 +837,8 @@
         "Description": "Area governed by a National Recreation Area-like related system",
         "Code": "NationalRecreationArea",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -865,8 +865,8 @@
         "Description": "Area governed by a Oblast-like related system",
         "Code": "Oblast",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -893,8 +893,8 @@
         "Description": "Area governed by a Parish-like related system",
         "Code": "Parish",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -921,8 +921,8 @@
         "Description": "Area governed by a Prefecture-like related system",
         "Code": "Prefecture",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -949,8 +949,8 @@
         "Description": "Area governed by a Principality-like related system",
         "Code": "Principality",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -977,8 +977,8 @@
         "Description": "Area governed by a Province-like related system",
         "Code": "Province",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1005,8 +1005,8 @@
         "Description": "Area governed by a Rancheria-like related system",
         "Code": "Rancheria",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1033,8 +1033,8 @@
         "Description": "Area governed by a Region-like related system",
         "Code": "Region",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1061,8 +1061,8 @@
         "Description": "Area governed by a Regional County-like related system",
         "Code": "RegionalCounty",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1089,8 +1089,8 @@
         "Description": "Area governed by a Rural-like related system",
         "Code": "Rural",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1117,8 +1117,8 @@
         "Description": "Area governed by a Shire-like related system",
         "Code": "Shire",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1145,8 +1145,8 @@
         "Description": "Area governed by a Sovereign State-like related system",
         "Code": "SovereignState",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1173,8 +1173,8 @@
         "Description": "Area governed by a Special Administrative Region-like related system",
         "Code": "SpecialAdministrativeRegion",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1201,8 +1201,8 @@
         "Description": "Area governed by a State-like related system",
         "Code": "State",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1229,8 +1229,8 @@
         "Description": "Area governed by a Territory-like related system",
         "Code": "Territory",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1257,8 +1257,8 @@
         "Description": "Area governed by a Town-like related system",
         "Code": "Town",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1285,8 +1285,8 @@
         "Description": "Area governed by a Township-like related system",
         "Code": "Township",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1313,8 +1313,8 @@
         "Description": "Area governed by a Urban area-like related system",
         "Code": "UrbanArea",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1341,8 +1341,8 @@
         "Description": "Area governed by a Village-like related system",
         "Code": "Village",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1369,8 +1369,8 @@
         "Description": "Area governed by a Voivodeship-like related system",
         "Code": "Voivodeship",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1398,8 +1398,8 @@
         "Description": "DEPRECATED: Please use Code=\"Block\" with Name=\"Block\" instead. Area governed by the Licence/Block related terms definition.",
         "Code": "LicenseBlock",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA ac146bc8.",
-        "CommitDate": "2023-08-10T09:09:45+00:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1426,8 +1426,8 @@
         "Description": "A geographical unit defined by governments, for hydrocarbon leasing and administration activities, including exploration and production.  Also see the related type 'ConcessionLease'.",
         "Code": "Block",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA 77192403.",
-        "CommitDate": "2023-08-15T16:34:59+00:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1460,8 +1460,8 @@
         "Description": "Also known as License.  The geographical area referenced in a permit or contract, within which a company can explore for and produce oil, gas or\u00a0mineral\u00a0resources. Also see related type 'Block'.",
         "Code": "ConcessionLease",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA ac146bc8.",
-        "CommitDate": "2023-08-10T09:09:45+00:00"
+        "Source": "Workbook ReferenceValues/Published/GeoPoliticalEntityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]
