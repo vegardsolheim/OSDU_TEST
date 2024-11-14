@@ -1,4 +1,6 @@
 import os
+import re
+
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
 from typing import Tuple
@@ -6,6 +8,7 @@ from typing import Tuple
 
 class EntityInfo(object):
     __GENERIC_ENTITIES = Constants.generic_group_type_entity_names()
+    __ENTITY_NAME_RE = re.compile(f'^{Constants.ANY_ENTITY_PATTERN}$')
 
     def __init__(self):
         self.group_type_folder = None
@@ -103,10 +106,11 @@ class EntityInfo(object):
         return self.kind()
 
     def is_ok(self) -> bool:
+        valid_entity = self.entity_type is not None and EntityInfo.__ENTITY_NAME_RE.search(self.entity_type)
         return \
                 self.group_type is not None and \
                 self.group_type_folder is not None and \
-                self.entity_type is not None and \
+                valid_entity and \
                 self.major_version is not None and \
                 self.minor_version is not None and \
                 self.patch_version is not None and \
