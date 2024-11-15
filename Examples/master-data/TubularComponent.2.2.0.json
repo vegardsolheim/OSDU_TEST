@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--TubularComponent:6731c77e-e852-59c2-990b-8889431831df",
-  "kind": "osdu:wks:master-data--TubularComponent:2.2.1",
+  "kind": "osdu:wks:master-data--TubularComponent:2.2.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
