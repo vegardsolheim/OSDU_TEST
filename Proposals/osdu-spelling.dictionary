@@ -1431,6 +1431,7 @@ bottvd
 boundstone
 boundstones
 bourdet
+bourdon
 bouvet
 bowspring
 bp
@@ -4462,6 +4463,7 @@ elanmodels
 elasticsearch
 elcr
 elec
+electroacoustic
 electrofacies
 electromotive
 electronvolt
@@ -10887,6 +10889,7 @@ picowatt
 picoweber
 pidx
 piecewise
+piezoresistive
 pife
 pifl
 pige
@@ -14939,6 +14942,7 @@ sswr
 ssws
 sswu
 st
+stabilisations
 stamc
 stap
 starttime
@@ -17391,6 +17395,7 @@ xinsat
 xiwa
 xj
 xl
+xld
 xline
 xlinked
 xlot

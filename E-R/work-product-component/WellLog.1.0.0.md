@@ -295,6 +295,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [StimulationJob.1.0.0](StimulationJob.1.0.0.md) | WellLog[] | many (as array) |  |
 | Referred to by | [StimulationJob.1.1.0](StimulationJob.1.1.0.md) | WellLog[] | many (as array) |  |
 | Referred to by | [StimulationStage.1.0.0](StimulationStage.1.0.0.md) | WellLog[] | many (as array) |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.0.0](../master-data/WellPressureTestAcquisitionJob.1.0.0.md) | ReferencePressureProcessedLogID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

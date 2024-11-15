@@ -3455,6 +3455,39 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Planning Wellbore**<br>
   (OSDU entity type **WellPlanningWellbore** in group-type master-data) Description: _A planned wellbore extending from a point at the earth's surface to the maximum point of penetration (planned total depth)._<br>
     &rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.3.0.md)
+<a name="Well-Pressure-Detailed-Test-Category"></a>
+* **Well Pressure Detailed Test Category**<br>
+  (OSDU entity type **WellPressureDetailedTestCategory** in group-type reference-data) Description: _Indicates which detailed type of test (DST, miniDST, sampling,…) has been conducted within a well pressure test_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellPressureDetailedTestCategory](../../E-R/reference-data/WellPressureDetailedTestCategory.1.0.0.md)
+<a name="Well-Pressure-Test-Acquisition-Job"></a>
+* **Well Pressure Test Acquisition Job**<br>
+  (OSDU entity type **WellPressureTestAcquisitionJob** in group-type master-data) Description: _A Well Pressure Test Acquisition Job is a subset of a Well Pressure Test Acquisition Program - usually assigned to a single contracting company and summarizing the overall testing phases (multiple measurement stations, run over multiple passes from one or more runs).<br>
+  The Acquisition String can change between two different runs - and at each station, only a subset of the "in place" string can be activated - which subset can evolve from 1 measurement to the other._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--WellPressureTestAcquisitionJob](../../E-R/master-data/WellPressureTestAcquisitionJob.1.0.0.md)
+<a name="Well-Pressure-Test-Category"></a>
+* **Well Pressure Test Category**<br>
+  (OSDU entity type **WellPressureTestCategory** in group-type reference-data) Description: _Main Type of Well Pressure Test - as agreed per OSDU work group April 2024_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellPressureTestCategory](../../E-R/reference-data/WellPressureTestCategory.1.0.0.md)
+<a name="Well-Pressure-Test-Gauge-Type"></a>
+* **Well Pressure Test Gauge Type**<br>
+  (OSDU entity type **WellPressureTestGaugeType** in group-type reference-data) Description: _Describes the specific type of gauge installed in an acquisition string and usable to run WellPressureTests_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellPressureTestGaugeType](../../E-R/reference-data/WellPressureTestGaugeType.1.0.0.md)
+<a name="Well-Pressure-Test-Probe-Type"></a>
+* **Well Pressure Test Probe Type**<br>
+  (OSDU entity type **WellPressureTestProbeType** in group-type reference-data) Description: _Type of the probe installed or active in the acquisition tool string_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellPressureTestProbeType](../../E-R/reference-data/WellPressureTestProbeType.1.0.0.md)
+<a name="Well-Pressure-Test-Raw-Measurement"></a>
+* **Well Pressure Test Raw Measurement**<br>
+  (OSDU entity type **WellPressureTestRawMeasurement** in group-type work-product-component) Description: _Entity aiming to capture raw measurements from Well Pressure Tests. It aims to capture single test file gathering raw measurements before any kind of processing, composing, interpretation or analysis_<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellPressureTestRawMeasurement](../../E-R/work-product-component/WellPressureTestRawMeasurement.1.0.0.md)
+<a name="Well-Pressure-Test-Tool-Name"></a>
+* **Well Pressure Test Tool Name**<br>
+  (OSDU entity type **WellPressureTestToolName** in group-type reference-data) Description: _Long Name of the Tool used for a Well Pressure Test_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellPressureTestToolName](../../E-R/reference-data/WellPressureTestToolName.1.0.0.md)
+<a name="Well-Pressure-Test-Validity-Status"></a>
+* **Well Pressure Test Validity Status**<br>
+  (OSDU entity type **WellPressureTestValidityStatus** in group-type reference-data) Description: _List of Validity Status for any kind of Well Pressure Test (basically Failed or Valid)_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellPressureTestValidityStatus](../../E-R/reference-data/WellPressureTestValidityStatus.1.0.0.md)
 <a name="Well-Product-Type"></a>
 * **Well Product Type**<br>
   (OSDU entity type **WellProductType** in group-type reference-data) Description: _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._<br>
@@ -3483,6 +3516,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Technology Applied**<br>
   (OSDU entity type **WellTechnologyApplied** in group-type reference-data) Description: _Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellTechnologyApplied](../../E-R/reference-data/WellTechnologyApplied.1.0.0.md)
+<a name="Well-Treatment-Type"></a>
+* **Well Treatment Type**<br>
+  (OSDU entity type **WellTreatmentType** in group-type reference-data) Description: _Describes the type of treatment applied to a specific well or wellbore (such as acidizing,… )_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellTreatmentType](../../E-R/reference-data/WellTreatmentType.1.0.0.md)
 <a name="Well-known-Schema"></a>
 * **Well-known Schema**<br>
   A standardized schema associated with a 'type' of the data, i.e. `kind` within a data domain. The schema will be most accommodative for that data domain type. It is a schema that is used to understand and/or process data in particular for discovery, exchange and default consumption. Schemas delivered by OSDU Data Definitions all carry the `wks` identifier in the `kind` and are well-known by definition.

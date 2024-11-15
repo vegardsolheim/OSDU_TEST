@@ -167,6 +167,7 @@ The value type of well log curve samples, e.g. Float, double, string.
 | Referred to by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | Curves[].CurveSampleTypeID | one |  |
 | Referred to by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | Curves[].CurveSampleTypeID | one |  |
 | Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | Curves[].CurveSampleTypeID | one |  |
+| Referred to by | [WellPressureTestRawMeasurement.1.0.0](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md) | Curves[].CurveSampleTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

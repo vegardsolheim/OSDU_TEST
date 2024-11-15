@@ -26,7 +26,7 @@ skinparam class {
 }
 package "ReservoirSegment Referenced-by View" <<rectangle>>
 {
-class "<size:24>ReservoirSegment</size>" as ReservoirSegment <<master-data>>
+class "<size:36>ReservoirSegment</size>" as ReservoirSegment <<master-data>>
 left to right direction
 class "ReservoirSegment" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -40,6 +40,9 @@ package "master-data Entities" as MasterData <<frame>>
 {
 class "ReservoirSegment" <<master-data>> {
 ParentReservoirEntityID
+}
+class "WellPressureTestAcquisitionJob" <<master-data>> {
+PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[]
 }
 class "WellboreOpening" <<master-data>> {
 ReservoirSegmentIDs[]

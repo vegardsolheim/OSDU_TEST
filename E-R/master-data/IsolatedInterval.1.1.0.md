@@ -292,6 +292,7 @@ A hydraulic/pressure isolated interval in one or more Wellbores that functions t
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.0.0](WellPressureTestAcquisitionJob.1.0.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].CompletionID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
