@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--WellOperationsReport:292b3eb6-4e71-5b07-939a-fc50bfdabe3a",
-  "kind": "osdu:wks:work-product-component--WellOperationsReport:2.0.0",
+  "kind": "osdu:wks:work-product-component--WellOperationsReport:2.1.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

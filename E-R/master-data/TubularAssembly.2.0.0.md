@@ -266,6 +266,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [TubularAssembly.2.1.0](TubularAssembly.2.1.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularComponent.2.0.0](TubularComponent.2.0.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularComponent.2.1.0](TubularComponent.2.1.0.md) | ParentAssemblyID | one |  |
+| Referred to by | [TubularComponent.2.2.0](TubularComponent.2.2.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularExternalComponent.2.0.0](TubularExternalComponent.2.0.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [WellBarrierElementTest.1.3.0](WellBarrierElementTest.1.3.0.md) | TubularAssemblyID | one |  |

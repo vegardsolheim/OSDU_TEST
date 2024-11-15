@@ -528,7 +528,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [TubularAssemblyType.1.0.0](../reference-data/TubularAssemblyType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponentConnectionType.1.0.0](../reference-data/TubularComponentConnectionType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponentGrade.1.0.0](../reference-data/TubularComponentGrade.1.0.0.md) | allOf | one |  |
+| Included by | [TubularComponentNozzleType.1.0.0](../reference-data/TubularComponentNozzleType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponentPinBoxType.1.0.0](../reference-data/TubularComponentPinBoxType.1.0.0.md) | allOf | one |  |
+| Included by | [TubularComponentSensorType.1.0.0](../reference-data/TubularComponentSensorType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponentType.1.0.0](../reference-data/TubularComponentType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponentType.1.1.0](../reference-data/TubularComponentType.1.1.0.md) | allOf | one |  |
 | Included by | [TubularDirection.1.0.0](../reference-data/TubularDirection.1.0.0.md) | allOf | one |  |
