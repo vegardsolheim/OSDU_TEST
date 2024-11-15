@@ -2204,6 +2204,6 @@ Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-20
          3. New [reference-data--WellPressureTestGaugeType:1.0.0](./reference-data/WellPressureTestGaugeType.1.0.0.md)
          1. New [reference-data--WellPressureTestProbeType:1.0.0](./reference-data/WellPressureTestProbeType.1.0.0.md)
          1. New [reference-data--WellPressureTestValidityStatus:1.0.0](./reference-data/WellPressureTestValidityStatus.1.0.0.md)
-         1. New [reference-data--WellPressureTestToolName:1.0.0](./reference-data/WellPressureToolName.1.0.0.md)
+         1. New [reference-data--WellPressureTestToolName:1.0.0]() without any value lists yet
          1. New [reference-data--WellTreatmentType:1.0.0](./reference-data/WellTreatmentType.1.0.0.md)
       
