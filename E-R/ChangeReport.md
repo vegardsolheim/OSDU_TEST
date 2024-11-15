@@ -2178,7 +2178,7 @@ Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-20
    3. **Well Plan**
       1. [master-data--WellPlanningWellbore:1.3.0](./master-data/WellPlanningWellbore.1.3.0.md) updated with new `PlannedCasingDesigns` and `PlannedWellActivityProgramID` differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--WellPlanningWellbore.1.2.0.md).
    4. **Well Equipment**
-      1. [master-data--TubularComponent:2.2.0](./master-data/TubularComponent.2.2.0.md) updated with new `Nozzle` and `Sensor` nested structure - invokable as arrays from the TubularComponent main schema. Differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--TubularComponent.2.2.0.md).
+      1. [master-data--TubularComponent:2.2.0](./master-data/TubularComponent.2.2.0.md) updated with new `Nozzle` and `Sensor` nested structure - invokable as arrays from the TubularComponent main schema. Differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--TubularComponent.2.1.0.md).
 3. **Reference Values**
    1. PPDM update (2024-10-15), with changes to [reference-data--SeismicHorizonType:1.0.2](../Guides/MigrationGuides/M25.2/reference-data--SeismicHorizonType.1.0.1.md).
    2. Well Activity related (as mentioned above)
