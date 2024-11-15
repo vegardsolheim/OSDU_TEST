@@ -149,11 +149,11 @@ List of reservoir status values, describing past and current state of the reserv
 
 |`id` with prefix `namespace:reference-data--ReservoirStatusType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Abandoned|Abandoned|Abandoned|-|The Reservoir has been abandoned|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA d8e26b09.|2023-05-18T15:13:24+00:00|
-|Active|Active|Active|-|The Reservoir is Active|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|
-|Discovery|Discovery|Discovery|-|The Reservoir has been discovered|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|
-|FirstInjection|FirstInjection|FirstInjection|-|The First Injection has happened|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|
-|FirstProduction|FirstProduction|FirstProduction|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ProductionStarted"<br>&nbsp;&nbsp;}<br>]|The First Production has happened|Workbook ReferenceValues/Published/ReservoirStatusType.1.0.0.xlsx; commit SHA 8e3a48bb.|2023-05-03T05:42:16+00:00|
+|Abandoned|Abandoned|Abandoned|-|The Reservoir has been abandoned|Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Active|Active|Active|-|The Reservoir is Active|Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Discovery|Discovery|Discovery|-|The Reservoir has been discovered|Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FirstInjection|FirstInjection|FirstInjection|-|The First Injection has happened|Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FirstProduction|FirstProduction|FirstProduction|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ProductionStarted"<br>&nbsp;&nbsp;}<br>]|The First Production has happened|Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

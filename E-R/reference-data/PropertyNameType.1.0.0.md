@@ -138,13 +138,13 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 
 |`id` with prefix `namespace:reference-data--PropertyNameType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Delta|Delta|Delta|-|Anisotropy parameter - near offset|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
-|Epsilon|Epsilon|Epsilon|-|Anisotropy parameter - horizontal versus vertical difference|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
-|Eta|Eta|Eta|-|Anisotropy parameter - long offset deviation from nmo|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
-|V0|V0|V0|-|Velocity parameter - zero offset|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
-|Vnmo|Vnmo|Vnmo|-|Velocity parameter - hyperbolic moveout|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
-|Vp|Vp|Vp|-|Velocity parameter - primary wave group velocity|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
-|Vs|Vs|Vs|-|Velocity parameter - shear wave group velocity|Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.|2021-02-08T21:23:56-05:00|
+|Delta|Delta|Delta|-|Anisotropy parameter - near offset|Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Epsilon|Epsilon|Epsilon|-|Anisotropy parameter - horizontal versus vertical difference|Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Eta|Eta|Eta|-|Anisotropy parameter - long offset deviation from nmo|Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|V0|V0|V0|-|Velocity parameter - zero offset|Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Vnmo|Vnmo|Vnmo|-|Velocity parameter - hyperbolic moveout|Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Vp|Vp|Vp|-|Velocity parameter - primary wave group velocity|Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Vs|Vs|Vs|-|Velocity parameter - shear wave group velocity|Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

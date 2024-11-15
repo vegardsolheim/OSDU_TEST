@@ -25,8 +25,8 @@
         "Description": "Cement Displacement",
         "Code": "CementDisplacement",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Chemical Wash",
         "Code": "ChemicalWash",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Completion Fluid",
         "Code": "CompletionFluid",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Drilling Fluid",
         "Code": "DrillingFluid",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Flush",
         "Code": "Flush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "Hole Cleaning Sweep",
         "Code": "HoleCleaningSweep",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "Pipe Release Pill",
         "Code": "PipeReleasePill",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         "Description": "Plug",
         "Code": "Plug",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -249,8 +249,8 @@
         "Description": "Spacer",
         "Code": "Spacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -277,8 +277,8 @@
         "Description": "Suspension Fluid",
         "Code": "SuspensionFluid",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -305,8 +305,8 @@
         "Description": "Packer Fluid",
         "Code": "PackerFluid",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.",
-        "CommitDate": "2023-08-01T08:27:02+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

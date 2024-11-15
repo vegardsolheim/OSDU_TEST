@@ -36,8 +36,8 @@
         "Code": "Cement.Anhydrite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -75,8 +75,8 @@
         "Code": "Cement.Ankerite",
         "AttributionAuthority": "CCG",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -114,8 +114,8 @@
         "Code": "Cement.Bitumen",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -153,8 +153,8 @@
         "Code": "Cement.Calcite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -192,8 +192,8 @@
         "Code": "Cement.Chlorite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -231,8 +231,8 @@
         "Code": "Cement.Concretions",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -270,8 +270,8 @@
         "Code": "Cement.Dolomite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -309,8 +309,8 @@
         "Code": "Cement.Gypsum",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -348,8 +348,8 @@
         "Code": "Cement.Halite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -387,8 +387,8 @@
         "Code": "Cement.Illite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -426,8 +426,8 @@
         "Code": "Cement.Kaolinite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -465,8 +465,8 @@
         "Code": "Cement.Quartz",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -504,8 +504,8 @@
         "Code": "Cement.Siderite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -543,8 +543,8 @@
         "Code": "Cement.Smectite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Cement",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -582,8 +582,8 @@
         "Code": "Composition.Anhydritic",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -621,8 +621,8 @@
         "Code": "Composition.Anorthositic",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -660,8 +660,8 @@
         "Code": "Composition.Argillaceous",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -699,8 +699,8 @@
         "Code": "Composition.Bituminous",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -738,8 +738,8 @@
         "Code": "Composition.Calcaerous",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -777,8 +777,8 @@
         "Code": "Composition.Carbonaceous",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -816,8 +816,8 @@
         "Code": "Composition.Carbonatic",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -855,8 +855,8 @@
         "Code": "Composition.Doleritic",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -894,8 +894,8 @@
         "Code": "Composition.Dolomitic",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -933,8 +933,8 @@
         "Code": "Composition.Feldspathic",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -972,8 +972,8 @@
         "Code": "Composition.Fossiliferous",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1011,8 +1011,8 @@
         "Code": "Composition.Glauconitic",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1050,8 +1050,8 @@
         "Code": "Composition.Gypsic",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1089,8 +1089,8 @@
         "Code": "Composition.Halitic",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1128,8 +1128,8 @@
         "Code": "Composition.Hematitic",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1167,8 +1167,8 @@
         "Code": "Composition.Impure",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1206,8 +1206,8 @@
         "Code": "Composition.IronRich",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1245,8 +1245,8 @@
         "Code": "Composition.Kalsilitic",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1284,8 +1284,8 @@
         "Code": "Composition.Komatiitic",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1323,8 +1323,8 @@
         "Code": "Composition.Melilitic",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1362,8 +1362,8 @@
         "Code": "Composition.Micaceous",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1401,8 +1401,8 @@
         "Code": "Composition.Micritic",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1440,8 +1440,8 @@
         "Code": "Composition.Muddy",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1479,8 +1479,8 @@
         "Code": "Composition.Organic",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1518,8 +1518,8 @@
         "Code": "Composition.Phonolitoid",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1557,8 +1557,8 @@
         "Code": "Composition.Phosphatic",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1596,8 +1596,8 @@
         "Code": "Composition.Pyritic",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1635,8 +1635,8 @@
         "Code": "Composition.Pyroclastic",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1674,8 +1674,8 @@
         "Code": "Composition.Sandy",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1713,8 +1713,8 @@
         "Code": "Composition.Silicaceous",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1752,8 +1752,8 @@
         "Code": "Composition.Siliceous",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1791,8 +1791,8 @@
         "Code": "Composition.Silty",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1830,8 +1830,8 @@
         "Code": "Composition.Sparitic",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1869,8 +1869,8 @@
         "Code": "Composition.Syenitoid",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1908,8 +1908,8 @@
         "Code": "Composition.Tephritoid",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1947,8 +1947,8 @@
         "Code": "Composition.Tholeiitic",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1986,8 +1986,8 @@
         "Code": "Composition.Trachytic",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2025,8 +2025,8 @@
         "Code": "Composition.Trachytoid",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2064,8 +2064,8 @@
         "Code": "Composition.UraniumRich",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Composition",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2103,8 +2103,8 @@
         "Code": "Genesis.Aeolian",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Genesis",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2142,8 +2142,8 @@
         "Code": "Genesis.Alterated",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Genesis",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2181,8 +2181,8 @@
         "Code": "Genesis.Dyke",
         "AttributionAuthority": "EQN",
         "QualifierCategory": "Genesis",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2220,8 +2220,8 @@
         "Code": "Genesis.Extrusive",
         "AttributionAuthority": "CCG",
         "QualifierCategory": "Genesis",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2259,8 +2259,8 @@
         "Code": "Genesis.ImpactGenerated",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Genesis",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2298,8 +2298,8 @@
         "Code": "Genesis.Intrusive",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Genesis",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2337,8 +2337,8 @@
         "Code": "Genesis.Lacustrine",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Genesis",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2376,8 +2376,8 @@
         "Code": "Genesis.Marine",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Genesis",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2415,8 +2415,8 @@
         "Code": "Genesis.Metasomatic",
         "AttributionAuthority": "CCG",
         "QualifierCategory": "Genesis",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2454,8 +2454,8 @@
         "Code": "Genesis.Ophiolitic",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Genesis",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2493,8 +2493,8 @@
         "Code": "Genesis.Sill",
         "AttributionAuthority": "EQN",
         "QualifierCategory": "Genesis",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2532,8 +2532,8 @@
         "Code": "Genesis.Terrestric",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Genesis",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2571,8 +2571,8 @@
         "Code": "Grain-Size.Coarse",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Grain-Size",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2610,8 +2610,8 @@
         "Code": "Grain-Size.Fine",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Grain-Size",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2649,8 +2649,8 @@
         "Code": "Grain-Size.Medium",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Grain-Size",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2688,8 +2688,8 @@
         "Code": "Grain-Type.Bioclastic",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Grain-Type",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2727,8 +2727,8 @@
         "Code": "Grain-Type.Ooid",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Grain-Type",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2766,8 +2766,8 @@
         "Code": "Mineral.Anhydrite",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Mineral",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2805,8 +2805,8 @@
         "Code": "Mineral.Calcite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Mineral",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2844,8 +2844,8 @@
         "Code": "Mineral.Chamosite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Mineral",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2883,8 +2883,8 @@
         "Code": "Mineral.Chert",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Mineral",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2922,8 +2922,8 @@
         "Code": "Mineral.Feldspar",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Mineral",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2961,8 +2961,8 @@
         "Code": "Mineral.Glauconite",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Mineral",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3000,8 +3000,8 @@
         "Code": "Mineral.Phosphate",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Mineral",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3039,8 +3039,8 @@
         "Code": "Mineral.Phosphorite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Mineral",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3078,8 +3078,8 @@
         "Code": "Mineral.Pyrite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Mineral",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3117,8 +3117,8 @@
         "Code": "Mineral.Siderite",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Mineral",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3156,8 +3156,8 @@
         "Code": "Mineral.Sulphate",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Mineral",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3195,8 +3195,8 @@
         "Code": "Sample.NoDescription",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Sample",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3234,8 +3234,8 @@
         "Code": "Sample.NoSample",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Sample",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3273,8 +3273,8 @@
         "Code": "Sample.Unconsolidated",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Sample",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3312,8 +3312,8 @@
         "Code": "Sample.Undifferentiated",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Sample",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3351,8 +3351,8 @@
         "Code": "Sample.Unknown",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Sample",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3390,8 +3390,8 @@
         "Code": "Sorting.Moderate",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Sorting",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3429,8 +3429,8 @@
         "Code": "Sorting.Poor",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Sorting",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3468,8 +3468,8 @@
         "Code": "Sorting.Well",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Sorting",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3507,8 +3507,8 @@
         "Code": "Texture.Bioturbated",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3546,8 +3546,8 @@
         "Code": "Texture.Chalk",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3585,8 +3585,8 @@
         "Code": "Texture.FaultBreccia",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3624,8 +3624,8 @@
         "Code": "Texture.FineGrainedIgneous",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3663,8 +3663,8 @@
         "Code": "Texture.Foliated",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3702,8 +3702,8 @@
         "Code": "Texture.FragmentalIgneous",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3741,8 +3741,8 @@
         "Code": "Texture.Latitic",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3780,8 +3780,8 @@
         "Code": "Texture.Ooilitic",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Texture",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3819,8 +3819,8 @@
         "Code": "Texture.Pegmatite",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3858,8 +3858,8 @@
         "Code": "Texture.SolutionBreccia",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3897,8 +3897,8 @@
         "Code": "Texture.Carbonate.Grainstone",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture.Carbonate",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3936,8 +3936,8 @@
         "Code": "Texture.Carbonate.Packstone",
         "AttributionAuthority": "SLB",
         "QualifierCategory": "Texture.Carbonate",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3975,8 +3975,8 @@
         "Code": "Texture.Carbonate.Porous",
         "AttributionAuthority": "Shell",
         "QualifierCategory": "Texture.Carbonate",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4014,8 +4014,8 @@
         "Code": "Texture.Carbonate.Vuggy",
         "AttributionAuthority": "Equinor",
         "QualifierCategory": "Texture.Carbonate",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4053,8 +4053,8 @@
         "Code": "Texture.Carbonate.Wackestone",
         "AttributionAuthority": "SLB",
         "QualifierCategory": "Texture.Carbonate",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4092,8 +4092,8 @@
         "Code": "Texture.Carbonate.Dunham.Boundstone",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture.Carbonate.Dunham",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4131,8 +4131,8 @@
         "Code": "Texture.Carbonate.Dunham.Crystalline",
         "AttributionAuthority": "CGG",
         "QualifierCategory": "Texture.Carbonate.Dunham",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4170,8 +4170,8 @@
         "Code": "Texture.Carbonate.Dunham.Mudstone",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture.Carbonate.Dunham",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4209,8 +4209,8 @@
         "Code": "Texture.Carbonate.Dunham.Packstone",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture.Carbonate.Dunham",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4248,8 +4248,8 @@
         "Code": "Texture.Carbonate.EmbryKlovan.Bafflestone",
         "AttributionAuthority": "CGG",
         "QualifierCategory": "Texture.Carbonate.EmbryKlovan",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4287,8 +4287,8 @@
         "Code": "Texture.Carbonate.EmbryKlovan.Bindstone",
         "AttributionAuthority": "CGG",
         "QualifierCategory": "Texture.Carbonate.EmbryKlovan",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4326,8 +4326,8 @@
         "Code": "Texture.Carbonate.EmbryKlovan.Floatstone",
         "AttributionAuthority": "CGG",
         "QualifierCategory": "Texture.Carbonate.EmbryKlovan",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4365,8 +4365,8 @@
         "Code": "Texture.Carbonate.EmbryKlovan.Framestone",
         "AttributionAuthority": "Energistics",
         "QualifierCategory": "Texture.Carbonate.EmbryKlovan",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4404,8 +4404,8 @@
         "Code": "Texture.Carbonate.EmbryKlovan.Rudstone",
         "AttributionAuthority": "CGG",
         "QualifierCategory": "Texture.Carbonate.EmbryKlovan",
-        "Source": "Workbook Published/LithologyQualifier.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyQualifier.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

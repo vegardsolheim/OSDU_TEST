@@ -25,8 +25,8 @@
         "Description": "Hydrocarbon trap where the trapping element is controled by post- or syndepositional deformation or displacement of reservoir and/or sealing units",
         "Code": "Structural",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.0.0.xlsx; commit SHA f78f29f9.",
-        "CommitDate": "2023-12-20T15:07:00+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Hydrocarbon trap where the trapping element is controled by depositional, erosional, or diagenetic configuration of reservoir and/or sealing units",
         "Code": "Stratigraphic",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.0.0.xlsx; commit SHA f78f29f9.",
-        "CommitDate": "2023-12-20T15:07:00+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Hydrocarbon trap where the trapping element combines more than one type of trap",
         "Code": "Combination",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.0.0.xlsx; commit SHA f78f29f9.",
-        "CommitDate": "2023-12-20T15:07:00+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirTrappingMechanismType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

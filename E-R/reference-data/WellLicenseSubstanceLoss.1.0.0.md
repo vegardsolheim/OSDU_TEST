@@ -148,9 +148,9 @@ The identify of any substance that escapes or spills, particularly when unintend
 
 |`id` with prefix `namespace:reference-data--WellLicenseSubstanceLoss:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Escape|Escape|Escape|-|-|Workbook ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|Spill|Spill|Spill|-|-|Workbook ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|Vent|Vent|Vent|-|-|Workbook ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
+|Escape|Escape|Escape|-|-|Workbook ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Spill|Spill|Spill|-|-|Workbook ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Vent|Vent|Vent|-|-|Workbook ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

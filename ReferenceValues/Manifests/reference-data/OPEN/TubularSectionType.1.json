@@ -23,8 +23,8 @@
       "data": {
         "Name": "Casing",
         "Code": "Casing",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.0.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -49,8 +49,8 @@
       "data": {
         "Name": "Float Collar",
         "Code": "FloatCollar",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.0.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -75,8 +75,8 @@
       "data": {
         "Name": "Hangers",
         "Code": "Hangers",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.0.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -101,8 +101,8 @@
       "data": {
         "Name": "Polished Bore Receptacles",
         "Code": "PolishedBoreReceptacles",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.0.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -127,8 +127,8 @@
       "data": {
         "Name": "Packer",
         "Code": "Packer",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.0.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -153,8 +153,8 @@
       "data": {
         "Name": "Casing Scraper",
         "Code": "CasingScraper",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.0.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -179,8 +179,8 @@
       "data": {
         "Name": "Wellbore Equipment",
         "Code": "WellboreEquipment",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.0.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -205,8 +205,8 @@
       "data": {
         "Name": "Unknown",
         "Code": "Unknown",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.0.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

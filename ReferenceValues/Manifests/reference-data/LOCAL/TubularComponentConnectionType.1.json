@@ -24,8 +24,8 @@
         "Name": "Casing.Landed",
         "Description": "Landed typed connection of a Casing Component",
         "Code": "CasingLanded",
-        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentConnectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Casing.Self-Sealing-Threaded",
         "Description": "Self-Sealing-Threaded  typed connection of a Casing Component",
         "Code": "CasingSelfSealingThreaded",
-        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentConnectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Tubing.DogsCompressionFit-NotSealed",
         "Description": "Dogs Compression Fit NotSealed  typed connection of a Tubing Component",
         "Code": "TubingDogsCompressionFitNotSealed",
-        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentConnectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Rod.Eating Nipple-Cup",
         "Description": "Eating Nipple-Cup  typed connection of a Rod Component",
         "Code": "RodEatingNippleCup",
-        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentConnectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Any.Cemented-in-Place",
         "Description": "Cemented in Place typed connection for any type of Tubular Component",
         "Code": "AnyCementedInPlace",
-        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentConnectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "box",
         "Description": "Component connection from 'box' type",
         "Code": "box",
-        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentConnectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -186,8 +186,8 @@
         "Name": "flange",
         "Description": "Component connection from 'flange' type",
         "Code": "flange",
-        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentConnectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -213,8 +213,8 @@
         "Name": "mandrel",
         "Description": "Component connection from 'mandrel' type",
         "Code": "mandrel",
-        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentConnectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -240,8 +240,8 @@
         "Name": "pin",
         "Description": "Component connection from 'pin' type",
         "Code": "pin",
-        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentConnectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -267,8 +267,8 @@
         "Name": "welded",
         "Description": "Component connection from 'welded' type",
         "Code": "welded",
-        "Source": "Workbook Published/TubularComponentConnectionType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentConnectionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

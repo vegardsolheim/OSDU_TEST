@@ -148,8 +148,8 @@ Cement option used for the isolated interval, for example, Cemented, Uncemented.
 
 |`id` with prefix `namespace:reference-data--IsolatedIntervalCementOption:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Cemented|Cemented|Cemented|-|Isolated Interval is cemented requiring perforations to create a flowpath between the formation/reservoir and the production annulus|OSDU|Workbook Published/IsolatedIntervalCementOption.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
-|Uncemented|Uncemented|Uncemented|-|Isolated Interval is not cemented so using natural flowpath from the formation/reservoir into the production annulus|OSDU|Workbook Published/IsolatedIntervalCementOption.1.0.0.xlsx; commit SHA 7a9aeb7d.|2023-09-27T08:31:01+00:00|
+|Cemented|Cemented|Cemented|-|Isolated Interval is cemented requiring perforations to create a flowpath between the formation/reservoir and the production annulus|OSDU|Workbook ReferenceValues/Published/IsolatedIntervalCementOption.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Uncemented|Uncemented|Uncemented|-|Isolated Interval is not cemented so using natural flowpath from the formation/reservoir into the production annulus|OSDU|Workbook ReferenceValues/Published/IsolatedIntervalCementOption.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

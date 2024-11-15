@@ -12,6 +12,7 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 * Governance Authorities: OSDU, Energistics
 * Reference value type, governance model: OPEN
 * Reference value workbook [ExistenceKind.1.xlsx](../../ReferenceValues/Published/ExistenceKind.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--ExistenceKind:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--ExistenceKind.1.0.0.md)
 * Link to &rarr; [Authoring Schema ExistenceKind.1.0.0.json](../../Authoring/reference-data/ExistenceKind.1.0.0.json)
 * Link to &rarr; [Generated Schema ExistenceKind.1.0.0.json](../../Generated/reference-data/ExistenceKind.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ExistenceKind.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ExistenceKind.1.0.0.json)
@@ -136,16 +137,16 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
 * Link to the full reference value manifest for &rarr; [ExistenceKind](../../ReferenceValues/Manifests/reference-data/OPEN/ExistenceKind.1.json).
 * Link to the reference value workbook for &rarr; [ExistenceKind.1.xlsx](../../ReferenceValues/Published/ExistenceKind.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ExistenceKind:`|Code|Name|NameAlias|Description|AttributionAuthority|Comment|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Actual|Actual|Actual|-|The data describes a concrete, real implementation currently setup on field.|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Inactive|Inactive|Inactive|-|The data described are no longer active.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|MarkedForDisposal|MarkedForDisposal|Marked for Disposal|-|The data are marked for disposal.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Planned|Planned|Planned|-|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Predicted|Predicted|Predicted|-|The data describes a prediction or forecast.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Proposed|Proposed|Proposed|-|The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Prototype|Prototype|Prototype|-|The data describes a concrete implementation currently setup on field for TEST purpose.|OSDU|Proposed for Tubular (Well Delivery Schema)|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Simulated|Simulated|Simulated|-|The data is generated as a result of a simulation.|OSDU|-|Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|`id` with prefix `namespace:reference-data--ExistenceKind:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Actual|Actual|Actual|-|The data describes a concrete, real implementation currently setup on field.|OSDU|Workbook ReferenceValues/Published/ExistenceKind.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Inactive|Inactive|Inactive|-|The data described are no longer active.|OSDU|Workbook ReferenceValues/Published/ExistenceKind.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|MarkedForDisposal|MarkedForDisposal|Marked for Disposal|-|The data are marked for disposal.|OSDU|Workbook ReferenceValues/Published/ExistenceKind.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Planned|Planned|Planned|-|The data describes a planified implementation of object under study and/or analysis, subject to evolve - prior being concretely deployed.|OSDU|Workbook ReferenceValues/Published/ExistenceKind.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Predicted|Predicted|Predicted|-|The data describes a prediction or forecast.|OSDU|Workbook ReferenceValues/Published/ExistenceKind.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Proposed|Proposed|Proposed|-|The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.|OSDU|Workbook ReferenceValues/Published/ExistenceKind.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Prototype|Prototype|Prototype|-|The data describes a concrete implementation currently setup on field for TEST purpose.|OSDU|Workbook ReferenceValues/Published/ExistenceKind.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Simulated|Simulated|Simulated|-|The data is generated as a result of a simulation.|OSDU|Workbook ReferenceValues/Published/ExistenceKind.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

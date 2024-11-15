@@ -149,10 +149,10 @@ Phase of the value chain to which the referring item has been associated with, e
 
 |`id` with prefix `namespace:reference-data--ValueChainStatusType:`|Code|Name|NameAlias|Description|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Exploration|Exploration|Exploration|-|The item referring to this ValueChainStatusType is used in the exploration phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
-|FieldDevelopment|FieldDevelopment|Field Development|-|The item referring to this ValueChainStatusType is used in the development phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
-|LateLife|LateLife|Late Life|-|The item referring to this ValueChainStatusType is used in the late life phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
-|Production|Production|Production|-|The item referring to this ValueChainStatusType is used in the production phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.0.1.xlsx; commit SHA 68d8651c.|2023-05-03T10:06:53+00:00|
+|Exploration|Exploration|Exploration|-|The item referring to this ValueChainStatusType is used in the exploration phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FieldDevelopment|FieldDevelopment|Field Development|-|The item referring to this ValueChainStatusType is used in the development phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LateLife|LateLife|Late Life|-|The item referring to this ValueChainStatusType is used in the late life phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Production|Production|Production|-|The item referring to this ValueChainStatusType is used in the production phase.|1|EQN|Workbook ReferenceValues/Published/ValueChainStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

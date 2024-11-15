@@ -12,6 +12,7 @@ The Perforating Gun Centralization Method Type used in a perforation interval.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [PerforationCentralizationMethodType.1.xlsx](../../ReferenceValues/Published/PerforationCentralizationMethodType.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--PerforationCentralizationMethodType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-PerforationCentralizationMethodType.1.0.0.xlsx](../../Proposals/reference-data/schema-PerforationCentralizationMethodType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationCentralizationMethodType.1.0.0.json](../../Authoring/reference-data/PerforationCentralizationMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationCentralizationMethodType.1.0.0.json](../../Generated/reference-data/PerforationCentralizationMethodType.1.0.0.json)
@@ -148,9 +149,9 @@ The Perforating Gun Centralization Method Type used in a perforation interval.
 
 |`id` with prefix `namespace:reference-data--PerforationCentralizationMethodType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|FinnedSub|FinnedSub|Finned Sub|-|Finned Sub and Rings|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|MechanicalBowSpringCentralizer|MechanicalBowSpringCentralizer|Mechanical Bow Spring Centralizer|-|Mechanical Bow Spring Centralizer|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|None|None|None|-|None|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|FinnedSub|FinnedSub|Finned Sub|-|Finned Sub and Rings|Workbook ReferenceValues/Published/PerforationCentralizationMethodType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|MechanicalBowSpringCentralizer|MechanicalBowSpringCentralizer|Mechanical Bow Spring Centralizer|-|Mechanical Bow Spring Centralizer|Workbook ReferenceValues/Published/PerforationCentralizationMethodType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|None|-|-|-|-|Workbook ReferenceValues/Published/PerforationCentralizationMethodType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

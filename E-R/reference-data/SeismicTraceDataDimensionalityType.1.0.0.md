@@ -138,10 +138,10 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 
 |`id` with prefix `namespace:reference-data--SeismicTraceDataDimensionalityType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|1D|1D|1D|-|Trace dataset represents a single depth point (e.g. seismogram)|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|
-|2D|2D|2D|-|Trace dataset represents depth points along a line (e.g. section)|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|
-|3D|3D|3D|-|Trace dataset represents  depth points across a plane (e.g. volume)|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|
-|4D|4D|4D|-|Trace dataset represents depth points with time lapse|Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.|2020-12-09T08:37:52-05:00|
+|1D|1D|1D|-|Trace dataset represents a single depth point (e.g. seismogram)|Workbook ReferenceValues/Published/SeismicTraceDataDimensionalityType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|2D|2D|2D|-|Trace dataset represents depth points along a line (e.g. section)|Workbook ReferenceValues/Published/SeismicTraceDataDimensionalityType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|3D|3D|3D|-|Trace dataset represents  depth points across a plane (e.g. volume)|Workbook ReferenceValues/Published/SeismicTraceDataDimensionalityType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|4D|4D|4D|-|Trace dataset represents depth points with time lapse|Workbook ReferenceValues/Published/SeismicTraceDataDimensionalityType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

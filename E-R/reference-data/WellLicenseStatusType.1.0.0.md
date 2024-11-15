@@ -149,15 +149,15 @@ Some status information is permanent or semipermanent. Other status information 
 
 |`id` with prefix `namespace:reference-data--WellLicenseStatusType:`|Code|Name|NameAlias|Description|StatusClassID|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Corporate.Approved|Corporate.Approved|Approved|-|-|WellLicenseStatusClass:Corporate:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|Corporate.Deferred|Corporate.Deferred|Deferred|-|-|WellLicenseStatusClass:Corporate:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|Corporate.Proposed|Corporate.Proposed|Proposed|-|-|WellLicenseStatusClass:Corporate:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|Corporate.Rejected|Corporate.Rejected|Rejected|-|-|WellLicenseStatusClass:Corporate:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|Corporate.UnderReview|Corporate.UnderReview|Under Review|-|-|WellLicenseStatusClass:Corporate:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|Regulatory.ApplicationSubmitted|Regulatory.ApplicationSubmitted|Application Submitted|-|-|WellLicenseStatusClass:Regulatory:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|Regulatory.Approved|Regulatory.Approved|Approved|-|-|WellLicenseStatusClass:Regulatory:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|Regulatory.Denied|Regulatory.Denied|Denied|-|-|WellLicenseStatusClass:Regulatory:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|Regulatory.Withdrawn|Regulatory.Withdrawn|Withdrawn|-|-|WellLicenseStatusClass:Regulatory:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
+|Corporate.Approved|Corporate.Approved|Approved|-|-|WellLicenseStatusClass:Corporate:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Corporate.Deferred|Corporate.Deferred|Deferred|-|-|WellLicenseStatusClass:Corporate:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Corporate.Proposed|Corporate.Proposed|Proposed|-|-|WellLicenseStatusClass:Corporate:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Corporate.Rejected|Corporate.Rejected|Rejected|-|-|WellLicenseStatusClass:Corporate:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Corporate.UnderReview|Corporate.UnderReview|Under Review|-|-|WellLicenseStatusClass:Corporate:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Regulatory.ApplicationSubmitted|Regulatory.ApplicationSubmitted|Application Submitted|-|-|WellLicenseStatusClass:Regulatory:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Regulatory.Approved|Regulatory.Approved|Approved|-|-|WellLicenseStatusClass:Regulatory:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Regulatory.Denied|Regulatory.Denied|Denied|-|-|WellLicenseStatusClass:Regulatory:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Regulatory.Withdrawn|Regulatory.Withdrawn|Withdrawn|-|-|WellLicenseStatusClass:Regulatory:|Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

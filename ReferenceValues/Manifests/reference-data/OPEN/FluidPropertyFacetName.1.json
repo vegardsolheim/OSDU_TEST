@@ -25,8 +25,8 @@
         "Description": "The measured value of the property",
         "AttributionAuthority": "OSDU",
         "Code": "Measured",
-        "Source": "Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyFacetName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "The minimum value of the property measured over the period of time or depth",
         "AttributionAuthority": "OSDU",
         "Code": "Minimum",
-        "Source": "Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyFacetName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "The maximum value of the property measured over the period of time or depth",
         "AttributionAuthority": "OSDU",
         "Code": "Maximum",
-        "Source": "Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyFacetName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "The average value of the property measured over the period of time or depth",
         "AttributionAuthority": "OSDU",
         "Code": "Average",
-        "Source": "Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyFacetName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "The estimated value of the property",
         "AttributionAuthority": "OSDU",
         "Code": "Estimated",
-        "Source": "Workbook Published/FluidPropertyFacetName.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FluidPropertyFacetName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

@@ -24,9 +24,8 @@
         "Name": "Marine Streamer",
         "Description": "A marine cable incorporating pressure sensors designed for continuous towing through the water.",
         "Code": "MarineStreamer",
-        "ID": "MarineStreamer",
-        "Source": "Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicReceiverType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -52,9 +51,8 @@
         "Name": "Vertical Component Geophone",
         "Description": "A simple, single (vertical) component geophone.",
         "Code": "VerticalComponentGeophone",
-        "ID": "VerticalComponentGeophone",
-        "Source": "Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicReceiverType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -80,9 +78,8 @@
         "Name": "3-Component Geophone",
         "Description": "Three-component (three mutually orthogonal) geophone.",
         "Code": "3-ComponentGeophone",
-        "ID": "3-ComponentGeophone",
-        "Source": "Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicReceiverType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -108,9 +105,8 @@
         "Name": "Land Streamer",
         "Description": "A towable geophone configuration for use on land.",
         "Code": "LandStreamer",
-        "ID": "LandStreamer",
-        "Source": "Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicReceiverType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -136,9 +132,8 @@
         "Name": "Ocean Bottom Seismometer",
         "Description": "A seismometer designed for planting on the sea floor, usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone).",
         "Code": "OBS",
-        "ID": "OBS",
-        "Source": "Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicReceiverType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -164,9 +159,8 @@
         "Name": "Ocean Bottom Cable",
         "Description": "A cable designed to be laid or dragged on the sea floor containing receivers for several stations, usually 3- or 4-component usually 3- or 4-component (three mutually orthogonal geophones plus a hydrophone)..",
         "Code": "OBC",
-        "ID": "OBC",
-        "Source": "Workbook Published/SeismicReceiverType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicReceiverType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

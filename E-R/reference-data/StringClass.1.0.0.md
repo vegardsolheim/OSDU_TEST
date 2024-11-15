@@ -138,13 +138,13 @@ Used to describe the string classes.
 
 |`id` with prefix `namespace:reference-data--StringClass:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Conductor|Conductor|Conductor|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Drilling|Drilling|Drilling|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Intermediate|Intermediate|Intermediate|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Production|Production|Production|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Protective|Protective|Protective|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Surface|Surface|Surface|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Tubing|Tubing|Tubing|-|-|Workbook Published/StringClass.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Conductor|Conductor|Conductor|-|-|Workbook ReferenceValues/Published/StringClass.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Drilling|Drilling|Drilling|-|-|Workbook ReferenceValues/Published/StringClass.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Intermediate|Intermediate|Intermediate|-|-|Workbook ReferenceValues/Published/StringClass.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Production|Production|Production|-|-|Workbook ReferenceValues/Published/StringClass.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Protective|Protective|Protective|-|-|Workbook ReferenceValues/Published/StringClass.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Surface|Surface|Surface|-|-|Workbook ReferenceValues/Published/StringClass.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Tubing|Tubing|Tubing|-|-|Workbook ReferenceValues/Published/StringClass.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

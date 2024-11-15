@@ -203,6 +203,15 @@ The design of the Casing in a wellbore
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# CasingDesign.1.2.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [WellPlanningWellbore.1.3.0](WellPlanningWellbore.1.3.0.md) | PlannedCasingDesigns[] | many (as array) |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # CasingDesign.1.2.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

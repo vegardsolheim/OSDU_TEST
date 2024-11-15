@@ -148,11 +148,11 @@ The service that a business associate provides. For example well logging, drilli
 
 |`id` with prefix `namespace:reference-data--BusinessAssociateServiceType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|ApplicationDevelopment|ApplicationDevelopment|Application Development|-|The business associate delivers application development services.|Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|Drilling|Drilling|Drilling|-|The business associate delivers drilling services.|Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|Logging|Logging|Logging|-|The business associate delivers wireline logging services.|Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|RigMaintenance|RigMaintenance|Rig Maintenance|-|The business associate delivers rig maintenance services.|Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|Surveying|Surveying|Surveying|-|The business associate delivers surveying services.|Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
+|ApplicationDevelopment|ApplicationDevelopment|Application Development|-|The business associate delivers application development services.|Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Drilling|Drilling|Drilling|-|The business associate delivers drilling services.|Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Logging|Logging|Logging|-|The business associate delivers wireline logging services.|Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|RigMaintenance|RigMaintenance|Rig Maintenance|-|The business associate delivers rig maintenance services.|Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Surveying|Surveying|Surveying|-|The business associate delivers surveying services.|Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

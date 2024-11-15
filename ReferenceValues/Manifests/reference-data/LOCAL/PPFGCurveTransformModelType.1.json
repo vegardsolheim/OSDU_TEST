@@ -25,8 +25,8 @@
         "Description": "PPFG curve computed based on an Eaton calibrated model ",
         "Code": "Eaton",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveTransformModelType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "PPFG curve computed based on a Bowers calibrated model ",
         "Code": "Bowers",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveTransformModelType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "PPFG curve computed based on an \"Equivalent Depth\" calibrated model ",
         "Code": "EquivalentDepth",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveTransformModelType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "PPFG curve computed based on a Diagenetic calibrated model ",
         "Code": "Diagenetic",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveTransformModelType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "PPFG curve computed based on an Eaton-Daines calibrated model ",
         "Code": "EatonDaines",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveTransformModelType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "PPFG curve computed based on an apparent Poisson's Ratio calibrated model ",
         "Code": "ApparentPoissonsRatio",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveTransformModelType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "PPFG curve computed based on a \"Stress Path\" calibrated model ",
         "Code": "StressPath",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveTransformModelType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         "Description": "PPFG curve computed based on a K0 calibrated model ",
         "Code": "K0",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveTransformModelType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveTransformModelType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

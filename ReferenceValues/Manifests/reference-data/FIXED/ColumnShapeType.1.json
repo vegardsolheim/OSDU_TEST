@@ -26,9 +26,8 @@
         "Code": "triangular",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "triangular",
-        "Source": "Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/ColumnShapeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -56,9 +55,8 @@
         "Code": "quadrilateral",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "quadrilateral",
-        "Source": "Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/ColumnShapeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -86,9 +84,8 @@
         "Code": "polygonal",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "polygonal",
-        "Source": "Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/ColumnShapeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

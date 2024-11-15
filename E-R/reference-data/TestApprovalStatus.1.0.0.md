@@ -148,9 +148,9 @@ The acceptance status of an instance of a volume well test record
 
 |`id` with prefix `namespace:reference-data--TestApprovalStatus:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Accepted|Accepted|Accepted|-|A test dataset that has been reviewed and deemed valid for use in allocation workflows.|The Open Group|OSDU Data Platform|1.0.0|Proposed description from Chevron|Workbook ReferenceValues/Authoring/TestApprovalStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
-|New|New|New|-|A test dataset that has not yet been reviewed for acceptance.|The Open Group|OSDU Data Platform|1.0.0|Proposed description from Chevron|Workbook ReferenceValues/Authoring/TestApprovalStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
-|Rejected|Rejected|Rejected|-|A test dataset that has been reviewed and deemed invalid for use in allocation workflows.|The Open Group|OSDU Data Platform|1.0.0|Proposed description from Chevron|Workbook ReferenceValues/Authoring/TestApprovalStatus.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|
+|Accepted|Accepted|Accepted|-|A test dataset that has been reviewed and deemed valid for use in allocation workflows.|The Open Group|OSDU Data Platform|1.0.0|Proposed description from Chevron|Workbook ReferenceValues/Authoring/TestApprovalStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|New|New|New|-|A test dataset that has not yet been reviewed for acceptance.|The Open Group|OSDU Data Platform|1.0.0|Proposed description from Chevron|Workbook ReferenceValues/Authoring/TestApprovalStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Rejected|Rejected|Rejected|-|A test dataset that has been reviewed and deemed invalid for use in allocation workflows.|The Open Group|OSDU Data Platform|1.0.0|Proposed description from Chevron|Workbook ReferenceValues/Authoring/TestApprovalStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -148,10 +148,10 @@ A reference value capturing Quality assessments: Passed, Failed, Error or Uneval
 
 |`id` with prefix `namespace:reference-data--QualityAssessmentState:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Error|Error|Error|-|The DataQualityRule is not understandable to produce assessment results.|Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
-|Failed|Failed|Failed|-|The record assessment for DataQualityRule failed.|Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
-|Passed|Passed|Passed|-|The record assessment for DataQualityRule passed.|Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
-|Unevaluated|Unevaluated|Unevaluated|-|The DataQualityRule in question has not been evaluated for the record.|Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
+|Error|Error|Error|-|The DataQualityRule is not understandable to produce assessment results.|Workbook ReferenceValues/Published/QualityAssessmentState.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Failed|Failed|Failed|-|The record assessment for DataQualityRule failed.|Workbook ReferenceValues/Published/QualityAssessmentState.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Passed|Passed|Passed|-|The record assessment for DataQualityRule passed.|Workbook ReferenceValues/Published/QualityAssessmentState.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Unevaluated|Unevaluated|Unevaluated|-|The DataQualityRule in question has not been evaluated for the record.|Workbook ReferenceValues/Published/QualityAssessmentState.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

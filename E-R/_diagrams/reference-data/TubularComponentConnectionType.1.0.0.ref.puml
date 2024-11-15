@@ -36,7 +36,15 @@ TubularComponentBottomConnectionTypeID
 TubularComponentTopConnectionTypeID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "TubularComponent" <<work-product-component>> {
+TubularComponentBottomConnectionTypeID
+TubularComponentTopConnectionTypeID
+}
+}
 "MasterData" -->  "TubularComponentConnectionType"
+"WorkProductComponent" -->  "TubularComponentConnectionType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "TubularComponentConnectionType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

@@ -50,9 +50,6 @@ WorkStringID
 class "TubularAssembly" <<master-data>> {
 ParentAssemblyID
 }
-class "TubularComponent" <<master-data>> {
-ParentAssemblyID
-}
 class "TubularExternalComponent" <<master-data>> {
 ParentAssemblyID
 }
@@ -68,6 +65,9 @@ package "work-product-component Entities" as WorkProductComponent <<frame>>
 class "CementJob" <<work-product-component>> {
 WellboreTubularID
 WorkStringID
+}
+class "TubularComponent" <<work-product-component>> {
+ParentAssemblyID
 }
 class "WellOperationsReport" <<work-product-component>> {
 DrillActivity[].TubularID

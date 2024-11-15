@@ -148,9 +148,9 @@ A list specifying the kind of office such as  branch office, head office, labora
 
 |`id` with prefix `namespace:reference-data--OfficeType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BranchOffice|BranchOffice|Branch Office|-|A branch office associated to a business associate.|OSDU|Workbook ReferenceValues/Authoring/OfficeType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|HeadOffice|HeadOffice|Head Office|-|The head office of a business associate.|OSDU|Workbook ReferenceValues/Authoring/OfficeType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|Laboratory|Laboratory|Laboratory|-|A laboratory site associated to a business associate.|OSDU|Workbook ReferenceValues/Authoring/OfficeType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
+|BranchOffice|BranchOffice|Branch Office|-|A branch office associated to a business associate.|OSDU|Workbook ReferenceValues/Authoring/OfficeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HeadOffice|HeadOffice|Head Office|-|The head office of a business associate.|OSDU|Workbook ReferenceValues/Authoring/OfficeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Laboratory|Laboratory|Laboratory|-|A laboratory site associated to a business associate.|OSDU|Workbook ReferenceValues/Authoring/OfficeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

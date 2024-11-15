@@ -148,9 +148,9 @@ A status attribute of the Cement plug (whether it is installed in place or has s
 
 |`id` with prefix `namespace:reference-data--CementPlugStatusType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Installed|Installed|Installed|-|Plug has been set|OSDU|Workbook Published/CementPlugStatusType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|PartialDrillOut|PartialDrillOut|Partial Drill Out|-|Plug has been partially drilled out|OSDU|Workbook Published/CementPlugStatusType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|TotalDrilledOut|TotalDrilledOut|Drilled Out|-|Plug has been totally drilled out|OSDU|Workbook Published/CementPlugStatusType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Installed|Installed|Installed|-|Plug has been set|OSDU|Workbook ReferenceValues/Published/CementPlugStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PartialDrillOut|PartialDrillOut|Partial Drill Out|-|Plug has been partially drilled out|OSDU|Workbook ReferenceValues/Published/CementPlugStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TotalDrilledOut|TotalDrilledOut|Drilled Out|-|Plug has been totally drilled out|OSDU|Workbook ReferenceValues/Published/CementPlugStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

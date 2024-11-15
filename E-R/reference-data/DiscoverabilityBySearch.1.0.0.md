@@ -12,6 +12,7 @@ The enumeration of different levels of query discoverability from simple queries
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [DiscoverabilityBySearch.1.xlsx](../../ReferenceValues/Published/DiscoverabilityBySearch.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--DiscoverabilityBySearch.1.0.0.md)
 * **Migration Guide (M24.0)** [`osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0`](../../Guides/MigrationGuides/M24.0/reference-data--DiscoverabilityBySearch.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DiscoverabilityBySearch.1.0.0.xlsx](../../Proposals/reference-data/schema-DiscoverabilityBySearch.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DiscoverabilityBySearch.1.0.0.json](../../Authoring/reference-data/DiscoverabilityBySearch.1.0.0.json)
@@ -149,10 +150,10 @@ The enumeration of different levels of query discoverability from simple queries
 
 |`id` with prefix `namespace:reference-data--DiscoverabilityBySearch:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|None|None|None|-|The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#default-1.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
-|QueryFlattened|QueryFlattened|Query Flattened|-|The property in context is located in an object inside an array, which is indexed as flattened&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#flattened-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
-|QueryNested|QueryNested|Query Nested|-|The property in context is located in an object inside an array, which is indexed as &#x27;nested&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#nested-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
-|QuerySimple|QuerySimple|Query Simple|-|The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/api.md#text-queries.|OSDU|Workbook Published/DiscoverabilityBySearch.1.0.0.xlsx; commit SHA b6081fe8.|2022-11-02T12:53:39+01:00|
+|None|-|-|-|The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#default-1.|OSDU|Workbook ReferenceValues/Published/DiscoverabilityBySearch.1.xlsx; commit SHA 3117d097.|2024-04-24T09:16:15+00:00|
+|QueryFlattened|QueryFlattened|Query Flattened|-|The property in context is located in an object inside an array, which is indexed as flattened&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#flattened-queries.|OSDU|Workbook ReferenceValues/Published/DiscoverabilityBySearch.1.xlsx; commit SHA 3117d097.|2024-04-24T09:16:15+00:00|
+|QueryNested|QueryNested|Query Nested|-|The property in context is located in an object inside an array, which is indexed as &#x27;nested&#x27;, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/ArrayOfObjects.md#nested-queries.|OSDU|Workbook ReferenceValues/Published/DiscoverabilityBySearch.1.xlsx; commit SHA 3117d097.|2024-04-24T09:16:15+00:00|
+|QuerySimple|QuerySimple|Query Simple|-|The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/docs/api.md#text-queries.|OSDU|Workbook ReferenceValues/Published/DiscoverabilityBySearch.1.xlsx; commit SHA 3117d097.|2024-04-24T09:16:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

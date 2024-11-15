@@ -12,6 +12,7 @@ Name of lithostratigraphy, regionally dependent
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [LithoStratigraphy.1.xlsx](../../ReferenceValues/Published/LithoStratigraphy.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--LithoStratigraphy:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--LithoStratigraphy.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-LithoStratigraphy.1.0.0.xlsx](../../Proposals/reference-data/schema-LithoStratigraphy.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema LithoStratigraphy.1.0.0.json](../../Authoring/reference-data/LithoStratigraphy.1.0.0.json)
 * Link to &rarr; [Generated Schema LithoStratigraphy.1.0.0.json](../../Generated/reference-data/LithoStratigraphy.1.0.0.json)
@@ -146,13 +147,13 @@ Name of lithostratigraphy, regionally dependent
 * Link to the full reference value manifest for &rarr; [LithoStratigraphy](../../ReferenceValues/Manifests/reference-data/OPEN/LithoStratigraphy.1.json).
 * Link to the reference value workbook for &rarr; [LithoStratigraphy.1.xlsx](../../ReferenceValues/Published/LithoStratigraphy.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--LithoStratigraphy:`|Code|Name|NameAlias|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Bed|Bed|Bed|-|A bed is a lithologically distinct layer within a member or formation and is the smallest recognisable stratigraphic unit. These are not normally named, but may be in the case of a marker horizon|OSDU|Bed|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Formation|Formation|Formation|-|Formations are the primary units used in the subdivision of a sequence and may vary in scale from tens of centimetres to kilometres. They should be distinct lithologically from other formations, although the boundaries do not need to be sharp. To be formally recognised, a formation must have sufficient extent to be useful in mapping an area.|OSDU|Formation|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Group|Group|Group|-|A group is a set of two or more formations that share certain lithological characteristics. A group may be made up of different formations in different geographical areas and individual formations may appear in more than one group|OSDU|Group|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Member|Member|Member|-|A member is a named lithologically distinct part of a formation. Not all formations are subdivided in this way and even where they are recognized, they may only form part of the formation. A member need not be mappable at the same scale as a formation.|OSDU|Member|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Supergroup|Supergroup|Supergroup|-|A supergroup is a set of two or more associated groups and/or formations that share certain lithological characteristics. A supergroup may be made up of different groups in different geographical areas|OSDU|Supergroup|Workbook Published/LithoStratigraphy.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--LithoStratigraphy:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Bed|Bed|Bed|-|A bed is a lithologically distinct layer within a member or formation and is the smallest recognisable stratigraphic unit. These are not normally named, but may be in the case of a marker horizon|OSDU|Workbook ReferenceValues/Published/LithoStratigraphy.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Formation|Formation|Formation|-|Formations are the primary units used in the subdivision of a sequence and may vary in scale from tens of centimetres to kilometres. They should be distinct lithologically from other formations, although the boundaries do not need to be sharp. To be formally recognised, a formation must have sufficient extent to be useful in mapping an area.|OSDU|Workbook ReferenceValues/Published/LithoStratigraphy.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Group|Group|Group|-|A group is a set of two or more formations that share certain lithological characteristics. A group may be made up of different formations in different geographical areas and individual formations may appear in more than one group|OSDU|Workbook ReferenceValues/Published/LithoStratigraphy.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Member|Member|Member|-|A member is a named lithologically distinct part of a formation. Not all formations are subdivided in this way and even where they are recognized, they may only form part of the formation. A member need not be mappable at the same scale as a formation.|OSDU|Workbook ReferenceValues/Published/LithoStratigraphy.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Supergroup|Supergroup|Supergroup|-|A supergroup is a set of two or more associated groups and/or formations that share certain lithological characteristics. A supergroup may be made up of different groups in different geographical areas|OSDU|Workbook ReferenceValues/Published/LithoStratigraphy.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -12,6 +12,7 @@ Target shape such as point, rectangular etc.
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [TargetShape.1.xlsx](../../ReferenceValues/Published/TargetShape.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--TargetShape:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--TargetShape.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-TargetShape.1.0.0.xlsx](../../Proposals/reference-data/schema-TargetShape.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TargetShape.1.0.0.json](../../Authoring/reference-data/TargetShape.1.0.0.json)
 * Link to &rarr; [Generated Schema TargetShape.1.0.0.json](../../Generated/reference-data/TargetShape.1.0.0.json)
@@ -146,13 +147,13 @@ Target shape such as point, rectangular etc.
 * Link to the full reference value manifest for &rarr; [TargetShape](../../ReferenceValues/Manifests/reference-data/OPEN/TargetShape.1.json).
 * Link to the reference value workbook for &rarr; [TargetShape.1.xlsx](../../ReferenceValues/Published/TargetShape.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TargetShape:`|Code|Name|NameAlias|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Circle|Circle|Circle|-|A circle or a semicircle or a pie-slice|OSDU|Circle|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Ellipse|Ellipse|Ellipse|-|An ellipse or a semi-ellipse|OSDU|Ellipse|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Point|Point|Point|-|A point at the location specified|OSDU|Point|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Polygon|Polygon|Polygon|-|User defined shape|OSDU|Polygon|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Rectangle|Rectangle|Rectangle|-|A square or rectangle|OSDU|Rectangle|Workbook Published/TargetShape.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--TargetShape:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Circle|Circle|Circle|-|A circle or a semicircle or a pie-slice|OSDU|Workbook ReferenceValues/Published/TargetShape.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Ellipse|Ellipse|Ellipse|-|An ellipse or a semi-ellipse|OSDU|Workbook ReferenceValues/Published/TargetShape.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Point|Point|Point|-|A point at the location specified|OSDU|Workbook ReferenceValues/Published/TargetShape.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Polygon|Polygon|Polygon|-|User defined shape|OSDU|Workbook ReferenceValues/Published/TargetShape.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Rectangle|Rectangle|Rectangle|-|A square or rectangle|OSDU|Workbook ReferenceValues/Published/TargetShape.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -24,8 +24,8 @@
         "Name": "CMPX",
         "Description": "X coordinate of bin center",
         "Code": "CMPX",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "CMPY",
         "Description": "Y coordinate of bin center",
         "Code": "CMPY",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "SRCX",
         "Description": "X coordinate of energy source",
         "Code": "SRCX",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "SRCY",
         "Description": "Y coordinate of energy source",
         "Code": "SRCY",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "RECX",
         "Description": "X coordinate of receiver",
         "Code": "RECX",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "RECY",
         "Description": "Y coordinate of receiver",
         "Code": "RECY",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -186,8 +186,8 @@
         "Name": "CMP",
         "Description": "Bin number for 2D",
         "Code": "CMP",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -213,8 +213,8 @@
         "Name": "Inline",
         "Description": "Inline coordinate of bin center",
         "Code": "Inline",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -240,8 +240,8 @@
         "Name": "Crossline",
         "Description": "Crossline coordinate of bin center",
         "Code": "Crossline",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -267,8 +267,8 @@
         "Name": "XY-Scalar",
         "Description": "Scalar for position coordinates",
         "Code": "XYSCALAR",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -294,8 +294,8 @@
         "Name": "Z-Scalar",
         "Description": "Scalar for elevations",
         "Code": "ZSCALAR",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -324,8 +324,8 @@
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y standard",
         "AttributionRevision": "rev 0",
-        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx; commit SHA d93c6466.",
-        "CommitDate": "2024-02-14T16:58:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -354,8 +354,8 @@
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y standard",
         "AttributionRevision": "rev 1",
-        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx; commit SHA d93c6466.",
-        "CommitDate": "2024-02-14T16:58:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -384,8 +384,8 @@
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG-Y standard",
         "AttributionRevision": "rev 1",
-        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.0.0.xlsx; commit SHA d93c6466.",
-        "CommitDate": "2024-02-14T16:58:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -411,8 +411,8 @@
         "Name": "NSAMP",
         "Description": "Number of samples",
         "Code": "NSAMP",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -438,8 +438,8 @@
         "Name": "SAMPINT",
         "Description": "Sample interval",
         "Code": "SAMPINT",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -465,8 +465,8 @@
         "Name": "Start Time",
         "Description": "The time associated with the first sample, often the delay recording time.",
         "Code": "STARTTIME",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -492,8 +492,8 @@
         "Name": "Time Datum",
         "Description": "Elevation at zero time, usually referenced to MSL.",
         "Code": "TIMEDATUM",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -519,8 +519,8 @@
         "Name": "REC-Elev",
         "Description": "Receiver elevation",
         "Code": "RECELEV",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -546,8 +546,8 @@
         "Name": "SRC-Elev",
         "Description": "Source ground elevation",
         "Code": "SRCELEV",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -573,8 +573,8 @@
         "Name": "SRCZ",
         "Description": "Source depth",
         "Code": "SRCZ",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -600,8 +600,8 @@
         "Name": "REC-Water-Z",
         "Description": "Receiver water depth",
         "Code": "RECWATERZ",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -627,8 +627,8 @@
         "Name": "SRC-Water-Z",
         "Description": "Source water depth",
         "Code": "SRCWATERZ",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -654,8 +654,8 @@
         "Name": "Datum Elevation SRC",
         "Description": "Elevation of vertical datum at source, referenced to geodetic datum of CRS",
         "Code": "DATUMELEVSRC",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     },
     {
@@ -681,8 +681,8 @@
         "Name": "Datum Elevation REC",
         "Description": "Elevation of vertical datum at receiver, referenced to geodetic datum of CRS",
         "Code": "DATUMELEVREC",
-        "Source": "Workbook Published/HeaderKeyName.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/HeaderKeyName.1.xlsx; commit SHA c34764e3.",
+        "CommitDate": "2024-02-28T14:01:34+00:00"
       }
     }
   ]

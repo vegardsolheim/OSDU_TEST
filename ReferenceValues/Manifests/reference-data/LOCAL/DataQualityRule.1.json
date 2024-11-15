@@ -30,8 +30,8 @@
         "DataRuleRevision": "0.0.0",
         "DataRuleStatement": "TOC and source potential S2 values combination should be consistent",
         "DataRuleStatus": "Active",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -63,8 +63,8 @@
         "DataRuleRevision": "0.0.0",
         "DataRuleStatement": "HydrogenIndex should not be negative",
         "DataRuleStatus": "Active",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -96,8 +96,8 @@
         "DataRuleRevision": "0.0.0",
         "DataRuleStatement": "OxygenIndex should not be outside allowed range",
         "DataRuleStatus": "Active",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -129,8 +129,8 @@
         "DataRuleRevision": "0.0.0",
         "DataRuleStatement": "ProductionIndex should not be outside allowed range",
         "DataRuleStatus": "Active",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -162,8 +162,8 @@
         "DataRuleRevision": "0.0.0",
         "DataRuleStatement": "S1 is not less than zero",
         "DataRuleStatus": "Active",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -195,8 +195,8 @@
         "DataRuleRevision": "0.0.0",
         "DataRuleStatement": "S2 is not less than zero",
         "DataRuleStatus": "Active",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -228,8 +228,8 @@
         "DataRuleRevision": "0.0.0",
         "DataRuleStatement": "S3 is not less than zero",
         "DataRuleStatus": "Active",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -261,8 +261,8 @@
         "DataRuleRevision": "0.0.0",
         "DataRuleStatement": "Maximum Temperature is between 395 and 520",
         "DataRuleStatus": "Active",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -294,8 +294,8 @@
         "DataRuleRevision": "0.0.0",
         "DataRuleStatement": "TOC is between 0 and 100",
         "DataRuleStatus": "Active",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA f45abedb.",
-        "CommitDate": "2023-06-15T07:41:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -327,8 +327,8 @@
         "DataRuleStatement": "If WELLBORE.FacilityState indicates production then FacilityEventType.ON_PRODUCTION must be not be null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "5",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -360,8 +360,8 @@
         "DataRuleStatement": "SeismicAcquisitionProject.Contractors.ContractorOrganisationID is not null and SeismicAcquisitionProject.ContractorsContractorTypeID = Recording",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "27",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -393,8 +393,8 @@
         "DataRuleStatement": "SeismicAcquisitionProject.Operator is not null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "28",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -426,8 +426,8 @@
         "DataRuleStatement": "If WELLBORE.FacilityState indicates production then FacilityEventType.LAST_COMPLETION must be not be null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "53",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -459,8 +459,8 @@
         "DataRuleStatement": "GeoPoliticalContext must not be NULL.",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "60",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -492,8 +492,8 @@
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 50,000 feet or 15240 meters when VerticalMeasurementType is Total Depth",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "66",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -525,8 +525,8 @@
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be between  1 meter and 40 meters if OperatingEnvironment indicates offshore and VerticalMeasurementType is Derrick Floor, Kelly Bushing, or Rotary Table",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "76",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -558,8 +558,8 @@
         "DataRuleStatement": "For a well facility the name or code for AbstractGeoBasinContext must not be null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "92",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -591,8 +591,8 @@
         "DataRuleStatement": "VerticalMeasurementType Ground Level must be less than VerticalMeasurementType Kelly Bushing",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "95",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -624,8 +624,8 @@
         "DataRuleStatement": "VerticalMeasurement for a wellbore must be less than 2000 meters when VerticalMeasurementType is Ground Level",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "100",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -657,8 +657,8 @@
         "DataRuleStatement": "For a well AbstractSpatialLocation must be populated",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "117",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -690,8 +690,8 @@
         "DataRuleStatement": "For a wellbore TrajectoryType must not be null for drilled wellbores",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "127",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -723,8 +723,8 @@
         "DataRuleStatement": "For a well FacilityEventType any date must not be before year 1900 and not later than year 2100",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "145",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -756,8 +756,8 @@
         "DataRuleStatement": "For a well FacilityEventType Spud must not be later than current date",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "146",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -789,8 +789,8 @@
         "DataRuleStatement": "For a well FacilityEventType Spud must be less than FacilityEventType Rig Release",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "151",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -822,8 +822,8 @@
         "DataRuleStatement": "For a well FacilityEventType TD Reached must be later than 1900",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "183",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -855,8 +855,8 @@
         "DataRuleStatement": "FacilityName must not be null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "188",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -888,8 +888,8 @@
         "DataRuleStatement": "SeismicAcquisitionProject.ProjectBeginDate < SeismicAcquisitionProject.ProjectEndDate",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "904",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -921,8 +921,8 @@
         "DataRuleStatement": "if SeismicTraceData.VerticalDatumOffset is not null then SeismicTraceData.VerticalMeasurementTypeID is not null",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "1852",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -954,8 +954,8 @@
         "DataRuleStatement": "Count( SeismicBinGrid.ABCDBinGridSpatialLocation.Coordinates ) = 4",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2357",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -987,8 +987,8 @@
         "DataRuleStatement": "if match (SeismicProcessingProject.ProjectEndDate, \"T\") then match( SeismicProcessingProject.ProjectEndDate, \"T*[Z-]\" )",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2421",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -1020,8 +1020,8 @@
         "DataRuleStatement": "SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[0] = SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[2] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[2] = SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[3] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[0] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[1] > SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[2] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[0] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[1] and SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.Y[2] < SeismicBinGrid.ABCDBinGridLocalCoordinates.Coordinates.X[3]",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "2618",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {
@@ -1053,8 +1053,8 @@
         "DataRuleStatement": "SeismicBinGrid.P6MapGridBearingOfBinGridJAxis >=0 and SeismicBinGrid.P6MapGridBearingOfBinGridJAxis < 360",
         "DataRuleStatus": "Preliminary",
         "ExternalRuleID": "3052",
-        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.0.0.xlsx; commit SHA 2c76216f.",
-        "CommitDate": "2023-06-15T08:05:50+00:00"
+        "Source": "Workbook ReferenceValues/Published/DataQualityRule.1.xlsx; commit SHA 0a3f4e2c.",
+        "CommitDate": "2024-03-26T08:10:58+00:00"
       }
     },
     {

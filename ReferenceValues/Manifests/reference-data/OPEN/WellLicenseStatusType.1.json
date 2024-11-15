@@ -24,8 +24,8 @@
         "Name": "Application Submitted",
         "Code": "Regulatory.ApplicationSubmitted",
         "StatusClassID": "{{NAMESPACE}}:reference-data--WellLicenseStatusClass:Regulatory:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Withdrawn",
         "Code": "Regulatory.Withdrawn",
         "StatusClassID": "{{NAMESPACE}}:reference-data--WellLicenseStatusClass:Regulatory:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Denied",
         "Code": "Regulatory.Denied",
         "StatusClassID": "{{NAMESPACE}}:reference-data--WellLicenseStatusClass:Regulatory:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Approved",
         "Code": "Regulatory.Approved",
         "StatusClassID": "{{NAMESPACE}}:reference-data--WellLicenseStatusClass:Regulatory:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Proposed",
         "Code": "Corporate.Proposed",
         "StatusClassID": "{{NAMESPACE}}:reference-data--WellLicenseStatusClass:Corporate:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "Under Review",
         "Code": "Corporate.UnderReview",
         "StatusClassID": "{{NAMESPACE}}:reference-data--WellLicenseStatusClass:Corporate:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -186,8 +186,8 @@
         "Name": "Rejected",
         "Code": "Corporate.Rejected",
         "StatusClassID": "{{NAMESPACE}}:reference-data--WellLicenseStatusClass:Corporate:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -213,8 +213,8 @@
         "Name": "Deferred",
         "Code": "Corporate.Deferred",
         "StatusClassID": "{{NAMESPACE}}:reference-data--WellLicenseStatusClass:Corporate:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -240,8 +240,8 @@
         "Name": "Approved",
         "Code": "Corporate.Approved",
         "StatusClassID": "{{NAMESPACE}}:reference-data--WellLicenseStatusClass:Corporate:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseStatusType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

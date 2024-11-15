@@ -29,6 +29,13 @@ package "CasingDesign Referenced-by View" <<rectangle>>
 class "<size:16>CasingDesign</size>" as CasingDesign <<master-data>>
 left to right direction
 class "CasingDesign" <<master-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "WellPlanningWellbore" <<master-data>> {
+PlannedCasingDesigns[]
+}
+}
+"MasterData" -->  "CasingDesign"
 abstract "AbstractCommonResources" <<Abstraction>>
 "CasingDesign" -right-|>  "AbstractCommonResources"
 abstract "AbstractMaster" <<Abstraction>>

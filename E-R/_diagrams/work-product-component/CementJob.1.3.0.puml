@@ -95,6 +95,7 @@ abstract "AcceptableUsage[]" <<nested array>>
 abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "TubularComponent" <<work-product-component>>
 class "WellLog" <<work-product-component>>
 abstract "LogEvaluation[]" <<nested array>>
 "CementJob" *-- "*" "LogEvaluation[]"

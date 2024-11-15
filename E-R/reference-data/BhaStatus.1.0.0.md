@@ -12,6 +12,7 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [BhaStatus.1.xlsx](../../ReferenceValues/Published/BhaStatus.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--BhaStatus:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--BhaStatus.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-BhaStatus.1.0.0.xlsx](../../Proposals/reference-data/schema-BhaStatus.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BhaStatus.1.0.0.json](../../Authoring/reference-data/BhaStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema BhaStatus.1.0.0.json](../../Generated/reference-data/BhaStatus.1.0.0.json)
@@ -146,10 +147,10 @@ The status of the Bottom Hole Assembly. Proposed reference values: final, progre
 * Link to the full reference value manifest for &rarr; [BhaStatus](../../ReferenceValues/Manifests/reference-data/OPEN/BhaStatus.1.json).
 * Link to the reference value workbook for &rarr; [BhaStatus.1.xlsx](../../ReferenceValues/Published/BhaStatus.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--BhaStatus:`|Code|Name|NameAlias|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Final|Final|Final|-|Status as during execution|WITSML|Final|Workbook Published/BhaStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Planned|Planned|Planned|-|Status in the planning phase|WITSML|Planned|Workbook Published/BhaStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--BhaStatus:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Final|Final|Final|-|Status as during execution|WITSML|Workbook ReferenceValues/Published/BhaStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Planned|Planned|Planned|-|Status in the planning phase|WITSML|Workbook ReferenceValues/Published/BhaStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

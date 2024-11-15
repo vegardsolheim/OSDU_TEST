@@ -25,8 +25,8 @@
         "Description": "Coherence or coherence change detection (CCD) expresses the similarity of the radar reflection between a temporal pair of SAR images. Any changes in the complex reflectivity function of the scene are manifested as a decorrelation in the phase of the appropriate pixels between the two images.",
         "Code": "Coherence",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARProcessingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Multilook is an averaging and decimation step that improves the quality of the SAR image by reducing the speckle and acquiring a square pixel on the output image. Either in range or azimuth direction or both the directions, subsequent lines are averaged to get a better image.",
         "Code": "Multilook",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARProcessingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -87,8 +87,8 @@
         "Code": "InSAR",
         "AttributionAuthority": "Bamler and Hartl\u00a01998",
         "AttributionPublication": "https://iopscience.iop.org/article/10.1088/0266-5611/14/4/001/meta",
-        "Source": "Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARProcessingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -121,8 +121,8 @@
         "Code": "DInSAR",
         "AttributionAuthority": "Gabriel et al.\u00a01989",
         "AttributionPublication": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/JB094iB07p09183",
-        "Source": "Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARProcessingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -155,8 +155,8 @@
         "Code": "PolSAR",
         "AttributionAuthority": "Ulaby and Elachi\u00a01990",
         "AttributionPublication": "https://www.tandfonline.com/doi/abs/10.1080/10106049009354274?journalCode=tgei20",
-        "Source": "Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARProcessingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -189,8 +189,8 @@
         "Code": "PolInSAR",
         "AttributionAuthority": "Cloude and Papathanassiou\u00a01998",
         "AttributionPublication": "https://ieeexplore.ieee.org/abstract/document/718859",
-        "Source": "Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARProcessingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -223,8 +223,8 @@
         "Code": "TomoSAR",
         "AttributionAuthority": "Reigber and Moreira\u00a02000",
         "AttributionPublication": "https://ieeexplore.ieee.org/abstract/document/868873",
-        "Source": "Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARProcessingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -252,8 +252,8 @@
         "Code": "Multifrequency",
         "AttributionAuthority": "Sarabandi\u00a01997; Lee et al.\u00a01991",
         "AttributionPublication": "https://ieeexplore.ieee.org/abstract/document/628793; https://ieeexplore.ieee.org/abstract/document/135815",
-        "Source": "Workbook Published/InSARProcessingType.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARProcessingType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

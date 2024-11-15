@@ -12,6 +12,7 @@ An enumeration for column shape types based on RESQML, i.e. triangular, quadrila
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [ColumnShapeType.1.xlsx](../../ReferenceValues/Published/ColumnShapeType.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--ColumnShapeType:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--ColumnShapeType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ColumnShapeType.1.0.0.xlsx](../../Proposals/reference-data/schema-ColumnShapeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnShapeType.1.0.0.json](../../Authoring/reference-data/ColumnShapeType.1.0.0.json)
 * Link to &rarr; [Generated Schema ColumnShapeType.1.0.0.json](../../Generated/reference-data/ColumnShapeType.1.0.0.json)
@@ -146,11 +147,11 @@ An enumeration for column shape types based on RESQML, i.e. triangular, quadrila
 * Link to the full reference value manifest for &rarr; [ColumnShapeType](../../ReferenceValues/Manifests/reference-data/FIXED/ColumnShapeType.1.json).
 * Link to the reference value workbook for &rarr; [ColumnShapeType.1.xlsx](../../ReferenceValues/Published/ColumnShapeType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ColumnShapeType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|polygonal|polygonal|polygonal|-|A column looking as a stack of polygons|Energistics|From RESQML 2.0.1 Data Exchange format|polygonal|Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|quadrilateral|quadrilateral|quadrilateral|-|A column looking as a stack of quadrilaterals|Energistics|From RESQML 2.0.1 Data Exchange format|quadrilateral|Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|triangular|triangular|triangular|-|A column looking as a stack of triangles|Energistics|From RESQML 2.0.1 Data Exchange format|triangular|Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--ColumnShapeType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|polygonal|polygonal|polygonal|-|A column looking as a stack of polygons|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook ReferenceValues/Published/ColumnShapeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|quadrilateral|quadrilateral|quadrilateral|-|A column looking as a stack of quadrilaterals|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook ReferenceValues/Published/ColumnShapeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|triangular|triangular|triangular|-|A column looking as a stack of triangles|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook ReferenceValues/Published/ColumnShapeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

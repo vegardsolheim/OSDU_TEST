@@ -25,8 +25,8 @@
         "Description": "The TubularAssembly is deployed in the Wellbore.",
         "Code": "Installed",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA bbf290d2.",
-        "CommitDate": "2022-10-26T12:48:58+02:00"
+        "Source": "Workbook ReferenceValues/Published/TubularAssemblyStatusType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "The TubularAssembly is no longer in place and has been pulled from the Wellbore.",
         "Code": "Pulled",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA bbf290d2.",
-        "CommitDate": "2022-10-26T12:48:58+02:00"
+        "Source": "Workbook ReferenceValues/Published/TubularAssemblyStatusType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -86,8 +86,8 @@
         "Description": "A partial pull is where the casing/tubing is cut and pulled above the cut to recycle or sell for scrap. This is usually above the top of cement when cemented or above a stuck point if the tubing is stuck in hole. The casing/tubing below the cut is left in hole.",
         "Code": "Pulled.Partially",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA bf9c1c61.",
-        "CommitDate": "2022-10-27T09:13:01+02:00"
+        "Source": "Workbook ReferenceValues/Published/TubularAssemblyStatusType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -114,8 +114,8 @@
         "Description": "The TubularAssembly is in its planning stage. This value is redundant if the data.ExistenceKind is set to Planned.",
         "Code": "Planned",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA 61bda602.",
-        "CommitDate": "2022-10-27T09:01:38+02:00"
+        "Source": "Workbook ReferenceValues/Published/TubularAssemblyStatusType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

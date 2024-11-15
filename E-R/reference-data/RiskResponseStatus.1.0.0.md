@@ -148,12 +148,12 @@ Describes the status of the action such as In progress, done, cancelled…
 
 |`id` with prefix `namespace:reference-data--RiskResponseStatus:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Cancelled|Cancelled|Cancelled|-|Cancelled|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Closed|Closed|Closed|-|Closed|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Deferred|Deferred|Deferred|-|Deferred|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|In%20Progress|In Progress|In Progress|-|In Progress|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Not%20Started|Not Started|Not Started|-|Not Started|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|On%20Hold|On Hold|On Hold|-|On Hold|OSDU|Workbook Published/RiskResponseStatus.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Cancelled|Cancelled|Cancelled|-|Cancelled|OSDU|Workbook ReferenceValues/Published/RiskResponseStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Closed|Closed|Closed|-|Closed|OSDU|Workbook ReferenceValues/Published/RiskResponseStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Deferred|Deferred|Deferred|-|Deferred|OSDU|Workbook ReferenceValues/Published/RiskResponseStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|In%20Progress|In Progress|In Progress|-|In Progress|OSDU|Workbook ReferenceValues/Published/RiskResponseStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Not%20Started|Not Started|Not Started|-|Not Started|OSDU|Workbook ReferenceValues/Published/RiskResponseStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|On%20Hold|On Hold|On Hold|-|On Hold|OSDU|Workbook ReferenceValues/Published/RiskResponseStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -25,9 +25,8 @@
         "Description": "Change Bottomhole Assembly",
         "Code": "BHA",
         "AttributionAuthority": "IADC",
-        "ID": "BHA",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -54,9 +53,8 @@
         "Description": "Downhole Motor Failure",
         "Code": "DMF",
         "AttributionAuthority": "IADC",
-        "ID": "DMF",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -83,9 +81,8 @@
         "Description": "Drillstring Fatigue",
         "Code": "DSF",
         "AttributionAuthority": "IADC",
-        "ID": "DSF",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -112,9 +109,8 @@
         "Description": "Drill Stem Failure",
         "Code": "DST",
         "AttributionAuthority": "IADC",
-        "ID": "DST",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -141,9 +137,8 @@
         "Description": "Downhole Tool Failure",
         "Code": "DTF",
         "AttributionAuthority": "IADC",
-        "ID": "DTF",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -170,9 +165,8 @@
         "Description": "Run Logs",
         "Code": "LOG",
         "AttributionAuthority": "IADC",
-        "ID": "LOG",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -199,9 +193,8 @@
         "Description": "Rig Repair",
         "Code": "RIG",
         "AttributionAuthority": "IADC",
-        "ID": "RIG",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -228,9 +221,8 @@
         "Description": "Condition Mud",
         "Code": "CM",
         "AttributionAuthority": "IADC",
-        "ID": "CM",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -257,9 +249,8 @@
         "Description": "Core Point",
         "Code": "CP",
         "AttributionAuthority": "IADC",
-        "ID": "CP",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -286,9 +277,8 @@
         "Description": "Drill Plug",
         "Code": "DP",
         "AttributionAuthority": "IADC",
-        "ID": "DP",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -315,9 +305,8 @@
         "Description": "Formation Change",
         "Code": "FM",
         "AttributionAuthority": "IADC",
-        "ID": "FM",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -344,9 +333,8 @@
         "Description": "Hole Problems",
         "Code": "HP",
         "AttributionAuthority": "IADC",
-        "ID": "HP",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -373,9 +361,8 @@
         "Description": "Hours",
         "Code": "HR",
         "AttributionAuthority": "IADC",
-        "ID": "HR",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -402,9 +389,8 @@
         "Description": "Pump Pressure",
         "Code": "PP",
         "AttributionAuthority": "IADC",
-        "ID": "PP",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -431,9 +417,8 @@
         "Description": "Penetration Rate",
         "Code": "PR",
         "AttributionAuthority": "IADC",
-        "ID": "PR",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -460,9 +445,8 @@
         "Description": "Total Depth/CSG. Depth",
         "Code": "TD",
         "AttributionAuthority": "IADC",
-        "ID": "TD",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -489,9 +473,8 @@
         "Description": "Torque",
         "Code": "TQ",
         "AttributionAuthority": "IADC",
-        "ID": "TQ",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -518,9 +501,8 @@
         "Description": "Twist-Off",
         "Code": "TW",
         "AttributionAuthority": "IADC",
-        "ID": "TW",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -547,9 +529,8 @@
         "Description": "Weather Conditions",
         "Code": "WC",
         "AttributionAuthority": "IADC",
-        "ID": "WC",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -576,9 +557,8 @@
         "Description": "Washout-Drillstring",
         "Code": "WO",
         "AttributionAuthority": "IADC",
-        "ID": "WO",
-        "Source": "Workbook Published/ReasonTripType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ReasonTripType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

@@ -25,8 +25,8 @@
         "Description": "Formation oil in the wellbore, as experienced during production logging",
         "Code": "Oil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.",
-        "CommitDate": "2023-03-14T11:05:40+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Unidentified mud.  Could be a mixture of oil-based mud, water-based mud, and formation material.",
         "Code": "UnidentifiedMud",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.",
-        "CommitDate": "2023-03-14T11:05:40+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Formation water in the wellbore, as experienced during production logging",
         "Code": "Water",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.",
-        "CommitDate": "2023-03-14T11:05:40+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Water-based mud in the wellbore",
         "Code": "WaterBasedMud",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.",
-        "CommitDate": "2023-03-14T11:05:40+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Synthetic or mineral oil-based mud in the wellbore",
         "Code": "OilBasedMud",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.",
-        "CommitDate": "2023-03-14T11:05:40+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "Formation gas in the wellbore, as experienced during production logging",
         "Code": "Gas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.",
-        "CommitDate": "2023-03-14T11:05:40+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "Any combination of oil, gas, and water (common, but not limited to, cased-hole logging)",
         "Code": "UndifferentiatedFluid",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.0.0.xlsx; commit SHA 711e56a9.",
-        "CommitDate": "2023-03-14T11:05:40+00:00"
+        "Source": "Workbook ReferenceValues/Published/WellboreFluidType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

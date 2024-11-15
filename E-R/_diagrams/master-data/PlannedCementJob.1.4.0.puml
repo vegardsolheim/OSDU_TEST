@@ -71,6 +71,7 @@ abstract "AcceptableUsage[]" <<nested array>>
 abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
+class "TubularComponent" <<work-product-component>>
 
 class "Reference Data Relationships" <<reference-data>> {
 "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID" → AdditiveRole

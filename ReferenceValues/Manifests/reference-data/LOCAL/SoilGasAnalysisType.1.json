@@ -30,8 +30,8 @@
         "Description": "In Situ field analysis",
         "Code": "InSitu",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -63,8 +63,8 @@
         "Description": "In Situ field measurements of Carbon Dioxide",
         "Code": "InSitu.CarbonDioxide",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -96,8 +96,8 @@
         "Description": "In Situ field measurements of Oxygen",
         "Code": "InSitu.Oxygen",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -129,8 +129,8 @@
         "Description": "In Situ field measurements of Methane",
         "Code": "InSitu.Methane",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -162,8 +162,8 @@
         "Description": "In Situ field measurements of Carbon Monoxide",
         "Code": "InSitu.CarbonMonoxide",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -195,8 +195,8 @@
         "Description": "In Situ field measurements of Hydrogen Sulfide",
         "Code": "InSitu.HydrogenSulfide",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -228,8 +228,8 @@
         "Description": "In Situ field measurements of Gas Balance",
         "Code": "InSitu.GasBalance",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -261,8 +261,8 @@
         "Description": "In Situ field measurements of Ionisable Gases",
         "Code": "InSitu.IonisableGases",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -294,8 +294,8 @@
         "Description": "In Situ field measurements of Peak Flow Rate",
         "Code": "InSitu.PeakFlowRate",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -327,8 +327,8 @@
         "Description": "In Situ field measurements of Volatile Organic Compounds",
         "Code": "InSitu.VolatileOrganicCompounds",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA d972b6b3.",
-        "CommitDate": "2023-04-28T06:45:37+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -360,8 +360,8 @@
         "Description": "Gas Compositional analysis",
         "Code": "GasCompositional ",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -393,8 +393,8 @@
         "Description": "Gas Compositional analysis of Helium",
         "Code": "GasCompositional.Helium",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -426,8 +426,8 @@
         "Description": "Gas Compositional analysis of Hydrogen",
         "Code": "GasCompositional.Hydrogen",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -459,8 +459,8 @@
         "Description": "Gas Compositional analysis of Oxygen & Argon",
         "Code": "GasCompositional.OxygenArgon",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -492,8 +492,8 @@
         "Description": "Gas Compositional analysis of Nitrogen(Total)",
         "Code": "GasCompositional.Nitrogen",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -525,8 +525,8 @@
         "Description": "Gas Compositional analysis of Carbon Dioxide",
         "Code": "GasCompositional.CarbonDioxide",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -558,8 +558,8 @@
         "Description": "Gas Compositional analysis of Carbon Monoxide",
         "Code": "GasCompositional.CarbonMonoxide",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -591,8 +591,8 @@
         "Description": "Isotope Analysis",
         "Code": "IsotopeAnalysis",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -624,8 +624,8 @@
         "Description": "Isotope Analysis.C13-C1",
         "Code": "IsotopeAnalysis.C13-C1",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -657,8 +657,8 @@
         "Description": "Isotope Analysis.C13-C2",
         "Code": "IsotopeAnalysis.C13-C2",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -690,8 +690,8 @@
         "Description": "Isotope Analysis.C13-C3",
         "Code": "IsotopeAnalysis.C13-C3",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -723,8 +723,8 @@
         "Description": "Isotope Analysis.C13-iC4",
         "Code": "IsotopeAnalysis.C13-iC4",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -756,8 +756,8 @@
         "Description": "Isotope Analysis.C13-nC4",
         "Code": "IsotopeAnalysis.C13-nC4",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -789,8 +789,8 @@
         "Description": "Isotope Analysis.C13-iC5",
         "Code": "IsotopeAnalysis.C13-iC5",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -822,8 +822,8 @@
         "Description": "Isotope Analysis.C13-nC5",
         "Code": "IsotopeAnalysis.C13-nC5",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -855,8 +855,8 @@
         "Description": "Isotope Analysis.C13-C6+",
         "Code": "IsotopeAnalysis.C13-C6plus",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -888,8 +888,8 @@
         "Description": "Isotope Analysis.d13CO2",
         "Code": "IsotopeAnalysis.d13CO2",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -921,8 +921,8 @@
         "Description": "Isotope Analysis.d13 C1",
         "Code": "IsotopeAnalysis.d13-C1",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

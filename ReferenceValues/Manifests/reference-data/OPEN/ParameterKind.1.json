@@ -32,8 +32,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "energyml",
         "AttributionRevision": "2.1",
-        "Source": "Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.",
-        "CommitDate": "2021-06-15T11:10:32+00:00"
+        "Source": "Workbook ReferenceValues/Published/ParameterKind.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -67,8 +67,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "energyml",
         "AttributionRevision": "2.1",
-        "Source": "Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.",
-        "CommitDate": "2021-06-15T11:10:32+00:00"
+        "Source": "Workbook ReferenceValues/Published/ParameterKind.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -102,8 +102,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "energyml",
         "AttributionRevision": "2.1",
-        "Source": "Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.",
-        "CommitDate": "2021-06-15T11:10:32+00:00"
+        "Source": "Workbook ReferenceValues/Published/ParameterKind.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "energyml",
         "AttributionRevision": "2.1",
-        "Source": "Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.",
-        "CommitDate": "2021-06-15T11:10:32+00:00"
+        "Source": "Workbook ReferenceValues/Published/ParameterKind.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -172,8 +172,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "energyml",
         "AttributionRevision": "2.1",
-        "Source": "Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.",
-        "CommitDate": "2021-06-15T11:10:32+00:00"
+        "Source": "Workbook ReferenceValues/Published/ParameterKind.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -207,8 +207,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "energyml",
         "AttributionRevision": "2.1",
-        "Source": "Workbook Published/ParameterKind.1.0.0.xlsx; commit SHA 030c2d9c.",
-        "CommitDate": "2021-06-15T11:10:32+00:00"
+        "Source": "Workbook ReferenceValues/Published/ParameterKind.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -240,8 +240,8 @@
         "Description": "The activity parameter is of type Boolean; BooleanParameter is expected to carry the True or False value.",
         "Code": "Boolean",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ParameterKind.1.0.0.xlsx; commit SHA 23475672.",
-        "CommitDate": "2023-03-20T16:52:18+00:00"
+        "Source": "Workbook ReferenceValues/Published/ParameterKind.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

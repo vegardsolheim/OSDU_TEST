@@ -25,8 +25,8 @@
         "Description": "Man-made engineered ceramic proppant",
         "Code": "Ceramic",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 521a8d5c.",
-        "CommitDate": "2024-03-06T09:23:58+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 4803b7d2.",
+        "CommitDate": "2024-03-06T09:33:22+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Natural Sand",
         "Code": "Sand",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 521a8d5c.",
-        "CommitDate": "2024-03-06T09:23:58+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 4803b7d2.",
+        "CommitDate": "2024-03-06T09:33:22+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "High strength artificial proppant is made from  bauxite as the main raw material sintered at high temperatures.",
         "Code": "SinteredBauxite",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 521a8d5c.",
-        "CommitDate": "2024-03-06T09:23:58+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 4803b7d2.",
+        "CommitDate": "2024-03-06T09:33:22+00:00"
       }
     }
   ]

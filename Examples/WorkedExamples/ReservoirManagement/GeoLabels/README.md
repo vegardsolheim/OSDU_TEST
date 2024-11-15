@@ -338,8 +338,8 @@ the "Area":
         "Name": "area"
       },
       "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:",
-      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-      "CommitDate": "2023-12-20T11:19:49+00:00"
+      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.xlsx; commit SHA 56f7c736.",
+      "CommitDate": "2024-02-09T16:51:15+00:00"
     }
   }
 }
@@ -428,8 +428,8 @@ to `"partition-id:reference-data--UnitQuantity:none:"`.
       "Code": "GeologicalDuration",
       "ValueType": "number",
       "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
-      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-      "CommitDate": "2023-12-20T11:19:49+00:00"
+      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.xlsx; commit SHA 56f7c736.",
+      "CommitDate": "2024-02-09T16:51:15+00:00"
     }
   }
 }
@@ -504,8 +504,8 @@ to the `BaseForConversion` unit for Time `"s"`.
         "Name": "saturation"
       },
       "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-      "CommitDate": "2023-12-20T11:19:49+00:00"
+      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.xlsx; commit SHA 56f7c736.",
+      "CommitDate": "2024-02-09T16:51:15+00:00"
     }
   }
 }
@@ -611,8 +611,8 @@ reference value lists. The GeoLabelType sets the expectations and constraints.
       "Code": "GeologicalAgeID",
       "ValueType": "string",
       "RelationshipTargetKind": "osdu:wks:reference-data--ChronoStratigraphy:",
-      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-      "CommitDate": "2023-12-20T11:19:49+00:00"
+      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.xlsx; commit SHA 56f7c736.",
+      "CommitDate": "2024-02-09T16:51:15+00:00"
     }
   }
 }
@@ -676,8 +676,8 @@ Sometimes GeoLabels can carry free text - in this case a human-friendly name for
       "Description": "Human-friendly label referring to periods of marked change in the processes and events in the entire history of the earth during which a system of rocks formed. Points to specific units in the adopted geological time scale (GTS); for example, the  International Chronostratigraphic Chart. Operators may set up a DataQualityRule to demand that the GeologicAgeName value must match a reference-data--ChronoStratigraphy record's Name property.",
       "Code": "GeologicalAgeName",
       "ValueType": "string",
-      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA a0dffe9f.",
-      "CommitDate": "2023-12-22T12:17:53+00:00"
+      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.xlsx; commit SHA 56f7c736.",
+      "CommitDate": "2024-02-09T16:51:15+00:00"
     }
   }
 }
@@ -737,8 +737,8 @@ Notice the following in the expandable section above:
       "Description": "An overall TRUE/FALSE indication of whether the reservoir is considered to be fractured.",
       "Code": "IsFractured",
       "ValueType": "boolean",
-      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.0.0.xlsx; commit SHA 5f5312b4.",
-      "CommitDate": "2023-12-20T11:19:49+00:00"
+      "Source": "Workbook ReferenceValues/Authoring/GeoLabelType.1.xlsx; commit SHA 56f7c736.",
+      "CommitDate": "2024-02-09T16:51:15+00:00"
     }
   }
 }

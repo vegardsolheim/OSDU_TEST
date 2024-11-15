@@ -25,8 +25,8 @@
         "Description": "A drilling fluid in which water is the continuous phase.",
         "Code": "water based",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.",
-        "CommitDate": "2022-01-13T17:47:11+01:00"
+        "Source": "Workbook ReferenceValues/Published/MudClass.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "A drilling fluid in which oil is the continuous phase.",
         "Code": "oil based",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.",
-        "CommitDate": "2022-01-13T17:47:11+01:00"
+        "Source": "Workbook ReferenceValues/Published/MudClass.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "A drilling fluid in which neither water nor oil is the continous phase.",
         "Code": "other",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.",
-        "CommitDate": "2022-01-13T17:47:11+01:00"
+        "Source": "Workbook ReferenceValues/Published/MudClass.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "A drilling fluid which is gas-based.",
         "Code": "pneumatic",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.",
-        "CommitDate": "2022-01-13T17:47:11+01:00"
+        "Source": "Workbook ReferenceValues/Published/MudClass.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate value. Use of this value may result in rejection in some situations.",
         "Code": "unknown",
         "AttributionAuthority": "WITSML",
-        "Source": "Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.",
-        "CommitDate": "2022-01-13T17:47:11+01:00"
+        "Source": "Workbook ReferenceValues/Published/MudClass.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]
