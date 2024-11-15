@@ -26,8 +26,8 @@
         "Description": "Artificial Lift Equipment - Surface",
         "Code": "S_ART_LIFT",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Description": "Compressors, Gas",
         "Code": "S_COMP_GAS",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -84,8 +84,8 @@
         "Description": "Electrical Supply",
         "Code": "S_ELEC",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -113,8 +113,8 @@
         "Description": "Flowlines, Pipelines",
         "Code": "S_PIPE_FLOW_LINE",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -142,8 +142,8 @@
         "Description": "Instrumentation, Controls",
         "Code": "S_INST",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -171,8 +171,8 @@
         "Description": "Intra-Facility Piping & Manifolds",
         "Code": "S_INTRAFACILITY",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -200,8 +200,8 @@
         "Description": "Metering and Measurement Facilities",
         "Code": "S_METERING",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -229,8 +229,8 @@
         "Description": "Pumps",
         "Code": "S_PUMPS",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -258,8 +258,8 @@
         "Description": "Risers",
         "Code": "S_RISER_PIPE",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -287,8 +287,8 @@
         "Description": "Safety Systems",
         "Code": "S_SAFETY",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -316,8 +316,8 @@
         "Description": "StructureCentral Facility / Platform",
         "Code": "S_STRUCT_CENTRAL",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -345,8 +345,8 @@
         "Description": "StructureSatellite / Jacket",
         "Code": "S_STRUCT_SATELL",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -374,8 +374,8 @@
         "Description": "Tanks / Vessels",
         "Code": "S_TANK_VESSEL",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -403,8 +403,8 @@
         "Description": "Total Assets",
         "Code": "S_ASSET",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -432,8 +432,8 @@
         "Description": "Wellhead/Tree - Surface",
         "Code": "S_WELLHEAD",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -461,8 +461,8 @@
         "Description": "Wellhead / Manifold - Subsea",
         "Code": "S_SUBSEA",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -490,8 +490,8 @@
         "Description": "Other Surface Equipment & Utilities",
         "Code": "S_OTHER",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -519,8 +519,8 @@
         "Description": "Casing / Cement",
         "Code": "SS_CASING",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -548,8 +548,8 @@
         "Description": "Control Lines and Cables",
         "Code": "SS_CTRL_LINES",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -577,8 +577,8 @@
         "Description": "ESP Pump System",
         "Code": "SS_ESP",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -606,8 +606,8 @@
         "Description": "Gas Lift System - Downhole",
         "Code": "SS_GAS_LIFT",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -635,8 +635,8 @@
         "Description": "Packers / Plugs",
         "Code": "SS_PACKER",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -664,8 +664,8 @@
         "Description": "Progressive Cavity Pump System",
         "Code": "SS_PROG_CAVITY",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -693,8 +693,8 @@
         "Description": "Reservoir/Completion (Sandface)",
         "Code": "SS_RESERVOIR",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -722,8 +722,8 @@
         "Description": "Rod Pump System",
         "Code": "SS_ROD_PUMP",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -751,8 +751,8 @@
         "Description": "Rods - Beam Pumps",
         "Code": "SS_RODS_BEAM",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -780,8 +780,8 @@
         "Description": "Rods - PCP",
         "Code": "SS_RODS_PCP",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -809,8 +809,8 @@
         "Description": "Sand Control Screen / Gravel Pack",
         "Code": "SS_SAND",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -838,8 +838,8 @@
         "Description": "Subsurface Measurement Devices",
         "Code": "SS_MEASURE",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -867,8 +867,8 @@
         "Description": "Subsurface Safety Valve / Storm Choke",
         "Code": "SS_SSSCV",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -896,8 +896,8 @@
         "Description": "Subsurface Valves / Chokes",
         "Code": "SS_VALVE_CHOKE",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -925,8 +925,8 @@
         "Description": "Tubing or Production String",
         "Code": "SS_TUBING",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -954,8 +954,8 @@
         "Description": "Other Artificial Lift System",
         "Code": "SS_ART_LIFT_OTH",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -983,8 +983,8 @@
         "Description": "Other Tubing Jewelry",
         "Code": "SS_OTHER",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1012,8 +1012,8 @@
         "Description": "Plunger Lift",
         "Code": "S_PLUNG_LIFT",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1041,8 +1041,8 @@
         "Description": "Hydraulic Lift",
         "Code": "S_HYDRA_LIFT",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1070,8 +1070,8 @@
         "Description": "Other Downhole Equipment",
         "Code": "SS_OTHER_DN_EQ",
         "AttributionAuthority": "Chevron",
-        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

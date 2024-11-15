@@ -138,9 +138,9 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
 
 |`id` with prefix `namespace:reference-data--SeismicBinGridType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Acq|Acq|Acquisition|-|Created based on nominal acquisition design.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|2021-01-26T09:06:35-05:00|
-|Proc|Proc|Processing|-|Created by data processing activity.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|2021-01-26T09:06:35-05:00|
-|Vel|Vel|Velocity|-|Created from velocity modeling.|Workbook Published/SeismicBinGridType.1.0.0.xlsx; commit SHA 8fc6463d.|2021-01-26T09:06:35-05:00|
+|Acq|Acq|Acquisition|-|Created based on nominal acquisition design.|Workbook ReferenceValues/Published/SeismicBinGridType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Proc|Proc|Processing|-|Created by data processing activity.|Workbook ReferenceValues/Published/SeismicBinGridType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Vel|Vel|Velocity|-|Created from velocity modeling.|Workbook ReferenceValues/Published/SeismicBinGridType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

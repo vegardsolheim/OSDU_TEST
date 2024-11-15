@@ -25,8 +25,8 @@
         "Description": "Standard Formation Integrity Test",
         "Code": "FIT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FormationPressureTestType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Leak Off Test",
         "Code": "LOT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FormationPressureTestType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Extended Leak Off Test",
         "Code": "XLOT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FormationPressureTestType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Leaky Formation Integrity/Leak Off Test",
         "Code": "LFIT",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FormationPressureTestType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Multi-slope Formation Integrity Test",
         "Code": "MSFIT",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FormationPressureTestType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "Pore Fluid Pressure Test",
         "Code": "PFPT",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FormationPressureTestType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "Open Hole Formation Integrity Test",
         "Code": "OFIT",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FormationPressureTestType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         "Description": "Other type of test not listed",
         "Code": "OTHR",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Published/FormationPressureTestType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/FormationPressureTestType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

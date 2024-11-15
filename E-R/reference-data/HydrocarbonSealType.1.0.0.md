@@ -148,8 +148,8 @@ A classification of hydrocarbon seals based on their geological characteristics 
 
 |`id` with prefix `namespace:reference-data--HydrocarbonSealType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|FaultSeal|FaultSeal|Fault seal|-|Trapped hydrocarbons are sealed by a fault seal|OSDU|Workbook ReferenceValues/Authoring/HydrocarbonSealType.1.0.0.xlsx; commit SHA f78f29f9.|2023-12-20T15:07:00+00:00|
-|TopSeal|TopSeal|Top seal|-|Trapped hydrocarbons are sealed by a top seal|OSDU|Workbook ReferenceValues/Authoring/HydrocarbonSealType.1.0.0.xlsx; commit SHA f78f29f9.|2023-12-20T15:07:00+00:00|
+|FaultSeal|FaultSeal|Fault seal|-|Trapped hydrocarbons are sealed by a fault seal|OSDU|Workbook ReferenceValues/Authoring/HydrocarbonSealType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TopSeal|TopSeal|Top seal|-|Trapped hydrocarbons are sealed by a top seal|OSDU|Workbook ReferenceValues/Authoring/HydrocarbonSealType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

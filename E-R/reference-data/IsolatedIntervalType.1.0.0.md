@@ -148,9 +148,9 @@ The classification of an IsolatedInterval (aka. Completion). Values are CasedHol
 
 |`id` with prefix `namespace:reference-data--IsolatedIntervalType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|CasedHole.FullString|CasedHole.FullString|CasedHole, FullString|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FS"<br>&nbsp;&nbsp;}<br>]|Completion by Cased Hole, Full String.|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
-|CasedHole.ProductionLiner|CasedHole.ProductionLiner|CasedHole, ProductionLiner|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PL"<br>&nbsp;&nbsp;}<br>]|Completion by Cased Hole with Production Liner.|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
-|OpenHole|OpenHole|OpenHole|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OH"<br>&nbsp;&nbsp;}<br>]|Open-hole completion.|Workbook Published/IsolatedIntervalType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
+|CasedHole.FullString|CasedHole.FullString|CasedHole, FullString|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FS"<br>&nbsp;&nbsp;}<br>]|Completion by Cased Hole, Full String.|Workbook ReferenceValues/Published/IsolatedIntervalType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CasedHole.ProductionLiner|CasedHole.ProductionLiner|CasedHole, ProductionLiner|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PL"<br>&nbsp;&nbsp;}<br>]|Completion by Cased Hole with Production Liner.|Workbook ReferenceValues/Published/IsolatedIntervalType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|OpenHole|OpenHole|OpenHole|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"OH"<br>&nbsp;&nbsp;}<br>]|Open-hole completion.|Workbook ReferenceValues/Published/IsolatedIntervalType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

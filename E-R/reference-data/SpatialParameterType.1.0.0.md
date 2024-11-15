@@ -138,10 +138,10 @@ Used to describe the type of spatial parameters.
 
 |`id` with prefix `namespace:reference-data--SpatialParameterType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|FederalOffshoreOutline|FederalOffshoreOutline|Federal Offshore Outline|-|Federal Offshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|OnshoreOutline|OnshoreOutline|Onshore Outline|-|Onshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Outline|Outline|Outline|-|Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|StateOffshoreOutline|StateOffshoreOutline|State Offshore Outline|-|State Offshore Outline|Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|FederalOffshoreOutline|FederalOffshoreOutline|Federal Offshore Outline|-|Federal Offshore Outline|Workbook ReferenceValues/Published/SpatialParameterType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|OnshoreOutline|OnshoreOutline|Onshore Outline|-|Onshore Outline|Workbook ReferenceValues/Published/SpatialParameterType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Outline|Outline|Outline|-|Outline|Workbook ReferenceValues/Published/SpatialParameterType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|StateOffshoreOutline|StateOffshoreOutline|State Offshore Outline|-|State Offshore Outline|Workbook ReferenceValues/Published/SpatialParameterType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

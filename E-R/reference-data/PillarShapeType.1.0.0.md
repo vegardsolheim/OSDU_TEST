@@ -12,6 +12,7 @@ An enumeration of the pillar shape type based on the RESQML model, i.e., vertica
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [PillarShapeType.1.xlsx](../../ReferenceValues/Published/PillarShapeType.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--PillarShapeType:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--PillarShapeType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-PillarShapeType.1.0.0.xlsx](../../Proposals/reference-data/schema-PillarShapeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PillarShapeType.1.0.0.json](../../Authoring/reference-data/PillarShapeType.1.0.0.json)
 * Link to &rarr; [Generated Schema PillarShapeType.1.0.0.json](../../Generated/reference-data/PillarShapeType.1.0.0.json)
@@ -146,11 +147,11 @@ An enumeration of the pillar shape type based on the RESQML model, i.e., vertica
 * Link to the full reference value manifest for &rarr; [PillarShapeType](../../ReferenceValues/Manifests/reference-data/FIXED/PillarShapeType.1.json).
 * Link to the reference value workbook for &rarr; [PillarShapeType.1.xlsx](../../ReferenceValues/Published/PillarShapeType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--PillarShapeType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|curved|curved|curved|-|The pillar is not straight|Energistics|From RESQML 2.0.1 Data Exchange format|curved|Workbook Published/PillarShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|straight|straight|straight|-|The pillar is straight as a segment/line and not vertical|Energistics|From RESQML 2.0.1 Data Exchange format|straight|Workbook Published/PillarShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|vertical|vertical|vertical|-|The pillar is parallel to a vertical line|Energistics|From RESQML 2.0.1 Data Exchange format|vertical|Workbook Published/PillarShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--PillarShapeType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|curved|curved|curved|-|The pillar is not straight|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook ReferenceValues/Published/PillarShapeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|straight|straight|straight|-|The pillar is straight as a segment/line and not vertical|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook ReferenceValues/Published/PillarShapeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|vertical|vertical|vertical|-|The pillar is parallel to a vertical line|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook ReferenceValues/Published/PillarShapeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

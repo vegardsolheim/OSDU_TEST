@@ -24,8 +24,8 @@
         "Name": "JST110Q",
         "Description": "JST110Q",
         "Code": "JST110Q",
-        "Source": "Workbook Published/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationGunMetallurgyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "25Mn2V",
         "Description": "25Mn2V",
         "Code": "25Mn2V",
-        "Source": "Workbook Published/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationGunMetallurgyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "30CrMo",
         "Description": "30CrMo",
         "Code": "30CrMo",
-        "Source": "Workbook Published/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationGunMetallurgyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "32CrMo4",
         "Description": "32CrMo4",
         "Code": "32CrMo4",
-        "Source": "Workbook Published/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationGunMetallurgyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

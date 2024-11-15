@@ -25,8 +25,8 @@
         "ID": "Marine2D",
         "Description": "Single source and single boat with a single towed streamer ",
         "Code": "Marine 2D",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -58,8 +58,8 @@
         "ID": "NAZ",
         "Description": "Single boat with one or more sources and multiple towed streamers.  Data is aquired in a single primary shooting direction",
         "Code": "Marine 3D Narrow Azimuth",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -91,8 +91,8 @@
         "ID": "MAZ",
         "Description": "Single boat with one or more sources and multiple towed streamers.  Data is aquired in multiple shooting directions",
         "Code": "Marine 3D Multi-Azimuth",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -124,8 +124,8 @@
         "ID": "WAZ",
         "Description": "Multiple boats with one or more sources and/or multiple towed streamers.  Data is aquired in a single primary shooting direction",
         "Code": "Marine 3D Wide Azimuth",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -157,8 +157,8 @@
         "ID": "RAZ",
         "Description": "Multiple boats with one or more sources and/or multiple towed streamers.  Data is aquired in a multiple shooting directions",
         "Code": "Marine 3D Rich Azimuth",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -190,8 +190,8 @@
         "ID": "FAZ",
         "Description": "Single boat with one or more sources and multiple towed streamers.  Data is aquired while following a circular path",
         "Code": "Marine 3D Full Azimuth",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -223,8 +223,8 @@
         "ID": "4D",
         "Description": "A 3D survey repeated over time in order to detect changes in overburden and reservoir. Time lapse survey.",
         "Code": "4D Time Lapse",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -251,8 +251,8 @@
         "ID": "Land2D",
         "Description": "A single line of receivers with a source recorded at a certain internal along the line, typically between the receivers",
         "Code": "Land 2D",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -279,8 +279,8 @@
         "ID": "Land3D.Orthogonal",
         "Description": "Multiple receiver lines and source lines that are laid out according to specific survey design criteria (most common is orthogonal)",
         "Code": "Land 3D Orthogonal",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -307,8 +307,8 @@
         "ID": "Land3D.ShotGrid",
         "Description": "Grid of shots into either multiple receiver lines or a receiver grid. ",
         "Code": "Land 3D Shot Grid",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -335,8 +335,8 @@
         "ID": "Land3D.ReceiverGrid",
         "Description": "Grid of receivers into either multiple source lines or a source grid. ",
         "Code": "Land 3D Receiver Grid",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -368,8 +368,8 @@
         "ID": "OBC",
         "Description": "Multi-component cables laid out on seabed attached to a recording vessel/buoy, with one or more source boats.Receiver and source lines are set out acording to specific survey design criteria.",
         "Code": "Ocean Bottom Cable",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -401,8 +401,8 @@
         "ID": "OBS",
         "Description": "General term encapsulating both Ocean Bottom Cable and Ocean Bottom Node",
         "Code": "Ocean Bottom Seismic",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -434,8 +434,8 @@
         "ID": "OBN",
         "Description": "Individual autonomous multi-component nodes deployed on the seabed.  Acquisition is conducted with one or more source boats, following which the nodes are retrieved.Receiver and source configurations are set out acording to specific survey design criteria.",
         "Code": "Ocean Bottom Node",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -467,8 +467,8 @@
         "ID": "VSP",
         "Description": "Receivers are positioned in a well along a wireline with a source positioned close to the wellhead.  Walk-away VSP has multiple source positions at different distances from the well",
         "Code": "Vertical Seismic Profile",
-        "Source": "Workbook Published/SeismicAcquisitionType.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicAcquisitionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

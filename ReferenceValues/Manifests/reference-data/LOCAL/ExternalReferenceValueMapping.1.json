@@ -51,8 +51,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -139,8 +139,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -173,8 +173,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -207,8 +207,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -241,8 +241,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -275,8 +275,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -309,8 +309,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -343,8 +343,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -377,8 +377,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -411,8 +411,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--FacilityEventType:Spud:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -445,8 +445,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--FacilityEventType:Spud:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -479,8 +479,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--FacilityEventType:TDReached:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -513,8 +513,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CREATED:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -547,8 +547,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CREATED:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -581,8 +581,8 @@
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--FacilityType:Well:"
         },
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -644,8 +644,8 @@
             "TargetKind": "osdu:wks:master-data--Wellbore:1.1."
           }
         ],
-        "Source": "Workbook Published/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA f892c581.",
-        "CommitDate": "2022-11-30T14:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalReferenceValueMapping.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

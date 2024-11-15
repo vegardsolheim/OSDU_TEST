@@ -148,12 +148,12 @@ An enumeration of the face of a cell in an IJK grid.
 
 |`id` with prefix `namespace:reference-data--IjkCellFace:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|I_MINUS|I_MINUS|I_MINUS|-|The face of the IJK cell (hexahedron) which is on the descending I direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
-|I_PLUS|I_PLUS|I_PLUS|-|The face of the IJK cell (hexahedron) which is on the ascending I direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
-|J_MINUS|J_MINUS|J_MINUS|-|The face of the IJK cell (hexahedron) which is on the descending J direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
-|J_PLUS|J_PLUS|J_PLUS|-|The face of the IJK cell (hexahedron) which is on the ascending J direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
-|K_MINUS|K_MINUS|K_MINUS|-|The face of the IJK cell (hexahedron) which is on the descending K direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
-|K_PLUS|K_PLUS|K_PLUS|-|The face of the IJK cell (hexahedron) which is on the ascending K direction|Workbook Published/IjkCellFace.1.0.0.xlsx; commit SHA e668e1c0.|2022-01-25T11:50:16+01:00|
+|I_MINUS|I_MINUS|I_MINUS|-|The face of the IJK cell (hexahedron) which is on the descending I direction|Workbook ReferenceValues/Published/IjkCellFace.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|I_PLUS|I_PLUS|I_PLUS|-|The face of the IJK cell (hexahedron) which is on the ascending I direction|Workbook ReferenceValues/Published/IjkCellFace.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|J_MINUS|J_MINUS|J_MINUS|-|The face of the IJK cell (hexahedron) which is on the descending J direction|Workbook ReferenceValues/Published/IjkCellFace.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|J_PLUS|J_PLUS|J_PLUS|-|The face of the IJK cell (hexahedron) which is on the ascending J direction|Workbook ReferenceValues/Published/IjkCellFace.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|K_MINUS|K_MINUS|K_MINUS|-|The face of the IJK cell (hexahedron) which is on the descending K direction|Workbook ReferenceValues/Published/IjkCellFace.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|K_PLUS|K_PLUS|K_PLUS|-|The face of the IJK cell (hexahedron) which is on the ascending K direction|Workbook ReferenceValues/Published/IjkCellFace.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

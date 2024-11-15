@@ -148,8 +148,8 @@ The measurement source for Formation Integrity Surface Pressure readings.
 
 |`id` with prefix `namespace:reference-data--FormationIntegritySurfacePressureDataSource:`|Code|Name|NameAlias|Description|AttributionAuthority|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CementingUnitGauge|CementingUnitGauge|Cementing Unit Gauge|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CUGauge",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Gauge located on cementing unit|XOM|XOM|Workbook Published/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
-|UnitSupervisorReading|UnitSupervisorReading|Unit Supervisor Reading|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"UnitSupv",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Visual reading made by unit supervisor|XOM|XOM|Workbook Published/FormationIntegritySurfacePressureDataSource.1.0.0.xlsx; commit SHA 192570de.|2023-01-27T11:34:12+00:00|
+|CementingUnitGauge|CementingUnitGauge|Cementing Unit Gauge|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CUGauge",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Gauge located on cementing unit|XOM|XOM|Workbook ReferenceValues/Published/FormationIntegritySurfacePressureDataSource.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|UnitSupervisorReading|UnitSupervisorReading|Unit Supervisor Reading|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"UnitSupv",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Visual reading made by unit supervisor|XOM|XOM|Workbook ReferenceValues/Published/FormationIntegritySurfacePressureDataSource.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

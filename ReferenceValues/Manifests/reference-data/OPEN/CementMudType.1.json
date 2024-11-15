@@ -25,8 +25,8 @@
         "Description": "Base Blend",
         "Code": "BaseBlend",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Brine",
         "Code": "Brine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -86,8 +86,8 @@
         "Description": "Chemical Wash",
         "Code": "ChemicalWash",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -114,8 +114,8 @@
         "Description": "Laminar",
         "Code": "Laminar",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -142,8 +142,8 @@
         "Description": "Laminar + Surfactant",
         "Code": "LaminarSurfactant",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -175,8 +175,8 @@
         "Description": "Lead Slurry",
         "Code": "LeadSlurry",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -208,8 +208,8 @@
         "Description": "Oil Based Mud",
         "Code": "OilBasedMud",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -236,8 +236,8 @@
         "Description": "Spacer",
         "Code": "Spacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -269,8 +269,8 @@
         "Description": "Synthetic Based Mud",
         "Code": "SyntheticBasedMud",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -302,8 +302,8 @@
         "Description": "Tail Slurry",
         "Code": "TailSlurry",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/CementMudType.1.0.0.xlsx; commit SHA 83f86fd9.",
-        "CommitDate": "2023-08-16T10:52:14+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -330,8 +330,8 @@
         "Description": "Turbulent",
         "Code": "Turbulent",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -358,8 +358,8 @@
         "Description": "Turbulent + Surfactant",
         "Code": "TurbulentSurfactant",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -386,8 +386,8 @@
         "Description": "Water",
         "Code": "Water",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -414,8 +414,8 @@
         "Description": "Water + Surfactant",
         "Code": "WaterSurfactant",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -447,8 +447,8 @@
         "Description": "Water Based Mud",
         "Code": "WaterBasedMud",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementMudType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementMudType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

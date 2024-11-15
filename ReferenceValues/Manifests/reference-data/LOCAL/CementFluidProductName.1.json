@@ -26,8 +26,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:BaseBlend:",
         "Code": "BaseBlend.G+60%SilicaFoam",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:BaseBlend:",
         "Code": "BaseBlend.G+60%Silica&Cement",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -84,8 +84,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:BaseBlend:",
         "Code": "BaseBlend.HALCHEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -113,8 +113,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:BaseBlend:",
         "Code": "BaseBlend.EXTENDACHEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -142,8 +142,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:BaseBlend:",
         "Code": "BaseBlend.HalechemKBII",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -171,8 +171,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:BaseBlend:",
         "Code": "BaseBlend.EconoCem",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -200,8 +200,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:BaseBlend:",
         "Code": "BaseBlend.ProteusCore",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -229,8 +229,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:BaseBlend:",
         "Code": "BaseBlend.ClassA+35%Silica",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -258,8 +258,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:BaseBlend:",
         "Code": "BaseBlend.ShaleCem",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -287,8 +287,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:BaseBlend:",
         "Code": "BaseBlend.Thermachem",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.0.0.xlsx; commit SHA dcd2be78.",
-        "CommitDate": "2023-08-15T07:18:33+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -316,8 +316,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:BaseBlend:",
         "Code": "BaseBlend.BaseBlendFoamed",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -345,8 +345,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:BaseBlend:",
         "Code": "BaseBlend.ExtendachemKBII",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -374,8 +374,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Brine:",
         "Code": "Brine.Potassium-CaesiumFormateBrine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -403,8 +403,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Brine:",
         "Code": "Brine.PotassiumFormatebrine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -432,8 +432,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Brine:",
         "Code": "Brine.NaClbrine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -461,8 +461,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Brine:",
         "Code": "Brine.KClbrine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -490,8 +490,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Brine:",
         "Code": "Brine.KCl-NaClbrine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -519,8 +519,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Brine:",
         "Code": "Brine.SuperFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -548,8 +548,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Brine:",
         "Code": "Brine.CaesiumFormateBrine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -577,8 +577,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Brine:",
         "Code": "Brine.CaCl2brine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -606,8 +606,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Brine:",
         "Code": "Brine.CaBr2brine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -635,8 +635,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Brine:",
         "Code": "Brine.CaCl2-CaBr2brine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -664,8 +664,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Brine:",
         "Code": "Brine.SodiumFormateBrine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -693,8 +693,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:ChemicalWash:",
         "Code": "ChemicalWash.SuperFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.0.0.xlsx; commit SHA dcd2be78.",
-        "CommitDate": "2023-08-15T07:18:33+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -722,8 +722,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:ChemicalWash:",
         "Code": "ChemicalWash.NOWFLUSH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -751,8 +751,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:ChemicalWash:",
         "Code": "ChemicalWash.MCS-Spacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -780,8 +780,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:ChemicalWash:",
         "Code": "ChemicalWash.TergoVisI",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -809,8 +809,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:ChemicalWash:",
         "Code": "ChemicalWash.CW8",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -838,8 +838,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:ChemicalWash:",
         "Code": "ChemicalWash.CW7",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -867,8 +867,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:ChemicalWash:",
         "Code": "ChemicalWash.SUPERSWEEP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -896,8 +896,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.TunedLightsystem",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -925,8 +925,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.TunedSpacerIV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -954,8 +954,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.TunedSpacerV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -983,8 +983,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.Superflush104",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1012,8 +1012,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.TunedSpacerIII",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1041,8 +1041,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.InvertSpacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1070,8 +1070,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.Supersweep",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1099,8 +1099,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.InjectrolG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1128,8 +1128,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.SAPPFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1157,8 +1157,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.Superflush101",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1186,8 +1186,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.Visweep",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1215,8 +1215,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.Water",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1244,8 +1244,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.DualSpacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1273,8 +1273,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.ViscoFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1302,8 +1302,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.HCSweep",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1331,8 +1331,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.DyedWaterMarker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1360,8 +1360,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.Superflush105",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1389,8 +1389,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.ZoneSweepFS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1418,8 +1418,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.TunedSpacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1447,8 +1447,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.BaseOil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1476,8 +1476,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.Superflush102",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1505,8 +1505,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.MudFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.0.0.xlsx; commit SHA dcd2be78.",
-        "CommitDate": "2023-08-15T07:18:33+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1534,8 +1534,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.Wellseal",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1563,8 +1563,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.ThixsealFlushP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1592,8 +1592,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.Superflush103",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1621,8 +1621,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.PHPAPre-Flush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1650,8 +1650,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Laminar:",
         "Code": "Laminar.Superflush100",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1679,8 +1679,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.TunedLightsystem",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1708,8 +1708,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.ZoneSweepFS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1737,8 +1737,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.TunedSpacerV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1766,8 +1766,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.TunedSpacerIII",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1795,8 +1795,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.Supersweep",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1824,8 +1824,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.DyedWaterMarker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1853,8 +1853,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.Superflush101",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1882,8 +1882,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.Superflush104",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1911,8 +1911,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.Superflush105",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1940,8 +1940,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.Wellseal",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1969,8 +1969,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.Superflush100",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1998,8 +1998,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.BaseOil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2027,8 +2027,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.InvertSpacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2056,8 +2056,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.PHPAPre-Flush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2085,8 +2085,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.HCSweep",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2114,8 +2114,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.MudFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.0.0.xlsx; commit SHA dcd2be78.",
-        "CommitDate": "2023-08-15T07:18:33+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2143,8 +2143,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.ThixsealFlushP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2172,8 +2172,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.ViscoFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2201,8 +2201,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.Visweep",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2230,8 +2230,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.TunedSpacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2259,8 +2259,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.Superflush103",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2288,8 +2288,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.SAPPFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2317,8 +2317,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.DualSpacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2346,8 +2346,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.InjectrolG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2375,8 +2375,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.Superflush102",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2404,8 +2404,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.Water",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2433,8 +2433,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LaminarSurfactant:",
         "Code": "LaminarSurfactant.TunedSpacerIV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2462,8 +2462,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.ClassAplus35PercentSilica",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2491,8 +2491,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.SW-6Cement",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2520,8 +2520,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.ClassG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2549,8 +2549,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.OilWellCement",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2578,8 +2578,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.ClassIVCement",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2607,8 +2607,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.CMF",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2636,8 +2636,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.ECONOCEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2665,8 +2665,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.ExtendachemKBII",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2694,8 +2694,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.HalechemKBII",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2723,8 +2723,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.Thermachem",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2752,8 +2752,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.DyckerhoffG+35%Silica",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2781,8 +2781,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.DyckerhoffG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2810,8 +2810,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.RHCCement",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2839,8 +2839,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.RHCplus30PercentExtendospheres",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2868,8 +2868,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.CemLITE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2897,8 +2897,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.LiteCRETE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2926,8 +2926,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.HPLiteCRETE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2955,8 +2955,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.DensCRETE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2984,8 +2984,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.FlexSTONE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3013,8 +3013,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.Pozzocemoil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3042,8 +3042,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.DEEPSET-extendedclassC-RHC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3071,8 +3071,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.NorchemG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3100,8 +3100,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.NorchemG-Gastight",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3129,8 +3129,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.NorchemG-HighStrength",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3158,8 +3158,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.EXTENDACHEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3187,8 +3187,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.HALCHEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3216,8 +3216,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.FoamedG-ThermalAt1.30sg",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3245,8 +3245,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.HALCEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3274,8 +3274,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.Pozzmix",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3303,8 +3303,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.NewPozzmix",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3332,8 +3332,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.THERMAL40F",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3361,8 +3361,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.G-ThermalAt1.53sg",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3390,8 +3390,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.TXILIGHTWEIGHT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3419,8 +3419,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.ShaleCem",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3448,8 +3448,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.VARICEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3477,8 +3477,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:LeadSlurry:",
         "Code": "LeadSlurry.VERSACEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3506,8 +3506,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:OilBasedMud:",
         "Code": "OilBasedMud.Invermul",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3535,8 +3535,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:OilBasedMud:",
         "Code": "OilBasedMud.SuperFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3564,8 +3564,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:OilBasedMud:",
         "Code": "OilBasedMud.Faze-Pro",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3593,8 +3593,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:OilBasedMud:",
         "Code": "OilBasedMud.WARP-oilbased",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3622,8 +3622,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:OilBasedMud:",
         "Code": "OilBasedMud.Versaclean",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3651,8 +3651,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:OilBasedMud:",
         "Code": "OilBasedMud.VersacleanMk2",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3680,8 +3680,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:OilBasedMud:",
         "Code": "OilBasedMud.Versatherm",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3709,8 +3709,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:OilBasedMud:",
         "Code": "OilBasedMud.Paratherm",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3738,8 +3738,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.VARICEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3767,8 +3767,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.THERMAL40F",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3796,8 +3796,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.ClassAplus35PercentSilica",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3825,8 +3825,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.ExtendachemKBII",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3854,8 +3854,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.HalechemKBII",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3883,8 +3883,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.Thermachem",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3912,8 +3912,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.DyckerhoffGplus35PercentSilica",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3941,8 +3941,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.DyckerhoffG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3970,8 +3970,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.RHCCement",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3999,8 +3999,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.RHCplus30PercentExtendospheres",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4028,8 +4028,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.CemLITE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4057,8 +4057,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.LiteCRETE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4086,8 +4086,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.HPLiteCRETE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4115,8 +4115,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.DensCRETE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4144,8 +4144,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.FlexSTONE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4173,8 +4173,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.Pozzocemoil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4202,8 +4202,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.DEEPSET-extendedclassC-RHC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4231,8 +4231,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.NorchemG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4260,8 +4260,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.NorchemG-Gastight",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4289,8 +4289,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.NorchemG-HighStrength",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4318,8 +4318,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.HALCEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4347,8 +4347,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.G-ThermalAt1.53sg",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4376,8 +4376,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.ECONOCEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4405,8 +4405,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.RaysutClassG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4434,8 +4434,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.TXILIGHTWEIGHT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4463,8 +4463,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.ShaleCem",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4492,8 +4492,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TailSlurry:",
         "Code": "TailSlurry.VERSACEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4521,8 +4521,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.TunedSpacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4550,8 +4550,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.BaseOil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4579,8 +4579,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.Supersweep",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4608,8 +4608,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.Superflush101",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4637,8 +4637,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.ZoneSweepFS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4666,8 +4666,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.Superflush104",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4695,8 +4695,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.TunedLightsystem",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4724,8 +4724,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.TunedSpacerIV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4753,8 +4753,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.TunedSpacerV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4782,8 +4782,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.Superflush100",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4811,8 +4811,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.DyedWaterMarker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4840,8 +4840,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.Water",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4869,8 +4869,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.TunedSpacerIII",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4898,8 +4898,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.MudFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.0.0.xlsx; commit SHA dcd2be78.",
-        "CommitDate": "2023-08-15T07:18:33+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4927,8 +4927,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.InjectrolG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4956,8 +4956,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.HCSweep",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4985,8 +4985,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.Superflush105",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5014,8 +5014,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.PHPAPre-Flush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5043,8 +5043,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.DualSpacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5072,8 +5072,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.Wellseal",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5101,8 +5101,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.ViscoFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5130,8 +5130,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.ThixsealFlushP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5159,8 +5159,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.Superflush102",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5188,8 +5188,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.SAPPFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5217,8 +5217,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.Visweep",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5246,8 +5246,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.InvertSpacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5275,8 +5275,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Turbulent:",
         "Code": "Turbulent.Superflush103",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5304,8 +5304,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.Wellseal",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5333,8 +5333,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.DualSpacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5362,8 +5362,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.InvertSpacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5391,8 +5391,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.SAPPFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5420,8 +5420,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.HCSweep",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5449,8 +5449,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.Superflush100",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5478,8 +5478,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.MudFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.0.0.xlsx; commit SHA dcd2be78.",
-        "CommitDate": "2023-08-15T07:18:33+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5507,8 +5507,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.ZoneSweepFS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5536,8 +5536,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.TunedSpacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5565,8 +5565,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.Superflush104",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5594,8 +5594,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.TunedLightsystem",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5623,8 +5623,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.TunedSpacerIV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5652,8 +5652,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.TunedSpacerV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5681,8 +5681,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.TunedSpacerIII",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5710,8 +5710,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.Superflush101",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5739,8 +5739,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.BaseOil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5768,8 +5768,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.ThixsealFlushP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5797,8 +5797,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.Supersweep",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5826,8 +5826,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.Water",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5855,8 +5855,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.Superflush105",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5884,8 +5884,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.Superflush103",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5913,8 +5913,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.Superflush102",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5942,8 +5942,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.PHPAPre-Flush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5971,8 +5971,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.ViscoFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6000,8 +6000,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.InjectrolG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6029,8 +6029,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.DyedWaterMarker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6058,8 +6058,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:TurbulentSurfactant:",
         "Code": "TurbulentSurfactant.Visweep",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6087,8 +6087,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Water:",
         "Code": "Water.Saltwater",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6116,8 +6116,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Water:",
         "Code": "Water.Freshwater",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6145,8 +6145,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Water:",
         "Code": "Water.Seawater",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6174,8 +6174,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:Water:",
         "Code": "Water.SuperFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6203,8 +6203,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.Sodium-PotassiumFormate-FloProNT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6232,8 +6232,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.Aphronics",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6261,8 +6261,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.Bentonite-PolymerWBM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6290,8 +6290,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.Dipro",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6319,8 +6319,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.Drilplex",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6348,8 +6348,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.EMS-2300",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6377,8 +6377,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.Glydril",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6406,8 +6406,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.GypsumFlocculatedWater",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6435,8 +6435,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.Carbonox-Quik-Thin",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6464,8 +6464,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.PrehydratedBentonite",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6493,8 +6493,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.SuperFlush",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6522,8 +6522,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.AquaDrillDeepwater",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6551,8 +6551,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.PerfflowCW",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6580,8 +6580,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.PotassiumFormate-FloProNT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6609,8 +6609,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.Flo-ProNT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6638,8 +6638,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.KClpolymermud",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6667,8 +6667,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.Ultradril",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -6696,8 +6696,8 @@
         "CementMudTypeID": "{{NAMESPACE}}:reference-data--CementMudType:WaterBasedMud:",
         "Code": "WaterBasedMud.EMS-6100",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementFluidProductName.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementFluidProductName.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

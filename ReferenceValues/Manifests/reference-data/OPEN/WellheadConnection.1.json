@@ -25,8 +25,8 @@
         "Description": "4G Acme",
         "Code": "4g_acme",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.",
-        "CommitDate": "2022-09-22T09:02:27+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellheadConnection.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "H4",
         "Code": "h4",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.",
-        "CommitDate": "2022-09-22T09:02:27+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellheadConnection.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "4G Stub Acme",
         "Code": "4g_stub_acme",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.",
-        "CommitDate": "2022-09-22T09:02:27+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellheadConnection.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "2G Acme",
         "Code": "2g_acme",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.",
-        "CommitDate": "2022-09-22T09:02:27+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellheadConnection.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Blind Flange",
         "Code": "blind_flange",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.",
-        "CommitDate": "2022-09-22T09:02:27+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellheadConnection.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

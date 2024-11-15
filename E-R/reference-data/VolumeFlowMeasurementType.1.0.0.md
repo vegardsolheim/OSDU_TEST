@@ -150,8 +150,8 @@ HAL : "This table is used to store information for the types of volumes flow . E
 
 |`id` with prefix `namespace:reference-data--VolumeFlowMeasurementType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Injection|Injection|Injection|-|-|Workbook ReferenceValues/Authoring/VolumeFlowMeasurementType.1.0.0.xlsx; commit SHA f3febe6f.|2024-01-30T08:51:10+00:00|
-|Production|Production|Production|-|-|Workbook ReferenceValues/Authoring/VolumeFlowMeasurementType.1.0.0.xlsx; commit SHA f3febe6f.|2024-01-30T08:51:10+00:00|
+|Injection|Injection|Injection|-|-|Workbook ReferenceValues/Authoring/VolumeFlowMeasurementType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Production|Production|Production|-|-|Workbook ReferenceValues/Authoring/VolumeFlowMeasurementType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

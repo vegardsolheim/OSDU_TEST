@@ -12,6 +12,7 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ArtificialLiftType.1.xlsx](../../ReferenceValues/Published/ArtificialLiftType.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--ArtificialLiftType:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--ArtificialLiftType.1.0.0.md)
 * Link to &rarr; [Authoring Schema ArtificialLiftType.1.0.0.json](../../Authoring/reference-data/ArtificialLiftType.1.0.0.json)
 * Link to &rarr; [Generated Schema ArtificialLiftType.1.0.0.json](../../Generated/reference-data/ArtificialLiftType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ArtificialLiftType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ArtificialLiftType.1.0.0.json)
@@ -136,14 +137,14 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 * Link to the full reference value manifest for &rarr; [ArtificialLiftType](../../ReferenceValues/Manifests/reference-data/LOCAL/ArtificialLiftType.1.json).
 * Link to the reference value workbook for &rarr; [ArtificialLiftType.1.xlsx](../../ReferenceValues/Published/ArtificialLiftType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ArtificialLiftType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|Comment|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BeamPump|BeamPump|Beam Pump|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sucker-Rod&nbsp;Pump"<br>&nbsp;&nbsp;}<br>]|Artificial lift applied with beam (or sucker-rod) pump.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|-|
-|ElectricalSubmersiblePump|ElectricalSubmersiblePump|Electrical Submersible Pump|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ESP",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Artificial lift applied with an electrical, submersible, pump.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|Acronym -&gt; Abbreviation|
-|GasLift|GasLift|Gas Lift|-|Artificial lift applied with gas.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|-|
-|NoArtificialLift|NoArtificialLift|No Artificial Lift|-|No artificial lift used|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|-|
-|OtherLiftType|OtherLiftType|Other Lift Type|-|Artificial lift applied with an unreferenced method|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|-|
-|ProgressiveCavityPump|ProgressiveCavityPump|Progressive Cavity Pump|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PCP",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Artificial lift applied with a progressive cavity pump|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|Acronym -&gt; Abbreviation|
+|`id` with prefix `namespace:reference-data--ArtificialLiftType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|BeamPump|BeamPump|Beam Pump|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Sucker-Rod&nbsp;Pump"<br>&nbsp;&nbsp;}<br>]|Artificial lift applied with beam (or sucker-rod) pump.|OSDU|Workbook ReferenceValues/Published/ArtificialLiftType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ElectricalSubmersiblePump|ElectricalSubmersiblePump|Electrical Submersible Pump|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ESP",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Artificial lift applied with an electrical, submersible, pump.|OSDU|Workbook ReferenceValues/Published/ArtificialLiftType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|GasLift|GasLift|Gas Lift|-|Artificial lift applied with gas.|OSDU|Workbook ReferenceValues/Published/ArtificialLiftType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|NoArtificialLift|NoArtificialLift|No Artificial Lift|-|No artificial lift used|OSDU|Workbook ReferenceValues/Published/ArtificialLiftType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|OtherLiftType|OtherLiftType|Other Lift Type|-|Artificial lift applied with an unreferenced method|OSDU|Workbook ReferenceValues/Published/ArtificialLiftType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ProgressiveCavityPump|ProgressiveCavityPump|Progressive Cavity Pump|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"PCP",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|Artificial lift applied with a progressive cavity pump|OSDU|Workbook ReferenceValues/Published/ArtificialLiftType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -148,10 +148,10 @@ The type of condition applied to the well license, such as flaring rate, venting
 
 |`id` with prefix `namespace:reference-data--WellLicenseConditionType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|EmissionRate|EmissionRate|Emission Rate|-|-|Workbook ReferenceValues/Authoring/WellLicenseConditionType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|FlaringRate|FlaringRate|Flaring Rate|-|-|Workbook ReferenceValues/Authoring/WellLicenseConditionType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|H2S-ContentLimits|H2S-ContentLimits|H2S Content Limits|-|-|Workbook ReferenceValues/Authoring/WellLicenseConditionType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|ProductionRate|ProductionRate|Production rate|-|-|Workbook ReferenceValues/Authoring/WellLicenseConditionType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
+|EmissionRate|EmissionRate|Emission Rate|-|-|Workbook ReferenceValues/Authoring/WellLicenseConditionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FlaringRate|FlaringRate|Flaring Rate|-|-|Workbook ReferenceValues/Authoring/WellLicenseConditionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|H2S-ContentLimits|H2S-ContentLimits|H2S Content Limits|-|-|Workbook ReferenceValues/Authoring/WellLicenseConditionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ProductionRate|ProductionRate|Production rate|-|-|Workbook ReferenceValues/Authoring/WellLicenseConditionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

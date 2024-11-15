@@ -149,43 +149,43 @@ Identifies the "Where" condition of the downtime event; i.e. which component of 
 
 |`id` with prefix `namespace:reference-data--DowntimeComponentType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|S_ART_LIFT|S_ART_LIFT|S_ART_LIFT|-|Artificial Lift Equipment - Surface|S_ART_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_ASSET|S_ASSET|S_ASSET|-|Total Assets|S_ASSET|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_COMP_GAS|S_COMP_GAS|S_COMP_GAS|-|Compressors, Gas|S_COMP_GAS|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_ELEC|S_ELEC|S_ELEC|-|Electrical Supply|S_ELEC|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_HYDRA_LIFT|S_HYDRA_LIFT|S_HYDRA_LIFT|-|Hydraulic Lift|S_HYDRA_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_INST|S_INST|S_INST|-|Instrumentation, Controls|S_INST|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_INTRAFACILITY|S_INTRAFACILITY|S_INTRAFACILITY|-|Intra-Facility Piping &amp; Manifolds|S_INTRAFACILITY|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_METERING|S_METERING|S_METERING|-|Metering and Measurement Facilities|S_METERING|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_OTHER|S_OTHER|S_OTHER|-|Other Surface Equipment &amp; Utilities|S_OTHER|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_PIPE_FLOW_LINE|S_PIPE_FLOW_LINE|S_PIPE_FLOW_LINE|-|Flowlines, Pipelines|S_PIPE_FLOW_LINE|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_PLUNG_LIFT|S_PLUNG_LIFT|S_PLUNG_LIFT|-|Plunger Lift|S_PLUNG_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_PUMPS|S_PUMPS|S_PUMPS|-|Pumps|S_PUMPS|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_RISER_PIPE|S_RISER_PIPE|S_RISER_PIPE|-|Risers|S_RISER_PIPE|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_SAFETY|S_SAFETY|S_SAFETY|-|Safety Systems|S_SAFETY|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_STRUCT_CENTRAL|S_STRUCT_CENTRAL|S_STRUCT_CENTRAL|-|StructureCentral Facility / Platform|S_STRUCT_CENTRAL|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_STRUCT_SATELL|S_STRUCT_SATELL|S_STRUCT_SATELL|-|StructureSatellite / Jacket|S_STRUCT_SATELL|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_SUBSEA|S_SUBSEA|S_SUBSEA|-|Wellhead / Manifold - Subsea|S_SUBSEA|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_TANK_VESSEL|S_TANK_VESSEL|S_TANK_VESSEL|-|Tanks / Vessels|S_TANK_VESSEL|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|S_WELLHEAD|S_WELLHEAD|S_WELLHEAD|-|Wellhead/Tree - Surface|S_WELLHEAD|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_ART_LIFT_OTH|SS_ART_LIFT_OTH|SS_ART_LIFT_OTH|-|Other Artificial Lift System|SS_ART_LIFT_OTH|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_CASING|SS_CASING|SS_CASING|-|Casing / Cement|SS_CASING|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_CTRL_LINES|SS_CTRL_LINES|SS_CTRL_LINES|-|Control Lines and Cables|SS_CTRL_LINES|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_ESP|SS_ESP|SS_ESP|-|ESP Pump System|SS_ESP|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_GAS_LIFT|SS_GAS_LIFT|SS_GAS_LIFT|-|Gas Lift System - Downhole|SS_GAS_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_MEASURE|SS_MEASURE|SS_MEASURE|-|Subsurface Measurement Devices|SS_MEASURE|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_OTHER_DN_EQ|SS_OTHER_DN_EQ|SS_OTHER_DN_EQ|-|Other Downhole Equipment|SS_OTHER_DN_EQ|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_OTHER|SS_OTHER|SS_OTHER|-|Other Tubing Jewelry|SS_OTHER|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_PACKER|SS_PACKER|SS_PACKER|-|Packers / Plugs|SS_PACKER|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_PROG_CAVITY|SS_PROG_CAVITY|SS_PROG_CAVITY|-|Progressive Cavity Pump System|SS_PROG_CAVITY|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_RESERVOIR|SS_RESERVOIR|SS_RESERVOIR|-|Reservoir/Completion (Sandface)|SS_RESERVOIR|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_ROD_PUMP|SS_ROD_PUMP|SS_ROD_PUMP|-|Rod Pump System|SS_ROD_PUMP|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_RODS_BEAM|SS_RODS_BEAM|SS_RODS_BEAM|-|Rods - Beam Pumps|SS_RODS_BEAM|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_RODS_PCP|SS_RODS_PCP|SS_RODS_PCP|-|Rods - PCP|SS_RODS_PCP|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_SAND|SS_SAND|SS_SAND|-|Sand Control Screen / Gravel Pack|SS_SAND|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_SSSCV|SS_SSSCV|SS_SSSCV|-|Subsurface Safety Valve / Storm Choke|SS_SSSCV|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_TUBING|SS_TUBING|SS_TUBING|-|Tubing or Production String|SS_TUBING|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SS_VALVE_CHOKE|SS_VALVE_CHOKE|SS_VALVE_CHOKE|-|Subsurface Valves / Chokes|SS_VALVE_CHOKE|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|S_ART_LIFT|S_ART_LIFT|S_ART_LIFT|-|Artificial Lift Equipment - Surface|S_ART_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_ASSET|S_ASSET|S_ASSET|-|Total Assets|S_ASSET|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_COMP_GAS|S_COMP_GAS|S_COMP_GAS|-|Compressors, Gas|S_COMP_GAS|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_ELEC|S_ELEC|S_ELEC|-|Electrical Supply|S_ELEC|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_HYDRA_LIFT|S_HYDRA_LIFT|S_HYDRA_LIFT|-|Hydraulic Lift|S_HYDRA_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_INST|S_INST|S_INST|-|Instrumentation, Controls|S_INST|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_INTRAFACILITY|S_INTRAFACILITY|S_INTRAFACILITY|-|Intra-Facility Piping &amp; Manifolds|S_INTRAFACILITY|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_METERING|S_METERING|S_METERING|-|Metering and Measurement Facilities|S_METERING|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_OTHER|S_OTHER|S_OTHER|-|Other Surface Equipment &amp; Utilities|S_OTHER|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_PIPE_FLOW_LINE|S_PIPE_FLOW_LINE|S_PIPE_FLOW_LINE|-|Flowlines, Pipelines|S_PIPE_FLOW_LINE|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_PLUNG_LIFT|S_PLUNG_LIFT|S_PLUNG_LIFT|-|Plunger Lift|S_PLUNG_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_PUMPS|S_PUMPS|S_PUMPS|-|Pumps|S_PUMPS|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_RISER_PIPE|S_RISER_PIPE|S_RISER_PIPE|-|Risers|S_RISER_PIPE|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_SAFETY|S_SAFETY|S_SAFETY|-|Safety Systems|S_SAFETY|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_STRUCT_CENTRAL|S_STRUCT_CENTRAL|S_STRUCT_CENTRAL|-|StructureCentral Facility / Platform|S_STRUCT_CENTRAL|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_STRUCT_SATELL|S_STRUCT_SATELL|S_STRUCT_SATELL|-|StructureSatellite / Jacket|S_STRUCT_SATELL|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_SUBSEA|S_SUBSEA|S_SUBSEA|-|Wellhead / Manifold - Subsea|S_SUBSEA|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_TANK_VESSEL|S_TANK_VESSEL|S_TANK_VESSEL|-|Tanks / Vessels|S_TANK_VESSEL|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|S_WELLHEAD|S_WELLHEAD|S_WELLHEAD|-|Wellhead/Tree - Surface|S_WELLHEAD|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_ART_LIFT_OTH|SS_ART_LIFT_OTH|SS_ART_LIFT_OTH|-|Other Artificial Lift System|SS_ART_LIFT_OTH|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_CASING|SS_CASING|SS_CASING|-|Casing / Cement|SS_CASING|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_CTRL_LINES|SS_CTRL_LINES|SS_CTRL_LINES|-|Control Lines and Cables|SS_CTRL_LINES|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_ESP|SS_ESP|SS_ESP|-|ESP Pump System|SS_ESP|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_GAS_LIFT|SS_GAS_LIFT|SS_GAS_LIFT|-|Gas Lift System - Downhole|SS_GAS_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_MEASURE|SS_MEASURE|SS_MEASURE|-|Subsurface Measurement Devices|SS_MEASURE|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_OTHER_DN_EQ|SS_OTHER_DN_EQ|SS_OTHER_DN_EQ|-|Other Downhole Equipment|SS_OTHER_DN_EQ|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_OTHER|SS_OTHER|SS_OTHER|-|Other Tubing Jewelry|SS_OTHER|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_PACKER|SS_PACKER|SS_PACKER|-|Packers / Plugs|SS_PACKER|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_PROG_CAVITY|SS_PROG_CAVITY|SS_PROG_CAVITY|-|Progressive Cavity Pump System|SS_PROG_CAVITY|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_RESERVOIR|SS_RESERVOIR|SS_RESERVOIR|-|Reservoir/Completion (Sandface)|SS_RESERVOIR|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_ROD_PUMP|SS_ROD_PUMP|SS_ROD_PUMP|-|Rod Pump System|SS_ROD_PUMP|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_RODS_BEAM|SS_RODS_BEAM|SS_RODS_BEAM|-|Rods - Beam Pumps|SS_RODS_BEAM|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_RODS_PCP|SS_RODS_PCP|SS_RODS_PCP|-|Rods - PCP|SS_RODS_PCP|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_SAND|SS_SAND|SS_SAND|-|Sand Control Screen / Gravel Pack|SS_SAND|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_SSSCV|SS_SSSCV|SS_SSSCV|-|Subsurface Safety Valve / Storm Choke|SS_SSSCV|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_TUBING|SS_TUBING|SS_TUBING|-|Tubing or Production String|SS_TUBING|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SS_VALVE_CHOKE|SS_VALVE_CHOKE|SS_VALVE_CHOKE|-|Subsurface Valves / Chokes|SS_VALVE_CHOKE|Chevron|Workbook ReferenceValues/Authoring/DowntimeComponentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

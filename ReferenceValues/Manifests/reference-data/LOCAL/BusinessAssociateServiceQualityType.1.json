@@ -23,8 +23,8 @@
       "data": {
         "Name": "Excellent",
         "Code": "Excellent",
-        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.",
-        "CommitDate": "2023-10-24T15:12:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -49,8 +49,8 @@
       "data": {
         "Name": "Good",
         "Code": "Good",
-        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.",
-        "CommitDate": "2023-10-24T15:12:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -75,8 +75,8 @@
       "data": {
         "Name": "Satisfactory",
         "Code": "Satisfactory",
-        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.",
-        "CommitDate": "2023-10-24T15:12:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -101,8 +101,8 @@
       "data": {
         "Name": "Poor",
         "Code": "Poor",
-        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.0.0.xlsx; commit SHA 26f8114a.",
-        "CommitDate": "2023-10-24T15:12:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceQualityType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

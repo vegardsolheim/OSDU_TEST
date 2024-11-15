@@ -138,8 +138,8 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 
 |`id` with prefix `namespace:reference-data--BinGridDefinitionMethodType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|4Corner|4Corner|4 Corner Points|-|Grid defined in metadata by ABCD properties.|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|2021-02-08T21:36:40-05:00|
-|P6|P6|P6|-|Grid defined in metadata by SEG P6 properties.|Workbook Published/BinGridDefinitionMethodType.1.0.0.xlsx; commit SHA 49916c87.|2021-02-08T21:36:40-05:00|
+|4Corner|4Corner|4 Corner Points|-|Grid defined in metadata by ABCD properties.|Workbook ReferenceValues/Published/BinGridDefinitionMethodType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|P6|P6|P6|-|Grid defined in metadata by SEG P6 properties.|Workbook ReferenceValues/Published/BinGridDefinitionMethodType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

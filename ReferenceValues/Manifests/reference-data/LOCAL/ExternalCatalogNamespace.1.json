@@ -39,8 +39,8 @@
         "AttributionAuthority": "Schlumberger",
         "AttributionPublication": "Oilfield Services Data Dictionary",
         "AttributionRevision": "Extraction September 2021",
-        "Source": "Workbook Published/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalCatalogNamespace.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -69,8 +69,8 @@
         "AttributionAuthority": "Schlumberger",
         "AttributionPublication": "Oilfield Services Data Dictionary",
         "AttributionRevision": "Extraction October 8, 2021",
-        "Source": "Workbook Published/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalCatalogNamespace.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -97,8 +97,8 @@
         "Description": "An example namespace for External Data Sources to group reference value mappings.",
         "AttributionAuthority": "OSDU",
         "Code": "EDS",
-        "Source": "Workbook Published/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 7046ecc9.",
-        "CommitDate": "2022-11-04T17:50:56+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalCatalogNamespace.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

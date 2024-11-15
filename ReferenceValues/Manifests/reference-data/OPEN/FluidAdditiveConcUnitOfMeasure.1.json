@@ -25,8 +25,8 @@
         "Description": "gallons per sack",
         "Code": "galpersk",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "barrels per sack",
         "Code": "bblpersk",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "gallons per barrel",
         "Code": "galperbbl",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "L/m\u00b3wt",
         "Code": "Lpercubicmetrewt",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "K/m\u00b3wt",
         "Code": "K/m\u00b3wt",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "Cubic feet per sack",
         "Code": "ftcubedpersk",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "Pound per sack",
         "Code": "lbpersk",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         "Description": "Litres per hundred kilograms",
         "Code": "lperHkg",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -249,8 +249,8 @@
         "Description": "lts/mr",
         "Code": "ltspermr",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -277,8 +277,8 @@
         "Description": "percent by weight of cement",
         "Code": "percentbwoc",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -305,8 +305,8 @@
         "Description": "percent by weight of water",
         "Code": "percentbwow",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -338,8 +338,8 @@
         "Description": "pounds per gallon (ppg)",
         "Code": "lbpergal",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -366,8 +366,8 @@
         "Description": "pounds",
         "Code": "lbs",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -394,8 +394,8 @@
         "Description": "pounds per barrel",
         "Code": "lbperbbl",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -422,8 +422,8 @@
         "Description": "kilogram per cubic metre",
         "Code": "kgperm3",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcUnitOfMeasure.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcUnitOfMeasure.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

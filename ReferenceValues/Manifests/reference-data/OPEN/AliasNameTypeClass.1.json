@@ -26,8 +26,8 @@
         "Description": "General purpose type for standard identifier.",
         "Code": "StandardIdentifier",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.",
-        "CommitDate": "2021-05-21T07:16:42+00:00"
+        "Source": "Workbook ReferenceValues/Published/AliasNameTypeClass.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Description": "General purpose type for System Identifier.",
         "Code": "SystemIdentifier",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.",
-        "CommitDate": "2021-05-21T07:16:42+00:00"
+        "Source": "Workbook ReferenceValues/Published/AliasNameTypeClass.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -84,8 +84,8 @@
         "Description": "A nickname or an informal label, often drawing attention to a particular attribute.",
         "AttributionAuthority": "OSDU",
         "Code": "Moniker",
-        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.",
-        "CommitDate": "2021-05-21T07:16:42+00:00"
+        "Source": "Workbook ReferenceValues/Published/AliasNameTypeClass.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -113,8 +113,8 @@
         "Description": "An abbreviation formed from the initial letters of the full name and pronounced as a word.",
         "AttributionAuthority": "OSDU",
         "Code": "Acronym",
-        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.",
-        "CommitDate": "2021-05-21T07:16:42+00:00"
+        "Source": "Workbook ReferenceValues/Published/AliasNameTypeClass.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -142,8 +142,8 @@
         "Description": "A shortened form of a word or phrase.",
         "AttributionAuthority": "OSDU",
         "Code": "Abbreviation",
-        "Source": "Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.",
-        "CommitDate": "2021-05-21T07:16:42+00:00"
+        "Source": "Workbook ReferenceValues/Published/AliasNameTypeClass.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

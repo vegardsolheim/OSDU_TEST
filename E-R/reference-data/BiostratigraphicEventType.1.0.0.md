@@ -148,14 +148,14 @@ Definitions of various types of biostratigraphic events, such as the first downh
 
 |`id` with prefix `namespace:reference-data--BiostratigraphicEventType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|ACME|ACME|ACME|-|A term for a body of strata containing the maximum abundance of a particular taxon occurring within the stratigraphic range of that taxon|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
-|FAO|FAO|FAO|-|First abundant occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
-|FCO|FCO|FCO|-|First common occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
-|FDO|FDO|FDO|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TOP"<br>&nbsp;&nbsp;}<br>]|First downhole occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
-|LAO|LAO|LAO|-|Last abundant occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
-|LCO|LCO|LCO|-|Last common occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
-|LDO|LDO|LDO|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BASE"<br>&nbsp;&nbsp;}<br>]|Last downhole occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
-|LSAO|LSAO|LSAO|-|Last super-abundant occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
+|ACME|ACME|ACME|-|A term for a body of strata containing the maximum abundance of a particular taxon occurring within the stratigraphic range of that taxon|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FAO|FAO|FAO|-|First abundant occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FCO|FCO|FCO|-|First common occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FDO|FDO|FDO|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"TOP"<br>&nbsp;&nbsp;}<br>]|First downhole occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LAO|LAO|LAO|-|Last abundant occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LCO|LCO|LCO|-|Last common occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LDO|LDO|LDO|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"BASE"<br>&nbsp;&nbsp;}<br>]|Last downhole occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LSAO|LSAO|LSAO|-|Last super-abundant occurrence of a species within a borehole|Workbook ReferenceValues/Published/BiostratigraphicEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

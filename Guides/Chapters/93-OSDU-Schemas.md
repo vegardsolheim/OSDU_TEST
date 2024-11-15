@@ -152,7 +152,7 @@ the DDMSs can return the combination of the bounded and shared contexts on queri
 **Example WellPlanningWellbore**
 
 An example side-car type documentation is given in
-[`master-data--WellPlanningWellbore`](../../E-R/master-data/WellPlanningWellbore.1.2.0.md).
+[`master-data--WellPlanningWellbore`](../../E-R/master-data/WellPlanningWellbore.1.3.0.md).
 
 The practicalities of defining side-car schemas are discussed in
 [Appendix C.3 SideCar](92-Proposals.md#appendix-c3-sidecar), the actual schema decoration is discussed below in
@@ -457,7 +457,7 @@ property name holding the relationship value.
 
 </details>
 
-For reference, here the documentation for [WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.2.0.md),
+For reference, here the documentation for [WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.3.0.md),
 which indicates the side-car status in the overview:
 
 ![SidecarDocumentationExample.png](Illustrations/90-Appendix/SidecarDocumentationExample.png)

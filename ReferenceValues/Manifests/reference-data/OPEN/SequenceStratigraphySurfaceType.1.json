@@ -24,8 +24,8 @@
         "Name": "Flooding",
         "Description": "Flooding separates overlying younger strata with deep-water facies from underlying older strata with shallow-water facies.",
         "Code": "Flooding",
-        "Source": "Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.",
-        "CommitDate": "2022-01-14T08:00:22+01:00"
+        "Source": "Workbook ReferenceValues/Published/SequenceStratigraphySurfaceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Ravinement",
         "Description": "A diachronous subaqueous erosional surface resulting from nearshore marine and shoreline erosion associated with a sea-level rise.",
         "Code": "Ravinement",
-        "Source": "Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.",
-        "CommitDate": "2022-01-14T08:00:22+01:00"
+        "Source": "Workbook ReferenceValues/Published/SequenceStratigraphySurfaceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Maximum Flooding",
         "Description": "Maximum Flooding marks the transition from a transgression to a regression.",
         "Code": "MaximumFlooding",
-        "Source": "Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.",
-        "CommitDate": "2022-01-14T08:00:22+01:00"
+        "Source": "Workbook ReferenceValues/Published/SequenceStratigraphySurfaceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Transgressive",
         "Description": "The first major flooding surface following the lowstand systems tract.",
         "Code": "Transgressive",
-        "Source": "Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.",
-        "CommitDate": "2022-01-14T08:00:22+01:00"
+        "Source": "Workbook ReferenceValues/Published/SequenceStratigraphySurfaceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Regressive ",
         "Description": "Subaqueous surface of marine erosion formed during a relative sea-level fall.",
         "Code": "Regressive ",
-        "Source": "Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.",
-        "CommitDate": "2022-01-14T08:00:22+01:00"
+        "Source": "Workbook ReferenceValues/Published/SequenceStratigraphySurfaceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "Maximum Regressive",
         "Description": "Maximum Regressive marks the transition from a transgression to a regression representing the maximum landward position of the shoreline or maximum transgression.",
         "Code": "MaximumRegressive",
-        "Source": "Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.",
-        "CommitDate": "2022-01-14T08:00:22+01:00"
+        "Source": "Workbook ReferenceValues/Published/SequenceStratigraphySurfaceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -186,8 +186,8 @@
         "Name": "Correlative Conformity",
         "Description": "The depositional surface that correlates to a subaerial unconformity.",
         "Code": "CorrelativeConformity",
-        "Source": "Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.",
-        "CommitDate": "2022-01-14T08:00:22+01:00"
+        "Source": "Workbook ReferenceValues/Published/SequenceStratigraphySurfaceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -213,8 +213,8 @@
         "Name": "Sequence Boundary",
         "Description": "The erosional surface that separates cycles of deposition.",
         "Code": "SequenceBoundary",
-        "Source": "Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.",
-        "CommitDate": "2022-01-14T08:00:22+01:00"
+        "Source": "Workbook ReferenceValues/Published/SequenceStratigraphySurfaceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -240,8 +240,8 @@
         "Name": "Abandonment",
         "Description": "A subaqueous deep water surface representing a significant change in stacking patterns similar to a maximum flood surface, but not particularly influenced by sea level changes or shoreline position. We typically find abandonment surfaces in deep water where major avulsions updip redirect the deposition elsewhere because of a change in gradient, failures on the slope, mass transport deposits, or gravity driven compensational stacking.",
         "Code": "Abandonment",
-        "Source": "Workbook Published/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 14f7d976.",
-        "CommitDate": "2022-01-14T08:00:22+01:00"
+        "Source": "Workbook ReferenceValues/Published/SequenceStratigraphySurfaceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

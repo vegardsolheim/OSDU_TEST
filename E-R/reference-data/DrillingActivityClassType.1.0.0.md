@@ -148,10 +148,10 @@ The type of drilling activity classes
 
 |`id` with prefix `namespace:reference-data--DrillingActivityClassType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|downtime|downtime|downtime|-|The activity was non productive time|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
-|planned|planned|planned|-|The activity was planned to have been performed|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
-|unknown|unknown|unknown|-|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate value. Use of this value may result in rejection in some situations.|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
-|unplanned|unplanned|unplanned|-|The activity was not planned to have been performed|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
+|downtime|downtime|downtime|-|The activity was non productive time|WITSML|Workbook ReferenceValues/Published/DrillingActivityClassType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|planned|planned|planned|-|The activity was planned to have been performed|WITSML|Workbook ReferenceValues/Published/DrillingActivityClassType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|unknown|unknown|unknown|-|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate value. Use of this value may result in rejection in some situations.|WITSML|Workbook ReferenceValues/Published/DrillingActivityClassType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|unplanned|unplanned|unplanned|-|The activity was not planned to have been performed|WITSML|Workbook ReferenceValues/Published/DrillingActivityClassType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

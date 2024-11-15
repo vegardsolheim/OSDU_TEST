@@ -30,11 +30,10 @@
         "Description": "In stratigraphy and geology, an eonothem is the totality of rock strata laid down in the stratigraphic record deposited during a certain eon of the continuous geologic timescale.",
         "Code": "Chronostratigraphic.Eonothem",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Eonothem",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:ICS2017:",
         "Rank": 0,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -66,11 +65,10 @@
         "Description": "In stratigraphy, paleontology, geology, and geobiology an erathem is the total stratigraphic unit deposited during a certain corresponding span of time during an era in the geologic timescale.",
         "Code": "Chronostratigraphic.Erathem",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Erathem",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:ICS2017:",
         "Rank": 1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -102,11 +100,10 @@
         "Description": "A system in stratigraphy is a unit of rock layers that were laid down together within the same corresponding geological period. The associated period is a chronological time unit, a part of the geological time scale, while the system is a unit of chronostratigraphy. Systems are unrelated to lithostratigraphy, which subdivides rock layers on their lithology. Systems are subdivisions of erathems and are themselves divided into series and stages.",
         "Code": "Chronostratigraphic.System",
         "AttributionPublication": "https://en.wikipedia.org/wiki/System_(stratigraphy)",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:ICS2017:",
         "Rank": 2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -138,11 +135,10 @@
         "Description": "Series are subdivisions of rock layers based on the age of the rock and formally defined by international conventions of the geological timescale. A series is therefore a sequence of strata defining a chronostratigraphic unit. Series are subdivisions of systems and are themselves divided into stages.",
         "Code": "Chronostratigraphic.Series",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Series_(stratigraphy)",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:ICS2017:",
         "Rank": 3,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -174,11 +170,10 @@
         "Description": "In chronostratigraphy, a stage is a succession of rock strata laid down in a single age on the geologic timescale, which usually represents millions of years of deposition. A given stage of rock and the corresponding age of time will by convention have the same name, and the same boundaries.",
         "Code": "Chronostratigraphic.Stage",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Stage_(stratigraphy)",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:ICS2017:",
         "Rank": 4,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -210,11 +205,10 @@
         "Description": "A chronozone or chron is a unit in chronostratigraphy, defined by events such as geomagnetic reversals (magnetozones), or based on the presence of specific fossils (biozone or biochronozone). According to the International Commission on Stratigraphy, the term \"chronozone\" refers to the rocks formed during a particular time period, while \"chron\" refers to that time period",
         "Code": "Chronostratigraphic.Chronozone",
         "AttributionPublication": "https://en.wikipedia.org/wiki/Chronozone",
-        "ChronoStratigraphicSchemeID": "{{NAMESPACE}}:reference-data--ChronoStratigraphicScheme:ICS2017:",
         "Rank": 5,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -242,8 +236,8 @@
         "Code": "Chronostratigraphic.Unknown",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -272,8 +266,8 @@
         "AttributionPublication": "https://en.wikipedia.org/wiki/Group_(stratigraphy)",
         "Rank": 0,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Lithostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -302,8 +296,8 @@
         "AttributionPublication": "https://glossary.oilfield.slb.com/en/terms/f/formation",
         "Rank": 1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Lithostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -331,8 +325,8 @@
         "Code": "Lithostratigraphic.Member",
         "Rank": 2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Lithostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -360,8 +354,8 @@
         "Code": "Lithostratigraphic.Unknown",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Lithostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -389,8 +383,8 @@
         "Code": "Biostratigraphic.Unknown",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Biostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -418,8 +412,8 @@
         "Code": "Biostratigraphic.Biozone",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Biostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -447,8 +441,8 @@
         "Code": "Biostratigraphic.Biosubzone",
         "Rank": -2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Biostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -476,8 +470,8 @@
         "Code": "Chemostratigraphic.Unknown",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chemostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -505,8 +499,8 @@
         "Code": "Chemostratigraphic.Chemozone",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chemostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -534,8 +528,8 @@
         "Code": "Chemostratigraphic.Chemosubzone",
         "Rank": -2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chemostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -563,8 +557,8 @@
         "Code": "Magnetostratigraphic.Unknown",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Magnetostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -597,8 +591,8 @@
         "Code": "Magnetostratigraphic.Magnetochron",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Magnetostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -626,8 +620,8 @@
         "Code": "Seismicstratigraphic.Unknown",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Seismicstratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -653,10 +647,9 @@
         "Name": "Unknown",
         "Description": "The reference value to be used for unknown Sequencestratigraphic StratigraphicColumnRankUnitType values.",
         "Code": "Sequencestratigraphic.Unknown",
-        "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 27f42149.",
-        "CommitDate": "2023-07-28T15:16:38+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -684,8 +677,8 @@
         "Code": "Sequencestratigraphic.Sequence",
         "Rank": 0,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -714,8 +707,8 @@
         "Code": "Sequencestratigraphic.Systemstract",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -743,8 +736,8 @@
         "Code": "Sequencestratigraphic.Parasequence",
         "Rank": -4,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -773,8 +766,8 @@
         "Code": "Sequencestratigraphic.Lowstandsystemstract",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -803,8 +796,8 @@
         "Code": "Sequencestratigraphic.Transgressivesystemstract",
         "Rank": -2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -833,8 +826,8 @@
         "Code": "Sequencestratigraphic.Highstandsystemstract",
         "Rank": -3,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -862,8 +855,8 @@
         "Code": "Sequencestratigraphic.LowstandSystemsTract",
         "Rank": -1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -891,8 +884,8 @@
         "Code": "Sequencestratigraphic.TransgressiveSystemsTract",
         "Rank": -2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -920,8 +913,8 @@
         "Code": "Sequencestratigraphic.HighstandSystemsTract",
         "Rank": -3,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -955,8 +948,8 @@
         "ChronoStratigraphicScheme": "GTS2012",
         "Rank": 0,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -990,8 +983,8 @@
         "ChronoStratigraphicScheme": "GTS2012",
         "Rank": 5,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1025,8 +1018,8 @@
         "ChronoStratigraphicScheme": "GTS2012",
         "Rank": 7,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1060,8 +1053,8 @@
         "ChronoStratigraphicScheme": "GTS2012",
         "Rank": 1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1095,8 +1088,8 @@
         "ChronoStratigraphicScheme": "GTS2012",
         "Rank": 2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1130,8 +1123,8 @@
         "ChronoStratigraphicScheme": "GTS2012",
         "Rank": 3,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1165,8 +1158,8 @@
         "ChronoStratigraphicScheme": "GTS2012",
         "Rank": 4,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1200,8 +1193,8 @@
         "ChronoStratigraphicScheme": "GTS2012",
         "Rank": 6,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1235,8 +1228,8 @@
         "ChronoStratigraphicScheme": "GTS2016",
         "Rank": 0,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1270,8 +1263,8 @@
         "ChronoStratigraphicScheme": "GTS2016",
         "Rank": 5,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1305,8 +1298,8 @@
         "ChronoStratigraphicScheme": "GTS2016",
         "Rank": 7,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1340,8 +1333,8 @@
         "ChronoStratigraphicScheme": "GTS2016",
         "Rank": 1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1375,8 +1368,8 @@
         "ChronoStratigraphicScheme": "GTS2016",
         "Rank": 2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1410,8 +1403,8 @@
         "ChronoStratigraphicScheme": "GTS2016",
         "Rank": 3,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1445,8 +1438,8 @@
         "ChronoStratigraphicScheme": "GTS2016",
         "Rank": 4,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1480,8 +1473,8 @@
         "ChronoStratigraphicScheme": "GTS2016",
         "Rank": 6,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1515,8 +1508,8 @@
         "ChronoStratigraphicScheme": "GTS2020",
         "Rank": 4,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1550,8 +1543,8 @@
         "ChronoStratigraphicScheme": "GTS2020",
         "Rank": 6,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1585,8 +1578,8 @@
         "ChronoStratigraphicScheme": "GTS2020",
         "Rank": 0,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1620,8 +1613,8 @@
         "ChronoStratigraphicScheme": "GTS2020",
         "Rank": 1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1655,8 +1648,8 @@
         "ChronoStratigraphicScheme": "GTS2020",
         "Rank": 2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1690,8 +1683,8 @@
         "ChronoStratigraphicScheme": "GTS2020",
         "Rank": 3,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1725,8 +1718,8 @@
         "ChronoStratigraphicScheme": "GTS2020",
         "Rank": 5,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1760,8 +1753,8 @@
         "ChronoStratigraphicScheme": "Harland1989",
         "Rank": 0,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1795,8 +1788,8 @@
         "ChronoStratigraphicScheme": "Harland1989",
         "Rank": 6,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1830,8 +1823,8 @@
         "ChronoStratigraphicScheme": "Harland1989",
         "Rank": 4,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1865,8 +1858,8 @@
         "ChronoStratigraphicScheme": "Harland1989",
         "Rank": 1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1900,8 +1893,8 @@
         "ChronoStratigraphicScheme": "Harland1989",
         "Rank": 2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1935,8 +1928,8 @@
         "ChronoStratigraphicScheme": "Harland1989",
         "Rank": 3,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1970,8 +1963,8 @@
         "ChronoStratigraphicScheme": "Harland1989",
         "Rank": 5,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2005,8 +1998,8 @@
         "ChronoStratigraphicScheme": "Harland1989",
         "Rank": 7,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2040,8 +2033,8 @@
         "ChronoStratigraphicScheme": "Hardenbol1998",
         "Rank": 7,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2075,8 +2068,8 @@
         "ChronoStratigraphicScheme": "Hardenbol1998",
         "Rank": 5,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2110,8 +2103,8 @@
         "ChronoStratigraphicScheme": "Hardenbol1998",
         "Rank": 3,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2145,8 +2138,8 @@
         "ChronoStratigraphicScheme": "Hardenbol1998",
         "Rank": 0,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2180,8 +2173,8 @@
         "ChronoStratigraphicScheme": "Hardenbol1998",
         "Rank": 1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2215,8 +2208,8 @@
         "ChronoStratigraphicScheme": "Hardenbol1998",
         "Rank": 2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2250,8 +2243,8 @@
         "ChronoStratigraphicScheme": "Hardenbol1998",
         "Rank": 4,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2285,8 +2278,8 @@
         "ChronoStratigraphicScheme": "Hardenbol1998",
         "Rank": 6,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA 26ec2641.",
-        "CommitDate": "2023-07-31T09:39:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2314,8 +2307,8 @@
         "Code": "Sequencestratigraphic.Laminae",
         "Rank": -13,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2343,8 +2336,8 @@
         "Code": "Sequencestratigraphic.LaminaeSet",
         "Rank": -12,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2372,8 +2365,8 @@
         "Code": "Sequencestratigraphic.Bed",
         "Rank": -11,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2401,8 +2394,8 @@
         "Code": "Sequencestratigraphic.Bedset",
         "Rank": -10,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2430,8 +2423,8 @@
         "Code": "Sequencestratigraphic.Storey",
         "Rank": -9,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2459,8 +2452,8 @@
         "Code": "Sequencestratigraphic.StoreySet",
         "Rank": -8,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2488,8 +2481,8 @@
         "Code": "Sequencestratigraphic.Channel",
         "Rank": -7,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2517,8 +2510,8 @@
         "Code": "Sequencestratigraphic.Complex",
         "Rank": -6,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2546,8 +2539,8 @@
         "Code": "Sequencestratigraphic.ComplexSet",
         "Rank": -5,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2575,8 +2568,8 @@
         "Code": "Sequencestratigraphic.SequenceSet",
         "Rank": 1,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2604,8 +2597,8 @@
         "Code": "Sequencestratigraphic.CompositeSequence",
         "Rank": 2,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2633,8 +2626,8 @@
         "Code": "Sequencestratigraphic.CompositeSequenceSet",
         "Rank": 3,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2662,8 +2655,8 @@
         "Code": "Sequencestratigraphic.SuperSequence",
         "Rank": 4,
         "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Sequencestratigraphic:",
-        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.1.0.xlsx; commit SHA af837f57.",
-        "CommitDate": "2024-01-26T11:18:35+00:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

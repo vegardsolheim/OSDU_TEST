@@ -24,8 +24,8 @@
         "Name": "Outline",
         "Description": "Outline",
         "Code": "Outline",
-        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/SpatialParameterType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Onshore Outline",
         "Description": "Onshore Outline",
         "Code": "OnshoreOutline",
-        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/SpatialParameterType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "State Offshore Outline",
         "Description": "State Offshore Outline",
         "Code": "StateOffshoreOutline",
-        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/SpatialParameterType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Federal Offshore Outline",
         "Description": "Federal Offshore Outline",
         "Code": "FederalOffshoreOutline",
-        "Source": "Workbook Published/SpatialParameterType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/SpatialParameterType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

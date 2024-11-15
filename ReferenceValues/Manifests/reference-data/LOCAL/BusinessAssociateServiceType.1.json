@@ -24,8 +24,8 @@
         "Name": "Logging",
         "Description": "The business associate delivers wireline logging services.",
         "Code": "Logging",
-        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.0.0.xlsx; commit SHA 9c68d2b2.",
-        "CommitDate": "2023-10-16T16:01:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Drilling",
         "Description": "The business associate delivers drilling services.",
         "Code": "Drilling",
-        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.0.0.xlsx; commit SHA 9c68d2b2.",
-        "CommitDate": "2023-10-16T16:01:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Rig Maintenance",
         "Description": "The business associate delivers rig maintenance services.",
         "Code": "RigMaintenance",
-        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.0.0.xlsx; commit SHA 9c68d2b2.",
-        "CommitDate": "2023-10-16T16:01:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Surveying",
         "Description": "The business associate delivers surveying services.",
         "Code": "Surveying",
-        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.0.0.xlsx; commit SHA 9c68d2b2.",
-        "CommitDate": "2023-10-16T16:01:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Application Development",
         "Description": "The business associate delivers application development services.",
         "Code": "ApplicationDevelopment",
-        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.0.0.xlsx; commit SHA 9c68d2b2.",
-        "CommitDate": "2023-10-16T16:01:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/BusinessAssociateServiceType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

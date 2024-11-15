@@ -40,7 +40,7 @@ Changes between [osdu:wks:work-product-component--WellOperationsReport:2.0.0](..
 |data.WellboreID<br> &rarr; [Wellbore](../../../E-R/master-data/Wellbore.1.5.1.md)|string|Wellbore ID|A link to the wellbore that was active at the end of this reporting period.|Changes in: Description|
 |_data.BitRecord[]_|_object_|_BitRecord_|_Bit description and dull grade Fragment Description: Information on the condition of the Drill Bit as recorded during an operations report_|Changes in: Description|
 |data.BitRecord[].BHARunID<br> &rarr; [BHARun](../../../E-R/master-data/BHARun.1.2.0.md)|string|BHA Run ID|BHA Run Identifier (includes ID of TubularAssembly which parents the Bit/Under-reamer Component)|Added property|
-|data.BitRecord[].TubularComponentID<br> &rarr; [master-data--TubularComponent](../../../E-R/master-data/TubularComponent.2.1.0.md)<br> &rarr; [work-product-component--TubularComponent](../../../E-R/work-product-component/TubularComponent.1.3.0.md)|string|Tubular Component ID|Identifier of Bit Tubular Component|Added property|
+|data.BitRecord[].TubularComponentID<br> &rarr; [master-data--TubularComponent](../../../E-R/master-data/TubularComponent.2.2.0.md)<br> &rarr; [work-product-component--TubularComponent](../../../E-R/work-product-component/TubularComponent.1.3.0.md)|string|Tubular Component ID|Identifier of Bit Tubular Component|Added property|
 |data.BitRecord[].Cost|number|Cost|Bit cost in local currency.|Changes in: Frame of Reference|
 |data.BitRecord[].MfgCode|string|Manufacturer Code|The manufacturer's code for the bit.|Changes in: Description|
 |data.BitRecord[].InitialConditionInner|number|Initial Inner Condition|As run bit IADC Dull Grade (I) Condition of Inner tooth rows (inner 2/3 of bit) (0-8).|Changes in: Description|

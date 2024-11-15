@@ -12,6 +12,7 @@ An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, 
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [CellShapeType.1.xlsx](../../ReferenceValues/Published/CellShapeType.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--CellShapeType:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--CellShapeType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-CellShapeType.1.0.0.xlsx](../../Proposals/reference-data/schema-CellShapeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CellShapeType.1.0.0.json](../../Authoring/reference-data/CellShapeType.1.0.0.json)
 * Link to &rarr; [Generated Schema CellShapeType.1.0.0.json](../../Generated/reference-data/CellShapeType.1.0.0.json)
@@ -146,13 +147,13 @@ An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, 
 * Link to the full reference value manifest for &rarr; [CellShapeType](../../ReferenceValues/Manifests/reference-data/FIXED/CellShapeType.1.json).
 * Link to the reference value workbook for &rarr; [CellShapeType.1.xlsx](../../ReferenceValues/Published/CellShapeType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--CellShapeType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|hexahedral|hexahedral|hexahedral|-|A cell composed of 6 quadrilateral faces|Energistics|From RESQML 2.0.1 Data Exchange format|hexahedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|polyhedral|polyhedral|polyhedral|-|A cell which is not tetrahedral, pyramidal, prism, neither hexahedral|Energistics|From RESQML 2.0.1 Data Exchange format|polyhedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|prism|prism|prism|-|A cell composed of 3 quadrilateral and 2 triangular faces|Energistics|From RESQML 2.0.1 Data Exchange format|prism|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|pyramidal|pyramidal|pyramidal|-|A cell composed of one quadrilateral and 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|pyramidal|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|tetrahedral|tetrahedral|tetrahedral|-|A cell composed of 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|tetrahedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|`id` with prefix `namespace:reference-data--CellShapeType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|hexahedral|hexahedral|hexahedral|-|A cell composed of 6 quadrilateral faces|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook ReferenceValues/Published/CellShapeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|polyhedral|polyhedral|polyhedral|-|A cell which is not tetrahedral, pyramidal, prism, neither hexahedral|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook ReferenceValues/Published/CellShapeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|prism|prism|prism|-|A cell composed of 3 quadrilateral and 2 triangular faces|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook ReferenceValues/Published/CellShapeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|pyramidal|pyramidal|pyramidal|-|A cell composed of one quadrilateral and 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook ReferenceValues/Published/CellShapeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|tetrahedral|tetrahedral|tetrahedral|-|A cell composed of 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook ReferenceValues/Published/CellShapeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
