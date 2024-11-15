@@ -308,4 +308,13 @@ association between `data.Volumes[].Columns[]` definitions and dataset columns.
 
 ---
 
+## ReservoirLifeCycleStatus
+
+* An array of `LifeCycleStatuses` can be captured, with effective and termination dates, to easily see the historical progress of these statuses.
+* For ease of discovery, `CurrentLifeCycleStatus` is an additional, denormalized, property. (This follows a pattern established elsewhere in the OSDU Data Model for operators and AbstractFacilityOperators.)
+
+![ReservoirLifeCycle.png](Illustrations/ReservoirManagement-ReservoirLifeCycle.drawio.png
+)
+
+
 [Back to TOC](#TOC)
