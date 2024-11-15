@@ -8,7 +8,9 @@
 
 * [Migration from osdu:wks:master-data--HoleSection:1.3.0 &rarr; osdu:wks:master-data--HoleSection:1.4.0](master-data--HoleSection.1.3.0.md)
 * [Migration from osdu:wks:master-data--PerforationInterval:1.1.0 &rarr; osdu:wks:master-data--PerforationInterval:1.2.0](master-data--PerforationInterval.1.1.0.md)
+* [Migration from osdu:wks:master-data--TubularComponent:2.1.0 &rarr; osdu:wks:master-data--TubularComponent:2.2.0](master-data--TubularComponent.2.1.0.md)
 * [Migration from osdu:wks:master-data--WellBarrierElementTest:1.2.0 &rarr; osdu:wks:master-data--WellBarrierElementTest:1.3.0](master-data--WellBarrierElementTest.1.2.0.md)
+* [Migration from osdu:wks:master-data--WellPlanningWellbore:1.2.0 &rarr; osdu:wks:master-data--WellPlanningWellbore:1.3.0](master-data--WellPlanningWellbore.1.2.0.md)
 
 ---
 

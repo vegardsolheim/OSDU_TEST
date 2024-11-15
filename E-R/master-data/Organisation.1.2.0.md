@@ -380,8 +380,8 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [TubularComponent.2.0.0](TubularComponent.2.0.0.md) | SupplierID | one |  |
 | Referred to by | [TubularComponent.2.1.0](TubularComponent.2.1.0.md) | ManufacturerID | one |  |
 | Referred to by | [TubularComponent.2.1.0](TubularComponent.2.1.0.md) | SupplierID | one |  |
-| Referred to by | [TubularComponent.2.2.1](TubularComponent.2.2.1.md) | ManufacturerID | one |  |
-| Referred to by | [TubularComponent.2.2.1](TubularComponent.2.2.1.md) | SupplierID | one |  |
+| Referred to by | [TubularComponent.2.2.0](TubularComponent.2.2.0.md) | ManufacturerID | one |  |
+| Referred to by | [TubularComponent.2.2.0](TubularComponent.2.2.0.md) | SupplierID | one |  |
 | Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ManufacturerID | one |  |
 | Referred to by | [UserProfile.1.0.0](UserProfile.1.0.0.md) | UserCompanyID | one |  |
 | Referred to by | [UserProfile.1.0.0](UserProfile.1.0.0.md) | UserDataGovernanceRoles[].OrganisationID | one |  |

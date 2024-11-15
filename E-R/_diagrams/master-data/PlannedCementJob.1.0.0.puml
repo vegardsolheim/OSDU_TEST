@@ -46,12 +46,12 @@ class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "TubularAssembly" <<master-data>>
 "PlannedCementJob" --> "1" "TubularAssembly" : "TubularAssemblyID\nWorkStringID"
+class "TubularComponent" <<master-data>>
+"PlannedCementJob" --> "1" "TubularComponent" : "CementToolTubularComponentID"
 class "WellPlanningWellbore" <<master-data>>
 "PlannedCementJob" --> "1" "WellPlanningWellbore" : "WellboreID"
 class "WellboreArchitecture" <<master-data>>
 "PlannedCementJob" --> "1" "WellboreArchitecture" : "WellboreArchitectureID"
-class "TubularComponent" <<work-product-component>>
-"PlannedCementJob" --> "1" "TubularComponent" : "CementToolTubularComponentID"
 
 class "Reference Data Relationships" <<reference-data>> {
 "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID" → AdditiveType

@@ -101,7 +101,6 @@ class "Document" <<work-product-component>>
 "OperationsActivity[]" --> "*" "Document" : "AttachmentIDs[]"
 class "PPFGDataset" <<work-product-component>>
 "WellOperationsReport" --> "*" "PPFGDataset" : "PorePressure[]"
-class "TubularComponent" <<work-product-component>>
 class "WellFluidsReport" <<work-product-component>>
 "WellOperationsReport" --> "*" "WellFluidsReport" : "FluidsIDs[]"
 

@@ -255,7 +255,7 @@ Id of tubing grade - eg. the tensile strength of the tubing material. A system o
 | Referred to by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | TubularComponentTubingGradeID | one |  |
 | Referred to by | [TubularComponent.2.0.0](../master-data/TubularComponent.2.0.0.md) | TubularComponentTubingGradeID | one |  |
 | Referred to by | [TubularComponent.2.1.0](../master-data/TubularComponent.2.1.0.md) | TubularComponentTubingGradeID | one |  |
-| Referred to by | [TubularComponent.2.2.1](../master-data/TubularComponent.2.2.1.md) | TubularComponentTubingGradeID | one |  |
+| Referred to by | [TubularComponent.2.2.0](../master-data/TubularComponent.2.2.0.md) | TubularComponentTubingGradeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

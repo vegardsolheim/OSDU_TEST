@@ -933,7 +933,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [TubularComponent.1.3.0](../work-product-component/TubularComponent.1.3.0.md) | allOf | one |  |
 | Included by | [TubularComponent.2.0.0](../master-data/TubularComponent.2.0.0.md) | allOf | one |  |
 | Included by | [TubularComponent.2.1.0](../master-data/TubularComponent.2.1.0.md) | allOf | one |  |
-| Included by | [TubularComponent.2.2.1](../master-data/TubularComponent.2.2.1.md) | allOf | one |  |
+| Included by | [TubularComponent.2.2.0](../master-data/TubularComponent.2.2.0.md) | allOf | one |  |
 | Included by | [TubularComponentConnectionType.1.0.0](../reference-data/TubularComponentConnectionType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponentGrade.1.0.0](../reference-data/TubularComponentGrade.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponentNozzleType.1.0.0](../reference-data/TubularComponentNozzleType.1.0.0.md) | allOf | one |  |

@@ -206,7 +206,7 @@ A list of well log tool class codes and a description of each code. It is used f
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [TubularComponent.2.2.1](../master-data/TubularComponent.2.2.1.md) | Sensors[].ToolClassIDs[] | many (as array) |  |
+| Referred to by | [TubularComponent.2.2.0](../master-data/TubularComponent.2.2.0.md) | Sensors[].ToolClassIDs[] | many (as array) |  |
 | Referred to by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | LogRuns[].GenericToolTypeIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

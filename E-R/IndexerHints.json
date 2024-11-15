@@ -2035,7 +2035,7 @@
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened"
   },
-  "osdu:wks:master-data--TubularComponent:2.2.1": {
+  "osdu:wks:master-data--TubularComponent:2.2.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.TechnicalAssurances[]": "nested",

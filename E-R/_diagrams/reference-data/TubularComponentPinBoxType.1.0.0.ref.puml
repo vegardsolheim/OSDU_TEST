@@ -35,14 +35,7 @@ class "TubularComponent" <<master-data>> {
 TubularComponentBoxPinConfigID
 }
 }
-package "work-product-component Entities" as WorkProductComponent <<frame>>
-{
-class "TubularComponent" <<work-product-component>> {
-TubularComponentBoxPinConfigID
-}
-}
 "MasterData" -->  "TubularComponentPinBoxType"
-"WorkProductComponent" -->  "TubularComponentPinBoxType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "TubularComponentPinBoxType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

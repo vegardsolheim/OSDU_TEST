@@ -203,9 +203,6 @@ WellboreID
 class "StimulationStage" <<work-product-component>> {
 WellboreID
 }
-class "TubularComponent" <<work-product-component>> {
-ParentWellboreID
-}
 class "WellFluidsReport" <<work-product-component>> {
 WellboreID
 }

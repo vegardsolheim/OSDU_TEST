@@ -236,10 +236,6 @@ ContractorID
 class "StimulationStage" <<work-product-component>> {
 JobStep[].Fluid.SupplierID
 }
-class "TubularComponent" <<work-product-component>> {
-ManufacturerID
-SupplierID
-}
 class "WellFluidsReport" <<work-product-component>> {
 Fluid[].CompanyID
 }
