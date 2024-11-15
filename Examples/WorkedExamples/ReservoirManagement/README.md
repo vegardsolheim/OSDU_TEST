@@ -5,14 +5,10 @@
 # Reservoir Management
 
 ## Overview
-Old E-R Diagram:
 
-![OverviewER.png](Illustrations/OverviewER.png)
+_Updates Nov. 2024, with Reservoir, ReservoirSegment v. 2.0.0:_
 
-New E-R Diagram, without links to Earth Model Domain
-
-![OverviewER.png](Illustrations/OverviewER.drawio.png)
-
+![OverviewER.png](Illustrations/ReservoirManagement-OverviewER.drawio.png)
 
 * [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.2.0.md)
   and/or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.2.0.md) are referred to by the
@@ -311,7 +307,7 @@ association between `data.Volumes[].Columns[]` definitions and dataset columns.
 ## ReservoirLifeCycleStatus
 
 * An array of `LifeCycleStatuses` can be captured, with effective and termination dates, to easily see the historical progress of these statuses.
-* For ease of discovery, `CurrentLifeCycleStatus` is an additional, denormalized, property. (This follows a pattern established elsewhere in the OSDU Data Model for operators and AbstractFacilityOperators.)
+* For ease of discovery, `CurrentLifeCycleStatus` is an additional, denormalized, property. (This follows a pattern established elsewhere in the OSDU Data Model for operators in AbstractFacilityOperators.)
 
 ![ReservoirLifeCycle.png](Illustrations/ReservoirManagement-ReservoirLifeCycle.drawio.png
 )
