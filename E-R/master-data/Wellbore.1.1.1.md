@@ -473,6 +473,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [WellPlanningWellbore.1.1.0](WellPlanningWellbore.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [WellPlanningWellbore.1.2.0](WellPlanningWellbore.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [WellPlanningWellbore.1.3.0](WellPlanningWellbore.1.3.0.md) | WellboreID | one |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.0.0](WellPressureTestAcquisitionJob.1.0.0.md) | WellboreID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

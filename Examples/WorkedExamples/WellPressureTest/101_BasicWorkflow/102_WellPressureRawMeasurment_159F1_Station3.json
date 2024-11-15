@@ -59,7 +59,7 @@
     "Tags": [
       "Example Tags"
     ],
-    "WellPressureTestAcquisitionJobID": "namespace:master-data--WellPressureTestAcquisitionJob:586a50bb-c5fb-5498-82fa-1ea1b2af9907",
+    "WellPressureTestAcquisitionJobID": "namespace:master-data--WellPressureTestAcquisitionJob:586a50bb-c5fb-5498-82fa-1ea1b2af9907:",
     "WellPressureTestAcquisitionRunIdentifier": 1,
     "AcquisitionStringToolFace": 81.2,
     "PressureTestStartDate": "2013-08-18T23:03:51.55Z",
@@ -68,8 +68,8 @@
         "WellPressureTestAcquisitionStationIdentifier": 3,
         "PressurePointMeasuredDepth": 3360.7,
         "TestNumber": 2,
-        "ActiveProbeTypeID": "namespace:reference-data--WellPressureTestProbeType:TestTrak",
-        "ActiveGaugeID": "namespace:reference-data--WellPressureTestGaugeType:TTK",
+        "ActiveProbeTypeID": "namespace:reference-data--WellPressureTestProbeType:TestTrak:",
+        "ActiveGaugeID": "namespace:reference-data--WellPressureTestGaugeType:TTK:",
         "PreTests": [
           {
             "PreTestNumber": 1,
@@ -89,7 +89,7 @@
           
         ],
         "IsTubular": true,
-        "DetailedTestTypeID": "namespace:reference-data--WellPressureDetailedTestCategory:LowMobility",
+        "DetailedTestTypeID": "namespace:reference-data--WellPressureDetailedTestCategory:LowMobility:",
         "DepthReference": {
         "VerticalMeasurement": 866.2,
         "VerticalMeasurementPathID": "osduprod-opendes:reference-data--VerticalMeasurementPath:ELEV:",
@@ -98,7 +98,7 @@
         "VerticalCRSID": "osduprod-opendes:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::3855:",
         "VerticalMeasurementUnitOfMeasureID": "osduprod-opendes:reference-data--UnitOfMeasure:m:"
         },
-        "TestReliabilityID": "namespace:reference-data--WellPressureTestReliabilityStatus:Valid;"
+        "TestReliabilityID": "namespace:reference-data--WellPressureTestValidityStatus:Valid:"
       }
     ],
     "Curves": [

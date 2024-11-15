@@ -43,7 +43,7 @@
   "data": {
     "ResourceSecurityClassification": "osduprod-opendes:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "TotalEnergiesHQ-MDM",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
     "GeoContexts": [
       {
         "GeoPoliticalEntityID": "osduprod-opendes:master-data--GeoPoliticalEntity:COR:",
@@ -87,10 +87,10 @@
     "Purpose": "Example Purpose",
     "ProjectBeginDate": "2013-08-18T21:42:06.411Z",
     "ProjectEndDate": "2013-08-19T00:43:15.411Z",
-    "Operator": "namespace:master-data--Organisation:Statoil",
+    "Operator": "namespace:master-data--Organisation:Statoil:",
     "Contractors": [
       {
-        "ContractorOrganisationID": "namespace:master-data--Organisation:BakerHugues"
+        "ContractorOrganisationID": "namespace:master-data--Organisation:BakerHugues:"
       }
     ],
     "Remarks": "Example Remarks",
@@ -99,21 +99,21 @@
         "RunIdentifier": 1,
         "RunName": "Run #4",
         "InstalledProbeTypeIDs": [
-          "namespace:reference-data--WellPressureTestProbeType:TestTrak"
+          "namespace:reference-data--WellPressureTestProbeType:TestTrak:"
         ],
         "InstalledGaugeTypeIDs": [
-          "namespace:reference-data--WellPressureTestGaugeType:DD_Pressure",
-          "namespace:reference-data--WellPressureTestGaugeType:DD_Volume",
-          "namespace:reference-data--WellPressureTestGaugeType:Temperature"
+          "namespace:reference-data--WellPressureTestGaugeType:DD_Pressure:",
+          "namespace:reference-data--WellPressureTestGaugeType:DD_Volume:",
+          "namespace:reference-data--WellPressureTestGaugeType:Temperature:"
         ],
         "ConveyanceMethodIDs": [
-          "namespace:reference-data--ConveyanceMethod:MWD"
+          "namespace:reference-data--ConveyanceMethod:MWD:"
         ],
         "ToolStringDescription": "TTK",
         "RunStartDate": "2013-08-18T21:42:06.411Z",
         "RunEndDate": "2013-08-19T00:43:15.411Z",
         "PressureTestCategoryID": [
-          "namespace:reference-data--WellPressureTestCategory:Formation_Test"
+          "namespace:reference-data--WellPressureTestCategory:Formation_Test:"
         ],
         "PressureTestsAcquisitionStations": [
           {
@@ -152,8 +152,7 @@
       }
         }
     ],
-    "WellboreID": "namespace:master-data--Wellbore:WB15-9-F-1",
-    "ReferencePressureProcessedLogID": "",
+    "WellboreID": "namespace:master-data--Wellbore:WB15-9-F-1:",
     "ExtensionProperties": {}
   }
 }

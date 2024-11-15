@@ -2568,6 +2568,36 @@
     "LastCommitDate": "2024-07-17T18:39:08+00:00"
   },
   {
+    "kind": "reference-data--WellPressureDetailedTestCategory:1.0.0",
+    "Key": "WellPressureDetailedTestCategory.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureDetailedTestCategory.1.json",
+    "LastCommitDate": "2024-11-15T07:25:12+00:00"
+  },
+  {
+    "kind": "reference-data--WellPressureTestCategory:1.0.0",
+    "Key": "WellPressureTestCategory.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestCategory.1.json",
+    "LastCommitDate": "2024-11-15T09:02:21+00:00"
+  },
+  {
+    "kind": "reference-data--WellPressureTestGaugeType:1.0.0",
+    "Key": "WellPressureTestGaugeType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestGaugeType.1.json",
+    "LastCommitDate": "2024-11-15T07:25:12+00:00"
+  },
+  {
+    "kind": "reference-data--WellPressureTestProbeType:1.0.0",
+    "Key": "WellPressureTestProbeType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestProbeType.1.json",
+    "LastCommitDate": "2024-11-15T08:14:14+00:00"
+  },
+  {
+    "kind": "reference-data--WellPressureTestValidityStatus:1.0.0",
+    "Key": "WellPressureTestValidityStatus.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellPressureTestValidityStatus.1.json",
+    "LastCommitDate": "2024-11-15T07:57:13+00:00"
+  },
+  {
     "kind": "reference-data--WellProductType:1.0.0",
     "Key": "WellProductType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellProductType.1.json",
@@ -2602,6 +2632,12 @@
     "Key": "WellTechnologyApplied.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellTechnologyApplied.1.json",
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
+  },
+  {
+    "kind": "reference-data--WellTreatmentType:1.0.0",
+    "Key": "WellTreatmentType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/WellTreatmentType.1.json",
+    "LastCommitDate": "2024-11-14T10:08:27+00:00"
   },
   {
     "kind": "reference-data--WellboreFluidType:1.0.0",
@@ -2661,6 +2697,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-11-15T08:41:24+00:00"
+    "LastCommitDate": "2020-09-01T12:00:00+00:00"
   }
 ]

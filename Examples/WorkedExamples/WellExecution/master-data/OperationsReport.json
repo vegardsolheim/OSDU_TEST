@@ -418,7 +418,7 @@
         "InitialConditionBearing": "Example Initial Condition Bearing",
         "InitialConditionGauge": "Example Initial Condition Gauge",
         "InitialConditionOther": "Example Initial Condition Other",
-        "InitialConditionReason": "partition-id:reference-data--BitReasonPulled:BHA:",
+        "InitialConditionReason": "partition-id:reference-data--BitReasonPulledCode:BHA:",
         "FinalConditionInner": 12345.6,
         "FinalConditionOuter": 12345.6,
         "FinalConditionDull": "partition-id:reference-data--BitDullCode:BC:",
@@ -426,7 +426,7 @@
         "FinalConditionBearing": "Example Final Condition Bearing",
         "FinalConditionGauge": "Example Final Condition Gauge",
         "FinalConditionOther": "Example Final Condition Other",
-        "FinalConditionReason": "partition-id:reference-data--BitReasonPulled:BHA:",
+        "FinalConditionReason": "partition-id:reference-data--BitReasonPulledCode:BHA:",
         "DriveType": "Example Drive Type",
         "BitClass": "Example Bit Class"
       }

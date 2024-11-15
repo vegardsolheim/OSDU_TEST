@@ -350,8 +350,7 @@
           },
           "required": [
             "PressureTestsAcquisitionRuns",
-            "WellboreID",
-            "ReferencePressureProcessedLogID"
+            "WellboreID"
           ],
           "title": "IndividualProperties"
         },
