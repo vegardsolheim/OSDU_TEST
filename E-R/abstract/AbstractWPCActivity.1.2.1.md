@@ -10,10 +10,10 @@ The activity abstraction included by work-product-component group-type entities,
 * Schema status: PUBLISHED
 * First deployed with milestone M20, tag v0.23.0
 * **Migration Guide (M20)** [`osdu:wks:AbstractWPCActivity:1.2.0` &rarr; `osdu:wks:AbstractWPCActivity:1.2.1`](../../Guides/MigrationGuides/M20/abstract--AbstractWPCActivity.1.2.0.md)
-* Link to &rarr; Proposal workbook [AbstractWPCActivity.1.2.1.xlsx](../../Proposals/abstract/AbstractWPCActivity.1.2.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractWPCActivity.1.2.1.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractWPCActivity.1.2.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWPCActivity.1.2.1.json](../../Authoring/abstract/AbstractWPCActivity.1.2.1.json)
 * Link to &rarr; [Generated Schema AbstractWPCActivity.1.2.1.json](../../Generated/abstract/AbstractWPCActivity.1.2.1.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractWPCActivity.1.2.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractWPCActivity.1.2.1.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractWPCActivity.1.2.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractWPCActivity.1.2.1.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

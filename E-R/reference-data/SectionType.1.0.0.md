@@ -16,7 +16,7 @@ Used to describe the type of sections.
 * **Migration Guide (M19)** [`osdu:wks:reference-data--SectionType:1.0.0` &rarr; `osdu:wks:reference-data--SectionType:1.0.1`](../../Guides/MigrationGuides/M19/reference-data--SectionType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SectionType.1.0.0.json](../../Authoring/reference-data/SectionType.1.0.0.json)
 * Link to &rarr; [Generated Schema SectionType.1.0.0.json](../../Generated/reference-data/SectionType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SectionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SectionType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SectionType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/SectionType.1.0.0.json)
 * Link to &rarr; [Example Record SectionType.1.0.0.json](../../Examples/reference-data/SectionType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

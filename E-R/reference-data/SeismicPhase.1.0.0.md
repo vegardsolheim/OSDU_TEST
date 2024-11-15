@@ -13,10 +13,10 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 * Reference value type, governance model: FIXED
 * Reference value workbook [SeismicPhase.1.xlsx](../../ReferenceValues/Published/SeismicPhase.1.xlsx)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--SeismicPhase:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--SeismicPhase.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-SeismicPhase.1.0.0.xlsx](../../Proposals/reference-data/schema-SeismicPhase.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-SeismicPhase.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-SeismicPhase.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicPhase.1.0.0.json](../../Authoring/reference-data/SeismicPhase.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicPhase.1.0.0.json](../../Generated/reference-data/SeismicPhase.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicPhase.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicPhase.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicPhase.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicPhase.1.0.0.json)
 * Link to &rarr; [Example Record SeismicPhase.1.0.0.json](../../Examples/reference-data/SeismicPhase.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

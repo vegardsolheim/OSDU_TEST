@@ -14,10 +14,10 @@ It may be referred to as a field survey, acquisition survey, or field program.
 * Schema status: PUBLISHED
 * First deployed with milestone M21, tag v0.24.1
 * Governance Authorities: OSDU
-* Link to &rarr; Proposal workbook [GravityMagneticAcquisitionSurvey.1.0.0.xlsx](../../Proposals/master-data/GravityMagneticAcquisitionSurvey.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [GravityMagneticAcquisitionSurvey.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/GravityMagneticAcquisitionSurvey.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GravityMagneticAcquisitionSurvey.1.0.0.json](../../Authoring/master-data/GravityMagneticAcquisitionSurvey.1.0.0.json)
 * Link to &rarr; [Generated Schema GravityMagneticAcquisitionSurvey.1.0.0.json](../../Generated/master-data/GravityMagneticAcquisitionSurvey.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource GravityMagneticAcquisitionSurvey.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/GravityMagneticAcquisitionSurvey.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GravityMagneticAcquisitionSurvey.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/GravityMagneticAcquisitionSurvey.1.0.0.json)
 * Link to &rarr; [Example Record GravityMagneticAcquisitionSurvey.1.0.0.json](../../Examples/master-data/GravityMagneticAcquisitionSurvey.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Gravity Magnetic Acquisition Survey, Falcon NT/P66](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/README.md)
 

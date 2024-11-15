@@ -10,10 +10,10 @@ Describes a record's overall suitability for general business consumption based 
 * Schema status: PUBLISHED
 * First deployed with milestone M19, tag v0.22.0
 * **Migration Guide (M19)** [`osdu:wks:AbstractTechnicalAssurance:1.1.0` &rarr; `osdu:wks:AbstractTechnicalAssurance:1.2.0`](../../Guides/MigrationGuides/M19/abstract--AbstractTechnicalAssurance.1.1.0.md)
-* Link to &rarr; Proposal workbook [AbstractTechnicalAssurance.1.2.0.xlsx](../../Proposals/abstract/AbstractTechnicalAssurance.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractTechnicalAssurance.1.2.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractTechnicalAssurance.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractTechnicalAssurance.1.2.0.json](../../Authoring/abstract/AbstractTechnicalAssurance.1.2.0.json)
 * Link to &rarr; [Generated Schema AbstractTechnicalAssurance.1.2.0.json](../../Generated/abstract/AbstractTechnicalAssurance.1.2.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractTechnicalAssurance.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractTechnicalAssurance.1.2.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractTechnicalAssurance.1.2.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractTechnicalAssurance.1.2.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

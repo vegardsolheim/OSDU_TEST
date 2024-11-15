@@ -13,10 +13,10 @@ The type of lighting conditions captured in the image.
 * Reference value type, governance model: LOCAL
 * **Superseded by** &rarr; [`osdu:wks:reference-data--ImageLightingCondition:1.0.1`](ImageLightingCondition.1.0.1.md)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--ImageLightingCondition:1.0.0` &rarr; `osdu:wks:reference-data--ImageLightingCondition:1.0.1`](../../Guides/MigrationGuides/M17/ImageLightingCondition.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-ImageLightingCondition.1.0.0.xlsx](../../Proposals/reference-data/schema-ImageLightingCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-ImageLightingCondition.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-ImageLightingCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ImageLightingCondition.1.0.0.json](../../Authoring/reference-data/ImageLightingCondition.1.0.0.json)
 * Link to &rarr; [Generated Schema ImageLightingCondition.1.0.0.json](../../Generated/reference-data/ImageLightingCondition.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ImageLightingCondition.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ImageLightingCondition.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ImageLightingCondition.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ImageLightingCondition.1.0.0.json)
 * Link to &rarr; [Example Record ImageLightingCondition.1.0.0.json](../../Examples/reference-data/ImageLightingCondition.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

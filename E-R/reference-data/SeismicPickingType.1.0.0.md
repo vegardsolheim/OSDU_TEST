@@ -15,7 +15,7 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 * **Migration Guide (M13)** [`osdu:wks:reference-data--SeismicPickingType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicPickingType:1.0.1`](../../Guides/MigrationGuides/M13/SeismicPickingType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicPickingType.1.0.0.json](../../Authoring/reference-data/SeismicPickingType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicPickingType.1.0.0.json](../../Generated/reference-data/SeismicPickingType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicPickingType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicPickingType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicPickingType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicPickingType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicPickingType.1.0.0.json](../../Examples/reference-data/SeismicPickingType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

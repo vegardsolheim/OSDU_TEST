@@ -11,10 +11,10 @@ A natural geographic area covering a single depositional system.
 * First deployed with milestone M20, tag v0.23.0
 * Governance Authorities: OSDU
 * **Migration Guide (M20)** [`osdu:wks:master-data--Basin:1.1.0` &rarr; `osdu:wks:master-data--Basin:1.2.0`](../../Guides/MigrationGuides/M20/master-data--Basin.1.1.0.md)
-* Link to &rarr; Proposal workbook [Basin.1.2.0.xlsx](../../Proposals/master-data/Basin.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [Basin.1.2.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/Basin.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Basin.1.2.0.json](../../Authoring/master-data/Basin.1.2.0.json)
 * Link to &rarr; [Generated Schema Basin.1.2.0.json](../../Generated/master-data/Basin.1.2.0.json)
-* Link to &rarr; [Community Schema Registration Resource Basin.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Basin.1.2.0.json)
+* Link to &rarr; [Community Schema Registration Resource Basin.1.2.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/Basin.1.2.0.json)
 * Link to &rarr; [Example Record Basin.1.2.0.json](../../Examples/master-data/Basin.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

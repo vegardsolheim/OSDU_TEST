@@ -15,7 +15,7 @@ Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predict
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--PPFGDataset:1.0.0` &rarr; `osdu:wks:work-product-component--PPFGDataset:1.1.0`](../../Guides/MigrationGuides/M17/PPFGDataset.1.0.0.md)
 * Link to &rarr; [Authoring Schema PPFGDataset.1.0.0.json](../../Authoring/work-product-component/PPFGDataset.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGDataset.1.0.0.json](../../Generated/work-product-component/PPFGDataset.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PPFGDataset.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/PPFGDataset.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PPFGDataset.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/PPFGDataset.1.0.0.json)
 * Link to &rarr; [Example Record PPFGDataset.1.0.0.json](../../Examples/work-product-component/PPFGDataset.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

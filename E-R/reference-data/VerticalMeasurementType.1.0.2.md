@@ -16,7 +16,7 @@ A horizontal plane of reference for well depth and elevation measurements.
 * **Migration Guide (M14)** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.1` &rarr; `osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../../Guides/MigrationGuides/M14/VerticalMeasurementType.1.0.1.md)
 * Link to &rarr; [Authoring Schema VerticalMeasurementType.1.0.2.json](../../Authoring/reference-data/VerticalMeasurementType.1.0.2.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementType.1.0.2.json](../../Generated/reference-data/VerticalMeasurementType.1.0.2.json)
-* Link to &rarr; [Community Schema Registration Resource VerticalMeasurementType.1.0.2.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/VerticalMeasurementType.1.0.2.json)
+* Link to &rarr; [Community Schema Registration Resource VerticalMeasurementType.1.0.2.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/VerticalMeasurementType.1.0.2.json)
 * Link to &rarr; [Example Record VerticalMeasurementType.1.0.2.json](../../Examples/reference-data/VerticalMeasurementType.1.0.2.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
 

@@ -12,10 +12,10 @@ One of potentially many geobody interpretations as a single consistent descripti
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
 * **Migration Guide (M22)** [`osdu:wks:work-product-component--GeobodyInterpretation:1.2.0` &rarr; `osdu:wks:work-product-component--GeobodyInterpretation:1.3.0`](../../Guides/MigrationGuides/M22/work-product-component--GeobodyInterpretation.1.2.0.md)
-* Link to &rarr; Proposal workbook [GeobodyInterpretation.1.3.0.xlsx](../../Proposals/work-product-component/GeobodyInterpretation.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [GeobodyInterpretation.1.3.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/GeobodyInterpretation.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GeobodyInterpretation.1.3.0.json](../../Authoring/work-product-component/GeobodyInterpretation.1.3.0.json)
 * Link to &rarr; [Generated Schema GeobodyInterpretation.1.3.0.json](../../Generated/work-product-component/GeobodyInterpretation.1.3.0.json)
-* Link to &rarr; [Community Schema Registration Resource GeobodyInterpretation.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/GeobodyInterpretation.1.3.0.json)
+* Link to &rarr; [Community Schema Registration Resource GeobodyInterpretation.1.3.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/GeobodyInterpretation.1.3.0.json)
 * Link to &rarr; [Example Record GeobodyInterpretation.1.3.0.json](../../Examples/work-product-component/GeobodyInterpretation.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
 

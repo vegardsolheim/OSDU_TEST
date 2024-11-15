@@ -9,10 +9,10 @@ Defines the properties of a Proppant and it's test values.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractProppantAgent:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M23.1, tag v0.26.1
-* Link to &rarr; Proposal workbook [AbstractProppantAgent.1.0.0.xlsx](../../Proposals/abstract/AbstractProppantAgent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractProppantAgent.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractProppantAgent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractProppantAgent.1.0.0.json](../../Authoring/abstract/AbstractProppantAgent.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractProppantAgent.1.0.0.json](../../Generated/abstract/AbstractProppantAgent.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractProppantAgent.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractProppantAgent.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractProppantAgent.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractProppantAgent.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

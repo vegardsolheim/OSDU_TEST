@@ -12,10 +12,10 @@ A comprehensive set of Segments can be built with a PersistedCollection.
 * First deployed with milestone M24.1, tag v0.27.1
 * Governance Authorities: OSDU
 * **Migration Guide (M24.1)** [`osdu:wks:master-data--ReservoirSegment:1.1.0` &rarr; `osdu:wks:master-data--ReservoirSegment:1.2.0`](../../Guides/MigrationGuides/M24.1/master-data--ReservoirSegment.1.1.0.md)
-* Link to &rarr; Proposal workbook [ReservoirSegment.1.2.0.xlsx](../../Proposals/master-data/ReservoirSegment.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [ReservoirSegment.1.2.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/ReservoirSegment.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirSegment.1.2.0.json](../../Authoring/master-data/ReservoirSegment.1.2.0.json)
 * Link to &rarr; [Generated Schema ReservoirSegment.1.2.0.json](../../Generated/master-data/ReservoirSegment.1.2.0.json)
-* Link to &rarr; [Community Schema Registration Resource ReservoirSegment.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ReservoirSegment.1.2.0.json)
+* Link to &rarr; [Community Schema Registration Resource ReservoirSegment.1.2.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/ReservoirSegment.1.2.0.json)
 * Link to &rarr; [Example Record ReservoirSegment.1.2.0.json](../../Examples/master-data/ReservoirSegment.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 

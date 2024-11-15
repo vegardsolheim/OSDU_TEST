@@ -15,7 +15,7 @@ Standard values for the general geometrical layout of the seismic acquisition su
 * **Migration Guide (M17)** [`osdu:wks:reference-data--SeismicGeometryType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicGeometryType:1.0.1`](../../Guides/MigrationGuides/M17/SeismicGeometryType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicGeometryType.1.0.0.json](../../Authoring/reference-data/SeismicGeometryType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicGeometryType.1.0.0.json](../../Generated/reference-data/SeismicGeometryType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicGeometryType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicGeometryType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicGeometryType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicGeometryType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicGeometryType.1.0.0.json](../../Examples/reference-data/SeismicGeometryType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

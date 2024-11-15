@@ -12,10 +12,10 @@ A representation for a SEG Format A dataset represented as a set of files or tap
 * Governance Authorities: SEG
 * Supported formats: `SEGA`
 * **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.SEGA:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.SEGA:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.SEGA.1.0.0.md)
-* Link to &rarr; Proposal workbook [FileCollection.SEGA.1.1.0.xlsx](../../Proposals/dataset/FileCollection.SEGA.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [FileCollection.SEGA.1.1.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/dataset/FileCollection.SEGA.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.SEGA.1.1.0.json](../../Authoring/dataset/FileCollection.SEGA.1.1.0.json)
 * Link to &rarr; [Generated Schema FileCollection.SEGA.1.1.0.json](../../Generated/dataset/FileCollection.SEGA.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource FileCollection.SEGA.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.SEGA.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource FileCollection.SEGA.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.SEGA.1.1.0.json)
 * Link to &rarr; [Example Record FileCollection.SEGA.1.1.0.json](../../Examples/dataset/FileCollection.SEGA.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

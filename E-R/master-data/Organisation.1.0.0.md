@@ -14,7 +14,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 * **Migration Guide (M11)** [`osdu:wks:master-data--Organisation:1.0.0` &rarr; `osdu:wks:master-data--Organisation:1.1.0`](../../Guides/MigrationGuides/M11/Organisation.1.0.0.md)
 * Link to &rarr; [Authoring Schema Organisation.1.0.0.json](../../Authoring/master-data/Organisation.1.0.0.json)
 * Link to &rarr; [Generated Schema Organisation.1.0.0.json](../../Generated/master-data/Organisation.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource Organisation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Organisation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource Organisation.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/Organisation.1.0.0.json)
 * Link to &rarr; [Example Record Organisation.1.0.0.json](../../Examples/master-data/Organisation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

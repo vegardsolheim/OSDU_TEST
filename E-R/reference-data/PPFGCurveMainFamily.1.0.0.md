@@ -14,7 +14,7 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 * Reference value workbook [PPFGCurveMainFamily.1.xlsx](../../ReferenceValues/Published/PPFGCurveMainFamily.1.xlsx)
 * Link to &rarr; [Authoring Schema PPFGCurveMainFamily.1.0.0.json](../../Authoring/reference-data/PPFGCurveMainFamily.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveMainFamily.1.0.0.json](../../Generated/reference-data/PPFGCurveMainFamily.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PPFGCurveMainFamily.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PPFGCurveMainFamily.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PPFGCurveMainFamily.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/PPFGCurveMainFamily.1.0.0.json)
 * Link to &rarr; [Example Record PPFGCurveMainFamily.1.0.0.json](../../Examples/reference-data/PPFGCurveMainFamily.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

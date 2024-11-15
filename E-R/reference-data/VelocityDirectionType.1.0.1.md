@@ -15,7 +15,7 @@ The assumed direction of the stacking geometry in a velocity model.
 * **Migration Guide (M17)** [`osdu:wks:reference-data--VelocityDirectionType:1.0.0` &rarr; `osdu:wks:reference-data--VelocityDirectionType:1.0.1`](../../Guides/MigrationGuides/M17/VelocityDirectionType.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityDirectionType.1.0.1.json](../../Authoring/reference-data/VelocityDirectionType.1.0.1.json)
 * Link to &rarr; [Generated Schema VelocityDirectionType.1.0.1.json](../../Generated/reference-data/VelocityDirectionType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource VelocityDirectionType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/VelocityDirectionType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource VelocityDirectionType.1.0.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/VelocityDirectionType.1.0.1.json)
 * Link to &rarr; [Example Record VelocityDirectionType.1.0.1.json](../../Examples/reference-data/VelocityDirectionType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

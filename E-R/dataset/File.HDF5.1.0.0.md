@@ -12,10 +12,10 @@ The Hierarchical Data Format version 5 (HDF5), is an open source file format tha
 * Governance Authorities: HDF Group
 * **Superseded by** &rarr; [`osdu:wks:dataset--File.HDF5:1.1.0`](File.HDF5.1.1.0.md)
 * **Migration Guide (M23.1)** [`osdu:wks:dataset--File.HDF5:1.0.0` &rarr; `osdu:wks:dataset--File.HDF5:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--File.HDF5.1.0.0.md)
-* Link to &rarr; Proposal workbook [File.HDF5.1.0.0.xlsx](../../Proposals/dataset/File.HDF5.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [File.HDF5.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/dataset/File.HDF5.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.HDF5.1.0.0.json](../../Authoring/dataset/File.HDF5.1.0.0.json)
 * Link to &rarr; [Generated Schema File.HDF5.1.0.0.json](../../Generated/dataset/File.HDF5.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource File.HDF5.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.HDF5.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource File.HDF5.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/dataset/File.HDF5.1.0.0.json)
 * Link to &rarr; [Example Record File.HDF5.1.0.0.json](../../Examples/dataset/File.HDF5.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

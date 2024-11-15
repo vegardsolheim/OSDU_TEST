@@ -11,10 +11,10 @@ The pair of absolute pressure and temperature values describing the condition fo
 * First deployed with milestone M21, tag v0.24.1
 * **Superseded by** &rarr; [`osdu:wks:AbstractPTCondition:1.1.0`](AbstractPTCondition.1.1.0.md)
 * **Migration Guide (M23.0)** [`osdu:wks:AbstractPTCondition:1.0.0` &rarr; `osdu:wks:AbstractPTCondition:1.1.0`](../../Guides/MigrationGuides/M23.0/abstract--AbstractPTCondition.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractPTCondition.1.0.0.xlsx](../../Proposals/abstract/AbstractPTCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractPTCondition.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractPTCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractPTCondition.1.0.0.json](../../Authoring/abstract/AbstractPTCondition.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractPTCondition.1.0.0.json](../../Generated/abstract/AbstractPTCondition.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractPTCondition.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractPTCondition.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractPTCondition.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractPTCondition.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

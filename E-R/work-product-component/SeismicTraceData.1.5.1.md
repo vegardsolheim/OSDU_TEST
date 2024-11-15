@@ -12,10 +12,10 @@ A single logical dataset containing seismic samples.
 * Governance Authorities: OSDU
 * Supported formats: `SEGY`, `OpenVDS`, `OpenZGY`
 * **Migration Guide (M21)** [`osdu:wks:work-product-component--SeismicTraceData:1.5.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.5.1`](../../Guides/MigrationGuides/M21/work-product-component--SeismicTraceData.1.5.0.md)
-* Link to &rarr; Proposal workbook [SeismicTraceData.1.5.1.xlsx](../../Proposals/work-product-component/SeismicTraceData.1.5.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [SeismicTraceData.1.5.1.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/SeismicTraceData.1.5.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.5.1.json](../../Authoring/work-product-component/SeismicTraceData.1.5.1.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.5.1.json](../../Generated/work-product-component/SeismicTraceData.1.5.1.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicTraceData.1.5.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/SeismicTraceData.1.5.1.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicTraceData.1.5.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/SeismicTraceData.1.5.1.json)
 * Link to &rarr; [Example Record SeismicTraceData.1.5.1.json](../../Examples/work-product-component/SeismicTraceData.1.5.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Line Geometry 'Content'](../../Examples/WorkedExamples/Seismic2DLineNavigation/README.md)

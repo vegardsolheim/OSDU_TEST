@@ -16,7 +16,7 @@ A representation of some or all of an original product adapted to a purpose.
 * **Migration Guide (M20)** [`osdu:wks:reference-data--ArtefactRole:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--ArtefactRole.1.0.0.md)
 * Link to &rarr; [Authoring Schema ArtefactRole.1.0.0.json](../../Authoring/reference-data/ArtefactRole.1.0.0.json)
 * Link to &rarr; [Generated Schema ArtefactRole.1.0.0.json](../../Generated/reference-data/ArtefactRole.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ArtefactRole.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ArtefactRole.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ArtefactRole.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ArtefactRole.1.0.0.json)
 * Link to &rarr; [Example Record ArtefactRole.1.0.0.json](../../Examples/reference-data/ArtefactRole.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

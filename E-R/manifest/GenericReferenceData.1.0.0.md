@@ -11,7 +11,7 @@ An auto-generated placeholder schema representing reference-data group-type reco
 * First deployed with milestone Initial R3, tag v0.5.0
 * Link to &rarr; [Authoring Schema GenericReferenceData.1.0.0.json](../../Authoring/manifest/GenericReferenceData.1.0.0.json)
 * Link to &rarr; [Generated Schema GenericReferenceData.1.0.0.json](../../Generated/manifest/GenericReferenceData.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource GenericReferenceData.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/manifest/GenericReferenceData.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GenericReferenceData.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/manifest/GenericReferenceData.1.0.0.json)
 * Link to &rarr; [Example Record GenericReferenceData.1.0.0.json](../../Examples/manifest/GenericReferenceData.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

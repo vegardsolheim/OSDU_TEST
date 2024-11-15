@@ -10,10 +10,10 @@ The business rule is a collection of one or more data rule sets with their run s
 * Schema status: PUBLISHED
 * First deployed with milestone Initial R3, tag v0.5.0
 * **Migration Guide (M11)** [`osdu:wks:AbstractBusinessRule:1.0.0`](../../Guides/MigrationGuides/M11/AbstractBusinessRule.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractBusinessRule.1.0.0.xlsx](../../Proposals/abstract/AbstractBusinessRule.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractBusinessRule.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractBusinessRule.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractBusinessRule.1.0.0.json](../../Authoring/abstract/AbstractBusinessRule.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractBusinessRule.1.0.0.json](../../Generated/abstract/AbstractBusinessRule.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractBusinessRule.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractBusinessRule.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractBusinessRule.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractBusinessRule.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -11,10 +11,10 @@ Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. T
 * First deployed with milestone M24.0, tag v0.27.0
 * Governance Authorities: Energistics
 * **Migration Guide (M24.0)** [`osdu:wks:dataset--FileCollection.EPC:1.0.1` &rarr; `osdu:wks:dataset--FileCollection.EPC:1.0.2`](../../Guides/MigrationGuides/M24.0/dataset--FileCollection.EPC.1.0.1.md)
-* Link to &rarr; Proposal workbook [FileCollection.EPC.1.0.2.xlsx](../../Proposals/dataset/FileCollection.EPC.1.0.2.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [FileCollection.EPC.1.0.2.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/dataset/FileCollection.EPC.1.0.2.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.EPC.1.0.2.json](../../Authoring/dataset/FileCollection.EPC.1.0.2.json)
 * Link to &rarr; [Generated Schema FileCollection.EPC.1.0.2.json](../../Generated/dataset/FileCollection.EPC.1.0.2.json)
-* Link to &rarr; [Community Schema Registration Resource FileCollection.EPC.1.0.2.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.EPC.1.0.2.json)
+* Link to &rarr; [Community Schema Registration Resource FileCollection.EPC.1.0.2.json](../../SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.EPC.1.0.2.json)
 * Link to &rarr; [Example Record FileCollection.EPC.1.0.2.json](../../Examples/dataset/FileCollection.EPC.1.0.2.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

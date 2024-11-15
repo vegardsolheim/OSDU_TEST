@@ -4,10 +4,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : #746-Well_Pressure_Test_MVP1_Integration</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2024-10-04T10:21:26+00:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
-|Commit SHA|63dc35b02ac1806eaf320fda9379e28e8bc40dad|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2024-10-04T10:21:26+00:00|2024-11-15T13:05:01+00:00|
+|Last changed by|Chris Hough|Pierrick Gaudin|
+|Commit SHA|63dc35b02ac1806eaf320fda9379e28e8bc40dad|b19e8a8f151c41f3168587af4cba50cdfe8c0732|
 
 
 # `abstract` Schemas

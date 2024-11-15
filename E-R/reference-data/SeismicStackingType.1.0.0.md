@@ -14,7 +14,7 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 * Reference value workbook [SeismicStackingType.1.xlsx](../../ReferenceValues/Published/SeismicStackingType.1.xlsx)
 * Link to &rarr; [Authoring Schema SeismicStackingType.1.0.0.json](../../Authoring/reference-data/SeismicStackingType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicStackingType.1.0.0.json](../../Generated/reference-data/SeismicStackingType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicStackingType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicStackingType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicStackingType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicStackingType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicStackingType.1.0.0.json](../../Examples/reference-data/SeismicStackingType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Seismic Pre-Stack](../../Examples/WorkedExamples/SeismicPreStack/README.md)
 

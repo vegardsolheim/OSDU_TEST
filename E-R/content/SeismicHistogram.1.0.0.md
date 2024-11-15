@@ -9,10 +9,10 @@ A content record related to a SeismicTraceData or SeismicFieldTraceData record c
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:content--SeismicHistogram:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M18, tag v0.21.0
-* Link to &rarr; Proposal workbook [SeismicHistogram.1.0.0.xlsx](../../Proposals/content/SeismicHistogram.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [SeismicHistogram.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/content/SeismicHistogram.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicHistogram.1.0.0.json](../../Authoring/content/SeismicHistogram.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicHistogram.1.0.0.json](../../Generated/content/SeismicHistogram.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicHistogram.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/content/SeismicHistogram.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicHistogram.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/content/SeismicHistogram.1.0.0.json)
 * Link to &rarr; [Example Record SeismicHistogram.1.0.0.json](../../Examples/content/SeismicHistogram.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 

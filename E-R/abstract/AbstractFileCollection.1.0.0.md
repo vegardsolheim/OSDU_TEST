@@ -11,10 +11,10 @@ The schema fragment representing file collections.
 * First deployed with milestone Initial R3, tag v0.5.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractFileCollection:1.0.1`](AbstractFileCollection.1.0.1.md)
 * **Migration Guide (M23.1)** [`osdu:wks:AbstractFileCollection:1.0.0` &rarr; `osdu:wks:AbstractFileCollection:1.0.1`](../../Guides/MigrationGuides/M23.1/abstract--AbstractFileCollection.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractFileCollection.1.0.0.xlsx](../../Proposals/abstract/AbstractFileCollection.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractFileCollection.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractFileCollection.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFileCollection.1.0.0.json](../../Authoring/abstract/AbstractFileCollection.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFileCollection.1.0.0.json](../../Generated/abstract/AbstractFileCollection.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractFileCollection.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFileCollection.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractFileCollection.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFileCollection.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

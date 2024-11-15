@@ -12,10 +12,10 @@ The acquisition platform method for this survey, for example, airborne, marine, 
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [GravityMagneticAcquisitionPlatform.1.xlsx](../../ReferenceValues/Published/GravityMagneticAcquisitionPlatform.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-GravityMagneticAcquisitionPlatform.1.0.0.xlsx](../../Proposals/reference-data/schema-GravityMagneticAcquisitionPlatform.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-GravityMagneticAcquisitionPlatform.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-GravityMagneticAcquisitionPlatform.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GravityMagneticAcquisitionPlatform.1.0.0.json](../../Authoring/reference-data/GravityMagneticAcquisitionPlatform.1.0.0.json)
 * Link to &rarr; [Generated Schema GravityMagneticAcquisitionPlatform.1.0.0.json](../../Generated/reference-data/GravityMagneticAcquisitionPlatform.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource GravityMagneticAcquisitionPlatform.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/GravityMagneticAcquisitionPlatform.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GravityMagneticAcquisitionPlatform.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/GravityMagneticAcquisitionPlatform.1.0.0.json)
 * Link to &rarr; [Example Record GravityMagneticAcquisitionPlatform.1.0.0.json](../../Examples/reference-data/GravityMagneticAcquisitionPlatform.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

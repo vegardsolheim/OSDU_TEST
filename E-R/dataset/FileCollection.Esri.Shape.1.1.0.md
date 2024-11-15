@@ -11,10 +11,10 @@ A dataset representing a shapefile format, i.e. a collection of files with speci
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * **Migration Guide (M23.1)** [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0` &rarr; `osdu:wks:dataset--FileCollection.Esri.Shape:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--FileCollection.Esri.Shape.1.0.0.md)
-* Link to &rarr; Proposal workbook [FileCollection.Esri.Shape.1.1.0.xlsx](../../Proposals/dataset/FileCollection.Esri.Shape.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [FileCollection.Esri.Shape.1.1.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/dataset/FileCollection.Esri.Shape.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.Esri.Shape.1.1.0.json](../../Authoring/dataset/FileCollection.Esri.Shape.1.1.0.json)
 * Link to &rarr; [Generated Schema FileCollection.Esri.Shape.1.1.0.json](../../Generated/dataset/FileCollection.Esri.Shape.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource FileCollection.Esri.Shape.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.Esri.Shape.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource FileCollection.Esri.Shape.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.Esri.Shape.1.1.0.json)
 * Link to &rarr; [Example Record FileCollection.Esri.Shape.1.1.0.json](../../Examples/dataset/FileCollection.Esri.Shape.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Generic Geometries](../../Examples/WorkedExamples/GenericGeometries/README.md)
 

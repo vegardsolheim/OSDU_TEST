@@ -11,10 +11,10 @@ A schema fragment to describe file source information.
 * First deployed with milestone Initial R3, tag v0.5.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractFileSourceInfo:1.0.1`](AbstractFileSourceInfo.1.0.1.md)
 * **Migration Guide (M23.1)** [`osdu:wks:AbstractFileSourceInfo:1.0.0` &rarr; `osdu:wks:AbstractFileSourceInfo:1.0.1`](../../Guides/MigrationGuides/M23.1/abstract--AbstractFileSourceInfo.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractFileSourceInfo.1.0.0.xlsx](../../Proposals/abstract/AbstractFileSourceInfo.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractFileSourceInfo.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractFileSourceInfo.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFileSourceInfo.1.0.0.json](../../Authoring/abstract/AbstractFileSourceInfo.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFileSourceInfo.1.0.0.json](../../Generated/abstract/AbstractFileSourceInfo.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractFileSourceInfo.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFileSourceInfo.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractFileSourceInfo.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFileSourceInfo.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

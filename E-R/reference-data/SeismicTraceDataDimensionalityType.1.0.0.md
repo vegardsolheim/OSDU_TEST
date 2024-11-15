@@ -14,7 +14,7 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 * Reference value workbook [SeismicTraceDataDimensionalityType.1.xlsx](../../ReferenceValues/Published/SeismicTraceDataDimensionalityType.1.xlsx)
 * Link to &rarr; [Authoring Schema SeismicTraceDataDimensionalityType.1.0.0.json](../../Authoring/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceDataDimensionalityType.1.0.0.json](../../Generated/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicTraceDataDimensionalityType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicTraceDataDimensionalityType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicTraceDataDimensionalityType.1.0.0.json](../../Examples/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

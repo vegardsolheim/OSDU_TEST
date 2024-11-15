@@ -12,10 +12,10 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [ChronoStratigraphy.1.xlsx](../../ReferenceValues/Published/ChronoStratigraphy.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-ChronoStratigraphy.1.1.0.xlsx](../../Proposals/reference-data/schema-ChronoStratigraphy.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-ChronoStratigraphy.1.1.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-ChronoStratigraphy.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ChronoStratigraphy.1.1.0.json](../../Authoring/reference-data/ChronoStratigraphy.1.1.0.json)
 * Link to &rarr; [Generated Schema ChronoStratigraphy.1.1.0.json](../../Generated/reference-data/ChronoStratigraphy.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource ChronoStratigraphy.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ChronoStratigraphy.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource ChronoStratigraphy.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ChronoStratigraphy.1.1.0.json)
 * Link to &rarr; [Example Record ChronoStratigraphy.1.1.0.json](../../Examples/reference-data/ChronoStratigraphy.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: ChronoStratigraphy](../../Examples/WorkedExamples/ChronoStratigraphy/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)

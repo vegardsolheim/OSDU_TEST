@@ -13,10 +13,10 @@ Describes the workflows that the technical assurance value is valid or not valid
 * Reference value type, governance model: OPEN
 * Reference value workbook [WorkflowUsageType.1.xlsx](../../ReferenceValues/Published/WorkflowUsageType.1.xlsx)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--WorkflowUsageType:1.0.0` &rarr; `osdu:wks:reference-data--WorkflowUsageType:1.0.1`](../../Guides/MigrationGuides/M17/WorkflowUsageType.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-WorkflowUsageType.1.0.1.xlsx](../../Proposals/reference-data/schema-WorkflowUsageType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-WorkflowUsageType.1.0.1.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-WorkflowUsageType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WorkflowUsageType.1.0.1.json](../../Authoring/reference-data/WorkflowUsageType.1.0.1.json)
 * Link to &rarr; [Generated Schema WorkflowUsageType.1.0.1.json](../../Generated/reference-data/WorkflowUsageType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource WorkflowUsageType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WorkflowUsageType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource WorkflowUsageType.1.0.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/WorkflowUsageType.1.0.1.json)
 * Link to &rarr; [Example Record WorkflowUsageType.1.0.1.json](../../Examples/reference-data/WorkflowUsageType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

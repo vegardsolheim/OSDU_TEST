@@ -12,10 +12,10 @@ The template for SEG-Y trace header mappings to facilitate SEG-Y trace header pa
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Reference value workbook [SEGY-HeaderMappingTemplate.1.xlsx](../../ReferenceValues/Published/SEGY-HeaderMappingTemplate.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-SEGY-HeaderMappingTemplate.1.0.0.xlsx](../../Proposals/reference-data/schema-SEGY-HeaderMappingTemplate.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-SEGY-HeaderMappingTemplate.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-SEGY-HeaderMappingTemplate.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SEGY-HeaderMappingTemplate.1.0.0.json](../../Authoring/reference-data/SEGY-HeaderMappingTemplate.1.0.0.json)
 * Link to &rarr; [Generated Schema SEGY-HeaderMappingTemplate.1.0.0.json](../../Generated/reference-data/SEGY-HeaderMappingTemplate.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SEGY-HeaderMappingTemplate.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SEGY-HeaderMappingTemplate.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SEGY-HeaderMappingTemplate.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/SEGY-HeaderMappingTemplate.1.0.0.json)
 * Link to &rarr; [Example Record SEGY-HeaderMappingTemplate.1.0.0.json](../../Examples/reference-data/SEGY-HeaderMappingTemplate.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 

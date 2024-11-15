@@ -12,10 +12,10 @@ A well log is a data type that correlates a particular measurement or multiple m
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `DLIS`, `LIS`, `LAS2`, `LAS3`, `csv`
 * **Migration Guide (M24.2)** [`osdu:wks:work-product-component--WellLog:1.4.0` &rarr; `osdu:wks:work-product-component--WellLog:1.5.0`](../../Guides/MigrationGuides/M24.2/work-product-component--WellLog.1.4.0.md)
-* Link to &rarr; Proposal workbook [WellLog.1.5.0.xlsx](../../Proposals/work-product-component/WellLog.1.5.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [WellLog.1.5.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/WellLog.1.5.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLog.1.5.0.json](../../Authoring/work-product-component/WellLog.1.5.0.json)
 * Link to &rarr; [Generated Schema WellLog.1.5.0.json](../../Generated/work-product-component/WellLog.1.5.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellLog.1.5.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/WellLog.1.5.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellLog.1.5.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/WellLog.1.5.0.json)
 * Link to &rarr; [Example Record WellLog.1.5.0.json](../../Examples/work-product-component/WellLog.1.5.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Well Tie](../../Examples/WorkedExamples/SeismicWellTie/README.md)

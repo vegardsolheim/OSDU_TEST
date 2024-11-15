@@ -14,7 +14,7 @@ The role of an individual supporting a Project, such as Project Manager, Party C
 * Reference value workbook [ProjectRole.1.xlsx](../../ReferenceValues/Published/ProjectRole.1.xlsx)
 * Link to &rarr; [Authoring Schema ProjectRole.1.0.0.json](../../Authoring/reference-data/ProjectRole.1.0.0.json)
 * Link to &rarr; [Generated Schema ProjectRole.1.0.0.json](../../Generated/reference-data/ProjectRole.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ProjectRole.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ProjectRole.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ProjectRole.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ProjectRole.1.0.0.json)
 * Link to &rarr; [Example Record ProjectRole.1.0.0.json](../../Examples/reference-data/ProjectRole.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

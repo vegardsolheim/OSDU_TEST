@@ -14,7 +14,7 @@ Mathematical form of velocity interpolation between discretely sample nodes, suc
 * Reference value workbook [InterpolationMethod.1.xlsx](../../ReferenceValues/Published/InterpolationMethod.1.xlsx)
 * Link to &rarr; [Authoring Schema InterpolationMethod.1.0.0.json](../../Authoring/reference-data/InterpolationMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema InterpolationMethod.1.0.0.json](../../Generated/reference-data/InterpolationMethod.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource InterpolationMethod.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/InterpolationMethod.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource InterpolationMethod.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/InterpolationMethod.1.0.0.json)
 * Link to &rarr; [Example Record InterpolationMethod.1.0.0.json](../../Examples/reference-data/InterpolationMethod.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

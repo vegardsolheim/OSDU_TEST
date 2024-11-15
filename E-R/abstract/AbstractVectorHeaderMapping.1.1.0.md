@@ -10,10 +10,10 @@ Array of objects which define the meaning and format of a tabular structure used
 * Schema status: PUBLISHED
 * First deployed with milestone M20, tag v0.23.0
 * **Migration Guide (M20)** [`osdu:wks:AbstractVectorHeaderMapping:1.0.0` &rarr; `osdu:wks:AbstractVectorHeaderMapping:1.1.0`](../../Guides/MigrationGuides/M20/abstract--AbstractVectorHeaderMapping.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractVectorHeaderMapping.1.1.0.xlsx](../../Proposals/abstract/AbstractVectorHeaderMapping.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractVectorHeaderMapping.1.1.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractVectorHeaderMapping.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractVectorHeaderMapping.1.1.0.json](../../Authoring/abstract/AbstractVectorHeaderMapping.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractVectorHeaderMapping.1.1.0.json](../../Generated/abstract/AbstractVectorHeaderMapping.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractVectorHeaderMapping.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractVectorHeaderMapping.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractVectorHeaderMapping.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractVectorHeaderMapping.1.1.0.json)
 * Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

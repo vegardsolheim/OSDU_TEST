@@ -12,10 +12,10 @@ A dataset record representing physical (non-digital) media, for example tape ree
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:dataset--PhysicalMedia:1.0.1`](PhysicalMedia.1.0.1.md)
 * **Migration Guide (M23.1)** [`osdu:wks:dataset--PhysicalMedia:1.0.0` &rarr; `osdu:wks:dataset--PhysicalMedia:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--PhysicalMedia.1.0.0.md)
-* Link to &rarr; Proposal workbook [PhysicalMedia.1.0.0.xlsx](../../Proposals/dataset/PhysicalMedia.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [PhysicalMedia.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/dataset/PhysicalMedia.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PhysicalMedia.1.0.0.json](../../Authoring/dataset/PhysicalMedia.1.0.0.json)
 * Link to &rarr; [Generated Schema PhysicalMedia.1.0.0.json](../../Generated/dataset/PhysicalMedia.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PhysicalMedia.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/PhysicalMedia.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PhysicalMedia.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/dataset/PhysicalMedia.1.0.0.json)
 * Link to &rarr; [Example Record PhysicalMedia.1.0.0.json](../../Examples/dataset/PhysicalMedia.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

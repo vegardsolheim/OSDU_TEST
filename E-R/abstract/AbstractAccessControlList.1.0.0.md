@@ -11,7 +11,7 @@ The access control tags associated with this entity. This structure is included 
 * First deployed with milestone Initial R3, tag v0.5.0
 * Link to &rarr; [Authoring Schema AbstractAccessControlList.1.0.0.json](../../Authoring/abstract/AbstractAccessControlList.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractAccessControlList.1.0.0.json](../../Generated/abstract/AbstractAccessControlList.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractAccessControlList.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractAccessControlList.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractAccessControlList.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractAccessControlList.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

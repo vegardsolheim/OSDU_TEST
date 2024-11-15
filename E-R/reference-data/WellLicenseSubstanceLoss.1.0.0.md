@@ -12,10 +12,10 @@ The identify of any substance that escapes or spills, particularly when unintend
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLicenseSubstanceLoss.1.xlsx](../../ReferenceValues/Authoring/WellLicenseSubstanceLoss.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-WellLicenseSubstanceLoss.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLicenseSubstanceLoss.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-WellLicenseSubstanceLoss.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-WellLicenseSubstanceLoss.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLicenseSubstanceLoss.1.0.0.json](../../Authoring/reference-data/WellLicenseSubstanceLoss.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLicenseSubstanceLoss.1.0.0.json](../../Generated/reference-data/WellLicenseSubstanceLoss.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellLicenseSubstanceLoss.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellLicenseSubstanceLoss.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellLicenseSubstanceLoss.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellLicenseSubstanceLoss.1.0.0.json)
 * Link to &rarr; [Example Record WellLicenseSubstanceLoss.1.0.0.json](../../Examples/reference-data/WellLicenseSubstanceLoss.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

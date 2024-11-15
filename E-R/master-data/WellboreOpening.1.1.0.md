@@ -13,10 +13,10 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
 * **Superseded by** &rarr; [`osdu:wks:master-data--WellboreOpening:1.2.0`](WellboreOpening.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--WellboreOpening:1.1.0` &rarr; `osdu:wks:master-data--WellboreOpening:1.2.0`](../../Guides/MigrationGuides/M19/master-data--WellboreOpening.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:master-data--WellboreOpening:1.0.0` &rarr; `osdu:wks:master-data--WellboreOpening:1.1.0`](../../Guides/MigrationGuides/M17/WellboreOpening.1.0.0.md)
-* Link to &rarr; Proposal workbook [WellboreOpening.1.1.0.xlsx](../../Proposals/master-data/WellboreOpening.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [WellboreOpening.1.1.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/WellboreOpening.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreOpening.1.1.0.json](../../Authoring/master-data/WellboreOpening.1.1.0.json)
 * Link to &rarr; [Generated Schema WellboreOpening.1.1.0.json](../../Generated/master-data/WellboreOpening.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellboreOpening.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/WellboreOpening.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellboreOpening.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/WellboreOpening.1.1.0.json)
 * Link to &rarr; [Example Record WellboreOpening.1.1.0.json](../../Examples/master-data/WellboreOpening.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

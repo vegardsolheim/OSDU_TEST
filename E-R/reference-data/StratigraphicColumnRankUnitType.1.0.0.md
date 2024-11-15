@@ -14,10 +14,10 @@ The reference value type defining a column position in a stratigraphic chart, wh
 * Reference value workbook [StratigraphicColumnRankUnitType.1.xlsx](../../ReferenceValues/Published/StratigraphicColumnRankUnitType.1.xlsx)
 * **Superseded by** &rarr; [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0`](StratigraphicColumnRankUnitType.1.1.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0` &rarr; `osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0`](../../Guides/MigrationGuides/M20/reference-data--StratigraphicColumnRankUnitType.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-StratigraphicColumnRankUnitType.1.0.0.xlsx](../../Proposals/reference-data/schema-StratigraphicColumnRankUnitType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-StratigraphicColumnRankUnitType.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-StratigraphicColumnRankUnitType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StratigraphicColumnRankUnitType.1.0.0.json](../../Authoring/reference-data/StratigraphicColumnRankUnitType.1.0.0.json)
 * Link to &rarr; [Generated Schema StratigraphicColumnRankUnitType.1.0.0.json](../../Generated/reference-data/StratigraphicColumnRankUnitType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource StratigraphicColumnRankUnitType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/StratigraphicColumnRankUnitType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource StratigraphicColumnRankUnitType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/StratigraphicColumnRankUnitType.1.0.0.json)
 * Link to &rarr; [Example Record StratigraphicColumnRankUnitType.1.0.0.json](../../Examples/reference-data/StratigraphicColumnRankUnitType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

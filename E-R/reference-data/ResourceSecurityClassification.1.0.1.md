@@ -15,7 +15,7 @@ DEPRECATED: This security classification is merely decorative; the security clas
 * Reference value workbook [ResourceSecurityClassification.1.xlsx](../../ReferenceValues/Published/ResourceSecurityClassification.1.xlsx)
 * Link to &rarr; [Authoring Schema ResourceSecurityClassification.1.0.1.json](../../Authoring/reference-data/ResourceSecurityClassification.1.0.1.json)
 * Link to &rarr; [Generated Schema ResourceSecurityClassification.1.0.1.json](../../Generated/reference-data/ResourceSecurityClassification.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource ResourceSecurityClassification.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ResourceSecurityClassification.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource ResourceSecurityClassification.1.0.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ResourceSecurityClassification.1.0.1.json)
 * Link to &rarr; [Example Record ResourceSecurityClassification.1.0.1.json](../../Examples/reference-data/ResourceSecurityClassification.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

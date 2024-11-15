@@ -15,7 +15,7 @@ The method to calculate a wellbore path from the discrete station measurements o
 * **Migration Guide (M20)** [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--CalculationMethodType.1.0.0.md)
 * Link to &rarr; [Authoring Schema CalculationMethodType.1.0.0.json](../../Authoring/reference-data/CalculationMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema CalculationMethodType.1.0.0.json](../../Generated/reference-data/CalculationMethodType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource CalculationMethodType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/CalculationMethodType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource CalculationMethodType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/CalculationMethodType.1.0.0.json)
 * Link to &rarr; [Example Record CalculationMethodType.1.0.0.json](../../Examples/reference-data/CalculationMethodType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

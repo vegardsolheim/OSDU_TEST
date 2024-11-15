@@ -12,10 +12,10 @@ DEPRECATED: use the SeismicFault or GenericRepresentation WPCs instead. These ar
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
 * **Migration Guide (M24.2)** [`osdu:wks:work-product-component--FaultSystem:1.4.0` &rarr; `osdu:wks:work-product-component--FaultSystem:1.4.1`](../../Guides/MigrationGuides/M24.2/work-product-component--FaultSystem.1.4.0.md)
-* Link to &rarr; Proposal workbook [FaultSystem.1.4.1.xlsx](../../Proposals/work-product-component/FaultSystem.1.4.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [FaultSystem.1.4.1.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/FaultSystem.1.4.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FaultSystem.1.4.1.json](../../Authoring/work-product-component/FaultSystem.1.4.1.json)
 * Link to &rarr; [Generated Schema FaultSystem.1.4.1.json](../../Generated/work-product-component/FaultSystem.1.4.1.json)
-* Link to &rarr; [Community Schema Registration Resource FaultSystem.1.4.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/FaultSystem.1.4.1.json)
+* Link to &rarr; [Community Schema Registration Resource FaultSystem.1.4.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/FaultSystem.1.4.1.json)
 * Link to &rarr; [Example Record FaultSystem.1.4.1.json](../../Examples/work-product-component/FaultSystem.1.4.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 

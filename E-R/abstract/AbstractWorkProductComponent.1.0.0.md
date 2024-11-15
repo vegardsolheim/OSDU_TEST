@@ -11,10 +11,10 @@ Generic reference object containing the universal properties of a Work Product C
 * First deployed with milestone Initial R3, tag v0.5.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractWorkProductComponent:1.1.0`](AbstractWorkProductComponent.1.1.0.md)
 * **Migration Guide (M12)** [`osdu:wks:AbstractWorkProductComponent:1.0.0` &rarr; `osdu:wks:AbstractWorkProductComponent:1.1.0`](../../Guides/MigrationGuides/M12/AbstractWorkProductComponent.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractWorkProductComponent.1.0.0.xlsx](../../Proposals/abstract/AbstractWorkProductComponent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractWorkProductComponent.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractWorkProductComponent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWorkProductComponent.1.0.0.json](../../Authoring/abstract/AbstractWorkProductComponent.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWorkProductComponent.1.0.0.json](../../Generated/abstract/AbstractWorkProductComponent.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractWorkProductComponent.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractWorkProductComponent.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractWorkProductComponent.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractWorkProductComponent.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

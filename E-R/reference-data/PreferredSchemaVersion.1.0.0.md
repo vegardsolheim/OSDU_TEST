@@ -23,10 +23,10 @@ A configuration record to identify a minimum, maximum and a preferred schema ver
 * **Migration Guide (M22)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M22/reference-data--PreferredSchemaVersion.1.0.0.md)
 * **Migration Guide (M21)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M21/reference-data--PreferredSchemaVersion.1.0.0.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--PreferredSchemaVersion:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--PreferredSchemaVersion.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-PreferredSchemaVersion.1.0.0.xlsx](../../Proposals/reference-data/schema-PreferredSchemaVersion.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-PreferredSchemaVersion.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-PreferredSchemaVersion.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PreferredSchemaVersion.1.0.0.json](../../Authoring/reference-data/PreferredSchemaVersion.1.0.0.json)
 * Link to &rarr; [Generated Schema PreferredSchemaVersion.1.0.0.json](../../Generated/reference-data/PreferredSchemaVersion.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PreferredSchemaVersion.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PreferredSchemaVersion.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PreferredSchemaVersion.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/PreferredSchemaVersion.1.0.0.json)
 * Link to &rarr; [Example Record PreferredSchemaVersion.1.0.0.json](../../Examples/reference-data/PreferredSchemaVersion.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

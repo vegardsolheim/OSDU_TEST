@@ -15,7 +15,7 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 * **Migration Guide (M25.2)** [`osdu:wks:reference-data--ArtificialLiftType:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--ArtificialLiftType.1.0.0.md)
 * Link to &rarr; [Authoring Schema ArtificialLiftType.1.0.0.json](../../Authoring/reference-data/ArtificialLiftType.1.0.0.json)
 * Link to &rarr; [Generated Schema ArtificialLiftType.1.0.0.json](../../Generated/reference-data/ArtificialLiftType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ArtificialLiftType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ArtificialLiftType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ArtificialLiftType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ArtificialLiftType.1.0.0.json)
 * Link to &rarr; [Example Record ArtificialLiftType.1.0.0.json](../../Examples/reference-data/ArtificialLiftType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

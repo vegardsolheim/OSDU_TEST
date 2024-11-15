@@ -11,10 +11,10 @@ This is used to store the result from a run of a Data Quality Metric Evaluation 
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--DataQuality:1.3.0` &rarr; `osdu:wks:work-product-component--DataQuality:2.0.0`](../../Guides/MigrationGuides/M19/work-product-component--DataQuality.1.3.0.md)
-* Link to &rarr; Proposal workbook [DataQuality.2.0.0.xlsx](../../Proposals/work-product-component/DataQuality.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [DataQuality.2.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/DataQuality.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DataQuality.2.0.0.json](../../Authoring/work-product-component/DataQuality.2.0.0.json)
 * Link to &rarr; [Generated Schema DataQuality.2.0.0.json](../../Generated/work-product-component/DataQuality.2.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource DataQuality.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/DataQuality.2.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DataQuality.2.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/DataQuality.2.0.0.json)
 * Link to &rarr; [Example Record DataQuality.2.0.0.json](../../Examples/work-product-component/DataQuality.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality2/README.md)
 

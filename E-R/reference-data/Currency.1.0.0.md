@@ -14,7 +14,7 @@ Used to describe the type of currencies.
 * Reference value workbook [Currency.1.xlsx](../../ReferenceValues/Published/Currency.1.xlsx)
 * Link to &rarr; [Authoring Schema Currency.1.0.0.json](../../Authoring/reference-data/Currency.1.0.0.json)
 * Link to &rarr; [Generated Schema Currency.1.0.0.json](../../Generated/reference-data/Currency.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource Currency.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/Currency.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource Currency.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/Currency.1.0.0.json)
 * Link to &rarr; [Example Record Currency.1.0.0.json](../../Examples/reference-data/Currency.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

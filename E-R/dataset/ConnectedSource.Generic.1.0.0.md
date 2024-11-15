@@ -12,10 +12,10 @@ The dataset linked to a connected source.
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:dataset--ConnectedSource.Generic:1.0.1`](ConnectedSource.Generic.1.0.1.md)
 * **Migration Guide (M23.1)** [`osdu:wks:dataset--ConnectedSource.Generic:1.0.0` &rarr; `osdu:wks:dataset--ConnectedSource.Generic:1.0.1`](../../Guides/MigrationGuides/M23.1/dataset--ConnectedSource.Generic.1.0.0.md)
-* Link to &rarr; Proposal workbook [ConnectedSource.Generic.1.0.0.xlsx](../../Proposals/dataset/ConnectedSource.Generic.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [ConnectedSource.Generic.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/dataset/ConnectedSource.Generic.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSource.Generic.1.0.0.json](../../Authoring/dataset/ConnectedSource.Generic.1.0.0.json)
 * Link to &rarr; [Generated Schema ConnectedSource.Generic.1.0.0.json](../../Generated/dataset/ConnectedSource.Generic.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ConnectedSource.Generic.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/ConnectedSource.Generic.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ConnectedSource.Generic.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/dataset/ConnectedSource.Generic.1.0.0.json)
 * Link to &rarr; [Example Record ConnectedSource.Generic.1.0.0.json](../../Examples/dataset/ConnectedSource.Generic.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

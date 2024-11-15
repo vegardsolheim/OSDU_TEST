@@ -11,7 +11,7 @@ A meta data item, which allows the association of named properties or property v
 * First deployed with milestone Initial R3, tag v0.5.0
 * Link to &rarr; [Authoring Schema AbstractMetaItem.1.0.0.json](../../Authoring/abstract/AbstractMetaItem.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractMetaItem.1.0.0.json](../../Generated/abstract/AbstractMetaItem.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractMetaItem.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractMetaItem.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractMetaItem.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractMetaItem.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Frame Of Reference](../../Examples/WorkedExamples/FrameOfReference/README.md)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 

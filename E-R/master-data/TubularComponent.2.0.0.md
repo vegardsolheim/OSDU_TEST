@@ -13,10 +13,10 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * **Superseded by** &rarr; [`osdu:wks:master-data--TubularComponent:2.1.0`](TubularComponent.2.1.0.md); **latest version**  &rarr; [`osdu:wks:master-data--TubularComponent:2.2.0`](TubularComponent.2.2.0.md)
 * **Migration Guide (M23.0)** [`osdu:wks:master-data--TubularComponent:2.0.0` &rarr; `osdu:wks:master-data--TubularComponent:2.1.0`](../../Guides/MigrationGuides/M23.0/master-data--TubularComponent.2.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:work-product-component--TubularComponent:1.3.0` &rarr; `osdu:wks:master-data--TubularComponent:2.0.0`](../../Guides/MigrationGuides/M22/work-product-component--TubularComponent.1.3.0.md)
-* Link to &rarr; Proposal workbook [TubularComponent.2.0.0.xlsx](../../Proposals/master-data/TubularComponent.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [TubularComponent.2.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/TubularComponent.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularComponent.2.0.0.json](../../Authoring/master-data/TubularComponent.2.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponent.2.0.0.json](../../Generated/master-data/TubularComponent.2.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource TubularComponent.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/TubularComponent.2.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TubularComponent.2.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/TubularComponent.2.0.0.json)
 * Link to &rarr; [Example Record TubularComponent.2.0.0.json](../../Examples/master-data/TubularComponent.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -14,7 +14,7 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
 * Reference value workbook [PPFGContextType.1.xlsx](../../ReferenceValues/Published/PPFGContextType.1.xlsx)
 * Link to &rarr; [Authoring Schema PPFGContextType.1.0.0.json](../../Authoring/reference-data/PPFGContextType.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGContextType.1.0.0.json](../../Generated/reference-data/PPFGContextType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PPFGContextType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PPFGContextType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PPFGContextType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/PPFGContextType.1.0.0.json)
 * Link to &rarr; [Example Record PPFGContextType.1.0.0.json](../../Examples/reference-data/PPFGContextType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

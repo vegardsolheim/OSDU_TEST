@@ -10,10 +10,10 @@ A generic facility, which is not one of the explicitly modelled 'facilities', li
 * Schema status: PUBLISHED
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
-* Link to &rarr; Proposal workbook [GenericFacility.1.0.0.xlsx](../../Proposals/master-data/GenericFacility.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [GenericFacility.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/GenericFacility.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GenericFacility.1.0.0.json](../../Authoring/master-data/GenericFacility.1.0.0.json)
 * Link to &rarr; [Generated Schema GenericFacility.1.0.0.json](../../Generated/master-data/GenericFacility.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource GenericFacility.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/GenericFacility.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GenericFacility.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/GenericFacility.1.0.0.json)
 * Link to &rarr; [Example Record GenericFacility.1.0.0.json](../../Examples/master-data/GenericFacility.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

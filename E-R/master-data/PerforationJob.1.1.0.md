@@ -13,10 +13,10 @@ A Perforation Job describes an activity performed on a well for the purpose of f
 * **Superseded by** &rarr; [`osdu:wks:master-data--PerforationJob:1.2.0`](PerforationJob.1.2.0.md)
 * **Migration Guide (M22)** [`osdu:wks:master-data--PerforationJob:1.1.0` &rarr; `osdu:wks:master-data--PerforationJob:1.2.0`](../../Guides/MigrationGuides/M22/master-data--PerforationJob.1.1.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--PerforationJob:1.0.0` &rarr; `osdu:wks:master-data--PerforationJob:1.1.0`](../../Guides/MigrationGuides/M19/master-data--PerforationJob.1.0.0.md)
-* Link to &rarr; Proposal workbook [PerforationJob.1.1.0.xlsx](../../Proposals/master-data/PerforationJob.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [PerforationJob.1.1.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/PerforationJob.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationJob.1.1.0.json](../../Authoring/master-data/PerforationJob.1.1.0.json)
 * Link to &rarr; [Generated Schema PerforationJob.1.1.0.json](../../Generated/master-data/PerforationJob.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource PerforationJob.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/PerforationJob.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource PerforationJob.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/PerforationJob.1.1.0.json)
 * Link to &rarr; [Example Record PerforationJob.1.1.0.json](../../Examples/master-data/PerforationJob.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

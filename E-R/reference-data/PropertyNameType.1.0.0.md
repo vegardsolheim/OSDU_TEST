@@ -14,7 +14,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 * Reference value workbook [PropertyNameType.1.xlsx](../../ReferenceValues/Published/PropertyNameType.1.xlsx)
 * Link to &rarr; [Authoring Schema PropertyNameType.1.0.0.json](../../Authoring/reference-data/PropertyNameType.1.0.0.json)
 * Link to &rarr; [Generated Schema PropertyNameType.1.0.0.json](../../Generated/reference-data/PropertyNameType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PropertyNameType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PropertyNameType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PropertyNameType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/PropertyNameType.1.0.0.json)
 * Link to &rarr; [Example Record PropertyNameType.1.0.0.json](../../Examples/reference-data/PropertyNameType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

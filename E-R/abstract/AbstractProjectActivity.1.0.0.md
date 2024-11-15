@@ -11,10 +11,10 @@ The activity abstraction for projects and surveys (master-data).
 * First deployed with milestone M8, tag v0.11.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractProjectActivity:1.1.0`](AbstractProjectActivity.1.1.0.md); **latest version**  &rarr; [`osdu:wks:AbstractProjectActivity:1.2.0`](AbstractProjectActivity.1.2.0.md)
 * **Migration Guide (M14)** [`osdu:wks:AbstractProjectActivity:1.0.0` &rarr; `osdu:wks:AbstractProjectActivity:1.1.0`](../../Guides/MigrationGuides/M14/AbstractProjectActivity.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractProjectActivity.1.0.0.xlsx](../../Proposals/abstract/AbstractProjectActivity.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractProjectActivity.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractProjectActivity.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractProjectActivity.1.0.0.json](../../Authoring/abstract/AbstractProjectActivity.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractProjectActivity.1.0.0.json](../../Generated/abstract/AbstractProjectActivity.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractProjectActivity.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractProjectActivity.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractProjectActivity.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractProjectActivity.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

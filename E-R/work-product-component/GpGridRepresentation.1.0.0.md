@@ -12,10 +12,10 @@ General Purpose Grid. This Grid is the only one to be able to mix different grid
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--GpGridRepresentation:1.1.0`](GpGridRepresentation.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--GpGridRepresentation:1.2.0`](GpGridRepresentation.1.2.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--GpGridRepresentation:1.0.0` &rarr; `osdu:wks:work-product-component--GpGridRepresentation:1.1.0`](../../Guides/MigrationGuides/M17/GpGridRepresentation.1.0.0.md)
-* Link to &rarr; Proposal workbook [GpGridRepresentation.1.0.0.xlsx](../../Proposals/work-product-component/GpGridRepresentation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [GpGridRepresentation.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/GpGridRepresentation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GpGridRepresentation.1.0.0.json](../../Authoring/work-product-component/GpGridRepresentation.1.0.0.json)
 * Link to &rarr; [Generated Schema GpGridRepresentation.1.0.0.json](../../Generated/work-product-component/GpGridRepresentation.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource GpGridRepresentation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/GpGridRepresentation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GpGridRepresentation.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/GpGridRepresentation.1.0.0.json)
 * Link to &rarr; [Example Record GpGridRepresentation.1.0.0.json](../../Examples/work-product-component/GpGridRepresentation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

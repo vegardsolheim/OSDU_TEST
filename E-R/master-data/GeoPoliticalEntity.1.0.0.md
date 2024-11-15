@@ -14,7 +14,7 @@ A named geographical area which is defined and administered by an official entit
 * **Migration Guide (M19)** [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0` &rarr; `osdu:wks:master-data--GeoPoliticalEntity:1.1.0`](../../Guides/MigrationGuides/M19/master-data--GeoPoliticalEntity.1.0.0.md)
 * Link to &rarr; [Authoring Schema GeoPoliticalEntity.1.0.0.json](../../Authoring/master-data/GeoPoliticalEntity.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoPoliticalEntity.1.0.0.json](../../Generated/master-data/GeoPoliticalEntity.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource GeoPoliticalEntity.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/GeoPoliticalEntity.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GeoPoliticalEntity.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/GeoPoliticalEntity.1.0.0.json)
 * Link to &rarr; [Example Record GeoPoliticalEntity.1.0.0.json](../../Examples/master-data/GeoPoliticalEntity.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

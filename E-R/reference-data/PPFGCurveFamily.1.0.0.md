@@ -14,7 +14,7 @@ The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measu
 * Reference value workbook [PPFGCurveFamily.1.xlsx](../../ReferenceValues/Published/PPFGCurveFamily.1.xlsx)
 * Link to &rarr; [Authoring Schema PPFGCurveFamily.1.0.0.json](../../Authoring/reference-data/PPFGCurveFamily.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveFamily.1.0.0.json](../../Generated/reference-data/PPFGCurveFamily.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PPFGCurveFamily.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PPFGCurveFamily.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PPFGCurveFamily.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/PPFGCurveFamily.1.0.0.json)
 * Link to &rarr; [Example Record PPFGCurveFamily.1.0.0.json](../../Examples/reference-data/PPFGCurveFamily.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

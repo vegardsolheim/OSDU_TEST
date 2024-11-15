@@ -15,7 +15,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 * **Migration Guide (M12)** [`osdu:wks:work-product-component--DataQuality:1.0.0` &rarr; `osdu:wks:work-product-component--DataQuality:1.1.0`](../../Guides/MigrationGuides/M12/DataQuality.1.0.0.md)
 * Link to &rarr; [Authoring Schema DataQuality.1.0.0.json](../../Authoring/work-product-component/DataQuality.1.0.0.json)
 * Link to &rarr; [Generated Schema DataQuality.1.0.0.json](../../Generated/work-product-component/DataQuality.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource DataQuality.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/DataQuality.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DataQuality.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/DataQuality.1.0.0.json)
 * Link to &rarr; [Example Record DataQuality.1.0.0.json](../../Examples/work-product-component/DataQuality.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -11,10 +11,10 @@ The type of opening to enable flow between the wellbore and the reservoir.
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; Proposal workbook [schema-WellboreOpeningType.1.0.1.xlsx](../../Proposals/reference-data/schema-WellboreOpeningType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-WellboreOpeningType.1.0.1.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-WellboreOpeningType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreOpeningType.1.0.1.json](../../Authoring/reference-data/WellboreOpeningType.1.0.1.json)
 * Link to &rarr; [Generated Schema WellboreOpeningType.1.0.1.json](../../Generated/reference-data/WellboreOpeningType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource WellboreOpeningType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellboreOpeningType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource WellboreOpeningType.1.0.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellboreOpeningType.1.0.1.json)
 * Link to &rarr; [Example Record WellboreOpeningType.1.0.1.json](../../Examples/reference-data/WellboreOpeningType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

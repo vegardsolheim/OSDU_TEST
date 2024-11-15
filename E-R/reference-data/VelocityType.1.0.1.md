@@ -13,7 +13,7 @@ A descriptive term applied to a seismic velocity to indicate the type of calcula
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VelocityType.1.0.1.json](../../Authoring/reference-data/VelocityType.1.0.1.json)
 * Link to &rarr; [Generated Schema VelocityType.1.0.1.json](../../Generated/reference-data/VelocityType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource VelocityType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/VelocityType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource VelocityType.1.0.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/VelocityType.1.0.1.json)
 * Link to &rarr; [Example Record VelocityType.1.0.1.json](../../Examples/reference-data/VelocityType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

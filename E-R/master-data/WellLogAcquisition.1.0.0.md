@@ -10,10 +10,10 @@ A well log acquisition project includes the mobilization of resources i.e. finan
 * Schema status: PUBLISHED
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
-* Link to &rarr; Proposal workbook [WellLogAcquisition.1.0.0.xlsx](../../Proposals/master-data/WellLogAcquisition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [WellLogAcquisition.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/WellLogAcquisition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogAcquisition.1.0.0.json](../../Authoring/master-data/WellLogAcquisition.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogAcquisition.1.0.0.json](../../Generated/master-data/WellLogAcquisition.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellLogAcquisition.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/WellLogAcquisition.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellLogAcquisition.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/WellLogAcquisition.1.0.0.json)
 * Link to &rarr; [Example Record WellLogAcquisition.1.0.0.json](../../Examples/master-data/WellLogAcquisition.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
 

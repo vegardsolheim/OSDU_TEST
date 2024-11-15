@@ -13,10 +13,10 @@ A general description of the technical or operational reason for drilling a well
 * Reference value type, governance model: OPEN
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellboreReason:1.0.1`](../../Guides/MigrationGuides/M20/reference-data--WellboreReason.1.0.1.md)
 * **Migration Guide (M18)** [`osdu:wks:reference-data--WellboreReason:1.0.0` &rarr; `osdu:wks:reference-data--WellboreReason:1.0.1`](../../Guides/MigrationGuides/M18/WellboreReason.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-WellboreReason.1.0.1.xlsx](../../Proposals/reference-data/schema-WellboreReason.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-WellboreReason.1.0.1.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-WellboreReason.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreReason.1.0.1.json](../../Authoring/reference-data/WellboreReason.1.0.1.json)
 * Link to &rarr; [Generated Schema WellboreReason.1.0.1.json](../../Generated/reference-data/WellboreReason.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource WellboreReason.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellboreReason.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource WellboreReason.1.0.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellboreReason.1.0.1.json)
 * Link to &rarr; [Example Record WellboreReason.1.0.1.json](../../Examples/reference-data/WellboreReason.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

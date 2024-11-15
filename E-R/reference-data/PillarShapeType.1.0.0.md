@@ -13,10 +13,10 @@ An enumeration of the pillar shape type based on the RESQML model, i.e., vertica
 * Reference value type, governance model: FIXED
 * Reference value workbook [PillarShapeType.1.xlsx](../../ReferenceValues/Published/PillarShapeType.1.xlsx)
 * **Migration Guide (M25.2)** [`osdu:wks:reference-data--PillarShapeType:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--PillarShapeType.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-PillarShapeType.1.0.0.xlsx](../../Proposals/reference-data/schema-PillarShapeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-PillarShapeType.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-PillarShapeType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PillarShapeType.1.0.0.json](../../Authoring/reference-data/PillarShapeType.1.0.0.json)
 * Link to &rarr; [Generated Schema PillarShapeType.1.0.0.json](../../Generated/reference-data/PillarShapeType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PillarShapeType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PillarShapeType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PillarShapeType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/PillarShapeType.1.0.0.json)
 * Link to &rarr; [Example Record PillarShapeType.1.0.0.json](../../Examples/reference-data/PillarShapeType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

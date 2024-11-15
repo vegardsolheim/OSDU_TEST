@@ -15,10 +15,10 @@ DEPRECATED: superseded by DataQualityRule. Generic reference object quality rule
 * Reference value workbook [QualityDataRule.1.xlsx](../../ReferenceValues/Published/QualityDataRule.1.xlsx)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--QualityDataRule:1.1.1`](../../Guides/MigrationGuides/M23.0/reference-data--QualityDataRule.1.1.1.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--QualityDataRule:1.1.0` &rarr; `osdu:wks:reference-data--QualityDataRule:1.1.1`](../../Guides/MigrationGuides/M19/reference-data--QualityDataRule.1.1.0.md)
-* Link to &rarr; Proposal workbook [schema-QualityDataRule.1.1.1.xlsx](../../Proposals/reference-data/schema-QualityDataRule.1.1.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-QualityDataRule.1.1.1.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-QualityDataRule.1.1.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema QualityDataRule.1.1.1.json](../../Authoring/reference-data/QualityDataRule.1.1.1.json)
 * Link to &rarr; [Generated Schema QualityDataRule.1.1.1.json](../../Generated/reference-data/QualityDataRule.1.1.1.json)
-* Link to &rarr; [Community Schema Registration Resource QualityDataRule.1.1.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/QualityDataRule.1.1.1.json)
+* Link to &rarr; [Community Schema Registration Resource QualityDataRule.1.1.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/QualityDataRule.1.1.1.json)
 * Link to &rarr; [Example Record QualityDataRule.1.1.1.json](../../Examples/reference-data/QualityDataRule.1.1.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
 
