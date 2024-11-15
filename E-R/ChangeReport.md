@@ -2162,6 +2162,10 @@ Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-20
 1. **Subsurface**
    1. **Geophysics**
       1. Updated [VelocityModelling.1.4.0](work-product-component/VelocityModeling.1.4.0.md) adding four new properties of `SeismicAcquisitionSurveyID`, `SeismicProcessingProjectID`, `Seismic2DInterpretationSetID` & `Seismic3DInterpretationSetID`.
+   2. **Reservoir**
+      3. New Well Pressure Tests Capability
+         1. [master-data--WellPressureTestAcquisitionJob:1.0.0](./master-data/WellPressureTestAcquisitionJob.1.0.0.md) - capturing definition of WellboreRelated Well Pressure Tests Acquisition 
+         2. [work-product-component--WellPressureTestRawMeasurement:1.0.0](./work-product-component/WellPressureTestRawMeasurement.1.0.0.md) - indexing station based raw measurements of pressure tests
 2. **Well**
    1. **Well Activity**
       1. [master-data--WellBarrierElementTest:1.3.0](./master-data/WellBarrierElementTest.1.3.0.md) is extended by a relationships to well activities and number of new properties in the `data.TestSteps[]` subcomponents. For details, please check [the details](../Guides/MigrationGuides/M25.2/master-data--WellBarrierElementTest.1.2.0.md).
@@ -2192,5 +2196,14 @@ Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-20
          5. New [reference-data--BitDullLocationCode:1.0.0](./reference-data/BitDullLocationCode.1.0.0.md)
          6. New [reference-data--BitReasonPulledCode:1.0.0](./reference-data/BitReasonPulledCode.1.0.0.md)
    3. Well Equipment Related
-         1. New [reference-data--TubularComponentNozzleType.1.0.0](./reference-data/TubularComponentNozzleType.1.0.0.md)
-         2. New [reference-data--TubularComponentSensorType.1.0.0](./reference-data/TubularComponentSensorType.1.0.0.md), without any defined values yet.
+         1. New [reference-data--TubularComponentNozzleType:1.0.0](./reference-data/TubularComponentNozzleType.1.0.0.md)
+         2. New [reference-data--TubularComponentSensorType:1.0.0](./reference-data/TubularComponentSensorType.1.0.0.md), without any defined values yet.
+   4. **Reservoir**
+         1. New [reference-data--WellPressureTestCategory:1.0.0](./reference-data/WellPressureTestCategory.1.0.0.md)
+         2. New [reference-data--WellPressureDetailedTestCategory:1.0.0](./reference-data/WellPressureDetailedTestCategory.1.0.0.md)
+         3. New [reference-data--WellPressureTestGaugeType:1.0.0](./reference-data/WellPressureTestGaugeType.1.0.0.md)
+         1. New [reference-data--WellPressureTestProbeType:1.0.0](./reference-data/WellPressureTestProbeType.1.0.0.md)
+         1. New [reference-data--WellPressureTestValidityStatus:1.0.0](./reference-data/WellPressureTestValidityStatus.1.0.0.md)
+         1. New [reference-data--WellPressureTestToolName:1.0.0](./reference-data/WellPressureToolName.1.0.0.md)
+         1. New [reference-data--WellTreatmentType:1.0.0](./reference-data/WellTreatmentType.1.0.0.md)
+      
