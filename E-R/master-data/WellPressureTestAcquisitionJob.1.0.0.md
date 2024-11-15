@@ -327,6 +327,15 @@ The Acquisition String can change between two different runs - and at each stati
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# WellPressureTestAcquisitionJob.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [WellPressureTestRawMeasurement.1.0.0](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md) | WellPressureTestAcquisitionJobID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # WellPressureTestAcquisitionJob.1.0.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

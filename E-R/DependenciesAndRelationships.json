@@ -67589,22 +67589,29 @@
       },
       {
         "cardinality": "1",
+        "name": "WellPressureTestAcquisitionJobID",
+        "targetEntity": "WellPressureTestAcquisitionJob",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "Measurements[].ActiveProbeTypeID",
-        "targetEntity": "PressureTestProbeType",
+        "targetEntity": "WellPressureTestProbeType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "Measurements[].ActiveGaugeID",
-        "targetEntity": "PressureTestGaugeType",
+        "targetEntity": "WellPressureTestGaugeType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
         "name": "Measurements[].DetailedTestTypeID",
-        "targetEntity": "WellPressureDetailedTest",
+        "targetEntity": "WellPressureDetailedTestCategory",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -67618,7 +67625,7 @@
       {
         "cardinality": "1",
         "name": "Measurements[].TestReliabilityID",
-        "targetEntity": "WellPressureTestReliabilityStatus",
+        "targetEntity": "WellPressureTestValidityStatus",
         "targetGroup": "reference-data",
         "type": "relation"
       },

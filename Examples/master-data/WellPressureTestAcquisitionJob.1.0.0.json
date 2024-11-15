@@ -307,10 +307,10 @@
         "RunIdentifier": 2,
         "RunName": "Example Run Name",
         "InstalledProbeTypeIDs": [
-          "namespace:reference-data--WellPressureTestProbeType:SomeUniqueWellPressureTestProbeTypeID:"
+          "namespace:reference-data--WellPressureTestProbeType:SCConventional:"
         ],
         "InstalledGaugeTypeIDs": [
-          "namespace:reference-data--WellPressureTestGaugeType:SomeUniqueWellPressureTestGaugeTypeID:"
+          "namespace:reference-data--WellPressureTestGaugeType:StandardQuartz:"
         ],
         "ConveyanceMethodIDs": [
           "namespace:reference-data--ConveyanceMethod:ElectricWirelineConveyed:"
@@ -319,7 +319,7 @@
         "RunStartDate": "Example Run Start Date",
         "RunEndDate": "Example Run End Date",
         "PressureTestCategoryID": [
-          "namespace:reference-data--WellPressureTestCategory:SomeUniqueWellPressureTestCategoryID:"
+          "namespace:reference-data--WellPressureTestCategory:Flow_Test:"
         ],
         "PressureTestsAcquisitionStations": [
           {

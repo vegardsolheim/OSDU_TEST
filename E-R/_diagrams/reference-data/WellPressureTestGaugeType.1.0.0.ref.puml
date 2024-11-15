@@ -35,7 +35,14 @@ class "WellPressureTestAcquisitionJob" <<master-data>> {
 PressureTestsAcquisitionRuns[].InstalledGaugeTypeIDs[]
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellPressureTestRawMeasurement" <<work-product-component>> {
+Measurements[].ActiveGaugeID
+}
+}
 "MasterData" -->  "WellPressureTestGaugeType"
+"WorkProductComponent" -->  "WellPressureTestGaugeType"
 abstract "AbstractCommonResources" <<Abstraction>>
 "WellPressureTestGaugeType" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

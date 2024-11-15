@@ -333,6 +333,7 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
+    "WellPressureTestAcquisitionJobID": "namespace:master-data--WellPressureTestAcquisitionJob:SomeUniqueWellPressureTestAcquisitionJobID:",
     "WellPressureTestAcquisitionRunIdentifier": 2,
     "AcquisitionStringToolFace": 12345.6,
     "PressureTestStartDate": "Example Pressure Test Start Date",
@@ -344,8 +345,8 @@
         "PressureTestTopMeasuredDepth": 12345.6,
         "PressureTestBottomMeasuredDepth": 12345.6,
         "TestNumber": 2,
-        "ActiveProbeTypeID": "namespace:reference-data--PressureTestProbeType:SomeUniquePressureTestProbeTypeID:",
-        "ActiveGaugeID": "namespace:reference-data--PressureTestGaugeType:SomeUniquePressureTestGaugeTypeID:",
+        "ActiveProbeTypeID": "namespace:reference-data--WellPressureTestProbeType:SCConventional:",
+        "ActiveGaugeID": "namespace:reference-data--WellPressureTestGaugeType:StandardQuartz:",
         "PreTests": [
           {
             "PreTestNumber": 2,
@@ -354,7 +355,7 @@
           }
         ],
         "IsTubular": true,
-        "DetailedTestTypeID": "namespace:reference-data--WellPressureDetailedTest:SomeUniqueWellPressureDetailedTestID:",
+        "DetailedTestTypeID": "namespace:reference-data--WellPressureDetailedTestCategory:DrillStem_Tests:",
         "DepthReference": {
           "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
           "VerticalMeasurement": 12345.6,
@@ -369,7 +370,7 @@
           "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
           "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
         },
-        "TestReliabilityID": "namespace:reference-data--WellPressureTestReliabilityStatus:SomeUniqueWellPressureTestReliabilityStatusID:"
+        "TestReliabilityID": "namespace:reference-data--WellPressureTestValidityStatus:Failed:"
       }
     ],
     "Curves": [

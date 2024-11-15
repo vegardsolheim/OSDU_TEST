@@ -1,0 +1,341 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:SCConventional",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SC Conventional",
+        "ID": "SCConventional",
+        "Code": "SCConventional",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 5f591572.",
+        "CommitDate": "2024-11-15T08:14:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:BCConventional",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BC Conventional",
+        "ID": "BCConventional",
+        "Code": "BCConventional",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 5f591572.",
+        "CommitDate": "2024-11-15T08:14:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:Saturn",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Saturn",
+        "ID": "Saturn",
+        "Code": "Saturn",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 5f591572.",
+        "CommitDate": "2024-11-15T08:14:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:HSStraddlePacker",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HS Straddle Packer",
+        "ID": "HSStraddlePacker",
+        "Code": "HSStraddlePacker",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 5f591572.",
+        "CommitDate": "2024-11-15T08:14:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:BSStraddlePacker",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BS Straddle Packer",
+        "ID": "BSStraddlePacker",
+        "Code": "BSStraddlePacker",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 5f591572.",
+        "CommitDate": "2024-11-15T08:14:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:EProbe",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "E Probe",
+        "ID": "EProbe",
+        "Code": "EProbe",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 5f591572.",
+        "CommitDate": "2024-11-15T08:14:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:DualPacker",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dual Packer",
+        "ID": "DualPacker",
+        "Code": "DualPacker",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 5f591572.",
+        "CommitDate": "2024-11-15T08:14:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:LargeDiameter",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Large Diameter",
+        "NameAlias": [
+          {
+            "AliasName": "LD"
+          }
+        ],
+        "ID": "LargeDiameter",
+        "Code": "LargeDiameter",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 5f591572.",
+        "CommitDate": "2024-11-15T08:14:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:ExtraLargeDiameter",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Extra Large Diameter",
+        "NameAlias": [
+          {
+            "AliasName": "XLD"
+          }
+        ],
+        "ID": "ExtraLargeDiameter",
+        "Code": "ExtraLargeDiameter",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 5f591572.",
+        "CommitDate": "2024-11-15T08:14:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:TestTrak",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TestTrak",
+        "ID": "TestTrak",
+        "Code": "TestTrak",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 5f591572.",
+        "CommitDate": "2024-11-15T08:14:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:LongNose",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Long Nose",
+        "ID": "LongNose",
+        "Description": "Probe type with long nose typically used for Formation Testing",
+        "Code": "LongNose",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 5f591572.",
+        "CommitDate": "2024-11-15T08:14:14+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellPressureTestProbeType:ShortNose",
+      "kind": "osdu:wks:reference-data--WellPressureTestProbeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Short Nose",
+        "ID": "ShortNose",
+        "Description": "Probe type with short nose typically used for Formation Testing",
+        "Code": "ShortNose",
+        "Source": "Workbook ReferenceValues/Authoring/WellPressureTestProbeType.1.xlsx; commit SHA 5f591572.",
+        "CommitDate": "2024-11-15T08:14:14+00:00"
+      }
+    }
+  ]
+}

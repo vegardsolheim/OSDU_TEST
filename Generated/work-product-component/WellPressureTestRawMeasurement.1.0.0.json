@@ -102,6 +102,18 @@
         {
           "type": "object",
           "properties": {
+            "WellPressureTestAcquisitionJobID": {
+              "type": "string",
+              "title": "Well Pressure Test Acquisition Job ID",
+              "description": "Identifier of the acquisition job master data.",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellPressureTestAcquisitionJob:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "WellPressureTestAcquisitionJob"
+                }
+              ]
+            },
             "WellPressureTestAcquisitionRunIdentifier": {
               "type": "integer",
               "title": "Well Pressure Test Acquisition Run Identifier",
@@ -167,13 +179,13 @@
                   },
                   "ActiveProbeTypeID": {
                     "type": "string",
-                    "title": "Presure Test Probe Type Identifier",
+                    "title": "Pressure Test Probe Type Identifier",
                     "description": "Describe the active Probe type for this current measurement station",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PressureTestProbeType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellPressureTestProbeType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
-                        "EntityType": "PressureTestProbeType"
+                        "EntityType": "WellPressureTestProbeType"
                       }
                     ]
                   },
@@ -181,11 +193,11 @@
                     "type": "string",
                     "title": "Active Gauge Identifier",
                     "description": "Identifier of the unitary gauge active for this specific curve measurement",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PressureTestGaugeType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellPressureTestGaugeType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
-                        "EntityType": "PressureTestGaugeType"
+                        "EntityType": "WellPressureTestGaugeType"
                       }
                     ]
                   },
@@ -230,11 +242,11 @@
                     "type": "string",
                     "title": "Detailed Test Type ID",
                     "description": "Identifier of the detailed test run at this station (such as miniDST, miniFrac,\u2026)",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellPressureDetailedTest:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellPressureDetailedTestCategory:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
-                        "EntityType": "WellPressureDetailedTest"
+                        "EntityType": "WellPressureDetailedTestCategory"
                       }
                     ]
                   },
@@ -247,11 +259,11 @@
                     "type": "string",
                     "title": "Test Reliability ID",
                     "description": "Identifier of the reference data record indicating the reliability of the tests. This encapsulates the common \"TestSuccess\" notion - but allows for more flexibility",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellPressureTestReliabilityStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellPressureTestValidityStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
-                        "EntityType": "WellPressureTestReliabilityStatus"
+                        "EntityType": "WellPressureTestValidityStatus"
                       }
                     ]
                   }
@@ -264,7 +276,7 @@
             "Curves": {
               "type": "array",
               "title": "Curves",
-              "description": "Array of unitary Curve (Pressure agains Time) description",
+              "description": "Array of unitary Curve (Pressure against Time) description",
               "x-osdu-indexing": {
                 "type": "nested"
               },
@@ -343,6 +355,7 @@
             }
           },
           "required": [
+            "WellPressureTestAcquisitionJobID",
             "WellPressureTestAcquisitionRunIdentifier"
           ],
           "title": "IndividualProperties"
