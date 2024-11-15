@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 398 configurations defined.
+There are 407 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -131,6 +131,9 @@ There are 398 configurations defined.
 |[osdu:wks:master-data--SurveyProgram:1.2.0](master-data/SurveyProgram.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--TubularAssembly:2.0.0](master-data/TubularAssembly.2.0.0.json)|**Customized**|
 |[osdu:wks:master-data--TubularAssembly:2.1.0](master-data/TubularAssembly.2.1.0.json)|_Default_|
+|[osdu:wks:master-data--TubularComponent:2.0.0](master-data/TubularComponent.2.0.0.json)|_Default_|
+|[osdu:wks:master-data--TubularComponent:2.1.0](master-data/TubularComponent.2.1.0.json)|_Default_|
+|[osdu:wks:master-data--TubularComponent:2.2.0](master-data/TubularComponent.2.2.0.json)|_Default_|
 |[osdu:wks:master-data--TubularExternalComponent:2.0.0](master-data/TubularExternalComponent.2.0.0.json)|_Default_|
 |[osdu:wks:master-data--TubularUmbilical:2.0.0](master-data/TubularUmbilical.2.0.0.json)|_Default_|
 |[osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.json)|_Default_|
@@ -155,6 +158,9 @@ There are 398 configurations defined.
 |[osdu:wks:master-data--WellboreOpening:1.1.0](master-data/WellboreOpening.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--WellboreOpening:1.2.0](master-data/WellboreOpening.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--WellPlanningWell:1.1.0](master-data/WellPlanningWell.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--WellPlanningWellbore:1.1.0](master-data/WellPlanningWellbore.1.1.0.json)|_Default_|
+|[osdu:wks:master-data--WellPlanningWellbore:1.2.0](master-data/WellPlanningWellbore.1.2.0.json)|_Default_|
+|[osdu:wks:master-data--WellPlanningWellbore:1.3.0](master-data/WellPlanningWellbore.1.3.0.json)|_Default_|
 |[osdu:wks:reference-data--ActivityCode:1.0.1](reference-data/ActivityCode.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ActivityType:1.0.1](reference-data/ActivityType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--AdditiveType:1.0.1](reference-data/AdditiveType.1.0.1.json)|_Default_|
@@ -371,6 +377,9 @@ There are 398 configurations defined.
 |[osdu:wks:work-product-component--TubularAssembly:1.1.0](work-product-component/TubularAssembly.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularAssembly:1.2.0](work-product-component/TubularAssembly.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularAssembly:1.3.0](work-product-component/TubularAssembly.1.3.0.json)|_Default_|
+|[osdu:wks:work-product-component--TubularComponent:1.1.0](work-product-component/TubularComponent.1.1.0.json)|_Default_|
+|[osdu:wks:work-product-component--TubularComponent:1.2.0](work-product-component/TubularComponent.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--TubularComponent:1.3.0](work-product-component/TubularComponent.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularExternalComponent:1.1.0](work-product-component/TubularExternalComponent.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularUmbilical:1.1.0](work-product-component/TubularUmbilical.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--TubularUmbilical:1.2.0](work-product-component/TubularUmbilical.1.2.0.json)|_Default_|

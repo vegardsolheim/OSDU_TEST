@@ -2490,7 +2490,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.NameAliases[].AliasNameTypeID",
         "SearchModeIDs": [
@@ -12087,7 +12087,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeIDs": [
@@ -17394,7 +17394,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].RoleTypeID",
         "SearchModeIDs": [
@@ -22736,7 +22736,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
         "SearchModeIDs": [
@@ -32556,7 +32556,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].DataGovernanceRoleTypeID",
         "SearchModeIDs": [
@@ -35662,7 +35662,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].DataQualityRuleSetID",
         "SearchModeIDs": [
@@ -41239,7 +41239,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.ExistenceKind",
         "SearchModeIDs": [
@@ -51277,7 +51277,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeIDs": [
@@ -60943,7 +60943,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -76349,7 +76349,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeIDs": [
@@ -81290,7 +81290,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.GeoContexts[].GeoTypeID",
         "SearchModeIDs": [
@@ -84896,7 +84896,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.SpatialLocation.QualitativeSpatialAccuracyTypeID",
         "SearchModeIDs": [
@@ -90431,7 +90431,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].QualityDataRuleSetID",
         "SearchModeIDs": [
@@ -94783,7 +94783,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
         "SearchModeIDs": [
@@ -101034,7 +101034,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.ResourceCurationStatus",
         "SearchModeIDs": [
@@ -109292,7 +109292,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
         "SearchModeIDs": [
@@ -117550,7 +117550,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -128348,7 +128348,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.SpatialLocation.SpatialGeometryTypeID",
         "SearchModeIDs": [
@@ -133686,7 +133686,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.SpatialLocation.SpatialParameterTypeID",
         "SearchModeIDs": [
@@ -139372,7 +139372,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.NameAliases[].DefinitionOrganisationID",
         "SearchModeIDs": [
@@ -149052,7 +149052,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -157956,7 +157956,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.TubularComponentTopConnectionTypeID",
         "SearchModeIDs": [
@@ -158044,7 +158044,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.TubularComponentTubingGradeID",
         "SearchModeIDs": [
@@ -158086,7 +158086,7 @@
     ]
   },
   "TubularComponentNozzleType": {
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.Nozzles[].NozzleTypeID",
         "SearchModeIDs": [
@@ -158112,7 +158112,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.TubularComponentBoxPinConfigID",
         "SearchModeIDs": [
@@ -158154,7 +158154,7 @@
     ]
   },
   "TubularComponentSensorType": {
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.Sensors[].SensorTypeID",
         "SearchModeIDs": [
@@ -158180,7 +158180,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.TubularComponentTypeID",
         "SearchModeIDs": [
@@ -158334,7 +158334,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.TubularComponentMaterialTypeID",
         "SearchModeIDs": [
@@ -158384,7 +158384,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.SectionTypeID",
         "SearchModeIDs": [
@@ -160936,7 +160936,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
         "SearchModeIDs": [
@@ -167242,7 +167242,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].ValueChainStatusTypeID",
         "SearchModeIDs": [
@@ -174244,7 +174244,7 @@
     ]
   },
   "WellLogToolClass": {
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.Sensors[].ToolClassIDs[]",
         "SearchModeIDs": [
@@ -174262,7 +174262,7 @@
     ]
   },
   "WellLogToolCode": {
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.Sensors[].ToolCodeIDs[]",
         "SearchModeIDs": [
@@ -178420,7 +178420,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.TechnicalAssurances[].Reviewers[].WorkflowPersonaTypeID",
         "SearchModeIDs": [
@@ -188556,7 +188556,7 @@
         ]
       }
     ],
-    "osdu:wks:master-data--TubularComponent:2.2.1": [
+    "osdu:wks:master-data--TubularComponent:2.2.0": [
       {
         "Path": "data.TechnicalAssurances[].AcceptableUsage[].WorkflowUsageTypeID",
         "SearchModeIDs": [

@@ -2828,7 +2828,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--TubularComponent:2.2.1": [
+      "osdu:wks:master-data--TubularComponent:2.2.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -6597,7 +6597,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--TubularComponent:2.2.1": [
+      "osdu:wks:master-data--TubularComponent:2.2.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -10145,7 +10145,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--TubularComponent:2.2.1": [
+      "osdu:wks:master-data--TubularComponent:2.2.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -13895,7 +13895,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--TubularComponent:2.2.1": [
+      "osdu:wks:master-data--TubularComponent:2.2.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -19717,7 +19717,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--TubularComponent:2.2.1": [
+      "osdu:wks:master-data--TubularComponent:2.2.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -27998,7 +27998,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--TubularComponent:2.2.1": [
+      "osdu:wks:master-data--TubularComponent:2.2.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -36270,7 +36270,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--TubularComponent:2.2.1": [
+      "osdu:wks:master-data--TubularComponent:2.2.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
