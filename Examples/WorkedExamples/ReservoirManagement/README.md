@@ -318,7 +318,7 @@ association between `data.Volumes[].Columns[]` definitions and dataset columns.
 
 The "zero depth point" of these TVD measurements is captured by `data.VerticalCRSID`. In the case that the selected VerticalCRS is _not_ Mean Sea Level (MSL) (such as a regional or custom Vertical CRS), `data.VerticalDatumOffsetToMeanSeaLevel` can be used to easily reference the data back to MSL if needed for broad analytics or for data exchange.
 
-![ReservoirTVDs.png](ReservoirManagement-TVDs.drawio.png)
+![ReservoirTVDs.png](Illustrations/ReservoirManagement-TVDs.drawio.png)
 
 
 [Back to TOC](#TOC)
