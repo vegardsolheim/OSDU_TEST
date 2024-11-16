@@ -10,10 +10,10 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 * Schema status: PUBLISHED
 * First deployed with milestone Initial R3, tag v0.5.0
 * **Migration Guide (M12)** [`osdu:wks:AbstractFacilityVerticalMeasurement:1.0.0`](../../Guides/MigrationGuides/M12/AbstractFacilityVerticalMeasurement.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractFacilityVerticalMeasurement.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractFacilityVerticalMeasurement.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractFacilityVerticalMeasurement.1.0.0.xlsx](../../Proposals/abstract/AbstractFacilityVerticalMeasurement.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFacilityVerticalMeasurement.1.0.0.json](../../Authoring/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilityVerticalMeasurement.1.0.0.json](../../Generated/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractFacilityVerticalMeasurement.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractFacilityVerticalMeasurement.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Gravity Magnetic Acquisition Survey, Falcon NT/P66](../../Examples/WorkedExamples/GravityMagnetic/AcquisitionSurvey/README.md)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)

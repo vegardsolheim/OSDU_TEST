@@ -16,7 +16,7 @@ A number to express the proximity of a measurement to the true value.
 * **Migration Guide (M18)** [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../../Guides/MigrationGuides/M18/QuantitativeAccuracyBand.1.0.0.md)
 * Link to &rarr; [Authoring Schema QuantitativeAccuracyBand.1.0.0.json](../../Authoring/reference-data/QuantitativeAccuracyBand.1.0.0.json)
 * Link to &rarr; [Generated Schema QuantitativeAccuracyBand.1.0.0.json](../../Generated/reference-data/QuantitativeAccuracyBand.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource QuantitativeAccuracyBand.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/QuantitativeAccuracyBand.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource QuantitativeAccuracyBand.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/QuantitativeAccuracyBand.1.0.0.json)
 * Link to &rarr; [Example Record QuantitativeAccuracyBand.1.0.0.json](../../Examples/reference-data/QuantitativeAccuracyBand.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

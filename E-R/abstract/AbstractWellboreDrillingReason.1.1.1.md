@@ -10,10 +10,10 @@ Purpose for drilling a wellbore, which often is an indication of the level of ri
 * Schema status: PUBLISHED
 * First deployed with milestone M23.0, tag v0.26.0
 * **Migration Guide (M23.0)** [`osdu:wks:AbstractWellboreDrillingReason:1.1.0` &rarr; `osdu:wks:AbstractWellboreDrillingReason:1.1.1`](../../Guides/MigrationGuides/M23.0/abstract--AbstractWellboreDrillingReason.1.1.0.md)
-* Link to &rarr; Proposal workbook [AbstractWellboreDrillingReason.1.1.1.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractWellboreDrillingReason.1.1.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractWellboreDrillingReason.1.1.1.xlsx](../../Proposals/abstract/AbstractWellboreDrillingReason.1.1.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWellboreDrillingReason.1.1.1.json](../../Authoring/abstract/AbstractWellboreDrillingReason.1.1.1.json)
 * Link to &rarr; [Generated Schema AbstractWellboreDrillingReason.1.1.1.json](../../Generated/abstract/AbstractWellboreDrillingReason.1.1.1.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractWellboreDrillingReason.1.1.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractWellboreDrillingReason.1.1.1.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractWellboreDrillingReason.1.1.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractWellboreDrillingReason.1.1.1.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

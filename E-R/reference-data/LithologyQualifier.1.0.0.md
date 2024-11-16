@@ -12,10 +12,10 @@ An additional qualifier, further detailing the LithologyType.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [LithologyQualifier.1.xlsx](../../ReferenceValues/Published/LithologyQualifier.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-LithologyQualifier.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-LithologyQualifier.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-LithologyQualifier.1.0.0.xlsx](../../Proposals/reference-data/schema-LithologyQualifier.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema LithologyQualifier.1.0.0.json](../../Authoring/reference-data/LithologyQualifier.1.0.0.json)
 * Link to &rarr; [Generated Schema LithologyQualifier.1.0.0.json](../../Generated/reference-data/LithologyQualifier.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource LithologyQualifier.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/LithologyQualifier.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource LithologyQualifier.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LithologyQualifier.1.0.0.json)
 * Link to &rarr; [Example Record LithologyQualifier.1.0.0.json](../../Examples/reference-data/LithologyQualifier.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

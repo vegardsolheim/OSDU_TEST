@@ -11,10 +11,10 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
 * **Migration Guide (M24.2)** [`osdu:wks:work-product-component--ColumnBasedTable:1.2.0` &rarr; `osdu:wks:work-product-component--ColumnBasedTable:1.3.0`](../../Guides/MigrationGuides/M24.2/work-product-component--ColumnBasedTable.1.2.0.md)
-* Link to &rarr; Proposal workbook [ColumnBasedTable.1.3.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/ColumnBasedTable.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [ColumnBasedTable.1.3.0.xlsx](../../Proposals/work-product-component/ColumnBasedTable.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnBasedTable.1.3.0.json](../../Authoring/work-product-component/ColumnBasedTable.1.3.0.json)
 * Link to &rarr; [Generated Schema ColumnBasedTable.1.3.0.json](../../Generated/work-product-component/ColumnBasedTable.1.3.0.json)
-* Link to &rarr; [Community Schema Registration Resource ColumnBasedTable.1.3.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ColumnBasedTable.1.3.0.json)
+* Link to &rarr; [Community Schema Registration Resource ColumnBasedTable.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ColumnBasedTable.1.3.0.json)
 * Link to &rarr; [Example Record ColumnBasedTable.1.3.0.json](../../Examples/work-product-component/ColumnBasedTable.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--ColumnBasedTable:1.*`](../../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md)
 

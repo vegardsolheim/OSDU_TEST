@@ -14,7 +14,7 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
 * Reference value workbook [LegalStatus.1.xlsx](../../ReferenceValues/Published/LegalStatus.1.xlsx)
 * Link to &rarr; [Authoring Schema LegalStatus.1.0.0.json](../../Authoring/reference-data/LegalStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema LegalStatus.1.0.0.json](../../Generated/reference-data/LegalStatus.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource LegalStatus.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/LegalStatus.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource LegalStatus.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LegalStatus.1.0.0.json)
 * Link to &rarr; [Example Record LegalStatus.1.0.0.json](../../Examples/reference-data/LegalStatus.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

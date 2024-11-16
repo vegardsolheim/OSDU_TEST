@@ -13,10 +13,10 @@ This could be one or several acquisition types that were acquired simultaneously
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [GravityMagneticDataAcquisitionType.1.xlsx](../../ReferenceValues/Published/GravityMagneticDataAcquisitionType.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-GravityMagneticDataAcquisitionType.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-GravityMagneticDataAcquisitionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-GravityMagneticDataAcquisitionType.1.0.0.xlsx](../../Proposals/reference-data/schema-GravityMagneticDataAcquisitionType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GravityMagneticDataAcquisitionType.1.0.0.json](../../Authoring/reference-data/GravityMagneticDataAcquisitionType.1.0.0.json)
 * Link to &rarr; [Generated Schema GravityMagneticDataAcquisitionType.1.0.0.json](../../Generated/reference-data/GravityMagneticDataAcquisitionType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource GravityMagneticDataAcquisitionType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/GravityMagneticDataAcquisitionType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GravityMagneticDataAcquisitionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/GravityMagneticDataAcquisitionType.1.0.0.json)
 * Link to &rarr; [Example Record GravityMagneticDataAcquisitionType.1.0.0.json](../../Examples/reference-data/GravityMagneticDataAcquisitionType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -14,7 +14,7 @@ A variable that can be changed independently and often arbitrarily between calcu
 * **Migration Guide (M23.1)** [`osdu:wks:reference-data--ProcessingParameterType:1.0.0` &rarr; `osdu:wks:reference-data--ProcessingParameterType:1.0.1`](../../Guides/MigrationGuides/M23.1/reference-data--ProcessingParameterType.1.0.0.md)
 * Link to &rarr; [Authoring Schema ProcessingParameterType.1.0.1.json](../../Authoring/reference-data/ProcessingParameterType.1.0.1.json)
 * Link to &rarr; [Generated Schema ProcessingParameterType.1.0.1.json](../../Generated/reference-data/ProcessingParameterType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource ProcessingParameterType.1.0.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ProcessingParameterType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource ProcessingParameterType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ProcessingParameterType.1.0.1.json)
 * Link to &rarr; [Example Record ProcessingParameterType.1.0.1.json](../../Examples/reference-data/ProcessingParameterType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

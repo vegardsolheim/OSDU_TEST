@@ -10,10 +10,10 @@ An image captured of rock or fluid samples or specimens, such as core, sidewall 
 * Schema status: DEVELOPMENT
 * First deployed with milestone M24.0, tag v0.27.0
 * Governance Authorities: OSDU
-* Link to &rarr; Proposal workbook [SampleImage.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/SampleImage.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [SampleImage.1.0.0.xlsx](../../Proposals/work-product-component/SampleImage.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleImage.1.0.0.json](../../Authoring/work-product-component/SampleImage.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleImage.1.0.0.json](../../Generated/work-product-component/SampleImage.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SampleImage.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/SampleImage.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SampleImage.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/SampleImage.1.0.0.json)
 * Link to &rarr; [Example Record SampleImage.1.0.0.json](../../Examples/work-product-component/SampleImage.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

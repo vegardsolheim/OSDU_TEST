@@ -14,7 +14,7 @@ The type of collar used to couple the tubular with another tubing string.
 * Reference value workbook [TubularComponentPinBoxType.1.xlsx](../../ReferenceValues/Published/TubularComponentPinBoxType.1.xlsx)
 * Link to &rarr; [Authoring Schema TubularComponentPinBoxType.1.0.0.json](../../Authoring/reference-data/TubularComponentPinBoxType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponentPinBoxType.1.0.0.json](../../Generated/reference-data/TubularComponentPinBoxType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource TubularComponentPinBoxType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/TubularComponentPinBoxType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TubularComponentPinBoxType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/TubularComponentPinBoxType.1.0.0.json)
 * Link to &rarr; [Example Record TubularComponentPinBoxType.1.0.0.json](../../Examples/reference-data/TubularComponentPinBoxType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -12,7 +12,7 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 * **Migration Guide (M12)** [`osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0` &rarr; `osdu:wks:AbstractAnyCrsFeatureCollection:1.1.0`](../../Guides/MigrationGuides/M12/AbstractAnyCrsFeatureCollection.1.0.0.md)
 * Link to &rarr; [Authoring Schema AbstractAnyCrsFeatureCollection.1.1.0.json](../../Authoring/abstract/AbstractAnyCrsFeatureCollection.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractAnyCrsFeatureCollection.1.1.0.json](../../Generated/abstract/AbstractAnyCrsFeatureCollection.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractAnyCrsFeatureCollection.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractAnyCrsFeatureCollection.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractAnyCrsFeatureCollection.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractAnyCrsFeatureCollection.1.1.0.json)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

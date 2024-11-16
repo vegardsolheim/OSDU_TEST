@@ -13,7 +13,7 @@ The organisation that was responsible for a facility at some point in time.
 * **Migration Guide (M15)** [`osdu:wks:AbstractFacilityOperator:1.0.0` &rarr; `osdu:wks:AbstractFacilityOperator:1.1.0`](../../Guides/MigrationGuides/M15/AbstractFacilityOperator.1.0.0.md)
 * Link to &rarr; [Authoring Schema AbstractFacilityOperator.1.0.0.json](../../Authoring/abstract/AbstractFacilityOperator.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilityOperator.1.0.0.json](../../Generated/abstract/AbstractFacilityOperator.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractFacilityOperator.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFacilityOperator.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractFacilityOperator.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFacilityOperator.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

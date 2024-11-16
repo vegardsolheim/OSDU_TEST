@@ -18,10 +18,10 @@ ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated
 * **Migration Guide (M24.2)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0`](../../Guides/MigrationGuides/M24.2/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * **Migration Guide (M24.1)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0`](../../Guides/MigrationGuides/M24.1/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * **Migration Guide (M24.0)** [`osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0`](../../Guides/MigrationGuides/M24.0/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
-* Link to &rarr; Proposal workbook [schema-ReferenceValueUpgradeLookUp.2.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-ReferenceValueUpgradeLookUp.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-ReferenceValueUpgradeLookUp.2.0.0.xlsx](../../Proposals/reference-data/schema-ReferenceValueUpgradeLookUp.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReferenceValueUpgradeLookUp.2.0.0.json](../../Authoring/reference-data/ReferenceValueUpgradeLookUp.2.0.0.json)
 * Link to &rarr; [Generated Schema ReferenceValueUpgradeLookUp.2.0.0.json](../../Generated/reference-data/ReferenceValueUpgradeLookUp.2.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ReferenceValueUpgradeLookUp.2.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReferenceValueUpgradeLookUp.2.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ReferenceValueUpgradeLookUp.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReferenceValueUpgradeLookUp.2.0.0.json)
 * Link to &rarr; [Example Record ReferenceValueUpgradeLookUp.2.0.0.json](../../Examples/reference-data/ReferenceValueUpgradeLookUp.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

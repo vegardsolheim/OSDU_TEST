@@ -15,7 +15,7 @@ Name describing the statistic represented by the velocity model such as RMS, Ave
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--VelocityType:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--VelocityType.1.0.0.md)
 * Link to &rarr; [Authoring Schema VelocityType.1.0.0.json](../../Authoring/reference-data/VelocityType.1.0.0.json)
 * Link to &rarr; [Generated Schema VelocityType.1.0.0.json](../../Generated/reference-data/VelocityType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource VelocityType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/VelocityType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource VelocityType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/VelocityType.1.0.0.json)
 * Link to &rarr; [Example Record VelocityType.1.0.0.json](../../Examples/reference-data/VelocityType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

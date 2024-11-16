@@ -15,7 +15,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 * **Migration Guide (M7)** [`osdu:wks:work-product-component--WellLog:1.0.0` &rarr; `osdu:wks:work-product-component--WellLog:1.1.0`](../../Guides/MigrationGuides/M07/WellLog.1.0.0.md)
 * Link to &rarr; [Authoring Schema WellLog.1.0.0.json](../../Authoring/work-product-component/WellLog.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLog.1.0.0.json](../../Generated/work-product-component/WellLog.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellLog.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/WellLog.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellLog.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/WellLog.1.0.0.json)
 * Link to &rarr; [Example Record WellLog.1.0.0.json](../../Examples/work-product-component/WellLog.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -14,10 +14,10 @@ A single logical dataset containing seismic samples.
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.5.1`](SeismicTraceData.1.5.1.md)
 * **Migration Guide (M21)** [`osdu:wks:work-product-component--SeismicTraceData:1.5.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.5.1`](../../Guides/MigrationGuides/M21/work-product-component--SeismicTraceData.1.5.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--SeismicTraceData:1.4.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.5.0`](../../Guides/MigrationGuides/M19/work-product-component--SeismicTraceData.1.4.0.md)
-* Link to &rarr; Proposal workbook [SeismicTraceData.1.5.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/SeismicTraceData.1.5.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [SeismicTraceData.1.5.0.xlsx](../../Proposals/work-product-component/SeismicTraceData.1.5.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.5.0.json](../../Authoring/work-product-component/SeismicTraceData.1.5.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.5.0.json](../../Generated/work-product-component/SeismicTraceData.1.5.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicTraceData.1.5.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/SeismicTraceData.1.5.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicTraceData.1.5.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/SeismicTraceData.1.5.0.json)
 * Link to &rarr; [Example Record SeismicTraceData.1.5.0.json](../../Examples/work-product-component/SeismicTraceData.1.5.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

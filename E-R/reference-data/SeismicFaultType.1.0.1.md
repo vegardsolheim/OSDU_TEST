@@ -16,7 +16,7 @@ The geological type of fault that creates a seismic reflection.
 * **Migration Guide (M17)** [`osdu:wks:reference-data--SeismicFaultType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicFaultType:1.0.1`](../../Guides/MigrationGuides/M17/SeismicFaultType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicFaultType.1.0.1.json](../../Authoring/reference-data/SeismicFaultType.1.0.1.json)
 * Link to &rarr; [Generated Schema SeismicFaultType.1.0.1.json](../../Generated/reference-data/SeismicFaultType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicFaultType.1.0.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicFaultType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicFaultType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicFaultType.1.0.1.json)
 * Link to &rarr; [Example Record SeismicFaultType.1.0.1.json](../../Examples/reference-data/SeismicFaultType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

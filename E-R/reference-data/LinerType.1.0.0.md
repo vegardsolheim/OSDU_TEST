@@ -14,7 +14,7 @@ This reference table describes the type of liner used in the borehole. For examp
 * Reference value workbook [LinerType.1.xlsx](../../ReferenceValues/Published/LinerType.1.xlsx)
 * Link to &rarr; [Authoring Schema LinerType.1.0.0.json](../../Authoring/reference-data/LinerType.1.0.0.json)
 * Link to &rarr; [Generated Schema LinerType.1.0.0.json](../../Generated/reference-data/LinerType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource LinerType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/LinerType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource LinerType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/LinerType.1.0.0.json)
 * Link to &rarr; [Example Record LinerType.1.0.0.json](../../Examples/reference-data/LinerType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

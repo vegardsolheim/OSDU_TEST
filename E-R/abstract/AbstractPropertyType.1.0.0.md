@@ -9,10 +9,10 @@ A nested object holding the relationship to a PropertyType by id (uuid) and a de
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractPropertyType:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M8, tag v0.11.0
-* Link to &rarr; Proposal workbook [AbstractPropertyType.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractPropertyType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractPropertyType.1.0.0.xlsx](../../Proposals/abstract/AbstractPropertyType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractPropertyType.1.0.0.json](../../Authoring/abstract/AbstractPropertyType.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractPropertyType.1.0.0.json](../../Generated/abstract/AbstractPropertyType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractPropertyType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractPropertyType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractPropertyType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractPropertyType.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

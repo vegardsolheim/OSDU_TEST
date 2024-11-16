@@ -11,7 +11,7 @@ An auto-generated placeholder schema representing dataset group-type records in 
 * First deployed with milestone Initial R3, tag v0.5.0
 * Link to &rarr; [Authoring Schema GenericDataset.1.0.0.json](../../Authoring/manifest/GenericDataset.1.0.0.json)
 * Link to &rarr; [Generated Schema GenericDataset.1.0.0.json](../../Generated/manifest/GenericDataset.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource GenericDataset.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/manifest/GenericDataset.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GenericDataset.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/manifest/GenericDataset.1.0.0.json)
 * Link to &rarr; [Example Record GenericDataset.1.0.0.json](../../Examples/manifest/GenericDataset.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

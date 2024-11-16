@@ -12,10 +12,10 @@ Used to describe the type of activity on TubularAssembly, such as RunActivity, P
 * Governance Authorities: None
 * Reference value type, governance model: OPEN
 * Reference value workbook [TubularAssemblyActivityType.1.xlsx](../../ReferenceValues/Published/TubularAssemblyActivityType.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-TubularAssemblyActivityType.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-TubularAssemblyActivityType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-TubularAssemblyActivityType.1.0.0.xlsx](../../Proposals/reference-data/schema-TubularAssemblyActivityType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularAssemblyActivityType.1.0.0.json](../../Authoring/reference-data/TubularAssemblyActivityType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularAssemblyActivityType.1.0.0.json](../../Generated/reference-data/TubularAssemblyActivityType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource TubularAssemblyActivityType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/TubularAssemblyActivityType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TubularAssemblyActivityType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/TubularAssemblyActivityType.1.0.0.json)
 * Link to &rarr; [Example Record TubularAssemblyActivityType.1.0.0.json](../../Examples/reference-data/TubularAssemblyActivityType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

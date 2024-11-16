@@ -9,10 +9,10 @@ One LabelType, e.g., GeoLabelType, associated with a value. The value type (numb
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractLabelAndValue:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M23.0, tag v0.26.0
-* Link to &rarr; Proposal workbook [AbstractLabelAndValue.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractLabelAndValue.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractLabelAndValue.1.0.0.xlsx](../../Proposals/abstract/AbstractLabelAndValue.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractLabelAndValue.1.0.0.json](../../Authoring/abstract/AbstractLabelAndValue.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractLabelAndValue.1.0.0.json](../../Generated/abstract/AbstractLabelAndValue.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractLabelAndValue.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractLabelAndValue.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractLabelAndValue.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractLabelAndValue.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: GeoLabelSet Usage](../../Examples/WorkedExamples/ReservoirManagement/GeoLabels/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

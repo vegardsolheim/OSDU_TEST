@@ -10,10 +10,10 @@ A significant occurrence in the life of a facility, which often changes its stat
 * Schema status: PUBLISHED
 * First deployed with milestone M15, tag v0.18.1
 * **Migration Guide (M15)** [`osdu:wks:AbstractFacilityEvent:1.0.0` &rarr; `osdu:wks:AbstractFacilityEvent:1.1.0`](../../Guides/MigrationGuides/M15/AbstractFacilityEvent.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractFacilityEvent.1.1.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractFacilityEvent.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractFacilityEvent.1.1.0.xlsx](../../Proposals/abstract/AbstractFacilityEvent.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFacilityEvent.1.1.0.json](../../Authoring/abstract/AbstractFacilityEvent.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilityEvent.1.1.0.json](../../Generated/abstract/AbstractFacilityEvent.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractFacilityEvent.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFacilityEvent.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractFacilityEvent.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFacilityEvent.1.1.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

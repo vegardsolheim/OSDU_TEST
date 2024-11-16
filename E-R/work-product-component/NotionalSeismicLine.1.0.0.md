@@ -15,7 +15,7 @@ The set of geometries comprising a full seismic transect (referenced through par
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--NotionalSeismicLine:1.0.0` &rarr; `osdu:wks:work-product-component--NotionalSeismicLine:1.1.0`](../../Guides/MigrationGuides/M17/NotionalSeismicLine.1.0.0.md)
 * Link to &rarr; [Authoring Schema NotionalSeismicLine.1.0.0.json](../../Authoring/work-product-component/NotionalSeismicLine.1.0.0.json)
 * Link to &rarr; [Generated Schema NotionalSeismicLine.1.0.0.json](../../Generated/work-product-component/NotionalSeismicLine.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource NotionalSeismicLine.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/NotionalSeismicLine.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource NotionalSeismicLine.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/NotionalSeismicLine.1.0.0.json)
 * Link to &rarr; [Example Record NotionalSeismicLine.1.0.0.json](../../Examples/work-product-component/NotionalSeismicLine.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

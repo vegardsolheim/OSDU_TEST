@@ -13,7 +13,7 @@ Generic quality metric schema fragment containing the universal properties for d
 * **Migration Guide (M12)** [`osdu:wks:AbstractQualityMetric:1.0.0` &rarr; `osdu:wks:AbstractQualityMetric:1.1.0`](../../Guides/MigrationGuides/M12/AbstractQualityMetric.1.0.0.md)
 * Link to &rarr; [Authoring Schema AbstractQualityMetric.1.0.0.json](../../Authoring/abstract/AbstractQualityMetric.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractQualityMetric.1.0.0.json](../../Generated/abstract/AbstractQualityMetric.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractQualityMetric.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractQualityMetric.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractQualityMetric.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractQualityMetric.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

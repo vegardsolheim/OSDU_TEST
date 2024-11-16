@@ -9,10 +9,10 @@ The OSDU standard content schema for seismic trace navigation, typically for pos
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:content--SeismicTraceNavigation:1.0.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M21, tag v0.24.1
-* Link to &rarr; Proposal workbook [SeismicTraceNavigation.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/content/SeismicTraceNavigation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [SeismicTraceNavigation.1.0.0.xlsx](../../Proposals/content/SeismicTraceNavigation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicTraceNavigation.1.0.0.json](../../Authoring/content/SeismicTraceNavigation.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceNavigation.1.0.0.json](../../Generated/content/SeismicTraceNavigation.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicTraceNavigation.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/content/SeismicTraceNavigation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicTraceNavigation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/content/SeismicTraceNavigation.1.0.0.json)
 * Link to &rarr; [Example Record SeismicTraceNavigation.1.0.0.json](../../Examples/content/SeismicTraceNavigation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Seismic Line Geometry 'Content'](../../Examples/WorkedExamples/Seismic2DLineNavigation/README.md)
 

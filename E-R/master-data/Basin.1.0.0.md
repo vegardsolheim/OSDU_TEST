@@ -14,7 +14,7 @@ A natural geographic area covering a single depositional system.
 * **Migration Guide (M19)** [`osdu:wks:master-data--Basin:1.0.0` &rarr; `osdu:wks:master-data--Basin:1.1.0`](../../Guides/MigrationGuides/M19/master-data--Basin.1.0.0.md)
 * Link to &rarr; [Authoring Schema Basin.1.0.0.json](../../Authoring/master-data/Basin.1.0.0.json)
 * Link to &rarr; [Generated Schema Basin.1.0.0.json](../../Generated/master-data/Basin.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource Basin.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/Basin.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource Basin.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Basin.1.0.0.json)
 * Link to &rarr; [Example Record Basin.1.0.0.json](../../Examples/master-data/Basin.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

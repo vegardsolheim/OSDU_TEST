@@ -15,7 +15,7 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 * **Migration Guide (M15)** [`osdu:wks:reference-data--SeismicEnergySourceType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`](../../Guides/MigrationGuides/M15/SeismicEnergySourceType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicEnergySourceType.1.0.0.json](../../Authoring/reference-data/SeismicEnergySourceType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicEnergySourceType.1.0.0.json](../../Generated/reference-data/SeismicEnergySourceType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicEnergySourceType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicEnergySourceType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicEnergySourceType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicEnergySourceType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicEnergySourceType.1.0.0.json](../../Examples/reference-data/SeismicEnergySourceType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

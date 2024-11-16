@@ -13,7 +13,7 @@ The shared properties for a bin grid.
 * **Migration Guide (M15)** [`osdu:wks:AbstractBinGrid:1.0.0` &rarr; `osdu:wks:AbstractBinGrid:1.1.0`](../../Guides/MigrationGuides/M15/AbstractBinGrid.1.0.0.md)
 * Link to &rarr; [Authoring Schema AbstractBinGrid.1.0.0.json](../../Authoring/abstract/AbstractBinGrid.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractBinGrid.1.0.0.json](../../Generated/abstract/AbstractBinGrid.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractBinGrid.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractBinGrid.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractBinGrid.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractBinGrid.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

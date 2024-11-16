@@ -11,10 +11,10 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:master-data--Coring:1.0.0` &rarr; `osdu:wks:master-data--Coring:1.1.0`](../../Guides/MigrationGuides/M19/master-data--Coring.1.0.0.md)
-* Link to &rarr; Proposal workbook [Coring.1.1.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/Coring.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [Coring.1.1.0.xlsx](../../Proposals/master-data/Coring.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Coring.1.1.0.json](../../Authoring/master-data/Coring.1.1.0.json)
 * Link to &rarr; [Generated Schema Coring.1.1.0.json](../../Generated/master-data/Coring.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource Coring.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/Coring.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource Coring.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/Coring.1.1.0.json)
 * Link to &rarr; [Example Record Coring.1.1.0.ConventionalCoring.json](../../Examples/master-data/Coring.1.1.0.ConventionalCoring.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to &rarr; [Example Record Coring.1.1.0.SidewallCoring.json](../../Examples/master-data/Coring.1.1.0.SidewallCoring.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)

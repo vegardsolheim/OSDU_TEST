@@ -14,7 +14,7 @@ Used to describe the type of features.
 * Reference value workbook [FeatureType.1.xlsx](../../ReferenceValues/Published/FeatureType.1.xlsx)
 * Link to &rarr; [Authoring Schema FeatureType.1.0.0.json](../../Authoring/reference-data/FeatureType.1.0.0.json)
 * Link to &rarr; [Generated Schema FeatureType.1.0.0.json](../../Generated/reference-data/FeatureType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource FeatureType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/FeatureType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource FeatureType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/FeatureType.1.0.0.json)
 * Link to &rarr; [Example Record FeatureType.1.0.0.json](../../Examples/reference-data/FeatureType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

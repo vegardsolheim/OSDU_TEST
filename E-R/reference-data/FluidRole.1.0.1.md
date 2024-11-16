@@ -13,10 +13,10 @@ DEPRECATED: Superseded by reference-data--WellFluidRole: Purpose the fluid will 
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [FluidRole.1.xlsx](../../ReferenceValues/Published/FluidRole.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-FluidRole.1.0.1.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-FluidRole.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-FluidRole.1.0.1.xlsx](../../Proposals/reference-data/schema-FluidRole.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FluidRole.1.0.1.json](../../Authoring/reference-data/FluidRole.1.0.1.json)
 * Link to &rarr; [Generated Schema FluidRole.1.0.1.json](../../Generated/reference-data/FluidRole.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource FluidRole.1.0.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/FluidRole.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource FluidRole.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/FluidRole.1.0.1.json)
 * Link to &rarr; [Example Record FluidRole.1.0.1.json](../../Examples/reference-data/FluidRole.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

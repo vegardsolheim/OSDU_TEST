@@ -9,10 +9,10 @@ The group of properties shared by all different kinds of representations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractRepresentation:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M10, tag v0.13.0
-* Link to &rarr; Proposal workbook [AbstractRepresentation.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractRepresentation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractRepresentation.1.0.0.xlsx](../../Proposals/abstract/AbstractRepresentation.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractRepresentation.1.0.0.json](../../Authoring/abstract/AbstractRepresentation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractRepresentation.1.0.0.json](../../Generated/abstract/AbstractRepresentation.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractRepresentation.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractRepresentation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractRepresentation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractRepresentation.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

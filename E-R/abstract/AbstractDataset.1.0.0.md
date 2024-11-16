@@ -11,10 +11,10 @@ Schema fragment holding properties common for all datasets.
 * First deployed with milestone Initial R3, tag v0.5.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractDataset:1.0.1`](AbstractDataset.1.0.1.md)
 * **Migration Guide (M23.1)** [`osdu:wks:AbstractDataset:1.0.0` &rarr; `osdu:wks:AbstractDataset:1.0.1`](../../Guides/MigrationGuides/M23.1/abstract--AbstractDataset.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractDataset.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractDataset.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractDataset.1.0.0.xlsx](../../Proposals/abstract/AbstractDataset.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractDataset.1.0.0.json](../../Authoring/abstract/AbstractDataset.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractDataset.1.0.0.json](../../Generated/abstract/AbstractDataset.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractDataset.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractDataset.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractDataset.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractDataset.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

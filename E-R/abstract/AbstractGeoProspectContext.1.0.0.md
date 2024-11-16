@@ -9,10 +9,10 @@ A single, typed Prospect entity reference, which is 'abstracted' to AbstractGeoC
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoProspectContext:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone Initial R3, tag v0.5.0
-* Link to &rarr; Proposal workbook [AbstractGeoProspectContext.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractGeoProspectContext.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractGeoProspectContext.1.0.0.xlsx](../../Proposals/abstract/AbstractGeoProspectContext.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGeoProspectContext.1.0.0.json](../../Authoring/abstract/AbstractGeoProspectContext.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeoProspectContext.1.0.0.json](../../Generated/abstract/AbstractGeoProspectContext.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractGeoProspectContext.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractGeoProspectContext.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractGeoProspectContext.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractGeoProspectContext.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -14,7 +14,7 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 * Reference value workbook [TubularAssemblyStatusType.1.xlsx](../../ReferenceValues/Published/TubularAssemblyStatusType.1.xlsx)
 * Link to &rarr; [Authoring Schema TubularAssemblyStatusType.1.0.0.json](../../Authoring/reference-data/TubularAssemblyStatusType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularAssemblyStatusType.1.0.0.json](../../Generated/reference-data/TubularAssemblyStatusType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource TubularAssemblyStatusType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/TubularAssemblyStatusType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TubularAssemblyStatusType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/TubularAssemblyStatusType.1.0.0.json)
 * Link to &rarr; [Example Record TubularAssemblyStatusType.1.0.0.json](../../Examples/reference-data/TubularAssemblyStatusType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

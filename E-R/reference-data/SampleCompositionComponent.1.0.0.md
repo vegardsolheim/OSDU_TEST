@@ -12,10 +12,10 @@ The list of sample components that make up a sample.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleCompositionComponent.1.xlsx](../../ReferenceValues/Published/SampleCompositionComponent.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-SampleCompositionComponent.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-SampleCompositionComponent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-SampleCompositionComponent.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleCompositionComponent.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleCompositionComponent.1.0.0.json](../../Authoring/reference-data/SampleCompositionComponent.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleCompositionComponent.1.0.0.json](../../Generated/reference-data/SampleCompositionComponent.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource SampleCompositionComponent.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/SampleCompositionComponent.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SampleCompositionComponent.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SampleCompositionComponent.1.0.0.json)
 * Link to &rarr; [Example Record SampleCompositionComponent.1.0.0.json](../../Examples/reference-data/SampleCompositionComponent.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

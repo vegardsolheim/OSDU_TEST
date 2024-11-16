@@ -14,10 +14,10 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * **Superseded by** &rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](QualityDataRuleSet.2.0.1.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0` &rarr; `osdu:wks:reference-data--QualityDataRuleSet:2.0.1`](../../Guides/MigrationGuides/M19/reference-data--QualityDataRuleSet.2.0.0.md)
 * **Migration Guide (M12)** [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0` &rarr; `osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](../../Guides/MigrationGuides/M12/QualityDataRuleSet.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-QualityDataRuleSet.2.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-QualityDataRuleSet.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-QualityDataRuleSet.2.0.0.xlsx](../../Proposals/reference-data/schema-QualityDataRuleSet.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema QualityDataRuleSet.2.0.0.json](../../Authoring/reference-data/QualityDataRuleSet.2.0.0.json)
 * Link to &rarr; [Generated Schema QualityDataRuleSet.2.0.0.json](../../Generated/reference-data/QualityDataRuleSet.2.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource QualityDataRuleSet.2.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/QualityDataRuleSet.2.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource QualityDataRuleSet.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/QualityDataRuleSet.2.0.0.json)
 * Link to &rarr; [Example Record QualityDataRuleSet.2.0.0.json](../../Examples/reference-data/QualityDataRuleSet.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

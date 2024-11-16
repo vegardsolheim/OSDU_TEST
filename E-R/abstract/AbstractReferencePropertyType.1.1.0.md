@@ -12,10 +12,10 @@ The purpose of this schema is best understood in the context of a columnar datas
 * **Superseded by** &rarr; [`osdu:wks:AbstractReferencePropertyType:1.2.0`](AbstractReferencePropertyType.1.2.0.md)
 * **Migration Guide (M19)** [`osdu:wks:AbstractReferencePropertyType:1.1.0` &rarr; `osdu:wks:AbstractReferencePropertyType:1.2.0`](../../Guides/MigrationGuides/M19/abstract--AbstractReferencePropertyType.1.1.0.md)
 * **Migration Guide (M7)** [`osdu:wks:AbstractReferencePropertyType:1.0.0` &rarr; `osdu:wks:AbstractReferencePropertyType:1.1.0`](../../Guides/MigrationGuides/M07/AbstractReferencePropertyType.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractReferencePropertyType.1.1.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractReferencePropertyType.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractReferencePropertyType.1.1.0.xlsx](../../Proposals/abstract/AbstractReferencePropertyType.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractReferencePropertyType.1.1.0.json](../../Authoring/abstract/AbstractReferencePropertyType.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractReferencePropertyType.1.1.0.json](../../Generated/abstract/AbstractReferencePropertyType.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractReferencePropertyType.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractReferencePropertyType.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractReferencePropertyType.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractReferencePropertyType.1.1.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

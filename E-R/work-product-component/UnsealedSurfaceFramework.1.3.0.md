@@ -13,10 +13,10 @@ Unsealed structural model representations associated to geometric elements such 
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1`](UnsealedSurfaceFramework.1.3.1.md)
 * **Migration Guide (M24.2)** [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0` &rarr; `osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.1`](../../Guides/MigrationGuides/M24.2/work-product-component--UnsealedSurfaceFramework.1.3.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.2.0` &rarr; `osdu:wks:work-product-component--UnsealedSurfaceFramework:1.3.0`](../../Guides/MigrationGuides/M19/work-product-component--UnsealedSurfaceFramework.1.2.0.md)
-* Link to &rarr; Proposal workbook [UnsealedSurfaceFramework.1.3.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/UnsealedSurfaceFramework.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [UnsealedSurfaceFramework.1.3.0.xlsx](../../Proposals/work-product-component/UnsealedSurfaceFramework.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema UnsealedSurfaceFramework.1.3.0.json](../../Authoring/work-product-component/UnsealedSurfaceFramework.1.3.0.json)
 * Link to &rarr; [Generated Schema UnsealedSurfaceFramework.1.3.0.json](../../Generated/work-product-component/UnsealedSurfaceFramework.1.3.0.json)
-* Link to &rarr; [Community Schema Registration Resource UnsealedSurfaceFramework.1.3.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/UnsealedSurfaceFramework.1.3.0.json)
+* Link to &rarr; [Community Schema Registration Resource UnsealedSurfaceFramework.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/UnsealedSurfaceFramework.1.3.0.json)
 * Link to &rarr; [Example Record UnsealedSurfaceFramework.1.3.0.json](../../Examples/work-product-component/UnsealedSurfaceFramework.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

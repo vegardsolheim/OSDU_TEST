@@ -13,10 +13,10 @@ A seismic acquisition project is a type of business project that deploys resourc
 * **Superseded by** &rarr; [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0`](SeismicAcquisitionSurvey.1.4.0.md)
 * **Migration Guide (M19)** [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0` &rarr; `osdu:wks:master-data--SeismicAcquisitionSurvey:1.4.0`](../../Guides/MigrationGuides/M19/master-data--SeismicAcquisitionSurvey.1.3.0.md)
 * **Migration Guide (M17)** [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0` &rarr; `osdu:wks:master-data--SeismicAcquisitionSurvey:1.3.0`](../../Guides/MigrationGuides/M17/SeismicAcquisitionSurvey.1.2.0.md)
-* Link to &rarr; Proposal workbook [SeismicAcquisitionSurvey.1.3.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/SeismicAcquisitionSurvey.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [SeismicAcquisitionSurvey.1.3.0.xlsx](../../Proposals/master-data/SeismicAcquisitionSurvey.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicAcquisitionSurvey.1.3.0.json](../../Authoring/master-data/SeismicAcquisitionSurvey.1.3.0.json)
 * Link to &rarr; [Generated Schema SeismicAcquisitionSurvey.1.3.0.json](../../Generated/master-data/SeismicAcquisitionSurvey.1.3.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicAcquisitionSurvey.1.3.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/SeismicAcquisitionSurvey.1.3.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicAcquisitionSurvey.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/SeismicAcquisitionSurvey.1.3.0.json)
 * Link to &rarr; [Example Record SeismicAcquisitionSurvey.1.3.0.json](../../Examples/master-data/SeismicAcquisitionSurvey.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

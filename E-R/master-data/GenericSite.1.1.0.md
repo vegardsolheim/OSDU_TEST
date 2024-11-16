@@ -11,10 +11,10 @@ A location of interest classified by a site type, for example an outcrop, where 
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
 * **Migration Guide (M24.2)** [`osdu:wks:master-data--GenericSite:1.0.0` &rarr; `osdu:wks:master-data--GenericSite:1.1.0`](../../Guides/MigrationGuides/M24.2/master-data--GenericSite.1.0.0.md)
-* Link to &rarr; Proposal workbook [GenericSite.1.1.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/GenericSite.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [GenericSite.1.1.0.xlsx](../../Proposals/master-data/GenericSite.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GenericSite.1.1.0.json](../../Authoring/master-data/GenericSite.1.1.0.json)
 * Link to &rarr; [Generated Schema GenericSite.1.1.0.json](../../Generated/master-data/GenericSite.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource GenericSite.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/GenericSite.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource GenericSite.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/GenericSite.1.1.0.json)
 * Link to &rarr; [Example Record GenericSite.1.1.0.json](../../Examples/master-data/GenericSite.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

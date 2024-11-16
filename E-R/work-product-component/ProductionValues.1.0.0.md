@@ -12,10 +12,10 @@ The result of activities or events that result in production metric values, the 
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--ProductionValues:1.1.0`](ProductionValues.1.1.0.md)
 * **Migration Guide (M24.2)** [`osdu:wks:work-product-component--ProductionValues:1.0.0` &rarr; `osdu:wks:work-product-component--ProductionValues:1.1.0`](../../Guides/MigrationGuides/M24.2/work-product-component--ProductionValues.1.0.0.md)
-* Link to &rarr; Proposal workbook [ProductionValues.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/ProductionValues.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [ProductionValues.1.0.0.xlsx](../../Proposals/work-product-component/ProductionValues.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ProductionValues.1.0.0.json](../../Authoring/work-product-component/ProductionValues.1.0.0.json)
 * Link to &rarr; [Generated Schema ProductionValues.1.0.0.json](../../Generated/work-product-component/ProductionValues.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ProductionValues.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ProductionValues.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ProductionValues.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/ProductionValues.1.0.0.json)
 * Link to &rarr; [Example Record ProductionValues.1.0.0.json](../../Examples/work-product-component/ProductionValues.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

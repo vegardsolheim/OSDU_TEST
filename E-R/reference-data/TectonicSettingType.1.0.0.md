@@ -14,7 +14,7 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 * Reference value workbook [TectonicSettingType.1.xlsx](../../ReferenceValues/Published/TectonicSettingType.1.xlsx)
 * Link to &rarr; [Authoring Schema TectonicSettingType.1.0.0.json](../../Authoring/reference-data/TectonicSettingType.1.0.0.json)
 * Link to &rarr; [Generated Schema TectonicSettingType.1.0.0.json](../../Generated/reference-data/TectonicSettingType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource TectonicSettingType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/TectonicSettingType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TectonicSettingType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/TectonicSettingType.1.0.0.json)
 * Link to &rarr; [Example Record TectonicSettingType.1.0.0.json](../../Examples/reference-data/TectonicSettingType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

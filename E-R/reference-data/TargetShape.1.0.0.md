@@ -13,10 +13,10 @@ Target shape such as point, rectangular etc.
 * Reference value type, governance model: OPEN
 * Reference value workbook [TargetShape.1.xlsx](../../ReferenceValues/Published/TargetShape.1.xlsx)
 * **Migration Guide (M25.2)** [`osdu:wks:reference-data--TargetShape:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--TargetShape.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-TargetShape.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-TargetShape.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-TargetShape.1.0.0.xlsx](../../Proposals/reference-data/schema-TargetShape.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TargetShape.1.0.0.json](../../Authoring/reference-data/TargetShape.1.0.0.json)
 * Link to &rarr; [Generated Schema TargetShape.1.0.0.json](../../Generated/reference-data/TargetShape.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource TargetShape.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/TargetShape.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TargetShape.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/TargetShape.1.0.0.json)
 * Link to &rarr; [Example Record TargetShape.1.0.0.json](../../Examples/reference-data/TargetShape.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -13,10 +13,10 @@ FacetRole: Additional context about the nature of a property type. The purpose o
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacet:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M10, tag v0.13.0
-* Link to &rarr; Proposal workbook [AbstractFacet.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractFacet.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractFacet.1.0.0.xlsx](../../Proposals/abstract/AbstractFacet.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFacet.1.0.0.json](../../Authoring/abstract/AbstractFacet.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacet.1.0.0.json](../../Generated/abstract/AbstractFacet.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractFacet.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFacet.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractFacet.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFacet.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

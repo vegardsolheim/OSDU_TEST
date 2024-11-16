@@ -12,10 +12,10 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [WellLogSamplingDomainType.1.xlsx](../../ReferenceValues/Published/WellLogSamplingDomainType.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-WellLogSamplingDomainType.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-WellLogSamplingDomainType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-WellLogSamplingDomainType.1.0.0.xlsx](../../Proposals/reference-data/schema-WellLogSamplingDomainType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellLogSamplingDomainType.1.0.0.json](../../Authoring/reference-data/WellLogSamplingDomainType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogSamplingDomainType.1.0.0.json](../../Generated/reference-data/WellLogSamplingDomainType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellLogSamplingDomainType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellLogSamplingDomainType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellLogSamplingDomainType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellLogSamplingDomainType.1.0.0.json)
 * Link to &rarr; [Example Record WellLogSamplingDomainType.1.0.0.json](../../Examples/reference-data/WellLogSamplingDomainType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
 

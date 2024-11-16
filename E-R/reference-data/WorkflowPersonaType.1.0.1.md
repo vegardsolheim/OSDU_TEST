@@ -13,10 +13,10 @@ Name of the role or personas that the record is technical assurance value is val
 * Reference value type, governance model: OPEN
 * Reference value workbook [WorkflowPersonaType.1.xlsx](../../ReferenceValues/Published/WorkflowPersonaType.1.xlsx)
 * **Migration Guide (M17)** [`osdu:wks:reference-data--WorkflowPersonaType:1.0.0` &rarr; `osdu:wks:reference-data--WorkflowPersonaType:1.0.1`](../../Guides/MigrationGuides/M17/WorkflowPersonaType.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-WorkflowPersonaType.1.0.1.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-WorkflowPersonaType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-WorkflowPersonaType.1.0.1.xlsx](../../Proposals/reference-data/schema-WorkflowPersonaType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WorkflowPersonaType.1.0.1.json](../../Authoring/reference-data/WorkflowPersonaType.1.0.1.json)
 * Link to &rarr; [Generated Schema WorkflowPersonaType.1.0.1.json](../../Generated/reference-data/WorkflowPersonaType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource WorkflowPersonaType.1.0.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/WorkflowPersonaType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource WorkflowPersonaType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WorkflowPersonaType.1.0.1.json)
 * Link to &rarr; [Example Record WorkflowPersonaType.1.0.1.json](../../Examples/reference-data/WorkflowPersonaType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

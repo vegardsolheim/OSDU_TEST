@@ -9,10 +9,10 @@ A single, typed geo-political entity reference, which is 'abstracted' to Abstrac
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoPoliticalContext:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone Initial R3, tag v0.5.0
-* Link to &rarr; Proposal workbook [AbstractGeoPoliticalContext.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractGeoPoliticalContext.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractGeoPoliticalContext.1.0.0.xlsx](../../Proposals/abstract/AbstractGeoPoliticalContext.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGeoPoliticalContext.1.0.0.json](../../Authoring/abstract/AbstractGeoPoliticalContext.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeoPoliticalContext.1.0.0.json](../../Generated/abstract/AbstractGeoPoliticalContext.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractGeoPoliticalContext.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractGeoPoliticalContext.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractGeoPoliticalContext.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractGeoPoliticalContext.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

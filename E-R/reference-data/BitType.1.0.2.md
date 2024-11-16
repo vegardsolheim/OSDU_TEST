@@ -13,10 +13,10 @@ The general type of drilling bit used to create a wellbore interval.
 * Reference value type, governance model: OPEN
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--BitType:1.0.2`](../../Guides/MigrationGuides/M23.0/reference-data--BitType.1.0.2.md)
 * **Migration Guide (M22)** [`osdu:wks:reference-data--BitType:1.0.1` &rarr; `osdu:wks:reference-data--BitType:1.0.2`](../../Guides/MigrationGuides/M22/reference-data--BitType.1.0.1.md)
-* Link to &rarr; Proposal workbook [schema-BitType.1.0.2.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-BitType.1.0.2.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-BitType.1.0.2.xlsx](../../Proposals/reference-data/schema-BitType.1.0.2.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BitType.1.0.2.json](../../Authoring/reference-data/BitType.1.0.2.json)
 * Link to &rarr; [Generated Schema BitType.1.0.2.json](../../Generated/reference-data/BitType.1.0.2.json)
-* Link to &rarr; [Community Schema Registration Resource BitType.1.0.2.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/BitType.1.0.2.json)
+* Link to &rarr; [Community Schema Registration Resource BitType.1.0.2.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/BitType.1.0.2.json)
 * Link to &rarr; [Example Record BitType.1.0.2.json](../../Examples/reference-data/BitType.1.0.2.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

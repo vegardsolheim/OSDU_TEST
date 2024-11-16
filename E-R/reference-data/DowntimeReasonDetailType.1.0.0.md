@@ -12,10 +12,10 @@ Identifies the "Why" condition of the downtime event; i.e. why did it occur? The
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [DowntimeReasonDetailType.1.xlsx](../../ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-DowntimeReasonDetailType.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-DowntimeReasonDetailType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-DowntimeReasonDetailType.1.0.0.xlsx](../../Proposals/reference-data/schema-DowntimeReasonDetailType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DowntimeReasonDetailType.1.0.0.json](../../Authoring/reference-data/DowntimeReasonDetailType.1.0.0.json)
 * Link to &rarr; [Generated Schema DowntimeReasonDetailType.1.0.0.json](../../Generated/reference-data/DowntimeReasonDetailType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource DowntimeReasonDetailType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/DowntimeReasonDetailType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DowntimeReasonDetailType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/DowntimeReasonDetailType.1.0.0.json)
 * Link to &rarr; [Example Record DowntimeReasonDetailType.1.0.0.json](../../Examples/reference-data/DowntimeReasonDetailType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -12,10 +12,10 @@ The time period covered by a production value record. Examples include Day, Mont
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReportingPeriod.1.xlsx](../../ReferenceValues/Authoring/ReportingPeriod.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-ReportingPeriod.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-ReportingPeriod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-ReportingPeriod.1.0.0.xlsx](../../Proposals/reference-data/schema-ReportingPeriod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReportingPeriod.1.0.0.json](../../Authoring/reference-data/ReportingPeriod.1.0.0.json)
 * Link to &rarr; [Generated Schema ReportingPeriod.1.0.0.json](../../Generated/reference-data/ReportingPeriod.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ReportingPeriod.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReportingPeriod.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ReportingPeriod.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReportingPeriod.1.0.0.json)
 * Link to &rarr; [Example Record ReportingPeriod.1.0.0.json](../../Examples/reference-data/ReportingPeriod.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

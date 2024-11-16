@@ -13,7 +13,7 @@ A geographic object which can be described by a set of points.
 * **Migration Guide (M12)** [`osdu:wks:AbstractSpatialLocation:1.0.0` &rarr; `osdu:wks:AbstractSpatialLocation:1.1.0`](../../Guides/MigrationGuides/M12/AbstractSpatialLocation.1.0.0.md)
 * Link to &rarr; [Authoring Schema AbstractSpatialLocation.1.0.0.json](../../Authoring/abstract/AbstractSpatialLocation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSpatialLocation.1.0.0.json](../../Generated/abstract/AbstractSpatialLocation.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractSpatialLocation.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractSpatialLocation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractSpatialLocation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractSpatialLocation.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Generic Geometries](../../Examples/WorkedExamples/GenericGeometries/README.md)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 
