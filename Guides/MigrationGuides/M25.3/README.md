@@ -4,6 +4,31 @@
 
 # Milestone M25.3 Migration
 
+## abstract Group Type
+
+* [Migration from osdu:wks:AbstractGenericReservoirUnit:1.1.0 &rarr; osdu:wks:AbstractGenericReservoirUnit:2.0.0](abstract--AbstractGenericReservoirUnit.1.1.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
+## master-data Group Type
+
+* [Migration from osdu:wks:master-data--Reservoir:1.2.0 &rarr; osdu:wks:master-data--Reservoir:2.0.0](master-data--Reservoir.1.2.0.md)
+* [Migration from osdu:wks:master-data--ReservoirSegment:1.2.0 &rarr; osdu:wks:master-data--ReservoirSegment:2.0.0](master-data--ReservoirSegment.1.2.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
+## reference-data Group Type
+
+* [Migration from osdu:wks:reference-data--ReservoirStatusType:1.0.0 &rarr; osdu:wks:reference-data--ReservoirStatusType:1.0.1](reference-data--ReservoirStatusType.1.0.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ---
 
 # Links
