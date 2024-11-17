@@ -10,7 +10,7 @@ This abstract entity gathers all the properties universally required to describe
 * Schema status: PUBLISHED
 * First deployed with milestone M21, tag v0.24.1
 * **Superseded by** &rarr; [`osdu:wks:AbstractGenericReservoirUnit:2.0.0`](AbstractGenericReservoirUnit.2.0.0.md)
-* **Migration Guide (M25.2)** [`osdu:wks:AbstractGenericReservoirUnit:1.1.0` &rarr; `osdu:wks:AbstractGenericReservoirUnit:2.0.0`](../../Guides/MigrationGuides/M25.2/abstract--AbstractGenericReservoirUnit.1.1.0.md)
+* **Migration Guide (M25.3)** [`osdu:wks:AbstractGenericReservoirUnit:1.1.0` &rarr; `osdu:wks:AbstractGenericReservoirUnit:2.0.0`](../../Guides/MigrationGuides/M25.3/abstract--AbstractGenericReservoirUnit.1.1.0.md)
 * **Migration Guide (M21)** [`osdu:wks:AbstractGenericReservoirUnit:1.0.0` &rarr; `osdu:wks:AbstractGenericReservoirUnit:1.1.0`](../../Guides/MigrationGuides/M21/abstract--AbstractGenericReservoirUnit.1.0.0.md)
 * Link to &rarr; Proposal workbook [AbstractGenericReservoirUnit.1.1.0.xlsx](../../Proposals/abstract/AbstractGenericReservoirUnit.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGenericReservoirUnit.1.1.0.json](../../Authoring/abstract/AbstractGenericReservoirUnit.1.1.0.json)

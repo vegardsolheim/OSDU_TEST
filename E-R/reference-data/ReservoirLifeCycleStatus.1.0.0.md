@@ -8,7 +8,7 @@
 The Life Cycle Status of the Reservoir or ReservoirSegment, a concept which is typically chronological.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReservoirLifeCycleStatus:1.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M25.2, tag v0.28.2
+* First deployed with milestone M25.3, tag v0.28.3
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirLifeCycleStatus.1.xlsx](../../ReferenceValues/Published/ReservoirLifeCycleStatus.1.xlsx)

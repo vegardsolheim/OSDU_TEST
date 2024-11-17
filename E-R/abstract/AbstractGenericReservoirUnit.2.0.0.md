@@ -8,8 +8,8 @@
 This abstract entity gathers all the properties universally required to describe any kind of reservoir - at multiple levels of granularity (e.g. Reservoir or Reservoir Segment).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGenericReservoirUnit:2.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M25.2, tag v0.28.2
-* **Migration Guide (M25.2)** [`osdu:wks:AbstractGenericReservoirUnit:1.1.0` &rarr; `osdu:wks:AbstractGenericReservoirUnit:2.0.0`](../../Guides/MigrationGuides/M25.2/abstract--AbstractGenericReservoirUnit.1.1.0.md)
+* First deployed with milestone M25.3, tag v0.28.3
+* **Migration Guide (M25.3)** [`osdu:wks:AbstractGenericReservoirUnit:1.1.0` &rarr; `osdu:wks:AbstractGenericReservoirUnit:2.0.0`](../../Guides/MigrationGuides/M25.3/abstract--AbstractGenericReservoirUnit.1.1.0.md)
 * Link to &rarr; Proposal workbook [AbstractGenericReservoirUnit.2.0.0.xlsx](../../Proposals/abstract/AbstractGenericReservoirUnit.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGenericReservoirUnit.2.0.0.json](../../Authoring/abstract/AbstractGenericReservoirUnit.2.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGenericReservoirUnit.2.0.0.json](../../Generated/abstract/AbstractGenericReservoirUnit.2.0.0.json)

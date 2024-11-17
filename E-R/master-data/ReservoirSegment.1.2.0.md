@@ -12,7 +12,7 @@ A comprehensive set of Segments can be built with a PersistedCollection.
 * First deployed with milestone M24.1, tag v0.27.1
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--ReservoirSegment:2.0.0`](ReservoirSegment.2.0.0.md)
-* **Migration Guide (M25.2)** [`osdu:wks:master-data--ReservoirSegment:1.2.0` &rarr; `osdu:wks:master-data--ReservoirSegment:2.0.0`](../../Guides/MigrationGuides/M25.2/master-data--ReservoirSegment.1.2.0.md)
+* **Migration Guide (M25.3)** [`osdu:wks:master-data--ReservoirSegment:1.2.0` &rarr; `osdu:wks:master-data--ReservoirSegment:2.0.0`](../../Guides/MigrationGuides/M25.3/master-data--ReservoirSegment.1.2.0.md)
 * **Migration Guide (M24.1)** [`osdu:wks:master-data--ReservoirSegment:1.1.0` &rarr; `osdu:wks:master-data--ReservoirSegment:1.2.0`](../../Guides/MigrationGuides/M24.1/master-data--ReservoirSegment.1.1.0.md)
 * Link to &rarr; Proposal workbook [ReservoirSegment.1.2.0.xlsx](../../Proposals/master-data/ReservoirSegment.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirSegment.1.2.0.json](../../Authoring/master-data/ReservoirSegment.1.2.0.json)

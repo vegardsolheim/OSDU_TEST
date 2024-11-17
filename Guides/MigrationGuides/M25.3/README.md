@@ -23,7 +23,10 @@
 
 ## reference-data Group Type
 
+* [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * [Migration from osdu:wks:reference-data--ReservoirStatusType:1.0.0 &rarr; osdu:wks:reference-data--ReservoirStatusType:1.0.1](reference-data--ReservoirStatusType.1.0.0.md)
+* [Content change in osdu:wks:reference-data--SchemaUpgradeChain:1.0.0](reference-data--SchemaUpgradeChain.1.0.0.md)
+* [Content change in osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0](reference-data--SchemaUpgradeSpecification.1.0.0.md)
 
 ---
 

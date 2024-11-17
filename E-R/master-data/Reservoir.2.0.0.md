@@ -8,9 +8,9 @@
 A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Reservoir:2.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M25.2, tag v0.28.2
+* First deployed with milestone M25.3, tag v0.28.3
 * Governance Authorities: OSDU
-* **Migration Guide (M25.2)** [`osdu:wks:master-data--Reservoir:1.2.0` &rarr; `osdu:wks:master-data--Reservoir:2.0.0`](../../Guides/MigrationGuides/M25.2/master-data--Reservoir.1.2.0.md)
+* **Migration Guide (M25.3)** [`osdu:wks:master-data--Reservoir:1.2.0` &rarr; `osdu:wks:master-data--Reservoir:2.0.0`](../../Guides/MigrationGuides/M25.3/master-data--Reservoir.1.2.0.md)
 * Link to &rarr; Proposal workbook [Reservoir.2.0.0.xlsx](../../Proposals/master-data/Reservoir.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Reservoir.2.0.0.json](../../Authoring/master-data/Reservoir.2.0.0.json)
 * Link to &rarr; [Generated Schema Reservoir.2.0.0.json](../../Generated/master-data/Reservoir.2.0.0.json)
@@ -270,6 +270,7 @@ A reservoir is a subsurface rock formation which 1) is a volume of porous and pe
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | ReservoirIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | ReservoirIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | ReservoirIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.0.0](WellPressureTestAcquisitionJob.1.0.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

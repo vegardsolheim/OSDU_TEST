@@ -9,9 +9,9 @@ A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone,
 A comprehensive set of Segments can be built with a PersistedCollection.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ReservoirSegment:2.0.0`
 * Schema status: PUBLISHED
-* First deployed with milestone M25.2, tag v0.28.2
+* First deployed with milestone M25.3, tag v0.28.3
 * Governance Authorities: OSDU
-* **Migration Guide (M25.2)** [`osdu:wks:master-data--ReservoirSegment:1.2.0` &rarr; `osdu:wks:master-data--ReservoirSegment:2.0.0`](../../Guides/MigrationGuides/M25.2/master-data--ReservoirSegment.1.2.0.md)
+* **Migration Guide (M25.3)** [`osdu:wks:master-data--ReservoirSegment:1.2.0` &rarr; `osdu:wks:master-data--ReservoirSegment:2.0.0`](../../Guides/MigrationGuides/M25.3/master-data--ReservoirSegment.1.2.0.md)
 * Link to &rarr; Proposal workbook [ReservoirSegment.2.0.0.xlsx](../../Proposals/master-data/ReservoirSegment.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirSegment.2.0.0.json](../../Authoring/master-data/ReservoirSegment.2.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirSegment.2.0.0.json](../../Generated/master-data/ReservoirSegment.2.0.0.json)
@@ -266,6 +266,7 @@ A comprehensive set of Segments can be built with a PersistedCollection.
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | ReservoirSegmentIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.1.0](WellboreOpening.1.1.0.md) | ReservoirSegmentIDs[] | many (as array) |  |
 | Referred to by | [WellboreOpening.1.2.0](WellboreOpening.1.2.0.md) | ReservoirSegmentIDs[] | many (as array) |  |
+| Referred to by | [WellPressureTestAcquisitionJob.1.0.0](WellPressureTestAcquisitionJob.1.0.0.md) | PressureTestsAcquisitionRuns[].PressureTestsAcquisitionStations[].PrognosedReservoirUnitsIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -11,7 +11,7 @@ A reservoir is a subsurface rock formation which 1) is a volume of porous and pe
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--Reservoir:2.0.0`](Reservoir.2.0.0.md)
-* **Migration Guide (M25.2)** [`osdu:wks:master-data--Reservoir:1.2.0` &rarr; `osdu:wks:master-data--Reservoir:2.0.0`](../../Guides/MigrationGuides/M25.2/master-data--Reservoir.1.2.0.md)
+* **Migration Guide (M25.3)** [`osdu:wks:master-data--Reservoir:1.2.0` &rarr; `osdu:wks:master-data--Reservoir:2.0.0`](../../Guides/MigrationGuides/M25.3/master-data--Reservoir.1.2.0.md)
 * **Migration Guide (M22)** [`osdu:wks:master-data--Reservoir:1.1.0` &rarr; `osdu:wks:master-data--Reservoir:1.2.0`](../../Guides/MigrationGuides/M22/master-data--Reservoir.1.1.0.md)
 * Link to &rarr; Proposal workbook [Reservoir.1.2.0.xlsx](../../Proposals/master-data/Reservoir.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Reservoir.1.2.0.json](../../Authoring/master-data/Reservoir.1.2.0.json)
