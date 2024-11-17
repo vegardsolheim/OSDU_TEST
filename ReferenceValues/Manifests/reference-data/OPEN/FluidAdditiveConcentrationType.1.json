@@ -25,8 +25,8 @@
         "Description": "Percent by weight of cement",
         "Code": "%BWOC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcentrationType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Percent by weight of blend",
         "Code": "%BWOB",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcentrationType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Percent by weight of water. Normally only used for Salt. (NaCL).",
         "Code": "%BWOW",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcentrationType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Percent by weight of base fluid",
         "Code": "%BWOBF",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/FluidAdditiveConcentrationType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

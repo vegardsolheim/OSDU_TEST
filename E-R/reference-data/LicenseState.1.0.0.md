@@ -138,10 +138,10 @@ The record's license state. Typical values are: "Proprietary", "Licensed", "Unli
 
 |`id` with prefix `namespace:reference-data--LicenseState:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Licensed|Licensed|Licensed|-|The data usage is under control of a license agreement (owned by other)|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Open|Open|Open|-|The data is under control of an open licensing|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Proprietary|Proprietary|Proprietary|-|The data is owned by the company|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Unlicensed|Unlicensed|Unlicensed|-|The data is public - without any license usage right that apply|Workbook Published/LicenseState.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Licensed|Licensed|Licensed|-|The data usage is under control of a license agreement (owned by other)|Workbook ReferenceValues/Published/LicenseState.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Open|Open|Open|-|The data is under control of an open licensing|Workbook ReferenceValues/Published/LicenseState.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Proprietary|Proprietary|Proprietary|-|The data is owned by the company|Workbook ReferenceValues/Published/LicenseState.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Unlicensed|Unlicensed|Unlicensed|-|The data is public - without any license usage right that apply|Workbook ReferenceValues/Published/LicenseState.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

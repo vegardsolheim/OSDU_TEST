@@ -24,8 +24,8 @@
         "Name": "Application Submitted",
         "Code": "Financial.ApplicationSubmitted",
         "MethodClassID": "{{NAMESPACE}}:reference-data--WellLicenseViolationResolutionMethodClass:Financial:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Withdrawn",
         "Code": "Financial.Withdrawn",
         "MethodClassID": "{{NAMESPACE}}:reference-data--WellLicenseViolationResolutionMethodClass:Financial:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Denied",
         "Code": "Financial.Denied",
         "MethodClassID": "{{NAMESPACE}}:reference-data--WellLicenseViolationResolutionMethodClass:Financial:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Approved",
         "Code": "Financial.Approved",
         "MethodClassID": "{{NAMESPACE}}:reference-data--WellLicenseViolationResolutionMethodClass:Financial:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Proposed",
         "Code": "Operational.Proposed",
         "MethodClassID": "{{NAMESPACE}}:reference-data--WellLicenseViolationResolutionMethodClass:Operational:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "Under Review",
         "Code": "Operational.UnderReview",
         "MethodClassID": "{{NAMESPACE}}:reference-data--WellLicenseViolationResolutionMethodClass:Operational:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -186,8 +186,8 @@
         "Name": "Rejected",
         "Code": "Operational.Rejected",
         "MethodClassID": "{{NAMESPACE}}:reference-data--WellLicenseViolationResolutionMethodClass:Operational:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -213,8 +213,8 @@
         "Name": "Deferred",
         "Code": "Operational.Deferred",
         "MethodClassID": "{{NAMESPACE}}:reference-data--WellLicenseViolationResolutionMethodClass:Operational:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -240,8 +240,8 @@
         "Name": "Approved",
         "Code": "Operational.Approved",
         "MethodClassID": "{{NAMESPACE}}:reference-data--WellLicenseViolationResolutionMethodClass:Operational:",
-        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.0.0.xlsx; commit SHA c55aa50e.",
-        "CommitDate": "2023-10-22T14:10:59+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/WellLicenseViolationResolutionMethodType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

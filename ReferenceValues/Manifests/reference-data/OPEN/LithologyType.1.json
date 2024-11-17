@@ -36,8 +36,8 @@
         "Code": "Sedimentite.Evaporite.Anhydrite",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -75,8 +75,8 @@
         "Code": "Sedimentite.Evaporite.Carnallite",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -115,8 +115,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -155,8 +155,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -195,8 +195,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -234,8 +234,8 @@
         "Code": "Sedimentite.Evaporite.Salt",
         "AttributionAuthority": "Shell",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -274,8 +274,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Evaporite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -314,8 +314,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Coal",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -354,8 +354,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Coal",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -394,8 +394,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Coal",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -434,8 +434,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Coal",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -473,8 +473,8 @@
         "Code": "Sedimentite.Coal.PlantRemains",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Sedimentite.Coal",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -513,8 +513,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Siltstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -552,8 +552,8 @@
         "Code": "Sedimentite.Clastic.Siltstone.Calcareous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Siltstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -591,8 +591,8 @@
         "Code": "Sedimentite.Clastic.Siltstone.Muddy",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Siltstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -630,8 +630,8 @@
         "Code": "Sedimentite.Clastic.Siltstone.Sandy",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Siltstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -670,8 +670,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -710,8 +710,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -750,8 +750,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -789,8 +789,8 @@
         "Code": "Sedimentite.Clastic.Sandstone.Greywacke",
         "AttributionAuthority": "Shell",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -829,8 +829,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -869,8 +869,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -908,8 +908,8 @@
         "Code": "Sedimentite.Clastic.Sandstone.Calcareous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -947,8 +947,8 @@
         "Code": "Sedimentite.Clastic.Sandstone.Clayey",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -986,8 +986,8 @@
         "Code": "Sedimentite.Clastic.Sandstone.Muddy",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1025,8 +1025,8 @@
         "Code": "Sedimentite.Clastic.Sandstone.Silty",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Sandstone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1065,8 +1065,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1104,8 +1104,8 @@
         "Code": "Sedimentite.Clastic.Conglomerate.MuddyMatrix.GrainSupported",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1143,8 +1143,8 @@
         "Code": "Sedimentite.Clastic.Conglomerate.MuddyMatrix.MatrixSupported",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1182,8 +1182,8 @@
         "Code": "Sedimentite.Clastic.Conglomerate.SandyMatrix.GrainSupported",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1221,8 +1221,8 @@
         "Code": "Sedimentite.Clastic.Conglomerate.SandyMatrix.MatrixSupported",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1260,8 +1260,8 @@
         "Code": "Sedimentite.Clastic.Conglomerate.SiltyMatrixGrainSupported",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1299,8 +1299,8 @@
         "Code": "Sedimentite.Clastic.Conglomerate.SiltyMatrix.MatrixSupported",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Conglomerate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1339,8 +1339,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic.Claystone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1378,8 +1378,8 @@
         "Code": "Sedimentite.Clastic.Claystone.Sandy",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Claystone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1417,8 +1417,8 @@
         "Code": "Sedimentite.Clastic.Claystone.Silty",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic.Claystone",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1456,8 +1456,8 @@
         "Code": "Sedimentite.Clastic.Boulder",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1496,8 +1496,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1535,8 +1535,8 @@
         "Code": "Sedimentite.Clastic.Cobble",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1575,8 +1575,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1614,8 +1614,8 @@
         "Code": "Sedimentite.Clastic.GlacialTill",
         "AttributionAuthority": "Shell",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1654,8 +1654,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1694,8 +1694,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1734,8 +1734,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1773,8 +1773,8 @@
         "Code": "Sedimentite.Clastic.Mudstone.Sandy",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1813,8 +1813,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1853,8 +1853,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1893,8 +1893,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1932,8 +1932,8 @@
         "Code": "Sedimentite.Clastic.Shale.Sandy",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1971,8 +1971,8 @@
         "Code": "Sedimentite.Clastic.Shale.Silty",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2011,8 +2011,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2051,8 +2051,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Clastic",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2091,8 +2091,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2131,8 +2131,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2170,8 +2170,8 @@
         "Code": "Sedimentite.Carbonate.Dolostone.Argillaceous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2209,8 +2209,8 @@
         "Code": "Sedimentite.Carbonate.Dolostone.Calcareous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2248,8 +2248,8 @@
         "Code": "Sedimentite.Carbonate.Dolostone.Siliceous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2288,8 +2288,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2327,8 +2327,8 @@
         "Code": "Sedimentite.Carbonate.Limestone.Argillaceous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2366,8 +2366,8 @@
         "Code": "Sedimentite.Carbonate.Limestone.Dolomitic",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2405,8 +2405,8 @@
         "Code": "Sedimentite.Carbonate.Limestone.Siliceous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2445,8 +2445,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2484,8 +2484,8 @@
         "Code": "Sedimentite.Carbonate.Marl.Calcareous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2523,8 +2523,8 @@
         "Code": "Sedimentite.Carbonate.Marl.Dolomitic",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2562,8 +2562,8 @@
         "Code": "Sedimentite.Carbonate.Marl.Siliceous",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2602,8 +2602,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Carbonate",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2641,8 +2641,8 @@
         "Code": "Sedimentite.Biogeneous.Diatomite",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Sedimentite.Biogeneous",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2681,8 +2681,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Biogeneous",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2720,8 +2720,8 @@
         "Code": "Sedimentite.Biogeneous.Radiolarite",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Sedimentite.Biogeneous",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2760,8 +2760,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Biogeneous",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2800,8 +2800,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Alteration",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2840,8 +2840,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Sedimentite.Alteration",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2879,8 +2879,8 @@
         "Code": "Sedimentite.Alteration.Paleosol",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Sedimentite.Alteration",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2918,8 +2918,8 @@
         "Code": "Sedimentite.FaultBreccia",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2957,8 +2957,8 @@
         "Code": "Sedimentite.SolutionBreccia",
         "AttributionAuthority": "OSDU",
         "LithologyCategory": "Sedimentite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2997,8 +2997,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3037,8 +3037,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3077,8 +3077,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3117,8 +3117,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3157,8 +3157,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3197,8 +3197,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3237,8 +3237,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3277,8 +3277,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3317,8 +3317,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3357,8 +3357,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3397,8 +3397,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3437,8 +3437,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3477,8 +3477,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3517,8 +3517,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3557,8 +3557,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3597,8 +3597,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3637,8 +3637,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Metamorphite",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3677,8 +3677,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3717,8 +3717,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3757,8 +3757,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3797,8 +3797,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3837,8 +3837,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3877,8 +3877,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3917,8 +3917,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3957,8 +3957,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3997,8 +3997,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4037,8 +4037,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4077,8 +4077,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4117,8 +4117,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4157,8 +4157,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4197,8 +4197,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4237,8 +4237,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4276,8 +4276,8 @@
         "Code": "Magmatite.Intrusive.IntrusiveFelsicRock",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4315,8 +4315,8 @@
         "Code": "Magmatite.Intrusive.IntrusiveMaficRock",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4355,8 +4355,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4395,8 +4395,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4435,8 +4435,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4475,8 +4475,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4515,8 +4515,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4555,8 +4555,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4595,8 +4595,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Intrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4635,8 +4635,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4675,8 +4675,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4715,8 +4715,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4755,8 +4755,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4795,8 +4795,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4835,8 +4835,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4875,8 +4875,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4914,8 +4914,8 @@
         "Code": "Magmatite.Extrusive.ExtrusiveFelsicRock",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4953,8 +4953,8 @@
         "Code": "Magmatite.Extrusive.ExtrusiveMaficRock",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4993,8 +4993,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5033,8 +5033,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5072,8 +5072,8 @@
         "Code": "Magmatite.Extrusive.Lava",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5112,8 +5112,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5152,8 +5152,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5192,8 +5192,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5232,8 +5232,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5272,8 +5272,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5312,8 +5312,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5352,8 +5352,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5392,8 +5392,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5431,8 +5431,8 @@
         "Code": "Magmatite.Extrusive.VolcanicClasticRock",
         "AttributionAuthority": "Equinor",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5470,8 +5470,8 @@
         "Code": "Magmatite.Extrusive.VolcanicRock",
         "AttributionAuthority": "SLB",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5509,8 +5509,8 @@
         "Code": "Magmatite.Extrusive.WeldedTuff",
         "AttributionAuthority": "Shell",
         "LithologyCategory": "Magmatite.Extrusive",
-        "Source": "Workbook Published/LithologyType.1.1.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/LithologyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

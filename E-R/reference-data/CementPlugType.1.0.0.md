@@ -148,11 +148,11 @@ The type of stage Cement if of type 'plug'. Closely tied with the Cement plug ob
 
 |`id` with prefix `namespace:reference-data--CementPlugType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Abandonment|Abandonment|Abandonment|-|Plug has been set to permanently abandon the wellbore|OSDU|Workbook Published/CementPlugType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|KickOff|KickOff|Kick Off|-|Kick Off plug set to support a sidetrack|OSDU|Workbook Published/CementPlugType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|LostCirculation|LostCirculation|Lost Circulation|-|Lost Circulation plug to remediate mud losses|OSDU|Workbook Published/CementPlugType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|PlugBack|PlugBack|Plug Back|-|Plug Back to a shallower interval in the wellbore|OSDU|Workbook Published/CementPlugType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Suspension|Suspension|Suspension|-|Plug has been set to temporarily suspend the wellbore|OSDU|Workbook Published/CementPlugType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Abandonment|Abandonment|Abandonment|-|Plug has been set to permanently abandon the wellbore|OSDU|Workbook ReferenceValues/Published/CementPlugType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|KickOff|KickOff|Kick Off|-|Kick Off plug set to support a sidetrack|OSDU|Workbook ReferenceValues/Published/CementPlugType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LostCirculation|LostCirculation|Lost Circulation|-|Lost Circulation plug to remediate mud losses|OSDU|Workbook ReferenceValues/Published/CementPlugType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PlugBack|PlugBack|Plug Back|-|Plug Back to a shallower interval in the wellbore|OSDU|Workbook ReferenceValues/Published/CementPlugType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Suspension|Suspension|Suspension|-|Plug has been set to temporarily suspend the wellbore|OSDU|Workbook ReferenceValues/Published/CementPlugType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

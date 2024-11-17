@@ -148,9 +148,9 @@ Liquid pill pumped to optimise perforation job, e.g., debris prevention.
 
 |`id` with prefix `namespace:reference-data--PerforationPillType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|CalciumCarbonate|CalciumCarbonate|CaCO3 (Calcium Carbonate)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CaCO3",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|CaCO3 (Calcium Carbonate)|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|HydroxyethylCellulose|HydroxyethylCellulose|HEC (Hydroxyethyl Cellulose)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"HEC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|HEC (Hydroxyethyl Cellulose)|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|SizedSalt|SizedSalt|Sized Salt|-|Sized Salt|Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|CalciumCarbonate|CalciumCarbonate|CaCO3 (Calcium Carbonate)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CaCO3",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|CaCO3 (Calcium Carbonate)|Workbook ReferenceValues/Published/PerforationPillType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HydroxyethylCellulose|HydroxyethylCellulose|HEC (Hydroxyethyl Cellulose)|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"HEC",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:"<br>&nbsp;&nbsp;}<br>]|HEC (Hydroxyethyl Cellulose)|Workbook ReferenceValues/Published/PerforationPillType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SizedSalt|SizedSalt|Sized Salt|-|Sized Salt|Workbook ReferenceValues/Published/PerforationPillType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -139,8 +139,8 @@ Used to describe the type of vertical measurement sources.
 
 |`id` with prefix `namespace:reference-data--VerticalMeasurementSource:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|DRL|DRL|Driller|-|Measurement was taken by the Drilling company|Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|LOG|LOG|Logger|-|Measurement was taken by the Logging company|Workbook Published/VerticalMeasurementSource.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|DRL|DRL|Driller|-|Measurement was taken by the Drilling company|Workbook ReferenceValues/Published/VerticalMeasurementSource.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LOG|LOG|Logger|-|Measurement was taken by the Logging company|Workbook ReferenceValues/Published/VerticalMeasurementSource.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

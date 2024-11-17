@@ -151,106 +151,106 @@ Identifies the "Why" condition of the downtime event; i.e. why did it occur? The
 
 |`id` with prefix `namespace:reference-data--DowntimeReasonDetailType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|3RD_PARTY|3RD_PARTY|3RD_PARTY|-|Contractor / 3rd Party|3RD_PARTY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|ABRASIVES|ABRASIVES|ABRASIVES|-|Abrasives|ABRASIVES|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|ACCIDENTAL_ESD|ACCIDENTAL_ESD|ACCIDENTAL_ESD|-|Accidental / Unintentional ESD Shutdown|ACCIDENTAL_ESD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|ANT_WELL_COMMUN|ANT_WELL_COMMUN|ANT_WELL_COMMUN|-|Anticipated Well Comm.|ANT_WELL_COMMUN|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|ART_LIFT_INSTALL|ART_LIFT_INSTALL|ART_LIFT_INSTALL|-|Artificial Lift (New Installation)|ART_LIFT_INSTALL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|ART_LIFT_SURFACE|ART_LIFT_SURFACE|ART_LIFT_SURFACE|-|Artificial Lift System - Pumping Wells|ART_LIFT_SURFACE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|BULK_TREAT_EQP|BULK_TREAT_EQP|BULK_TREAT_EQP|-|Bulk Separation System (Equipment or Process Design)|BULK_TREAT_EQP|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|CALIPER_RESTRICT|CALIPER_RESTRICT|CALIPER_RESTRICT|-|Caliper / Corrosion / Restrictions|CALIPER_RESTRICT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|CAPACITY|CAPACITY|CAPACITY|-|Capacity Change|CAPACITY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|CEMENT_BOND|CEMENT_BOND|CEMENT_BOND|-|Cement Bond|CEMENT_BOND|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|CHEM_TREAT_EQP|CHEM_TREAT_EQP|CHEM_TREAT_EQP|-|Chemical / Chem. Treating System (Equip. /Process Design)|CHEM_TREAT_EQP|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|CO_LABOR|CO_LABOR|CO_LABOR|-|Company Labor|CO_LABOR|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|COLLAPSE|COLLAPSE|COLLAPSE|-|Collapse|COLLAPSE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|COMMUNITY|COMMUNITY|COMMUNITY|-|Community|COMMUNITY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|COMPLY_TEST|COMPLY_TEST|COMPLY_TEST|-|Compliance Testing|COMPLY_TEST|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|CONFORM_INJ|CONFORM_INJ|CONFORM_INJ|-|Conformance - Injector|CONFORM_INJ|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|CONFORM_PROD|CONFORM_PROD|CONFORM_PROD|-|Conformance - Producer|CONFORM_PROD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|CONSTRUCT_SIMOPS|CONSTRUCT_SIMOPS|CONSTRUCT_SIMOPS|-|Construction Activity (Simops)|CONSTRUCT_SIMOPS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|
-|CONTRACT_MARKET|CONTRACT_MARKET|CONTRACT_MARKET|-|Contractual / Market|CONTRACT_MARKET|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|CORROSION|CORROSION|CORROSION|-|Corrosion|CORROSION|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|DIAG_SURVEY|DIAG_SURVEY|DIAG_SURVEY|-|Other Diagnostics / Surveys|DIAG_SURVEY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|ELECTRICAL|ELECTRICAL|ELECTRICAL|-|Electrical|ELECTRICAL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|ENVIRONMENT|ENVIRONMENT|ENVIRONMENT|-|Environment|ENVIRONMENT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|EQUIP_INSPECT|EQUIP_INSPECT|EQUIP_INSPECT|-|Proactive Equip Inspection / Replacement|EQUIP_INSPECT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|ESD|ESD|ESD|-|Emergency Shut Down (ESD)|ESD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|EXCESS_CONTAM|EXCESS_CONTAM|EXCESS_CONTAM|-|Excess contaminant levels (CO2, H2S, Hg)|EXCESS_CONTAM|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|
-|EXPORT_STORAGE|EXPORT_STORAGE|EXPORT_STORAGE|-|Export &amp; Storage System - Pumps, Pipelines, Tanks|EXPORT_STORAGE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|FILL|FILL|FILL|-|Depth / Fill|FILL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|FISH|FISH|FISH|-|Fish|FISH|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|FLOWBACKS|FLOWBACKS|FLOWBACKS|-|Flowbacks|FLOWBACKS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|FLUID_LOADED|FLUID_LOADED|FLUID_LOADED|-|Fluid Loaded / Water Breakthrough|FLUID_LOADED|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|GAS_INJECTION|GAS_INJECTION|GAS_INJECTION|-|Gas Injection System (Equipment)|GAS_INJECTION|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|GAS_LIFT|GAS_LIFT|GAS_LIFT|-|Gas Lift System (Equipment)|GAS_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|GAS_SHUTOFF|GAS_SHUTOFF|GAS_SHUTOFF|-|Gas shut-off|GAS_SHUTOFF|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|GAS_SUPPLY|GAS_SUPPLY|GAS_SUPPLY|-|Gas Supply|GAS_SUPPLY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|GAS_TREAT_EQP|GAS_TREAT_EQP|GAS_TREAT_EQP|-|Gas Treating System (Equipment or Process Design)|GAS_TREAT_EQP|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|GAS_TREAT|GAS_TREAT|GAS_TREAT|-|Gas Treating System|GAS_TREAT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|GATHER_TRANSPORT|GATHER_TRANSPORT|GATHER_TRANSPORT|-|Gathering and Transport System|GATHER_TRANSPORT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|GOR_REGULATORY|GOR_REGULATORY|GOR_REGULATORY|-|GOR - High - Regulatory Max GOR|GOR_REGULATORY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|GOR_RSVR_MGMT|GOR_RSVR_MGMT|GOR_RSVR_MGMT|-|GOR - High - Voluntary - Rsvr Mgmt|GOR_RSVR_MGMT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|H2S|H2S|H2S|-|H2S|H2S|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|HIGH_LEVEL|HIGH_LEVEL|HIGH_LEVEL|-|High level|HIGH_LEVEL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|HIGH_PRESS|HIGH_PRESS|HIGH_PRESS|-|High pressure|HIGH_PRESS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|HUMAN_ERROR|HUMAN_ERROR|HUMAN_ERROR|-|Human Error / Procedural Deviation|HUMAN_ERROR|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|HYDRATES|HYDRATES|HYDRATES|-|Hydrates|HYDRATES|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|INJECTIVITY|INJECTIVITY|INJECTIVITY|-|Injectivity Problems|INJECTIVITY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|INTEG_PRESV|INTEG_PRESV|INTEG_PRESV|-|Integrity Preservation|INTEG_PRESV|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|INTEGRITY_TEST|INTEGRITY_TEST|INTEGRITY_TEST|-|Integrity Testing|INTEGRITY_TEST|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|LAND_MOVEMENT|LAND_MOVEMENT|LAND_MOVEMENT|-|Earthquake / Mudslide|LAND_MOVEMENT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|LIGHTNING|LIGHTNING|LIGHTNING|-|Lightning|LIGHTNING|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|LOG_OTHER|LOG_OTHER|LOG_OTHER|-|Other Log or Survey|LOG_OTHER|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|LOW_LEVEL|LOW_LEVEL|LOW_LEVEL|-|Low level|LOW_LEVEL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|MECHANICAL_PART|MECHANICAL_PART|MECHANICAL_PART|-|Mechanical / Part|MECHANICAL_PART|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|MECHANICAL|MECHANICAL|MECHANICAL|-|Mechanical|MECHANICAL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|MOD_UPGRADE|MOD_UPGRADE|MOD_UPGRADE|-|Modifications / Upgrade|MOD_UPGRADE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|NEWINSTALL|NEWINSTALL|NEWINSTALL|-|New Installation|NEWINSTALL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|NON_WEATHER|NON_WEATHER|NON_WEATHER|-|Non weather related outage|NON_WEATHER|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|OIL_TREAT_EQP|OIL_TREAT_EQP|OIL_TREAT_EQP|-|Oil Treating System (Equipment or Process Design)|OIL_TREAT_EQP|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|OIL_TREAT|OIL_TREAT|OIL_TREAT|-|Oil Treating System|OIL_TREAT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|OPEC|OPEC|OPEC|-|OPEC|OPEC|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|PARAFFIN|PARAFFIN|PARAFFIN|-|Paraffin|PARAFFIN|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|PERFS_ADD|PERFS_ADD|PERFS_ADD|-|Add Perfs, Add zone|PERFS_ADD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|PIG_STUCK|PIG_STUCK|PIG_STUCK|-|\|PIG_STUCK|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|PIGGING|PIGGING|PIGGING|-|Pigging|PIGGING|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|PLC|PLC|PLC|-|PLC|PLC|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|PLT_TEMP_TRACER|PLT_TEMP_TRACER|PLT_TEMP_TRACER|-|PLT / Temperature / Tracer|PLT_TEMP_TRACER|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|PRESSURE|PRESSURE|PRESSURE|-|Pressure|PRESSURE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|PROD_SPEC_DEV|PROD_SPEC_DEV|PROD_SPEC_DEV|-|Product spec deviation|PROD_SPEC_DEV|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|PROJECT_DESIGN|PROJECT_DESIGN|PROJECT_DESIGN|-|Project Design|PROJECT_DESIGN|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|PSV_ACT_FAIL|PSV_ACT_FAIL|PSV_ACT_FAIL|-|PSV activation or failure|PSV_ACT_FAIL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|REDESIGN|REDESIGN|REDESIGN|-|Re-design|REDESIGN|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|REDUCED_FLOW|REDUCED_FLOW|REDUCED_FLOW|-|Emulsion / Water Block / Fluid Damage|REDUCED_FLOW|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|REG_CHANGE|REG_CHANGE|REG_CHANGE|-|Regulatory Change / Other|REG_CHANGE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|REG_FLARE_MAX|REG_FLARE_MAX|REG_FLARE_MAX|-|Regulatory - Flare Limit (Max Volume)|REG_FLARE_MAX|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|REG_WATER_MAX|REG_WATER_MAX|REG_WATER_MAX|-|Regulatory - Water Discharge Limits|REG_WATER_MAX|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|RIG_SIMOPS|RIG_SIMOPS|RIG_SIMOPS|-|Rig Activity (Simops)|RIG_SIMOPS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|ROAD_CONDITIONS|ROAD_CONDITIONS|ROAD_CONDITIONS|-|Road conditions|ROAD_CONDITIONS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|ROD_ADJUST|ROD_ADJUST|ROD_ADJUST|-|Rod Spacing / Adjustments|ROD_ADJUST|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SAFETY_PROACTIVE|SAFETY_PROACTIVE|SAFETY_PROACTIVE|-|Safety &amp; Safety Systems|SAFETY_PROACTIVE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SAFETY_REACTIVE|SAFETY_REACTIVE|SAFETY_REACTIVE|-|Safety &amp; Safety Systems|SAFETY_REACTIVE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SALT|SALT|SALT|-|Salt|SALT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SATURATION|SATURATION|SATURATION|-|Saturation|SATURATION|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SCALE|SCALE|SCALE|-|Scale|SCALE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SEA_WAVES|SEA_WAVES|SEA_WAVES|-|Seas / Waves|SEA_WAVES|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SEPERATION|SEPERATION|SEPERATION|-|Bulk Oil/Water/Gas Separation System|SEPERATION|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SOLIDS_PLUG|SOLIDS_PLUG|SOLIDS_PLUG|-|Solids / Debris / Plug|SOLIDS_PLUG|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|STIMULATE_ACID|STIMULATE_ACID|STIMULATE_ACID|-|Stimulation - Matrix Acid|STIMULATE_ACID|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|STIMULATE_FRAC|STIMULATE_FRAC|STIMULATE_FRAC|-|Stimulation - Fracture|STIMULATE_FRAC|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|STIMULATE_THERM|STIMULATE_THERM|STIMULATE_THERM|-|Stimulation - Thermal|STIMULATE_THERM|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|SWAB_BUILD|SWAB_BUILD|SWAB_BUILD|-|Swab/Build up/N2 lift|SWAB_BUILD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|TANKER|TANKER|TANKER|-|Export tanker delays|TANKER|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|THEFT_VANDAL|THEFT_VANDAL|THEFT_VANDAL|-|Theft / Vandalism / Sabotage|THEFT_VANDAL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|TREAT_CORROSION|TREAT_CORROSION|TREAT_CORROSION|-|Corrosion Treatment|TREAT_CORROSION|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|TREAT_EMULSION|TREAT_EMULSION|TREAT_EMULSION|-|Treating - Emulsion|TREAT_EMULSION|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|TREAT_HYDRATES|TREAT_HYDRATES|TREAT_HYDRATES|-|Treating - Hydrates|TREAT_HYDRATES|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|TREAT_PARAFFIN|TREAT_PARAFFIN|TREAT_PARAFFIN|-|Treating - Paraffin|TREAT_PARAFFIN|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|TREAT_SCALE|TREAT_SCALE|TREAT_SCALE|-|Treating - Scale|TREAT_SCALE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|TURNAROUND|TURNAROUND|TURNAROUND|-|Turnaround|TURNAROUND|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|UNECON_RATE|UNECON_RATE|UNECON_RATE|-|Pressure Depleted / Low or Uneconomic Production Rate|UNECON_RATE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
-|UNECON_WOR|UNECON_WOR|UNECON_WOR|-|Water Cut - High - Uneconomic|UNECON_WOR|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.0.0.xlsx; commit SHA 8252cdf5.|2024-01-30T13:36:33+00:00|
+|3RD_PARTY|3RD_PARTY|3RD_PARTY|-|Contractor / 3rd Party|3RD_PARTY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ABRASIVES|ABRASIVES|ABRASIVES|-|Abrasives|ABRASIVES|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ACCIDENTAL_ESD|ACCIDENTAL_ESD|ACCIDENTAL_ESD|-|Accidental / Unintentional ESD Shutdown|ACCIDENTAL_ESD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ANT_WELL_COMMUN|ANT_WELL_COMMUN|ANT_WELL_COMMUN|-|Anticipated Well Comm.|ANT_WELL_COMMUN|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ART_LIFT_INSTALL|ART_LIFT_INSTALL|ART_LIFT_INSTALL|-|Artificial Lift (New Installation)|ART_LIFT_INSTALL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ART_LIFT_SURFACE|ART_LIFT_SURFACE|ART_LIFT_SURFACE|-|Artificial Lift System - Pumping Wells|ART_LIFT_SURFACE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|BULK_TREAT_EQP|BULK_TREAT_EQP|BULK_TREAT_EQP|-|Bulk Separation System (Equipment or Process Design)|BULK_TREAT_EQP|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CALIPER_RESTRICT|CALIPER_RESTRICT|CALIPER_RESTRICT|-|Caliper / Corrosion / Restrictions|CALIPER_RESTRICT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CAPACITY|CAPACITY|CAPACITY|-|Capacity Change|CAPACITY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CEMENT_BOND|CEMENT_BOND|CEMENT_BOND|-|Cement Bond|CEMENT_BOND|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CHEM_TREAT_EQP|CHEM_TREAT_EQP|CHEM_TREAT_EQP|-|Chemical / Chem. Treating System (Equip. /Process Design)|CHEM_TREAT_EQP|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CO_LABOR|CO_LABOR|CO_LABOR|-|Company Labor|CO_LABOR|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|COLLAPSE|COLLAPSE|COLLAPSE|-|Collapse|COLLAPSE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|COMMUNITY|COMMUNITY|COMMUNITY|-|Community|COMMUNITY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|COMPLY_TEST|COMPLY_TEST|COMPLY_TEST|-|Compliance Testing|COMPLY_TEST|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CONFORM_INJ|CONFORM_INJ|CONFORM_INJ|-|Conformance - Injector|CONFORM_INJ|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CONFORM_PROD|CONFORM_PROD|CONFORM_PROD|-|Conformance - Producer|CONFORM_PROD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CONSTRUCT_SIMOPS|CONSTRUCT_SIMOPS|CONSTRUCT_SIMOPS|-|Construction Activity (Simops)|CONSTRUCT_SIMOPS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CONTRACT_MARKET|CONTRACT_MARKET|CONTRACT_MARKET|-|Contractual / Market|CONTRACT_MARKET|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CORROSION|CORROSION|CORROSION|-|Corrosion|CORROSION|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DIAG_SURVEY|DIAG_SURVEY|DIAG_SURVEY|-|Other Diagnostics / Surveys|DIAG_SURVEY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ELECTRICAL|ELECTRICAL|ELECTRICAL|-|Electrical|ELECTRICAL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ENVIRONMENT|ENVIRONMENT|ENVIRONMENT|-|Environment|ENVIRONMENT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|EQUIP_INSPECT|EQUIP_INSPECT|EQUIP_INSPECT|-|Proactive Equip Inspection / Replacement|EQUIP_INSPECT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ESD|ESD|ESD|-|Emergency Shut Down (ESD)|ESD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|EXCESS_CONTAM|EXCESS_CONTAM|EXCESS_CONTAM|-|Excess contaminant levels (CO2, H2S, Hg)|EXCESS_CONTAM|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|EXPORT_STORAGE|EXPORT_STORAGE|EXPORT_STORAGE|-|Export &amp; Storage System - Pumps, Pipelines, Tanks|EXPORT_STORAGE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FILL|FILL|FILL|-|Depth / Fill|FILL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FISH|FISH|FISH|-|Fish|FISH|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FLOWBACKS|FLOWBACKS|FLOWBACKS|-|Flowbacks|FLOWBACKS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FLUID_LOADED|FLUID_LOADED|FLUID_LOADED|-|Fluid Loaded / Water Breakthrough|FLUID_LOADED|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|GAS_INJECTION|GAS_INJECTION|GAS_INJECTION|-|Gas Injection System (Equipment)|GAS_INJECTION|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|GAS_LIFT|GAS_LIFT|GAS_LIFT|-|Gas Lift System (Equipment)|GAS_LIFT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|GAS_SHUTOFF|GAS_SHUTOFF|GAS_SHUTOFF|-|Gas shut-off|GAS_SHUTOFF|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|GAS_SUPPLY|GAS_SUPPLY|GAS_SUPPLY|-|Gas Supply|GAS_SUPPLY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|GAS_TREAT_EQP|GAS_TREAT_EQP|GAS_TREAT_EQP|-|Gas Treating System (Equipment or Process Design)|GAS_TREAT_EQP|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|GAS_TREAT|GAS_TREAT|GAS_TREAT|-|Gas Treating System|GAS_TREAT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|GATHER_TRANSPORT|GATHER_TRANSPORT|GATHER_TRANSPORT|-|Gathering and Transport System|GATHER_TRANSPORT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|GOR_REGULATORY|GOR_REGULATORY|GOR_REGULATORY|-|GOR - High - Regulatory Max GOR|GOR_REGULATORY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|GOR_RSVR_MGMT|GOR_RSVR_MGMT|GOR_RSVR_MGMT|-|GOR - High - Voluntary - Rsvr Mgmt|GOR_RSVR_MGMT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|H2S|H2S|H2S|-|H2S|H2S|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HIGH_LEVEL|HIGH_LEVEL|HIGH_LEVEL|-|High level|HIGH_LEVEL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HIGH_PRESS|HIGH_PRESS|HIGH_PRESS|-|High pressure|HIGH_PRESS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HUMAN_ERROR|HUMAN_ERROR|HUMAN_ERROR|-|Human Error / Procedural Deviation|HUMAN_ERROR|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HYDRATES|HYDRATES|HYDRATES|-|Hydrates|HYDRATES|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|INJECTIVITY|INJECTIVITY|INJECTIVITY|-|Injectivity Problems|INJECTIVITY|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|INTEG_PRESV|INTEG_PRESV|INTEG_PRESV|-|Integrity Preservation|INTEG_PRESV|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|INTEGRITY_TEST|INTEGRITY_TEST|INTEGRITY_TEST|-|Integrity Testing|INTEGRITY_TEST|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LAND_MOVEMENT|LAND_MOVEMENT|LAND_MOVEMENT|-|Earthquake / Mudslide|LAND_MOVEMENT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LIGHTNING|LIGHTNING|LIGHTNING|-|Lightning|LIGHTNING|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LOG_OTHER|LOG_OTHER|LOG_OTHER|-|Other Log or Survey|LOG_OTHER|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LOW_LEVEL|LOW_LEVEL|LOW_LEVEL|-|Low level|LOW_LEVEL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|MECHANICAL_PART|MECHANICAL_PART|MECHANICAL_PART|-|Mechanical / Part|MECHANICAL_PART|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|MECHANICAL|MECHANICAL|MECHANICAL|-|Mechanical|MECHANICAL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|MOD_UPGRADE|MOD_UPGRADE|MOD_UPGRADE|-|Modifications / Upgrade|MOD_UPGRADE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|NEWINSTALL|NEWINSTALL|NEWINSTALL|-|New Installation|NEWINSTALL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|NON_WEATHER|NON_WEATHER|NON_WEATHER|-|Non weather related outage|NON_WEATHER|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|OIL_TREAT_EQP|OIL_TREAT_EQP|OIL_TREAT_EQP|-|Oil Treating System (Equipment or Process Design)|OIL_TREAT_EQP|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|OIL_TREAT|OIL_TREAT|OIL_TREAT|-|Oil Treating System|OIL_TREAT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|OPEC|OPEC|OPEC|-|OPEC|OPEC|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PARAFFIN|PARAFFIN|PARAFFIN|-|Paraffin|PARAFFIN|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PERFS_ADD|PERFS_ADD|PERFS_ADD|-|Add Perfs, Add zone|PERFS_ADD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PIG_STUCK|PIG_STUCK|PIG_STUCK|-|\|PIG_STUCK|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PIGGING|PIGGING|PIGGING|-|Pigging|PIGGING|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PLC|PLC|PLC|-|PLC|PLC|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PLT_TEMP_TRACER|PLT_TEMP_TRACER|PLT_TEMP_TRACER|-|PLT / Temperature / Tracer|PLT_TEMP_TRACER|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PRESSURE|PRESSURE|PRESSURE|-|Pressure|PRESSURE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PROD_SPEC_DEV|PROD_SPEC_DEV|PROD_SPEC_DEV|-|Product spec deviation|PROD_SPEC_DEV|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PROJECT_DESIGN|PROJECT_DESIGN|PROJECT_DESIGN|-|Project Design|PROJECT_DESIGN|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PSV_ACT_FAIL|PSV_ACT_FAIL|PSV_ACT_FAIL|-|PSV activation or failure|PSV_ACT_FAIL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|REDESIGN|REDESIGN|REDESIGN|-|Re-design|REDESIGN|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|REDUCED_FLOW|REDUCED_FLOW|REDUCED_FLOW|-|Emulsion / Water Block / Fluid Damage|REDUCED_FLOW|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|REG_CHANGE|REG_CHANGE|REG_CHANGE|-|Regulatory Change / Other|REG_CHANGE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|REG_FLARE_MAX|REG_FLARE_MAX|REG_FLARE_MAX|-|Regulatory - Flare Limit (Max Volume)|REG_FLARE_MAX|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|REG_WATER_MAX|REG_WATER_MAX|REG_WATER_MAX|-|Regulatory - Water Discharge Limits|REG_WATER_MAX|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|RIG_SIMOPS|RIG_SIMOPS|RIG_SIMOPS|-|Rig Activity (Simops)|RIG_SIMOPS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ROAD_CONDITIONS|ROAD_CONDITIONS|ROAD_CONDITIONS|-|Road conditions|ROAD_CONDITIONS|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ROD_ADJUST|ROD_ADJUST|ROD_ADJUST|-|Rod Spacing / Adjustments|ROD_ADJUST|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SAFETY_PROACTIVE|SAFETY_PROACTIVE|SAFETY_PROACTIVE|-|Safety &amp; Safety Systems|SAFETY_PROACTIVE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SAFETY_REACTIVE|SAFETY_REACTIVE|SAFETY_REACTIVE|-|Safety &amp; Safety Systems|SAFETY_REACTIVE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SALT|SALT|SALT|-|Salt|SALT|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SATURATION|SATURATION|SATURATION|-|Saturation|SATURATION|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SCALE|SCALE|SCALE|-|Scale|SCALE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SEA_WAVES|SEA_WAVES|SEA_WAVES|-|Seas / Waves|SEA_WAVES|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SEPERATION|SEPERATION|SEPERATION|-|Bulk Oil/Water/Gas Separation System|SEPERATION|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SOLIDS_PLUG|SOLIDS_PLUG|SOLIDS_PLUG|-|Solids / Debris / Plug|SOLIDS_PLUG|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|STIMULATE_ACID|STIMULATE_ACID|STIMULATE_ACID|-|Stimulation - Matrix Acid|STIMULATE_ACID|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|STIMULATE_FRAC|STIMULATE_FRAC|STIMULATE_FRAC|-|Stimulation - Fracture|STIMULATE_FRAC|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|STIMULATE_THERM|STIMULATE_THERM|STIMULATE_THERM|-|Stimulation - Thermal|STIMULATE_THERM|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SWAB_BUILD|SWAB_BUILD|SWAB_BUILD|-|Swab/Build up/N2 lift|SWAB_BUILD|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TANKER|TANKER|TANKER|-|Export tanker delays|TANKER|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|THEFT_VANDAL|THEFT_VANDAL|THEFT_VANDAL|-|Theft / Vandalism / Sabotage|THEFT_VANDAL|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TREAT_CORROSION|TREAT_CORROSION|TREAT_CORROSION|-|Corrosion Treatment|TREAT_CORROSION|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TREAT_EMULSION|TREAT_EMULSION|TREAT_EMULSION|-|Treating - Emulsion|TREAT_EMULSION|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TREAT_HYDRATES|TREAT_HYDRATES|TREAT_HYDRATES|-|Treating - Hydrates|TREAT_HYDRATES|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TREAT_PARAFFIN|TREAT_PARAFFIN|TREAT_PARAFFIN|-|Treating - Paraffin|TREAT_PARAFFIN|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TREAT_SCALE|TREAT_SCALE|TREAT_SCALE|-|Treating - Scale|TREAT_SCALE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TURNAROUND|TURNAROUND|TURNAROUND|-|Turnaround|TURNAROUND|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|UNECON_RATE|UNECON_RATE|UNECON_RATE|-|Pressure Depleted / Low or Uneconomic Production Rate|UNECON_RATE|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|UNECON_WOR|UNECON_WOR|UNECON_WOR|-|Water Cut - High - Uneconomic|UNECON_WOR|Chevron|Workbook ReferenceValues/Authoring/DowntimeReasonDetailType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 **_This reference value type contains more than 100 entries and is therefore truncated. See the reference-values repository for the complete list._**
 

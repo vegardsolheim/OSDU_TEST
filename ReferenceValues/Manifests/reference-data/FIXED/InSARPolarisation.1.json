@@ -30,8 +30,8 @@
         "Description": "Vertically transmitted waves that are received back at the sensor vertically",
         "Code": "VV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARPolarisation.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -63,8 +63,8 @@
         "Description": "Vertically transmitted waves that are received back at the sensor horizontally",
         "Code": "VH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARPolarisation.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -96,8 +96,8 @@
         "Description": "Horizontally transmitted waves that are received back at the sensor horizontally",
         "Code": "HH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARPolarisation.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -129,8 +129,8 @@
         "Description": "Horizontally transmitted waves that are received back at the sensor vertically",
         "Code": "HV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARPolarisation.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

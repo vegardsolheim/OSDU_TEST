@@ -149,9 +149,9 @@ The well-known lifecycle states for a CollaborationProject.
 
 |`id` with prefix `namespace:reference-data--CollaborationProjectLifecycleStatus:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Closed|Closed|Closed|-|Collaboration Project is closed for contribution and publishing.|OSDU|Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.0.0.xlsx; commit SHA f6bedaaa.|2023-12-14T10:04:34+00:00|
-|Created|Created|Created|-|Collaboration Project has been created but not Opened for contribution.|OSDU|Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.0.0.xlsx; commit SHA f6bedaaa.|2023-12-14T10:04:34+00:00|
-|Open|Open|Open|-|Collaboration Project is ready for contribution and publishing to System of Record.|OSDU|Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.0.0.xlsx; commit SHA f6bedaaa.|2023-12-14T10:04:34+00:00|
+|Closed|Closed|Closed|-|Collaboration Project is closed for contribution and publishing.|OSDU|Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.xlsx; commit SHA ef2094b5.|2024-03-12T06:45:13+00:00|
+|Created|Created|Created|-|Collaboration Project has been created but not Opened for contribution.|OSDU|Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.xlsx; commit SHA ef2094b5.|2024-03-12T06:45:13+00:00|
+|Open|Open|Open|-|Collaboration Project is ready for contribution and publishing to System of Record.|OSDU|Workbook ReferenceValues/Authoring/CollaborationProjectLifecycleStatus.1.xlsx; commit SHA ef2094b5.|2024-03-12T06:45:13+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

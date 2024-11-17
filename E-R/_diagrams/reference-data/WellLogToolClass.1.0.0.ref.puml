@@ -31,6 +31,9 @@ left to right direction
 class "WellLogToolClass" <<reference-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "TubularComponent" <<master-data>> {
+Sensors[].ToolClassIDs[]
+}
 class "WellLogAcquisition" <<master-data>> {
 LogRuns[].GenericToolTypeIDs[]
 }

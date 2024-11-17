@@ -24,8 +24,8 @@
         "Name": "LPSA",
         "Description": "Laser particle size analysis, LPSA, is an optical sieve technique.",
         "Code": "LPSA",
-        "Source": "Workbook Published/GrainSizeAnalysisMethod.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeAnalysisMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Sieve Analysis",
         "Description": "A method using a set of sieves with decreasing opening sizes, simply shaking the sample in sieves until the amount retained becomes more or less constant.",
         "Code": "SieveAnalysis",
-        "Source": "Workbook Published/GrainSizeAnalysisMethod.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeAnalysisMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

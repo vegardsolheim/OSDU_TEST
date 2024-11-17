@@ -25,8 +25,8 @@
         "Description": "Personnel injury in connection with drilling and/or drilling \nrelated operations.",
         "Code": "injury",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityOutcomeDetail.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Operation failed to achieve objective.",
         "Code": "operation failed",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityOutcomeDetail.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Formation fluid invading the wellbore.",
         "Code": "kick",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityOutcomeDetail.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Circulation lost to the formation.",
         "Code": "circulation loss",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityOutcomeDetail.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Circulation impossible due to plugging or failure of equipment.",
         "Code": "mud loss",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityOutcomeDetail.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "Equipment got stuck in the hole.",
         "Code": "stuck equipment",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityOutcomeDetail.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "Equipment failure occurred.",
         "Code": "equipment failure",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityOutcomeDetail.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         "Description": "Operations had to be aborted due to an equipment issue",
         "Code": "equipment hang",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityOutcomeDetail.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -249,8 +249,8 @@
         "Description": "Operation achieved  the objective.",
         "Code": "success",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityOutcomeDetail.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityOutcomeDetail.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

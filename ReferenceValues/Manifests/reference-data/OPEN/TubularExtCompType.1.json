@@ -30,8 +30,8 @@
         "Description": "Alignment Clamp",
         "Code": "AlignmentClamp",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -63,8 +63,8 @@
         "Description": "Bow Centralizer",
         "Code": "BowCentralizer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -96,8 +96,8 @@
         "Description": "Cross Coupling Clamp",
         "Code": "CrossCouplingClamp",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -129,8 +129,8 @@
         "Description": "Centralizer Clamp",
         "Code": "CentralizerClamp",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -162,8 +162,8 @@
         "Description": "Cement Basket",
         "Code": "CementBasket",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -195,8 +195,8 @@
         "Description": "External Pressure Guage",
         "Code": "ExternalPressureGuage",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -228,8 +228,8 @@
         "Description": "Friction Reduction Device",
         "Code": "FrictionReductionDevice",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -261,8 +261,8 @@
         "Description": "Geophone",
         "Code": "Geophone",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -294,8 +294,8 @@
         "Description": "Gemoco Seal Ring",
         "Code": "GemocoSealRing",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -327,8 +327,8 @@
         "Description": "Inter Casing Centralizer",
         "Code": "InterCasingCentralizer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -360,8 +360,8 @@
         "Description": "Micro-Annulus Seal",
         "Code": "Micro-AnnulusSeal",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -393,8 +393,8 @@
         "Description": "Mid Joint Clamp",
         "Code": "MidJointClamp",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -426,8 +426,8 @@
         "Description": "Pip Tag",
         "Code": "PipTag",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -459,8 +459,8 @@
         "Description": "Scratcher",
         "Code": "Scratcher",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -492,8 +492,8 @@
         "Description": "Spherical Centralizer",
         "Code": "SphericalCentralizer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -525,8 +525,8 @@
         "Description": "Semi Rigid Centralizer",
         "Code": "SemiRigidCentralizer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -558,8 +558,8 @@
         "Description": "Stop Collar",
         "Code": "StopCollar",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -591,8 +591,8 @@
         "Description": "Thermocouple",
         "Code": "Thermocouple",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompType.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

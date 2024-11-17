@@ -148,12 +148,12 @@ High-level definition of the slurry type, which often relates to the objective o
 
 |`id` with prefix `namespace:reference-data--CementSlurryType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|EngineeredBlend|EngineeredBlend|Engineered Blend|-|Engineered Blend|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|LCMSqueezeSlurry|LCMSqueezeSlurry|LCM/Squeeze Slurry|-|LCM/Squeeze Slurry used for remedial cement job|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|MidTierSlurry|MidTierSlurry|Mid-Tier Slurry|-|Mid-Tier Slurry|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|NeatSlurry|NeatSlurry|Neat Slurry|-|Neat Slurry|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|PlugSlurry|PlugSlurry|Plug Slurry|-|Any slurry used to perform a plug job|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|ProductionSlurry|ProductionSlurry|Production Slurry|-|Production Slurry|OSDU|Workbook Published/CementSlurryType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|EngineeredBlend|EngineeredBlend|Engineered Blend|-|Engineered Blend|OSDU|Workbook ReferenceValues/Published/CementSlurryType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LCMSqueezeSlurry|LCMSqueezeSlurry|LCM/Squeeze Slurry|-|LCM/Squeeze Slurry used for remedial cement job|OSDU|Workbook ReferenceValues/Published/CementSlurryType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|MidTierSlurry|MidTierSlurry|Mid-Tier Slurry|-|Mid-Tier Slurry|OSDU|Workbook ReferenceValues/Published/CementSlurryType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|NeatSlurry|NeatSlurry|Neat Slurry|-|Neat Slurry|OSDU|Workbook ReferenceValues/Published/CementSlurryType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PlugSlurry|PlugSlurry|Plug Slurry|-|Any slurry used to perform a plug job|OSDU|Workbook ReferenceValues/Published/CementSlurryType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ProductionSlurry|ProductionSlurry|Production Slurry|-|Production Slurry|OSDU|Workbook ReferenceValues/Published/CementSlurryType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

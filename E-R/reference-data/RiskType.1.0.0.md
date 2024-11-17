@@ -148,11 +148,11 @@ Proposed reference values: risk, event, near miss, best practice, lessons learne
 
 |`id` with prefix `namespace:reference-data--RiskType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BP|BP|Best Practice|-|For use when using the Risk object to record or summarise a Best Practice|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|EVENT|EVENT|Event|-|Use when reporting an actual event occurring on a wellbore|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 6d56d60b.|2022-01-03T15:16:25+01:00|
-|LL|LL|Lesson Learned|-|For use when using the Risk object to record or summarise a Lesson Learned|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|OBS|OBS|Observation|-|For use when using the Risk object to record an Observation|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|RISK|RISK|Risk|-|Use when the Risk entry relates to the possibility the something unwanted will occur|WITSML|Workbook Published/RiskType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|BP|BP|Best Practice|-|For use when using the Risk object to record or summarise a Best Practice|WITSML|Workbook ReferenceValues/Published/RiskType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|EVENT|EVENT|Event|-|Use when reporting an actual event occurring on a wellbore|WITSML|Workbook ReferenceValues/Published/RiskType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LL|LL|Lesson Learned|-|For use when using the Risk object to record or summarise a Lesson Learned|WITSML|Workbook ReferenceValues/Published/RiskType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|OBS|OBS|Observation|-|For use when using the Risk object to record an Observation|WITSML|Workbook ReferenceValues/Published/RiskType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|RISK|RISK|Risk|-|Use when the Risk entry relates to the possibility the something unwanted will occur|WITSML|Workbook ReferenceValues/Published/RiskType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

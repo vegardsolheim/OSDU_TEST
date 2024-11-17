@@ -12,6 +12,7 @@ Target Category such as geological target or driller target
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [TargetType.1.xlsx](../../ReferenceValues/Published/TargetType.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--TargetType:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--TargetType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-TargetType.1.0.0.xlsx](../../Proposals/reference-data/schema-TargetType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TargetType.1.0.0.json](../../Authoring/reference-data/TargetType.1.0.0.json)
 * Link to &rarr; [Generated Schema TargetType.1.0.0.json](../../Generated/reference-data/TargetType.1.0.0.json)
@@ -146,13 +147,13 @@ Target Category such as geological target or driller target
 * Link to the full reference value manifest for &rarr; [TargetType](../../ReferenceValues/Manifests/reference-data/OPEN/TargetType.1.json).
 * Link to the reference value workbook for &rarr; [TargetType.1.xlsx](../../ReferenceValues/Published/TargetType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--TargetType:`|Code|Name|NameAlias|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Drillers|Drillers|Drillers|-|Drillers|OSDU|Drillers|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Geological|Geological|Geological|-|Geological|OSDU|Geological|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Other|Other|Other|-|Other|OSDU|Other|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Seismic|Seismic|Seismic|-|Seismic|OSDU|Seismic|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Unknown|Unknown|Unknown|-|Unknown|OSDU|Unknown|Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--TargetType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Drillers|Drillers|Drillers|-|Drillers|OSDU|Workbook ReferenceValues/Published/TargetType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Geological|Geological|Geological|-|Geological|OSDU|Workbook ReferenceValues/Published/TargetType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Other|Other|Other|-|Other|OSDU|Workbook ReferenceValues/Published/TargetType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Seismic|Seismic|Seismic|-|Seismic|OSDU|Workbook ReferenceValues/Published/TargetType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Unknown|Unknown|Unknown|-|Unknown|OSDU|Workbook ReferenceValues/Published/TargetType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

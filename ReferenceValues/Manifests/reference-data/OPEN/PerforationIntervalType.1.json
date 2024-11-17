@@ -24,8 +24,8 @@
         "Name": "Abrasive HP Fluid Jet",
         "Description": "Abrasive High Pressure Fluid Jet.",
         "Code": "Abrasive-HP-FluidJet",
-        "Source": "Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationIntervalType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Jet Perforate",
         "Description": "The use of shaped explosive charges to create perforation tunnels. The explosive charge produces an extremely high-pressure jet that penetrates the casing or liner to shoot into the reservoir formation.",
         "Code": "JetPerforate",
-        "Source": "Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationIntervalType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "BulletPerf",
         "Description": "An early perforating method that used a hardened steel bullet or projectile, propelled by an explosive charge, to create a\u00a0perforation\u00a0tunnel. This method creates a low-permeability\u00a0crushed zone\u00a0and leaves the bullet and associated debris jammed at the end of the tunnel.",
         "Code": "BulletPerf",
-        "Source": "Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationIntervalType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "HPFluidJet",
         "Description": "High Pressure Water Jet.",
         "Code": "HPFluidJet",
-        "Source": "Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationIntervalType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "T/C Punch",
         "Description": "Tubing Perforator Punch.",
         "Code": "T-C-Punch",
-        "Source": "Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationIntervalType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "Undefined",
         "Description": "Undefined",
         "Code": "Undefined",
-        "Source": "Workbook Published/PerforationIntervalType.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationIntervalType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

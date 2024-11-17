@@ -148,9 +148,9 @@ The Perforating Gun Firing Head Type used in a perforation interval.
 
 |`id` with prefix `namespace:reference-data--PerforationGunFiringHeadType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|DetonatingBar|DetonatingBar|Detonating Bar|-|Detonating Bar|Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Electronic|Electronic|Electronic|-|Electronic|Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Hydraulic|Hydraulic|Hydraulic|-|Hydraulic|Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|DetonatingBar|DetonatingBar|Detonating Bar|-|Detonating Bar|Workbook ReferenceValues/Published/PerforationGunFiringHeadType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Electronic|Electronic|Electronic|-|Electronic|Workbook ReferenceValues/Published/PerforationGunFiringHeadType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Hydraulic|Hydraulic|Hydraulic|-|Hydraulic|Workbook ReferenceValues/Published/PerforationGunFiringHeadType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

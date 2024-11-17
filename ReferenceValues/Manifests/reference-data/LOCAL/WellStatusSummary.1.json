@@ -30,8 +30,8 @@
         "Code": "Planning",
         "ConditionID": "{{NAMESPACE}}:reference-data--WellCondition:Active:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Planning:",
-        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellStatusSummary.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -63,8 +63,8 @@
         "Code": "Drilling",
         "ConditionID": "{{NAMESPACE}}:reference-data--WellCondition:Active:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Constructing:",
-        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellStatusSummary.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -97,13 +97,10 @@
         "ConditionID": "{{NAMESPACE}}:reference-data--WellCondition:Active:",
         "FluidDirectionID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Outflow:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
-        "PrimaryProductTypeIDs": [
-          "{{NAMESPACE}}:reference-data--WellProductType:Oil:"
-        ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Oil:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
-        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellStatusSummary.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,15 +134,10 @@
         "FluidDirectionID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Outflow:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
         "PlayTypeID": "{{NAMESPACE}}:reference-data--PlayType:Shale.ShaleOil:",
-        "PrimaryProductTypeIDs": [
-          "{{NAMESPACE}}:reference-data--WellProductType:Oil.Light:",
-          "{{NAMESPACE}}:reference-data--WellProductType:Oil.FineLight:",
-          "{{NAMESPACE}}:reference-data--WellProductType:Oil.PremiumLight:"
-        ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Oil.Light:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
-        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellStatusSummary.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -179,14 +171,11 @@
         "FluidDirectionID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Outflow:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
         "PlayTypeID": "{{NAMESPACE}}:reference-data--PlayType:Shale.ShaleOil:",
-        "PrimaryProductTypeIDs": [
-          "{{NAMESPACE}}:reference-data--WellProductType:Oil:"
-        ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Oil:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
         "ShowProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
-        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellStatusSummary.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -219,13 +208,10 @@
         "ConditionID": "{{NAMESPACE}}:reference-data--WellCondition:Active:",
         "FluidDirectionID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Inflow:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
-        "PrimaryProductTypeIDs": [
-          "{{NAMESPACE}}:reference-data--WellProductType:Gas:"
-        ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Inject:",
-        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellStatusSummary.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -259,13 +245,10 @@
         "ConditionID": "{{NAMESPACE}}:reference-data--WellCondition:Active:",
         "FluidDirectionID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Inflow:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
-        "PrimaryProductTypeIDs": [
-          "{{NAMESPACE}}:reference-data--WellProductType:Gas:"
-        ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Inject:",
-        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellStatusSummary.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -299,13 +282,10 @@
         "ConditionID": "{{NAMESPACE}}:reference-data--WellCondition:Active:",
         "FluidDirectionID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Inflow:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
-        "PrimaryProductTypeIDs": [
-          "{{NAMESPACE}}:reference-data--WellProductType:Gas:"
-        ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Inject:",
-        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellStatusSummary.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -338,13 +318,10 @@
         "ConditionID": "{{NAMESPACE}}:reference-data--WellCondition:Active:",
         "FluidDirectionID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Outflow:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
-        "PrimaryProductTypeIDs": [
-          "{{NAMESPACE}}:reference-data--WellProductType:Gas:"
-        ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
-        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellStatusSummary.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -378,8 +355,8 @@
         "FluidDirectionID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Static:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Research:",
-        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellStatusSummary.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -412,13 +389,10 @@
         "ConditionID": "{{NAMESPACE}}:reference-data--WellCondition:Inactive.Shutin:",
         "FluidDirectionID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Outflow:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
-        "PrimaryProductTypeIDs": [
-          "{{NAMESPACE}}:reference-data--WellProductType:Gas:"
-        ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
-        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellStatusSummary.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -451,13 +425,10 @@
         "ConditionID": "{{NAMESPACE}}:reference-data--WellCondition:Inactive.Idle:",
         "FluidDirectionID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Outflow:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
-        "PrimaryProductTypeIDs": [
-          "{{NAMESPACE}}:reference-data--WellProductType:Gas:"
-        ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
-        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook ReferenceValues/Published/WellStatusSummary.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

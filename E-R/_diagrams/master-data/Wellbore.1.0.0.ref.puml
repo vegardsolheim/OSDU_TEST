@@ -57,6 +57,8 @@ WellLog  →  SeismicReferenceElevation.VerticalReferenceEntityID
 WellLog  →  VerticalMeasurement.VerticalReferenceEntityID
 WellLogAcquisition  →  VerticalMeasurement.VerticalReferenceEntityID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalReferenceEntityID
+WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalReferenceEntityID
+WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalReferenceEntityID
 WellSiteStructure  →  VerticalMeasurements[].VerticalReferenceEntityID
 Wellbore  →  VerticalMeasurements[].VerticalReferenceEntityID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -149,6 +151,9 @@ class "WellLogAcquisition" <<master-data>> {
 WellboreID
 }
 class "WellPlanningWellbore" <<master-data>> {
+WellboreID
+}
+class "WellPressureTestAcquisitionJob" <<master-data>> {
 WellboreID
 }
 class "Wellbore" <<master-data>> {

@@ -138,14 +138,14 @@ Mathematical form of velocity interpolation between discretely sample nodes, suc
 
 |`id` with prefix `namespace:reference-data--InterpolationMethod:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|BicubicSpline|BicubicSpline|Bicubic Spline|-|Double Surface based interpolation piecewise defined from 3rd degrees polynomials.|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|ConstantVerticallyDown|ConstantVerticallyDown|Constant Vertically Down|-|Same constant applied vertically, Downward|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|ConstantVerticallyMidway|ConstantVerticallyMidway|Constant Vertically Midway|-|Same constant applied vertically, Midway|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|ConstantVerticallyUp|ConstantVerticallyUp|Constant Vertically Up|-|Same constant applied vertically, Upward|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|HorizonBased|HorizonBased|Horizon Based|-|Seismic Horizon steered/constrained type of interpolation|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|LinearInSpace|LinearInSpace|Linear In Space|-|Linear interpolation between 3D references points (X;Y;Z)|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|LinearInTime|LinearInTime|Linear In Time|-|Linear interpolation between multiple &#x27;time locations&#x27;.|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Trilinear|Trilinear|Trilinear|-|3D interpolation built from three dependent 1D equations.|Workbook Published/InterpolationMethod.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|BicubicSpline|BicubicSpline|Bicubic Spline|-|Double Surface based interpolation piecewise defined from 3rd degrees polynomials.|Workbook ReferenceValues/Published/InterpolationMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ConstantVerticallyDown|ConstantVerticallyDown|Constant Vertically Down|-|Same constant applied vertically, Downward|Workbook ReferenceValues/Published/InterpolationMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ConstantVerticallyMidway|ConstantVerticallyMidway|Constant Vertically Midway|-|Same constant applied vertically, Midway|Workbook ReferenceValues/Published/InterpolationMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ConstantVerticallyUp|ConstantVerticallyUp|Constant Vertically Up|-|Same constant applied vertically, Upward|Workbook ReferenceValues/Published/InterpolationMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HorizonBased|HorizonBased|Horizon Based|-|Seismic Horizon steered/constrained type of interpolation|Workbook ReferenceValues/Published/InterpolationMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LinearInSpace|LinearInSpace|Linear In Space|-|Linear interpolation between 3D references points (X;Y;Z)|Workbook ReferenceValues/Published/InterpolationMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LinearInTime|LinearInTime|Linear In Time|-|Linear interpolation between multiple &#x27;time locations&#x27;.|Workbook ReferenceValues/Published/InterpolationMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Trilinear|Trilinear|Trilinear|-|3D interpolation built from three dependent 1D equations.|Workbook ReferenceValues/Published/InterpolationMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

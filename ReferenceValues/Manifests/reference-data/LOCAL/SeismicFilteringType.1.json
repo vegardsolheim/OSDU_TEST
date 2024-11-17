@@ -24,8 +24,8 @@
         "Name": "Low Cut",
         "Description": "Lower frequencies filtered out (aka High pass)",
         "Code": "LowCut",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.",
-        "CommitDate": "2021-02-10T09:05:03+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "High Cut",
         "Description": "Upper frequencies filtered out (aka Low pass)",
         "Code": "HighCut",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.",
-        "CommitDate": "2021-02-10T09:05:03+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Spiking Deconvolution",
         "Description": "Time-domain, least squares prediction of flat spectrum..",
         "Code": "Decon",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.",
-        "CommitDate": "2021-02-10T09:05:03+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Multiple Elimination",
         "Description": "General class of multiple removal.",
         "Code": "Demultiple",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.",
-        "CommitDate": "2021-02-10T09:05:03+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Notch",
         "Description": "Specific, narrow band of frequencies filtered out.",
         "Code": "Notch",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.",
-        "CommitDate": "2021-02-10T09:05:03+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "Predictive Deconvolution",
         "Description": "Time domain, least squares prediction and removal of time shifted signal.",
         "Code": "PredDecon",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.",
-        "CommitDate": "2021-02-10T09:05:03+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -186,8 +186,8 @@
         "Name": "Wiener",
         "Description": "General class least-squares filtering using wiener-levinson method.",
         "Code": "Wiener",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.",
-        "CommitDate": "2021-02-10T09:05:03+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -213,8 +213,8 @@
         "Name": "Maximum Entropy",
         "Description": "Signal prediction with maximum uncertainty using burg method.",
         "Code": "MaxEntropy",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.",
-        "CommitDate": "2021-02-10T09:05:03+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -240,8 +240,8 @@
         "Name": "Minimum Entropy",
         "Description": "Signal prediction maximizing spikiness.",
         "Code": "MinEntropy",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.",
-        "CommitDate": "2021-02-10T09:05:03+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -267,8 +267,8 @@
         "Name": "F-K",
         "Description": "Signal removal in frequency-wavenumber space.",
         "Code": "FK",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.",
-        "CommitDate": "2021-02-10T09:05:03+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -294,8 +294,8 @@
         "Name": "Tau-P",
         "Description": "Signal removal in ray parameter-intercept time space.",
         "Code": "TauP",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.",
-        "CommitDate": "2021-02-10T09:05:03+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -321,8 +321,8 @@
         "Name": "K-L",
         "Description": "Karhunen\u2013Lo\u00e8ve filter.",
         "Code": "KL",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.",
-        "CommitDate": "2021-02-10T09:05:03+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -348,8 +348,8 @@
         "Name": "Bandpass",
         "Description": "Lower and upper frequencies filtered out.",
         "Code": "Bandpass",
-        "Source": "Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.",
-        "CommitDate": "2021-02-10T09:05:03+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

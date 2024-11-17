@@ -148,8 +148,8 @@ A reference list containing the different types of sampling points. It refers to
 
 |`id` with prefix `namespace:reference-data--SamplingPointType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|FlowPort|FlowPort|Flow Port|-|This defines a conduit from an equipment within a facility from which fluid samples can be acquired. This is only used in conjunction with WellheadSampleAcquisition, SeparatorSampleAcquisition, FacilitySampleAcquisition|FlowPort|OpenGroup|PRODML|Evergreen|Workbook Published/SamplingPointType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
-|Valve|Valve|Valve|-|This references a device used in controlling the flow of fluid through an equipment. This is only used in conjunction with WellheadSampleAcquisition, SeparatorSampleAcquisition, FacilitySampleAcquisition.|Valve|OpenGroup|PRODML|Evergreen|Workbook Published/SamplingPointType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|FlowPort|FlowPort|Flow Port|-|This defines a conduit from an equipment within a facility from which fluid samples can be acquired. This is only used in conjunction with WellheadSampleAcquisition, SeparatorSampleAcquisition, FacilitySampleAcquisition|FlowPort|OpenGroup|PRODML|Evergreen|Workbook ReferenceValues/Published/SamplingPointType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Valve|Valve|Valve|-|This references a device used in controlling the flow of fluid through an equipment. This is only used in conjunction with WellheadSampleAcquisition, SeparatorSampleAcquisition, FacilitySampleAcquisition.|Valve|OpenGroup|PRODML|Evergreen|Workbook ReferenceValues/Published/SamplingPointType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

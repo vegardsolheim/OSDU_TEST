@@ -307,6 +307,15 @@ Define the geologic unit (including stratigraphic units) or fluid intervals alon
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# WellboreIntervalSet.1.2.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [WellPressureTestAcquisitionJob.1.0.0](../master-data/WellPressureTestAcquisitionJob.1.0.0.md) | PrognosedInterpretationSetID | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # WellboreIntervalSet.1.2.0 Usage (Untyped References)
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

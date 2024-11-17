@@ -148,11 +148,11 @@ A classification of how well an aquifer delivers recharge water to the reservoir
 
 |`id` with prefix `namespace:reference-data--AquiferStrengthType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Moderate|Moderate|Moderate|-|A moderate aquifer is one in which the water-influx rate is less than the reservoir’s fluid withdrawal rate at reservoir conditions|Workbook ReferenceValues/Authoring/AquiferStrengthType.1.0.0.xlsx; commit SHA d3969cb9.|2023-12-15T16:42:23+00:00|
-|NoAquifer|NoAquifer|No Aquifer|-|There is no water-influx|Workbook ReferenceValues/Authoring/AquiferStrengthType.1.0.0.xlsx; commit SHA d3969cb9.|2023-12-15T16:42:23+00:00|
-|Strong|Strong|Strong|-|A strong aquifer is one in which the water-influx rate approaches the reservoir’s fluid withdrawal rate at reservoir conditions|Workbook ReferenceValues/Authoring/AquiferStrengthType.1.0.0.xlsx; commit SHA d3969cb9.|2023-12-15T16:42:23+00:00|
-|Unknown|Unknown|Unknown|-|Unknown strength of the water-influx|Workbook ReferenceValues/Authoring/AquiferStrengthType.1.0.0.xlsx; commit SHA d3969cb9.|2023-12-15T16:42:23+00:00|
-|Weak|Weak|Weak|-|A weak aquifer is one in which the water-influx rate is appreciably less than the reservoir’s fluid withdrawal rate at reservoir conditions|Workbook ReferenceValues/Authoring/AquiferStrengthType.1.0.0.xlsx; commit SHA d3969cb9.|2023-12-15T16:42:23+00:00|
+|Moderate|Moderate|Moderate|-|A moderate aquifer is one in which the water-influx rate is less than the reservoir’s fluid withdrawal rate at reservoir conditions|Workbook ReferenceValues/Authoring/AquiferStrengthType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|NoAquifer|NoAquifer|No Aquifer|-|There is no water-influx|Workbook ReferenceValues/Authoring/AquiferStrengthType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Strong|Strong|Strong|-|A strong aquifer is one in which the water-influx rate approaches the reservoir’s fluid withdrawal rate at reservoir conditions|Workbook ReferenceValues/Authoring/AquiferStrengthType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Unknown|Unknown|Unknown|-|Unknown strength of the water-influx|Workbook ReferenceValues/Authoring/AquiferStrengthType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Weak|Weak|Weak|-|A weak aquifer is one in which the water-influx rate is appreciably less than the reservoir’s fluid withdrawal rate at reservoir conditions|Workbook ReferenceValues/Authoring/AquiferStrengthType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

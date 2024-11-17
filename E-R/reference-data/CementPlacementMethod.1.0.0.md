@@ -148,11 +148,11 @@ Further details on the Cement plug placement methods (pump and pull, or balanced
 
 |`id` with prefix `namespace:reference-data--CementPlacementMethod:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BalancedPlug|BalancedPlug|Balanced Plug|-|Balanced Plug|OSDU|Workbook Published/CementPlacementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|EnhancedBalancedPlug|EnhancedBalancedPlug|Enhanced Balanced Plug|-|Enhanced Balanced Plug|OSDU|Workbook Published/CementPlacementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|ForwardCirculation|ForwardCirculation|Forward Circulation|-|Forward Circulation|OSDU|Workbook Published/CementPlacementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|PumpAndPull|PumpAndPull|Pump and Pull|-|Pump and Pull|OSDU|Workbook Published/CementPlacementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|ReverseCirculation|ReverseCirculation|Reverse Circulation|-|Reverse Circulation|OSDU|Workbook Published/CementPlacementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|BalancedPlug|BalancedPlug|Balanced Plug|-|Balanced Plug|OSDU|Workbook ReferenceValues/Published/CementPlacementMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|EnhancedBalancedPlug|EnhancedBalancedPlug|Enhanced Balanced Plug|-|Enhanced Balanced Plug|OSDU|Workbook ReferenceValues/Published/CementPlacementMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ForwardCirculation|ForwardCirculation|Forward Circulation|-|Forward Circulation|OSDU|Workbook ReferenceValues/Published/CementPlacementMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PumpAndPull|PumpAndPull|Pump and Pull|-|Pump and Pull|OSDU|Workbook ReferenceValues/Published/CementPlacementMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ReverseCirculation|ReverseCirculation|Reverse Circulation|-|Reverse Circulation|OSDU|Workbook ReferenceValues/Published/CementPlacementMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

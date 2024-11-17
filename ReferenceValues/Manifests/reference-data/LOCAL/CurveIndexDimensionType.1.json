@@ -24,8 +24,8 @@
         "Name": "Time ",
         "Description": "Curve describing time series",
         "Code": "Time ",
-        "Source": "Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/CurveIndexDimensionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Depth",
         "Description": "Curve describing depth series",
         "Code": "Depth",
-        "Source": "Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/CurveIndexDimensionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Unitless",
         "Description": "Curve describing series which sequence being not associated to any physical growth",
         "Code": "Unitless",
-        "Source": "Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/CurveIndexDimensionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

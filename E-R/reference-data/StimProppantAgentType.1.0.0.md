@@ -148,11 +148,11 @@ The types of proppant used within a Stimulation Job/Stage.
 
 |`id` with prefix `namespace:reference-data--StimProppantAgentType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Ceramic|Ceramic|Ceramic|-|Man-made engineered ceramic proppant|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Ceramic|Ceramic|Ceramic|-|Man-made engineered ceramic proppant|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|
 |ResinCoatedCeramic|ResinCoatedCeramic|Resin Coated Ceramic|-|Man-made engineered resin coated ceramic proppant|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|
 |ResinCoatedSand|ResinCoatedSand|Resin Coated Sand|-|Resin Coated Natural Sand|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|
-|Sand|Sand|Sand|-|Natural Sand|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
-|SinteredBauxite|SinteredBauxite|Sintered Bauxite|-|High strength artificial proppant is made from  bauxite as the main raw material sintered at high temperatures.|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 521a8d5c.|2024-03-06T09:23:58+00:00|
+|Sand|Sand|Sand|-|Natural Sand|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|
+|SinteredBauxite|SinteredBauxite|Sintered Bauxite|-|High strength artificial proppant is made from  bauxite as the main raw material sintered at high temperatures.|OSDU|Workbook ReferenceValues/Authoring/StimProppantAgentType.1.xlsx; commit SHA 4803b7d2.|2024-03-06T09:33:22+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

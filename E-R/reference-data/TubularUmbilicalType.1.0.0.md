@@ -139,12 +139,12 @@ Used to describe the type of tubular umbilical.
 
 |`id` with prefix `namespace:reference-data--TubularUmbilicalType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|InactiveIndicator|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BottomToTop|~~BottomToTop~~|~~Bottom to Top~~|~~-~~|~~DEPRECATED: This value belongs to TubularDirection and should never have been used.~~|~~-~~|~~Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.~~|~~2023-10-20T07:58:19+00:00~~|~~True~~|
-|ControlLine|ControlLine|Control Line|-|Control line for downhole tool.|OSDU|Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.|2023-10-20T07:58:19+00:00|-|
-|Gauge|Gauge|Gauge|-|Sensor or gauge cable.|OSDU|Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.|2023-10-20T07:58:19+00:00|-|
-|I-Wire|I-Wire|I-Wire|-|Intelligent/smart well control/sensor line.|OSDU|Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.|2023-10-20T07:58:19+00:00|-|
-|InjectionLine|InjectionLine|Injection Line|-|Hydraulic line to inject liquid or gas.|OSDU|Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.|2023-10-20T07:58:19+00:00|-|
-|TopToBottom|~~TopToBottom~~|~~Top to Bottom~~|~~-~~|~~DEPRECATED: This value belongs to TubularDirection and should never have been used.~~|~~-~~|~~Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.~~|~~2023-10-20T07:58:19+00:00~~|~~True~~|
+|BottomToTop|~~BottomToTop~~|~~Bottom to Top~~|~~-~~|~~DEPRECATED: This value belongs to TubularDirection and should never have been used.~~|~~-~~|~~Workbook ReferenceValues/Published/TubularUmbilicalType.1.xlsx; commit SHA 56f7c736.~~|~~2024-02-09T16:51:15+00:00~~|~~True~~|
+|ControlLine|ControlLine|Control Line|-|Control line for downhole tool.|OSDU|Workbook ReferenceValues/Published/TubularUmbilicalType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|-|
+|Gauge|Gauge|Gauge|-|Sensor or gauge cable.|OSDU|Workbook ReferenceValues/Published/TubularUmbilicalType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|-|
+|I-Wire|I-Wire|I-Wire|-|Intelligent/smart well control/sensor line.|OSDU|Workbook ReferenceValues/Published/TubularUmbilicalType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|-|
+|InjectionLine|InjectionLine|Injection Line|-|Hydraulic line to inject liquid or gas.|OSDU|Workbook ReferenceValues/Published/TubularUmbilicalType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|-|
+|TopToBottom|~~TopToBottom~~|~~Top to Bottom~~|~~-~~|~~DEPRECATED: This value belongs to TubularDirection and should never have been used.~~|~~-~~|~~Workbook ReferenceValues/Published/TubularUmbilicalType.1.xlsx; commit SHA 56f7c736.~~|~~2024-02-09T16:51:15+00:00~~|~~True~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

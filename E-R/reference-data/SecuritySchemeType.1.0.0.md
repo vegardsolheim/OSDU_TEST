@@ -148,8 +148,8 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 
 |`id` with prefix `namespace:reference-data--SecuritySchemeType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Bearer|Bearer|Bearer Token|-|Requests are authorized using an access key, such as a JSON Web Token (JWT).|OSDU|Workbook Published/SecuritySchemeType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
-|OAuth2|OAuth2|OAuth 2.0|-|Requests are authorized using open, industry-standard OAuth 2.0 authorization flows.|OSDU|Workbook Published/SecuritySchemeType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|Bearer|Bearer|Bearer Token|-|Requests are authorized using an access key, such as a JSON Web Token (JWT).|OSDU|Workbook ReferenceValues/Published/SecuritySchemeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|OAuth2|OAuth2|OAuth 2.0|-|Requests are authorized using open, industry-standard OAuth 2.0 authorization flows.|OSDU|Workbook ReferenceValues/Published/SecuritySchemeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

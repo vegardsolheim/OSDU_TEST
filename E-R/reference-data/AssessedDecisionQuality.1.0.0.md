@@ -148,9 +148,9 @@ It is a measure of how well a decision is made, taking into account factors such
 
 |`id` with prefix `namespace:reference-data--AssessedDecisionQuality:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Insufficient|Insufficient|Insufficient|-|Decision Quality is insufficient to justify making the decision.|Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA 845fd53e.|2024-01-31T18:03:51+00:00|
-|ResidualRisk|ResidualRisk|Residual Risk|-|Decision Quality is within acceptable range, but with residual risk.|Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA 845fd53e.|2024-01-31T18:03:51+00:00|
-|Sufficient|Sufficient|Sufficient|-|The decision quality is deemed to be sufficient.|Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA bc4d1454.|2023-10-01T13:33:36+00:00|
+|Insufficient|Insufficient|Insufficient|-|Decision Quality is insufficient to justify making the decision.|Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ResidualRisk|ResidualRisk|Residual Risk|-|Decision Quality is within acceptable range, but with residual risk.|Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Sufficient|Sufficient|Sufficient|-|The decision quality is deemed to be sufficient.|Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

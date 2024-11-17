@@ -148,8 +148,8 @@ The type of Cement evaluation logging tool.
 
 |`id` with prefix `namespace:reference-data--CementEvalLogType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CBL|CBL|Cement Bond Log|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CBL"<br>&nbsp;&nbsp;}<br>]|Cement Bond Log|OSDU|Workbook Published/CementEvalLogType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CEL|CEL|Cement Evaluation Log|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CEL"<br>&nbsp;&nbsp;}<br>]|Cement Evaluation Log|OSDU|Workbook Published/CementEvalLogType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|CBL|CBL|Cement Bond Log|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CBL"<br>&nbsp;&nbsp;}<br>]|Cement Bond Log|OSDU|Workbook ReferenceValues/Published/CementEvalLogType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CEL|CEL|Cement Evaluation Log|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CEL"<br>&nbsp;&nbsp;}<br>]|Cement Evaluation Log|OSDU|Workbook ReferenceValues/Published/CementEvalLogType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

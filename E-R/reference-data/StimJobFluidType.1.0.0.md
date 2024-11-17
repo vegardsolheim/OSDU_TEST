@@ -148,16 +148,16 @@ The Fluid Types and associated Sub-types which may be pumped during a Stimulatio
 
 |`id` with prefix `namespace:reference-data--StimJobFluidType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|(COMPANY: insert comment)|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Acid.Acid|Acid.Acid|Acid|-|Acid|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|
+|Acid.Acid|Acid.Acid|Acid|-|Acid|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
 |Acid|Acid|Acid-based|-|Stimulation fluid containing a reactive acid to treat the reservoir|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
-|Condensate|Condensate|Condensate|-|Condensate|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|
+|Condensate|Condensate|Condensate|-|Condensate|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
 |Foam.Binary|Foam.Binary|Binary Foam|-|Binary Foam produced using two gases as the gaseous phase and a liquid|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
 |Foam.CO2|Foam.CO2|CO2 Foam|-|Foam fluid using CO2 as the gaseous phase and liquid as the external phase|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
 |Foam.N2|Foam.N2|N2 Foam|-|Foam fluid using N2 as the gaseous phase and liquid as the external phase|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
 |Foam|Foam|Foam-based|-|Foam stimulation fluid in which gas is dispersed in a liquid phase|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
-|Gas.CO2N2|Gas.CO2N2|Carbon Dioxide And Nitrogen|-|Carbon Dioxide And Nitrogen|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|
-|Gas.CO2Water|Gas.CO2Water|Carbon Dioxide And Water|-|Carbon Dioxide And Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|
-|Gas.CO2|Gas.CO2|Carbon Dioxide|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CO2"<br>&nbsp;&nbsp;}<br>]|Carbon Dioxide|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|Shell|2024-03-05T18:01:26+00:00|
+|Gas.CO2N2|Gas.CO2N2|Carbon Dioxide And Nitrogen|-|Carbon Dioxide And Nitrogen|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gas.CO2Water|Gas.CO2Water|Carbon Dioxide And Water|-|Carbon Dioxide And Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
+|Gas.CO2|Gas.CO2|Carbon Dioxide|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"CO2"<br>&nbsp;&nbsp;}<br>]|Carbon Dioxide|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
 |Gas.LPG|Gas.LPG|Liquefied Petroleum Gas|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"LPG"<br>&nbsp;&nbsp;}<br>]|Liquefied Petroleum Gas|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
 |Gas.N2|Gas.N2|Nitrogen|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"N2"<br>&nbsp;&nbsp;}<br>]|Nitrogen|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
 |Gas|Gas|Gas-based|-|Stimulation fluid with Gas as the Base|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
@@ -184,7 +184,7 @@ The Fluid Types and associated Sub-types which may be pumped during a Stimulatio
 |Water.HotSaltWater|Water.HotSaltWater|Hot Salt Water|-|Hot Salt Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
 |Water.Produced|Water.Produced|Produced Water|-|Produced Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
 |Water.Salt|Water.Salt|Salt Water|-|Salt Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
-|Water.Slick|Water.Slick|Slick Water|-|Slick Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA bdc4f034.|-|2024-03-05T18:01:26+00:00|
+|Water.Slick|Water.Slick|Slick Water|-|Slick Water|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|-|2024-03-13T18:58:29+00:00|
 |Water|Water|Water-Based|-|Stimulation fluid with Water as the Base|OSDU|Workbook ReferenceValues/Authoring/StimJobFluidType.1.xlsx; commit SHA 6fa30d37.|Shell|2024-03-13T18:58:29+00:00|
 
 

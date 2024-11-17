@@ -32,8 +32,8 @@
         "Code": "ISO.LargeBoulder",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -67,8 +67,8 @@
         "Code": "ISO.Boulder",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -102,8 +102,8 @@
         "Code": "ISO.Cobble",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Code": "ISO.Gravel",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -172,8 +172,8 @@
         "Code": "ISO.Gravel.CoarseGravel",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -207,8 +207,8 @@
         "Code": "ISO.Gravel.MediumGravel",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -242,8 +242,8 @@
         "Code": "ISO.Gravel.FineGravel",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -277,8 +277,8 @@
         "Code": "ISO.Sand",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -312,8 +312,8 @@
         "Code": "ISO.Sand.CoarseSand",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -347,8 +347,8 @@
         "Code": "ISO.Sand.MediumSand",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -382,8 +382,8 @@
         "Code": "ISO.Sand.FineSand",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -417,8 +417,8 @@
         "Code": "ISO.Silt",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -452,8 +452,8 @@
         "Code": "ISO.Silt.CoarseSilt",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -487,8 +487,8 @@
         "Code": "ISO.Silt.MediumSilt",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -522,8 +522,8 @@
         "Code": "ISO.Silt.FineSilt",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -557,8 +557,8 @@
         "Code": "ISO.Clay",
         "AttributionAuthority": "ISO",
         "AttributionPublication": "ISO 14688-1",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -585,8 +585,8 @@
         "Description": "Wentworth scale: Grain size larger than 256\u00a0mm",
         "Code": "Wentworth.Boulder",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -613,8 +613,8 @@
         "Description": "Wentworth scale: Grain size between 64 mm and 256\u00a0mm.",
         "Code": "Wentworth.Cobble",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -641,8 +641,8 @@
         "Description": "Wentworth scale: Grain size between 2 mm and 64\u00a0mm.",
         "Code": "Wentworth.Pebble",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -675,8 +675,8 @@
         "Description": "Wentworth scale: Grain size between 32 mm and 64\u00a0mm.",
         "Code": "Wentworth.Pebble.VeryCoarseGravel",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -709,8 +709,8 @@
         "Description": "Wentworth scale: Grain size between 16 mm and 32\u00a0mm.",
         "Code": "Wentworth.Pebble.CoarseGravel",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -743,8 +743,8 @@
         "Description": "Wentworth scale: Grain size between 8 mm and 16\u00a0mm.",
         "Code": "Wentworth.Pebble.MediumGravel",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -777,8 +777,8 @@
         "Description": "Wentworth scale: Grain size between 4 mm and 8\u00a0mm.",
         "Code": "Wentworth.Pebble.FineGravel",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -811,8 +811,8 @@
         "Description": "Wentworth scale: Grain size between 2 mm and 4\u00a0mm.",
         "Code": "Wentworth.Pebble.VeryFineGravel",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -839,8 +839,8 @@
         "Description": "Wentworth scale: Grain size between 1mm and 2\u00a0mm.",
         "Code": "Wentworth.VeryCoarseSand",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -867,8 +867,8 @@
         "Description": "Wentworth scale: Grain size between 0.5 mm and 1\u00a0mm.",
         "Code": "Wentworth.CoarseSand",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -895,8 +895,8 @@
         "Description": "Wentworth scale: Grain size between 0.25 mm and 0.5\u00a0mm.",
         "Code": "Wentworth.MediumSand",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -923,8 +923,8 @@
         "Description": "Wentworth scale: Grain size between 0.125 mm and 0.250\u00a0mm.",
         "Code": "Wentworth.FineSand",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -951,8 +951,8 @@
         "Description": "Wentworth scale: Grain size between 0.0625 mm and 0.125\u00a0mm.",
         "Code": "Wentworth.VeryFineSand",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -985,8 +985,8 @@
         "Description": "Wentworth scale: Grain size between 0.0039 mm and 0.0625 mm.",
         "Code": "Wentworth.Silt",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1019,8 +1019,8 @@
         "Description": "Wentworth scale: Grain size between 0.98 \u03bcm and 3.9\u00a0\u03bcm.",
         "Code": "Wentworth.Clay",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1053,8 +1053,8 @@
         "Description": "Wentworth scale: Grain size between 0.95 nm and 977\u00a0nm.",
         "Code": "Wentworth.Colloid",
         "AttributionPublication": "Wentworth, C. K. (1922). \"A Scale of Grade and Class Terms for Clastic Sediments\". The Journal of Geology. 30 (5): 377\u2013392. ",
-        "Source": "Workbook Published/GrainSizeClassification.1.0.0.xlsx; commit SHA cab01380.",
-        "CommitDate": "2022-08-18T10:39:13+02:00"
+        "Source": "Workbook ReferenceValues/Published/GrainSizeClassification.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

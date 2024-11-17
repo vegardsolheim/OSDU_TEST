@@ -25,8 +25,8 @@
         "Description": "Estimated volume for TotalGas.",
         "Code": "TotalGas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Estimated volume for TotalHydrocarbonGas.",
         "Code": "TotalHydrocarbonGas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Estimated volume for Non-AssociatedGas.",
         "Code": "Non-AssociatedGas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Estimated volume for Non-AssociatedHydrocarbonGas.",
         "Code": "Non-AssociatedHydrocarbonGas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Estimated volume for AssociatedGas.",
         "Code": "AssociatedGas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "Estimated volume for AssociatedHydrocarbon.",
         "Code": "AssociatedHydrocarbon",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "Estimated volume for GasCapGas.",
         "Code": "GasCapGas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         "Description": "Estimated volume for GasCapHydrocarbonGas.",
         "Code": "GasCapHydrocarbonGas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -249,8 +249,8 @@
         "Description": "Estimated volume for DissolvedGas.",
         "Code": "DissolvedGas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -277,8 +277,8 @@
         "Description": "Estimated volume for DissolvedHydrocarbonGas.",
         "Code": "DissolvedHydrocarbonGas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -305,8 +305,8 @@
         "Description": "Estimated volume for Condensate.",
         "Code": "Condensate",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -333,8 +333,8 @@
         "Description": "Estimated volume for CondensateGas.",
         "Code": "CondensateGas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -361,8 +361,8 @@
         "Description": "Estimated volume for CondensateOil.",
         "Code": "CondensateOil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -389,8 +389,8 @@
         "Description": "Estimated volume for Oil.",
         "Code": "Oil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -417,8 +417,8 @@
         "Description": "Estimated volume for CarbonDioxide.",
         "Code": "CarbonDioxide",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -445,8 +445,8 @@
         "Description": "Estimated volume for HydrogenSulfide.",
         "Code": "HydrogenSulfide",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -473,8 +473,8 @@
         "Description": "Estimated volume for Nitrogen.",
         "Code": "Nitrogen",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -501,8 +501,8 @@
         "Description": "Estimated volume for Hydrocarbon.",
         "Code": "Hydrocarbon",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -529,8 +529,8 @@
         "Description": "Estimated volume for Petroleum.",
         "Code": "Petroleum",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -557,8 +557,8 @@
         "Description": "Estimated volume for Water.",
         "Code": "Water",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.0.0.xlsx; commit SHA 12275075.",
-        "CommitDate": "2023-06-29T09:16:44+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReservoirEstimatedVolumePropertyType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

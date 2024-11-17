@@ -148,11 +148,11 @@ Descriptive terms for the quality and condition of fossils within a sample.
 
 |`id` with prefix `namespace:reference-data--FossilPreservation:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Good|Good|Good|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
-|Medium|Medium|Medium|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
-|Poor|Poor|Poor|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
-|Very%20Good|Very Good|Very Good|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
-|Very%20poor|Very poor|Very poor|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.0.0.xlsx; commit SHA 2401b4be.|2023-08-17T16:32:20+00:00|
+|Good|Good|Good|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Medium|Medium|Medium|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Poor|Poor|Poor|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Very%20Good|Very Good|Very Good|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Very%20poor|Very poor|Very poor|-|-|Workbook ReferenceValues/Published/FossilPreservation.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

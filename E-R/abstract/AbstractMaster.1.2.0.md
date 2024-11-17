@@ -208,6 +208,7 @@ Properties shared with all master-data schema instances.
 | Included by | [TubularAssembly.2.1.0](../master-data/TubularAssembly.2.1.0.md) | allOf | one |  |
 | Included by | [TubularComponent.2.0.0](../master-data/TubularComponent.2.0.0.md) | allOf | one |  |
 | Included by | [TubularComponent.2.1.0](../master-data/TubularComponent.2.1.0.md) | allOf | one |  |
+| Included by | [TubularComponent.2.2.0](../master-data/TubularComponent.2.2.0.md) | allOf | one |  |
 | Included by | [TubularExternalComponent.2.0.0](../master-data/TubularExternalComponent.2.0.0.md) | allOf | one |  |
 | Included by | [TubularUmbilical.2.0.0](../master-data/TubularUmbilical.2.0.0.md) | allOf | one |  |
 | Included by | [UserProfile.1.0.0](../master-data/UserProfile.1.0.0.md) | allOf | one |  |
@@ -229,6 +230,8 @@ Properties shared with all master-data schema instances.
 | Included by | [WellPlanningWell.1.1.0](../master-data/WellPlanningWell.1.1.0.md) | allOf | one |  |
 | Included by | [WellPlanningWellbore.1.1.0](../master-data/WellPlanningWellbore.1.1.0.md) | allOf | one |  |
 | Included by | [WellPlanningWellbore.1.2.0](../master-data/WellPlanningWellbore.1.2.0.md) | allOf | one |  |
+| Included by | [WellPlanningWellbore.1.3.0](../master-data/WellPlanningWellbore.1.3.0.md) | allOf | one |  |
+| Included by | [WellPressureTestAcquisitionJob.1.0.0](../master-data/WellPressureTestAcquisitionJob.1.0.0.md) | allOf | one |  |
 | Included by | [WellSiteStructure.1.0.0](../master-data/WellSiteStructure.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -24,10 +24,9 @@
         "Name": "Barge",
         "Description": "Barge",
         "AttributionAuthority": "IADC",
-        "ID": "Barge",
         "Code": "Barge",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,10 +52,9 @@
         "Name": "Completion Package",
         "Description": "Completion Package",
         "AttributionAuthority": "Shell",
-        "ID": "Completion%20Package",
         "Code": "Completion Package",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -82,10 +80,9 @@
         "Name": "Coring Unit",
         "Description": "Coring Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Coring%20Unit",
         "Code": "Coring Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -111,10 +108,9 @@
         "Name": "Crane",
         "Description": "Crane",
         "AttributionAuthority": "Shell",
-        "ID": "Crane",
         "Code": "Crane",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -140,10 +136,9 @@
         "Name": "Drill Ship",
         "Description": "Drill Ship",
         "AttributionAuthority": "IADC",
-        "ID": "Drill%20Ship",
         "Code": "Drill Ship",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -169,10 +164,9 @@
         "Name": "Floater",
         "Description": "Floater",
         "AttributionAuthority": "IADC",
-        "ID": "Floater",
         "Code": "Floater",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -198,10 +192,9 @@
         "Name": "Flushby Unit",
         "Description": "Flushby Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Flushby%20Unit",
         "Code": "Flushby Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -227,10 +220,9 @@
         "Name": "Fracking Unit",
         "Description": "Fracking Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Fracking%20Unit",
         "Code": "Fracking Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -256,10 +248,9 @@
         "Name": "Heli-Rig",
         "Description": "Heli-Rig",
         "AttributionAuthority": "Shell",
-        "ID": "Heli-Rig",
         "Code": "Heli-Rig",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -285,10 +276,9 @@
         "Name": "Hoist/Light Rig",
         "Description": "Hoist/Light Rig",
         "AttributionAuthority": "Shell",
-        "ID": "Hoist%2FLight%20Rig",
         "Code": "Hoist/Light Rig",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -314,10 +304,9 @@
         "Name": "Hydraulic W/O Unit",
         "Description": "Hydraulic W/O Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Hydraulic%20W%2FO%20Unit",
         "Code": "Hydraulic W/O Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -343,10 +332,9 @@
         "Name": "Jack-up",
         "Description": "Jack-up",
         "AttributionAuthority": "IADC",
-        "ID": "Jack-up",
         "Code": "Jack-up",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -372,10 +360,9 @@
         "Name": "Jack-up over Platform",
         "Description": "Jack-up over Platform",
         "AttributionAuthority": "Shell",
-        "ID": "Jack-up%20over%20Platform",
         "Code": "Jack-up over Platform",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -401,10 +388,9 @@
         "Name": "Land",
         "Description": "Land",
         "AttributionAuthority": "IADC",
-        "ID": "Land",
         "Code": "Land",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -430,10 +416,9 @@
         "Name": "Lift Boat",
         "Description": "Lift Boat",
         "AttributionAuthority": "Shell",
-        "ID": "Lift%20Boat",
         "Code": "Lift Boat",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -459,10 +444,9 @@
         "Name": "Motorised (Land) Cantilever",
         "Description": "Motorised (Land) Cantilever",
         "AttributionAuthority": "Shell",
-        "ID": "Motorised%20%28Land%29%20Cantilever",
         "Code": "Motorised (Land) Cantilever",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -488,10 +472,9 @@
         "Name": "Other",
         "Description": "Other",
         "AttributionAuthority": "Shell",
-        "ID": "Other",
         "Code": "Other",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -517,10 +500,9 @@
         "Name": "Permanently Moored Vessel for Production",
         "Description": "Permanently Moored Vessel for Production",
         "AttributionAuthority": "Shell",
-        "ID": "Permanently%20Moored%20Vessel%20for%20Production",
         "Code": "Permanently Moored Vessel for Production",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -546,10 +528,9 @@
         "Name": "Platform",
         "Description": "Platform",
         "AttributionAuthority": "IADC",
-        "ID": "Platform",
         "Code": "Platform",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -575,10 +556,9 @@
         "Name": "Platform - rigid leg",
         "Description": "Platform - rigid leg",
         "AttributionAuthority": "Shell",
-        "ID": "Platform%20-%20rigid%20leg",
         "Code": "Platform - rigid leg",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -604,10 +584,9 @@
         "Name": "Platform - Tethered Leg (TLP)",
         "Description": "Platform - Tethered Leg (TLP)",
         "AttributionAuthority": "Shell",
-        "ID": "Platform%20-%20Tethered%20Leg%20%28TLP%29",
         "Code": "Platform - Tethered Leg (TLP)",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -633,10 +612,9 @@
         "Name": "Platform Tender-Assisted Jack-Up Type",
         "Description": "Platform Tender-Assisted Jack-Up Type",
         "AttributionAuthority": "Shell",
-        "ID": "Platform%20Tender-Assisted%20Jack-Up%20Type",
         "Code": "Platform Tender-Assisted Jack-Up Type",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -662,10 +640,9 @@
         "Name": "Platform Tender-Assisted Semi-Sub Type",
         "Description": "Platform Tender-Assisted Semi-Sub Type",
         "AttributionAuthority": "Shell",
-        "ID": "Platform%20Tender-Assisted%20Semi-Sub%20Type",
         "Code": "Platform Tender-Assisted Semi-Sub Type",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -691,10 +668,9 @@
         "Name": "Pro-Rod Unit",
         "Description": "Pro-Rod Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Pro-Rod%20Unit",
         "Code": "Pro-Rod Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -720,10 +696,9 @@
         "Name": "Pump / Integrity Unit",
         "Description": "Pump / Integrity Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Pump%20%2F%20Integrity%20Unit",
         "Code": "Pump / Integrity Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -749,10 +724,9 @@
         "Name": "Pumping Unit",
         "Description": "Pumping Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Pumping%20Unit",
         "Code": "Pumping Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -778,10 +752,9 @@
         "Name": "Rig / Work Unit list - Coil Tubing Unit",
         "Description": "Rig / Work Unit list - Coil Tubing Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Rig%20%2F%20Work%20Unit%20list%20-%20Coil%20Tubing%20Unit",
         "Code": "Rig / Work Unit list - Coil Tubing Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -807,10 +780,9 @@
         "Name": "Rigless Abandonment Unit",
         "Description": "Rigless Abandonment Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Rigless%20Abandonment%20Unit",
         "Code": "Rigless Abandonment Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -836,10 +808,9 @@
         "Name": "Semi-submersible",
         "Description": "Semi-submersible",
         "AttributionAuthority": "IADC",
-        "ID": "Semi-submersible",
         "Code": "Semi-submersible",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -865,10 +836,9 @@
         "Name": "Slickline Unit",
         "Description": "Slickline Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Slickline%20Unit",
         "Code": "Slickline Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -894,10 +864,9 @@
         "Name": "Snubbing Unit",
         "Description": "Snubbing Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Snubbing%20Unit",
         "Code": "Snubbing Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -923,10 +892,9 @@
         "Name": "Spar Platform Rig",
         "Description": "Spar Platform Rig",
         "AttributionAuthority": "Shell",
-        "ID": "Spar%20Platform%20Rig",
         "Code": "Spar Platform Rig",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -952,10 +920,9 @@
         "Name": "Swab Rig",
         "Description": "Swab Rig",
         "AttributionAuthority": "Shell",
-        "ID": "Swab%20Rig",
         "Code": "Swab Rig",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -981,10 +948,9 @@
         "Name": "Swamp Barge",
         "Description": "Swamp Barge",
         "AttributionAuthority": "Shell",
-        "ID": "Swamp%20Barge",
         "Code": "Swamp Barge",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1010,10 +976,9 @@
         "Name": "Tender Barge",
         "Description": "Tender Barge",
         "AttributionAuthority": "Shell",
-        "ID": "Tender%20Barge",
         "Code": "Tender Barge",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1039,10 +1004,9 @@
         "Name": "Vessel of opportunity",
         "Description": "Vessel of opportunity",
         "AttributionAuthority": "Shell",
-        "ID": "Vessel%20of%20opportunity",
         "Code": "Vessel of opportunity",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1068,10 +1032,9 @@
         "Name": "Well Intervention Vessel",
         "Description": "Well Intervention Vessel",
         "AttributionAuthority": "Shell",
-        "ID": "Well%20Intervention%20Vessel",
         "Code": "Well Intervention Vessel",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1097,10 +1060,9 @@
         "Name": "Well Test Unit",
         "Description": "Well Test Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Well%20Test%20Unit",
         "Code": "Well Test Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1126,10 +1088,9 @@
         "Name": "Wellhead Maintenance Unit",
         "Description": "Wellhead Maintenance Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Wellhead%20Maintenance%20Unit",
         "Code": "Wellhead Maintenance Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1155,10 +1116,9 @@
         "Name": "Wireline Unit",
         "Description": "Wireline Unit",
         "AttributionAuthority": "Shell",
-        "ID": "Wireline%20Unit",
         "Code": "Wireline Unit",
-        "Source": "Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/RigType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

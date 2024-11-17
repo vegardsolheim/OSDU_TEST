@@ -24,8 +24,8 @@
         "Name": "CMP/Absolute Offset",
         "Description": "Traces are sorted by common mid or image point and increasing absolute source-receiver offset.",
         "Code": "CMP.AbsoluteOffset",
-        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicTraceSortOrder.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -56,8 +56,8 @@
         ],
         "Description": "For a common mid or image point, traces are sorted by increasing common offset and increasing azimuth (requires offset binning).",
         "Code": "CMP.Offset.Azimuth",
-        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicTraceSortOrder.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -88,8 +88,8 @@
         ],
         "Description": "For a common mid or image point, traces are sorted by increasing common azimuth and increasing offset (requires azimuth binning).",
         "Code": "CMP.Azimuth.Offset",
-        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicTraceSortOrder.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -115,8 +115,8 @@
         "Name": "Shot/Detect Line/Detect Point",
         "Description": "Traces are sorted by shot number, detect line or cable and detector point or receiver, depending on land or marine acquisition.",
         "Code": "Shot.DetectLine.DetectPoint",
-        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicTraceSortOrder.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -142,8 +142,8 @@
         "Name": "Receiver/Cable/Shot",
         "Description": "Traces are sorted by receiver, cable and shot number in marine acquisition case.",
         "Code": "Receiver.Cable.Shot",
-        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicTraceSortOrder.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -169,8 +169,8 @@
         "Name": "Detect Point/Source Line/Source Point",
         "Description": "Traces are sorted by detect point, source line and source point for single common receiver gather in land/OBS acquisition case.",
         "Code": "DetectPoint.SourceLine.SourcePoint",
-        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicTraceSortOrder.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -196,8 +196,8 @@
         "Name": "Detect Line/Detect Point/Source Line/Source Point",
         "Description": "Traces are sorted by detect line, detect point, source line and source point for multiple common receiver gathers in land/OBS acquisition case.",
         "Code": "DetectLine.DetectPoint.SourceLine.SourcePoint",
-        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicTraceSortOrder.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -223,8 +223,8 @@
         "Name": "Cross Spread Sort",
         "Description": "Traces are sorted by increasing source line and source point and increasing detect line and detect point.",
         "Code": "CrossSpreadSort",
-        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.",
-        "CommitDate": "2021-12-08T19:13:29+01:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicTraceSortOrder.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -252,8 +252,8 @@
         "Code": "InLine",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG Wiki",
-        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 4d0e5334.",
-        "CommitDate": "2022-08-29T08:23:14+02:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicTraceSortOrder.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -281,8 +281,8 @@
         "Code": "CrossLine",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG Wiki",
-        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 4d0e5334.",
-        "CommitDate": "2022-08-29T08:23:14+02:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicTraceSortOrder.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]
