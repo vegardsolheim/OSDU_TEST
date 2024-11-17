@@ -11,10 +11,10 @@ The design of the Casing in a wellbore
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * **Migration Guide (M22)** [`osdu:wks:master-data--CasingDesign:1.1.0` &rarr; `osdu:wks:master-data--CasingDesign:1.2.0`](../../Guides/MigrationGuides/M22/master-data--CasingDesign.1.1.0.md)
-* Link to &rarr; Proposal workbook [CasingDesign.1.2.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/CasingDesign.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [CasingDesign.1.2.0.xlsx](../../Proposals/master-data/CasingDesign.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CasingDesign.1.2.0.json](../../Authoring/master-data/CasingDesign.1.2.0.json)
 * Link to &rarr; [Generated Schema CasingDesign.1.2.0.json](../../Generated/master-data/CasingDesign.1.2.0.json)
-* Link to &rarr; [Community Schema Registration Resource CasingDesign.1.2.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/CasingDesign.1.2.0.json)
+* Link to &rarr; [Community Schema Registration Resource CasingDesign.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/CasingDesign.1.2.0.json)
 * Link to &rarr; [Example Record CasingDesign.1.2.0.json](../../Examples/master-data/CasingDesign.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

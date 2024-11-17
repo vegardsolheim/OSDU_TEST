@@ -12,7 +12,7 @@ A collection of work product components such as might be produced by a business 
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema WorkProduct.1.0.0.json](../../Authoring/work-product/WorkProduct.1.0.0.json)
 * Link to &rarr; [Generated Schema WorkProduct.1.0.0.json](../../Generated/work-product/WorkProduct.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WorkProduct.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product/WorkProduct.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WorkProduct.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product/WorkProduct.1.0.0.json)
 * Link to &rarr; [Example Record WorkProduct.1.0.0.json](../../Examples/work-product/WorkProduct.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)

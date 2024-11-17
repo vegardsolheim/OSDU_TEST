@@ -12,10 +12,10 @@ File.OGC.GeoTIFF represents a standard, tagged image file format defined by the 
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0`](File.OGC.GeoTIFF.1.1.0.md)
 * **Migration Guide (M23.1)** [`osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0` &rarr; `osdu:wks:dataset--File.OGC.GeoTIFF:1.1.0`](../../Guides/MigrationGuides/M23.1/dataset--File.OGC.GeoTIFF.1.0.0.md)
-* Link to &rarr; Proposal workbook [File.OGC.GeoTIFF.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/dataset/File.OGC.GeoTIFF.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [File.OGC.GeoTIFF.1.0.0.xlsx](../../Proposals/dataset/File.OGC.GeoTIFF.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.OGC.GeoTIFF.1.0.0.json](../../Authoring/dataset/File.OGC.GeoTIFF.1.0.0.json)
 * Link to &rarr; [Generated Schema File.OGC.GeoTIFF.1.0.0.json](../../Generated/dataset/File.OGC.GeoTIFF.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource File.OGC.GeoTIFF.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/dataset/File.OGC.GeoTIFF.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource File.OGC.GeoTIFF.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.OGC.GeoTIFF.1.0.0.json)
 * Link to &rarr; [Example Record File.OGC.GeoTIFF.1.0.0.json](../../Examples/dataset/File.OGC.GeoTIFF.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -14,10 +14,10 @@ A document can be any document that is required to be stored in an electronic fo
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--Document:1.2.0`](Document.1.2.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--Document:1.3.0`](Document.1.3.0.md)
 * **Migration Guide (M19)** [`osdu:wks:work-product-component--Document:1.1.0` &rarr; `osdu:wks:work-product-component--Document:1.2.0`](../../Guides/MigrationGuides/M19/work-product-component--Document.1.1.0.md)
 * **Migration Guide (M17)** [`osdu:wks:work-product-component--Document:1.0.0` &rarr; `osdu:wks:work-product-component--Document:1.1.0`](../../Guides/MigrationGuides/M17/Document.1.0.0.md)
-* Link to &rarr; Proposal workbook [Document.1.1.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/Document.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [Document.1.1.0.xlsx](../../Proposals/work-product-component/Document.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema Document.1.1.0.json](../../Authoring/work-product-component/Document.1.1.0.json)
 * Link to &rarr; [Generated Schema Document.1.1.0.json](../../Generated/work-product-component/Document.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource Document.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/Document.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource Document.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/Document.1.1.0.json)
 * Link to &rarr; [Example Record Document.1.1.0.json](../../Examples/work-product-component/Document.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

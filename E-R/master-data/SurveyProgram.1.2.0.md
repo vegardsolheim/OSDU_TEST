@@ -11,10 +11,10 @@ The plan for obtaining directional survey data by survey sections, acquired duri
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:master-data--SurveyProgram:1.1.0` &rarr; `osdu:wks:master-data--SurveyProgram:1.2.0`](../../Guides/MigrationGuides/M19/master-data--SurveyProgram.1.1.0.md)
-* Link to &rarr; Proposal workbook [SurveyProgram.1.2.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/SurveyProgram.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [SurveyProgram.1.2.0.xlsx](../../Proposals/master-data/SurveyProgram.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SurveyProgram.1.2.0.json](../../Authoring/master-data/SurveyProgram.1.2.0.json)
 * Link to &rarr; [Generated Schema SurveyProgram.1.2.0.json](../../Generated/master-data/SurveyProgram.1.2.0.json)
-* Link to &rarr; [Community Schema Registration Resource SurveyProgram.1.2.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/SurveyProgram.1.2.0.json)
+* Link to &rarr; [Community Schema Registration Resource SurveyProgram.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/SurveyProgram.1.2.0.json)
 * Link to &rarr; [Example Record SurveyProgram.1.2.0.json](../../Examples/master-data/SurveyProgram.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 

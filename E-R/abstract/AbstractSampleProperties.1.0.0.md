@@ -11,10 +11,10 @@ Enter a meaningful description for AbstractSampleProperties.
 * First deployed with milestone M22, tag v0.25.1
 * **Superseded by** &rarr; [`osdu:wks:AbstractSampleProperties:1.1.0`](AbstractSampleProperties.1.1.0.md)
 * **Migration Guide (M23.0)** [`osdu:wks:AbstractSampleProperties:1.0.0` &rarr; `osdu:wks:AbstractSampleProperties:1.1.0`](../../Guides/MigrationGuides/M23.0/abstract--AbstractSampleProperties.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractSampleProperties.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractSampleProperties.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractSampleProperties.1.0.0.xlsx](../../Proposals/abstract/AbstractSampleProperties.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractSampleProperties.1.0.0.json](../../Authoring/abstract/AbstractSampleProperties.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractSampleProperties.1.0.0.json](../../Generated/abstract/AbstractSampleProperties.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractSampleProperties.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractSampleProperties.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractSampleProperties.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractSampleProperties.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

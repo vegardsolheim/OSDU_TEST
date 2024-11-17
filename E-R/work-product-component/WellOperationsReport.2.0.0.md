@@ -13,10 +13,10 @@ A standard report of all drilling, completion or well work events conducted on a
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.1.0`](WellOperationsReport.2.1.0.md)
 * **Migration Guide (M25.2)** [`osdu:wks:work-product-component--WellOperationsReport:2.0.0` &rarr; `osdu:wks:work-product-component--WellOperationsReport:2.1.0`](../../Guides/MigrationGuides/M25.2/work-product-component--WellOperationsReport.2.0.0.md)
 * **Migration Guide (M22)** [`osdu:wks:master-data--OperationsReport:1.4.0` &rarr; `osdu:wks:work-product-component--WellOperationsReport:2.0.0`](../../Guides/MigrationGuides/M22/master-data--OperationsReport.1.4.0.md)
-* Link to &rarr; Proposal workbook [WellOperationsReport.2.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/WellOperationsReport.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [WellOperationsReport.2.0.0.xlsx](../../Proposals/work-product-component/WellOperationsReport.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellOperationsReport.2.0.0.json](../../Authoring/work-product-component/WellOperationsReport.2.0.0.json)
 * Link to &rarr; [Generated Schema WellOperationsReport.2.0.0.json](../../Generated/work-product-component/WellOperationsReport.2.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellOperationsReport.2.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/WellOperationsReport.2.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellOperationsReport.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/WellOperationsReport.2.0.0.json)
 * Link to &rarr; [Example Record WellOperationsReport.2.0.0.json](../../Examples/work-product-component/WellOperationsReport.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

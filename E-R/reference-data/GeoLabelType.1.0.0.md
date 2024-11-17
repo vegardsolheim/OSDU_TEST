@@ -12,10 +12,10 @@ A reference value list to categorize GeoLabels (used by work-product-component--
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [GeoLabelType.1.xlsx](../../ReferenceValues/Authoring/GeoLabelType.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-GeoLabelType.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-GeoLabelType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-GeoLabelType.1.0.0.xlsx](../../Proposals/reference-data/schema-GeoLabelType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GeoLabelType.1.0.0.json](../../Authoring/reference-data/GeoLabelType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoLabelType.1.0.0.json](../../Generated/reference-data/GeoLabelType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource GeoLabelType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/GeoLabelType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GeoLabelType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/GeoLabelType.1.0.0.json)
 * Link to &rarr; [Example Record GeoLabelType.1.0.0.json](../../Examples/reference-data/GeoLabelType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: GeoLabelSet Usage](../../Examples/WorkedExamples/ReservoirManagement/GeoLabels/README.md)
 

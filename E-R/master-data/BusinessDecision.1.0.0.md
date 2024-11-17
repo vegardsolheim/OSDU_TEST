@@ -10,10 +10,10 @@ The record of a technical or business decision capturing the context of the deci
 * Schema status: PUBLISHED
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
-* Link to &rarr; Proposal workbook [BusinessDecision.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/BusinessDecision.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [BusinessDecision.1.0.0.xlsx](../../Proposals/master-data/BusinessDecision.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BusinessDecision.1.0.0.json](../../Authoring/master-data/BusinessDecision.1.0.0.json)
 * Link to &rarr; [Generated Schema BusinessDecision.1.0.0.json](../../Generated/master-data/BusinessDecision.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource BusinessDecision.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/BusinessDecision.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource BusinessDecision.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/BusinessDecision.1.0.0.json)
 * Link to &rarr; [Example Record BusinessDecision.1.0.0.json](../../Examples/master-data/BusinessDecision.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Direct Hydrocarbon Indicator Chance of Validity (DHI COV)](../../Examples/WorkedExamples/BusinessDecisions/DHICOV/README.md)
 * Link to worked examples in context &rarr; [Topic: Farm-In](../../Examples/WorkedExamples/BusinessDecisions/FarmIn/README.md)

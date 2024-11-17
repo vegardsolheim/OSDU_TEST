@@ -12,10 +12,10 @@ The actual or theoretical pressure conditions applied to a rock or fluid sample 
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Migration Guide (M23.1)** [`osdu:wks:reference-data--PressureMeasurementType:1.0.0` &rarr; `osdu:wks:reference-data--PressureMeasurementType:1.0.1`](../../Guides/MigrationGuides/M23.1/reference-data--PressureMeasurementType.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-PressureMeasurementType.1.0.1.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-PressureMeasurementType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-PressureMeasurementType.1.0.1.xlsx](../../Proposals/reference-data/schema-PressureMeasurementType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema PressureMeasurementType.1.0.1.json](../../Authoring/reference-data/PressureMeasurementType.1.0.1.json)
 * Link to &rarr; [Generated Schema PressureMeasurementType.1.0.1.json](../../Generated/reference-data/PressureMeasurementType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource PressureMeasurementType.1.0.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/PressureMeasurementType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource PressureMeasurementType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PressureMeasurementType.1.0.1.json)
 * Link to &rarr; [Example Record PressureMeasurementType.1.0.1.json](../../Examples/reference-data/PressureMeasurementType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

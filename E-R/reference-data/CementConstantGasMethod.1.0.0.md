@@ -13,10 +13,10 @@ Constant gas ratio method for measuring average density.
 * Reference value type, governance model: OPEN
 * Reference value workbook [CementConstantGasMethod.1.xlsx](../../ReferenceValues/Published/CementConstantGasMethod.1.xlsx)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--CementConstantGasMethod:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--CementConstantGasMethod.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-CementConstantGasMethod.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-CementConstantGasMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-CementConstantGasMethod.1.0.0.xlsx](../../Proposals/reference-data/schema-CementConstantGasMethod.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CementConstantGasMethod.1.0.0.json](../../Authoring/reference-data/CementConstantGasMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema CementConstantGasMethod.1.0.0.json](../../Generated/reference-data/CementConstantGasMethod.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource CementConstantGasMethod.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/CementConstantGasMethod.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource CementConstantGasMethod.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/CementConstantGasMethod.1.0.0.json)
 * Link to &rarr; [Example Record CementConstantGasMethod.1.0.0.json](../../Examples/reference-data/CementConstantGasMethod.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

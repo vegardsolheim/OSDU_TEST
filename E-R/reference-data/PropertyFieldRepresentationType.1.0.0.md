@@ -14,7 +14,7 @@ The type of topology used to represent the discrete velocity observations, such 
 * Reference value workbook [PropertyFieldRepresentationType.1.xlsx](../../ReferenceValues/Published/PropertyFieldRepresentationType.1.xlsx)
 * Link to &rarr; [Authoring Schema PropertyFieldRepresentationType.1.0.0.json](../../Authoring/reference-data/PropertyFieldRepresentationType.1.0.0.json)
 * Link to &rarr; [Generated Schema PropertyFieldRepresentationType.1.0.0.json](../../Generated/reference-data/PropertyFieldRepresentationType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource PropertyFieldRepresentationType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/PropertyFieldRepresentationType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PropertyFieldRepresentationType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/PropertyFieldRepresentationType.1.0.0.json)
 * Link to &rarr; [Example Record PropertyFieldRepresentationType.1.0.0.json](../../Examples/reference-data/PropertyFieldRepresentationType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

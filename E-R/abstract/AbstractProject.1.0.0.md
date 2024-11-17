@@ -10,10 +10,10 @@ A Project is a business activity that consumes financial and human resources and
 * Schema status: PUBLISHED
 * First deployed with milestone Initial R3, tag v0.5.0
 * **Migration Guide (M10)** [`osdu:wks:AbstractProject:1.0.0`](../../Guides/MigrationGuides/M10/AbstractProject.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractProject.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractProject.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractProject.1.0.0.xlsx](../../Proposals/abstract/AbstractProject.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractProject.1.0.0.json](../../Authoring/abstract/AbstractProject.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractProject.1.0.0.json](../../Generated/abstract/AbstractProject.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractProject.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractProject.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractProject.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractProject.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

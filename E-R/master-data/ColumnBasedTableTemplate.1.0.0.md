@@ -10,10 +10,10 @@ An instance of a ColumnBasedTableTemplate provides a re-usable set of column def
 * Schema status: PUBLISHED
 * First deployed with milestone M24.2, tag v0.27.2
 * Governance Authorities: OSDU
-* Link to &rarr; Proposal workbook [ColumnBasedTableTemplate.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/ColumnBasedTableTemplate.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [ColumnBasedTableTemplate.1.0.0.xlsx](../../Proposals/master-data/ColumnBasedTableTemplate.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnBasedTableTemplate.1.0.0.json](../../Authoring/master-data/ColumnBasedTableTemplate.1.0.0.json)
 * Link to &rarr; [Generated Schema ColumnBasedTableTemplate.1.0.0.json](../../Generated/master-data/ColumnBasedTableTemplate.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource ColumnBasedTableTemplate.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/ColumnBasedTableTemplate.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ColumnBasedTableTemplate.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ColumnBasedTableTemplate.1.0.0.json)
 * Link to &rarr; [Example Record ColumnBasedTableTemplate.1.0.0.json](../../Examples/master-data/ColumnBasedTableTemplate.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--ColumnBasedTable:1.*`](../../Examples/WorkedExamples/Reservoir%20Data/ColumnBasedTable/README.md)
 

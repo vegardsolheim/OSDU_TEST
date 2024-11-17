@@ -16,7 +16,7 @@ DEPRECATED: Used to describe the type of materials. This catalog contains a mixt
 * **Migration Guide (M25.2)** [`osdu:wks:reference-data--MaterialType:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--MaterialType.1.0.0.md)
 * Link to &rarr; [Authoring Schema MaterialType.1.0.0.json](../../Authoring/reference-data/MaterialType.1.0.0.json)
 * Link to &rarr; [Generated Schema MaterialType.1.0.0.json](../../Generated/reference-data/MaterialType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource MaterialType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/MaterialType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource MaterialType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/MaterialType.1.0.0.json)
 * Link to &rarr; [Example Record MaterialType.1.0.0.json](../../Examples/reference-data/MaterialType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

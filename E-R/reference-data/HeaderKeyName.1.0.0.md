@@ -15,7 +15,7 @@ Reference data for header names of standard fields used in storage file formats,
 * **Migration Guide (M23.1)** [`osdu:wks:reference-data--HeaderKeyName:1.0.0`](../../Guides/MigrationGuides/M23.1/reference-data--HeaderKeyName.1.0.0.md)
 * Link to &rarr; [Authoring Schema HeaderKeyName.1.0.0.json](../../Authoring/reference-data/HeaderKeyName.1.0.0.json)
 * Link to &rarr; [Generated Schema HeaderKeyName.1.0.0.json](../../Generated/reference-data/HeaderKeyName.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource HeaderKeyName.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/HeaderKeyName.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource HeaderKeyName.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/HeaderKeyName.1.0.0.json)
 * Link to &rarr; [Example Record HeaderKeyName.1.0.0.json](../../Examples/reference-data/HeaderKeyName.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 

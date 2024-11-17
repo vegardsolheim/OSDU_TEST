@@ -16,7 +16,7 @@ The method of introducing seismic energy  into the earth. This list is about typ
 * **Migration Guide (M15)** [`osdu:wks:reference-data--SeismicEnergySourceType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`](../../Guides/MigrationGuides/M15/SeismicEnergySourceType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicEnergySourceType.1.0.1.json](../../Authoring/reference-data/SeismicEnergySourceType.1.0.1.json)
 * Link to &rarr; [Generated Schema SeismicEnergySourceType.1.0.1.json](../../Generated/reference-data/SeismicEnergySourceType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicEnergySourceType.1.0.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicEnergySourceType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicEnergySourceType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicEnergySourceType.1.0.1.json)
 * Link to &rarr; [Example Record SeismicEnergySourceType.1.0.1.json](../../Examples/reference-data/SeismicEnergySourceType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -13,10 +13,10 @@ Given a namespace, source and target schema kinds, provide matching rule sets to
 * Reference value type, governance model: LOCAL
 * Reference value workbook [ParentMatchingRuleSets.1.xlsx](../../ReferenceValues/Authoring/ParentMatchingRuleSets.1.xlsx)
 * **Migration Guide (M21)** [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0` &rarr; `osdu:wks:reference-data--ParentMatchingRuleSets:1.2.0`](../../Guides/MigrationGuides/M21/reference-data--ParentMatchingRuleSets.1.1.0.md)
-* Link to &rarr; Proposal workbook [schema-ParentMatchingRuleSets.1.2.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-ParentMatchingRuleSets.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-ParentMatchingRuleSets.1.2.0.xlsx](../../Proposals/reference-data/schema-ParentMatchingRuleSets.1.2.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ParentMatchingRuleSets.1.2.0.json](../../Authoring/reference-data/ParentMatchingRuleSets.1.2.0.json)
 * Link to &rarr; [Generated Schema ParentMatchingRuleSets.1.2.0.json](../../Generated/reference-data/ParentMatchingRuleSets.1.2.0.json)
-* Link to &rarr; [Community Schema Registration Resource ParentMatchingRuleSets.1.2.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ParentMatchingRuleSets.1.2.0.json)
+* Link to &rarr; [Community Schema Registration Resource ParentMatchingRuleSets.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ParentMatchingRuleSets.1.2.0.json)
 * Link to &rarr; [Example Record ParentMatchingRuleSets.1.2.0.json](../../Examples/reference-data/ParentMatchingRuleSets.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
 

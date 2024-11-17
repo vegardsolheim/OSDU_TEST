@@ -14,7 +14,7 @@ Used to describe the type of facility events.
 * Reference value workbook [FacilityEventType.1.xlsx](../../ReferenceValues/Published/FacilityEventType.1.xlsx)
 * Link to &rarr; [Authoring Schema FacilityEventType.1.0.0.json](../../Authoring/reference-data/FacilityEventType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacilityEventType.1.0.0.json](../../Generated/reference-data/FacilityEventType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource FacilityEventType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/FacilityEventType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource FacilityEventType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/FacilityEventType.1.0.0.json)
 * Link to &rarr; [Example Record FacilityEventType.1.0.0.json](../../Examples/reference-data/FacilityEventType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

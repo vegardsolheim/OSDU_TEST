@@ -14,10 +14,10 @@ The general geometrical layout of sources and receivers in a seismic acquisition
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](../../Guides/MigrationGuides/M23.0/reference-data--SeismicGeometryType.1.0.2.md)
 * **Migration Guide (M20)** [`osdu:wks:reference-data--SeismicGeometryType:1.0.2`](../../Guides/MigrationGuides/M20/reference-data--SeismicGeometryType.1.0.2.md)
 * **Migration Guide (M19)** [`osdu:wks:reference-data--SeismicGeometryType:1.0.1` &rarr; `osdu:wks:reference-data--SeismicGeometryType:1.0.2`](../../Guides/MigrationGuides/M19/reference-data--SeismicGeometryType.1.0.1.md)
-* Link to &rarr; Proposal workbook [schema-SeismicGeometryType.1.0.2.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-SeismicGeometryType.1.0.2.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-SeismicGeometryType.1.0.2.xlsx](../../Proposals/reference-data/schema-SeismicGeometryType.1.0.2.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicGeometryType.1.0.2.json](../../Authoring/reference-data/SeismicGeometryType.1.0.2.json)
 * Link to &rarr; [Generated Schema SeismicGeometryType.1.0.2.json](../../Generated/reference-data/SeismicGeometryType.1.0.2.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicGeometryType.1.0.2.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicGeometryType.1.0.2.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicGeometryType.1.0.2.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicGeometryType.1.0.2.json)
 * Link to &rarr; [Example Record SeismicGeometryType.1.0.2.json](../../Examples/reference-data/SeismicGeometryType.1.0.2.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -12,10 +12,10 @@ IADC Dull Grade Gauge Codes for Roller Cone and Fixed Cutter Bit Types.
 * Governance Authorities: IADC
 * Reference value type, governance model: OPEN
 * Reference value workbook [BitDullInnerOuter.1.xlsx](../../ReferenceValues/Published/BitDullInnerOuter.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-BitDullInnerOuter.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-BitDullInnerOuter.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-BitDullInnerOuter.1.0.0.xlsx](../../Proposals/reference-data/schema-BitDullInnerOuter.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BitDullInnerOuter.1.0.0.json](../../Authoring/reference-data/BitDullInnerOuter.1.0.0.json)
 * Link to &rarr; [Generated Schema BitDullInnerOuter.1.0.0.json](../../Generated/reference-data/BitDullInnerOuter.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource BitDullInnerOuter.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/BitDullInnerOuter.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource BitDullInnerOuter.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/BitDullInnerOuter.1.0.0.json)
 * Link to &rarr; [Example Record BitDullInnerOuter.1.0.0.json](../../Examples/reference-data/BitDullInnerOuter.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

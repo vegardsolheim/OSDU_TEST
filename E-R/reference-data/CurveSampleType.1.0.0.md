@@ -12,10 +12,10 @@ The value type of well log curve samples, e.g. Float, double, string.
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Reference value workbook [CurveSampleType.1.xlsx](../../ReferenceValues/Published/CurveSampleType.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-CurveSampleType.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-CurveSampleType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-CurveSampleType.1.0.0.xlsx](../../Proposals/reference-data/schema-CurveSampleType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema CurveSampleType.1.0.0.json](../../Authoring/reference-data/CurveSampleType.1.0.0.json)
 * Link to &rarr; [Generated Schema CurveSampleType.1.0.0.json](../../Generated/reference-data/CurveSampleType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource CurveSampleType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/CurveSampleType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource CurveSampleType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/CurveSampleType.1.0.0.json)
 * Link to &rarr; [Example Record CurveSampleType.1.0.0.json](../../Examples/reference-data/CurveSampleType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

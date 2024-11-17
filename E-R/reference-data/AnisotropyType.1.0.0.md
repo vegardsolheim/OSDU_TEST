@@ -14,7 +14,7 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 * Reference value workbook [AnisotropyType.1.xlsx](../../ReferenceValues/Published/AnisotropyType.1.xlsx)
 * Link to &rarr; [Authoring Schema AnisotropyType.1.0.0.json](../../Authoring/reference-data/AnisotropyType.1.0.0.json)
 * Link to &rarr; [Generated Schema AnisotropyType.1.0.0.json](../../Generated/reference-data/AnisotropyType.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AnisotropyType.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/AnisotropyType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AnisotropyType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/AnisotropyType.1.0.0.json)
 * Link to &rarr; [Example Record AnisotropyType.1.0.0.json](../../Examples/reference-data/AnisotropyType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

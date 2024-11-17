@@ -11,10 +11,10 @@ A seismic processing project is a type of business project which manages the cre
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:master-data--SeismicProcessingProject:1.2.0` &rarr; `osdu:wks:master-data--SeismicProcessingProject:1.3.0`](../../Guides/MigrationGuides/M19/master-data--SeismicProcessingProject.1.2.0.md)
-* Link to &rarr; Proposal workbook [SeismicProcessingProject.1.3.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/SeismicProcessingProject.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [SeismicProcessingProject.1.3.0.xlsx](../../Proposals/master-data/SeismicProcessingProject.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicProcessingProject.1.3.0.json](../../Authoring/master-data/SeismicProcessingProject.1.3.0.json)
 * Link to &rarr; [Generated Schema SeismicProcessingProject.1.3.0.json](../../Generated/master-data/SeismicProcessingProject.1.3.0.json)
-* Link to &rarr; [Community Schema Registration Resource SeismicProcessingProject.1.3.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/SeismicProcessingProject.1.3.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicProcessingProject.1.3.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/SeismicProcessingProject.1.3.0.json)
 * Link to &rarr; [Example Record SeismicProcessingProject.1.3.0.json](../../Examples/master-data/SeismicProcessingProject.1.3.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

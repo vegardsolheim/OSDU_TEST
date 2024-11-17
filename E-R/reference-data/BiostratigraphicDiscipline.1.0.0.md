@@ -12,10 +12,10 @@ List of biostratigraphic disciplines which are defined by the fossil group analy
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [BiostratigraphicDiscipline.1.xlsx](../../ReferenceValues/Published/BiostratigraphicDiscipline.1.xlsx)
-* Link to &rarr; Proposal workbook [schema-BiostratigraphicDiscipline.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-BiostratigraphicDiscipline.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-BiostratigraphicDiscipline.1.0.0.xlsx](../../Proposals/reference-data/schema-BiostratigraphicDiscipline.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BiostratigraphicDiscipline.1.0.0.json](../../Authoring/reference-data/BiostratigraphicDiscipline.1.0.0.json)
 * Link to &rarr; [Generated Schema BiostratigraphicDiscipline.1.0.0.json](../../Generated/reference-data/BiostratigraphicDiscipline.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource BiostratigraphicDiscipline.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/BiostratigraphicDiscipline.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource BiostratigraphicDiscipline.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/BiostratigraphicDiscipline.1.0.0.json)
 * Link to &rarr; [Example Record BiostratigraphicDiscipline.1.0.0.json](../../Examples/reference-data/BiostratigraphicDiscipline.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

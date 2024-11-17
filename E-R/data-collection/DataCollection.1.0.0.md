@@ -12,7 +12,7 @@ Transient collection of object references used e.g. to exchange context between 
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema DataCollection.1.0.0.json](../../Authoring/data-collection/DataCollection.1.0.0.json)
 * Link to &rarr; [Generated Schema DataCollection.1.0.0.json](../../Generated/data-collection/DataCollection.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource DataCollection.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/data-collection/DataCollection.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DataCollection.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/data-collection/DataCollection.1.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

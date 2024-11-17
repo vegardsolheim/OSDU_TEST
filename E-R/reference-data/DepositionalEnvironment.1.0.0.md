@@ -13,10 +13,10 @@ DepositionalEnvironment describes the combination of physical, chemical, and bio
 * Reference value type, governance model: OPEN
 * Reference value workbook [DepositionalEnvironment.1.xlsx](../../ReferenceValues/Published/DepositionalEnvironment.1.xlsx)
 * **Migration Guide (M23.0)** [`osdu:wks:reference-data--DepositionalEnvironment:1.0.0`](../../Guides/MigrationGuides/M23.0/reference-data--DepositionalEnvironment.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-DepositionalEnvironment.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-DepositionalEnvironment.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-DepositionalEnvironment.1.0.0.xlsx](../../Proposals/reference-data/schema-DepositionalEnvironment.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DepositionalEnvironment.1.0.0.json](../../Authoring/reference-data/DepositionalEnvironment.1.0.0.json)
 * Link to &rarr; [Generated Schema DepositionalEnvironment.1.0.0.json](../../Generated/reference-data/DepositionalEnvironment.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource DepositionalEnvironment.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/DepositionalEnvironment.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DepositionalEnvironment.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/DepositionalEnvironment.1.0.0.json)
 * Link to &rarr; [Example Record DepositionalEnvironment.1.0.0.json](../../Examples/reference-data/DepositionalEnvironment.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

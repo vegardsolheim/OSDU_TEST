@@ -10,10 +10,10 @@ Schema for reference-value upgrade usages and value look-up tables.
 * Schema status: PUBLISHED
 * First deployed with milestone M23.1, tag v0.26.1
 * **Migration Guide (M23.1)** [`osdu:wks:AbstractReferenceValueUpgrade:1.0.0` &rarr; `osdu:wks:AbstractReferenceValueUpgrade:2.0.0`](../../Guides/MigrationGuides/M23.1/abstract--AbstractReferenceValueUpgrade.1.0.0.md)
-* Link to &rarr; Proposal workbook [AbstractReferenceValueUpgrade.2.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractReferenceValueUpgrade.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractReferenceValueUpgrade.2.0.0.xlsx](../../Proposals/abstract/AbstractReferenceValueUpgrade.2.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractReferenceValueUpgrade.2.0.0.json](../../Authoring/abstract/AbstractReferenceValueUpgrade.2.0.0.json)
 * Link to &rarr; [Generated Schema AbstractReferenceValueUpgrade.2.0.0.json](../../Generated/abstract/AbstractReferenceValueUpgrade.2.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractReferenceValueUpgrade.2.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractReferenceValueUpgrade.2.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractReferenceValueUpgrade.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractReferenceValueUpgrade.2.0.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

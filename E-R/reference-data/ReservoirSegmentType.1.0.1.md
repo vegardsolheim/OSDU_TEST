@@ -15,10 +15,10 @@ DEPRECATED: No longer recommended for use due to a mixture of concepts. Supersed
 * Reference value workbook [ReservoirSegmentType.1.xlsx](../../ReferenceValues/Published/ReservoirSegmentType.1.xlsx)
 * **Migration Guide (M24.2)** [`osdu:wks:reference-data--ReservoirSegmentType:1.0.1` &rarr; `osdu:wks:reference-data--ReservoirSegmentType:1.0.0`](../../Guides/MigrationGuides/M24.2/reference-data--ReservoirSegmentType.1.0.1.md)
 * **Migration Guide (M24.1)** [`osdu:wks:reference-data--ReservoirSegmentType:1.0.0` &rarr; `osdu:wks:reference-data--ReservoirSegmentType:1.0.1`](../../Guides/MigrationGuides/M24.1/reference-data--ReservoirSegmentType.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-ReservoirSegmentType.1.0.1.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-ReservoirSegmentType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-ReservoirSegmentType.1.0.1.xlsx](../../Proposals/reference-data/schema-ReservoirSegmentType.1.0.1.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirSegmentType.1.0.1.json](../../Authoring/reference-data/ReservoirSegmentType.1.0.1.json)
 * Link to &rarr; [Generated Schema ReservoirSegmentType.1.0.1.json](../../Generated/reference-data/ReservoirSegmentType.1.0.1.json)
-* Link to &rarr; [Community Schema Registration Resource ReservoirSegmentType.1.0.1.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirSegmentType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource ReservoirSegmentType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirSegmentType.1.0.1.json)
 * Link to &rarr; [Example Record ReservoirSegmentType.1.0.1.json](../../Examples/reference-data/ReservoirSegmentType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 

@@ -11,10 +11,10 @@ A Stage treated during a Stimulation Job.
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
-* Link to &rarr; Proposal workbook [StimulationStage.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/work-product-component/StimulationStage.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [StimulationStage.1.0.0.xlsx](../../Proposals/work-product-component/StimulationStage.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StimulationStage.1.0.0.json](../../Authoring/work-product-component/StimulationStage.1.0.0.json)
 * Link to &rarr; [Generated Schema StimulationStage.1.0.0.json](../../Generated/work-product-component/StimulationStage.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource StimulationStage.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/work-product-component/StimulationStage.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource StimulationStage.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/StimulationStage.1.0.0.json)
 * Link to &rarr; [Example Record StimulationStage.1.0.0.json](../../Examples/work-product-component/StimulationStage.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

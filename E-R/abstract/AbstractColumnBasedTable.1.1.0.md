@@ -11,10 +11,10 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
 * First deployed with milestone M19, tag v0.22.0
 * **Superseded by** &rarr; [`osdu:wks:AbstractColumnBasedTable:1.2.0`](AbstractColumnBasedTable.1.2.0.md)
 * **Migration Guide (M24.2)** [`osdu:wks:AbstractColumnBasedTable:1.1.0` &rarr; `osdu:wks:AbstractColumnBasedTable:1.2.0`](../../Guides/MigrationGuides/M24.2/abstract--AbstractColumnBasedTable.1.1.0.md)
-* Link to &rarr; Proposal workbook [AbstractColumnBasedTable.1.1.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/abstract/AbstractColumnBasedTable.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [AbstractColumnBasedTable.1.1.0.xlsx](../../Proposals/abstract/AbstractColumnBasedTable.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractColumnBasedTable.1.1.0.json](../../Authoring/abstract/AbstractColumnBasedTable.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractColumnBasedTable.1.1.0.json](../../Generated/abstract/AbstractColumnBasedTable.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource AbstractColumnBasedTable.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractColumnBasedTable.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractColumnBasedTable.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractColumnBasedTable.1.1.0.json)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

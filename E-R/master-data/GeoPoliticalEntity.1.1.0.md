@@ -11,10 +11,10 @@ A named geographical area which is defined and administered by an official entit
 * First deployed with milestone M19, tag v0.22.0
 * Governance Authorities: OSDU
 * **Migration Guide (M19)** [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0` &rarr; `osdu:wks:master-data--GeoPoliticalEntity:1.1.0`](../../Guides/MigrationGuides/M19/master-data--GeoPoliticalEntity.1.0.0.md)
-* Link to &rarr; Proposal workbook [GeoPoliticalEntity.1.1.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/master-data/GeoPoliticalEntity.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [GeoPoliticalEntity.1.1.0.xlsx](../../Proposals/master-data/GeoPoliticalEntity.1.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema GeoPoliticalEntity.1.1.0.json](../../Authoring/master-data/GeoPoliticalEntity.1.1.0.json)
 * Link to &rarr; [Generated Schema GeoPoliticalEntity.1.1.0.json](../../Generated/master-data/GeoPoliticalEntity.1.1.0.json)
-* Link to &rarr; [Community Schema Registration Resource GeoPoliticalEntity.1.1.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/master-data/GeoPoliticalEntity.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource GeoPoliticalEntity.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/GeoPoliticalEntity.1.1.0.json)
 * Link to &rarr; [Example Record GeoPoliticalEntity.1.1.0.json](../../Examples/master-data/GeoPoliticalEntity.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Hierarchical Organisations](../../Examples/WorkedExamples/Organisation/README.md)
 

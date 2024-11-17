@@ -12,10 +12,10 @@ Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead str
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Migration Guide (M20)** [`osdu:wks:reference-data--WellFluidDirection:1.0.0`](../../Guides/MigrationGuides/M20/reference-data--WellFluidDirection.1.0.0.md)
-* Link to &rarr; Proposal workbook [schema-WellFluidDirection.1.0.0.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/Proposals/reference-data/schema-WellFluidDirection.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; Proposal workbook [schema-WellFluidDirection.1.0.0.xlsx](../../Proposals/reference-data/schema-WellFluidDirection.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema WellFluidDirection.1.0.0.json](../../Authoring/reference-data/WellFluidDirection.1.0.0.json)
 * Link to &rarr; [Generated Schema WellFluidDirection.1.0.0.json](../../Generated/reference-data/WellFluidDirection.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource WellFluidDirection.1.0.0.json](../../SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellFluidDirection.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellFluidDirection.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/WellFluidDirection.1.0.0.json)
 * Link to &rarr; [Example Record WellFluidDirection.1.0.0.json](../../Examples/reference-data/WellFluidDirection.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
