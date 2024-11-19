@@ -8,12 +8,13 @@
 A content schema defining which group-type--EntityType a given DDMS instance can serve.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:content--DdmsFootPrint:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M24.2, tag v0.27.2
+* First deployed with milestone M25.3, tag v0.28.3
 * Link to &rarr; Proposal workbook [DdmsFootPrint.1.0.0.xlsx](../../Proposals/content/DdmsFootPrint.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DdmsFootPrint.1.0.0.json](../../Authoring/content/DdmsFootPrint.1.0.0.json)
 * Link to &rarr; [Generated Schema DdmsFootPrint.1.0.0.json](../../Generated/content/DdmsFootPrint.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource DdmsFootPrint.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/content/DdmsFootPrint.1.0.0.json)
 * Link to &rarr; [Example Record DdmsFootPrint.1.0.0.json](../../Examples/content/DdmsFootPrint.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Capabilities of DDMSs](../../Examples/WorkedExamples/Capabilities/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
