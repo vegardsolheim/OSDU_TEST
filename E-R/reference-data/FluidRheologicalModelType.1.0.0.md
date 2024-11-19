@@ -151,10 +151,10 @@ Mathematical model used in cement calculations
 
 |`id` with prefix `namespace:reference-data--FluidRheologicalModelType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Bingham|Bingham|Bingham|-|Bingham|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
-|Herschel%20Buckley|Herschel Buckley|Herschel Buckley|-|Herschel Buckley|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
-|Newtonian|Newtonian|Newtonian|-|Newtonian|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
-|Power%20Law|Power Law|Power Law|-|Power Law|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.0.1.xlsx; commit SHA 09ebadc9.|2023-03-08T16:54:27+00:00|
+|Bingham|Bingham|Bingham|-|Bingham|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Herschel%20Buckley|Herschel Buckley|Herschel Buckley|-|Herschel Buckley|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Newtonian|Newtonian|Newtonian|-|Newtonian|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Power%20Law|Power Law|Power Law|-|Power Law|OSDU|Workbook ReferenceValues/Published/FluidRheologicalModelType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

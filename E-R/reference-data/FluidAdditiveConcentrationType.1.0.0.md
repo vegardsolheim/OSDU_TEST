@@ -148,10 +148,10 @@ Fluid Additive Concentration Type - Percentage concentration of additive in flui
 
 |`id` with prefix `namespace:reference-data--FluidAdditiveConcentrationType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|%25BWOBF|%BWOBF|%BWOBF|-|Percent by weight of base fluid|OSDU|Workbook Published/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|%25BWOB|%BWOB|%BWOB|-|Percent by weight of blend|OSDU|Workbook Published/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|%25BWOC|%BWOC|%BWOC|-|Percent by weight of cement|OSDU|Workbook Published/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|%25BWOW|%BWOW|%BWOW|-|Percent by weight of water. Normally only used for Salt. (NaCL).|OSDU|Workbook Published/FluidAdditiveConcentrationType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|%25BWOBF|%BWOBF|%BWOBF|-|Percent by weight of base fluid|OSDU|Workbook ReferenceValues/Published/FluidAdditiveConcentrationType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|%25BWOB|%BWOB|%BWOB|-|Percent by weight of blend|OSDU|Workbook ReferenceValues/Published/FluidAdditiveConcentrationType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|%25BWOC|%BWOC|%BWOC|-|Percent by weight of cement|OSDU|Workbook ReferenceValues/Published/FluidAdditiveConcentrationType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|%25BWOW|%BWOW|%BWOW|-|Percent by weight of water. Normally only used for Salt. (NaCL).|OSDU|Workbook ReferenceValues/Published/FluidAdditiveConcentrationType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

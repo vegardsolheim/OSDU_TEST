@@ -18,7 +18,6 @@ A standard report of all drilling, completion or well work events conducted on a
 * Link to &rarr; [Generated Schema WellOperationsReport.2.0.0.json](../../Generated/work-product-component/WellOperationsReport.2.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource WellOperationsReport.2.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/work-product-component/WellOperationsReport.2.0.0.json)
 * Link to &rarr; [Example Record WellOperationsReport.2.0.0.json](../../Examples/work-product-component/WellOperationsReport.2.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Well Execution](../../Examples/WorkedExamples/WellExecution/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -1,6 +1,6 @@
 {
   "id": "namespace:master-data--WellPlanningWellbore:wp_wellbore_bfa6c73d-4b12-4980-be91-80ce7cdb3291",
-  "kind": "osdu:wks:master-data--WellPlanningWellbore:1.2.0",
+  "kind": "osdu:wks:master-data--WellPlanningWellbore:1.3.0",
   "version": 1635454817166,
   "legal": {
     "legaltags": [

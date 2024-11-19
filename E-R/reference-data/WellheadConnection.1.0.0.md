@@ -148,11 +148,11 @@ Current wellhead connection
 
 |`id` with prefix `namespace:reference-data--WellheadConnection:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|2g_acme|2g_acme|2G Acme|-|2G Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
-|4g_acme|4g_acme|4G Acme|-|4G Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
-|4g_stub_acme|4g_stub_acme|4G Stub Acme|-|4G Stub Acme|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
-|blind_flange|blind_flange|Blind Flange|-|Blind Flange|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
-|h4|h4|H4|-|H4|OSDU|Workbook Published/WellheadConnection.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
+|2g_acme|2g_acme|2G Acme|-|2G Acme|OSDU|Workbook ReferenceValues/Published/WellheadConnection.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|4g_acme|4g_acme|4G Acme|-|4G Acme|OSDU|Workbook ReferenceValues/Published/WellheadConnection.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|4g_stub_acme|4g_stub_acme|4G Stub Acme|-|4G Stub Acme|OSDU|Workbook ReferenceValues/Published/WellheadConnection.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|blind_flange|blind_flange|Blind Flange|-|Blind Flange|OSDU|Workbook ReferenceValues/Published/WellheadConnection.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|h4|h4|H4|-|H4|OSDU|Workbook ReferenceValues/Published/WellheadConnection.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

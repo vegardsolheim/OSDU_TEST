@@ -34,6 +34,9 @@ package "master-data Entities" as MasterData <<frame>>
 class "WellBarrierElementTest" <<master-data>> {
 WellActivityProgramID
 }
+class "WellPlanningWellbore" <<master-data>> {
+PlannedWellActivityProgramID
+}
 }
 "MasterData" -->  "WellActivityProgram"
 abstract "AbstractCommonResources" <<Abstraction>>

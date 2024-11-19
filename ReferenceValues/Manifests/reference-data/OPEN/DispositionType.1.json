@@ -28,8 +28,8 @@
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.2",
         "Code": "Buyback",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -59,8 +59,8 @@
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.2",
         "Code": "Flared",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -90,8 +90,8 @@
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.2",
         "Code": "Sold",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -121,8 +121,8 @@
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.2",
         "Code": "Used-on-site",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -152,8 +152,8 @@
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.2",
         "Code": "Fuel",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -183,8 +183,8 @@
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.2",
         "Code": "Vented",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -214,8 +214,8 @@
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.2",
         "Code": "Disposal",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -245,8 +245,8 @@
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.2",
         "Code": "Gas Lift",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -276,8 +276,8 @@
         "AttributionPublication": "PRODML",
         "AttributionRevision": "2.2",
         "Code": "Lost or Stolen",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -307,8 +307,8 @@
         "AttributionPublication": "OSDU Data Platform",
         "AttributionRevision": "Evergreen",
         "Code": "Deferred",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -338,8 +338,8 @@
         "AttributionPublication": "OSDU Data Platform",
         "AttributionRevision": "Evergreen",
         "Code": "Transferred",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -369,8 +369,8 @@
         "AttributionPublication": "OSDU Data Platform",
         "AttributionRevision": "Evergreen",
         "Code": "Flowback",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -400,8 +400,8 @@
         "AttributionPublication": "OSDU Data Platform",
         "AttributionRevision": "Evergreen",
         "Code": "Reinjected",
-        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.0.0.xlsx; commit SHA 8252cdf5.",
-        "CommitDate": "2024-01-30T13:36:33+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/DispositionType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

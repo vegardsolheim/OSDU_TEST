@@ -26,8 +26,8 @@
         "Code": "BasicRockProperties.CrushedRockAnalysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BasicRockProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CrushedRockAnalysis:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Code": "BasicRockProperties.Retort",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BasicRockProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Retort:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -84,8 +84,8 @@
         "Code": "BasicRockProperties.RoutineCoreAnalysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BasicRockProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:RoutineCoreAnalysis:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -113,8 +113,8 @@
         "Code": "BasicRockProperties.DigitalRockModelling",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BasicRockProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DigitalRockModelling:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -141,8 +141,8 @@
         "Description": "Basic Rock Properties with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.",
         "Code": "BasicRockProperties",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BasicRockProperties:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -170,8 +170,8 @@
         "Code": "BasicRockProperties.ProbePermeameter",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BasicRockProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ProbePermeameter:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -199,8 +199,8 @@
         "Code": "CapillaryPressure.Centrifuge",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CapillaryPressure:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Centrifuge:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -228,8 +228,8 @@
         "Code": "CapillaryPressure.MercuryInjection",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CapillaryPressure:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:MercuryInjection:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -257,8 +257,8 @@
         "Code": "CapillaryPressure.ResearchAndDevelopmentMethod",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CapillaryPressure:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ResearchAndDevelopmentMethod:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -286,8 +286,8 @@
         "Code": "CapillaryPressure.PorousPlate",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CapillaryPressure:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:PorousPlate:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -315,8 +315,8 @@
         "Code": "CapillaryPressure.DigitalRockModelling",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CapillaryPressure:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DigitalRockModelling:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -343,8 +343,8 @@
         "Description": "CapillaryPressure with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.",
         "Code": "CapillaryPressure",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CapillaryPressure:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -372,8 +372,8 @@
         "Code": "ElectricalProperties.CationExchangeCapacity",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElectricalProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CationExchangeCapacity:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -401,8 +401,8 @@
         "Code": "ElectricalProperties.CoCw",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElectricalProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CoCw:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -430,8 +430,8 @@
         "Code": "ElectricalProperties.ResistivityIndex",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElectricalProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ResistivityIndex:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -458,8 +458,8 @@
         "Description": "ElectricalProperties with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.",
         "Code": "ElectricalProperties",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElectricalProperties:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -487,8 +487,8 @@
         "Code": "ElectricalProperties.DigitalRockModelling",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElectricalProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DigitalRockModelling:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -516,8 +516,8 @@
         "Code": "ElectricalProperties.FormationResistivityFactor",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElectricalProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:FormationResistivityFactor:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -544,8 +544,8 @@
         "Description": "Extraction with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily. Extraction contains properties (captured in the DDMS) for extraction methods including soxhlet, high pressure/high temperature, Dean Stark, etc. and generally include weight of rock, weight of extract, and calculated derivative properties.",
         "Code": "Extraction",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Extraction:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -573,8 +573,8 @@
         "Code": "FlowAssurance.Asphaltene",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Asphaltene:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -602,8 +602,8 @@
         "Code": "FlowAssurance.ChemicalScreening",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ChemicalScreening:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -631,8 +631,8 @@
         "Code": "FlowAssurance.Emulsion",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Emulsion:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -660,8 +660,8 @@
         "Code": "FlowAssurance.Hydrate",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Hydrate:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -689,8 +689,8 @@
         "Code": "FlowAssurance.InorganicScale",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:InorganicScale:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -718,8 +718,8 @@
         "Code": "FlowAssurance.Naphthenate",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Naphthenate:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -747,8 +747,8 @@
         "Code": "FlowAssurance.Rheology",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Rheology:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -776,8 +776,8 @@
         "Code": "FlowAssurance.Wax",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Wax:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -804,8 +804,8 @@
         "Description": "Data included in this category includes fluid inclusion petrography (textural relationships), microthermometry (to determine homogenization temperatures), etc. Screening analysis, commonly referred to as fluid inclusion volatiles (FIV) or fluid inclusion stratigraphy is represented as a well log, and is not captured with sample-based data.",
         "Code": "FluidInclusion",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FluidInclusion:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -832,8 +832,8 @@
         "Description": "Two-dimensional gas chromatography (GC\u00d7GC) is a multidimensional gas chromatography technique that utilizes two chromatographic columns with different stationary phases. In GC\u00d7GC, all of the effluent from the first dimension column is diverted to the second dimension column via a modulator. The modulator quickly traps, then \"injects\" the effluent from the first dimension column onto the second dimension. This process creates a retention plane of the 1st dimension separation x 2nd dimension separation.",
         "Code": "GasChromatographyGasChromatography",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyGasChromatography:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -861,8 +861,8 @@
         "Code": "GammaRay.CoreGammaRay",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GammaRay:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CoreGammaRay:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -890,8 +890,8 @@
         "Code": "Isotope.CompoundSpecificIsotopeAnalysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Isotope:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CompoundSpecificIsotopeAnalysis:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -919,8 +919,8 @@
         "Code": "Isotope.Gas",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Isotope:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Gas:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -948,8 +948,8 @@
         "Code": "Isotope.Non%2DGas",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Isotope:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -977,8 +977,8 @@
         "Code": "PVT.CompositionalAnalysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CompositionalAnalysis:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1006,8 +1006,8 @@
         "Code": "PVT.ConstantCompositionExpansion",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ConstantCompositionExpansion:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1035,8 +1035,8 @@
         "Code": "PVT.ConstantVolumeDepletion",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ConstantVolumeDepletion:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1064,8 +1064,8 @@
         "Code": "PVT.DifferentialLiberation",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DifferentialLiberation:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1093,8 +1093,8 @@
         "Code": "PVT.InterfacialTension",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:InterfacialTension:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1122,8 +1122,8 @@
         "Code": "PVT.MultiContactMiscibility",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:MultiContactMiscibility:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1151,8 +1151,8 @@
         "Code": "PVT.MultiStageSeparatorTest",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:MultiStageSeparatorTest:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1180,8 +1180,8 @@
         "Code": "PVT.SampleIntegrity",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SampleIntegrity:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1209,8 +1209,8 @@
         "Code": "PVT.SaturationTest",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SaturationTest:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1238,8 +1238,8 @@
         "Code": "PVT.SingleStageFlash",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SingleStageFlash:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1267,8 +1267,8 @@
         "Code": "PVT.SlimTube",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SlimTube:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1296,8 +1296,8 @@
         "Code": "PVT.SolubilitySwelling",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SolubilitySwelling:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1325,8 +1325,8 @@
         "Code": "PVT.StockTankOilCharacterization",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:StockTankOilCharacterization:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1354,8 +1354,8 @@
         "Code": "PVT.TransportProperties",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:TransportProperties:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1383,8 +1383,8 @@
         "Code": "PVT.VaporLiquidEquilibria",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:VaporLiquidEquilibria:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1411,8 +1411,8 @@
         "Description": "Including properties captured in the DDMS like: Color, TDS (Total Dissolved Solids), TSS (Total Suspended Solids), Salinity, Resistivity, FreeChlorine, WeakBases, Bicarbonate, SulfurTotal, abundance of individual anions and cations. Note that this analysis represents water analyses historically captured in the geochemistry databases and water analyses reported in PVT reports. (Note that water isotopes are captured in a separate Isotope.Non-Gas category.)",
         "Code": "WaterAnalysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:WaterAnalysis:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1439,9 +1439,9 @@
         "Description": "Elemental Dispersive Spectroscopy technique applied to the surface of a thin section",
         "Code": "ElementalComposition.EDS%2DMapping",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping:",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1469,8 +1469,8 @@
         "Code": "ElementalComposition.ICPMS",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ICPMS:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1498,8 +1498,8 @@
         "Code": "ElementalComposition.Combustion",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Combustion:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1526,8 +1526,8 @@
         "Description": "ElementalComposition with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.",
         "Code": "ElementalComposition",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1555,8 +1555,8 @@
         "Code": "ElementalComposition.XRF",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:XRF:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1584,8 +1584,8 @@
         "Code": "Fractionation.SARA",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Fractionation:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SARA:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1612,8 +1612,8 @@
         "Description": "Fractionation is the separation of the component parts, or fractions, of petroleum according to various differentiating properties. Fractionation with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or, c) if no effort has been made to determine and assign a relevant subfamily.\")",
         "Code": "Fractionation",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Fractionation:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1641,8 +1641,8 @@
         "Code": "GasChromatography.Aromatic",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Aromatic:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1670,8 +1670,8 @@
         "Code": "GasChromatography.GasComposition",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:GasComposition:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1699,8 +1699,8 @@
         "Code": "GasChromatography.Gasoline",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Gasoline:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1728,8 +1728,8 @@
         "Code": "GasChromatography.HighTemperature",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:HighTemperature:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1757,8 +1757,8 @@
         "Code": "GasChromatography.Pyrolysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Pyrolysis:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1786,8 +1786,8 @@
         "Code": "GasChromatography.Saturate",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Saturate:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1815,8 +1815,8 @@
         "Code": "GasChromatography.SimulatedDistillation",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SimulatedDistillation:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1844,8 +1844,8 @@
         "Code": "GasChromatography.SulfurDetection",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SulfurDetection:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1873,8 +1873,8 @@
         "Code": "GasChromatography.ThermalExtraction",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ThermalExtraction:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1902,8 +1902,8 @@
         "Code": "GasChromatography.WholeOil",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:WholeOil:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1930,8 +1930,8 @@
         "Description": "Gas chromatography (GC) is the process of separating compounds in a mixture by injecting a gaseous or liquid sample into a mobile phase, typically called the carrier gas, and passing the gas through a stationary phase.  GasChromatography with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.\")",
         "Code": "GasChromatography",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1959,8 +1959,8 @@
         "Code": "GasChromatographyMassSpectroscopy.Aromatic",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Aromatic:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -1988,8 +1988,8 @@
         "Code": "GasChromatographyMassSpectroscopy.Diamondoid",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Diamondoid:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2017,8 +2017,8 @@
         "Code": "GasChromatographyMassSpectroscopy.Pyrolysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Pyrolysis:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2046,8 +2046,8 @@
         "Code": "GasChromatographyMassSpectroscopy.Saturate",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Saturate:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2075,8 +2075,8 @@
         "Code": "GasChromatographyMassSpectroscopy.TandemMassSpectroscopy",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:TandemMassSpectroscopy:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2104,8 +2104,8 @@
         "Code": "GasChromatographyMassSpectroscopy.ThermalExtract",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ThermalExtract:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2132,8 +2132,8 @@
         "Description": "GasChromatographyMassSpectroscopy (GCMS) is composed of two major building blocks: the gas chromatograph (GC) and the mass spectrometer (MS). GCMS with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.\")",
         "Code": "GasChromatographyMassSpectroscopy",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2160,8 +2160,8 @@
         "Description": "Gas Chromatography\u2013Tandem Mass spectrometry\u00a0(GC-MS-MS) couples a Gas Chromatograph (GC) with two Mass Spectrometers which increases detail in molecular structure analysis. GC-MS-MS with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.\")",
         "Code": "GasChromatographyMassSpectroscopyMassSpectroscopy",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopyMassSpectroscopy:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2189,8 +2189,8 @@
         "Code": "GasChromatographyMassSpectroscopyMassSpectroscopy.QQQ",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:QQQ:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2218,8 +2218,8 @@
         "Code": "GasChromatographyMassSpectroscopyMassSpectroscopy.MRM",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:MRM:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2247,8 +2247,8 @@
         "Code": "Geomechanics.IndexTest",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:IndexTest:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2276,8 +2276,8 @@
         "Code": "Geomechanics.TensileStrengthAnalysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:TensileStrengthAnalysis:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2305,8 +2305,8 @@
         "Code": "Geomechanics.TriaxialStrengthTesting",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:TriaxialStrengthTesting:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2334,8 +2334,8 @@
         "Code": "Geomechanics.UniaxialTesting",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:UniaxialTesting:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2363,8 +2363,8 @@
         "Code": "Geomechanics.Compressibility",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Compressibility:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2392,8 +2392,8 @@
         "Code": "Geomechanics.CoreLog",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CoreLog:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2421,8 +2421,8 @@
         "Code": "Geomechanics.Thermal",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Thermal:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2450,8 +2450,8 @@
         "Code": "Geomechanics.ResearchAndDevelopmentMethod",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ResearchAndDevelopmentMethod:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2478,8 +2478,8 @@
         "Description": "Geomechanics with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.",
         "Code": "Geomechanics",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2507,8 +2507,8 @@
         "Code": "Mineralogy.FTIR",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Mineralogy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:FTIR:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2536,8 +2536,8 @@
         "Code": "Mineralogy.HyperspectralAnalysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Mineralogy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:HyperspectralAnalysis:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2565,8 +2565,8 @@
         "Code": "Mineralogy.PointCounting",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Mineralogy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:PointCounting:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2594,8 +2594,8 @@
         "Code": "Mineralogy.ResearchAndDevelopmentMethod",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Mineralogy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ResearchAndDevelopmentMethod:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2622,8 +2622,8 @@
         "Description": "Mineralogy with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily.",
         "Code": "Mineralogy",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Mineralogy:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2651,8 +2651,8 @@
         "Code": "Mineralogy.XRD",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Mineralogy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:XRD:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2679,8 +2679,8 @@
         "Description": "Permeability of a rock sample to brine (salt water similar to formation water or injection water); These experiments are typically carried out at several flow rates using simulated formation water. ",
         "Code": "BrinePermeability",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BrinePermeability:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2708,8 +2708,8 @@
         "Code": "Petrography.VisualKerogen",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Petrography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:VisualKerogen:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2737,8 +2737,8 @@
         "Code": "Petrography.VitriniteReflectance",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Petrography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:VitriniteReflectance:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2765,8 +2765,8 @@
         "Description": "Also known as Nuclear Magnetic Resonance. NMR with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or, c) if no effort has been made to determine and assign a relevant subfamily.\")",
         "Code": "NMR",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:NMR:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2794,8 +2794,8 @@
         "Code": "NMR.ResearchAndDevelopmentMethod",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:NMR:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ResearchAndDevelopmentMethod:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2823,8 +2823,8 @@
         "Code": "Pyrolysis.Bulk",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Pyrolysis:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Bulk:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2852,8 +2852,8 @@
         "Code": "Pyrolysis.Kinetics",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Pyrolysis:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Kinetics:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2881,8 +2881,8 @@
         "Code": "RelativePermeability.SteadyState",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:RelativePermeability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SteadyState:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2910,8 +2910,8 @@
         "Code": "RelativePermeability.SingleSpeedCentrifuge",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:RelativePermeability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SingleSpeedCentrifuge:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2939,8 +2939,8 @@
         "Code": "RelativePermeability.DigitalRockModelling",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:RelativePermeability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DigitalRockModelling:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2968,8 +2968,8 @@
         "Code": "RelativePermeability.UnsteadyState",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:RelativePermeability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:UnsteadyState:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -2997,8 +2997,8 @@
         "Code": "GrainSizeAnalysis.DrySieveAnalysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GrainSizeAnalysis:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DrySieveAnalysis:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -3026,8 +3026,8 @@
         "Code": "GrainSizeAnalysis.LaserParticleSizeDistributionAnalysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GrainSizeAnalysis:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:LaserParticleSizeDistributionAnalysis:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -3054,8 +3054,8 @@
         "Description": "GrainSizeAnalysis with no SubFamily can be used when a) there is no conceptually valid subfamily for a given data set, b) the valid subfamily cannot be determined (for example if legacy metadata has been lost) or c) if no effort has been made to determine and assign a relevant subfamily. Note that grain density measured with routine core analysis is under the Family called \"Basic Rock Properties\".",
         "Code": "GrainSizeAnalysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GrainSizeAnalysis:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -3083,8 +3083,8 @@
         "Code": "Stratigraphy.BiostratigraphicAnalysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Stratigraphy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:BiostratigraphicAnalysis:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -3142,8 +3142,8 @@
         "Code": "Stratigraphy.SampleDescription",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Stratigraphy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SampleDescription:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -3171,8 +3171,8 @@
         "Code": "Stratigraphy.SEM",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Stratigraphy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SEM:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -3200,8 +3200,8 @@
         "Code": "Stratigraphy.ThinSectionDescription",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Stratigraphy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ThinSectionDescription:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -3229,8 +3229,8 @@
         "Code": "Wettability.Amott%2DHarvey",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {
@@ -3258,8 +3258,8 @@
         "Code": "Wettability.Amott%2DUSBM",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM:",
-        "Source": "Workbook Published/SampleAnalysisType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
     {

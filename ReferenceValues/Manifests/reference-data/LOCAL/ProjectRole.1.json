@@ -24,8 +24,8 @@
         "Name": "Project Manager",
         "Description": "Leads project on behalf of operator.",
         "Code": "ProjMgr",
-        "Source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
-        "CommitDate": "2020-09-29T12:29:35-04:00"
+        "Source": "Workbook ReferenceValues/Published/ProjectRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Party Chief",
         "Description": "Leads crew responsible for execution.",
         "Code": "PartyChief",
-        "Source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
-        "CommitDate": "2020-09-29T12:29:35-04:00"
+        "Source": "Workbook ReferenceValues/Published/ProjectRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Client Representative",
         "Description": "Primary liason between contractor and operator.",
         "Code": "ClientRep",
-        "Source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
-        "CommitDate": "2020-09-29T12:29:35-04:00"
+        "Source": "Workbook ReferenceValues/Published/ProjectRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Senior Observer",
         "Description": "Leads team responsible for recording (data acquisition).",
         "Code": "SnrObs",
-        "Source": "Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.",
-        "CommitDate": "2020-09-29T12:29:35-04:00"
+        "Source": "Workbook ReferenceValues/Published/ProjectRole.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

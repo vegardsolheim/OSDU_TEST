@@ -28,8 +28,8 @@
         "AttributionRevision": "v2.1",
         "(COMPANY: insert comment)": "Proposed alternative description from Chevron:\n\"Indicates product characteristics based on a calculation to assign a portion of an aggregate quantity to an entity from another entity further along the value chain.\"\nRationale: avoids self referencing use of the word allocated and reference relative to another value in the list (measured). Removes specific reference to well to be more widely applicable",
         "Code": "Allocated",
-        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
-        "CommitDate": "2024-01-31T14:11:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -59,8 +59,8 @@
         "AttributionRevision": "v2.1",
         "(COMPANY: insert comment)": "Proposed description from Chevron:\n\"Indicates product characteristics based on what is permissible by some governing authority (company or regulatory for example).\"\nRationale: No description so far provided",
         "Code": "Allowed",
-        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
-        "CommitDate": "2024-01-31T14:11:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -90,8 +90,8 @@
         "AttributionRevision": "v2.1",
         "(COMPANY: insert comment)": "Proposed alternative description from Patrick Riely:\n\"Calculated performance equivalents often derived from comparable model-based methods including virtual flow meters, phase behavior models, process models, etc.\"\nRationale:  not sure whether the explicit exclusion of reservoir simulation results made sense given that simulation results may be involved in some of the examples I provided [on prior call].\nProposed amendment from Chevron:\n\"Indicates product characteristics based on calculated performance... [as above from Patrick]\"\nRationale: conforms the description to the same wording as others",
         "Code": "Estimated",
-        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 9ddf8d3f.",
-        "CommitDate": "2024-01-31T14:11:19+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -121,8 +121,8 @@
         "AttributionRevision": "v2.1",
         "(COMPANY: insert comment)": "Proposed alternative description from Chevron:\n\"Indicates product characteristics based on a desired value in order to meet a business or other organisational objectives.\"\nRationale: conforms the description to the same wording as others",
         "Code": "Targeted",
-        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -152,8 +152,8 @@
         "AttributionRevision": "v2.1",
         "(COMPANY: insert comment)": "Proposed alternative description from Chevron:\n\"Indicates product characteristics based on an observable method of accurately quantifying product using meters or other equipment.\"\nRationale: avoids self referencing use of the word measured. Removes specific reference to port to be more widely applicable",
         "Code": "Measured",
-        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -183,8 +183,8 @@
         "AttributionRevision": "v2.1",
         "(COMPANY: insert comment)": "Proposed description from Chevron:\n\"Indicates product characteristics based on a predetermined quantity allowed for in planning.\"\nRationale: No description so far provided",
         "Code": "Budgeted",
-        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -214,8 +214,8 @@
         "AttributionRevision": "v2.1",
         "(COMPANY: insert comment)": "Proposed description from Chevron:\n\"Indicates product characteristics based on a limitation to productive capability either by system design, or extenuating circumstance.\"\nRationale: No description so far provided",
         "Code": "Constrained",
-        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -245,8 +245,8 @@
         "AttributionRevision": "v2.1",
         "(COMPANY: insert comment)": "Proposed alternative description from Chevron:\n\"Indicates product characteristics based on calculated values projected into the future.\"\nRationale:  more descriptive, and avoids self referencing use of the word forecast\nFeedback: remove specific reference to being based on model based approaches.",
         "Code": "Forecasted",
-        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.0.0.xlsx; commit SHA 34349145.",
-        "CommitDate": "2024-01-29T19:18:55+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/QuantityMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

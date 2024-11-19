@@ -148,11 +148,11 @@ Type of Organisational Role that a person can perform
 
 |`id` with prefix `namespace:reference-data--PersonnelOrganisationRole:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|operator|operator|Operator|-|Personnel working for the operating company that the well is being drilled for|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|regulatory|regulatory|Regulatory|-|Personnel from a government/regulatory authority|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|rig_contractor|rig_contractor|Rig Contractor|-|Personnel working for the rig contractor executing the work on behalf of the operator|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|security|security|Security|-|Security contractor personnel|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|service_company|service_company|Service Company|-|Service contractor personnel|OSDU|Workbook Published/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|operator|operator|Operator|-|Personnel working for the operating company that the well is being drilled for|OSDU|Workbook ReferenceValues/Published/PersonnelOrganisationRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|regulatory|regulatory|Regulatory|-|Personnel from a government/regulatory authority|OSDU|Workbook ReferenceValues/Published/PersonnelOrganisationRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|rig_contractor|rig_contractor|Rig Contractor|-|Personnel working for the rig contractor executing the work on behalf of the operator|OSDU|Workbook ReferenceValues/Published/PersonnelOrganisationRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|security|security|Security|-|Security contractor personnel|OSDU|Workbook ReferenceValues/Published/PersonnelOrganisationRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|service_company|service_company|Service Company|-|Service contractor personnel|OSDU|Workbook ReferenceValues/Published/PersonnelOrganisationRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

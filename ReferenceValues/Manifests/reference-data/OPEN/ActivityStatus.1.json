@@ -25,8 +25,8 @@
         "Description": "The activity is in planned state, the first of all states in the activity life cycle.",
         "Code": "Planned",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA b458f4b5.",
-        "CommitDate": "2022-09-20T19:57:51+02:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "A Planned or Suspended activity has changed state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Aborted.",
         "Code": "InProgress",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA f16e66cd.",
-        "CommitDate": "2022-09-23T08:52:02+02:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress (continue) or Aborted.",
         "Code": "Suspended",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA b458f4b5.",
-        "CommitDate": "2022-09-20T19:57:51+02:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "The ongoing (InProgress) activity transitioned into the completed state. This is the final ActivityStatus for a successful completion.",
         "Code": "Completed",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA f16e66cd.",
-        "CommitDate": "2022-09-23T08:52:02+02:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -136,8 +136,8 @@
         "Name": "Aborted",
         "Description": "The activity state transitioned from Planned, InProgress or Suspended to an aborted state. The activity is not completed, the final state.",
         "Code": "Aborted",
-        "Source": "Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA c95af075.",
-        "CommitDate": "2022-09-21T09:03:43+02:00"
+        "Source": "Workbook ReferenceValues/Published/ActivityStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

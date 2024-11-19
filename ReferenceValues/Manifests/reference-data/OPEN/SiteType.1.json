@@ -29,8 +29,8 @@
         ],
         "Description": "A horizontal or nearly horizontal entrance to an underground mine",
         "Code": "Adit",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -61,8 +61,8 @@
         ],
         "Description": "An artificially exposed surface like a road cut",
         "Code": "ArtificialExposure",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -93,8 +93,8 @@
         ],
         "Description": "A pebbly or sandy shore, especially by the sea between high- and low-water marks",
         "Code": "Beach",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -125,8 +125,8 @@
         ],
         "Description": "Biomass power generation plant",
         "Code": "Biomass",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -157,8 +157,8 @@
         ],
         "Description": "An artificial waterway across a drainage divide that connects two  drainage basins",
         "Code": "Canal",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -189,8 +189,8 @@
         ],
         "Description": "Cement industrial factory",
         "Code": "Cement",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         ],
         "Description": "Coal power generation plant",
         "Code": "Coal",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -253,8 +253,8 @@
         ],
         "Description": "Cogeneration power generation plant",
         "Code": "Cogeneration",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -285,8 +285,8 @@
         ],
         "Description": "eg Tar Sand",
         "Code": "Deposit",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -317,8 +317,8 @@
         ],
         "Description": "Dredge site",
         "Code": "DredgeSite",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -349,8 +349,8 @@
         ],
         "Description": "A hole drilled for the purpose of mineral exploration, mineral resource delineation or resource expansion",
         "Code": "Drillhole",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -381,8 +381,8 @@
         ],
         "Description": "A type of peat-accumulating wetland fed by mineral-rich ground or surface water",
         "Code": "Fen",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -413,8 +413,8 @@
         ],
         "Description": "Mineral deposit that has been exploited for commercial purposes",
         "Code": "Field",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -445,8 +445,8 @@
         ],
         "Description": "A vent that emits hot gases to the atmosphere, usually associated with past or current magmatic activity below",
         "Code": "Fumarole",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -477,8 +477,8 @@
         ],
         "Description": "Geothermal power generation plant",
         "Code": "Geothermal",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -509,8 +509,8 @@
         ],
         "Description": "A hot spring that intermittently erupts a spray of steam and hot water. Caused by the heating of groundwater within a confined opening in hot rock.",
         "Code": "Geyser",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -541,8 +541,8 @@
         ],
         "Description": "Hydro power generation plant",
         "Code": "Hydro",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -573,8 +573,8 @@
         ],
         "Description": "Industrial factories including steel and cement",
         "Code": "IndustrialPlant",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -605,8 +605,8 @@
         ],
         "Description": "An injection system or station from which fluids are injected through well(s) into a producing reservoir",
         "Code": "InjectionSystem",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -637,8 +637,8 @@
         ],
         "Description": "Lake",
         "Code": "Lake",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -669,8 +669,8 @@
         ],
         "Description": "A marsh or wetland",
         "Code": "Marsh",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -701,8 +701,8 @@
         ],
         "Description": "A stockpile of mined overburden or ore that was not processed",
         "Code": "MineDump",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -733,8 +733,8 @@
         ],
         "Description": "Mine location",
         "Code": "Mine",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -765,8 +765,8 @@
         ],
         "Description": "Various Oil sites (Refinery, Terminal, Tanks, raw crudes, Drill mud, Landfill)",
         "Code": "Miscellaneous",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -797,8 +797,8 @@
         ],
         "Description": "A horizontal or nearly horizontal passageway in an underground mine",
         "Code": "MineTunnel",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -829,8 +829,8 @@
         ],
         "Description": "Mudpot, or mud pool, is a sort of acidic hot spring, or fumarole, with limited water",
         "Code": "MudPool",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -861,8 +861,8 @@
         ],
         "Description": "Nuclear power generation plant",
         "Code": "Nuclear",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -893,8 +893,8 @@
         ],
         "Description": "A mine in which the ore is exposed to the surface, generally being excavated from a pit",
         "Code": "OpenPitMine",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -925,8 +925,8 @@
         ],
         "Description": "Raised outcrop surface location. Not surface sample location e.g. pit/trench, surface geochem etc",
         "Code": "Outcrop",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -957,8 +957,8 @@
         ],
         "Description": "Petcoke power generation plant",
         "Code": "Petcoke",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -989,8 +989,8 @@
         ],
         "Description": "Shallow surface pit or trench",
         "Code": "Pit",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1021,8 +1021,8 @@
         ],
         "Description": "A dry or ephemeral lake, usually in interior desert basins or adjacent to the coast in arid or semiarid regions",
         "Code": "PlayaLake",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1053,8 +1053,8 @@
         ],
         "Description": "An artificial or natural pond, smaller than a lake",
         "Code": "Pond",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1085,8 +1085,8 @@
         ],
         "Description": "A geothermal pool or hot lake",
         "Code": "Pool",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1117,8 +1117,8 @@
         ],
         "Description": "Shipping ports",
         "Code": "Port",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1149,8 +1149,8 @@
         ],
         "Description": "Power generation plant",
         "Code": "PowerPlant",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1181,8 +1181,8 @@
         ],
         "Description": "River",
         "Code": "River",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1213,8 +1213,8 @@
         ],
         "Description": "Flat expanses of ground covered with salt and other minerals",
         "Code": "SaltFlat",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1245,8 +1245,8 @@
         ],
         "Description": "Var shallow surf cores, incl. piston-, vibra-, dart-, soft sed-, box-, but excl. drop- (SGC)",
         "Code": "ShallowSurfaceCores",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1277,8 +1277,8 @@
         ],
         "Description": "A location at the seafloor or ocean floor",
         "Code": "Seabed",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1309,8 +1309,8 @@
         ],
         "Description": "flow or leak slowly through porous material or small holes",
         "Code": "Seep",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1341,8 +1341,8 @@
         ],
         "Description": "A vertical or steeply inclined passageway in an underground mine",
         "Code": "Shaft",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1373,8 +1373,8 @@
         ],
         "Description": "A depression in the ground created by erosion and the drainage of water, that has no natural external surface drainage",
         "Code": "Sinkhole",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1405,8 +1405,8 @@
         ],
         "Description": "Solar power generation plant",
         "Code": "Solar",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1437,8 +1437,8 @@
         ],
         "Description": "Spring, undifferentiated for thermal or cold",
         "Code": "Spring",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1469,8 +1469,8 @@
         ],
         "Description": "Steel industrial factory",
         "Code": "Steel",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1501,8 +1501,8 @@
         ],
         "Description": "Storage power generation plant",
         "Code": "Storage",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1533,8 +1533,8 @@
         ],
         "Description": "Stream (geomorphological)",
         "Code": "Stream",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1565,8 +1565,8 @@
         ],
         "Description": "A pond, dam or dump in which mine tailings are stored",
         "Code": "MineTailing",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1597,8 +1597,8 @@
         ],
         "Description": "A mine in which ore is not exposed to the surface and is accessed by shafts, adits, declines or ramps",
         "Code": "UndergroundMine",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1629,8 +1629,8 @@
         ],
         "Description": "Vented Site",
         "Code": "Vented",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1661,8 +1661,8 @@
         ],
         "Description": "Waste power generation plant",
         "Code": "Waste",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1693,8 +1693,8 @@
         ],
         "Description": "Wave and Tidal power generation plant",
         "Code": "WaveAndTidal",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1725,8 +1725,8 @@
         ],
         "Description": "A type of borehole, which is a narrow shaft that is drilled into the ground",
         "Code": "Wellbore",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1757,8 +1757,8 @@
         ],
         "Description": "Wind power generation plant",
         "Code": "Wind",
-        "Source": "Workbook Published/SiteType.1.0.0.xlsx; commit SHA 4a76d5a5.",
-        "CommitDate": "2023-11-24T16:45:22+00:00"
+        "Source": "Workbook ReferenceValues/Published/SiteType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

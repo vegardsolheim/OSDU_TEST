@@ -148,9 +148,9 @@ the reference value type defining the orbit or flight direction of the satellite
 
 |`id` with prefix `namespace:reference-data--SatelliteGeometry:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Ascending|Ascending|Ascending|-|The satellite is travelling South to North and imaging to the East|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Descending|Descending|Descending|-|The satellite is travelling North to South and imaging to the West|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|GeoStationary|GeoStationary|GeoStationary|-|The orbital period of the satellite is equal to Earth&#x27;s rotational period, one sidereal day. Appears motionless.|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Ascending|Ascending|Ascending|-|The satellite is travelling South to North and imaging to the East|OSDU|Workbook ReferenceValues/Published/SatelliteGeometry.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Descending|Descending|Descending|-|The satellite is travelling North to South and imaging to the West|OSDU|Workbook ReferenceValues/Published/SatelliteGeometry.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|GeoStationary|GeoStationary|GeoStationary|-|The orbital period of the satellite is equal to Earth&#x27;s rotational period, one sidereal day. Appears motionless.|OSDU|Workbook ReferenceValues/Published/SatelliteGeometry.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

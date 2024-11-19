@@ -139,13 +139,13 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
 
 |`id` with prefix `namespace:reference-data--SeismicStackingType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|AngStk|AngStk|Partial Stack - Angle|-|A limited range of traces in depth point gather - defined by incident angle - are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
-|AzmStk|AzmStk|Partial Stack - Azimuth|-|A limited range of traces in depth point gather - defined by shot-receiver azimuth - are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
-|DivStk|DivStk|Diversity Stack|-|Traces are summed using diversity algorithm (weighting by inverse energy level)|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
-|MedStk|MedStk|Median Stack|-|Trace average of gather based on median rather than mean|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
-|OffStk|OffStk|Partial Stack - Offset|-|A limited range of traces in depth point gather - defined by shot-receiver offset - are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
-|PartStk|PartStk|Partial Stack|-|A limited range of traces in depth point gather are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
-|Stk|Stk|Full Stack|-|All traces in depth point gather are summed|Workbook Published/SeismicStackingType.1.0.0.xlsx; commit SHA 587eb648.|2020-09-30T18:02:36-04:00|
+|AngStk|AngStk|Partial Stack - Angle|-|A limited range of traces in depth point gather - defined by incident angle - are summed|Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|AzmStk|AzmStk|Partial Stack - Azimuth|-|A limited range of traces in depth point gather - defined by shot-receiver azimuth - are summed|Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DivStk|DivStk|Diversity Stack|-|Traces are summed using diversity algorithm (weighting by inverse energy level)|Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|MedStk|MedStk|Median Stack|-|Trace average of gather based on median rather than mean|Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|OffStk|OffStk|Partial Stack - Offset|-|A limited range of traces in depth point gather - defined by shot-receiver offset - are summed|Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PartStk|PartStk|Partial Stack|-|A limited range of traces in depth point gather are summed|Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Stk|Stk|Full Stack|-|All traces in depth point gather are summed|Workbook ReferenceValues/Published/SeismicStackingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

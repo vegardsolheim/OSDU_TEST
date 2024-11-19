@@ -30,8 +30,8 @@
         "Description": "The resource instance has been created, but ingestion has not yet started.",
         "Code": "Created",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.",
-        "CommitDate": "2023-06-27T06:09:39+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -63,8 +63,8 @@
         "Description": "The curation process is in progress. E.g., a Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.",
         "Code": "Curating",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.",
-        "CommitDate": "2023-06-27T06:09:39+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -96,8 +96,8 @@
         "Description": "The curation process has completed.\u00a0 ",
         "Code": "Curated",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.",
-        "CommitDate": "2023-06-27T06:09:39+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -125,8 +125,8 @@
         "Description": "DEPRECATED: Please use Code=\"Created\" with Name=\"Created\" instead. The resource instance has been created, but ingestion has not yet started.",
         "Code": "CREATED",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.",
-        "CommitDate": "2023-06-27T06:09:39+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -154,8 +154,8 @@
         "Description": "DEPRECATED: Please use Code=\"Curating\" with Name=\"Curating\" instead. The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.",
         "Code": "CURATING",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.",
-        "CommitDate": "2023-06-27T06:09:39+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -183,8 +183,8 @@
         "Description": "DEPRECATED: Please use Code=\"Curated\" with Name=\"Curated\" instead. The curation process has completed.\u00a0 ",
         "Code": "CURATED",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA cfd034d6.",
-        "CommitDate": "2023-06-27T06:09:39+00:00"
+        "Source": "Workbook ReferenceValues/Published/ResourceCurationStatus.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

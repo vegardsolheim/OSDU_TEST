@@ -148,10 +148,10 @@ Descriptive phrase that classifies the address type (HomeAddress, BusinessAddres
 
 |`id` with prefix `namespace:reference-data--AddressType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|BillingAddress|BillingAddress|Billing Address|-|The mailing address of the service user where the service supplier submits invoices or bills for payment by the customer.|Workbook ReferenceValues/Authoring/AddressType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|BusinessAddress|BusinessAddress|Business Address|-|A business address is the official location of a business associate&#x27;s (e.g. company) premises.|Workbook ReferenceValues/Authoring/AddressType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|HomeAddress|HomeAddress|Home Address|-|The address of one&#x27;s house or flat.|Workbook ReferenceValues/Authoring/AddressType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|ShippingAddress|ShippingAddress|Shipping Address|-|A shipping address is the location a consumer prefers to have an order delivered.|Workbook ReferenceValues/Authoring/AddressType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
+|BillingAddress|BillingAddress|Billing Address|-|The mailing address of the service user where the service supplier submits invoices or bills for payment by the customer.|Workbook ReferenceValues/Authoring/AddressType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|BusinessAddress|BusinessAddress|Business Address|-|A business address is the official location of a business associate&#x27;s (e.g. company) premises.|Workbook ReferenceValues/Authoring/AddressType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HomeAddress|HomeAddress|Home Address|-|The address of one&#x27;s house or flat.|Workbook ReferenceValues/Authoring/AddressType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ShippingAddress|ShippingAddress|Shipping Address|-|A shipping address is the location a consumer prefers to have an order delivered.|Workbook ReferenceValues/Authoring/AddressType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

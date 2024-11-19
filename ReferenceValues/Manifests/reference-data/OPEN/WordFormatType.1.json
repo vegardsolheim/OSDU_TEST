@@ -24,8 +24,8 @@
         "Name": "INT",
         "Description": "Signed two's complement integer",
         "Code": "INT",
-        "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "UINT",
         "Description": "Unsigned integer",
         "Code": "UINT",
-        "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "IEEE_FLOAT",
         "Description": "IEEE Floating point",
         "Code": "IEEEFLOAT",
-        "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "IBM_FLOAT",
         "Description": "IBM Floating point",
         "Code": "IBMFLOAT",
-        "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "ASCII",
         "Description": "ASCII character (only - cannot represent additional unicodes)",
         "Code": "ASCII",
-        "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "EBCDIC",
         "Description": "EBCDIC character",
         "Code": "EBCDIC",
-        "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -186,8 +186,8 @@
         "Name": "UTF-8",
         "Description": "Unicode character of 1-4 bytes",
         "Code": "UTF8",
-        "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -213,8 +213,8 @@
         "Name": "UTF-16",
         "Description": "Unicode character of 2 or 4 bytes",
         "Code": "UTF16",
-        "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -240,8 +240,8 @@
         "Name": "UTF-32",
         "Description": "Unicode character of 4 bytes",
         "Code": "UTF32",
-        "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -267,8 +267,8 @@
         "Name": "UCS-2",
         "Description": "Universal character of 2 bytes",
         "Code": "UCS2",
-        "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -294,8 +294,8 @@
         "Name": "NATIVE",
         "Description": "Word format is non-standard but follows the rules of the file's format specification and is deduced from context",
         "Code": "NATIVE",
-        "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -321,8 +321,8 @@
         "Name": "FIXED_POINT_GAIN",
         "Description": "Fixed point using one byte to hold binary gain values.",
         "Code": "FIXEDPOINTGAIN",
-        "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -348,8 +348,8 @@
         "Name": "FIXED_POINT",
         "Description": "Signed integer using a sign bit",
         "Code": "FIXEDPOINT",
-        "Source": "Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

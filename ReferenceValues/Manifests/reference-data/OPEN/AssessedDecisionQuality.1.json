@@ -24,8 +24,8 @@
         "Name": "Sufficient",
         "Description": "The decision quality is deemed to be sufficient.",
         "Code": "Sufficient",
-        "Source": "Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA bc4d1454.",
-        "CommitDate": "2023-10-01T13:33:36+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Residual Risk",
         "Description": "Decision Quality is within acceptable range, but with residual risk.",
         "Code": "ResidualRisk",
-        "Source": "Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA 845fd53e.",
-        "CommitDate": "2024-01-31T18:03:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Insufficient",
         "Description": "Decision Quality is insufficient to justify making the decision.",
         "Code": "Insufficient",
-        "Source": "Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.0.0.xlsx; commit SHA 845fd53e.",
-        "CommitDate": "2024-01-31T18:03:51+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/AssessedDecisionQuality.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

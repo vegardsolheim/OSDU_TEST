@@ -148,10 +148,10 @@ Fluid density measurement methods whether downhole or surface, automatic or manu
 
 |`id` with prefix `namespace:reference-data--FluidDensityMeasurementMethod:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|DownholeDensitometer|DownholeDensitometer|Downhole Densitometer|-|Downhole Densitometer|OSDU|Workbook Published/FluidDensityMeasurementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|MixingTubDensitometer|MixingTubDensitometer|Mixing Tub Densitometer|-|Mixing Tub Densitometer|OSDU|Workbook Published/FluidDensityMeasurementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|NonPressurizedMudBalance|NonPressurizedMudBalance|Non-Pressurized Mud Balance|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Mud&nbsp;Balance"<br>&nbsp;&nbsp;}<br>]|Non-Pressurized Mud Balance|OSDU|Workbook Published/FluidDensityMeasurementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|PressurizedMudBalance|PressurizedMudBalance|Pressurized Mud Balance|-|Pressurized Mud Balance|OSDU|Workbook Published/FluidDensityMeasurementMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|DownholeDensitometer|DownholeDensitometer|Downhole Densitometer|-|Downhole Densitometer|OSDU|Workbook ReferenceValues/Published/FluidDensityMeasurementMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|MixingTubDensitometer|MixingTubDensitometer|Mixing Tub Densitometer|-|Mixing Tub Densitometer|OSDU|Workbook ReferenceValues/Published/FluidDensityMeasurementMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|NonPressurizedMudBalance|NonPressurizedMudBalance|Non-Pressurized Mud Balance|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Mud&nbsp;Balance"<br>&nbsp;&nbsp;}<br>]|Non-Pressurized Mud Balance|OSDU|Workbook ReferenceValues/Published/FluidDensityMeasurementMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PressurizedMudBalance|PressurizedMudBalance|Pressurized Mud Balance|-|Pressurized Mud Balance|OSDU|Workbook ReferenceValues/Published/FluidDensityMeasurementMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

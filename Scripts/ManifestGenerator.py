@@ -1137,6 +1137,9 @@ class ManifestGenerator(object):
         fn = f"{ref_value_workbook.replace(Constants.EXCEL_EXTENSION, '')}{RvConstants.JSON}"
         full_type = TypeCatalog.kind_for_manifest(fn)
         gov = self.type_catalog.governance_model(full_type)
+        if (gov == 'Missing' and full_type == '' and
+                fn.replace(Constants.JSON_EXTENSION, Constants.EXCEL_EXTENSION) != Constants.OSDU_CRS_CT_CATALOG_XLS):
+            Logger.log_error_or_warning(f'Error: There is no schema defined for manifest {fn}')
         return str(os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                                 *Constants.MANIFESTS_FOLDER, Constants.REFERENCE_DATA_GROUP_TYPE, gov, fn))
 

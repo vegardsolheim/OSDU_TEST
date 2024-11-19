@@ -25,8 +25,8 @@
         "Description": "Vegetation monitoring",
         "Code": "VegetationMonitoring",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasApplication.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasApplication.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -58,8 +58,8 @@
         "Description": "CCS and CO2 injection monitoring",
         "Code": "CCSMonitoring",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasApplication.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasApplication.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -91,8 +91,8 @@
         "Description": "Oil & Gas field injection",
         "Code": "Injection",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SoilGasApplication.1.0.0.xlsx; commit SHA 229cca30.",
-        "CommitDate": "2023-04-27T06:48:44+00:00"
+        "Source": "Workbook ReferenceValues/Published/SoilGasApplication.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

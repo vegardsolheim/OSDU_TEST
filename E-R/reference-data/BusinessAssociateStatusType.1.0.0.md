@@ -148,10 +148,10 @@ The current status of the Business Associate, such as Active, In Receivership, S
 
 |`id` with prefix `namespace:reference-data--BusinessAssociateStatusType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Active|Active|Active|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|InReceivership|InReceivership|In Receivership|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|Merged|Merged|Merged|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|Sold|Sold|Sold|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
+|Active|Active|Active|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|InReceivership|InReceivership|In Receivership|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Merged|Merged|Merged|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Sold|Sold|Sold|-|-|Workbook ReferenceValues/Authoring/BusinessAssociateStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

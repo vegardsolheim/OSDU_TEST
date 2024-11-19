@@ -31,8 +31,8 @@
         "Description": "Laser scanning is a technology and methodology used for capturing detailed three-dimensional (3D) representations of objects, environments, or surfaces using laser beams.",
         "Code": "Laser",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AirborneInstrumentation.1.0.0.xlsx; commit SHA f20da8d6.",
-        "CommitDate": "2023-10-06T10:04:13+00:00"
+        "Source": "Workbook ReferenceValues/Published/AirborneInstrumentation.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -65,8 +65,8 @@
         "Description": "A radar altimeter, also known as a radio altimeter, is an instrument used to measure the distance between an aircraft or satellite and the Earth's surface, or another target object, directly below it. This technology operates based on radar principles and provides accurate and continuous altitude information.",
         "Code": "Radar",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AirborneInstrumentation.1.0.0.xlsx; commit SHA f20da8d6.",
-        "CommitDate": "2023-10-06T10:04:13+00:00"
+        "Source": "Workbook ReferenceValues/Published/AirborneInstrumentation.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -99,8 +99,8 @@
         "Description": "GPS, or Global Positioning System, is a satellite-based navigation system that provides precise location and tracking worldwide. It works by receiving signals from multiple satellites to calculate your 3D position (latitude, longitude, and altitude).",
         "Code": "GPS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/AirborneInstrumentation.1.0.0.xlsx; commit SHA f20da8d6.",
-        "CommitDate": "2023-10-06T10:04:13+00:00"
+        "Source": "Workbook ReferenceValues/Published/AirborneInstrumentation.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

@@ -24,8 +24,8 @@
         "Name": "RoutineCoreAnalysis",
         "Description": "Indicates the presence of a RoutineCoreAnalysis data structure in a work-product-component-RockSampleAnalysis containing porosity, grain density, permeability measurement with their associated measurement conditions.",
         "Code": "RoutineCoreAnalysis",
-        "Source": "Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.",
-        "CommitDate": "2022-08-18T12:29:57+02:00"
+        "Source": "Workbook ReferenceValues/Published/RockSampleAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "GrainSizeAnalysis",
         "Description": "Indicates the presence of a GrainSizeAnalysis data structure in a work-product-component--RockSampleAnalysis record. The analysis details including grain size distributions are kept in associated datasets.",
         "Code": "GrainSizeAnalysis",
-        "Source": "Workbook Published/RockSampleAnalysisType.1.0.0.xlsx; commit SHA 1a1d0623.",
-        "CommitDate": "2022-08-18T12:29:57+02:00"
+        "Source": "Workbook ReferenceValues/Published/RockSampleAnalysisType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

@@ -148,8 +148,8 @@ Tool type used during Cementing.
 
 |`id` with prefix `namespace:reference-data--CementToolType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Retainer|Retainer|Retainer|-|Retainer|OSDU|Workbook Published/CementToolType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|RetrievablePacker|RetrievablePacker|Retrievable Packer|-|Retrievable Packer|OSDU|Workbook Published/CementToolType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Retainer|Retainer|Retainer|-|Retainer|OSDU|Workbook ReferenceValues/Published/CementToolType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|RetrievablePacker|RetrievablePacker|Retrievable Packer|-|Retrievable Packer|OSDU|Workbook ReferenceValues/Published/CementToolType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

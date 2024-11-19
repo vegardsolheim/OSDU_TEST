@@ -149,9 +149,9 @@ This could be one or several acquisition types that were acquired simultaneously
 
 |`id` with prefix `namespace:reference-data--GravityMagneticDataAcquisitionType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|GravityGradiometry|GravityGradiometry|Gravity Gradiometry|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Full&nbsp;Tensor&nbsp;Gradiometry"<br>&nbsp;&nbsp;}<br>]|Includes instrumentation for measuring the rate of change of gravitation acceleration.|GravityGradiometry|OSDU|Workbook Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|
-|Gravity|Gravity|Gravity|-|Includes instruments for measuring the difference in gravity from one place to another.|Gravity|OSDU|Workbook Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|
-|Magnetic|Magnetic|Magnetic|-|Includes instruments for measuring the earths magnetic field.|Magnetic|OSDU|Workbook Published/GravityMagneticDataAcquisitionType.1.0.0.xlsx; commit SHA f20da8d6.|2023-10-06T10:04:13+00:00|
+|GravityGradiometry|GravityGradiometry|Gravity Gradiometry|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Full&nbsp;Tensor&nbsp;Gradiometry"<br>&nbsp;&nbsp;}<br>]|Includes instrumentation for measuring the rate of change of gravitation acceleration.|GravityGradiometry|OSDU|Workbook ReferenceValues/Published/GravityMagneticDataAcquisitionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Gravity|Gravity|Gravity|-|Includes instruments for measuring the difference in gravity from one place to another.|Gravity|OSDU|Workbook ReferenceValues/Published/GravityMagneticDataAcquisitionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Magnetic|Magnetic|Magnetic|-|Includes instruments for measuring the earths magnetic field.|Magnetic|OSDU|Workbook ReferenceValues/Published/GravityMagneticDataAcquisitionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

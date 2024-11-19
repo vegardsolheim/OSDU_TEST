@@ -25,8 +25,8 @@
         "Description": "Cement slurry placed behind the casing. Can be performed using a range of methods, including single stage, multi-stage and inner string cementing.",
         "AttributionAuthority": "WITSML",
         "Code": "Primary",
-        "Source": "Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/CementJobType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Cement plugs placed into the casing or the open hole for purposes including, Abandoning depleted zones, Sealing off lost circulation zones, Sidetracking or directional drilling and Abandoning the entire well or wellbore.",
         "AttributionAuthority": "WITSML",
         "Code": "Plug",
-        "Source": "Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/CementJobType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Forcing the cement slurry through perforated casing into the annulus or the formation.",
         "AttributionAuthority": "WITSML",
         "Code": "Squeeze",
-        "Source": "Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/CementJobType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Unknown or Other type of cement job.",
         "AttributionAuthority": "WITSML",
         "Code": "Unknown",
-        "Source": "Workbook Published/CementJobType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook ReferenceValues/Published/CementJobType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

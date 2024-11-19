@@ -138,19 +138,19 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 
 |`id` with prefix `namespace:reference-data--SeismicFilteringType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Bandpass|Bandpass|Bandpass|-|Lower and upper frequencies filtered out.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Decon|Decon|Spiking Deconvolution|-|Time-domain, least squares prediction of flat spectrum..|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Demultiple|Demultiple|Multiple Elimination|-|General class of multiple removal.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|FK|FK|F-K|-|Signal removal in frequency-wavenumber space.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|HighCut|HighCut|High Cut|-|Upper frequencies filtered out (aka Low pass)|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|KL|KL|K-L|-|Karhunen–Loève filter.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|LowCut|LowCut|Low Cut|-|Lower frequencies filtered out (aka High pass)|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|MaxEntropy|MaxEntropy|Maximum Entropy|-|Signal prediction with maximum uncertainty using burg method.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|MinEntropy|MinEntropy|Minimum Entropy|-|Signal prediction maximizing spikiness.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Notch|Notch|Notch|-|Specific, narrow band of frequencies filtered out.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|PredDecon|PredDecon|Predictive Deconvolution|-|Time domain, least squares prediction and removal of time shifted signal.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|TauP|TauP|Tau-P|-|Signal removal in ray parameter-intercept time space.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
-|Wiener|Wiener|Wiener|-|General class least-squares filtering using wiener-levinson method.|Workbook Published/SeismicFilteringType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|
+|Bandpass|Bandpass|Bandpass|-|Lower and upper frequencies filtered out.|Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Decon|Decon|Spiking Deconvolution|-|Time-domain, least squares prediction of flat spectrum..|Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Demultiple|Demultiple|Multiple Elimination|-|General class of multiple removal.|Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FK|FK|F-K|-|Signal removal in frequency-wavenumber space.|Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HighCut|HighCut|High Cut|-|Upper frequencies filtered out (aka Low pass)|Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|KL|KL|K-L|-|Karhunen–Loève filter.|Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LowCut|LowCut|Low Cut|-|Lower frequencies filtered out (aka High pass)|Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|MaxEntropy|MaxEntropy|Maximum Entropy|-|Signal prediction with maximum uncertainty using burg method.|Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|MinEntropy|MinEntropy|Minimum Entropy|-|Signal prediction maximizing spikiness.|Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Notch|Notch|Notch|-|Specific, narrow band of frequencies filtered out.|Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PredDecon|PredDecon|Predictive Deconvolution|-|Time domain, least squares prediction and removal of time shifted signal.|Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TauP|TauP|Tau-P|-|Signal removal in ray parameter-intercept time space.|Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Wiener|Wiener|Wiener|-|General class least-squares filtering using wiener-levinson method.|Workbook ReferenceValues/Published/SeismicFilteringType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

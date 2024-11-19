@@ -31,8 +31,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Acceleration\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L%2FT2:",
         "UnitDimension": "L/T2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -65,8 +65,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AmountOfSubstance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:amount%20of%20substance:",
         "UnitDimension": "N",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -99,8 +99,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AmountOfSubstancePerTimePerArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:N%2FL2T:",
         "UnitDimension": "N/L2T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -133,8 +133,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AnglePerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:angle%20per%20volume:",
         "UnitDimension": "A/L3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -167,8 +167,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"APIGammaRay\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "UnitDimension": "none",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -201,8 +201,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"APINeutron\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "UnitDimension": "none",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -235,8 +235,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"APIOilGravity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "UnitDimension": "none",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -269,8 +269,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Area\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:",
         "UnitDimension": "L2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -304,8 +304,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AreaPerMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L2%2FM:",
         "UnitDimension": "L2/M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -339,8 +339,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AreaPerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area%20per%20time:",
         "UnitDimension": "L2/T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -373,8 +373,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AreaSquared\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L4:",
         "UnitDimension": "L4",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -407,8 +407,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Attenuation\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:attenuation%20per%20frequency%20interval:",
         "UnitDimension": "none",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -441,8 +441,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"AttenuationPerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:logarithmic%20power%20ratio%20per%20length:",
         "UnitDimension": "none",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -475,8 +475,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Capacitance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:capacitance:",
         "UnitDimension": "I2T4/L2M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -507,8 +507,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"CapacitancePerLength\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -541,8 +541,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Conductance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20conductance:",
         "UnitDimension": "I2T3/L2M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -575,8 +575,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Conductivity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20conductivity:",
         "UnitDimension": "I2T3/L3M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -608,8 +608,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"CounterionConductivity\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -642,8 +642,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"CurrentDensity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20current%20density:",
         "UnitDimension": "I/L2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -676,8 +676,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"DensityPerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:M%2FL4:",
         "UnitDimension": "M/L4",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -710,8 +710,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Dimensionless\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
         "UnitDimension": "1",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -742,8 +742,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"DipoleMoment\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -776,8 +776,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricCharge\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20charge:",
         "UnitDimension": "IT",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -808,8 +808,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricChargePerArea\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -842,8 +842,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricChargePerMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:IT%2FM:",
         "UnitDimension": "IT/M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -876,8 +876,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricChargePerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:IT%2FL3:",
         "UnitDimension": "IT/L3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -910,8 +910,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricCurrent\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20current:",
         "UnitDimension": "I",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -944,8 +944,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricPotential\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20potential%20difference:",
         "UnitDimension": "L2M/IT3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -976,8 +976,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricPotentialPerAttenuation\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1008,8 +1008,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricPotentialPerLength\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1040,8 +1040,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricPotentialPerTime\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1072,8 +1072,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricResistance\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1104,8 +1104,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectricResistancePerLength\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1138,8 +1138,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ElectromagneticMoment\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electromagnetic%20moment:",
         "UnitDimension": "IL2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1172,8 +1172,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Energy\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:energy:",
         "UnitDimension": "L2M/T2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1205,8 +1205,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"EnergyPerMass\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1238,8 +1238,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"EnergyPerMassPerTime\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1270,8 +1270,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"EnergyPerVolume\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1302,8 +1302,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ErosionalVelocityCoefficient\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1335,8 +1335,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ExtensiveHeatCapacity\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1368,8 +1368,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ExtensiveHeatCapacityPerTemperature\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1400,8 +1400,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"FilterSlope\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1434,8 +1434,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Flowrate\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L3%2FT:",
         "UnitDimension": "L3/T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1468,8 +1468,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"FlowrateLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L4%2FT:",
         "UnitDimension": "L4/T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1500,8 +1500,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"FlowratePerPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1533,8 +1533,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"FlowratePerPressurePerPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1567,8 +1567,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Force\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force:",
         "UnitDimension": "LM/T2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1601,8 +1601,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ForceArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20area:",
         "UnitDimension": "L3M/T2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1635,8 +1635,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ForcePerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20length:",
         "UnitDimension": "M/T2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1669,8 +1669,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ForcePerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20volume:",
         "UnitDimension": "M/L2T2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1703,8 +1703,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Frequency\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:frequency:",
         "UnitDimension": "1/T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1735,8 +1735,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"HeatTransfer\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1769,8 +1769,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Illuminance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:illuminance:",
         "UnitDimension": "JS/L2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1803,8 +1803,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Impulse\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:momentum:",
         "UnitDimension": "LM/T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1835,8 +1835,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Inductance\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1868,8 +1868,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InductancePerLength\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1903,8 +1903,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1%2FL2:",
         "UnitDimension": "1/L2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1935,8 +1935,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseAreaSquared\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -1967,8 +1967,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseElectricPotential\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2000,8 +2000,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseEnergy\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2032,8 +2032,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseForce\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2066,8 +2066,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1%2FL:",
         "UnitDimension": "1/L",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2100,8 +2100,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1%2FM:",
         "UnitDimension": "1/M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2132,8 +2132,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InversePressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2164,8 +2164,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseTemperature\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2197,8 +2197,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseTemperatureSquared\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2231,8 +2231,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"InverseVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1%2FL3:",
         "UnitDimension": "1/L3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2265,8 +2265,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "UnitDimension": "L",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2297,8 +2297,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LengthEighthPower\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2331,8 +2331,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LengthPerMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L%2FM:",
         "UnitDimension": "L/M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2363,8 +2363,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LengthPerPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2395,8 +2395,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LengthPerRotation\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2429,8 +2429,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LengthPerTemperature\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20temperature:",
         "UnitDimension": "L/D",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2463,8 +2463,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LightExposure\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:light%20exposure:",
         "UnitDimension": "JST/L2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2497,8 +2497,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Luminance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:luminance:",
         "UnitDimension": "J/L2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2531,8 +2531,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LuminousEfficacy\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:luminous%20efficacy:",
         "UnitDimension": "JST3/L2M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2565,8 +2565,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LuminousFlux\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:luminous%20flux:",
         "UnitDimension": "JS",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2599,8 +2599,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"LuminousIntensity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:luminous%20intensity:",
         "UnitDimension": "J",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2633,8 +2633,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MagneticDipoleMoment\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:magnetic%20dipole%20moment:",
         "UnitDimension": "L3M/IT2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2667,8 +2667,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MagneticFieldStrength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:magnetic%20field%20strength:",
         "UnitDimension": "I/L",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2701,8 +2701,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MagneticFlux\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:magnetic%20flux:",
         "UnitDimension": "L2M/IT2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2735,8 +2735,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MagneticFluxDensity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:magnetic%20flux%20density:",
         "UnitDimension": "M/IT2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2767,8 +2767,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MagneticFluxDensityPerLength\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2801,8 +2801,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MagneticVectorPotential\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:magnetic%20vector%20potential:",
         "UnitDimension": "LM/IT2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2835,8 +2835,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Mass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "UnitDimension": "M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2869,8 +2869,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20length:",
         "UnitDimension": "LM",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2903,8 +2903,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20area:",
         "UnitDimension": "M/L2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2937,8 +2937,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerAreaPerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:M%2FL2T:",
         "UnitDimension": "M/L2T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -2971,8 +2971,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerEnergy\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20energy:",
         "UnitDimension": "T2/L2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3005,8 +3005,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20length:",
         "UnitDimension": "M/L",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3039,8 +3039,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerLengthPerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:M%2FLT:",
         "UnitDimension": "M/LT",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3073,8 +3073,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:M%2FT:",
         "UnitDimension": "M/T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3107,8 +3107,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:M%2FL3:",
         "UnitDimension": "M/L3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3140,8 +3140,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MassPerVolumePerTime\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3174,8 +3174,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Mobility\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mobility:",
         "UnitDimension": "L3T/M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3208,8 +3208,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolarArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L2%2FN:",
         "UnitDimension": "L2/N",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3241,8 +3241,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolarEnergy\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3276,8 +3276,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolarHeatCapacity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:molar%20heat%20capacity:",
         "UnitDimension": "L2M/DNT2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3311,8 +3311,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolarMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:M%2FN:",
         "UnitDimension": "M/N",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3346,8 +3346,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolarVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:molar%20volume:",
         "UnitDimension": "L3/N",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3380,8 +3380,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolePerArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:amount%20of%20substance%20per%20area:",
         "UnitDimension": "N/L2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3412,8 +3412,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolePerMass\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3447,8 +3447,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolePerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:amount%20of%20substance%20per%20time:",
         "UnitDimension": "N/T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3481,8 +3481,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MolePerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:N%2FL3:",
         "UnitDimension": "N/L3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3515,8 +3515,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"MomentOfInertia\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:moment%20of%20inertia:",
         "UnitDimension": "L2M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3549,8 +3549,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Momentum\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:momentum:",
         "UnitDimension": "LM/T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3581,8 +3581,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"NormalizedPower\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3615,8 +3615,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PlaneAngle\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:",
         "UnitDimension": "A",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3649,8 +3649,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Power\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power:",
         "UnitDimension": "L2M/T3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3683,8 +3683,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PowerPerArea\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power%20per%20area:",
         "UnitDimension": "M/T3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3715,8 +3715,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PowerPerTemperature\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3750,8 +3750,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PowerPerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power%20per%20volume:",
         "UnitDimension": "M/LT3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3784,8 +3784,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Pressure\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "UnitDimension": "M/LT2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3816,8 +3816,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressureDensity\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3849,8 +3849,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressurePerFlowrate\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3882,8 +3882,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressurePerFlowrateSquared\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3916,8 +3916,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressurePerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20volume:",
         "UnitDimension": "M/L2T2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3950,8 +3950,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressurePerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure%20per%20time:",
         "UnitDimension": "M/LT3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -3982,8 +3982,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressurePerVolume\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4016,8 +4016,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressureSquared\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure%20squared:",
         "UnitDimension": "M2/L2T4",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4050,8 +4050,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"PressureTimePerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure%20time%20per%20volume:",
         "UnitDimension": "M/L4T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4084,8 +4084,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"QuantityOfLight\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:quantity%20of%20light:",
         "UnitDimension": "JST",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4118,8 +4118,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Radiance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:radiance:",
         "UnitDimension": "M/ST3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4152,8 +4152,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"RadiantIntensity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:radiant%20intensity:",
         "UnitDimension": "L2M/ST3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4186,8 +4186,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"RadioNuclideActivityPerMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1%2FMT:",
         "UnitDimension": "1/MT",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4220,8 +4220,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Reluctance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:reluctance:",
         "UnitDimension": "I2T2/L2M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4252,8 +4252,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Resistivity\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4286,8 +4286,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"RotationalAcceleration\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:A%2FT2:",
         "UnitDimension": "A/T2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4320,8 +4320,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"RotationalVelocity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:angular%20velocity:",
         "UnitDimension": "A/T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4354,8 +4354,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"RotationPerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:A%2FL:",
         "UnitDimension": "A/L",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4388,8 +4388,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"SolidAngle\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:solid%20angle:",
         "UnitDimension": "S",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4423,8 +4423,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"SpecificHeatCapacity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:specific%20heat%20capacity:",
         "UnitDimension": "L2/DT2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4456,8 +4456,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"SpecificHeatCapacityPerTemperature\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4488,8 +4488,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"SpecificHeatCapacityPerTemperatureCubed\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4520,8 +4520,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"SpecificHeatCapacityPerTemperatureSquared\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4553,8 +4553,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"SquareRootPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4587,8 +4587,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Temperature\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:",
         "UnitDimension": "K",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4621,8 +4621,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TemperatureDifference\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:D:",
         "UnitDimension": "D",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4655,8 +4655,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TemperaturePerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:temperature%20interval%20per%20length:",
         "UnitDimension": "D/L",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4688,8 +4688,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TemperaturePerPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4722,8 +4722,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TemperaturePerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:temperature%20interval%20per%20time:",
         "UnitDimension": "D/T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4756,8 +4756,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ThermalConductivity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermal%20conductivity:",
         "UnitDimension": "LM/DT3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4790,8 +4790,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ThermalInsulance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermal%20insulance:",
         "UnitDimension": "DT3/M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4824,8 +4824,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ThermalResistance\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermal%20resistance:",
         "UnitDimension": "DT3/L2M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4856,8 +4856,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ThermalResistivity\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4888,8 +4888,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"ThermalTransmissibility\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4922,8 +4922,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Time\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:",
         "UnitDimension": "T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4956,8 +4956,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TimePerLength\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time%20per%20length:",
         "UnitDimension": "T/L",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -4990,8 +4990,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TimePerMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:T%2FM:",
         "UnitDimension": "T/M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5024,8 +5024,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TimePerVolume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time%20per%20volume:",
         "UnitDimension": "T/L3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5056,8 +5056,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TorquePerAngularSpeed\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5088,8 +5088,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TorquePerAngularSpeedOverTime\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5120,8 +5120,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"TorquePerPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5154,8 +5154,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Velocity\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:",
         "UnitDimension": "L/T",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5187,8 +5187,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VelocitySquared\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5221,8 +5221,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"Volume\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "UnitDimension": "L3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5255,8 +5255,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumePerMass\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20mass:",
         "UnitDimension": "L3/M",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5288,8 +5288,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumePerMassPerTime\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5320,8 +5320,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumePerPressure\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5354,8 +5354,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumePerRotation\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:L3%2FA:",
         "UnitDimension": "L3/A",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5388,8 +5388,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumePerTimePerTime\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:%28volume%20per%20time%29%20per%20time:",
         "UnitDimension": "L3/T2",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5421,8 +5421,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumetricHeatCapacity\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5454,8 +5454,8 @@
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:unsupported:",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:SLB-OSDD:",
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumetricHeatCapacityPerTemperature\",\"type\":\"UM\"}}",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     },
     {
@@ -5488,8 +5488,8 @@
         "PersistableReference": "{\"baseMeasurement\":{\"ancestry\":\"VolumetricHeatTransferCoefficient\",\"type\":\"UM\"}}",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volumetric%20heat%20transfer%20coefficient:",
         "UnitDimension": "M/DLT3",
-        "Source": "Workbook Published/ExternalUnitQuantity.1.0.0.xlsx; commit SHA 54e89405.",
-        "CommitDate": "2022-02-05T15:50:17+01:00"
+        "Source": "Workbook ReferenceValues/Published/ExternalUnitQuantity.1.xlsx; commit SHA bc856609.",
+        "CommitDate": "2024-03-27T07:01:43+00:00"
       }
     }
   ]

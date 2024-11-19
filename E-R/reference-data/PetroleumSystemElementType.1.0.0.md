@@ -138,10 +138,10 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 
 |`id` with prefix `namespace:reference-data--PetroleumSystemElementType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Geometry|Geometry|Geometry|-|Geometry&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Reservoir|Reservoir|Reservoir|-|&#x27;Reservoir&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Seal|Seal|Seal|-|Seal&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Source|Source|Source|-|Source&#x27;  type element of the petroleum system description|Workbook Published/PetroleumSystemElementType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Geometry|Geometry|Geometry|-|Geometry&#x27;  type element of the petroleum system description|Workbook ReferenceValues/Published/PetroleumSystemElementType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Reservoir|Reservoir|Reservoir|-|&#x27;Reservoir&#x27;  type element of the petroleum system description|Workbook ReferenceValues/Published/PetroleumSystemElementType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Seal|Seal|Seal|-|Seal&#x27;  type element of the petroleum system description|Workbook ReferenceValues/Published/PetroleumSystemElementType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Source|Source|Source|-|Source&#x27;  type element of the petroleum system description|Workbook ReferenceValues/Published/PetroleumSystemElementType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

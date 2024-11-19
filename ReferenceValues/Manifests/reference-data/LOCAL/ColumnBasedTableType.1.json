@@ -47,8 +47,8 @@
             "ValueType": "integer"
           }
         ],
-        "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx; commit SHA 2f6330a5.",
-        "CommitDate": "2024-01-22T16:32:12+00:00"
+        "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.xlsx; commit SHA ff93a83d.",
+        "CommitDate": "2024-06-29T15:07:19+00:00"
       }
     },
     {
@@ -119,8 +119,8 @@
             "ValueType": "number"
           }
         ],
-        "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.1.0.xlsx; commit SHA bfcb68bb.",
-        "CommitDate": "2024-01-24T12:21:56+00:00"
+        "Source": "Workbook ReferenceValues/Published/ColumnBasedTableType.1.xlsx; commit SHA ff93a83d.",
+        "CommitDate": "2024-06-29T15:07:19+00:00"
       }
     },
     {

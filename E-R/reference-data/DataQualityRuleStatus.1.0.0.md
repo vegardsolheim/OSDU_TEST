@@ -148,9 +148,9 @@ The status of a DataQualityRule in assessments controlling whether or not the ru
 
 |`id` with prefix `namespace:reference-data--DataQualityRuleStatus:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Active|Active|Active|-|DataQualityRule is evaluated, and the assessment result contributes to the quality score calculation.|Workbook ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
-|Development|Development|Development|-|DataQualityRule is in development.|Workbook ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
-|Inactive|Inactive|Inactive|-|DataQualityRule is not evaluated.|Workbook ReferenceValues/Published/DataQualityRuleStatus.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
+|Active|Active|Active|-|DataQualityRule is evaluated, and the assessment result contributes to the quality score calculation.|Workbook ReferenceValues/Published/DataQualityRuleStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Development|Development|Development|-|DataQualityRule is in development.|Workbook ReferenceValues/Published/DataQualityRuleStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Inactive|Inactive|Inactive|-|DataQualityRule is not evaluated.|Workbook ReferenceValues/Published/DataQualityRuleStatus.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

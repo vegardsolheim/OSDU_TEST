@@ -30,8 +30,8 @@
         "Description": "Abrasive Jet (Coiled Tubing deployed)",
         "Code": "AbrasiveJet",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -63,8 +63,8 @@
         "Description": "Perforation guns deployed with casing/liner assembly",
         "Code": "CasingDeployedPerforation",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -96,8 +96,8 @@
         "Description": "Pump down perforating guns run with leading plug. Usually performed on conjunction with a fracking operation. Plug can be sealed through a ball drop.",
         "Code": "PumpDownPlugPerf ",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -129,8 +129,8 @@
         "Description": "Perforating guns run on tubing and/or drill pipe.",
         "Code": "TubingConveyedPerforation",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -162,8 +162,8 @@
         "Description": "Sliding Sleeves create flow path through control of completion string annulus",
         "Code": "SlidingSleeve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -195,8 +195,8 @@
         "Description": "Other - should be specified",
         "Code": "Other",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -228,8 +228,8 @@
         "Description": "Barefoot open hole, no additional operation required to create flow path",
         "Code": "Barefoot",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalZoneAccessMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalZoneAccessMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

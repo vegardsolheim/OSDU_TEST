@@ -139,9 +139,9 @@ DEPRECATED: (not used anywhere) Describes the physical dimension a curve index i
 
 |`id` with prefix `namespace:reference-data--CurveIndexDimensionType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Depth|Depth|Depth|-|Curve describing depth series|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Time|Time|Time|-|Curve describing time series|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Unitless|Unitless|Unitless|-|Curve describing series which sequence being not associated to any physical growth|Workbook Published/CurveIndexDimensionType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Depth|Depth|Depth|-|Curve describing depth series|Workbook ReferenceValues/Published/CurveIndexDimensionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Time|Time|Time|-|Curve describing time series|Workbook ReferenceValues/Published/CurveIndexDimensionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Unitless|Unitless|Unitless|-|Curve describing series which sequence being not associated to any physical growth|Workbook ReferenceValues/Published/CurveIndexDimensionType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

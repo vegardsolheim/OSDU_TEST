@@ -25,8 +25,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "AdjustableUnion",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "AnchorSealAssembly",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Anchor-Catcher",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "AnnularDumpValve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "AnnularIsolationValve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "AnnularSafetyValvePacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "AnnulusBarrier",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "BackFlowValve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -249,8 +249,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "BackPressureValve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -277,8 +277,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "BallShearSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -305,8 +305,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "BlankingSleeve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -333,8 +333,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "BlastJoints",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -361,8 +361,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
         "Code": "BlindPipe",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -389,8 +389,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "BollWeevil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -417,8 +417,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "BottomHoleSpring",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -445,8 +445,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "BridgePlug",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -473,8 +473,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "BullNose",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -501,8 +501,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "BullPlug",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -529,8 +529,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "BurstDisc",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -557,8 +557,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
         "Code": "Casing",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -585,8 +585,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
         "Code": "CasingCollar",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -613,8 +613,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "CasingExternalPacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -641,8 +641,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
         "Code": "CasingHeadHousing",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -669,8 +669,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
         "Code": "CasingMLSHanger",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -697,8 +697,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "CasingMLSRunningTool",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -725,8 +725,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
         "Code": "CasingPatch",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -753,8 +753,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:CasingScraper:",
         "Code": "CasingScraper",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -781,8 +781,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "CasingSealbore",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -809,8 +809,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
         "Code": "CasingSwivel",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -837,8 +837,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "CementRetainer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -865,8 +865,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
         "Code": "CementStageTool",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -893,8 +893,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "ChemicalInjectionValve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -921,8 +921,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "ChokeSleeve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -949,8 +949,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "CirculatingSleeve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -977,8 +977,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "CirculatingString",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1005,8 +1005,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "CollarLatch",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1033,8 +1033,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "CommunicationCoupling",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1061,8 +1061,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Conductor.StovePipe",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1089,8 +1089,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Connector.Collar.Coupling",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1117,8 +1117,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "ControlLineAnchor",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1145,8 +1145,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
         "Code": "CrossoverDiameterChangeDown",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1173,8 +1173,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
         "Code": "CrossoverDiameterChangeUp",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1201,8 +1201,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
         "Code": "CrossoverThreadChange",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1229,8 +1229,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "DebraSealPacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1257,8 +1257,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "DebrisSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1285,8 +1285,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Deflector",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1313,8 +1313,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "DisappointmentPlug",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1341,8 +1341,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "DragSpring",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1369,8 +1369,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "DrillableBridgePlug",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1397,8 +1397,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
         "Code": "DualPackOffTubingHanger",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1425,8 +1425,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "DualPacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1453,8 +1453,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "DualTubing",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1481,8 +1481,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "DualTubingHanger",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1509,8 +1509,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "EntryGuide_HalfMuleShoe",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1537,8 +1537,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "EqualisingSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1565,8 +1565,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "ESPPacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1593,8 +1593,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "ExitSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1621,8 +1621,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "ExpandableSolidCasing",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1649,8 +1649,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "ExpansionJoint",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1677,8 +1677,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "ExpansionJointWithNipple",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1705,8 +1705,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Extenda",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1733,8 +1733,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "ExtendedNeck",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1761,8 +1761,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "ExternalCasingPatch",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1789,8 +1789,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "ExtraLongTubingSealReceptacle",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1817,8 +1817,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "FilterUnit",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1845,8 +1845,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "FlagJoint",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1873,8 +1873,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
         "Code": "FlexLockTubingHanger",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1901,8 +1901,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:FloatCollar:",
         "Code": "FloatCollar",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1929,8 +1929,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "FlowCoupling",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1957,8 +1957,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "FlutedCentralizer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1985,8 +1985,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "FracPlug",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2013,8 +2013,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "GasAnchor",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2041,8 +2041,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "GasAnchorAdapterSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2069,8 +2069,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "GasAnchorBullPlug",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2097,8 +2097,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "GaugeCarrier",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2125,8 +2125,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "GravelPackExtension",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2153,8 +2153,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "GravelPackSealbore",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2181,8 +2181,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "GravelPacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2209,8 +2209,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "GravelpackO-RingSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2237,8 +2237,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "GuideString",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2265,8 +2265,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "GunBullNose",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2293,8 +2293,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "GunRelease",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2321,8 +2321,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
         "Code": "HoledCasing",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2349,8 +2349,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "HotOilCirculatingString",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2377,8 +2377,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "HydraulicPacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2405,8 +2405,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "IndicatingSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2433,8 +2433,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "InflatablePacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2461,8 +2461,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "InjectThroughPacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2489,8 +2489,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "IsolationValve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2517,8 +2517,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "KillValve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2545,8 +2545,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "KnockOutIsolationValve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2573,8 +2573,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LandingCollar",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2601,8 +2601,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LateralWindow",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2629,8 +2629,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Launcher",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2657,8 +2657,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerWWS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2685,8 +2685,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerBallCatcherSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2713,8 +2713,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerBullnose",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2741,8 +2741,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerCollar",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2769,8 +2769,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerDrop-offTool",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2797,8 +2797,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerFlapperValve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2825,8 +2825,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerFunnel",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2853,8 +2853,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
         "Code": "LinerHanger",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2881,8 +2881,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "LinerHangerPacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2909,8 +2909,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
         "Code": "LinerHanger-NippleSub-Assy",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2937,8 +2937,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerNonReturnValve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2965,8 +2965,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerOvershot",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2993,8 +2993,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "LinerPacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3021,8 +3021,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerPlugBushingHolder",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3049,8 +3049,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerReversePlugCutter",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3077,8 +3077,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerSettingSleeve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3105,8 +3105,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerShearSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3133,8 +3133,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerSlottedTelltale",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3161,8 +3161,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerSwivel",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3189,8 +3189,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "LinerTieBackPacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3217,8 +3217,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerTieBackSeal",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3245,8 +3245,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerTiebackReceptacle",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3273,8 +3273,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerTiebackSealAssembly",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3301,8 +3301,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerTiebackSleeve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3329,8 +3329,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerWWSTelltale",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3357,8 +3357,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LinerX-OBushing",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3385,8 +3385,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Loc-AnchSealNippleBxP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3413,8 +3413,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LocatorSealAssy-w-wo-HMS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3441,8 +3441,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LockSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3469,8 +3469,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "LubricatingValve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3497,8 +3497,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "MandrelInsert",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3525,8 +3525,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "MechanicalPacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3553,8 +3553,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
         "Code": "MilledWindow",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3581,8 +3581,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "MilloutExtension",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3609,8 +3609,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "MiragePlug",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3637,8 +3637,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "MonoLockPlug",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3665,8 +3665,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "MudLineSuspensionCap",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3693,8 +3693,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
         "Code": "Mud-LineTubingHanger",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3721,8 +3721,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "MuleShoe",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3749,8 +3749,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "NoGoNipple",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3777,8 +3777,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "On-OffTool",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3805,8 +3805,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "OpenHolePacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3833,8 +3833,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "OrientingSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3861,8 +3861,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
         "Code": "PackOffTubingHanger",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3889,8 +3889,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "Packer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3917,8 +3917,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "ParallelStringCatcher",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3945,8 +3945,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:PolishedBoreReceptacles:",
         "Code": "PBRFemale",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -3973,8 +3973,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:PolishedBoreReceptacles:",
         "Code": "PBRTraveller",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4001,8 +4001,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:PolishedBoreReceptacles:",
         "Code": "PBRWithSealStem",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4029,8 +4029,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "PerforatedJoints",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4057,8 +4057,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "PerforatedNipple-w-Straddle",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4085,8 +4085,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "PerforatingGun",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4113,8 +4113,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "PermanentDownholeSensor",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4141,8 +4141,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "PermanentPacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4169,8 +4169,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Plug",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4197,8 +4197,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "PlungerLift",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4230,8 +4230,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:PolishedBoreReceptacles:",
         "Code": "PolishedBoreReceptacles",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4258,8 +4258,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Pop-OutPlug",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4286,8 +4286,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "PortedSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4314,8 +4314,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "ProfileNipple",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4342,8 +4342,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "PTSChamber",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4370,8 +4370,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "PunchCommunicationNipple",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4398,8 +4398,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "PupJoint",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4426,8 +4426,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "PupJointWithCentralizer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4454,8 +4454,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "RatchLatch",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4482,8 +4482,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "RatchetingMuleShoe",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4510,8 +4510,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Re-entryGuide",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4538,8 +4538,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "RetrievablePacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4566,8 +4566,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "RunningTool",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4594,8 +4594,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "SealAssembly",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4622,8 +4622,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "SealboreExtension",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4650,8 +4650,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "SeatingNipple",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4678,8 +4678,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "SelectionNipple",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4706,8 +4706,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "ShearOutSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4734,8 +4734,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "SlidingSideDoor",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4762,8 +4762,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "SlidingSleeve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4790,8 +4790,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "SlipAndSeal",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4818,8 +4818,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:",
         "Code": "SlottedCasing",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4846,8 +4846,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "SnapLatch",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4874,8 +4874,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Spacer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4902,8 +4902,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "SpacerSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4930,8 +4930,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Split",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4958,8 +4958,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "SqueezePacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -4986,8 +4986,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "SSSV-Nipple",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5013,8 +5013,8 @@
         "Name": "Stage Collar",
         "Code": "StageCollar",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5041,8 +5041,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "SteamSub",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5069,8 +5069,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "StimGun",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5097,8 +5097,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "StraddlePacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5125,8 +5125,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "SubsurfaceSafetyValveDummy",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5153,8 +5153,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:",
         "Code": "SwellingPacker",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5181,8 +5181,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "TailEnd-ForPipe-w-wo-Shoe",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5209,8 +5209,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "TailJoint",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5237,8 +5237,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "TCPReleaseSub-WETEA",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5265,8 +5265,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Tripping-PackingNipple",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5293,8 +5293,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "TubingConveyedPerforatingGun",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5321,8 +5321,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "TubingDrain",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5349,8 +5349,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
         "Code": "TubingHanger",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5377,8 +5377,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
         "Code": "TubingHanger-BowlWeevil",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5405,8 +5405,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:",
         "Code": "TubingHangerTension",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5433,8 +5433,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "TubingSwivel",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5461,8 +5461,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "TwoWayCheckValve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5489,8 +5489,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:Unknown:",
         "Code": "Unknown",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5517,8 +5517,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "WearSleeve",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5545,8 +5545,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "WellboreEquipment",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5573,8 +5573,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Whipstock",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5601,8 +5601,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "WirelineGeneralEquipment",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5629,8 +5629,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "WirelineNipple",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5657,8 +5657,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "WirelinePlugs",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5685,8 +5685,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "WirelineRe-entry",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5713,8 +5713,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "WirelineRetrievableBridgePlug",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5741,8 +5741,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "WirelineSCSSSV-Nipple",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5769,8 +5769,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "WirelineSSSV-Nipple",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -5797,8 +5797,8 @@
         "SectionTypeID": "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:",
         "Code": "Y-Tool",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.1.0.xlsx; commit SHA 3153e45d.",
-        "CommitDate": "2023-06-13T10:55:49+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularComponentType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

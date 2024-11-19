@@ -149,11 +149,11 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
 
 |`id` with prefix `namespace:reference-data--BoundaryRelationType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Conformable|Conformable|Conformable|-|Unbroken deposition, no break or hiatus. The surface strata resulting is called a conformity.|Workbook Published/BoundaryRelationType.1.0.0.xlsx; commit SHA b751e829.|2022-01-07T08:21:42+00:00|
-|Fault|Fault|Fault|-|A boundary or contact between two rock layers that has been disrupted or offset by a fault|Workbook ReferenceValues/Published/BoundaryRelationType.1.0.0.xlsx; commit SHA ca433353.|2023-08-17T15:06:33+00:00|
-|NormalFault|NormalFault|Normal Fault|-|A boundary formed by extensional stress|Workbook ReferenceValues/Published/BoundaryRelationType.1.0.0.xlsx; commit SHA ca433353.|2023-08-17T15:06:33+00:00|
-|ReverseFault|ReverseFault|Reverse Fault|-|A boundary formed by compressional stress, which causes the rock layers to shorten and thicken, resulting in older rocks overlying younger at the fault boundary|Workbook ReferenceValues/Published/BoundaryRelationType.1.0.0.xlsx; commit SHA ca433353.|2023-08-17T15:06:33+00:00|
-|Unconformable|Unconformable|Unconformable|-|Period of erosion/non-deposition. The surface stratum resulting is called an unconformity|Workbook Published/BoundaryRelationType.1.0.0.xlsx; commit SHA b751e829.|2022-01-07T08:21:42+00:00|
+|Conformable|Conformable|Conformable|-|Unbroken deposition, no break or hiatus. The surface strata resulting is called a conformity.|Workbook ReferenceValues/Published/BoundaryRelationType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Fault|Fault|Fault|-|A boundary or contact between two rock layers that has been disrupted or offset by a fault|Workbook ReferenceValues/Published/BoundaryRelationType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|NormalFault|NormalFault|Normal Fault|-|A boundary formed by extensional stress|Workbook ReferenceValues/Published/BoundaryRelationType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ReverseFault|ReverseFault|Reverse Fault|-|A boundary formed by compressional stress, which causes the rock layers to shorten and thicken, resulting in older rocks overlying younger at the fault boundary|Workbook ReferenceValues/Published/BoundaryRelationType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Unconformable|Unconformable|Unconformable|-|Period of erosion/non-deposition. The surface stratum resulting is called an unconformity|Workbook ReferenceValues/Published/BoundaryRelationType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

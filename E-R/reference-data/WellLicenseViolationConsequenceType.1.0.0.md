@@ -148,9 +148,9 @@ The consequence of the violation as assigned by the regulatory or other authorit
 
 |`id` with prefix `namespace:reference-data--WellLicenseViolationConsequenceType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Fined|Fined|Fined|-|-|Workbook ReferenceValues/Authoring/WellLicenseViolationConsequenceType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|Suspension|Suspension|Suspension|-|-|Workbook ReferenceValues/Authoring/WellLicenseViolationConsequenceType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
-|Termination|Termination|Termination|-|-|Workbook ReferenceValues/Authoring/WellLicenseViolationConsequenceType.1.0.0.xlsx; commit SHA c55aa50e.|2023-10-22T14:10:59+00:00|
+|Fined|Fined|Fined|-|-|Workbook ReferenceValues/Authoring/WellLicenseViolationConsequenceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Suspension|Suspension|Suspension|-|-|Workbook ReferenceValues/Authoring/WellLicenseViolationConsequenceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Termination|Termination|Termination|-|-|Workbook ReferenceValues/Authoring/WellLicenseViolationConsequenceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

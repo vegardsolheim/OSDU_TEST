@@ -25,8 +25,8 @@
         "Description": "Calculated",
         "Code": "Calculated",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementTOCLocateMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Acoustic Log",
         "Code": "AcousticLog",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementTOCLocateMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Pressure Matching",
         "Code": "PressureMatching",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementTOCLocateMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Temperature Log",
         "Code": "TemperatureLog",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementTOCLocateMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Cement Returns",
         "Code": "CementReturns",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA b0b307dd.",
-        "CommitDate": "2023-08-15T05:28:53+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementTOCLocateMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -170,8 +170,8 @@
         "Description": "Top of Cement tagged with a work-string",
         "Code": "Tag",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA c4a2db74.",
-        "CommitDate": "2023-08-15T08:14:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementTOCLocateMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -198,8 +198,8 @@
         "Description": "Radio-active tracer is added to the front batch of cement slurry measurable from a logging tool",
         "Code": "RadioActiveTracer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/CementTOCLocateMethod.1.0.0.xlsx; commit SHA c4a2db74.",
-        "CommitDate": "2023-08-15T08:14:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/CementTOCLocateMethod.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

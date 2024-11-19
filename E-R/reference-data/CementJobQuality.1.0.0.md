@@ -148,10 +148,10 @@ Cement Job Quality Assessment - A post-job assessment of the quality of the ceme
 
 |`id` with prefix `namespace:reference-data--CementJobQuality:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Excellent|Excellent|Excellent|-|Excellent|OSDU|Workbook Published/CementJobQuality.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Good|Good|Good|-|Good|OSDU|Workbook Published/CementJobQuality.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Poor|Poor|Poor|-|Poor|OSDU|Workbook Published/CementJobQuality.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Satisfactory|Satisfactory|Satisfactory|-|Satisfactory|OSDU|Workbook Published/CementJobQuality.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|Excellent|Excellent|Excellent|-|Excellent|OSDU|Workbook ReferenceValues/Published/CementJobQuality.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Good|Good|Good|-|Good|OSDU|Workbook ReferenceValues/Published/CementJobQuality.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Poor|Poor|Poor|-|Poor|OSDU|Workbook ReferenceValues/Published/CementJobQuality.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Satisfactory|Satisfactory|Satisfactory|-|Satisfactory|OSDU|Workbook ReferenceValues/Published/CementJobQuality.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

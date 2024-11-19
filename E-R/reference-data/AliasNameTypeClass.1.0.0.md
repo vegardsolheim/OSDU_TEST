@@ -138,11 +138,11 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 
 |`id` with prefix `namespace:reference-data--AliasNameTypeClass:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Abbreviation|Abbreviation|Abbreviation|-|A shortened form of a word or phrase.|Abbreviation|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|Acronym|Acronym|Acronym|-|An abbreviation formed from the initial letters of the full name and pronounced as a word.|Acronym|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|Moniker|Moniker|Moniker|-|A nickname or an informal label, often drawing attention to a particular attribute.|Moniker|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|StandardIdentifier|StandardIdentifier|Standard Identifier|-|General purpose type for standard identifier.|StandardIdentifier|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
-|SystemIdentifier|SystemIdentifier|System Identifier|-|General purpose type for System Identifier.|SystemIdentifier|OSDU|Workbook Published/AliasNameTypeClass.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|
+|Abbreviation|Abbreviation|Abbreviation|-|A shortened form of a word or phrase.|Abbreviation|OSDU|Workbook ReferenceValues/Published/AliasNameTypeClass.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Acronym|Acronym|Acronym|-|An abbreviation formed from the initial letters of the full name and pronounced as a word.|Acronym|OSDU|Workbook ReferenceValues/Published/AliasNameTypeClass.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Moniker|Moniker|Moniker|-|A nickname or an informal label, often drawing attention to a particular attribute.|Moniker|OSDU|Workbook ReferenceValues/Published/AliasNameTypeClass.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|StandardIdentifier|StandardIdentifier|Standard Identifier|-|General purpose type for standard identifier.|StandardIdentifier|OSDU|Workbook ReferenceValues/Published/AliasNameTypeClass.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SystemIdentifier|SystemIdentifier|System Identifier|-|General purpose type for System Identifier.|SystemIdentifier|OSDU|Workbook ReferenceValues/Published/AliasNameTypeClass.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

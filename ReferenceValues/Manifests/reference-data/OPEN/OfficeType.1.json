@@ -25,8 +25,8 @@
         "Description": "The head office of a business associate.",
         "Code": "HeadOffice",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/OfficeType.1.0.0.xlsx; commit SHA 9c68d2b2.",
-        "CommitDate": "2023-10-16T16:01:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/OfficeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "A branch office associated to a business associate.",
         "Code": "BranchOffice",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/OfficeType.1.0.0.xlsx; commit SHA 9c68d2b2.",
-        "CommitDate": "2023-10-16T16:01:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/OfficeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "A laboratory site associated to a business associate.",
         "Code": "Laboratory",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/OfficeType.1.0.0.xlsx; commit SHA 9c68d2b2.",
-        "CommitDate": "2023-10-16T16:01:42+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/OfficeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

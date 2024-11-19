@@ -149,10 +149,10 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 
 |`id` with prefix `namespace:reference-data--DataRulePurposeType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Critical|Critical|Critical|-|Failing to pass the DataQualityRule causes a critical concern on the record in question.|Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
-|Error|Error|Error|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ERROR"<br>&nbsp;&nbsp;}<br>]|Failing to pass the DataQualityRule causes an error.|Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
-|Information|Information|Information|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"INFORMATION"<br>&nbsp;&nbsp;}<br>]|Failing to pass the DataQualityRule is informational only.|Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
-|Warning|Warning|Warning|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WARN"<br>&nbsp;&nbsp;}<br>]|Failing to pass the DataQualityRule causes a warning.|Workbook ReferenceValues/Published/DataRulePurposeType.1.0.0.xlsx; commit SHA f38f7004.|2023-06-20T16:41:18+00:00|
+|Critical|Critical|Critical|-|Failing to pass the DataQualityRule causes a critical concern on the record in question.|Workbook ReferenceValues/Published/DataRulePurposeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Error|Error|Error|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ERROR"<br>&nbsp;&nbsp;}<br>]|Failing to pass the DataQualityRule causes an error.|Workbook ReferenceValues/Published/DataRulePurposeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Information|Information|Information|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"INFORMATION"<br>&nbsp;&nbsp;}<br>]|Failing to pass the DataQualityRule is informational only.|Workbook ReferenceValues/Published/DataRulePurposeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Warning|Warning|Warning|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WARN"<br>&nbsp;&nbsp;}<br>]|Failing to pass the DataQualityRule causes a warning.|Workbook ReferenceValues/Published/DataRulePurposeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

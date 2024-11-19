@@ -148,11 +148,11 @@ Method used to achieve squeeze.
 
 |`id` with prefix `namespace:reference-data--CementSqueezeMethod:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BradenheadSqueeze|BradenheadSqueeze|Bradenhead Squeeze|-|Bradenhead Squeeze|OSDU|Workbook Published/CementSqueezeMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|DrillableCementRetainerSqueeze|DrillableCementRetainerSqueeze|Drillable Cement Retainer Squeeze|-|Drillable Cement Retainer Squeeze|OSDU|Workbook Published/CementSqueezeMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|HesitationSqueeze|HesitationSqueeze|Hesitation Squeeze|-|Hesitation Squeeze|OSDU|Workbook Published/CementSqueezeMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|RetrievableSqueezePacker|RetrievableSqueezePacker|Retrievable Squeeze Packer|-|Retrievable Squeeze Packer|OSDU|Workbook Published/CementSqueezeMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|RunningSqueeze|RunningSqueeze|Running Squeeze|-|Running Squeeze|OSDU|Workbook Published/CementSqueezeMethod.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|BradenheadSqueeze|BradenheadSqueeze|Bradenhead Squeeze|-|Bradenhead Squeeze|OSDU|Workbook ReferenceValues/Published/CementSqueezeMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DrillableCementRetainerSqueeze|DrillableCementRetainerSqueeze|Drillable Cement Retainer Squeeze|-|Drillable Cement Retainer Squeeze|OSDU|Workbook ReferenceValues/Published/CementSqueezeMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HesitationSqueeze|HesitationSqueeze|Hesitation Squeeze|-|Hesitation Squeeze|OSDU|Workbook ReferenceValues/Published/CementSqueezeMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|RetrievableSqueezePacker|RetrievableSqueezePacker|Retrievable Squeeze Packer|-|Retrievable Squeeze Packer|OSDU|Workbook ReferenceValues/Published/CementSqueezeMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|RunningSqueeze|RunningSqueeze|Running Squeeze|-|Running Squeeze|OSDU|Workbook ReferenceValues/Published/CementSqueezeMethod.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
