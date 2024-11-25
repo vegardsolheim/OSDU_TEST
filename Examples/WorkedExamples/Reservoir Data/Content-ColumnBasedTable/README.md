@@ -29,9 +29,9 @@ in a related page.
 Embedded content is placed inside the Storage record inside the `data` block under the `ColumnValues` array. Here the
 columns defined under `KeyColumns` and `Columns` reappear as data arrays.
 
-## 2. Size-Unlimited, Raw Data
+## 2. Size-Unlimited, Structured Raw Data
 
-![Tabular Data](./illustrations/wpc-cbt-File.TabularData.drawio.png)
+![Tabular Data](./illustrations/wpc-cbt-File.TabularData-ASEG-Raw.drawio.png)
 
 Work product component records (Storage records) are size limited. Large data are then handled by the
 [Dataset Service](https://community.opengroup.org/osdu/platform/system/dataset/-/tree/master/docs/docs). Data files in
@@ -49,7 +49,7 @@ the ASEG GDF2 standard.
 
 <summary>File.TabularData Column Metadata</summary>
 
-<OsduImportJSON>[Full TabularData content record](./dataset/File.TabularData.NT66-AGG.json#only.data.ColumnBasedTableTemplateID|Columns)</OsduImportJSON>
+<OsduImportJSON>[Full TabularData content record](./dataset/File.TabularData.JSON-NT66-AGG.json#only.data.ColumnBasedTableTemplateID|Columns)</OsduImportJSON>
 
 ```json
 {
@@ -317,7 +317,7 @@ the ASEG GDF2 standard.
 
 <summary>File.TabularData ColumnSpecifications</summary>
 
-<OsduImportJSON>[Full TabularData content record](./dataset/File.TabularData.NT66-AGG.json#only.data.ColumnSpecifications)</OsduImportJSON>
+<OsduImportJSON>[Full TabularData content record](./dataset/File.TabularData.JSON-NT66-AGG.json#only.data.ColumnSpecifications)</OsduImportJSON>
 
 ```json
 {
@@ -586,39 +586,57 @@ the ASEG GDF2 standard.
 ```
 </details>
 
-The example is using a fixed columnar format with format specifications provided by `ColumnSpecifications`. For datasets, which use a separator, e.g., comma, tab or |, `ColumnSpecifications` can be omitted. in this case the `ColumnSeparator` becomes mandatory.
+The example is using a fixed columnar format with format specifications provided by `ColumnSpecifications`. For
+datasets, which use a separator, e.g., comma, tab or |, `ColumnSpecifications` can be omitted. in this case
+the `ColumnSeparator` becomes mandatory.
 
-If explicit undefined value definitions are used, they must be defined per column in `ColumnSpecifications`. 
+If explicit undefined value definitions are used, they must be defined per column in `ColumnSpecifications`.
 
 Elements in the `ColumnSpecifications` are keyed to `KeyColumns[]` and `Columns[]` arrays by `ColumnName`.
 
 ## 3. Size-Unlimited, Structured Data (JSON, XML)
 
-### Energistics EML as XML
+### Energistics FileCollection.EPC
+
+![Tabular Data FileCollection.EPC](./illustrations/wpc-cbt-FileCollection.EPC.drawio.png)
+
+A RESQML-friendly representation, which is easily consumable in the Reservoir DDMS can be persisted as [dataset--FileCollection.EPC](../../../../E-R/dataset/FileCollection.EPC.1.0.2.md). This schema holds a reference to the inventory, the `data.EPCFile` and the 'external' `data.EPCExternalParts[]`. The EPCFile inventory contains in our case: 
+
+![EPC content](./illustrations/epc-file-content.png)
+
+The HDF5 file is viewable in https://myhdf5.hdfgroup.org/. Our [example can be found here as NT66_AGG_AUSTRALIA.h5](./content/NT66_AGG_AUSTRALIA.h5).
 
 Example [EML 2.3 ColumnBasedTable as XML](./content/EML23-ColumnBasedTable.xml)
 
-### JSON Content
+### OSDU File.TabularData, JSON Content
 
-#### Energistics EML as JSON
+![Tabular Data](./illustrations/wpc-cbt-File.TabularData-JSON.drawio.png)
 
-Example [EML 2.3 ColumnBasedTable as JSON](./content/EML23-ColumnBasedTable.json)
-
-#### OSDU JSON
+#### content--ColumnBasedTable JSON
 
 This content schema, [content--ColumnBasedTable](../../../../E-R/content/ColumnBasedTable.1.0.0.md), reuses
 the [column metadata](../../../../E-R/abstract/AbstractReferencePropertyType.1.2.0.md) from
 the [work-product-component--ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.3.0.md) but
 simplifies the `ColumnValues[]` to allow embedded absent array values (`null`) and IEEE floating point numbers
 including `NaN`, `+Infinity`, `-Infinity`. The arrays are defined via
-1. [AbstractBooleanArray.1.0.0.json](../../../../Authoring/abstract/AbstractBooleanArray.1.0.0.json)
-2. [AbstractIntegerArray.1.0.0.json](../../../../Authoring/abstract/AbstractIntegerArray.1.0.0.json)
-3. [AbstractNumberArray.1.0.0.json](../../../../Authoring/abstract/AbstractNumberArray.1.0.0.json)
-4. [AbstractStringArray.1.0.0.json](../../../../Authoring/abstract/AbstractStringArray.1.0.0.json)
-5. and all array definitions combined [AbstractColumnValues.1.0.0.json](../../../../Authoring/abstract/AbstractColumnValues.1.0.0.json)
+1. [AbstractBooleanArray:1.0.0](../../../../Authoring/abstract/AbstractBooleanArray.1.0.0.json)
+2. [AbstractIntegerArray:1.0.0](../../../../Authoring/abstract/AbstractIntegerArray.1.0.0.json)
+3. [AbstractNumberArray:1.0.0](../../../../Authoring/abstract/AbstractNumberArray.1.0.0.json)
+4. [AbstractStringArray:1.0.0](../../../../Authoring/abstract/AbstractStringArray.1.0.0.json)
+5. and all array definitions combined [AbstractColumnValues:1.0.0](../../../../Authoring/abstract/AbstractColumnValues.1.0.0.json)
 
 This simplification avoids the use of the separate `UndefinedValueRows[]` as in
 work-product-component--ColumnBasedTable.
+
+---
+
+[Back to TOC](#TOC)
+
+#### Worked Example for content--ColumnBasedTable Usage
+
+Similar to [2. Size-Unlimited, Structured Raw Data](#2-size-unlimited-structured-raw-data) above, platform generated
+content can also be persisted in JSON datasets following OSDU schemas.
+
 
 ---
 
