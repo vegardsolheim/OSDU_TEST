@@ -47,7 +47,7 @@ the ASEG GDF2 standard.
 
 <details>
 
-<summary>File.TabularData Column Metadata</summary>
+<summary>2. File.TabularData Column Metadata</summary>
 
 <OsduImportJSON>[Full TabularData content record](./dataset/File.TabularData.JSON-NT66-AGG.json#only.data.ColumnBasedTableTemplateID|Columns)</OsduImportJSON>
 
@@ -315,9 +315,9 @@ the ASEG GDF2 standard.
 
 <details>
 
-<summary>File.TabularData ColumnSpecifications</summary>
+<summary>2. File.TabularData ColumnSpecifications</summary>
 
-<OsduImportJSON>[Full TabularData content record](./dataset/File.TabularData.JSON-NT66-AGG.json#only.data.ColumnSpecifications)</OsduImportJSON>
+<OsduImportJSON>[Full TabularData content record](./dataset/File.TabularData.ASEG-NT66-AGG.json#only.data.ColumnSpecifications)</OsduImportJSON>
 
 ```json
 {
@@ -586,6 +586,35 @@ the ASEG GDF2 standard.
 ```
 </details>
 
+<details>
+
+<summary>2. File.TabularData FileSourceInfo referring to original raw file</summary>
+
+<OsduImportJSON>[Full dataset--TabularData content record](./dataset/File.TabularData.ASEG-NT66-AGG.json#only.data.DatasetProperties.FileSourceInfo)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "DatasetProperties": {
+      "FileSourceInfo": {
+        "FileSource": "s3://default_bucket/r1/data/provided/documents/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66-AGG-Data.truncated.dat",
+        "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66-AGG-Data.truncated.dat",
+        "PreloadFileCreateUser": "somebody@acme.org",
+        "PreloadFileCreateDate": "2024-10-01T11:46:20.163Z",
+        "PreloadFileModifyUser": "somebody.else@acme.org",
+        "PreloadFileModifyDate": "2024-10-01T17:20:05.356Z",
+        "Name": "NT66-AGG-Data.truncated.dat",
+        "FileSize": "15281",
+        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text%2Fplain:",
+        "Checksum": "068ae640de896024a4a71027e05771c5",
+        "ChecksumAlgorithm": "MD5"
+      }
+    }
+  }
+}
+```
+</details>
+
 The example is using a fixed columnar format with format specifications provided by `ColumnSpecifications`. For
 datasets, which use a separator, e.g., comma, tab or |, `ColumnSpecifications` can be omitted. in this case
 the `ColumnSeparator` becomes mandatory.
@@ -594,13 +623,34 @@ If explicit undefined value definitions are used, they must be defined per colum
 
 Elements in the `ColumnSpecifications` are keyed to `KeyColumns[]` and `Columns[]` arrays by `ColumnName`.
 
+<details>
+
+<summary>2. work-product-component--ColumnBaseTable example referring to dataset--File.TabularData above</summary>
+
+<OsduImportJSON>[Full work-product-component--ColumnBasedTable record](./work-product-component/wpc--ColumnBasedTable-ASEG-NT66-AGG-AUSTRALIA.json#only.data.Name|Description|Datasets|MasterDataID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "NT66-AGG-AUSTRALIA, content in File.TabularData, ASEG format",
+    "Description": "Example of a Column Based Table using potentially very large data arrays in original ASEG fixed format.",
+    "Datasets": [
+      "namespace:dataset--File.TabularData:ASEG-0f40da92-921f-48af-9f39-3c045395a45b:"
+    ],
+    "MasterDataID": "namespace:master-data--GravityMagneticAcquisitionSurvey:Falcon-FAS1663:"
+  }
+}
+```
+</details>
+
+
 ## 3. Size-Unlimited, Structured Data (JSON, XML)
 
 ### Energistics FileCollection.EPC
 
 ![Tabular Data FileCollection.EPC](./illustrations/wpc-cbt-FileCollection.EPC.drawio.png)
 
-A RESQML-friendly representation, which is easily consumable in the Reservoir DDMS can be persisted as [dataset--FileCollection.EPC](../../../../E-R/dataset/FileCollection.EPC.1.0.2.md). This schema holds a reference to the inventory, the `data.EPCFile` and the 'external' `data.EPCExternalParts[]`. The EPCFile inventory contains in our case: 
+A RESQML-friendly representation, which is easily consumable in the Reservoir DDMS can be persisted as [dataset--FileCollection.EPC](../../../../E-R/dataset/FileCollection.EPC.1.0.2.md). This schema holds a reference to the inventory, the `data.EPCFile` and the 'external' `data.EPCExternalParts[]`. The EPCFile inventory contains in our case:
 
 ![EPC content](./illustrations/epc-file-content.png)
 
@@ -653,7 +703,7 @@ content can also be persisted in JSON datasets following OSDU schemas.
 ```json
 {
   "SchemaKind": "osdu:wks:content--ColumnBasedTable:1.0.0",
-  "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:AdHoc:",
+  "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:ColumnBasedTableTemplate:",
   "Columns": [
     {
       "ColumnName": "RT",
