@@ -84,6 +84,18 @@ Total number of schemas in this group-type: 41
 
 [Back to TOC](#TOC)
 
+## "content" Group-Type Schemas
+
+Total number of schemas in this group-type: 1
+
+&rarr; [Usage Guide documentation for group type `content`, Chapter 2.6.4 Content](../Guides/Chapters/02-GroupType.md#264-content)
+
+* [ColumnBasedTable.1.0.0](content/ColumnBasedTable.1.0.0.md) &mdash; _Content schema for a generic, column based table._
+
+---
+
+[Back to TOC](#TOC)
+
 ## "dataset" Group-Type Schemas
 
 Total number of schemas in this group-type: 32
@@ -348,7 +360,7 @@ Total number of schemas in this group-type: 81
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 178
+Total number of schemas in this group-type: 179
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -364,6 +376,7 @@ Total number of schemas in this group-type: 178
 * [ColumnBasedTable.1.0.0](work-product-component/ColumnBasedTable.1.0.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [ColumnBasedTable.1.1.0](work-product-component/ColumnBasedTable.1.1.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [ColumnBasedTable.1.2.0](work-product-component/ColumnBasedTable.1.2.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
+* [ColumnBasedTable.1.3.0](work-product-component/ColumnBasedTable.1.3.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
 * [DataQuality.1.1.0](work-product-component/DataQuality.1.1.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
 * [DataQuality.1.2.0](work-product-component/DataQuality.1.2.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._

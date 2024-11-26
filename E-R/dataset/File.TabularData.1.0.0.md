@@ -8,7 +8,7 @@
 A dataset record representing tabular data. The actual format is defined via data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID. Each data row contains all columns. Column metadata are
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.TabularData:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M25.1, tag v0.28.1
+* First deployed with milestone M25.3, tag v0.28.3
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [File.TabularData.1.0.0.xlsx](../../Proposals/dataset/File.TabularData.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.TabularData.1.0.0.json](../../Authoring/dataset/File.TabularData.1.0.0.json)

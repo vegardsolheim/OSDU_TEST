@@ -1094,36 +1094,21 @@ content can also be persisted in JSON datasets following OSDU schemas, in this c
 {
   "data": {
     "Name": "NT66-AGG-Data",
-    "Description": "As originally delivered by GeoSiris.",
+    "Description": "As originally delivered by TerraNexus.",
     "DatasetProperties": {
-      "EPCFile": {
-        "FileSource": "s3://default_bucket/r1/data/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.epc",
-        "PreloadFilePath": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.epc",
+      "FileSourceInfo": {
+        "FileSource": "s3://default_bucket/r1/data/provided/documents/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/content--ColumnBasedTable.json",
+        "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/content--ColumnBasedTable.json",
         "PreloadFileCreateUser": "somebody@acme.org",
-        "PreloadFileCreateDate": "2024-11-25T11:46:20.163Z",
+        "PreloadFileCreateDate": "2024-10-01T11:46:20.163Z",
         "PreloadFileModifyUser": "somebody.else@acme.org",
-        "PreloadFileModifyDate": "2024-11-25T17:20:05.356Z",
-        "Name": "1000.witsml",
-        "FileSize": "3795",
-        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fx-epc%2Bzip:",
-        "Checksum": "d4846a3b0b4d06b72508b7a31f0aff46",
+        "PreloadFileModifyDate": "2024-10-01T17:20:05.356Z",
+        "Name": "content--ColumnBasedTable.json",
+        "FileSize": "32684",
+        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fjson:",
+        "Checksum": "6b8103a251a583e1e703b967615f85df",
         "ChecksumAlgorithm": "MD5"
-      },
-      "EPCExternalParts": [
-        {
-          "FileSource": "s3://default_bucket/r1/data/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.h5",
-          "PreloadFilePath": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.h5",
-          "PreloadFileCreateUser": "somebody@acme.org",
-          "PreloadFileCreateDate": "2024-11-25T11:46:20.163Z",
-          "PreloadFileModifyUser": "somebody.else@acme.org",
-          "PreloadFileModifyDate": "2024-11-25T17:20:05.356Z",
-          "Name": "NT66_AGG_AUSTRALIA.h5",
-          "FileSize": "83296",
-          "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fx-hdf5:",
-          "Checksum": "6be6d8a6f309135fd3be8747a08dee25",
-          "ChecksumAlgorithm": "MD5"
-        }
-      ]
+      }
     }
   }
 }
@@ -1134,15 +1119,15 @@ content can also be persisted in JSON datasets following OSDU schemas, in this c
 
 <summary>3.2 work-product-component--ColumnBasedTable referring to dataset--File.TabularData above</summary>
 
-<OsduImportJSON>[Full work-product-component--ColumnBasedTable record](./work-product-component/wpc--ColumnBasedTable-EPC-NT66-AGG-AUSTRALIA.json#only.data.Name|Description|Datasets|MasterDataID)</OsduImportJSON>
+<OsduImportJSON>[Full work-product-component--ColumnBasedTable record](./work-product-component/wpc--ColumnBasedTable-JSON-NT66-AGG-AUSTRALIA.json#only.data.Name|Description|Datasets|MasterDataID)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "Name": "NT66-AGG-AUSTRALIA, content in FileCollection.EPC",
-    "Description": "Example of a Column Based Table using potentially very large data arrays.",
+    "Name": "NT66-AGG-AUSTRALIA, content in File.TabularData, OSDU content--ColumnBasedTable",
+    "Description": "Example of a Column Based Table using potentially very large data arrays in OSDU JSON content--ColumnBasedTable schema.",
     "Datasets": [
-      "namespace:dataset--FileCollection.EPC:9c8a3989-9dea-490f-b05c-c3e504efeff4:"
+      "namespace:dataset--File.TabularData:content--ColumnBasedTable-bca78a84-200b-49fc-b5ec-f9a8ce7f1514:"
     ],
     "MasterDataID": "namespace:master-data--GravityMagneticAcquisitionSurvey:Falcon-FAS1663:"
   }

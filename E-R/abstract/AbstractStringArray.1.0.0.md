@@ -8,7 +8,7 @@
 A schema fragment for an array of nullable strings, i.e., elements of type null or a valid string.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractStringArray:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M25.1, tag v0.28.1
+* First deployed with milestone M25.3, tag v0.28.3
 * Link to &rarr; [Authoring Schema AbstractStringArray.1.0.0.json](../../Authoring/abstract/AbstractStringArray.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractStringArray.1.0.0.json](../../Generated/abstract/AbstractStringArray.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractStringArray.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractStringArray.1.0.0.json)

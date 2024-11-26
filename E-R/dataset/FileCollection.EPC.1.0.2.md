@@ -16,6 +16,7 @@ Energistics Packaging Convention  (EPC) supports complex, multi-file datasets. T
 * Link to &rarr; [Generated Schema FileCollection.EPC.1.0.2.json](../../Generated/dataset/FileCollection.EPC.1.0.2.json)
 * Link to &rarr; [Community Schema Registration Resource FileCollection.EPC.1.0.2.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/FileCollection.EPC.1.0.2.json)
 * Link to &rarr; [Example Record FileCollection.EPC.1.0.2.json](../../Examples/dataset/FileCollection.EPC.1.0.2.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

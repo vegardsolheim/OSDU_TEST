@@ -8,14 +8,13 @@
 A dataset record representing a column based table file, e.g., in JSON or Parquet format. The actual format is defined via data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID. Records of group-type work-product-component may refer to either an entire column based table file content or a selection, i.e., a part of the column based table. Selections are defined via zero or more conditions in data.Selections.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.ColumnBasedTable:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M25.1, tag v0.28.1
+* First deployed with milestone M25.3, tag v0.28.3
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [File.ColumnBasedTable.1.0.0.xlsx](../../Proposals/dataset/File.ColumnBasedTable.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema File.ColumnBasedTable.1.0.0.json](../../Authoring/dataset/File.ColumnBasedTable.1.0.0.json)
 * Link to &rarr; [Generated Schema File.ColumnBasedTable.1.0.0.json](../../Generated/dataset/File.ColumnBasedTable.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource File.ColumnBasedTable.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/dataset/File.ColumnBasedTable.1.0.0.json)
 * Link to &rarr; [Example Record File.ColumnBasedTable.1.0.0.json](../../Examples/dataset/File.ColumnBasedTable.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
