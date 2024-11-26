@@ -25,8 +25,8 @@
         "Description": "Control line for downhole tool.",
         "Code": "ControlLine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.",
-        "CommitDate": "2023-10-20T07:58:19+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Sensor or gauge cable.",
         "Code": "Gauge",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.",
-        "CommitDate": "2023-10-20T07:58:19+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Intelligent/smart well control/sensor line.",
         "Code": "I-Wire",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.",
-        "CommitDate": "2023-10-20T07:58:19+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Hydraulic line to inject liquid or gas.",
         "Code": "InjectionLine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.",
-        "CommitDate": "2023-10-20T07:58:19+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: This value belongs to TubularDirection and should never have been used.",
         "Code": "TopToBottom",
-        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.",
-        "CommitDate": "2023-10-20T07:58:19+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "InactiveIndicator": true,
         "Description": "DEPRECATED: This value belongs to TubularDirection and should never have been used.",
         "Code": "BottomToTop",
-        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.0.0.xlsx; commit SHA f3dcceca.",
-        "CommitDate": "2023-10-20T07:58:19+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularUmbilicalType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

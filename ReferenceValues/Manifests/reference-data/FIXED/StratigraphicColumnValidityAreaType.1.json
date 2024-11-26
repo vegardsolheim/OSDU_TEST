@@ -31,8 +31,8 @@
         "Code": "global",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnValidityAreaType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -65,8 +65,8 @@
         "Code": "basin",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnValidityAreaType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -99,8 +99,8 @@
         "Code": "sub-basin",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnValidityAreaType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -133,8 +133,8 @@
         "Code": "field",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnValidityAreaType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -167,8 +167,8 @@
         "Code": "field-segment",
         "AttributionRevision": "1",
         "(COMPANY: insert comment)": "EQN",
-        "Source": "Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/StratigraphicColumnValidityAreaType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

@@ -187,7 +187,7 @@ The design of the Casing in a wellbore
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellboreID<br> &rarr; [Wellbore](Wellbore.1.5.1.md)| |string|required|Wellbore ID|Identifier of the planned Wellbore|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.5.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.HoleSectionID<br> &rarr; [HoleSection](HoleSection.1.3.0.md)| |string|required|Hole Section ID|Description of the Hole Section to which this Casing Design belongs|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.HoleSectionID<br> &rarr; [HoleSection](HoleSection.1.4.0.md)| |string|required|Hole Section ID|Description of the Hole Section to which this Casing Design belongs|<code>^[\w\-\.]+:master-data\-\-HoleSection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [HoleSection](HoleSection.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TubularID<br> &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.3.0.md)| |string|required|Tubular ID|A reference to the Tubular records that are associated with this Casing Design|<code>^[\w\-\.]+:work-product-component\-\-TubularAssembly:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TubularAssembly](../work-product-component/TubularAssembly.1.3.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.PPFGDatasetID<br> &rarr; [PPFGDataset](../work-product-component/PPFGDataset.1.2.0.md)| |string|optional|PPFG Dataset ID|A reference to the PPFG data set associated with this Casing Design|<code>^[\w\-\.]+:work-product-component\-\-PPFGDataset:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PPFGDataset](../work-product-component/PPFGDataset.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TrajectoryID<br> &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.4.0.md)| |string|optional|Trajectory ID|A reference to the trajectory used to define this casing design|<code>^[\w\-\.]+:work-product-component\-\-WellboreTrajectory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.4.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -201,6 +201,15 @@ The design of the Casing in a wellbore
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+# CasingDesign.1.1.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [WellPlanningWellbore.1.3.0](WellPlanningWellbore.1.3.0.md) | PlannedCasingDesigns[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

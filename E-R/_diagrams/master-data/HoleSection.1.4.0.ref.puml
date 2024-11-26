@@ -1,0 +1,82 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> #ffa080
+    BackgroundColor<<work-product-component>> #f9d949
+    BackgroundColor<<abstract>> #97ccf6
+    BackgroundColor<<dataset>> #ddddff
+    BackgroundColor<<reference-data>> #79dfdf
+    BackgroundColor<<any-group-type>> #ddffee
+    BackgroundColor<<Abstraction>> #97ccf6
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> #97ccf6
+    BackgroundColor<<ReferenceType>> #97ccf6
+    BackgroundColor<<WorkProductComponent>> #97ccf6
+    BackgroundColor<<Project>> #97ccf6
+    BackgroundColor<<File>> #97ccf6
+    BackgroundColor<<FileCollection>> #97ccf6
+    BackgroundColor<<MasterData>> #97ccf6
+    BackgroundColor<<CommonResources>> #97ccf6
+    BackgroundColor<<nested array>> #f1f1f1
+    BackgroundColor<<nested>> #f1f1f1
+    packageStyle rectangle
+}
+package "HoleSection Referenced-by View" <<rectangle>>
+{
+class "<size:36>HoleSection</size>" as HoleSection <<master-data>>
+left to right direction
+class "HoleSection" <<master-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "BHARun" <<master-data>> {
+HoleSectionID
+}
+class "CasingDesign" <<master-data>> {
+HoleSectionID
+}
+class "EvaluationPlan" <<master-data>> {
+ReservoirEvaluations[].HoleSectionID
+}
+class "FluidsProgram" <<master-data>> {
+FluidIntervals[].HoleSectionID
+}
+class "RigUtilization" <<master-data>> {
+HoleSectionId
+}
+class "WellBarrierElementTest" <<master-data>> {
+HoleSectionID
+}
+class "WellPlanningWellbore" <<master-data>> {
+HoleSectionID
+PlannedHoleSections[]
+}
+class "WellboreArchitecture" <<master-data>> {
+HoleSectionIDs[]
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "CementJob" <<work-product-component>> {
+HoleSectionID
+}
+class "FormationIntegrityTest" <<work-product-component>> {
+HoleSectionID
+}
+class "StimulationJob" <<work-product-component>> {
+HoleSectionID
+}
+class "StimulationStage" <<work-product-component>> {
+HoleSectionID
+}
+}
+"MasterData" -->  "HoleSection"
+"WorkProductComponent" -->  "HoleSection"
+abstract "AbstractCommonResources" <<Abstraction>>
+"HoleSection" -right-|>  "AbstractCommonResources"
+abstract "AbstractMaster" <<Abstraction>>
+"HoleSection" -right-|>  "AbstractMaster"
+}
+@enduml

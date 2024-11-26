@@ -148,14 +148,14 @@ Type of gas readings associated with an operations report
 
 |`id` with prefix `namespace:reference-data--GasReadingType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|background_gas|background_gas|Background Gas|-|Gas liberated from the pores of the rock volume destroyed by the bit|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|circulating|circulating|Circulating|-|Gas that enters the wellbore after cuttings have been circulated out and while the mud pumps are still on|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|connection_gas|connection_gas|Connection Gas|-|Gas associated with drilling connections whereby the mud pumps are turned off and the bit is off bottom|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|drilling_gas_peak|drilling_gas_peak|Drilling Gas Peak|-|A peak above background gas levels typically associated with a change in lithology and/or rock organic content.|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|flow_check_gas|flow_check_gas|Flow Check Gas|-|Gas that enters the wellbore when the mud pumps are turned off to determine whether pore pressure is greater than the hydrostatic pressure of the mud column|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|no_readings|no_readings|No Readings / Unknown|-|No readings or unknown|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|shut_down_gas|shut_down_gas|Shut Down Gas|-|Gas that enters the wellbore when the mud pumps are turned off|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|trip_gas|trip_gas|Trip Gas|-|Gas from circulating bottoms up after a trip or short trip (extended time with the mud pumps off)|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|background_gas|background_gas|Background Gas|-|Gas liberated from the pores of the rock volume destroyed by the bit|OSDU|Workbook ReferenceValues/Published/GasReadingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|circulating|circulating|Circulating|-|Gas that enters the wellbore after cuttings have been circulated out and while the mud pumps are still on|OSDU|Workbook ReferenceValues/Published/GasReadingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|connection_gas|connection_gas|Connection Gas|-|Gas associated with drilling connections whereby the mud pumps are turned off and the bit is off bottom|OSDU|Workbook ReferenceValues/Published/GasReadingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|drilling_gas_peak|drilling_gas_peak|Drilling Gas Peak|-|A peak above background gas levels typically associated with a change in lithology and/or rock organic content.|OSDU|Workbook ReferenceValues/Published/GasReadingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|flow_check_gas|flow_check_gas|Flow Check Gas|-|Gas that enters the wellbore when the mud pumps are turned off to determine whether pore pressure is greater than the hydrostatic pressure of the mud column|OSDU|Workbook ReferenceValues/Published/GasReadingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|no_readings|no_readings|No Readings / Unknown|-|No readings or unknown|OSDU|Workbook ReferenceValues/Published/GasReadingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|shut_down_gas|shut_down_gas|Shut Down Gas|-|Gas that enters the wellbore when the mud pumps are turned off|OSDU|Workbook ReferenceValues/Published/GasReadingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|trip_gas|trip_gas|Trip Gas|-|Gas from circulating bottoms up after a trip or short trip (extended time with the mud pumps off)|OSDU|Workbook ReferenceValues/Published/GasReadingType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -171,6 +171,7 @@ Type of gas readings associated with an operations report
 | Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | GasReading[].ReadingType | one |  |
 | Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | GasReading[].ReadingType | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | GasReading[].ReadingType | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | GasReading[].ReadingType | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

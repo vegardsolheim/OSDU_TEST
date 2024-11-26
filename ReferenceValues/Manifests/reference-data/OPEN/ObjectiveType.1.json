@@ -23,8 +23,8 @@
       "data": {
         "Name": "Stacking",
         "Code": "Stacking",
-        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/ObjectiveType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -49,8 +49,8 @@
       "data": {
         "Name": "Depth Migration",
         "Code": "DepthMigration",
-        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/ObjectiveType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -75,8 +75,8 @@
       "data": {
         "Name": "Time Migration",
         "Code": "TimeMigration",
-        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/ObjectiveType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -101,8 +101,8 @@
       "data": {
         "Name": "Time Depth Conversion",
         "Code": "TimeDepthConversion",
-        "Source": "Workbook Published/ObjectiveType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Source": "Workbook ReferenceValues/Published/ObjectiveType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

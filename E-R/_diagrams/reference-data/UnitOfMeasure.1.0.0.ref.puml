@@ -58,6 +58,7 @@ WellSiteStructure  →  FacilitySpecifications[].UnitOfMeasureID
 Wellbore  →  FacilitySpecifications[].UnitOfMeasureID
 }
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+BlowoutPreventer  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 CementJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Coring  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -73,6 +74,7 @@ RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Sample  →  SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SampleImage  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+StimulationJob  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 SurveyProgram  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 TubularAssembly  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 Well  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
@@ -81,6 +83,8 @@ WellLog  →  SeismicReferenceElevation.VerticalMeasurementUnitOfMeasureID
 WellLog  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellLogAcquisition  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementUnitOfMeasureID
+WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalMeasurementUnitOfMeasureID
 WellSiteStructure  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
 Wellbore  →  VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
@@ -252,6 +256,10 @@ SeismicDomainUOM
 class "WellLog" <<work-product-component>> {
 Curves[].CurveUnit
 Curves[].DepthUnit
+}
+class "WellPressureTestRawMeasurement" <<work-product-component>> {
+Curves[].CurveUnitID
+Curves[].TimeUnitID
 }
 class "WellboreMarkerSet" <<work-product-component>> {
 AvailableMarkerProperties[].MarkerPropertyUnitID

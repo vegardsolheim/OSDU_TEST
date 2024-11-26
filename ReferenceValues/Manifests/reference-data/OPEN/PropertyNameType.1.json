@@ -24,8 +24,8 @@
         "Name": "V0",
         "Description": "Velocity parameter - zero offset",
         "Code": "V0",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.",
-        "CommitDate": "2021-02-08T21:23:56-05:00"
+        "Source": "Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Vnmo",
         "Description": "Velocity parameter - hyperbolic moveout",
         "Code": "Vnmo",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.",
-        "CommitDate": "2021-02-08T21:23:56-05:00"
+        "Source": "Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Vp",
         "Description": "Velocity parameter - primary wave group velocity",
         "Code": "Vp",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.",
-        "CommitDate": "2021-02-08T21:23:56-05:00"
+        "Source": "Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Vs",
         "Description": "Velocity parameter - shear wave group velocity",
         "Code": "Vs",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.",
-        "CommitDate": "2021-02-08T21:23:56-05:00"
+        "Source": "Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Delta",
         "Description": "Anisotropy parameter - near offset ",
         "Code": "Delta",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.",
-        "CommitDate": "2021-02-08T21:23:56-05:00"
+        "Source": "Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "Eta",
         "Description": "Anisotropy parameter - long offset deviation from nmo",
         "Code": "Eta",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.",
-        "CommitDate": "2021-02-08T21:23:56-05:00"
+        "Source": "Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -186,8 +186,8 @@
         "Name": "Epsilon",
         "Description": "Anisotropy parameter - horizontal versus vertical difference",
         "Code": "Epsilon",
-        "Source": "Workbook Published/PropertyNameType.1.0.0.xlsx; commit SHA 447bff85.",
-        "CommitDate": "2021-02-08T21:23:56-05:00"
+        "Source": "Workbook ReferenceValues/Published/PropertyNameType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

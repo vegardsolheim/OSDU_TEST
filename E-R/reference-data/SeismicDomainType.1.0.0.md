@@ -138,8 +138,8 @@ Nature of the vertical axis in the trace data set, usually Depth or Time.  Indic
 
 |`id` with prefix `namespace:reference-data--SeismicDomainType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Depth|Depth|Depth|-|Vertical dimension is in converted or imaged depth below datum.|Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 442d3234.|2021-02-08T21:13:43-05:00|
-|Time|Time|Time|-|Vertical dimension is in seismic time (ambiguous in one-way or two-way).|Workbook Published/SeismicDomainType.1.0.0.xlsx; commit SHA 442d3234.|2021-02-08T21:13:43-05:00|
+|Depth|Depth|Depth|-|Vertical dimension is in converted or imaged depth below datum.|Workbook ReferenceValues/Published/SeismicDomainType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Time|Time|Time|-|Vertical dimension is in seismic time (ambiguous in one-way or two-way).|Workbook ReferenceValues/Published/SeismicDomainType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -176,6 +176,7 @@ Nature of the vertical axis in the trace data set, usually Depth or Time.  Indic
 | Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | SeismicDomainTypeID | one |  |
 | Referred to by | [VelocityModeling.1.2.0](../work-product-component/VelocityModeling.1.2.0.md) | SeismicDomainTypeID | one |  |
 | Referred to by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | SeismicDomainTypeID | one |  |
+| Referred to by | [VelocityModeling.1.4.0](../work-product-component/VelocityModeling.1.4.0.md) | SeismicDomainTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

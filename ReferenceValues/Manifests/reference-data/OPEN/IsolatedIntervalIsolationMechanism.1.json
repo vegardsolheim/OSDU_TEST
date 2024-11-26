@@ -23,8 +23,8 @@
       "data": {
         "Description": "No isolating mechanism",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalIsolationMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Description": "Isolation achieved through use of Swellable Packers",
         "Code": "SwellablePackers",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalIsolationMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -79,8 +79,8 @@
         "Description": "Isolation achieved through Cement",
         "Code": "Cement",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalIsolationMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -107,8 +107,8 @@
         "Description": "Isolation achieved using Hydraulic Swell Packers",
         "Code": "HydraulicSwellPackers",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalIsolationMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -135,8 +135,8 @@
         "Description": "Isolation achieved using Inflatable Packers",
         "Code": "InflatablePackers",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalIsolationMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -163,8 +163,8 @@
         "Description": "Isolation achieved using Other mechanism",
         "Code": "Other",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/IsolatedIntervalIsolationMechanism.1.0.0.xlsx; commit SHA 7a9aeb7d.",
-        "CommitDate": "2023-09-27T08:31:01+00:00"
+        "Source": "Workbook ReferenceValues/Published/IsolatedIntervalIsolationMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

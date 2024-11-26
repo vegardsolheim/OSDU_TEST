@@ -255,6 +255,7 @@ A Perforation Job describes an activity performed on a well for the purpose of f
 |-----|-----|-----|-----|-----|
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | PerforationJobID | one |  |
 | Referred to by | [PerforationInterval.1.1.0](PerforationInterval.1.1.0.md) | PerforationJobID | one |  |
+| Referred to by | [PerforationInterval.1.2.0](PerforationInterval.1.2.0.md) | PerforationJobID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

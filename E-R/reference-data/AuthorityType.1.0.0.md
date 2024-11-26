@@ -148,9 +148,9 @@ The type of authority given to a business associate, often an employee of a comp
 
 |`id` with prefix `namespace:reference-data--AuthorityType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|ContractNegotiation|ContractNegotiation|Contract Negotiation|-|The power to negotiate contracts between business associates.|Workbook ReferenceValues/Authoring/AuthorityType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|ContractSigning|ContractSigning|Contract Signing|-|The power to sign contracts between business associates.|Workbook ReferenceValues/Authoring/AuthorityType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
-|Purchase|Purchase|Purchasing Power|-|The power to sign purchasing orders.|Workbook ReferenceValues/Authoring/AuthorityType.1.0.0.xlsx; commit SHA 9c68d2b2.|2023-10-16T16:01:42+00:00|
+|ContractNegotiation|ContractNegotiation|Contract Negotiation|-|The power to negotiate contracts between business associates.|Workbook ReferenceValues/Authoring/AuthorityType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ContractSigning|ContractSigning|Contract Signing|-|The power to sign contracts between business associates.|Workbook ReferenceValues/Authoring/AuthorityType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Purchase|Purchase|Purchasing Power|-|The power to sign purchasing orders.|Workbook ReferenceValues/Authoring/AuthorityType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

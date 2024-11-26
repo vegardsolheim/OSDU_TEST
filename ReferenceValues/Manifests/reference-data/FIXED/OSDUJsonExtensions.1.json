@@ -26,8 +26,8 @@
         "Code": "x-osdu-license",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Code": "x-osdu-frame-of-reference",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -84,8 +84,8 @@
         "Code": "x-osdu-is-derived",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -120,8 +120,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -150,8 +150,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -180,8 +180,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -210,8 +210,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -240,8 +240,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3",
-        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2a0ec918.",
-        "CommitDate": "2023-05-19T15:51:08+00:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -270,8 +270,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -300,8 +300,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -330,8 +330,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -360,8 +360,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -390,8 +390,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -420,8 +420,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -450,8 +450,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -480,8 +480,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3",
-        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA 2a0ec918.",
-        "CommitDate": "2023-05-19T15:51:08+00:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -510,8 +510,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3 M6",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -540,8 +540,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "R3 M10 or later",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -570,8 +570,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/",
         "AttributionRevision": "M12 and later",
-        "Source": "Workbook Published/OSDUJsonExtensions.1.0.0.xlsx; commit SHA d7359417.",
-        "CommitDate": "2022-06-22T21:11:26+02:00"
+        "Source": "Workbook ReferenceValues/Published/OSDUJsonExtensions.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

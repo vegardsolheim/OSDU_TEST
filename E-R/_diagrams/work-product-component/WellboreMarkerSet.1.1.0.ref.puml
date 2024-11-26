@@ -26,13 +26,16 @@ skinparam class {
 }
 package "WellboreMarkerSet Referenced-by View" <<rectangle>>
 {
-class "<size:16>WellboreMarkerSet</size>" as WellboreMarkerSet <<work-product-component>>
+class "<size:24>WellboreMarkerSet</size>" as WellboreMarkerSet <<work-product-component>>
 left to right direction
 class "WellboreMarkerSet" <<work-product-component>>
 package "master-data Entities" as MasterData <<frame>>
 {
 class "WellPlanningWellbore" <<master-data>> {
 WellboreMarkerSetID
+}
+class "WellPressureTestAcquisitionJob" <<master-data>> {
+PrognosedInterpretationSetID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>

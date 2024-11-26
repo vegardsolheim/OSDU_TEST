@@ -25,8 +25,8 @@
         "Description": "An imaging mode where the radar has fixed pointing direction and creates a continuous image over the flight line of the satellite. Typically medium resolution",
         "Code": "Stripmap",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARImageMode.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARImageMode.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "An imaging mode where the he radar beam is steered to increase the illumination time over the required scene area. Typically high resolution and smaller image area.\n",
         "Code": "Spotlight",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARImageMode.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARImageMode.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "An imaging mode which collects adjacent, slightly overlapping coverage at different ranges and then processes these into one image or scene. Typically low resolution and wide image area.",
         "Code": "ScanSAR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARImageMode.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARImageMode.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

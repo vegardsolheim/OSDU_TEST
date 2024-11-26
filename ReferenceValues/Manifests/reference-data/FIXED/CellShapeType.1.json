@@ -26,9 +26,8 @@
         "Code": "tetrahedral",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "tetrahedral",
-        "Source": "Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/CellShapeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -56,9 +55,8 @@
         "Code": "pyramidal",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "pyramidal",
-        "Source": "Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/CellShapeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -86,9 +84,8 @@
         "Code": "prism",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "prism",
-        "Source": "Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/CellShapeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -116,9 +113,8 @@
         "Code": "hexahedral",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "hexahedral",
-        "Source": "Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/CellShapeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -146,9 +142,8 @@
         "Code": "polyhedral",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "polyhedral",
-        "Source": "Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook ReferenceValues/Published/CellShapeType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

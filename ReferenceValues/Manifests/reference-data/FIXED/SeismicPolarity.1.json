@@ -26,8 +26,8 @@
         "Code": "PositiveSEG",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples",
-        "Source": "Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.",
-        "CommitDate": "2022-09-19T14:23:56+02:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicPolarity.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Code": "NegativeSEG",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples",
-        "Source": "Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.",
-        "CommitDate": "2022-09-19T14:23:56+02:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicPolarity.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -83,8 +83,8 @@
         "Description": "For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a\u00a0minimum-phase\u00a0wavelet  begins with an up-kick; the center of a positive symmetrical (zero-phase) wavelet  is a trough.",
         "Code": "PositiveEU",
         "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples",
-        "Source": "Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.",
-        "CommitDate": "2022-09-19T14:23:56+02:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicPolarity.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -111,8 +111,8 @@
         "Description": "For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a\u00a0minimum-phase\u00a0wavelet  begins with a down-kick; the center of a positive symmetrical (zero-phase) wavelet  is a peak.",
         "Code": "NegativeEU",
         "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Polarity:_Assessment_and_examples",
-        "Source": "Workbook Published/SeismicPolarity.1.0.0.xlsx; commit SHA 3ad5cc86.",
-        "CommitDate": "2022-09-19T14:23:56+02:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicPolarity.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

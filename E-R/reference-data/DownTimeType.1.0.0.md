@@ -148,9 +148,9 @@ Specifies the loss caused by this event, or the type of the down time event is P
 
 |`id` with prefix `namespace:reference-data--DownTimeType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|External|External|External|-|-|HAL|Workbook ReferenceValues/Authoring/DownTimeType.1.0.0.xlsx; commit SHA df1211ea.|2024-01-30T06:56:25+00:00|
-|Planned|Planned|Planned|-|-|HAL|Workbook ReferenceValues/Authoring/DownTimeType.1.0.0.xlsx; commit SHA df1211ea.|2024-01-30T06:56:25+00:00|
-|Unplanned|Unplanned|Unplanned|-|-|HAL|Workbook ReferenceValues/Authoring/DownTimeType.1.0.0.xlsx; commit SHA df1211ea.|2024-01-30T06:56:25+00:00|
+|External|External|External|-|-|HAL|Workbook ReferenceValues/Authoring/DownTimeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Planned|Planned|Planned|-|-|HAL|Workbook ReferenceValues/Authoring/DownTimeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Unplanned|Unplanned|Unplanned|-|-|HAL|Workbook ReferenceValues/Authoring/DownTimeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

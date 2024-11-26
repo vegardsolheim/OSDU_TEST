@@ -11,6 +11,8 @@ Parent object for all the information for one Frac / Stimulation Job within a We
 * First deployed with milestone M23.1, tag v0.26.1
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--StimulationJob:1.1.0`](StimulationJob.1.1.0.md)
+* **Migration Guide (M25.2)** [`osdu:wks:work-product-component--StimulationJob:1.0.0` &rarr; `osdu:wks:work-product-component--StimulationJob:1.1.0`](../../Guides/MigrationGuides/M25.2/work-product-component--StimulationJob.1.0.0.md)
 * Link to &rarr; Proposal workbook [StimulationJob.1.0.0.xlsx](../../Proposals/work-product-component/StimulationJob.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema StimulationJob.1.0.0.json](../../Authoring/work-product-component/StimulationJob.1.0.0.json)
 * Link to &rarr; [Generated Schema StimulationJob.1.0.0.json](../../Generated/work-product-component/StimulationJob.1.0.0.json)

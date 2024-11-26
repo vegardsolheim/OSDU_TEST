@@ -26,8 +26,8 @@
         "Code": "Generic",
         "AttributionAuthority": "OSDU",
         "Level": "L1",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Code": "Subsurface",
         "AttributionAuthority": "OSDU",
         "Level": "L1",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -84,8 +84,8 @@
         "Code": "Well",
         "AttributionAuthority": "OSDU",
         "Level": "L1",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -113,8 +113,8 @@
         "Code": "SurfaceFacilities",
         "AttributionAuthority": "OSDU",
         "Level": "L1",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -142,8 +142,8 @@
         "Code": "Production",
         "AttributionAuthority": "OSDU",
         "Level": "L1",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -172,8 +172,8 @@
         "AttributionAuthority": "OSDU",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Generic:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -202,8 +202,8 @@
         "AttributionAuthority": "OSDU",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Generic:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -232,8 +232,8 @@
         "AttributionAuthority": "OSDU",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Generic:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -262,8 +262,8 @@
         "AttributionAuthority": "OSDU",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Generic:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -292,8 +292,8 @@
         "AttributionAuthority": "OSDU",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Generic:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -322,8 +322,8 @@
         "AttributionAuthority": "OSDU",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Generic:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -352,8 +352,8 @@
         "AttributionAuthority": "OSDU",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Generic:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -382,8 +382,8 @@
         "AttributionAuthority": "OSDU",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Generic:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -412,8 +412,8 @@
         "AttributionAuthority": "OSDU",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Generic:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -442,8 +442,8 @@
         "AttributionAuthority": "OSDU",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Subsurface:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -472,8 +472,8 @@
         "AttributionAuthority": "OSDU",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Subsurface:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -502,8 +502,8 @@
         "AttributionAuthority": "OSDU",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Subsurface:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -531,8 +531,8 @@
         "Code": "Well.Well",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Well:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -560,8 +560,8 @@
         "Code": "Well.Wellbore",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Well:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -589,8 +589,8 @@
         "Code": "Well.Completion",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Well:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 163b13f8.",
-        "CommitDate": "2023-10-03T17:01:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -618,8 +618,8 @@
         "Code": "Well.WellPlan",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Well:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -647,8 +647,8 @@
         "Code": "Well.WellActivity",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Well:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -676,8 +676,8 @@
         "Code": "Well.Materials",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Well:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -705,8 +705,8 @@
         "Code": "Well.WellEquipment",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Well:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -734,8 +734,8 @@
         "Code": "SurfaceFacilities.Facility",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:SurfaceFacilities:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -763,8 +763,8 @@
         "Code": "SurfaceFacilities.ProcessEquipment",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:SurfaceFacilities:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -792,8 +792,8 @@
         "Code": "SurfaceFacilities.FacilityEquipmentOperationsMaintenance",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:SurfaceFacilities:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -821,8 +821,8 @@
         "Code": "Production.ProductionAccounting",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Production:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -850,8 +850,8 @@
         "Code": "Production.ProductionOptimization",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Production:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -879,8 +879,8 @@
         "Code": "Production.ProductionForecast",
         "ParentID": "{{NAMESPACE}}:reference-data--OsduDomain:Production:",
         "Level": "L2",
-        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.0.0.xlsx; commit SHA 2401b4be.",
-        "CommitDate": "2023-08-17T16:32:20+00:00"
+        "Source": "Workbook ReferenceValues/Published/OsduDomain.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

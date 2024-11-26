@@ -82,6 +82,7 @@ A schema fragment, which can hold explicit contact information (contact by value
 | Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | DecisionOwners[] | many (as array) |  |
 | Included by | [BusinessDecision.1.0.0](../master-data/BusinessDecision.1.0.0.md) | DecisionMakers[] | many (as array) |  |
 | Included by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | JobContact[] | many (as array) |  |
+| Included by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | JobContact[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

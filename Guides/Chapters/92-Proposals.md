@@ -389,7 +389,7 @@ down menu:
 
 The Well Planning donation to OSDU has a couple of side-car data types, which are provided below as examples,
 e.g., [`master-data--WellPlanningWell`](../../E-R/master-data/WellPlanningWell.1.1.0.md)
-and [`master-data--WellPlanningWellbore`](../../E-R/master-data/WellPlanningWellbore.1.1.0.md).
+and [`master-data--WellPlanningWellbore`](../../E-R/master-data/WellPlanningWellbore.1.3.0.md).
 
 ### Appendix C.3.1 WellPlanningWell Side-Car Example
 

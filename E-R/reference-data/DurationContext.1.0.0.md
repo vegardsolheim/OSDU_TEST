@@ -12,6 +12,7 @@ The explicit duration of activity within a nominal reporting period.
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [DurationContext.1.xlsx](../../ReferenceValues/Authoring/DurationContext.1.xlsx)
+* **Migration Guide (M25.2)** [`osdu:wks:reference-data--DurationContext:1.0.0`](../../Guides/MigrationGuides/M25.2/reference-data--DurationContext.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-DurationContext.1.0.0.xlsx](../../Proposals/reference-data/schema-DurationContext.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DurationContext.1.0.0.json](../../Authoring/reference-data/DurationContext.1.0.0.json)
 * Link to &rarr; [Generated Schema DurationContext.1.0.0.json](../../Generated/reference-data/DurationContext.1.0.0.json)
@@ -146,13 +147,13 @@ The explicit duration of activity within a nominal reporting period.
 * Link to the full reference value manifest for &rarr; [DurationContext](../../ReferenceValues/Manifests/reference-data/OPEN/DurationContext.1.json).
 * Link to the reference value workbook for &rarr; [DurationContext.1.xlsx](../../ReferenceValues/Authoring/DurationContext.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--DurationContext:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|(COMPANY: insert comment)|Source|CommitDate|ID|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Calendar%20Days|Calendar Days|Calendar Days|-|The number of days within a specified calendar month|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.0.0.xlsx; commit SHA 34349145.|2024-01-29T19:18:55+00:00|Calendar Days|
-|DowntimeDays|DowntimeDays|Downtime Days|-|The amount of time in days that the entity has been unable to perform its intended function due to disruption of operations|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|-|
-|DowntimeHours|DowntimeHours|Downtime Hours|-|The amount of time in hours that the entity has been unable to perform its intended function due to disruption of operations|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|-|
-|UptimeDays|UptimeDays|Uptime Days|-|The amount of time in days that the entity has remained in continuous operation|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|-|
-|UptimeHours|UptimeHours|Uptime Hours|-|The amount of time in hours that the entity has remained in continuous operation|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.0.0.xlsx; commit SHA 9ddf8d3f.|2024-01-31T14:11:19+00:00|-|
+|`id` with prefix `namespace:reference-data--DurationContext:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|(COMPANY: insert comment)|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Calendar%20Days|Calendar Days|Calendar Days|-|The number of days within a specified calendar month|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DowntimeDays|DowntimeDays|Downtime Days|-|The amount of time in days that the entity has been unable to perform its intended function due to disruption of operations|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DowntimeHours|DowntimeHours|Downtime Hours|-|The amount of time in hours that the entity has been unable to perform its intended function due to disruption of operations|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|UptimeDays|UptimeDays|Uptime Days|-|The amount of time in days that the entity has remained in continuous operation|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|UptimeHours|UptimeHours|Uptime Hours|-|The amount of time in hours that the entity has remained in continuous operation|The Open Group|OSDU Data Platform|Description proposed by Chevron|Workbook ReferenceValues/Authoring/DurationContext.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

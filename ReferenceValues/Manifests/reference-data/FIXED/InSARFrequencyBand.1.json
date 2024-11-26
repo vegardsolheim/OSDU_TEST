@@ -25,8 +25,8 @@
         "Description": "230 MHz-1GHz; 300-1300mm wavelength range ",
         "Code": "P",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARFrequencyBand.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "1-2 GHz; 150-300 mm wavelength range ",
         "Code": "L",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARFrequencyBand.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "2-4 GHz; 75-150mm wavelength range ",
         "Code": "S",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARFrequencyBand.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "4 - 8 GHz; 37.5-75mm wavelength range ",
         "Code": "C",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARFrequencyBand.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "8 - 12.5 GHz; 24-37.5mm wavelength range ",
         "Code": "X",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARFrequencyBand.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "12.5-18 GHz; 16.7-24mm wavelength range ",
         "Code": "Ku",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARFrequencyBand.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "18-26.5 GHz; 11.3-16.7mm wavelength range ",
         "Code": "K",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARFrequencyBand.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         "Description": "26.5-40 GHz; 7.5-11.3mm wavelength range  ",
         "Code": "Ka",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARFrequencyBand.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -249,8 +249,8 @@
         "Description": "40-75 GHz; 4.0-7.5mm wavelength range ",
         "Code": "V",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARFrequencyBand.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -277,8 +277,8 @@
         "Description": "75-110 GHz; 2.73-4.0mm wavelength range ",
         "Code": "W",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARFrequencyBand.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -305,8 +305,8 @@
         "Description": "110-300 GHz; 1.0-2.73mm wavelength range ",
         "Code": "Millimeter",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARFrequencyBand.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

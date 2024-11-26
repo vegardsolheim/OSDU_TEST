@@ -32,6 +32,7 @@ class "Rig" <<master-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+BlowoutPreventer  →  VerticalMeasurement.VerticalReferenceEntityID
 CementJob  →  VerticalMeasurement.VerticalReferenceEntityID
 Coring  →  VerticalMeasurement.VerticalReferenceEntityID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -47,6 +48,7 @@ RockSampleAnalysis  →  VerticalMeasurement.VerticalReferenceEntityID
 Sample  →  SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalReferenceEntityID
 SampleImage  →  VerticalMeasurement.VerticalReferenceEntityID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalReferenceEntityID
+StimulationJob  →  VerticalMeasurement.VerticalReferenceEntityID
 SurveyProgram  →  VerticalMeasurement.VerticalReferenceEntityID
 TubularAssembly  →  VerticalMeasurement.VerticalReferenceEntityID
 Well  →  VerticalMeasurements[].VerticalReferenceEntityID
@@ -55,6 +57,8 @@ WellLog  →  SeismicReferenceElevation.VerticalReferenceEntityID
 WellLog  →  VerticalMeasurement.VerticalReferenceEntityID
 WellLogAcquisition  →  VerticalMeasurement.VerticalReferenceEntityID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalReferenceEntityID
+WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalReferenceEntityID
+WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalReferenceEntityID
 WellSiteStructure  →  VerticalMeasurements[].VerticalReferenceEntityID
 Wellbore  →  VerticalMeasurements[].VerticalReferenceEntityID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalReferenceEntityID
@@ -87,8 +91,15 @@ class "Wellbore" <<master-data>> {
 VerticalMeasurements[].RigID
 }
 }
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "WellOperationsReport" <<work-product-component>> {
+StatusInfo[].RigID
+}
+}
 "Abstract" -->  "Rig"
 "MasterData" -->  "Rig"
+"WorkProductComponent" -->  "Rig"
 abstract "AbstractCommonResources" <<Abstraction>>
 "Rig" -right-|>  "AbstractCommonResources"
 abstract "AbstractMaster" <<Abstraction>>

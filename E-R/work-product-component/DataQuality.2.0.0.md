@@ -283,6 +283,7 @@ This is used to store the result from a run of a Data Quality Metric Evaluation 
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | AcceptableUsage[].DataQualityID | one |  |
 | Referred to by | [AbstractTechnicalAssurance.1.2.0](../abstract/AbstractTechnicalAssurance.1.2.0.md) | UnacceptableUsage[].DataQualityID | one |  |
+| Referred to by | [DataQualitySummary.1.0.0](DataQualitySummary.1.0.0.md) | DataQualitySummarySet[].DataQualityID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

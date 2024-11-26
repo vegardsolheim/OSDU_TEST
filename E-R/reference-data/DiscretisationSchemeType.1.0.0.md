@@ -138,9 +138,9 @@ Describes geometrically where in a discretised cell representation of a velocity
 
 |`id` with prefix `namespace:reference-data--DiscretisationSchemeType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Average|Average|Average|-|Average Based Discretisation Scheme|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Center|Center|Center|-|Center Discretisation Scheme|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Vertex|Vertex|Vertex|-|Vertex-Centered Discretisation Schema|Workbook Published/DiscretisationSchemeType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Average|Average|Average|-|Average Based Discretisation Scheme|Workbook ReferenceValues/Published/DiscretisationSchemeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Center|Center|Center|-|Center Discretisation Scheme|Workbook ReferenceValues/Published/DiscretisationSchemeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Vertex|Vertex|Vertex|-|Vertex-Centered Discretisation Schema|Workbook ReferenceValues/Published/DiscretisationSchemeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -154,6 +154,7 @@ Describes geometrically where in a discretised cell representation of a velocity
 | Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | DiscretisationSchemeType | one |  |
 | Referred to by | [VelocityModeling.1.2.0](../work-product-component/VelocityModeling.1.2.0.md) | DiscretisationSchemeType | one |  |
 | Referred to by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | DiscretisationSchemeType | one |  |
+| Referred to by | [VelocityModeling.1.4.0](../work-product-component/VelocityModeling.1.4.0.md) | DiscretisationSchemeType | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

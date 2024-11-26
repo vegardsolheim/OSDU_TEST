@@ -26,8 +26,8 @@
         "Code": "ZeroPhase",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples",
-        "Source": "Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA be87b7ea.",
-        "CommitDate": "2023-12-04T14:18:26+00:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicPhase.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Code": "MinimumPhase",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples",
-        "Source": "Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA be87b7ea.",
-        "CommitDate": "2023-12-04T14:18:26+00:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicPhase.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -84,8 +84,8 @@
         "Code": "MaximumPhase",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples",
-        "Source": "Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA be87b7ea.",
-        "CommitDate": "2023-12-04T14:18:26+00:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicPhase.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -113,8 +113,8 @@
         "Code": "MixedPhase",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples",
-        "Source": "Workbook ReferenceValues/Published/SeismicPhase.1.0.0.xlsx; commit SHA be87b7ea.",
-        "CommitDate": "2023-12-04T14:18:26+00:00"
+        "Source": "Workbook ReferenceValues/Published/SeismicPhase.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

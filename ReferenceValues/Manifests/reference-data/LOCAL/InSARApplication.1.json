@@ -30,8 +30,8 @@
         "Description": "Biomass estimation",
         "Code": "Biomass",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARApplication.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -63,8 +63,8 @@
         "Description": "Ship detection",
         "Code": "ShipDetection",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARApplication.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -96,8 +96,8 @@
         "Description": "Vegetation monitoring",
         "Code": "VegetationMonitoring",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARApplication.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -129,8 +129,8 @@
         "Description": "Geomorphology",
         "Code": "Geomorphology",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARApplication.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -162,8 +162,8 @@
         "Description": "CCS and CO2 injection monitoring",
         "Code": "CCS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARApplication.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -195,8 +195,8 @@
         "Description": "Oil & Gas field injection",
         "Code": "OilAndGas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARApplication.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -228,8 +228,8 @@
         "Description": "Tectonic",
         "Code": "Tectonic",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARApplication.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -261,8 +261,8 @@
         "Description": "Ice flow",
         "Code": "IceFlow",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARApplication.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -294,8 +294,8 @@
         "Description": "Volcanology",
         "Code": "Volcanology",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARApplication.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -327,8 +327,8 @@
         "Description": "Wellbore Casing Failure",
         "Code": "WellboreCasingFailure ",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/InSARApplication.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

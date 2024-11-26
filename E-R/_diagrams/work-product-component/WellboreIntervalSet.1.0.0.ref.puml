@@ -29,6 +29,13 @@ package "WellboreIntervalSet Referenced-by View" <<rectangle>>
 class "<size:16>WellboreIntervalSet</size>" as WellboreIntervalSet <<work-product-component>>
 left to right direction
 class "WellboreIntervalSet" <<work-product-component>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "WellPressureTestAcquisitionJob" <<master-data>> {
+PrognosedInterpretationSetID
+}
+}
+"MasterData" -->  "WellboreIntervalSet"
 abstract "AbstractCommonResources" <<Abstraction>>
 "WellboreIntervalSet" -right-|>  "AbstractCommonResources"
 abstract "AbstractWPCGroupType" <<Abstraction>>

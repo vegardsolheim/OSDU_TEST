@@ -26,7 +26,7 @@ skinparam class {
 }
 package "TubularAssembly Referenced-by View" <<rectangle>>
 {
-class "<size:36>TubularAssembly</size>" as TubularAssembly <<master-data>>
+class "<size:48>TubularAssembly</size>" as TubularAssembly <<master-data>>
 left to right direction
 class "TubularAssembly" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
@@ -59,6 +59,12 @@ ParentAssemblyID
 class "TubularUmbilical" <<master-data>> {
 ParentAssemblyID
 }
+class "WellBarrierElementTest" <<master-data>> {
+TubularAssemblyID
+}
+class "WellPressureTestAcquisitionJob" <<master-data>> {
+PressureTestsAcquisitionRuns[].RunAssemblyID
+}
 class "WellboreArchitecture" <<master-data>> {
 InstalledTubulars[].TubularAssemblyID
 }
@@ -68,6 +74,9 @@ package "work-product-component Entities" as WorkProductComponent <<frame>>
 class "CementJob" <<work-product-component>> {
 WellboreTubularID
 WorkStringID
+}
+class "StimulationJob" <<work-product-component>> {
+WellboreTubularID
 }
 class "WellOperationsReport" <<work-product-component>> {
 OperationsActivity[].TubularID

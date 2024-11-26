@@ -248,7 +248,7 @@ class UsageGuide(object):
                 if title == '' or line.startswith(UsageGuide.LINKS):
                     continue
                 title = UsageGuide.__clean_decorators(title)
-                ch_count = UsageGuide.__increment(level, level_count, skip_sub_chapter_no)
+                ch_count = UsageGuide.__increment(level, level_count, skip_sub_chapter_no, file)
                 anchor = ValidateHyperLinks.clean_anchor(title)
                 parts = [t.lower() for t in anchor.split()]
                 if ch_count != '':
@@ -269,9 +269,10 @@ class UsageGuide(object):
         return title
 
     @staticmethod
-    def __increment(level: int, level_count: list, skip_sub_chapter_no: bool) -> str:
+    def __increment(level: int, level_count: list, skip_sub_chapter_no: bool, file: str) -> str:
         if skip_sub_chapter_no and level > 1:
             return ''
+        err = False
         while level > len(level_count):
             level_count.append(0)
         for lvl in range(level, len(level_count)):
@@ -284,9 +285,15 @@ class UsageGuide(object):
                 parts.append(f'Appendix {chr(65 + c - 90)}')
             elif i == 0 or c > 0:
                 parts.append(str(c))
+            elif c == 0 and i != level:
+                parts.append(str(c))
+                err = True
             else:
                 break
-        return '.'.join(parts)
+        value = '.'.join(parts)
+        if err:
+            Logger.log_error_or_warning(f'Warning: skipped a header level, check {file} chapter {value}')
+        return value
 
 
 class GlossaryItem(object):

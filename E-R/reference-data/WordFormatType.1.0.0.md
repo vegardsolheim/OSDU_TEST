@@ -138,19 +138,19 @@ Reference data for primitive data format types which describe the computer inter
 
 |`id` with prefix `namespace:reference-data--WordFormatType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|ASCII|ASCII|ASCII|-|ASCII character (only - cannot represent additional unicodes)|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|EBCDIC|EBCDIC|EBCDIC|-|EBCDIC character|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|FIXEDPOINTGAIN|FIXEDPOINTGAIN|FIXED_POINT_GAIN|-|Fixed point using one byte to hold binary gain values.|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|FIXEDPOINT|FIXEDPOINT|FIXED_POINT|-|Signed integer using a sign bit|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|IBMFLOAT|IBMFLOAT|IBM_FLOAT|-|IBM Floating point|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|IEEEFLOAT|IEEEFLOAT|IEEE_FLOAT|-|IEEE Floating point|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|INT|INT|INT|-|Signed two&#x27;s complement integer|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|NATIVE|NATIVE|NATIVE|-|Word format is non-standard but follows the rules of the file&#x27;s format specification and is deduced from context|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|UCS2|UCS2|UCS-2|-|Universal character of 2 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|UINT|UINT|UINT|-|Unsigned integer|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|UTF16|UTF16|UTF-16|-|Unicode character of 2 or 4 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|UTF32|UTF32|UTF-32|-|Unicode character of 4 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|UTF8|UTF8|UTF-8|-|Unicode character of 1-4 bytes|Workbook Published/WordFormatType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ASCII|ASCII|ASCII|-|ASCII character (only - cannot represent additional unicodes)|Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|EBCDIC|EBCDIC|EBCDIC|-|EBCDIC character|Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FIXEDPOINTGAIN|FIXEDPOINTGAIN|FIXED_POINT_GAIN|-|Fixed point using one byte to hold binary gain values.|Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FIXEDPOINT|FIXEDPOINT|FIXED_POINT|-|Signed integer using a sign bit|Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|IBMFLOAT|IBMFLOAT|IBM_FLOAT|-|IBM Floating point|Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|IEEEFLOAT|IEEEFLOAT|IEEE_FLOAT|-|IEEE Floating point|Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|INT|INT|INT|-|Signed two&#x27;s complement integer|Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|NATIVE|NATIVE|NATIVE|-|Word format is non-standard but follows the rules of the file&#x27;s format specification and is deduced from context|Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|UCS2|UCS2|UCS-2|-|Universal character of 2 bytes|Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|UINT|UINT|UINT|-|Unsigned integer|Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|UTF16|UTF16|UTF-16|-|Unicode character of 2 or 4 bytes|Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|UTF32|UTF32|UTF-32|-|Unicode character of 4 bytes|Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|UTF8|UTF8|UTF-8|-|Unicode character of 1-4 bytes|Workbook ReferenceValues/Published/WordFormatType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

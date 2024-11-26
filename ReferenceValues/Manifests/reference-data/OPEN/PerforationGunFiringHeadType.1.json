@@ -24,8 +24,8 @@
         "Name": "Hydraulic",
         "Description": "Hydraulic",
         "Code": "Hydraulic",
-        "Source": "Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationGunFiringHeadType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Detonating Bar",
         "Description": "Detonating Bar",
         "Code": "DetonatingBar",
-        "Source": "Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationGunFiringHeadType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Electronic",
         "Description": "Electronic",
         "Code": "Electronic",
-        "Source": "Workbook Published/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 65d9f2cb.",
-        "CommitDate": "2022-08-04T09:24:50+02:00"
+        "Source": "Workbook ReferenceValues/Published/PerforationGunFiringHeadType.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

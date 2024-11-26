@@ -25,8 +25,8 @@
         "Description": "Change Bottom Hole Assembly",
         "Code": "BHA",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Condition Mud",
         "Code": "CM",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Core Point",
         "Code": "CP",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Downhole Motor Failure",
         "Code": "DMF",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Drill Plug",
         "Code": "DP",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "Drill Stem Test",
         "Code": "DST",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "Downhole Tool Failure",
         "Code": "DTF",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         "Description": "Formation Change",
         "Code": "FM",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -249,8 +249,8 @@
         "Description": "Hole Problems",
         "Code": "HP",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -277,8 +277,8 @@
         "Description": "Hours on Bit",
         "Code": "HR",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -305,8 +305,8 @@
         "Description": "Run Logs",
         "Code": "LOG",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -333,8 +333,8 @@
         "Description": "Pump Pressure",
         "Code": "PP",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -361,8 +361,8 @@
         "Description": "Penetration Rate",
         "Code": "PR",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -389,8 +389,8 @@
         "Description": "Rig Repairs",
         "Code": "RIG",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -417,8 +417,8 @@
         "Description": "Total Depth/Casing Depth",
         "Code": "TD",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -445,8 +445,8 @@
         "Description": "Torque",
         "Code": "TQ",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -473,8 +473,8 @@
         "Description": "Twist Off",
         "Code": "TW",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -501,8 +501,8 @@
         "Description": "Weather Conditions",
         "Code": "WC",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -529,8 +529,8 @@
         "Description": "The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate\n               value. Use of this value may result in rejection in some situations.",
         "Code": "unknown",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.",
-        "CommitDate": "2022-01-10T17:09:39+01:00"
+        "Source": "Workbook ReferenceValues/Published/BitReasonPulled.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

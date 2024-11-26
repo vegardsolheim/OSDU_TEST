@@ -30,8 +30,8 @@
         "Description": "RADARSAT ",
         "Code": "RADARSAT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/SatelliteMission.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -64,8 +64,8 @@
         "Description": "ENVISAT",
         "Code": "ENVISAT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/SatelliteMission.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -97,8 +97,8 @@
         "Description": "Sentinel",
         "Code": "Sentinel",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/SatelliteMission.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -130,8 +130,8 @@
         "Description": "TerraSAR-X",
         "Code": "TerraSARX",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/SatelliteMission.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -163,8 +163,8 @@
         "Description": "TanDEM-X",
         "Code": "TanDEMX",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/SatelliteMission.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -196,8 +196,8 @@
         "Description": "COSMO-SkyMed",
         "Code": "COSMOSkyMed",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/SatelliteMission.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -229,8 +229,8 @@
         "Description": "COSMO-SkyMed Second Generation",
         "Code": "COSMOSkyMedSecondGeneration",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/SatelliteMission.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -262,8 +262,8 @@
         "Description": "ALOS",
         "Code": "ALOS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/SatelliteMission.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -296,8 +296,8 @@
         "Description": "ERS",
         "Code": "ERS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/SatelliteMission.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -329,8 +329,8 @@
         "Description": "KOMPSAT",
         "Code": "KOMPSAT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/SatelliteMission.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -362,8 +362,8 @@
         "Description": "RISAT",
         "Code": "RISAT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SatelliteMission.1.0.0.xlsx; commit SHA c200930d.",
-        "CommitDate": "2022-05-17T09:02:28+02:00"
+        "Source": "Workbook ReferenceValues/Published/SatelliteMission.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

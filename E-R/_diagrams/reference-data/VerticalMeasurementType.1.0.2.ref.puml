@@ -32,6 +32,7 @@ class "VerticalMeasurementType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+BlowoutPreventer  →  VerticalMeasurement.VerticalMeasurementTypeID
 CementJob  →  VerticalMeasurement.VerticalMeasurementTypeID
 Coring  →  VerticalMeasurement.VerticalMeasurementTypeID
 FormationIntegrityTest  →  VerticalMeasurement.VerticalMeasurementTypeID
@@ -47,6 +48,7 @@ RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementTypeID
 Sample  →  SampleAcquisition.SampleAcquisitionDetail.VerticalMeasurement.VerticalMeasurementTypeID
 SampleImage  →  VerticalMeasurement.VerticalMeasurementTypeID
 SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementTypeID
+StimulationJob  →  VerticalMeasurement.VerticalMeasurementTypeID
 SurveyProgram  →  VerticalMeasurement.VerticalMeasurementTypeID
 TubularAssembly  →  VerticalMeasurement.VerticalMeasurementTypeID
 Well  →  VerticalMeasurements[].VerticalMeasurementTypeID
@@ -55,6 +57,8 @@ WellLog  →  SeismicReferenceElevation.VerticalMeasurementTypeID
 WellLog  →  VerticalMeasurement.VerticalMeasurementTypeID
 WellLogAcquisition  →  VerticalMeasurement.VerticalMeasurementTypeID
 WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementTypeID
+WellPressureTestAcquisitionJob  →  PressureTestsAcquisitionRuns[].DepthReferenceSystem.VerticalMeasurementTypeID
+WellPressureTestRawMeasurement  →  Measurements[].DepthReference.VerticalMeasurementTypeID
 WellSiteStructure  →  VerticalMeasurements[].VerticalMeasurementTypeID
 Wellbore  →  VerticalMeasurements[].VerticalMeasurementTypeID
 WellboreIntervalSet  →  VerticalMeasurement.VerticalMeasurementTypeID

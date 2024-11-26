@@ -34,6 +34,9 @@ package "work-product-component Entities" as WorkProductComponent <<frame>>
 class "SeismicTraceData" <<work-product-component>> {
 ProcessingProjectID
 }
+class "VelocityModeling" <<work-product-component>> {
+SeismicProcessingProjectID
+}
 }
 "WorkProductComponent" -->  "SeismicProcessingProject"
 abstract "AbstractCommonResources" <<Abstraction>>

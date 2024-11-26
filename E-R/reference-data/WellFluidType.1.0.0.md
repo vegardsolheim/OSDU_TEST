@@ -148,33 +148,33 @@ Type of drilling or completions fluid.
 
 |`id` with prefix `namespace:reference-data--WellFluidType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BopFluid|BopFluid|BopFluid|-|BOP Fluid|IPTGlobal|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|CompletionBrineCaBr2|CompletionBrineCaBr2|Completion Brine CaBr2|-|Completion Brine CaBr2|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|CompletionBrineCaCl2|CompletionBrineCaCl2|Completion Brine CaCl2|-|Completion Brine CaCl2|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|CompletionBrineCsFormate|CompletionBrineCsFormate|Completion Brine Cs Formate|-|Completion Brine Cs Formate|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|CompletionBrineKFormate|CompletionBrineKFormate|Completion Brine K Formate|-|Completion Brine K Formate|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|CompletionBrineNaBr|CompletionBrineNaBr|Completion Brine NaBr|-|Completion Brine NaBr|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|CompletionBrineNaCl_KCl|CompletionBrineNaCl_KCl|Completion Brine NaCl, KCl|-|Completion Brine NaCl, KCl|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|CompletionBrineNaFormate|CompletionBrineNaFormate|Completion Brine Na Formate|-|Completion Brine Na Formate|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|CompletionBrineZnBr2|CompletionBrineZnBr2|Completion Brine ZnBr2|-|Completion Brine ZnBr2|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|DirectEmulsionFluid|DirectEmulsionFluid|Direct Emulsion Fluid|-|Direct Emulsion Fluid|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|Foam|Foam|Foam|-|Foam|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|FreshWater|FreshWater|Fresh Water|-|Fresh Water|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|HydraulicFluid|HydraulicFluid|HydraulicFluid|-|Hydraulic Fluid|IPTGlobal|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|InvertEmulsion-Diesel|InvertEmulsion-Diesel|Invert Emulsion - Diesel|-|Invert Emulsion - Diesel|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|InvertEmulsion-MineralOil|InvertEmulsion-MineralOil|Invert Emulsion - Mineral Oil|-|Invert Emulsion - Mineral Oil|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|InvertEmulsion-RDF|InvertEmulsion-RDF|Invert Emulsion - RDF|-|Invert Emulsion - RDF|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|InvertEmulsion-Synthetic|InvertEmulsion-Synthetic|Invert Emulsion - Synthetic|-|Invert Emulsion - Synthetic|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|MonoethyleneGlycol|MonoethyleneGlycol|MonoethyleneGlycol|-|MonoethyleneGlycol|IPTGlobal|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|Seawater|Seawater|Seawater|-|Seawater|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|WBM-Flocculated|WBM-Flocculated|WBM - Flocculated|-|WBM - Flocculated|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|WBM-Gel|WBM-Gel|WBM - Gel|-|WBM - Gel|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|WBM-HighPerformance|WBM-HighPerformance|WBM - High Performance|-|WBM - High Performance|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|WBM-KCl_Polymer|WBM-KCl_Polymer|WBM - KCl/Polymer|-|WBM - KCl/Polymer|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|WBM-PADMud|WBM-PADMud|WBM - PAD Mud|-|WBM - PAD Mud|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|WBM-RDF|WBM-RDF|WBM - RDF|-|WBM - RDF|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|WBM-SaltSaturated|WBM-SaltSaturated|WBM - Salt Saturated|-|WBM - Salt Saturated|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|WBM-Silicate|WBM-Silicate|WBM - Silicate|-|WBM - Silicate|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
+|BopFluid|BopFluid|BopFluid|-|BOP Fluid|IPTGlobal|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CompletionBrineCaBr2|CompletionBrineCaBr2|Completion Brine CaBr2|-|Completion Brine CaBr2|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CompletionBrineCaCl2|CompletionBrineCaCl2|Completion Brine CaCl2|-|Completion Brine CaCl2|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CompletionBrineCsFormate|CompletionBrineCsFormate|Completion Brine Cs Formate|-|Completion Brine Cs Formate|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CompletionBrineKFormate|CompletionBrineKFormate|Completion Brine K Formate|-|Completion Brine K Formate|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CompletionBrineNaBr|CompletionBrineNaBr|Completion Brine NaBr|-|Completion Brine NaBr|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CompletionBrineNaCl_KCl|CompletionBrineNaCl_KCl|Completion Brine NaCl, KCl|-|Completion Brine NaCl, KCl|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CompletionBrineNaFormate|CompletionBrineNaFormate|Completion Brine Na Formate|-|Completion Brine Na Formate|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CompletionBrineZnBr2|CompletionBrineZnBr2|Completion Brine ZnBr2|-|Completion Brine ZnBr2|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DirectEmulsionFluid|DirectEmulsionFluid|Direct Emulsion Fluid|-|Direct Emulsion Fluid|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Foam|Foam|Foam|-|Foam|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|FreshWater|FreshWater|Fresh Water|-|Fresh Water|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HydraulicFluid|HydraulicFluid|HydraulicFluid|-|Hydraulic Fluid|IPTGlobal|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|InvertEmulsion-Diesel|InvertEmulsion-Diesel|Invert Emulsion - Diesel|-|Invert Emulsion - Diesel|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|InvertEmulsion-MineralOil|InvertEmulsion-MineralOil|Invert Emulsion - Mineral Oil|-|Invert Emulsion - Mineral Oil|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|InvertEmulsion-RDF|InvertEmulsion-RDF|Invert Emulsion - RDF|-|Invert Emulsion - RDF|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|InvertEmulsion-Synthetic|InvertEmulsion-Synthetic|Invert Emulsion - Synthetic|-|Invert Emulsion - Synthetic|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|MonoethyleneGlycol|MonoethyleneGlycol|MonoethyleneGlycol|-|MonoethyleneGlycol|IPTGlobal|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Seawater|Seawater|Seawater|-|Seawater|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|WBM-Flocculated|WBM-Flocculated|WBM - Flocculated|-|WBM - Flocculated|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|WBM-Gel|WBM-Gel|WBM - Gel|-|WBM - Gel|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|WBM-HighPerformance|WBM-HighPerformance|WBM - High Performance|-|WBM - High Performance|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|WBM-KCl_Polymer|WBM-KCl_Polymer|WBM - KCl/Polymer|-|WBM - KCl/Polymer|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|WBM-PADMud|WBM-PADMud|WBM - PAD Mud|-|WBM - PAD Mud|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|WBM-RDF|WBM-RDF|WBM - RDF|-|WBM - RDF|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|WBM-SaltSaturated|WBM-SaltSaturated|WBM - Salt Saturated|-|WBM - Salt Saturated|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|WBM-Silicate|WBM-Silicate|WBM - Silicate|-|WBM - Silicate|OSDU|Workbook ReferenceValues/Published/WellFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -187,6 +187,7 @@ Type of drilling or completions fluid.
 | Referred to by | [FluidsProgram.1.2.0](../master-data/FluidsProgram.1.2.0.md) | FluidIntervals[].FluidTypeID | one |  |
 | Referred to by | [TubularAssembly.2.1.0](../master-data/TubularAssembly.2.1.0.md) | FluidBehindTypeID | one |  |
 | Referred to by | [WellBarrierElementTest.1.2.0](../master-data/WellBarrierElementTest.1.2.0.md) | TestSteps[].TestFluids[].TestFluidTypeID | one |  |
+| Referred to by | [WellBarrierElementTest.1.3.0](../master-data/WellBarrierElementTest.1.3.0.md) | TestSteps[].TestFluids[].TestFluidTypeID | one |  |
 | Referred to by | [WellFluidsReport.2.0.0](../work-product-component/WellFluidsReport.2.0.0.md) | Fluid[].Type | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

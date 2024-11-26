@@ -7,15 +7,27 @@ from Scripts.Utility import Utility
 
 
 class ExampleValidator(object):
-    __KNOWN_ERRORS = [ # __KNOWN_ERRORS are tuples of record_path and startswith error message
-        ("data.TubularComponentMaterialTypeID", "'namespace:reference-data--MaterialType:Water:' does not match"),
-        ("data.SurveyToolTypeID", "'Example Type of the Survey Tool' does not match")
-    ]
+    __KNOWN_ERRORS = []
     __GJ_FEATURES = ['AnyCrsFeatureCollection', 'FeatureCollection']
     __FRAGMENT_KIND = 'Kind'
     __KIND_SCHEMA_DICT = {}
     __ACT_ID = 'ActivityTemplateID'
     __PARAMS = 'Parameters'
+    __KNOWN_ERROR_CONFIG_PATH = str(os.path.join(Constants.SCHEMA_UPGRADE_RESOURCES_FOLDER,
+                                                 Constants.SCHEMA_UPGRADE_KNOWN_ERRORS))
+
+    @staticmethod
+    def load_known_errors():
+        path = ExampleValidator.__KNOWN_ERROR_CONFIG_PATH
+        ExampleValidator.__KNOWN_ERRORS = []
+        if content := Utility.load_json(path):
+            err_dict = content.get('KnownErrors', {})
+            for record_path, error_message in err_dict.items():
+                ExampleValidator.__KNOWN_ERRORS.append((record_path, error_message))
+        else:
+            Logger.log_error_or_warning(f'Error: loading of {Utility.get_relative_path(path, Constants.SCHEMA_ROOT)}'
+                                        f'failed. Please check that the file exists and '
+                                        f'that the JSON syntax is correct.')
 
     def __init__(self, schema: dict, record: dict, suppress_known_errors=False, context=''):
         self.schema = schema
@@ -25,9 +37,10 @@ class ExampleValidator(object):
         self.__suppress_known_errors = suppress_known_errors
         self.__scan_for_geo_json_extensions(self.record)
 
-    def validate(self) -> bool:
+    def validate(self, context: str) -> bool:
         validator = jsonschema.Draft7Validator(self.schema)
         messages = []
+        self.__context = context
         for err in validator.iter_errors(self.record):
             self.__process_error(err, messages)
         for kind, fragments in self.__fragments.items():
@@ -60,7 +73,7 @@ class ExampleValidator(object):
 
     def __scan_for_geo_json_extensions(self, item):
         if isinstance(item, dict):
-            for k,v in item.items():
+            for k, v in item.items():
                 if k == Constants.TYPE and v in self.__GJ_FEATURES:
                     self.__fish_geo_json_properties(item)
                 else:

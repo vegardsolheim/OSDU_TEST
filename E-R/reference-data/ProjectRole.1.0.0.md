@@ -138,10 +138,10 @@ The role of an individual supporting a Project, such as Project Manager, Party C
 
 |`id` with prefix `namespace:reference-data--ProjectRole:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|ClientRep|ClientRep|Client Representative|-|Primary liason between contractor and operator.|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|
-|PartyChief|PartyChief|Party Chief|-|Leads crew responsible for execution.|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|
-|ProjMgr|ProjMgr|Project Manager|-|Leads project on behalf of operator.|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|
-|SnrObs|SnrObs|Senior Observer|-|Leads team responsible for recording (data acquisition).|Workbook Published/ProjectRole.1.0.0.xlsx; commit SHA 5a8010d1.|2020-09-29T12:29:35-04:00|
+|ClientRep|ClientRep|Client Representative|-|Primary liason between contractor and operator.|Workbook ReferenceValues/Published/ProjectRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PartyChief|PartyChief|Party Chief|-|Leads crew responsible for execution.|Workbook ReferenceValues/Published/ProjectRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ProjMgr|ProjMgr|Project Manager|-|Leads project on behalf of operator.|Workbook ReferenceValues/Published/ProjectRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SnrObs|SnrObs|Senior Observer|-|Leads team responsible for recording (data acquisition).|Workbook ReferenceValues/Published/ProjectRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

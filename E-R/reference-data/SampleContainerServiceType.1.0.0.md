@@ -148,12 +148,12 @@ The list of substances, certified by the manufacturer, that the sample container
 
 |`id` with prefix `namespace:reference-data--SampleContainerServiceType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Acid|Acid|Acid|-|Supports acidic fluid. &lt;provide a range of values describing this property&gt;|Acid|OpenGroup|OSDU|evergreen|Workbook Published/SampleContainerServiceType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
-|Brine|Brine|Brine|-|Supports Brine fluid|Brine|OpenGroup|OSDU|evergreen|Workbook Published/SampleContainerServiceType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
-|Hydrocarbon.ExtremeSour|Hydrocarbon.ExtremeSour|Hydrocarbon Extreme Sour (H2S)|-|Supports extremely sour fluid|Hydrocarbon.ExtremeSour|OpenGroup|OSDU|evergreen|Workbook Published/SampleContainerServiceType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
-|Hydrocarbon.NotSour|Hydrocarbon.NotSour|Hydrocarbon Not Sour (H2S)|-|Supports non sour fluid|Hydrocarbon.NotSour|OpenGroup|OSDU|evergreen|Workbook Published/SampleContainerServiceType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
-|Hydrocarbon.Sour|Hydrocarbon.Sour|Hydrocarbon Sour (H2S)|-|Supports sour fluid|Hydrocarbon.Sour|OpenGroup|OSDU|evergreen|Workbook Published/SampleContainerServiceType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
-|NonHydrocarbon|NonHydrocarbon|NonHydrocarbon|-|Supports non hydrocarbon fluids|NonHydrocarbon|OpenGroup|OSDU|evergreen|Workbook Published/SampleContainerServiceType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|Acid|Acid|Acid|-|Supports acidic fluid. &lt;provide a range of values describing this property&gt;|Acid|OpenGroup|OSDU|evergreen|Workbook ReferenceValues/Published/SampleContainerServiceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Brine|Brine|Brine|-|Supports Brine fluid|Brine|OpenGroup|OSDU|evergreen|Workbook ReferenceValues/Published/SampleContainerServiceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Hydrocarbon.ExtremeSour|Hydrocarbon.ExtremeSour|Hydrocarbon Extreme Sour (H2S)|-|Supports extremely sour fluid|Hydrocarbon.ExtremeSour|OpenGroup|OSDU|evergreen|Workbook ReferenceValues/Published/SampleContainerServiceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Hydrocarbon.NotSour|Hydrocarbon.NotSour|Hydrocarbon Not Sour (H2S)|-|Supports non sour fluid|Hydrocarbon.NotSour|OpenGroup|OSDU|evergreen|Workbook ReferenceValues/Published/SampleContainerServiceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Hydrocarbon.Sour|Hydrocarbon.Sour|Hydrocarbon Sour (H2S)|-|Supports sour fluid|Hydrocarbon.Sour|OpenGroup|OSDU|evergreen|Workbook ReferenceValues/Published/SampleContainerServiceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|NonHydrocarbon|NonHydrocarbon|NonHydrocarbon|-|Supports non hydrocarbon fluids|NonHydrocarbon|OpenGroup|OSDU|evergreen|Workbook ReferenceValues/Published/SampleContainerServiceType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

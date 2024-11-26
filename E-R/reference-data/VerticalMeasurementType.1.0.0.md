@@ -233,6 +233,7 @@ The horizontal plane of reference for depth measurement in a well, where the mea
 | Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [VelocityModeling.1.2.0](../work-product-component/VelocityModeling.1.2.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [VelocityModeling.1.3.0](../work-product-component/VelocityModeling.1.3.0.md) | VerticalMeasurementTypeID | one |  |
+| Referred to by | [VelocityModeling.1.4.0](../work-product-component/VelocityModeling.1.4.0.md) | VerticalMeasurementTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

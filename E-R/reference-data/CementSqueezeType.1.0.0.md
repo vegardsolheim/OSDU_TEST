@@ -148,8 +148,8 @@ The method used to perform the Cement squeeze.
 
 |`id` with prefix `namespace:reference-data--CementSqueezeType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|HighPressureSqueeze|HighPressureSqueeze|High Pressure Squeeze|-|High Pressure Squeeze - The bottom hole treating pressure exceeds the formation fracturing pressure.|OSDU|Workbook Published/CementSqueezeType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|LowPressureSqueeze|LowPressureSqueeze|Low-Pressure Squeeze|-|Low-Pressure Squeeze - The bottom hole treating pressure is maintained below the formation fracturing pressure.|OSDU|Workbook Published/CementSqueezeType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|HighPressureSqueeze|HighPressureSqueeze|High Pressure Squeeze|-|High Pressure Squeeze - The bottom hole treating pressure exceeds the formation fracturing pressure.|OSDU|Workbook ReferenceValues/Published/CementSqueezeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|LowPressureSqueeze|LowPressureSqueeze|Low-Pressure Squeeze|-|Low-Pressure Squeeze - The bottom hole treating pressure is maintained below the formation fracturing pressure.|OSDU|Workbook ReferenceValues/Published/CementSqueezeType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

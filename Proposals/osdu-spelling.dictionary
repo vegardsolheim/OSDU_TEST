@@ -1432,6 +1432,7 @@ bottvd
 boundstone
 boundstones
 bourdet
+bourdon
 bouvet
 bowspring
 bp
@@ -3715,6 +3716,7 @@ dnt
 dobra
 docb
 docu
+docx
 dodp
 doei
 dofl
@@ -4462,6 +4464,7 @@ elanmodels
 elasticsearch
 elcr
 elec
+electroacoustic
 electrofacies
 electromotive
 electronvolt
@@ -6354,6 +6357,7 @@ halitic
 halokinetic
 halosols
 hals
+handwheel
 hangoffconductor
 haq
 hardenbol
@@ -7784,6 +7788,7 @@ kickoff
 kife
 kigd
 killowatt
+killstab
 kiloampere
 kilocalorie
 kilocandela
@@ -10273,6 +10278,7 @@ orav
 orco
 ordinal
 ordinally
+oreda
 orho
 orientperforatingcharges
 orig
@@ -10885,6 +10891,7 @@ picowatt
 picoweber
 pidx
 piecewise
+piezoresistive
 pife
 pifl
 pige
@@ -13472,6 +13479,7 @@ runinwirelinetodepthinsidedrillstring
 runinwirelinewithtractortodepth
 runlinerotheractivities
 runlinerwithlowercompletionotheractivities
+runnable
 runsinglestringuppercompletionotheractivities
 runsum
 runtubingconveyedcompletionotheractivities
@@ -14301,6 +14309,7 @@ sincl
 sinemurian
 singlestringcompletionrunotheractivities
 sinian
+sintef
 sintered
 sinusoidal
 sirt
@@ -14534,6 +14543,7 @@ spacecount
 spaceout
 spacings
 spagw
+spalled
 spap
 sparc
 sparitic
@@ -14935,6 +14945,7 @@ sswr
 ssws
 sswu
 st
+stabilisations
 stamc
 stap
 starttime
@@ -15096,6 +15107,7 @@ subnodes
 subns
 subparallel
 subperiod
+subplate
 subrepresentation
 subsalt
 subsample
@@ -17386,6 +17398,7 @@ xinsat
 xiwa
 xj
 xl
+xld
 xline
 xlinked
 xlot

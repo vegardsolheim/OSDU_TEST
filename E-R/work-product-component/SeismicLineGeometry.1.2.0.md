@@ -298,6 +298,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 | Referred to by | [VelocityModeling.1.1.0](VelocityModeling.1.1.0.md) | SeismicLineGeometries[] | many (as array) |  |
 | Referred to by | [VelocityModeling.1.2.0](VelocityModeling.1.2.0.md) | SeismicLineGeometries[] | many (as array) |  |
 | Referred to by | [VelocityModeling.1.3.0](VelocityModeling.1.3.0.md) | SeismicLineGeometries[] | many (as array) |  |
+| Referred to by | [VelocityModeling.1.4.0](VelocityModeling.1.4.0.md) | SeismicLineGeometries[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

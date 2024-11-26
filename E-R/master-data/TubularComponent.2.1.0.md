@@ -10,6 +10,8 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * Schema status: PUBLISHED
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--TubularComponent:2.2.0`](TubularComponent.2.2.0.md)
+* **Migration Guide (M25.2)** [`osdu:wks:master-data--TubularComponent:2.1.0` &rarr; `osdu:wks:master-data--TubularComponent:2.2.0`](../../Guides/MigrationGuides/M25.2/master-data--TubularComponent.2.1.0.md)
 * **Migration Guide (M23.0)** [`osdu:wks:master-data--TubularComponent:2.0.0` &rarr; `osdu:wks:master-data--TubularComponent:2.1.0`](../../Guides/MigrationGuides/M23.0/master-data--TubularComponent.2.0.0.md)
 * Link to &rarr; Proposal workbook [TubularComponent.2.1.0.xlsx](../../Proposals/master-data/TubularComponent.2.1.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema TubularComponent.2.1.0.json](../../Authoring/master-data/TubularComponent.2.1.0.json)
@@ -259,6 +261,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [PlannedCementJob.1.3.0](PlannedCementJob.1.3.0.md) | CementToolTubularComponentID | one |  |
 | Referred to by | [PlannedCementJob.1.4.0](PlannedCementJob.1.4.0.md) | CementToolTubularComponentID | one |  |
 | Referred to by | [TubularUmbilical.2.0.0](TubularUmbilical.2.0.0.md) | ConnectedTubularComponentID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].TubularComponentID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

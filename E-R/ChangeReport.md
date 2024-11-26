@@ -2116,8 +2116,99 @@ Detailed report of changes _after_ [2024-08-30](./_ChangeReports/ChangeReport-20
        deprecated [ReferenceValueUpgradeLookUp:1.0.0](./reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)) is stopped
        as the record ids would conflict with the version 2.0.0. The last manifest for version 1.0.0 is published
        with [M25.0, tag v0.28.0](https://community.opengroup.org/osdu/data/data-definitions/-/blob/v0.28.0/ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.1.json?ref_type=tags).
+    2. the new [DocumentTaxonomy](reference-data/DocumentTaxonomy.1.0.0.md) provides the new document classification
+       scheme in conjunction with [Document:1.3.0](work-product-component/Document.1.3.0.md), see below.
+    3. BlowoutPreventer related reference value types (see also Well, Well Equipment domain below) all under OSDU Open
+       governance:
+        1. [reference-data--BlowoutPreventerComponentType:1.0.0](./reference-data/BlowoutPreventerComponentType.1.0.0.md)
+        2. [reference-data--BlowoutPreventerConnectionType:1.0.0](./reference-data/BlowoutPreventerConnectionType.1.0.0.md)
+        3. [reference-data--ChokeManifoldType:1.0.0](./reference-data/ChokeManifoldType.1.0.0.md)
+        4. [reference-data--ControlManifoldType:1.0.0](./reference-data/ControlManifoldType.1.0.0.md)
 2. **Subsurface**
-   3. **Geology & Petrophysics**
-      4. `SlicklineConveyance` added as a **new** reference value for [ConveyanceMethod](reference-data/ConveyanceMethod.1.0.0.md)
+   1. **Geology & Petrophysics**
+      1. `SlicklineConveyance` added as a **new** reference value for [ConveyanceMethod](reference-data/ConveyanceMethod.1.0.0.md)
+   2. **Geophysics**
+      1. Schema upgrade resource provided for the [SeismicHorizon.1.3.0](work-product-component/SeismicHorizon.1.3.0.md) to [SeismicHorizon.2.0.0](work-product-component/SeismicHorizon.2.0.0.md) migration with the [SeismicHorizon.2.0.0 jolt specification](../SchemaUpgradeResources/work-product-component/SeismicHorizon.2.0.0.json).
 3. **Generic**
-   4. [Document.1.3.0](work-product-component/Document.1.3.0.md) was extended and several new properties added such as `RetentionPeriod`, `TableOfContents` and  `DocumentTaxonomyID`. The  previous `DocumentTypeID` property and associated PPDM governed reference values are **DEPRECATED**. A new [DocumentTaxonmy](reference-data/DocumentTaxonomy.1.0.0.md) reference-data schema and references values are added as an **OPEN** reference value list.
+    1. **[Document.1.3.0](work-product-component/Document.1.3.0.md)** was extended and several new properties added such
+       as `RetentionPeriod`, `TableOfContents` and  `DocumentTaxonomyID`. The previous `DocumentTypeID` property and
+       associated PPDM governed reference values are **DEPRECATED**. A new
+       [DocumentTaxonomy](reference-data/DocumentTaxonomy.1.0.0.md) reference-data schema and references values are
+       added as an **OPEN** reference value list.
+    2. **Data Quality**<br>A new entity [DataQualitySummary](./work-product-component/DataQualitySummary.1.0.0.md) is
+       introduced, which acts as a single, unique sidecar record to the evaluated record (using a deterministic id). The
+       summary aggregates the essential results of multiple
+       [DataQuality](../Examples/WorkedExamples/DataQuality2/README.md#dataquality) analyses based on
+       different [DataQualityRuleSets](../Examples/WorkedExamples/DataQuality2/README.md#5-dataqualityruleset-with-9-different-data-quality-rules),
+       potentially performed by different data quality engines.
+       A [worked example is provided](../Examples/WorkedExamples/DataQuality2/README.md#dataqualitysummary).
+4. **Well**
+    1. **Well Plan**
+        1. [master-data--WellPlanningWellbore:1.2.0](./master-data/WellPlanningWellbore.1.2.0.md) now contains an
+           optional list of `PlannedHoleSections` and an improved description;
+           see [details](../Guides/MigrationGuides/M25.1/master-data--WellPlanningWellbore.1.1.0.md).
+    2. **Well Equipment**<br>New Blowout Preventer types:
+        1. [master-data--BlowoutPreventer:1.0.0](./master-data/BlowoutPreventer.1.0.0.md) _Information related to a
+           Blowout Preventer actually or planned to be installed during well operations._
+        2. [master-data--BlowoutPreventerComponent:1.0.0](./master-data/BlowoutPreventerComponent.1.0.0.md) _Information
+           related to a component associated with a blowout preventer._
+        3. Additionally, 4 new reference value lists, see list under Reference Values.
+
+
+# Milestone M25.2 Tag v0.28.2
+
+Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-2024-10-04.md).
+
+1. **Subsurface**
+   1. **Geophysics**
+      1. Updated [VelocityModelling.1.4.0](work-product-component/VelocityModeling.1.4.0.md) adding four new properties of `SeismicAcquisitionSurveyID`, `SeismicProcessingProjectID`, `Seismic2DInterpretationSetID` & `Seismic3DInterpretationSetID`.
+   2. **Reservoir**
+      3. New Well Pressure Tests Capability
+         1. [master-data--WellPressureTestAcquisitionJob:1.0.0](./master-data/WellPressureTestAcquisitionJob.1.0.0.md) - capturing definition of WellboreRelated Well Pressure Tests Acquisition
+         2. [work-product-component--WellPressureTestRawMeasurement:1.0.0](./work-product-component/WellPressureTestRawMeasurement.1.0.0.md) - indexing station based raw measurements of pressure tests
+2. **Well**
+   1. **Well Activity**
+      1. [master-data--WellBarrierElementTest:1.3.0](./master-data/WellBarrierElementTest.1.3.0.md) is extended by a relationships to well activities and number of new properties in the `data.TestSteps[]` subcomponents. For details, please check [the details](../Guides/MigrationGuides/M25.2/master-data--WellBarrierElementTest.1.2.0.md).
+      2. [work-product-component--StimulationJob:1.1.0](./work-product-component/StimulationJob.1.1.0.md) lacked a number of properties defined in the proposal, which had incomplete definitions and thus did not end up in the 1.0.0 schema. The `JobTypeID` was incorrectly declared as a string without constraints, however, as the name indicates, it is supposed to hold a string with the relationship to reference-data--StimJobType; differences are detailed [here](../Guides/MigrationGuides/M25.2/work-product-component--StimulationJob.1.0.0.md). <br>Related to these changes are revisions to the following reference value lists, which have been changed to OPEN governance (from FIXED):
+         1. [reference-data--TestType:1.0.1](./reference-data/TestType.1.0.1.md), with cleaned codes, superseding a number of newly deprecated codes. Details [here](../Guides/MigrationGuides/M25.2/reference-data--TestType.1.0.0.md).
+         2. [reference-data--TestSubType:1.0.1](./reference-data/TestSubType.1.0.1.md), with cleaned codes, superseding a number of newly deprecated codes. Details [here](../Guides/MigrationGuides/M25.2/reference-data--TestSubType.1.0.0.md).
+      3. [work-product.component--WellOperationsReport:2.1.0](./work-product-component/WellOperationsReport.2.1.0.md), now with relationships to IADC reference value lists in `data.BitRecord[]` instead of free text and some new properties and relationships; [details are presented here](../Guides/MigrationGuides/M25.2/work-product-component--WellOperationsReport.2.0.0.md).
+         1. Updates to IADC BitDullCode (see Reference Values below).
+         2. 5 new IADC reference value lists (see Reference Values below).
+   2. **Wellbore**
+      1. [master-data--HoleSection:1.4.0](./master-data/HoleSection.1.4.0.md) with added convention to circumvent the unknown yet mandatory `MeasuredDepthBase` during drilling; updated with improved example values and descriptions; differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--HoleSection.1.3.0.md).
+   3. **Well Completions**
+      1. [master-data--PerforationInterval:1.2.0](./master-data/PerforationInterval.1.2.0.md) updated with new `ChargeDescription` and `GunCarrierDescription` properties and numerous improved examples; differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--PerforationInterval.1.1.0.md).
+   3. **Well Plan**
+      1. [master-data--WellPlanningWellbore:1.3.0](./master-data/WellPlanningWellbore.1.3.0.md) updated with new `PlannedCasingDesigns` and `PlannedWellActivityProgramID` differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--WellPlanningWellbore.1.2.0.md).
+   4. **Well Equipment**
+      1. [master-data--TubularComponent:2.2.0](./master-data/TubularComponent.2.2.0.md) updated with new `Nozzle` and `Sensor` nested structure - invokable as arrays from the TubularComponent main schema. Differences are detailed [here](../Guides/MigrationGuides/M25.2/master-data--TubularComponent.2.1.0.md).
+3. **Reference Values**
+   1. PPDM update (2024-10-15), with changes to [reference-data--SeismicHorizonType:1.0.2](../Guides/MigrationGuides/M25.2/reference-data--SeismicHorizonType.1.0.1.md).
+   2. Well Activity related (as mentioned above)
+      1. [reference-data--TestType:1.0.1](./reference-data/TestType.1.0.1.md), with cleaned codes, superseding a number of newly deprecated codes. Details [here](../Guides/MigrationGuides/M25.2/reference-data--TestType.1.0.0.md).
+      2. [reference-data--TestSubType:1.0.1](./reference-data/TestSubType.1.0.1.md), with cleaned codes, superseding a number of newly deprecated codes. Details [here](../Guides/MigrationGuides/M25.2/reference-data--TestSubType.1.0.0.md).
+      3. IADC lists:
+         1. [reference-data--BitDullCode:1.0.1](./reference-data/BitDullCode.1.0.1.md), [changes](../Guides/MigrationGuides/M25.2/reference-data--BitDullCode.1.0.0.md)
+         2. New [reference-data--BitDullBearingCode:1.0.0](./reference-data/BitDullBearingCode.1.0.0.md)
+         3. New [reference-data--BitDullGaugeCode:1.0.0](./reference-data/BitDullGaugeCode.1.0.0.md)
+         4. New [reference-data--BitDullInnerOuter:1.0.0](./reference-data/BitDullInnerOuter.1.0.0.md)
+         5. New [reference-data--BitDullLocationCode:1.0.0](./reference-data/BitDullLocationCode.1.0.0.md)
+         6. New [reference-data--BitReasonPulledCode:1.0.0](./reference-data/BitReasonPulledCode.1.0.0.md)
+   3. Well Equipment Related
+         1. New [reference-data--TubularComponentNozzleType:1.0.0](./reference-data/TubularComponentNozzleType.1.0.0.md)
+         2. New [reference-data--TubularComponentSensorType:1.0.0](./reference-data/TubularComponentSensorType.1.0.0.md), without any defined values yet.
+   4. **Reservoir**
+         1. New [reference-data--WellPressureTestCategory:1.0.0](./reference-data/WellPressureTestCategory.1.0.0.md)
+         2. New [reference-data--WellPressureDetailedTestCategory:1.0.0](./reference-data/WellPressureDetailedTestCategory.1.0.0.md)
+         3. New [reference-data--WellPressureTestGaugeType:1.0.0](./reference-data/WellPressureTestGaugeType.1.0.0.md)
+         1. New [reference-data--WellPressureTestProbeType:1.0.0](./reference-data/WellPressureTestProbeType.1.0.0.md)
+         1. New [reference-data--WellPressureTestValidityStatus:1.0.0](./reference-data/WellPressureTestValidityStatus.1.0.0.md)
+         1. New [reference-data--WellPressureTestToolName:1.0.0]() without any value lists yet
+         1. New [reference-data--WellTreatmentType:1.0.0](./reference-data/WellTreatmentType.1.0.0.md)
+
+
+
+# Milestone M25.3 Tag v0.28.3
+
+Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-2024-11-15.md).

@@ -148,12 +148,12 @@ The Perforating Gun Charge Shape used in a perforation interval.
 
 |`id` with prefix `namespace:reference-data--PerforationGunChargeShape:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|BigHole|BigHole|Big Hole|-|Big Hole charges produce larger hole size to maximise area open to flow.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|DeepPenetrating|DeepPenetrating|Deep Penetrating|-|Deep Penetrating charges shoot deep into the formation.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|EqualHole|EqualHole|Equal Hole|-|Equal Hole charges have the same uniform casing entry hole diameter independent of shot phasing and gun positioning.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|GoodHole|GoodHole|Good Hole|-|Good Hole charges balance penetration and hole size.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Puncher|Puncher|Puncher|-|Puncher or circulation charges to establish circulation.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|RectangularSlot|RectangularSlot|Rectangular Slot|-|Rectangular Slot charges create rectangular slots in casing with no penetration into formation.|Workbook Published/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|BigHole|BigHole|Big Hole|-|Big Hole charges produce larger hole size to maximise area open to flow.|Workbook ReferenceValues/Published/PerforationGunChargeShape.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DeepPenetrating|DeepPenetrating|Deep Penetrating|-|Deep Penetrating charges shoot deep into the formation.|Workbook ReferenceValues/Published/PerforationGunChargeShape.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|EqualHole|EqualHole|Equal Hole|-|Equal Hole charges have the same uniform casing entry hole diameter independent of shot phasing and gun positioning.|Workbook ReferenceValues/Published/PerforationGunChargeShape.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|GoodHole|GoodHole|Good Hole|-|Good Hole charges balance penetration and hole size.|Workbook ReferenceValues/Published/PerforationGunChargeShape.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Puncher|Puncher|Puncher|-|Puncher or circulation charges to establish circulation.|Workbook ReferenceValues/Published/PerforationGunChargeShape.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|RectangularSlot|RectangularSlot|Rectangular Slot|-|Rectangular Slot charges create rectangular slots in casing with no penetration into formation.|Workbook ReferenceValues/Published/PerforationGunChargeShape.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -165,6 +165,7 @@ The Perforating Gun Charge Shape used in a perforation interval.
 |-----|-----|-----|-----|-----|
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | ChargeShapeID | one |  |
 | Referred to by | [PerforationInterval.1.1.0](../master-data/PerforationInterval.1.1.0.md) | ChargeShapeID | one |  |
+| Referred to by | [PerforationInterval.1.2.0](../master-data/PerforationInterval.1.2.0.md) | ChargeShapeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

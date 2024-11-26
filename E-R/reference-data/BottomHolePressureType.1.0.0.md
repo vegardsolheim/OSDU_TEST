@@ -148,8 +148,8 @@ The Method used to calculate or measure bottomhole pressure during perforation j
 
 |`id` with prefix `namespace:reference-data--BottomHolePressureType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Calculated|Calculated|Calculated|-|Bottom hole pressure was calculated using Mud Weight and TVD.|Workbook Published/BottomHolePressureType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Gauge|Gauge|Gauge|-|Bottom hole pressure was measured by a downhole gauge.|Workbook Published/BottomHolePressureType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Calculated|Calculated|Calculated|-|Bottom hole pressure was calculated using Mud Weight and TVD.|Workbook ReferenceValues/Published/BottomHolePressureType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Gauge|Gauge|Gauge|-|Bottom hole pressure was measured by a downhole gauge.|Workbook ReferenceValues/Published/BottomHolePressureType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -161,6 +161,7 @@ The Method used to calculate or measure bottomhole pressure during perforation j
 |-----|-----|-----|-----|-----|
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | BHPressureTypeID | one |  |
 | Referred to by | [PerforationInterval.1.1.0](../master-data/PerforationInterval.1.1.0.md) | BHPressureTypeID | one |  |
+| Referred to by | [PerforationInterval.1.2.0](../master-data/PerforationInterval.1.2.0.md) | BHPressureTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

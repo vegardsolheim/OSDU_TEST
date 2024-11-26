@@ -293,6 +293,8 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [WellboreArchitecture.1.2.0](../master-data/WellboreArchitecture.1.2.0.md) | InstalledTubulars[].TubularAssemblyID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | OperationsActivity[].TubularID | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](WellOperationsReport.2.0.0.md) | StatusInfo[].TubularID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](WellOperationsReport.2.1.0.md) | OperationsActivity[].TubularID | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](WellOperationsReport.2.1.0.md) | StatusInfo[].TubularID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

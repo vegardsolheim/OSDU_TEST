@@ -37,6 +37,9 @@ PreferredDepthShiftsID
 class "PerforationJob" <<master-data>> {
 ReferenceLogID
 }
+class "WellPressureTestAcquisitionJob" <<master-data>> {
+ReferencePressureProcessedLogID
+}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {

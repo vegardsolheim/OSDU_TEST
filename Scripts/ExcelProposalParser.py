@@ -1,5 +1,6 @@
 import contextlib
 import os
+import re
 import copy
 import json
 import openpyxl
@@ -23,6 +24,7 @@ from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 class ExcelProposalParser(object):
     CONST_TYPE = 0.26  # add explicit "type" keyword for const properties
+    __ENTITY_NAME_RE = re.compile(f'^{Constants.ANY_ENTITY_PATTERN}$')
 
     def __init__(self, spell_checker: OsduSpellChecker, parse_all=False):
         Logger.stage_info_push('Parsing Proposal')
@@ -226,7 +228,8 @@ class ExcelProposalParser(object):
             schema[key] = Constants.create_dollar_ref(group_type, latest_version[entity])
 
     def __create_schema(self) -> bool:
-        self.__create_entity_schema_header()
+        if not self.__create_entity_schema_header():
+            return False
         sheet_group_type = self.pps.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE],
                                                           'None')
         if self.virtual_properties and self.virtual_properties.get_virtual_property_as_json():
@@ -384,7 +387,11 @@ class ExcelProposalParser(object):
         to_rework[name] = entity_type
         self.rework[self.pps.authoring] = to_rework
 
-    def __create_entity_schema_header(self):
+    def __create_entity_schema_header(self) -> bool:
+        name = self.pps.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_ENTITY_TYPE])
+        if not name or not ExcelProposalParser.__ENTITY_NAME_RE.search(name):
+            Logger.error_abort(f'Fatal Error: "{name}" is invalid as entity name, check B2 in {self.context}')
+            return False
         gov_model = self.pps.header_obj_values.get(
             ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GOV_MODEL])
         gov_authorities = self.pps.header_obj_values.get(
@@ -413,6 +420,7 @@ class ExcelProposalParser(object):
             Constants.TYPE: Constants.OBJECT,
         }
         self.__set_governance(gov_model, gov_authorities, supported_formats, superseding_kind)
+        return True
 
     def __set_governance(self, gov_model, gov_authorities, supported_formats, superseding_kind):
         if gov_model is None:

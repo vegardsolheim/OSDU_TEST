@@ -148,12 +148,12 @@ Type of Chain of Custody Action
 
 |`id` with prefix `namespace:reference-data--CustodyEventType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CustodyTransfer|CustodyTransfer|Custody Transfer|-|The action on the sample for this event was custody transfer to new custodian.|CustodyTransfer|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
-|Destroyed|Destroyed|Destroyed|-|The action on the sample for this event was destruction.|Destroyed|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
-|SampleTransfer|SampleTransfer|Sample Transfer|-|The action on the sample for this event was sample transfer.|SampleTransfer|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
-|Stored|Stored|Stored|-|The action on the sample for this event was movement to storage.|Stored|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
-|SubSampleDead|SubSampleDead|SubSample Dead|-|The action on the sample for this event was sub-sampling under dead conditions.|SubSampleDead|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
-|SubSampleLive|SubSampleLive|SubSample Live|-|The action on the sample for this event was sub-sampling under live conditions.|SubSampleLive|OpenGroup|PRODML|2.0|Workbook Published/CustodyEventType.1.0.0.xlsx; commit SHA 4a76d5a5.|2023-11-24T16:45:22+00:00|
+|CustodyTransfer|CustodyTransfer|Custody Transfer|-|The action on the sample for this event was custody transfer to new custodian.|CustodyTransfer|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Published/CustodyEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Destroyed|Destroyed|Destroyed|-|The action on the sample for this event was destruction.|Destroyed|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Published/CustodyEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SampleTransfer|SampleTransfer|Sample Transfer|-|The action on the sample for this event was sample transfer.|SampleTransfer|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Published/CustodyEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Stored|Stored|Stored|-|The action on the sample for this event was movement to storage.|Stored|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Published/CustodyEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SubSampleDead|SubSampleDead|SubSample Dead|-|The action on the sample for this event was sub-sampling under dead conditions.|SubSampleDead|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Published/CustodyEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SubSampleLive|SubSampleLive|SubSample Live|-|The action on the sample for this event was sub-sampling under live conditions.|SubSampleLive|OpenGroup|PRODML|2.0|Workbook ReferenceValues/Published/CustodyEventType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

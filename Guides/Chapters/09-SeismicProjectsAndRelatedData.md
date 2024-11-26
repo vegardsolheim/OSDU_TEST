@@ -115,12 +115,12 @@ be deemed to be more “correct” and identified as preferred by association wi
   represented
 
 It will usually be related to the appropriate trace datasets through Lineage Assertions. In particular,
-a [`VelocityModeling`](../../E-R/work-product-component/VelocityModeling.1.3.0.md) object that is created by velocity
+a [`VelocityModeling`](../../E-R/work-product-component/VelocityModeling.1.4.0.md) object that is created by velocity
 analysis of a set of gathers would show a direct lineage to the Gathers object. A migrated volume would show an indirect
 lineage to the `VelocityModeling` object used for migration.
 
 Files like 2D or 3D navigation, reports, observer notes, etc. can be loaded as
-[documents](../../E-R/work-product-component/Document.1.2.0.md) and related to the Acquisition project using Lineage
+[documents](../../E-R/work-product-component/Document.1.3.0.md) and related to the Acquisition project using Lineage
 Assertion. <a name="figure-2"></a>
 
 ![Figure2NotionalLine.png](Illustrations/09/Figure2NotionalLine.png)

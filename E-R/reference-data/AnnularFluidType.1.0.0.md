@@ -148,18 +148,18 @@ Type of fluid in wellbore at time of perforation job.
 
 |`id` with prefix `namespace:reference-data--AnnularFluidType:`|Code|Name|NameAlias|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|CaBr|CaBr|CaBr|-|Calcium Bromide|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|CaCl2-Water|CaCl2-Water|CaCl2 Water|-|Calcium Chloride Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|CO2-DryHole|CO2-DryHole|CO2 (Dry Hole)|-|Carbon Dioxide (Dry Hole)|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|CrudeOil|CrudeOil|Crude Oil|-|Crude Oil|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Diesel|Diesel|Diesel|-|Diesel|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|DrillingMud-Oil|DrillingMud-Oil|Drilling Mud (Oil)|-|Drilling Mud (Oil)|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|DrillingMud-Water|DrillingMud-Water|Drilling Mud (Water)|-|Drilling Mud (Water)|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Fresh-Water|Fresh-Water|Fresh Water|-|Fresh Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|KCl-Water|KCl-Water|KCl Water|-|Potassium Chloride Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|NaCl-Water|NaCl-Water|NaCl Water|-|Sodium Chloride (Salt) Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|Produced-Water|Produced-Water|Produced Water|-|Produced Water|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
-|ZnBr|ZnBr|ZnBr|-|Zinc Bromide|Workbook Published/AnnularFluidType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|CaBr|CaBr|CaBr|-|Calcium Bromide|Workbook ReferenceValues/Published/AnnularFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CaCl2-Water|CaCl2-Water|CaCl2 Water|-|Calcium Chloride Water|Workbook ReferenceValues/Published/AnnularFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CO2-DryHole|CO2-DryHole|CO2 (Dry Hole)|-|Carbon Dioxide (Dry Hole)|Workbook ReferenceValues/Published/AnnularFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CrudeOil|CrudeOil|Crude Oil|-|Crude Oil|Workbook ReferenceValues/Published/AnnularFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Diesel|Diesel|Diesel|-|Diesel|Workbook ReferenceValues/Published/AnnularFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DrillingMud-Oil|DrillingMud-Oil|Drilling Mud (Oil)|-|Drilling Mud (Oil)|Workbook ReferenceValues/Published/AnnularFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DrillingMud-Water|DrillingMud-Water|Drilling Mud (Water)|-|Drilling Mud (Water)|Workbook ReferenceValues/Published/AnnularFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Fresh-Water|Fresh-Water|Fresh Water|-|Fresh Water|Workbook ReferenceValues/Published/AnnularFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|KCl-Water|KCl-Water|KCl Water|-|Potassium Chloride Water|Workbook ReferenceValues/Published/AnnularFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|NaCl-Water|NaCl-Water|NaCl Water|-|Sodium Chloride (Salt) Water|Workbook ReferenceValues/Published/AnnularFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Produced-Water|Produced-Water|Produced Water|-|Produced Water|Workbook ReferenceValues/Published/AnnularFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ZnBr|ZnBr|ZnBr|-|Zinc Bromide|Workbook ReferenceValues/Published/AnnularFluidType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

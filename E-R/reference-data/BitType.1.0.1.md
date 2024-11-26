@@ -187,6 +187,7 @@ The general type of drilling bit used to create a wellbore interval.
 | Referred to by | [OperationsReport.1.3.0](../master-data/OperationsReport.1.3.0.md) | BitRecord[].TypeBit | one |  |
 | Referred to by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | BitRecord[].TypeBit | one |  |
 | Referred to by | [WellOperationsReport.2.0.0](../work-product-component/WellOperationsReport.2.0.0.md) | BitRecord[].TypeBit | one |  |
+| Referred to by | [WellOperationsReport.2.1.0](../work-product-component/WellOperationsReport.2.1.0.md) | BitRecord[].TypeBit | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

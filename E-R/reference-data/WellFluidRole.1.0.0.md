@@ -148,17 +148,17 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
 
 |`id` with prefix `namespace:reference-data--WellFluidRole:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CementDisplacement|CementDisplacement|Cement Displacement|-|Cement Displacement|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|ChemicalWash|ChemicalWash|Chemical Wash|-|Chemical Wash|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|CompletionFluid|CompletionFluid|Completion Fluid|-|Completion Fluid|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|DrillingFluid|DrillingFluid|Drilling Fluid|-|Drilling Fluid|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|Flush|Flush|Flush|-|Flush|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|HoleCleaningSweep|HoleCleaningSweep|Hole Cleaning Sweep|-|Hole Cleaning Sweep|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|PackerFluid|PackerFluid|Packer Fluid|-|Packer Fluid|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|PipeReleasePill|PipeReleasePill|Pipe Release Pill|-|Pipe Release Pill|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|Plug|Plug|Plug|-|Plug|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|Spacer|Spacer|Spacer|-|Spacer|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
-|SuspensionFluid|SuspensionFluid|Suspension Fluid|-|Suspension Fluid|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.0.0.xlsx; commit SHA a784ed78.|2023-08-01T08:27:02+00:00|
+|CementDisplacement|CementDisplacement|Cement Displacement|-|Cement Displacement|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|ChemicalWash|ChemicalWash|Chemical Wash|-|Chemical Wash|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CompletionFluid|CompletionFluid|Completion Fluid|-|Completion Fluid|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|DrillingFluid|DrillingFluid|Drilling Fluid|-|Drilling Fluid|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Flush|Flush|Flush|-|Flush|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|HoleCleaningSweep|HoleCleaningSweep|Hole Cleaning Sweep|-|Hole Cleaning Sweep|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PackerFluid|PackerFluid|Packer Fluid|-|Packer Fluid|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PipeReleasePill|PipeReleasePill|Pipe Release Pill|-|Pipe Release Pill|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Plug|Plug|Plug|-|Plug|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Spacer|Spacer|Spacer|-|Spacer|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|SuspensionFluid|SuspensionFluid|Suspension Fluid|-|Suspension Fluid|OSDU|Workbook ReferenceValues/Published/WellFluidRole.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

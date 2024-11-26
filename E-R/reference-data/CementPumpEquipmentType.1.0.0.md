@@ -148,11 +148,11 @@ Equipment pumping the fluid (whether stationary or mobile).
 
 |`id` with prefix `namespace:reference-data--CementPumpEquipmentType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CementUnit|CementUnit|CementUnit|-|Cement Unit|OSDU|Workbook Published/CementPumpEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|CoiledTubingPumpingUnit|CoiledTubingPumpingUnit|Coiled Tubing Pumping Unit|-|Coiled Tubing Pumping Unit|OSDU|Workbook Published/CementPumpEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|Other|Other|Other|-|Other|OSDU|Workbook Published/CementPumpEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|PortablePumpingUnit|PortablePumpingUnit|Portable Pumping Unit|-|Portable Pumping Unit|OSDU|Workbook Published/CementPumpEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|RigPumps|RigPumps|Rig Pumps|-|Rig Pumps|OSDU|Workbook Published/CementPumpEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|CementUnit|CementUnit|CementUnit|-|Cement Unit|OSDU|Workbook ReferenceValues/Published/CementPumpEquipmentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|CoiledTubingPumpingUnit|CoiledTubingPumpingUnit|Coiled Tubing Pumping Unit|-|Coiled Tubing Pumping Unit|OSDU|Workbook ReferenceValues/Published/CementPumpEquipmentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|Other|Other|Other|-|Other|OSDU|Workbook ReferenceValues/Published/CementPumpEquipmentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PortablePumpingUnit|PortablePumpingUnit|Portable Pumping Unit|-|Portable Pumping Unit|OSDU|Workbook ReferenceValues/Published/CementPumpEquipmentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|RigPumps|RigPumps|Rig Pumps|-|Rig Pumps|OSDU|Workbook ReferenceValues/Published/CementPumpEquipmentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

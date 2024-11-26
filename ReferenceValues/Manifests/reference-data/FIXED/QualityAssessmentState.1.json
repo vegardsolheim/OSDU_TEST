@@ -24,8 +24,8 @@
         "Name": "Unevaluated",
         "Description": "The DataQualityRule in question has not been evaluated for the record.",
         "Code": "Unevaluated",
-        "Source": "Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.",
-        "CommitDate": "2023-06-20T16:41:18+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityAssessmentState.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "Failed",
         "Description": "The record assessment for DataQualityRule failed.",
         "Code": "Failed",
-        "Source": "Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.",
-        "CommitDate": "2023-06-20T16:41:18+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityAssessmentState.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Passed",
         "Description": "The record assessment for DataQualityRule passed.",
         "Code": "Passed",
-        "Source": "Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.",
-        "CommitDate": "2023-06-20T16:41:18+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityAssessmentState.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Error",
         "Description": "The DataQualityRule is not understandable to produce assessment results.",
         "Code": "Error",
-        "Source": "Workbook ReferenceValues/Published/QualityAssessmentState.1.0.0.xlsx; commit SHA f38f7004.",
-        "CommitDate": "2023-06-20T16:41:18+00:00"
+        "Source": "Workbook ReferenceValues/Published/QualityAssessmentState.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

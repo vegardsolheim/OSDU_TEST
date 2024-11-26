@@ -31,6 +31,9 @@ left to right direction
 class "RigUtilization" <<master-data>>
 package "master-data Entities" as MasterData <<frame>>
 {
+class "BlowoutPreventer" <<master-data>> {
+RigUtilizationID
+}
 class "WellBarrierElementTest" <<master-data>> {
 RigUtilizationID
 }

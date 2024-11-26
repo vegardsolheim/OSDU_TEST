@@ -30,8 +30,8 @@
         "Description": "External component attached by bolts.",
         "Code": "Bolted",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -63,8 +63,8 @@
         "Description": "External component attached by clamps.",
         "Code": "Clamped",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -96,8 +96,8 @@
         "Description": "Other attach mechanism.",
         "Code": "Other",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -129,8 +129,8 @@
         "Description": "External component set by Set Screw.",
         "Code": "SetScrew",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -162,8 +162,8 @@
         "Description": "External component is slip-on.",
         "Code": "Slip-on",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -195,8 +195,8 @@
         "Description": "External component is threaded on.",
         "Code": "Threaded",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -228,8 +228,8 @@
         "Description": "External component is welded on.",
         "Code": "Welded",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.0.0.xlsx; commit SHA ac1fae7d.",
-        "CommitDate": "2023-05-02T16:40:52+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularExtCompAttachMechanism.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

@@ -25,8 +25,8 @@
         "Description": "True Vertical Depth",
         "Code": "TVD",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Measured Depth",
         "Code": "MD",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Two Way Time",
         "Code": "TWT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "Normal Hydrostatic Pressure",
         "Code": "PNORM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "Pore  Pressure",
         "Code": "PP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "Pore Pressure Estimated from Log",
         "Code": "PPLOG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "Pore Pressure Estimated from Drilling Parameter",
         "Code": "PPDP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -221,8 +221,8 @@
         "Description": "Pore Pressure Estimated from Connection Gas ",
         "Code": "PPCG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -249,8 +249,8 @@
         "Description": "Pore Pressure Estimated from Drill Gas ",
         "Code": "PPDG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -277,8 +277,8 @@
         "Description": "Pore Pressure Estimated from Sonic",
         "Code": "PPDT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -305,8 +305,8 @@
         "Description": "Pore Pressure Estimated from Resistivity",
         "Code": "PPRES",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -333,8 +333,8 @@
         "Description": "Pore Pressure Estimated from Density",
         "Code": "PPRHOB",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -361,8 +361,8 @@
         "Description": "Pore Pressure Estimated from Total Porosity",
         "Code": "PPPHIT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -389,8 +389,8 @@
         "Description": "Pore Pressure from Corrected Drilling Exponent",
         "Code": "PPDXC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -417,8 +417,8 @@
         "Description": "Pore Pressure from Mechanical Specific Energy",
         "Code": "PPMSE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -445,8 +445,8 @@
         "Description": "Pore Pressure from Basin Model",
         "Code": "PPBM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -473,8 +473,8 @@
         "Description": "Pore Pressure Estimated from Seismic Velocity ",
         "Code": "PPVSEIS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -501,8 +501,8 @@
         "Description": "Structurally Adjusted Pore Pressure",
         "Code": "PPZADJ",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -529,8 +529,8 @@
         "Description": "Measured Formation Pressure",
         "Code": "PPMEAS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -557,8 +557,8 @@
         "Description": "Fracture Pressure",
         "Code": "FP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -585,8 +585,8 @@
         "Description": "Fracture Initiation Pressure",
         "Code": "FIP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -613,8 +613,8 @@
         "Description": "Fracture Propagation Pressure",
         "Code": "FPP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -641,8 +641,8 @@
         "Description": "Fracture Breakdown Pressure",
         "Code": "FBP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -669,8 +669,8 @@
         "Description": "Fracture Closure Pressure",
         "Code": "FCP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -697,8 +697,8 @@
         "Description": "Least Principle Stress",
         "Code": "LPS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -725,8 +725,8 @@
         "Description": "Intermediate Principle Stress",
         "Code": "IPS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -753,8 +753,8 @@
         "Description": "Maximum Principle Stress",
         "Code": "MPS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -781,8 +781,8 @@
         "Description": "Max Horizontal Stress",
         "Code": "SHmax",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -809,8 +809,8 @@
         "Description": "Minimum Horizontal Stress",
         "Code": "Shmin",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -837,8 +837,8 @@
         "Description": "Vertical Stress",
         "Code": "SV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -865,8 +865,8 @@
         "Description": "Mean Stress",
         "Code": "MS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -893,8 +893,8 @@
         "Description": "Overburden Pressure",
         "Code": "OB",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -921,8 +921,8 @@
         "Description": "Maximum Horizontal Stress Azimuth",
         "Code": "SHAZ",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -949,8 +949,8 @@
         "Description": "Effective Stress",
         "Code": "ES",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -977,8 +977,8 @@
         "Description": "Normal Effective Stress",
         "Code": "ESN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1005,8 +1005,8 @@
         "Description": "Vertical Effective Stress",
         "Code": "VES",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1033,8 +1033,8 @@
         "Description": "Mean Effective Stress",
         "Code": "MES",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1061,8 +1061,8 @@
         "Description": "Overpressure",
         "Code": "OP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1089,8 +1089,8 @@
         "Description": "Subnormal Pressure",
         "Code": "PSNORM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1117,8 +1117,8 @@
         "Description": "Breakout width, in degrees (angle)",
         "Code": "BOAngle",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1145,8 +1145,8 @@
         "Description": "Shear Failure Pressure (Collapse Pressure)",
         "Code": "SFP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1173,8 +1173,8 @@
         "Description": "Shear Failure Pressure Gradient (Collapse Pressure Gradient)",
         "Code": "SFPG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1201,8 +1201,8 @@
         "Description": "Friction Angle (Failure Criteria)",
         "Code": "FA",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1229,8 +1229,8 @@
         "Description": "Unconfined Compressive Strength    ",
         "Code": "UCS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1257,8 +1257,8 @@
         "Description": "Normal Hydrostatic Pressure Gradient",
         "Code": "PNORMG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1285,8 +1285,8 @@
         "Description": "Pore Pressure Gradient",
         "Code": "PPG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1313,8 +1313,8 @@
         "Description": "Pore Pressure Gradient Estimated from Log",
         "Code": "PPGEST",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1341,8 +1341,8 @@
         "Description": "Pore Pressure Gradient Estimated from Drilling Parameter",
         "Code": "PPGDP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1369,8 +1369,8 @@
         "Description": "Pore Pressure Gradient Estimated from Drill Gas ",
         "Code": "PPGDG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1397,8 +1397,8 @@
         "Description": "Pore Pressure Gradient Estimated from Connection Gas",
         "Code": "PPGCG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1425,8 +1425,8 @@
         "Description": "Pore Pressure Gradient Estimated from Sonic",
         "Code": "PPGDT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1453,8 +1453,8 @@
         "Description": "Pore Pressure Gradient Estimated from Resistivity",
         "Code": "PPGRES",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1481,8 +1481,8 @@
         "Description": "Pore Pressure Gradient Estimated from Density",
         "Code": "PPGRHOB",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1509,8 +1509,8 @@
         "Description": "Pore Pressure Gradient Estimated from Total Porosity",
         "Code": "PPGPHIT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1537,8 +1537,8 @@
         "Description": "Pore Pressure Gradient from Corrected Drilling Exponent",
         "Code": "PPGDxC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1565,8 +1565,8 @@
         "Description": "Pore Pressure Gradient from Mechanical Specific Energy",
         "Code": "PPGMSE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1593,8 +1593,8 @@
         "Description": "Pore Pressure Gradient Estimated from Seismic Velocity ",
         "Code": "PPGVSEIS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1621,8 +1621,8 @@
         "Description": "Pore Pressure Gradient from Basin Model",
         "Code": "PPGBM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1649,8 +1649,8 @@
         "Description": "Structurally Adjusted Pore Pressure Gradient",
         "Code": "PPGZADJ",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1677,8 +1677,8 @@
         "Description": "Measured Formation Pressure Gradient",
         "Code": "PPGMEAS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1705,8 +1705,8 @@
         "Description": "Fracture Gradient",
         "Code": "FG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1733,8 +1733,8 @@
         "Description": "Fracture Initiation Pressure Gradient",
         "Code": "FIPG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1761,8 +1761,8 @@
         "Description": "Fracture Propagation Pressure Gradient",
         "Code": "FPPG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1789,8 +1789,8 @@
         "Description": "Fracture Breakdown Gradient",
         "Code": "FBPG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1817,8 +1817,8 @@
         "Description": "Fracture Closure Gradient",
         "Code": "FCPG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1845,8 +1845,8 @@
         "Description": "Achievable Fracture Gradient",
         "Code": "FGACHIV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1873,8 +1873,8 @@
         "Description": "Strengthened Fracture Gradient",
         "Code": "FGSTREN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1901,8 +1901,8 @@
         "Description": "Modelled Fracture Gradient",
         "Code": "FGBM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1929,8 +1929,8 @@
         "Description": "Least Principle Stress Gradient",
         "Code": "LPSG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1957,8 +1957,8 @@
         "Description": "Intermediate Principle Stress Gradient",
         "Code": "IPSG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -1985,8 +1985,8 @@
         "Description": "Maximum Principle Stress Gradient",
         "Code": "MPSG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2013,8 +2013,8 @@
         "Description": "Max Horizontal Stress Gradient",
         "Code": "SHmaxG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2041,8 +2041,8 @@
         "Description": "Minimum Horizontal Stress Gradient",
         "Code": "ShminG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2069,8 +2069,8 @@
         "Description": "Vertical Stress Gradient",
         "Code": "SVG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2097,8 +2097,8 @@
         "Description": "Mean Stress Gradient",
         "Code": "MSG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2125,8 +2125,8 @@
         "Description": "Overburden Gradient",
         "Code": "OBG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2153,8 +2153,8 @@
         "Description": "Effective Stress Gradient",
         "Code": "ESG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2181,8 +2181,8 @@
         "Description": "Normal Effective Stress Gradient",
         "Code": "NESG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2209,8 +2209,8 @@
         "Description": "Vertical Effective Stress Gradient",
         "Code": "VESG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2237,8 +2237,8 @@
         "Description": "Mean Effective Stress Gradient",
         "Code": "MESG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2265,8 +2265,8 @@
         "Description": "Overpressure Gradient",
         "Code": "OPG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2293,8 +2293,8 @@
         "Description": "Normal Compaction Trendline ",
         "Code": "NCT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2321,8 +2321,8 @@
         "Description": "Normal Compaction Trendline - Sonic",
         "Code": "NCTDT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2349,8 +2349,8 @@
         "Description": "Normal Compaction Trendline - Resistivity",
         "Code": "NCTRES",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2377,8 +2377,8 @@
         "Description": "Normal Compaction Trendline - Density",
         "Code": "NCTRHOB",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2405,8 +2405,8 @@
         "Description": "Normal Compaction Trendline - Corrected Drilling Exponent",
         "Code": "NCTDXC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2433,8 +2433,8 @@
         "Description": "Normal Compaction Trendline - Mechanical Specific Energy",
         "Code": "NCTMSE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2461,8 +2461,8 @@
         "Description": "Normal Compaction Trendline - Total Porosity",
         "Code": "NCTPHIT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2489,8 +2489,8 @@
         "Description": "Pore-Frac Window",
         "Code": "PFW",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2517,8 +2517,8 @@
         "Description": "Margin",
         "Code": "MRGN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2545,8 +2545,8 @@
         "Description": "Safe Drilling Margin",
         "Code": "SDM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2573,8 +2573,8 @@
         "Description": "MPD Back Pressure",
         "Code": "MPDBP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2601,8 +2601,8 @@
         "Description": "Temperature BHA ",
         "Code": "TEMPBHA",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2629,8 +2629,8 @@
         "Description": "Temperature Annular ",
         "Code": "TEMPA",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2657,8 +2657,8 @@
         "Description": "Formation Temperature",
         "Code": "FTEMP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2685,8 +2685,8 @@
         "Description": "Corrected Temperature",
         "Code": "TEMPC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     },
     {
@@ -2713,8 +2713,8 @@
         "Description": "Sedimentation Rate",
         "Code": "SEDRT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.",
-        "CommitDate": "2021-03-16T11:23:02+01:00"
+        "Source": "Workbook ReferenceValues/Published/PPFGCurveMnemonic.1.xlsx; commit SHA 56f7c736.",
+        "CommitDate": "2024-02-09T16:51:15+00:00"
       }
     }
   ]

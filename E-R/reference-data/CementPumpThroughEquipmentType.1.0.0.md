@@ -148,9 +148,9 @@ Main surface pump-through equipment (also referred to as 'line-up').
 
 |`id` with prefix `namespace:reference-data--CementPumpThroughEquipmentType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CementHead|CementHead|Cement Head|-|Cement Head|OSDU|Workbook Published/CementPumpThroughEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|PumpInSub|PumpInSub|Pump-In Sub|-|Pump-In Sub|OSDU|Workbook Published/CementPumpThroughEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
-|TopDrive|TopDrive|Top Drive|-|Top Drive|OSDU|Workbook Published/CementPumpThroughEquipmentType.1.0.0.xlsx; commit SHA b0b307dd.|2023-08-15T05:28:53+00:00|
+|CementHead|CementHead|Cement Head|-|Cement Head|OSDU|Workbook ReferenceValues/Published/CementPumpThroughEquipmentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|PumpInSub|PumpInSub|Pump-In Sub|-|Pump-In Sub|OSDU|Workbook ReferenceValues/Published/CementPumpThroughEquipmentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|TopDrive|TopDrive|Top Drive|-|Top Drive|OSDU|Workbook ReferenceValues/Published/CementPumpThroughEquipmentType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
