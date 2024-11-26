@@ -6,7 +6,7 @@
         <Creation>2024-11-09T10:22:14.740Z</Creation>
         <Format>Geosiris WebStudio</Format>
         <Editor>JFR</Editor>
-        <LastUpdate>2024-11-09T11:26:38.356Z</LastUpdate>
+        <LastUpdate>2024-11-11T11:28:59.607Z</LastUpdate>
         <Description>Example_of_ Column Based table using Huge Data Arrays</Description>
     </Citation>
     <Column>
@@ -15,7 +15,7 @@
         <Uom>m</Uom>
         <ValueCountPerRow>1</ValueCountPerRow>
         <PropertyKind>
-            <Uuid>4a305182-221e-4205-9e7c-a36b06fa5b3d</Uuid>
+            <Uuid>0f590cc0-e6fb-4c9c-bbca-07693970a516</Uuid>
             <QualifiedType>eml23.PropertyKind</QualifiedType>
             <Title>Elevation</Title>
         </PropertyKind>
@@ -25,7 +25,7 @@
             <Values>
                 <ExternalDataArrayPart>
                     <Count>31</Count>
-                    <PathInExternalFile>/RESQML/ALTITUDE</PathInExternalFile>
+                    <PathInExternalFile>/RESQML/8174a3e5-4377-40c9-9e02-8196859827dd/ALTITUDE</PathInExternalFile>
                     <URI>NT66_AGG_AUSTRALIA.h5</URI>
                     <MimeType>application/x-hdf5</MimeType>
                 </ExternalDataArrayPart>
@@ -38,7 +38,7 @@
         <Uom>m</Uom>
         <ValueCountPerRow>1</ValueCountPerRow>
         <PropertyKind>
-            <Uuid>4a305182-221e-4205-9e7c-a36b06fa5b3d</Uuid>
+            <Uuid>0f590cc0-e6fb-4c9c-bbca-07693970a516</Uuid>
             <QualifiedType>eml23.PropertyKind</QualifiedType>
             <Title>Elevation</Title>
         </PropertyKind>
@@ -47,7 +47,7 @@
             <CountPerValue>31</CountPerValue>
             <Values>
                 <ExternalDataArrayPart>
-                    <PathInExternalFile>/RESQML/Clearance_Bath</PathInExternalFile>
+                    <PathInExternalFile>/RESQML/8174a3e5-4377-40c9-9e02-8196859827dd/Clearance_Bath</PathInExternalFile>
                     <URI>NT66_AGG_AUSTRALIA.h5</URI>
                     <MimeType>application/x-hdf5</MimeType>
                 </ExternalDataArrayPart>
@@ -60,7 +60,7 @@
         <Uom>m</Uom>
         <ValueCountPerRow>1</ValueCountPerRow>
         <PropertyKind>
-            <Uuid>4a305182-221e-4205-9e7c-a36b06fa5b3d</Uuid>
+            <Uuid>0f590cc0-e6fb-4c9c-bbca-07693970a516</Uuid>
             <QualifiedType>eml23.PropertyKind</QualifiedType>
             <Title>Elevation</Title>
         </PropertyKind>
@@ -69,7 +69,7 @@
             <CountPerValue>31</CountPerValue>
             <Values>
                 <ExternalDataArrayPart>
-                    <PathInExternalFile>/RESQML/DEM</PathInExternalFile>
+                    <PathInExternalFile>/RESQML/8174a3e5-4377-40c9-9e02-8196859827dd/DEM</PathInExternalFile>
                     <URI>NT66_AGG_AUSTRALIA.h5</URI>
                     <MimeType>application/x-hdf5</MimeType>
                 </ExternalDataArrayPart>

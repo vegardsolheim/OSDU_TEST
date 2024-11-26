@@ -29,6 +29,10 @@ in a related page.
 Embedded content is placed inside the Storage record inside the `data` block under the `ColumnValues` array. Here the
 columns defined under `KeyColumns` and `Columns` reappear as data arrays.
 
+---
+
+[Back to TOC](#TOC)
+
 ## 2. Size-Unlimited, Structured Raw Data
 
 ![Tabular Data](./illustrations/wpc-cbt-File.TabularData-ASEG-Raw.drawio.png)
@@ -643,10 +647,13 @@ Elements in the `ColumnSpecifications` are keyed to `KeyColumns[]` and `Columns[
 ```
 </details>
 
+---
+
+[Back to TOC](#TOC)
 
 ## 3. Size-Unlimited, Structured Data (JSON, XML)
 
-### Energistics FileCollection.EPC
+### 3.1 Energistics FileCollection.EPC
 
 ![Tabular Data FileCollection.EPC](./illustrations/wpc-cbt-FileCollection.EPC.drawio.png)
 
@@ -656,9 +663,83 @@ A RESQML-friendly representation, which is easily consumable in the Reservoir DD
 
 The HDF5 file is viewable in https://myhdf5.hdfgroup.org/. Our [example can be found here as NT66_AGG_AUSTRALIA.h5](./content/NT66_AGG_AUSTRALIA.h5).
 
-Example [EML 2.3 ColumnBasedTable as XML](./content/EML23-ColumnBasedTable.xml)
+Example [EML 2.3 ColumnBasedTable as XML (File ColumnBasedTable_8174a3e5-4377-40c9-9e02-8196859827dd.xml in the EPC archive)](./content/ColumnBasedTable_EPC-entry.xml)
 
-### OSDU File.TabularData, JSON Content
+The content is referred to by the OSDU [dataset--FileCollection.EPC](../../../../E-R/dataset/FileCollection.EPC.1.0.2.md)
+type, which links to the `data.DatasetProperties.EPCFile` and — in this case one —
+`data.DatasetProperties.EPCExternalParts`.
+
+<details>
+
+<summary>3.1 FileCollection.EPC referring to EPC and external parts</summary>
+
+<OsduImportJSON>[Full FileCollection.EPC record](./dataset/FileCollection.EPC.NT66-AGG-3col.json#only.data.Name|Description|DatasetProperties)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "NT66-AGG-Data",
+    "Description": "As originally delivered by GeoSiris.",
+    "DatasetProperties": {
+      "EPCFile": {
+        "FileSource": "s3://default_bucket/r1/data/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.epc",
+        "PreloadFilePath": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.epc",
+        "PreloadFileCreateUser": "somebody@acme.org",
+        "PreloadFileCreateDate": "2024-11-25T11:46:20.163Z",
+        "PreloadFileModifyUser": "somebody.else@acme.org",
+        "PreloadFileModifyDate": "2024-11-25T17:20:05.356Z",
+        "Name": "1000.witsml",
+        "FileSize": "3795",
+        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fx-epc%2Bzip:",
+        "Checksum": "d4846a3b0b4d06b72508b7a31f0aff46",
+        "ChecksumAlgorithm": "MD5"
+      },
+      "EPCExternalParts": [
+        {
+          "FileSource": "s3://default_bucket/r1/data/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.h5",
+          "PreloadFilePath": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.h5",
+          "PreloadFileCreateUser": "somebody@acme.org",
+          "PreloadFileCreateDate": "2024-11-25T11:46:20.163Z",
+          "PreloadFileModifyUser": "somebody.else@acme.org",
+          "PreloadFileModifyDate": "2024-11-25T17:20:05.356Z",
+          "Name": "NT66_AGG_AUSTRALIA.h5",
+          "FileSize": "83296",
+          "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fx-hdf5:",
+          "Checksum": "6be6d8a6f309135fd3be8747a08dee25",
+          "ChecksumAlgorithm": "MD5"
+        }
+      ]
+    }
+  }
+}
+```
+</details>
+
+<details>
+
+<summary>3.1 work-product-component--ColumnBasedTable referring to dataset--FileCollection.EPC</summary>
+
+<OsduImportJSON>[Full work-product-component--ColumnBasedTable record](./work-product-component/wpc--ColumnBasedTable-EPC-NT66-AGG-AUSTRALIA.json#only.data.Name|Description|Datasets|MasterDataID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "NT66-AGG-AUSTRALIA, content in FileCollection.EPC",
+    "Description": "Example of a Column Based Table using potentially very large data arrays.",
+    "Datasets": [
+      "namespace:dataset--FileCollection.EPC:9c8a3989-9dea-490f-b05c-c3e504efeff4:"
+    ],
+    "MasterDataID": "namespace:master-data--GravityMagneticAcquisitionSurvey:Falcon-FAS1663:"
+  }
+}
+```
+</details>
+
+---
+
+[Back to TOC](#TOC)
+
+### 3.2 OSDU File.TabularData, JSON Content
 
 ![Tabular Data](./illustrations/wpc-cbt-File.TabularData-JSON.drawio.png)
 
@@ -678,25 +759,14 @@ including `NaN`, `+Infinity`, `-Infinity`. The arrays are defined via
 This simplification avoids the use of the separate `UndefinedValueRows[]` as in
 work-product-component--ColumnBasedTable.
 
----
-
-[Back to TOC](#TOC)
-
-#### Worked Example for content--ColumnBasedTable Usage
+#### content--ColumnBasedTable Usage
 
 Similar to [2. Size-Unlimited, Structured Raw Data](#2-size-unlimited-structured-raw-data) above, platform generated
-content can also be persisted in JSON datasets following OSDU schemas.
-
-
----
-
-[Back to TOC](#TOC)
-
-# Example Content
+content can also be persisted in JSON datasets following OSDU schemas, in this case [content--ColumnBasedTable](../../../../E-R/content/ColumnBasedTable.1.0.0.md).
 
 <details>
 
-<summary>Column Metadata, 37 Columns </summary>
+<summary>3.2 content--ColumnBasedTable Column Metadata, 37 Columns </summary>
 
 <OsduImportJSON>[Full ColumnBasedTable content record](./content/content--ColumnBasedTable.json#only.SchemaKind|ColumnBasedTableType|Columns)</OsduImportJSON>
 
@@ -963,7 +1033,7 @@ content can also be persisted in JSON datasets following OSDU schemas.
 
 <details>
 
-<summary>ColumnValues, showing only array column index 10 with 5 absent numbers</summary>
+<summary>3.2 content--ColumnBasedTable ColumnValues,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;showing only array column index 10 with 5 absent numbers</summary>
 
 <OsduImportJSON>[Full ColumnBasedTable content record](./content/content--ColumnBasedTable.json#only.ColumnSize|ColumnsOfValues[10])</OsduImportJSON>
 
@@ -1010,6 +1080,72 @@ content can also be persisted in JSON datasets following OSDU schemas.
       ]
     }
   ]
+}
+```
+</details>
+
+<details>
+
+<summary>3.2 File.TabularData referring to JSON dataset</summary>
+
+<OsduImportJSON>[Full File.TabularData record](./dataset/File.TabularData.JSON-NT66-AGG.json#only.data.Name|Description|DatasetProperties)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "NT66-AGG-Data",
+    "Description": "As originally delivered by GeoSiris.",
+    "DatasetProperties": {
+      "EPCFile": {
+        "FileSource": "s3://default_bucket/r1/data/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.epc",
+        "PreloadFilePath": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.epc",
+        "PreloadFileCreateUser": "somebody@acme.org",
+        "PreloadFileCreateDate": "2024-11-25T11:46:20.163Z",
+        "PreloadFileModifyUser": "somebody.else@acme.org",
+        "PreloadFileModifyDate": "2024-11-25T17:20:05.356Z",
+        "Name": "1000.witsml",
+        "FileSize": "3795",
+        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fx-epc%2Bzip:",
+        "Checksum": "d4846a3b0b4d06b72508b7a31f0aff46",
+        "ChecksumAlgorithm": "MD5"
+      },
+      "EPCExternalParts": [
+        {
+          "FileSource": "s3://default_bucket/r1/data/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.h5",
+          "PreloadFilePath": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.h5",
+          "PreloadFileCreateUser": "somebody@acme.org",
+          "PreloadFileCreateDate": "2024-11-25T11:46:20.163Z",
+          "PreloadFileModifyUser": "somebody.else@acme.org",
+          "PreloadFileModifyDate": "2024-11-25T17:20:05.356Z",
+          "Name": "NT66_AGG_AUSTRALIA.h5",
+          "FileSize": "83296",
+          "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fx-hdf5:",
+          "Checksum": "6be6d8a6f309135fd3be8747a08dee25",
+          "ChecksumAlgorithm": "MD5"
+        }
+      ]
+    }
+  }
+}
+```
+</details>
+
+<details>
+
+<summary>3.2 work-product-component--ColumnBasedTable referring to dataset--File.TabularData above</summary>
+
+<OsduImportJSON>[Full work-product-component--ColumnBasedTable record](./work-product-component/wpc--ColumnBasedTable-EPC-NT66-AGG-AUSTRALIA.json#only.data.Name|Description|Datasets|MasterDataID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "NT66-AGG-AUSTRALIA, content in FileCollection.EPC",
+    "Description": "Example of a Column Based Table using potentially very large data arrays.",
+    "Datasets": [
+      "namespace:dataset--FileCollection.EPC:9c8a3989-9dea-490f-b05c-c3e504efeff4:"
+    ],
+    "MasterDataID": "namespace:master-data--GravityMagneticAcquisitionSurvey:Falcon-FAS1663:"
+  }
 }
 ```
 </details>
