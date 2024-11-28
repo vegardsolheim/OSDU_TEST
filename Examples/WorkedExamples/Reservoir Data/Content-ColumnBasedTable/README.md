@@ -18,6 +18,17 @@ Common for all variants is the complete metadata definition in the `data` block 
   * via `MasterDataID` to projects or surveys or
   * via `WorkProductComponentID` to other work-product-components, e.g., Activity records.
 
+There are significant differences in the way **_content_** is associated. Variants are explored in the following 
+diagram, all of them using work-product-component--ColumnBasedTable as 'catalog' record type:
+
+![Tabular Data](./illustrations/wpc-cbt-File.TabularData.drawio.png)
+
+The different variants are presented as worked example in the following chapters.
+
+---
+
+[Back to TOC](#TOC)
+
 ## 1. Small Look-up Tables
 
 ![Tabular Data](./illustrations/wpc-cbt-embedded.drawio.png)
