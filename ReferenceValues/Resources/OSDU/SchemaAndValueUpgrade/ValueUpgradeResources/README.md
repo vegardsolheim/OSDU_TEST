@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 42 reference-value lists provide migration configurations:
+In total 43 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -25,6 +25,7 @@ In total 42 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--ProspectType](Configurations/ProspectType.json) | 2 |
 | [osdu:wks:reference-data--QualityDataRule](Configurations/QualityDataRule.json) | 23 |
 | [osdu:wks:reference-data--QuantitativeAccuracyBand](Configurations/QuantitativeAccuracyBand.json) | 12 |
+| [osdu:wks:reference-data--ReservoirStatusType](Configurations/ReservoirStatusType.json) | 4 |
 | [osdu:wks:reference-data--ReservoirType](Configurations/ReservoirType.json) | 1 |
 | [osdu:wks:reference-data--ResourceCurationStatus](Configurations/ResourceCurationStatus.json) | 3 |
 | [osdu:wks:reference-data--ResourceLifecycleStatus](Configurations/ResourceLifecycleStatus.json) | 5 |

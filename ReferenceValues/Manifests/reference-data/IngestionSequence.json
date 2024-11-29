@@ -1701,7 +1701,7 @@
     "kind": "reference-data--ReservoirStatusType:1.0.1",
     "Key": "ReservoirStatusType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/ReservoirStatusType.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2024-11-07T13:05:52+00:00"
   },
   {
     "kind": "reference-data--ReservoirTrappingMechanismType:1.0.0",

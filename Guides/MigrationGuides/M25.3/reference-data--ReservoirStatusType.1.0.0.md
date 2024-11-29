@@ -21,7 +21,13 @@ Changes between [osdu:wks:reference-data--ReservoirStatusType:1.0.0](../../../E-
 
 # Reference Data Changes
 
-**_No Reference Value Changes._**
+| `id` | Name | Description | Change Notes |
+| ----- | ----- | ----- | ----- |
+| partition-id:reference-data--ReservoirStatusType:Abandoned | Abandoned | DEPRECATED: Please use Code="ReservoirLifeCycleStatus:Abandoned" with Name="Abandoned" instead. The Reservoir has been abandoned | **DEPRECATED, superseded by Code: ReservoirLifeCycleStatus:Abandoned**<br>Changes in InactiveIndicator, Description |
+| partition-id:reference-data--ReservoirStatusType:Active | Active | DEPRECATED: Please use AbstractGenericReservoirUnit.data.IsActiveCondition boolean property instead; The Reservoir is Active | **DEPRECATED**<br>Changes in InactiveIndicator, Description |
+| partition-id:reference-data--ReservoirStatusType:Discovery | Discovery | DEPRECATED: Please use Code="ReservoirLifeCycleStatus:Appraising" with Name="Appraising" instead. The Reservoir has been discovered | **DEPRECATED, superseded by Code: ReservoirLifeCycleStatus:Appraising**<br>Changes in InactiveIndicator, Description |
+| partition-id:reference-data--ReservoirStatusType:FirstInjection | FirstInjection | DEPRECATED: Please use Code="ReservoirLifeCycleStatus:Developing.Producing" with Name="Producing" instead. Use in combination with the property AbstractGenericReservoirUnit.data.FirstCO2StorageInjectionDate property instead; The First Injection has happened | **DEPRECATED, superseded by Code: ReservoirLifeCycleStatus:Developing.Producing**<br>Changes in InactiveIndicator, Description |
+| partition-id:reference-data--ReservoirStatusType:FirstProduction | FirstProduction | DEPRECATED: Please use Code="ReservoirLifeCycleStatus:Developing.Producing" with Name="Producing" instead. Use in combination with the property AbstractGenericReservoirUnit.data.FirstProductionDate; The First Production has happened | **DEPRECATED, superseded by Code: ReservoirLifeCycleStatus:Developing.Producing**<br>Changes in InactiveIndicator, Description |
 
 # Value Spreadsheet and Manifest
 
