@@ -6,7 +6,7 @@
 
 Changes between [osdu:wks:AbstractGenericReservoirUnit:1.1.0](../../../E-R/abstract/AbstractGenericReservoirUnit.1.1.0.md) and [osdu:wks:AbstractGenericReservoirUnit:2.0.0](../../../E-R/abstract/AbstractGenericReservoirUnit.2.0.0.md) are listed below.
 
-[//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): No"
+[//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): Yes"
 [//]: # "Please do not add any comments below this line. The following lines are auto-generated."
 
 # Schema Changes
