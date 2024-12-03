@@ -761,11 +761,11 @@ the [column metadata](../../../../E-R/abstract/AbstractReferencePropertyType.1.2
 the [work-product-component--ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.3.0.md) but
 simplifies the `ColumnValues[]` to allow embedded absent array values (`null`) and IEEE floating point numbers
 including `NaN`, `+Infinity`, `-Infinity`. The arrays are defined via
-1. [AbstractBooleanArray:1.0.0](../../../../Authoring/abstract/AbstractBooleanArray.1.0.0.json)
-2. [AbstractIntegerArray:1.0.0](../../../../Authoring/abstract/AbstractIntegerArray.1.0.0.json)
-3. [AbstractNumberArray:1.0.0](../../../../Authoring/abstract/AbstractNumberArray.1.0.0.json)
-4. [AbstractStringArray:1.0.0](../../../../Authoring/abstract/AbstractStringArray.1.0.0.json)
-5. and all array definitions combined [AbstractColumnValues:1.0.0](../../../../Authoring/abstract/AbstractColumnValues.1.0.0.json)
+1. [AbstractBooleanArray:1.0.0](../../../../E-R/abstract/AbstractBooleanArray.1.0.0.md)
+2. [AbstractIntegerArray:1.0.0](../../../../E-R/abstract/AbstractIntegerArray.1.0.0.md)
+3. [AbstractNumberArray:1.0.0](../../../../E-R/abstract/AbstractNumberArray.1.0.0.md)
+4. [AbstractStringArray:1.0.0](../../../../E-R/abstract/AbstractStringArray.1.0.0.md)
+5. and all array definitions combined [AbstractColumnValues:1.0.0](../../../../E-R/abstract/AbstractColumnValues.1.0.0.md)
 
 This simplification avoids the use of the separate `UndefinedValueRows[]` as in
 work-product-component--ColumnBasedTable.
@@ -1326,21 +1326,21 @@ These arrays are finally combined into the well-known ColumnValues array:
 ##### content--ColumnBasedTable Schemas
 
 ###### 1. Array Types
-   1. [AbstractBooleanArray.1.0.0.json](../../../../Authoring/abstract/AbstractBooleanArray.1.0.0.json)
-   2. [AbstractIntegerArray.1.0.0.json](../../../../Authoring/abstract/AbstractIntegerArray.1.0.0.json)
-   3. [AbstractNumberArray.1.0.0.json](../../../../Authoring/abstract/AbstractNumberArray.1.0.0.json)
-   4. [AbstractStringArray.1.0.0.json](../../../../Authoring/abstract/AbstractStringArray.1.0.0.json)
+   1. [AbstractBooleanArray](../../../../E-R/abstract/AbstractBooleanArray.1.0.0.md)
+   2. [AbstractIntegerArray](../../../../E-R/abstract/AbstractIntegerArray.1.0.0.md)
+   3. [AbstractNumberArray](../../../../E-R/abstract/AbstractNumberArray.1.0.0.md)
+   4. [AbstractStringArray](../../../../E-R/abstract/AbstractStringArray.1.0.0.md)
 ###### 2. Arrays combined
-   1. [AbstractColumnValues.1.0.0.json](../../../../Authoring/abstract/AbstractColumnValues.1.0.0.json)
+   1. [AbstractColumnValues](../../../../E-R/abstract/AbstractColumnValues.1.0.0.md)
 ###### 3. Final content schema
-   1. [content--ColumnBasedTable.1.0.0.json](../../../../Authoring/content/ColumnBasedTable.1.0.0.json)
-   2. [content--ColumnBasedTable.1.0.0.xlsx](../../../../Proposals/content/ColumnBasedTable.1.0.0.xlsx)
+   1. [content--ColumnBasedTable](../../../../E-R/content/ColumnBasedTable.1.0.0.md)
+   2. [content--ColumnBasedTable Proposal](../../../../Proposals/content/ColumnBasedTable.1.0.0.xlsx)
 
 ###### 4. Existing, used OSDU schema fragments
-   1. [AbstractContent.1.0.0.json](../../../../Authoring/abstract/AbstractContent.1.0.0.json)
-   2. [AbstractFacet.1.0.0.json](../../../../Authoring/abstract/AbstractFacet.1.0.0.json)
-   3. [AbstractPropertyType.1.0.0.json](../../../../Authoring/abstract/AbstractPropertyType.1.0.0.json)
-   4. [AbstractReferencePropertyType.1.2.0.json](../../../../Authoring/abstract/AbstractReferencePropertyType.1.2.0.json)
+   1. [AbstractContent](../../../../E-R/abstract/AbstractContent.1.0.0.md)
+   2. [AbstractFacet](../../../../E-R/abstract/AbstractFacet.1.0.0.md)
+   3. [AbstractPropertyType](../../../../E-R/abstract/AbstractPropertyType.1.0.0.md)
+   4. [AbstractReferencePropertyType](../../../../E-R/abstract/AbstractReferencePropertyType.1.2.0.md)
 
 ---
 

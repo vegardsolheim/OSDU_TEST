@@ -12,6 +12,7 @@ A schema fragment for an array of floating point numbers (IEEE 754 compatible, s
 * Link to &rarr; [Authoring Schema AbstractNumberArray.1.0.0.json](../../Authoring/abstract/AbstractNumberArray.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractNumberArray.1.0.0.json](../../Generated/abstract/AbstractNumberArray.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractNumberArray.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractNumberArray.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

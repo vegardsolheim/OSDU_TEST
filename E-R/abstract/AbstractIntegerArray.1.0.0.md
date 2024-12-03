@@ -12,6 +12,7 @@ A schema fragment for an array of nullable integers, i.e., elements of type null
 * Link to &rarr; [Authoring Schema AbstractIntegerArray.1.0.0.json](../../Authoring/abstract/AbstractIntegerArray.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractIntegerArray.1.0.0.json](../../Generated/abstract/AbstractIntegerArray.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractIntegerArray.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractIntegerArray.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

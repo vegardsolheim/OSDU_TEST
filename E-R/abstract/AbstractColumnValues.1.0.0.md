@@ -12,6 +12,7 @@ A single array of values. Array values have to be nullable, i.e., support null a
 * Link to &rarr; [Authoring Schema AbstractColumnValues.1.0.0.json](../../Authoring/abstract/AbstractColumnValues.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractColumnValues.1.0.0.json](../../Generated/abstract/AbstractColumnValues.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractColumnValues.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractColumnValues.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -13,6 +13,7 @@ A nested object holding the relationship to a PropertyType by id (uuid) and a de
 * Link to &rarr; [Authoring Schema AbstractPropertyType.1.0.0.json](../../Authoring/abstract/AbstractPropertyType.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractPropertyType.1.0.0.json](../../Generated/abstract/AbstractPropertyType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractPropertyType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractPropertyType.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -12,6 +12,7 @@ A schema fragment for an array of nullable strings, i.e., elements of type null 
 * Link to &rarr; [Authoring Schema AbstractStringArray.1.0.0.json](../../Authoring/abstract/AbstractStringArray.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractStringArray.1.0.0.json](../../Generated/abstract/AbstractStringArray.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractStringArray.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractStringArray.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

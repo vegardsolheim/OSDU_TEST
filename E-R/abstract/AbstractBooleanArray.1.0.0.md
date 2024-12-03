@@ -12,6 +12,7 @@ A schema fragment for an array of nullable boolean (tri-state), i.e., elements o
 * Link to &rarr; [Authoring Schema AbstractBooleanArray.1.0.0.json](../../Authoring/abstract/AbstractBooleanArray.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractBooleanArray.1.0.0.json](../../Generated/abstract/AbstractBooleanArray.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractBooleanArray.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractBooleanArray.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -17,6 +17,7 @@ FacetRole: Additional context about the nature of a property type. The purpose o
 * Link to &rarr; [Authoring Schema AbstractFacet.1.0.0.json](../../Authoring/abstract/AbstractFacet.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacet.1.0.0.json](../../Generated/abstract/AbstractFacet.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractFacet.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/abstract/AbstractFacet.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Tabular Data](../../Examples/WorkedExamples/Reservoir%20Data/Content-ColumnBasedTable/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
