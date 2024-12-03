@@ -1149,3 +1149,200 @@ content can also be persisted in JSON datasets following OSDU schemas, in this c
 ---
 
 [Back to TOC](#TOC)
+
+#### Characteristics of the Content Schema
+
+The content variant of the 
+[work-product-component--ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.3.0.md)
+tries to resolve a few problems with the 'catalog schema version':
+
+##### 1. Simplify Absent Values
+
+The [ColumnsValues](../../../../Authoring/work-product-component/ColumnBasedTable.1.3.0.json#L61)
+are defined as arrays of simple types, not permitting `null`. 
+
+JSON parsers are generally handling the null and modern languages support nullable types. 
+
+For the content schema, schema fragments are created, which use the `anyOf` keyword, e.g. for Strings: 
+
+```json
+{
+  "Strings": {
+    "type": "array",
+    "title": "Nullable Strings",
+    "description": "An array of strings, supporting also absent values as null (nullable strings).",
+    "items": {
+      "anyOf": [
+        {
+          "type": "string",
+          "title": "String Value",
+          "description": "A valid string value."
+        },
+        {
+          "type": "null",
+          "title": "Absent String Value",
+          "description": "The value null represents an absent value in the Strings array."
+        }
+      ]
+    }
+  }
+}
+```
+
+In the existing schema definitions, the array is simply:
+
+```json
+{
+  "StringColumn": {
+    "type": "array",
+    "title": "String Column",
+    "description": "A column of only string values",
+    "items": {
+      "type": "string"
+    }
+  }
+}
+```
+This does not permit `null` values.
+
+In the catalog schema absent values are defined via indices in a parallel array, see 
+[schema for work-product-component--ColumnBasedTable](../../../../Authoring/work-product-component/ColumnBasedTable.1.3.0.json#L133-147).
+This is complicated to create and consume correctly.
+
+---
+
+[Back to TOC](#TOC)
+
+##### 2. Support IEEE NaN and +Infinity/-Infinity
+
+JSON doesn't support IEEE 754 compatible number representation. JSON does however support a mix of types in arrays. This is already exploited in [1. Simplify Absent Values above](#1-simplify-absent-values).
+
+Som JSON parsers already support the use of strings for NaN, +Infinity and -Infinity. 
+
+```json
+{
+  "Floats": {
+    "type": "array",
+    "title": "Floating Point Numbers",
+    "description": "An array of IEEE 754 floating point numbers, supporting also absent (nullable floating point numbers).",
+    "items": {
+      "anyOf": [
+        {
+          "type": "number",
+          "title": "Float Value",
+          "description": "A valid JSON floating point number."
+        },
+        {
+          "type": "string",
+          "enum": [
+            "NaN",
+            "+Infinity",
+            "-Infinity"
+          ],
+          "title": "IEEE 754 Exceptions",
+          "description": "The placeholders for NaN, +Infinity and -Infinity since JSON does not support specific symbols for those."
+        },
+        {
+          "type": "null",
+          "title": "Absent Float Value",
+          "description": "The value null represents an absent value in the Floats array."
+        }
+      ]
+    }
+  }
+}
+```
+
+---
+
+[Back to TOC](#TOC)
+
+##### 3. Solid Value Type to Column Binding
+
+This is achieved with a `ValueType` enumeration, which is a required property and contains ony a single `enum` value.
+This tag can be used to validate the array content against the specific type. Here the example for the number array.
+
+```json
+{
+  "ValueType": {
+    "type": "string",
+    "enum": [
+      "NullableFloatArray"
+    ],
+    "description": "The type discriminator in the AbstractColumnValues structure.",
+    "default": "NullableFloatArray"
+  }
+}
+```
+
+---
+
+[Back to TOC](#TOC)
+
+##### 4. Typed arrays in ColumnValues 
+
+We get away with only four types of columnar arrays (instead of 5 before, one being the UndefinedValues):
+
+```json
+{
+  "oneOf": [
+    {
+      "$ref": "AbstractNumberArray.1.0.0.json"
+    },
+    {
+      "$ref": "AbstractStringArray.1.0.0.json"
+    },
+    {
+      "$ref": "AbstractBooleanArray.1.0.0.json"
+    },
+    {
+      "$ref": "AbstractIntegerArray.1.0.0.json"
+    }
+  ]
+}
+```
+
+These arrays are finally combined into the well-known ColumnValues array:
+
+##### 5. ColumnValues Array
+
+```json
+{
+  "ColumnsOfValues": {
+    "type": "array",
+    "title": "Columns of Values",
+    "description": "An array of columns with homogeneous, nullable value types.",
+    "items": {
+      "$ref": "../abstract/AbstractColumnValues.1.0.0.json"
+    }
+  }
+}
+```
+
+---
+
+[Back to TOC](#TOC)
+
+##### content--ColumnBasedTable Schemas
+
+###### 1. Array Types
+   1. [AbstractBooleanArray.1.0.0.json](../../../../Authoring/abstract/AbstractBooleanArray.1.0.0.json)
+   2. [AbstractIntegerArray.1.0.0.json](../../../../Authoring/abstract/AbstractIntegerArray.1.0.0.json)
+   3. [AbstractNumberArray.1.0.0.json](../../../../Authoring/abstract/AbstractNumberArray.1.0.0.json)
+   4. [AbstractStringArray.1.0.0.json](../../../../Authoring/abstract/AbstractStringArray.1.0.0.json)
+###### 2. Arrays combined
+   1. [AbstractColumnValues.1.0.0.json](../../../../Authoring/abstract/AbstractColumnValues.1.0.0.json)
+###### 3. Final content schema
+   1. [content--ColumnBasedTable.1.0.0.json](../../../../Authoring/content/ColumnBasedTable.1.0.0.json)
+   2. [content--ColumnBasedTable.1.0.0.xlsx](../../../../Proposals/content/ColumnBasedTable.1.0.0.xlsx)
+
+###### 4. Existing, used OSDU schema fragments
+   1. [AbstractContent.1.0.0.json](../../../../Authoring/abstract/AbstractContent.1.0.0.json)
+   2. [AbstractFacet.1.0.0.json](../../../../Authoring/abstract/AbstractFacet.1.0.0.json)
+   3. [AbstractPropertyType.1.0.0.json](../../../../Authoring/abstract/AbstractPropertyType.1.0.0.json)
+   4. [AbstractReferencePropertyType.1.2.0.json](../../../../Authoring/abstract/AbstractReferencePropertyType.1.2.0.json)
+
+---
+
+[Back to TOC](#TOC)
+
