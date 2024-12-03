@@ -16,13 +16,13 @@ Changes between [osdu:wks:AbstractGenericReservoirUnit:1.1.0](../../../E-R/abstr
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
-|ReservoirUnitPressureDatumTVDSS|number|Reservoir Unit Pressure Datum True Vertical Depth Subsea|This is the true vertical depth of the permanent reservoir unit datum used for pressure. This is measured vertically downwards from mean sea level.|**_Breaking Change: REMOVED_**|
-|_Status[]_|_object_|_Status_|_Array of Historical Status of a production model element as exploration, appraisal and development. The operational or legal status of the reservoir. Fragment Description: The operational or legal status of the reservoir_|**_Breaking Change: REMOVED_**|
+|ReservoirUnitPressureDatumTVDSS|number|Reservoir Unit Pressure Datum True Vertical Depth Subsea|This is the true vertical depth of the permanent reservoir unit datum used for pressure. This is measured vertically downwards from mean sea level.|**_Breaking Change: REMOVED_** <br>Use ReservoirUnitPressureDatumTVD instead, plus if needed, VerticalCRSID and VerticalDatumOffsetToMeanSeaLevel.|
+|_Status[]_|_object_|_Status_|_Array of Historical Status of a production model element as exploration, appraisal and development. The operational or legal status of the reservoir. Fragment Description: The operational or legal status of the reservoir_|**_Breaking Change: REMOVED_** <br>Use ReservoirLifeCycleStatuses[] instead.|
 |Status[].StatusTypeID<br> &rarr; [ReservoirStatusType](../../../E-R/reference-data/ReservoirStatusType.1.0.1.md)|string|Status Type Identifier|Status description, e.g., Discovery, FirstProduction, Active, FirstInjection, Abandonned.|**_Breaking Change: REMOVED_**|
 |Status[].StatusDate|string|Status Date|Date of a status change|**_Breaking Change: REMOVED_**|
 |Status[].EffectiveDateTime|string|Effective Date Time|The date and time at which the reservoir status type becomes effective.|**_Breaking Change: REMOVED_**|
 |Status[].TerminationDateTime|string|Termination Date Time|The date and time at which the reservoir status type is no longer in effect.|**_Breaking Change: REMOVED_**|
-|_CurrentStatus_|_object_|_Current Status_|_Currently active Status of a production model element as exploration, appraisal and development. The operational or legal status of the reservoir._|**_Breaking Change: REMOVED_**|
+|_CurrentStatus_|_object_|_Current Status_|_Currently active Status of a production model element as exploration, appraisal and development. The operational or legal status of the reservoir._|**_Breaking Change: REMOVED_** <br> Use CurrentLifeCycleStatusID and/or IsActiveCondition instead.|
 |CurrentStatus.StatusTypeID<br> &rarr; [ReservoirStatusType](../../../E-R/reference-data/ReservoirStatusType.1.0.1.md)|string|Status Type Identifier|Status description, e.g., Discovery, FirstProduction, Active, FirstInjection, Abandonned.|**_Breaking Change: REMOVED_**|
 |CurrentStatus.StatusDate|string|Status Date|Date of a status change|**_Breaking Change: REMOVED_**|
 |CurrentStatus.EffectiveDateTime|string|Effective Date Time|The date and time at which the reservoir status type becomes effective.|**_Breaking Change: REMOVED_**|

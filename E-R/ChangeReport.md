@@ -2214,10 +2214,16 @@ Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-20
 Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-2024-11-15.md).
 
 1. **Subsurface**
-    1. **Reservoir**<br>
+    1. **Reservoir Management**<br>
        Major revisions of master-data--Reservoir and master-data--ReservoirSegment:
-        1. New major version AbstractGenericReservoirUnit:2.0.0 with enhanced lifecycle status capture, including
-           recording of changes over time as well as explicit vertical datums for depth values.<br> The detailed list of
+        1. New major version AbstractGenericReservoirUnit:2.0.0, including:
+            * Refining the concept of reservoir status (to ReservoirLifeCycleStatus & IsActiveCondition) along with its reference values (deprecating old, adding new)
+            * Better capturing current status (deprecating old, adding new)
+            * Better capturing the Vertical CRS for relevant reservoir depths
+            * Moving certain attributes to this abstract schema fragment for re-use by both Reservoir and ReservoirSegment
+            <br>
+            Considerable documentation is in [Production Issue 2](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/production/docs/-/issues/2) and in the [Worked Examples](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/Examples/WorkedExamples/ReservoirManagement).
+           <br> The detailed list of
            removed and added properties is presented 
            [here for **AbstractGenericReservoirUnit:2.0.0**](../Guides/MigrationGuides/M25.3/abstract--AbstractGenericReservoirUnit.1.1.0.md), [documentation](./abstract/AbstractGenericReservoirUnit.2.0.0.md).<br>
            As a consequence the following master-data type Reservoir and ReservoirSegment are also upgraded to new major
