@@ -174,10 +174,12 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--Reservoir:1.0.0](master-data/Reservoir.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Reservoir:1.2.0](master-data/Reservoir.1.2.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--Reservoir:2.0.0](master-data/Reservoir.2.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ReservoirSegment:0.0.0](master-data/ReservoirSegment.0.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ReservoirSegment:1.0.0](master-data/ReservoirSegment.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ReservoirSegment:1.1.0](master-data/ReservoirSegment.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ReservoirSegment:1.2.0](master-data/ReservoirSegment.1.2.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--ReservoirSegment:2.0.0](master-data/ReservoirSegment.2.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Rig:1.0.0](master-data/Rig.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--Rig:1.1.0](master-data/Rig.1.1.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--Rig:1.2.0](master-data/Rig.1.2.0.md) |  data.SpatialLocation | data.FacilityName | |
@@ -598,9 +600,11 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--ReservoirDriveMechanismType:1.0.0](reference-data/ReservoirDriveMechanismType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReservoirEstimatedVolumePropertyType:1.0.0](reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0](reference-data/ReservoirEstimatedVolumeType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--ReservoirLifeCycleStatus:1.0.0](reference-data/ReservoirLifeCycleStatus.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReservoirSegmentType:1.0.0](reference-data/ReservoirSegmentType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReservoirSegmentType:1.0.1](reference-data/ReservoirSegmentType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReservoirStatusType:1.0.0](reference-data/ReservoirStatusType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--ReservoirStatusType:1.0.1](reference-data/ReservoirStatusType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReservoirTrappingMechanismType:1.0.0](reference-data/ReservoirTrappingMechanismType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReservoirType:1.0.0](reference-data/ReservoirType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ReservoirType:1.0.1](reference-data/ReservoirType.1.0.1.md) |  - | data.Name | No location defined in schema|

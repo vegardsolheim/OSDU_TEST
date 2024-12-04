@@ -2212,3 +2212,27 @@ Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-20
 # Milestone M25.3 Tag v0.28.3
 
 Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-2024-11-15.md).
+
+1. **Subsurface**
+    1. **Reservoir Management**<br>
+       Major revisions of master-data--Reservoir and master-data--ReservoirSegment:
+        1. New major version AbstractGenericReservoirUnit:2.0.0, including:
+            * Refining the concept of reservoir status (to ReservoirLifeCycleStatus & IsActiveCondition) along with its reference values (deprecating old, adding new)
+            * Better capturing current status (deprecating old, adding new)
+            * Better capturing the Vertical CRS for relevant reservoir depths
+            * Moving certain attributes to this abstract schema fragment for re-use by both Reservoir and ReservoirSegment
+            <br>
+            Considerable documentation is in [Production Issue 2](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/production/docs/-/issues/2) and in the [Worked Examples](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/Examples/WorkedExamples/ReservoirManagement).
+           <br> The detailed list of
+           removed and added properties is presented 
+           [here for **AbstractGenericReservoirUnit:2.0.0**](../Guides/MigrationGuides/M25.3/abstract--AbstractGenericReservoirUnit.1.1.0.md), [documentation](./abstract/AbstractGenericReservoirUnit.2.0.0.md).<br>
+           As a consequence the following master-data type Reservoir and ReservoirSegment are also upgraded to new major
+           version 2.0.0:
+        2. Detailed changes for 
+           [**master-data--Reservoir:2.0.0**](../Guides/MigrationGuides/M25.3/master-data--Reservoir.1.2.0.md), [documentation](./master-data/Reservoir.2.0.0.md).
+        3. Detailed changes for 
+           [**master-data--ReservoirSegment:2.0.0**](../Guides/MigrationGuides/M25.3/master-data--ReservoirSegment.1.2.0.md), [documentation](./master-data/ReservoirSegment.2.0.0.md).
+        4. Reference values for ReservoirStatus are superseded by a new reference value list 
+           [**reference-data--ReservoirLifeCycleStatus:1.0.0**](./reference-data/ReservoirLifeCycleStatus.1.0.0.md),
+           migration instructions for the
+           deprecated [ReservoirStatusType:1.0.0 here](../Guides/MigrationGuides/M25.3/reference-data--ReservoirStatusType.1.0.0.md)

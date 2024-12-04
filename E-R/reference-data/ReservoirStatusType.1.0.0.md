@@ -12,6 +12,8 @@ List of reservoir status values, describing past and current state of the reserv
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Reference value workbook [ReservoirStatusType.1.xlsx](../../ReferenceValues/Published/ReservoirStatusType.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--ReservoirStatusType:1.0.1`](ReservoirStatusType.1.0.1.md)
+* **Migration Guide (M25.3)** [`osdu:wks:reference-data--ReservoirStatusType:1.0.0` &rarr; `osdu:wks:reference-data--ReservoirStatusType:1.0.1`](../../Guides/MigrationGuides/M25.3/reference-data--ReservoirStatusType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-ReservoirStatusType.1.0.0.xlsx](../../Proposals/reference-data/schema-ReservoirStatusType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema ReservoirStatusType.1.0.0.json](../../Authoring/reference-data/ReservoirStatusType.1.0.0.json)
 * Link to &rarr; [Generated Schema ReservoirStatusType.1.0.0.json](../../Generated/reference-data/ReservoirStatusType.1.0.0.json)
@@ -141,6 +143,7 @@ List of reservoir status values, describing past and current state of the reserv
 
 # Reference Values for ReservoirStatusType
 
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--ReservoirStatusType:1.0.1`.
 * Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.

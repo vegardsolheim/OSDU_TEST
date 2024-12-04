@@ -2265,7 +2265,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Reservoir"></a>
 * **Reservoir**<br>
   (OSDU entity type **Reservoir** in group-type master-data) Description: _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Reservoir](../../E-R/master-data/Reservoir.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Reservoir](../../E-R/master-data/Reservoir.2.0.0.md)
 <a name="Reservoir-Compartment-Interpretation"></a>
 * **Reservoir Compartment Interpretation**<br>
   (OSDU entity type **ReservoirCompartmentInterpretation** in group-type work-product-component) Description: _A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments._<br>
@@ -2286,6 +2286,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Reservoir Estimated Volumes**<br>
   (OSDU entity type **ReservoirEstimatedVolumes** in group-type work-product-component) Description: _Details on hydrocarbons estimated in place or estimated ultimate technical recoverables at some reservoir entity level. The scope is given by the related ParentObjectID, which is either a Field, Reservoir or ReservoirSegment._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--ReservoirEstimatedVolumes](../../E-R/work-product-component/ReservoirEstimatedVolumes.1.1.0.md)
+<a name="Reservoir-Life-Cycle-Status"></a>
+* **Reservoir Life Cycle Status**<br>
+  (OSDU entity type **ReservoirLifeCycleStatus** in group-type reference-data) Description: _The Life Cycle Status of the Reservoir or ReservoirSegment, a concept which is typically chronological._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirLifeCycleStatus](../../E-R/reference-data/ReservoirLifeCycleStatus.1.0.0.md)
 <a name="Reservoir-Model-Scenario"></a>
 * **Reservoir Model Scenario**<br>
   (OSDU entity type **ReservoirModelScenario** in group-type work-product-component) Description: _Represents a comprehensive set of objects – aiming to represent a specific model hypothesis from a real studied reservoir context_<br>
@@ -2294,11 +2298,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Reservoir Segment**<br>
   (OSDU entity type **ReservoirSegment** in group-type master-data) Description: _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.<br>
   A comprehensive set of Segments can be built with a PersistedCollection._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ReservoirSegment](../../E-R/master-data/ReservoirSegment.1.2.0.md)
-<a name="Reservoir-Status-Type"></a>
-* **Reservoir Status Type**<br>
-  (OSDU entity type **ReservoirStatusType** in group-type reference-data) Description: _List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection)._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--ReservoirStatusType](../../E-R/reference-data/ReservoirStatusType.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ReservoirSegment](../../E-R/master-data/ReservoirSegment.2.0.0.md)
 <a name="Reservoir-Trapping-Mechanism-Type"></a>
 * **Reservoir Trapping Mechanism Type**<br>
   (OSDU entity type **ReservoirTrappingMechanismType** in group-type reference-data) Description: _A reservoir trapping mechanism refers to the geological processes and conditions that lead to the retention of hydrocarbons (oil and gas) within a subsurface reservoir. The presence of an effective trapping mechanism enhances the chances of discovering and exploiting economically viable hydrocarbon reserves._<br>

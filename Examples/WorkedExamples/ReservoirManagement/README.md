@@ -6,7 +6,9 @@
 
 ## Overview
 
-![OverviewER.png](Illustrations/OverviewER.png)
+_Updates Nov. 2024, with Reservoir, ReservoirSegment v. 2.0.0:_
+
+![OverviewER.png](Illustrations/ReservoirManagement-OverviewER.drawio.png)
 
 * [`master-data--Reservoir`](../../../E-R/master-data/Reservoir.1.2.0.md)
   and/or [`master-data--ReservoirSegment`](../../../E-R/master-data/ReservoirSegment.1.2.0.md) are referred to by the
@@ -301,5 +303,21 @@ CSV file or spreadsheet associated via `data.Datasets[]`. Then the `data.Volumes
 association between `data.Volumes[].Columns[]` definitions and dataset columns.
 
 ---
+
+## Reservoir Life Cycle Status
+
+* An array of `LifeCycleStatuses` can be captured, with effective and termination dates, to easily see the historical progress of these statuses.
+* For ease of discovery, `CurrentLifeCycleStatus` is an additional, denormalized, property. (This follows a pattern established elsewhere in the OSDU Data Model for operators in AbstractFacilityOperators.)
+
+![ReservoirLifeCycle.png](Illustrations/ReservoirManagement-ReservoirLifeCycle.drawio.png)
+
+## Reservoir TVD Measurements
+
+`Reservoir` and `ReservoirSegment` both have the ability to capture certain TVD measurements (via `AbstractGenericReservoirUnit`).
+
+The "zero depth point" of these TVD measurements is captured by `data.VerticalCRSID`. In the case that the selected VerticalCRS is _not_ Mean Sea Level (MSL) (such as a regional or custom Vertical CRS), `data.VerticalDatumOffsetToMeanSeaLevel` can be used to easily reference the data back to MSL if needed for broad analytics or for data exchange.
+
+![ReservoirTVDs.png](Illustrations/ReservoirManagement-TVDs.drawio.png)
+
 
 [Back to TOC](#TOC)

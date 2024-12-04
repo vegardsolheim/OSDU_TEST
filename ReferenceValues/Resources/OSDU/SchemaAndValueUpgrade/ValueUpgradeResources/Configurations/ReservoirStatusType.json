@@ -1,0 +1,18 @@
+{
+  "{{NAMESPACE}}:reference-data--ReservoirStatusType:Abandoned:": {
+    "MigrateToKind": "osdu:wks:reference-data--ReservoirLifeCycleStatus:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirLifeCycleStatus:Abandoned:"
+  },
+  "{{NAMESPACE}}:reference-data--ReservoirStatusType:Discovery:": {
+    "MigrateToKind": "osdu:wks:reference-data--ReservoirLifeCycleStatus:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirLifeCycleStatus:Appraising:"
+  },
+  "{{NAMESPACE}}:reference-data--ReservoirStatusType:FirstInjection:": {
+    "MigrateToKind": "osdu:wks:reference-data--ReservoirLifeCycleStatus:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirLifeCycleStatus:Developing.Producing:"
+  },
+  "{{NAMESPACE}}:reference-data--ReservoirStatusType:FirstProduction:": {
+    "MigrateToKind": "osdu:wks:reference-data--ReservoirLifeCycleStatus:",
+    "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirLifeCycleStatus:Developing.Producing:"
+  }
+}
