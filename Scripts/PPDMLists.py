@@ -210,6 +210,8 @@ class PPDMLists(object):
                         dt = PPDMList.ppdm_time_as_utc(lup)
                         if dt > latest_update:
                             latest_update = dt
+        if not header_complete:
+            Logger.log_error_or_warning(f'Error: The required column headers in {os.path.basename(file_path)} could not be found. The PPDM list inventory could not be parsed successfully.')
         return latest_update
 
     def ppdm_workbooks(self):
