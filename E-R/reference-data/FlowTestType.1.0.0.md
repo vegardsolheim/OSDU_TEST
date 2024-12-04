@@ -11,7 +11,8 @@ The method used to produce an instance of a flow test record
 * First deployed with milestone M23.0, tag v0.26.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [FlowTestType.1.xlsx](../../ReferenceValues/Authoring/FlowTestType.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--FlowTestType:1.0.1`](FlowTestType.1.0.1.md)
+* **Migration Guide (M25.3)** [`osdu:wks:reference-data--FlowTestType:1.0.0` &rarr; `osdu:wks:reference-data--FlowTestType:1.0.1`](../../Guides/MigrationGuides/M25.3/reference-data--FlowTestType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-FlowTestType.1.0.0.xlsx](../../Proposals/reference-data/schema-FlowTestType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FlowTestType.1.0.0.json](../../Authoring/reference-data/FlowTestType.1.0.0.json)
 * Link to &rarr; [Generated Schema FlowTestType.1.0.0.json](../../Generated/reference-data/FlowTestType.1.0.0.json)
@@ -140,18 +141,28 @@ The method used to produce an instance of a flow test record
 
 # Reference Values for FlowTestType
 
-* Status: Authoring
-* Governance: OPEN
-* The table below shows all 4 values in the reference-values repository's manifest.
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--FlowTestType:1.0.1`.
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Flow Test Type**", PPDM Table Name "**R_WELL_TEST_TYPE**"
+* The table below shows all 13 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [FlowTestType](../../ReferenceValues/Manifests/reference-data/OPEN/FlowTestType.1.json).
-* Link to the reference value workbook for &rarr; [FlowTestType.1.xlsx](../../ReferenceValues/Authoring/FlowTestType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--FlowTestType:`|Code|Name|NameAlias|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|FlowTest|FlowTest|Flow Test|-|General classification of flow test not covered by any of the other specified test types.|SPE|Petrowiki|https://petrowiki.spe.org/Well_test|Workbook ReferenceValues/Authoring/FlowTestType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Injection%20flow%20test|Injection flow test|Injection flow test|-|Measures the mobility of fluids based on rate and pressure|Energistics|PRODML|2.2|Workbook ReferenceValues/Authoring/FlowTestType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Multirate%20Test|Multirate Test|Multirate Test|-|A flow test performed at varying flow rates.|SPE|Petrowiki|https://petrowiki.spe.org/Well_test|Workbook ReferenceValues/Authoring/FlowTestType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Production%20test|Production test|Production test|-|A form of drawdown test whereby the target is shut-in until pressure reaches a static level, then allowed to flow at a constant rate.|SPE|Petrowiki|https://petrowiki.spe.org/Well_test|Workbook ReferenceValues/Authoring/FlowTestType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|`id` with prefix `namespace:reference-data--FlowTestType:`|Code|Name|NameAlias|Description|AttributionPublication|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|BankersTest|BankersTest|Bankers test|-|A productivity test to demonstrate to investors there is adequate economic potential.|from https://petrowiki.spe.org/Well_test|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T15:40:06+00:00|
+|BuildupTest|BuildupTest|Buildup test|-|The well is produced at a constant flow rate until pressure is stabilized, then shut in and record the buildup in pressure over time.|from https://petrowiki.spe.org/Well_test|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T15:40:06+00:00|
+|DrawdownTest|DrawdownTest|Drawdown test|-|During production the flow rate is held approximately constant while the well pressure is measured.|from https://petrowiki.spe.org/Well_test|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T15:40:06+00:00|
+|DrillStemTest|DrillStemTest|Drill stem test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"DST",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|A flow test performed after drilling an exploration well or prior to a completion decision, using a special test assembly and the drill string as the fluid pathway.|from https://petrowiki.spe.org/Well_test|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T15:40:06+00:00|
+|FlowTest|FlowTest|Flow test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Other",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|General classification of flow test not covered by any of the specified test types.|https://petrowiki.spe.org/Well_test|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T15:40:06+00:00|
+|FormationTest|FormationTest|Formation test|-|Gathering data on a formation to measure its projected and expected productivity, usually before installing casing.|https://wiki.seg.org/wiki/Dictionary:Formation_test|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T15:40:06+00:00|
+|InitialPotentialTest|InitialPotentialTest|Initial Potential test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"IPT",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|A flow test to determine the maximum rate at which a well can produce or inject fluids when it is first completed.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T15:40:06+00:00|
+|InjectionFlowTest|InjectionFlowTest|Injection flow test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Injectivity&nbsp;test",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|Measures the mobility of injected fluids based on rate and pressure.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T15:40:06+00:00|
+|InterferenceTest|InterferenceTest|Interference test|-|A flow test involving a primary well and observation wells in a reservoir to improve estimates of directional permeability and reservoir storativity.|from https://petrowiki.spe.org/Well_test|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T15:40:06+00:00|
+|MultirateTest|MultirateTest|Multirate test|-|A flow test performed at varying flow rates, by adjusting choke sizes to determine gas well deliverability and absolute open flow potential (AOF)|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T15:40:06+00:00|
+|ProductionTest|ProductionTest|Production test|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Deliverability&nbsp;test",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|A flow test at any time during the life of a producing well to monitor reservoir performance and identify any potential problems.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T15:40:06+00:00|
+|SwabTest|SwabTest|Swab test|-|Fluid flow into the wellbore is induced by a temporary drop in pressure at the wellbore interval using a special wellbore tool.|-|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T15:40:06+00:00|
+|WirelineFormationTest|WirelineFormationTest|Wireline formation test|-|A test for pressure equilibrium conducted by a wireline device.|from https://petrowiki.spe.org/Well_test|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T15:40:06+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

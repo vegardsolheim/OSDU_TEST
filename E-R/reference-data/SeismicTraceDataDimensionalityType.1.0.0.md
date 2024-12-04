@@ -11,7 +11,8 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 * First deployed with milestone Initial R3, tag v0.5.0
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SeismicTraceDataDimensionalityType.1.xlsx](../../ReferenceValues/Published/SeismicTraceDataDimensionalityType.1.xlsx)
+* **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1`](SeismicTraceDataDimensionalityType.1.0.1.md)
+* **Migration Guide (M25.3)** [`osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1`](../../Guides/MigrationGuides/M25.3/reference-data--SeismicTraceDataDimensionalityType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicTraceDataDimensionalityType.1.0.0.json](../../Authoring/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceDataDimensionalityType.1.0.0.json](../../Generated/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicTraceDataDimensionalityType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json)
@@ -130,18 +131,19 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
 
 # Reference Values for SeismicTraceDataDimensionalityType
 
-* Status: Published
-* Governance: OPEN
+* **Note:** The example records refer to a newer schema version `osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1`.
+* Status: Published by PPDM
+* Governance: OPEN, governed by PPDM
+* This list is curated and governed by PPDM under the name(s): PPDM List Name "**Seismic Trace Data Dimensionality Type**", PPDM Table Name "**R_SEIS_DIMENSION**"
 * The table below shows all 4 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SeismicTraceDataDimensionalityType](../../ReferenceValues/Manifests/reference-data/OPEN/SeismicTraceDataDimensionalityType.1.json).
-* Link to the reference value workbook for &rarr; [SeismicTraceDataDimensionalityType.1.xlsx](../../ReferenceValues/Published/SeismicTraceDataDimensionalityType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SeismicTraceDataDimensionalityType:`|Code|Name|NameAlias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|1D|1D|1D|-|Trace dataset represents a single depth point (e.g. seismogram)|Workbook ReferenceValues/Published/SeismicTraceDataDimensionalityType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|2D|2D|2D|-|Trace dataset represents depth points along a line (e.g. section)|Workbook ReferenceValues/Published/SeismicTraceDataDimensionalityType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|3D|3D|3D|-|Trace dataset represents  depth points across a plane (e.g. volume)|Workbook ReferenceValues/Published/SeismicTraceDataDimensionalityType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|4D|4D|4D|-|Trace dataset represents depth points with time lapse|Workbook ReferenceValues/Published/SeismicTraceDataDimensionalityType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|`id` with prefix `namespace:reference-data--SeismicTraceDataDimensionalityType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|1D|1D|1D|-|1D is a basic seismic survey representing seismic amplitudes recorded at a single location over time.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T16:27:15+00:00|
+|2D|2D|2D|-|2D seismic data is essentially a collection of 1D traces recorded along a line on the Earth&#x27;s surface. It provides a cross-sectional view of the subsurface, giving insight into the layers along a specific path.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T16:27:15+00:00|
+|3D|3D|3D|-|3D seismic data involves recording traces over a grid of surface locations, producing a 3D volume of data.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T16:27:15+00:00|
+|4D|4D|4D|-|A 4D survey involves repeated acquisition of a 3D survey area to monitor changes in the subsurface over time, such as those due to production in a reservoir.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-12-04T16:27:15+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
