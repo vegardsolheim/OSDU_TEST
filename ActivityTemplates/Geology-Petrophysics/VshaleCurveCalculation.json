@@ -39,7 +39,7 @@
         "IsOutput": false,
         "Title": "WellLog containing the input Gamma Ray curve",
         "DataObjectContentType": [
-          "work-product-component--WellLog"
+          "{{NAMESPACE}}:work-product-component--WellLog"
         ],
         "MaxOccurs": 1,
         "MinOccurs": 1,
@@ -51,15 +51,39 @@
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:String:",
         "IsInput": true,
         "IsOutput": false,
-        "Title": "Input Gamma Ray Curve ID Name",
+        "Title": "Input Gamma Ray Curve ID",
         "MaxOccurs": 1,
         "MinOccurs": 1,
         "DefaultValue": {
           "Selection": "Selected by end-user",
-          "DataObjectParameter": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
+          "DataObjectParameter": "{{NAMESPACE}}:reference-data--LogCurveMainFamily:GammaRay",
           "StringParameter": "GR"
         }
       },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Minimum Percentile Distribution (Pmin) ",
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Selection": "Selected by end-user"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
+        },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Maximum Percentile Distribution (Pmax) ",
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Selection": "Selected by end-user"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
+        },
       {
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
         "IsInput": true,
