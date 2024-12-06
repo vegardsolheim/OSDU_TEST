@@ -1,5 +1,5 @@
 {
-  "id": "namespace:master-data--ActivityTemplate:VshaleCurveCalculation",
+  "id": "namespace:master-data--ActivityTemplate:GeologyPetrophysics-VshaleCalculation",
   "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
   "version": 1,
   "acl": {
@@ -28,18 +28,18 @@
   },
   "meta": [],
   "data": {
-    "Name": "Vshale curve calculation",
-    "Description": "A template for a basic volume of shale (Vshale) calculation work-step.",
+    "Name": "Vshale calculation",
+    "Description": "An activity template for a basic volume of shale (Vshale) calculation work-step.",
     "Source": "OSDU Forum",
     "VersionCreationReason": "Standardised activity template delivered by the OSDU Forum",
     "Parameters": [
       {
+        "Title": "GR WellLog Set",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
         "IsInput": true,
         "IsOutput": false,
-        "Title": "WellLog containing the input Gamma Ray curve",
         "DataObjectContentType": [
-          "{{NAMESPACE}}:work-product-component--WellLog"
+          "{{NAMESPACE}}:work-product-component--WellLog:"
         ],
         "MaxOccurs": 1,
         "MinOccurs": 1,
@@ -48,65 +48,126 @@
         }
       },
       {
+        "Title": "Curve ID",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:String:",
         "IsInput": true,
         "IsOutput": false,
-        "Title": "Input Gamma Ray Curve ID",
         "MaxOccurs": 1,
         "MinOccurs": 1,
         "DefaultValue": {
           "Selection": "Selected by end-user",
-          "DataObjectParameter": "{{NAMESPACE}}:reference-data--LogCurveMainFamily:GammaRay",
           "StringParameter": "GR"
+        }
+      }
+      {
+        "Title": "Minimum Percentile Distribution",
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Selection": "Selected by end-user"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
+        },
+      {
+        "Title": "Maximum Percentile Distribution",
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Selection": "Selected by end-user"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
+        },
+      {
+        "Title": "Minimum Gamma Ray",
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Selection": "Selected by end-user"
+        },
+        "PropertyType": {
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:",
+          "Name": "gamma ray"
+        }, STRAIGHT GR - NO MAX GR PROPERTY
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:"
+        },
+      {
+        "Title": "Maximum Gamma Ray",
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Selection": "Selected by end-user"
+        },
+        "PropertyType": {
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f63d1e2b-6578-4c2a-8aee-72904478ce3f:",
+          "Name": "max gamma ray"
         }
       },
       {
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "Title": "IsClippped",
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Boolean:",
         "IsInput": true,
         "IsOutput": false,
-        "Title": "Minimum Percentile Distribution (Pmin) ",
         "MaxOccurs": 1,
         "MinOccurs": 1,
         "DefaultValue": {
-          "Selection": "Selected by end-user"
-        },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
-        },
-      {
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
-        "IsInput": true,
-        "IsOutput": false,
-        "Title": "Maximum Percentile Distribution (Pmax) ",
-        "MaxOccurs": 1,
-        "MinOccurs": 1,
-        "DefaultValue": {
-          "Selection": "Selected by end-user"
-        },
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
-        },
-      {
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
-        "IsInput": true,
-        "IsOutput": false,
-        "Title": "Velocity Volume",
-        "DataObjectContentType": [
-          "work-product-component--SeismicTraceData"
-        ],
-        "MaxOccurs": 1,
-        "MinOccurs": 1
+          "Selection": "Selected by end-user",
+          "BooleanParameter": "true",
+          "ParameterKindID": "namespace:reference-data--ParameterKind:Boolean:",
+          "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+        } DO I NEED A DEFAULT AND OR A PLACE FOR THE VALUE. DEFAULT TRUE?
       },
       {
+        "Title": "Calculation Model",
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Title": "Model for Vsh calculation from gamma ray curve",
+          "Index": 1,
+          "Selection": "Default Linear model unless otherwise specified",
+          "StringParameter": "Linear"
+        }
+    ],
+    "ExtensionProperties": {}
+  },
+      {
+        "Title": "Output WellLog Set",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
         "IsInput": false,
         "IsOutput": true,
-        "Title": "Seismic Data Depth Domain",
         "DataObjectContentType": [
-          "work-product-component--SeismicTraceData"
+          "{{NAMESPACE}}:work-product-component--WellLog:"
         ],
         "MaxOccurs": 1,
-        "MinOccurs": 1
-      }
-    ],
-    "ExtensionProperties": {}
-  }
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Selection": "Selected by end-user"
+        }
+      },
+      {
+        "Title": "Output Vsh Curve ID",
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:String:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Selection": "Selected by end-user",
+          "StringParameter": "Vsh"
+        }
+      },
 }
