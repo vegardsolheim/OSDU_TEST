@@ -99,9 +99,6 @@
         "IsOutput": false,
         "MaxOccurs": 1,
         "MinOccurs": 1,
-        "DefaultValue": {
-          "Selection": "Selected by end-user"
-        },
         "PropertyType": {
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f63d1e2b-6578-4c2a-8aee-72904478ce3f:",
           "Name": "max gamma ray"
@@ -116,7 +113,6 @@
         "MinOccurs": 1,
         "DefaultValue": {
           "Title": "IsClippped",
-          "Selection": "Selected by end-user",
           "BooleanParameter": "true",
           "ParameterKindID": "namespace:reference-data--ParameterKind:Boolean:"
         }
