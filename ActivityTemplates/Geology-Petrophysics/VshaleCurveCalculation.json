@@ -28,8 +28,8 @@
   },
   "meta": [],
   "data": {
-    "Name": "Vshale calculation",
-    "Description": "An activity template for a basic volume of shale (Vshale) calculation work-step.",
+    "Name": "Volume of Shale Calculation",
+    "Description": "An activity template for a basic volume of shale (Vsh) calculation work-step.",
     "Source": "OSDU Forum",
     "VersionCreationReason": "Standardised activity template delivered by the OSDU Forum",
     "Parameters": [
@@ -140,10 +140,7 @@
           "Index": 1,
           "Selection": "Default Linear model unless otherwise specified",
           "StringParameter": "Linear"
-        }
-    ],
-    "ExtensionProperties": {}
-  },
+        },,,
       {
         "Title": "Output WellLog Set",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
@@ -169,5 +166,8 @@
           "Selection": "Selected by end-user",
           "StringParameter": "Vsh"
         }
-      },
+      }
+    ],
+    "ExtensionProperties": {}
+  }
 }
