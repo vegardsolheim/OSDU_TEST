@@ -1,34 +1,26 @@
 {
-  "id": "namespace:master-data--ActivityTemplate:GeologyPetrophysics-VshaleCalculation",
+  "id": "{{NAMESPACE}}:master-data--ActivityTemplate:GeologyPetrophysics-VshaleCalculation",
   "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
   "version": 1,
   "acl": {
     "owners": [
-      "someone@company.com"
+      "{{DATA_OWNERS_GROUP}}"
     ],
     "viewers": [
-      "someone@company.com"
+      "{{DATA_VIEWERS_GROUP}}"
     ]
   },
   "legal": {
     "legaltags": [
-      "Example legaltags"
+      "{{LEGAL_TAG}}"
     ],
     "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
-  },
-  "createTime": "2024-12-04T11:46:20.163Z",
-  "createUser": "some-user@some-company-cloud.com",
-  "modifyTime": "2024-12-04T11:52:24.477Z",
-  "modifyUser": "some-user@some-company-cloud.com",
-  "ancestry": {
-    "parents": []
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
   },
   "meta": [],
   "data": {
-    "Name": "Volume of Shale Calculation",
+    "Name": "Volume of Shale",
     "Description": "An activity template for a basic volume of shale (Vsh) calculation work-step.",
     "Source": "OSDU Forum",
     "VersionCreationReason": "Standardised activity template delivered by the OSDU Forum",
@@ -39,12 +31,12 @@
         "IsInput": true,
         "IsOutput": false,
         "DataObjectContentType": [
-          "{{NAMESPACE}}:work-product-component--WellLog:"
+          "work-product-component--WellLog"
         ],
         "MaxOccurs": 1,
         "MinOccurs": 1,
         "DefaultValue": {
-          "Selection": "Selected by end-user"
+          "Selection": "Selected by end-user - DISCUSS WITH COMMUNITY"
         }
       },
       {
@@ -52,13 +44,15 @@
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:String:",
         "IsInput": true,
         "IsOutput": false,
-        "MaxOccurs": 1,
+        "MaxOccurs": -1,
         "MinOccurs": 1,
         "DefaultValue": {
-          "Selection": "Selected by end-user",
-          "StringParameter": "GR"
+          "Title": "Curve ID",
+          "StringParameter": "GR",
+          "Selection": "Discuss with community",
+          "ParameterKindID": "namespace:reference-data--ParameterKind:String:"
         }
-      }
+      },
       {
         "Title": "Minimum Percentile Distribution",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
@@ -96,8 +90,7 @@
         "PropertyType": {
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:",
           "Name": "gamma ray"
-        }, STRAIGHT GR - NO MAX GR PROPERTY
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gamma%20ray:"
+        }
         },
       {
         "Title": "Maximum Gamma Ray",
@@ -122,11 +115,11 @@
         "MaxOccurs": 1,
         "MinOccurs": 1,
         "DefaultValue": {
+          "Title": "IsClippped",
           "Selection": "Selected by end-user",
           "BooleanParameter": "true",
-          "ParameterKindID": "namespace:reference-data--ParameterKind:Boolean:",
-          "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
-        } DO I NEED A DEFAULT AND OR A PLACE FOR THE VALUE. DEFAULT TRUE?
+          "ParameterKindID": "namespace:reference-data--ParameterKind:Boolean:"
+        }
       },
       {
         "Title": "Calculation Model",
@@ -138,9 +131,10 @@
         "DefaultValue": {
           "Title": "Model for Vsh calculation from gamma ray curve",
           "Index": 1,
-          "Selection": "Default Linear model unless otherwise specified",
+          "Selection": "Investigate reference value option & use data object type -- Default Linear model unless otherwise specified",
           "StringParameter": "Linear"
-        },,,
+        }
+      },
       {
         "Title": "Output WellLog Set",
         "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
@@ -152,7 +146,7 @@
         "MaxOccurs": 1,
         "MinOccurs": 1,
         "DefaultValue": {
-          "Selection": "Selected by end-user"
+          "Selection": "Be more guiding with defaults -- Selected by end-user"
         }
       },
       {
@@ -163,8 +157,10 @@
         "MaxOccurs": 1,
         "MinOccurs": 1,
         "DefaultValue": {
-          "Selection": "Selected by end-user",
-          "StringParameter": "Vsh"
+          "Title": "Curve ID",
+          "Selection": "Discuss with community",
+          "StringParameter": "Vsh",
+          "ParameterKindID": "namespace:reference-data--ParameterKind:String:"
         }
       }
     ],
