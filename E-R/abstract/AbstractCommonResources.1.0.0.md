@@ -312,7 +312,6 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [FeatureType.1.0.0](../reference-data/FeatureType.1.0.0.md) | allOf | one |  |
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |  |
 | Included by | [Field.1.1.0](../master-data/Field.1.1.0.md) | allOf | one |  |
-| Included by | [File.ColumnBasedTable.1.0.0](../dataset/File.ColumnBasedTable.1.0.0.md) | allOf | one |  |
 | Included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |  |
 | Included by | [File.CompressedVectorHeaders.1.1.0](../dataset/File.CompressedVectorHeaders.1.1.0.md) | allOf | one |  |
 | Included by | [File.EML.1.0.0](../dataset/File.EML.1.0.0.md) | allOf | one |  |

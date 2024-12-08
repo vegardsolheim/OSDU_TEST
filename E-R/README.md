@@ -157,13 +157,12 @@ Total number of schemas in this group-type: 1
 
 ## "dataset" Group-Type Schemas
 
-Total number of schemas in this group-type: 28
+Total number of schemas in this group-type: 27
 
 &rarr; [Usage Guide documentation for group type `dataset`, Chapter 2.3 Dataset](../Guides/Chapters/02-GroupType.md#23-dataset)
 
 * [ConnectedSource.Generic.1.0.1](dataset/ConnectedSource.Generic.1.0.1.md) &mdash; _The dataset linked to a connected source._
 * [ETPDataspace.1.0.1](dataset/ETPDataspace.1.0.1.md) &mdash; _Describes the location and attributes of a Dataspace accessible through ETP (Energistics Transfer Protocol) APIs, for ETP 1.2 and above_
-* [File.ColumnBasedTable.1.0.0](dataset/File.ColumnBasedTable.1.0.0.md) &mdash; _A dataset record representing a column based table file, e.g., in JSON or Parquet format. The actual format is defined via data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID. Records of group-type work-product-component may refer to either an entire column based table file content or a selection, i.e., a part of the column based table. Selections are defined via zero or more conditions in data.Selections._
 * [File.CompressedVectorHeaders.1.1.0](dataset/File.CompressedVectorHeaders.1.1.0.md) &mdash; _A File type carrying compression and vector header mapping information._
 * [File.EML.1.1.0](dataset/File.EML.1.1.0.md) &mdash; _An EML file is the XML expression of an EML Entity : EnergyML Common Technical Architecture (CTA) Entity like Activity Template, Activity, Graphical Attributes (Energistics industry-specific standard)._
 * [File.Generic.1.1.0](dataset/File.Generic.1.1.0.md) &mdash; _The Generic File template._

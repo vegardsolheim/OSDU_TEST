@@ -1036,10 +1036,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Collection Slb Open ZGY**<br>
   (OSDU entity type **FileCollection.Slb.OpenZGY** in group-type dataset) Description: _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._<br>
     &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Slb.OpenZGY](../../E-R/dataset/FileCollection.Slb.OpenZGY.1.2.0.md)
-<a name="File-Column-Based-Table"></a>
-* **File Column Based Table**<br>
-  (OSDU entity type **File.ColumnBasedTable** in group-type dataset) Description: _A dataset record representing a column based table file, e.g., in JSON or Parquet format. The actual format is defined via data.DatasetProperties.FileSourceInfo.EncodingFormatTypeID. Records of group-type work-product-component may refer to either an entire column based table file content or a selection, i.e., a part of the column based table. Selections are defined via zero or more conditions in data.Selections._<br>
-    &rarr; _OSDU types/schemas:_ [dataset--File.ColumnBasedTable](../../E-R/dataset/File.ColumnBasedTable.1.0.0.md)
 <a name="File-Compressed-Vector-Headers"></a>
 * **File Compressed Vector Headers**<br>
   (OSDU entity type **File.CompressedVectorHeaders** in group-type dataset) Description: _A File type carrying compression and vector header mapping information._<br>

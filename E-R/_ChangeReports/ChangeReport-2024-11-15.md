@@ -167,7 +167,6 @@
 |&rarr; [`osdu:wks:dataset--ConnectedSource.Generic:1.0.1`](../dataset/ConnectedSource.Generic.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--ETPDataspace:1.0.0`](../dataset/ETPDataspace.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--ETPDataspace:1.0.1`](../dataset/ETPDataspace.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:dataset--File.ColumnBasedTable:1.0.0`](../dataset/File.ColumnBasedTable.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0`](../dataset/File.CompressedVectorHeaders.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.CompressedVectorHeaders:1.1.0`](../dataset/File.CompressedVectorHeaders.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.EML:1.0.0`](../dataset/File.EML.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1250,7 +1249,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 9**
+**Number of new Schemas: 8**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -1260,6 +1259,5 @@
 |&rarr; [`osdu:wks:AbstractNumberArray:1.0.0`](../abstract/AbstractNumberArray.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractStringArray:1.0.0`](../abstract/AbstractStringArray.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:content--ColumnBasedTable:1.0.0`](../content/ColumnBasedTable.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:dataset--File.ColumnBasedTable:1.0.0`](../dataset/File.ColumnBasedTable.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--File.TabularData:1.0.0`](../dataset/File.TabularData.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.4.0`](../work-product-component/ColumnBasedTable.1.4.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|

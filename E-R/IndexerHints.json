@@ -241,9 +241,6 @@
   "osdu:wks:content--SeismicTraceNavigation:1.0.0": {
     "LineSegments[]": "object"
   },
-  "osdu:wks:dataset--File.ColumnBasedTable:1.0.0": {
-    "data.Selections[]": "object"
-  },
   "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": {
     "data.VectorHeaderMapping[]": "object"
   },
