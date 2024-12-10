@@ -111,6 +111,10 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "OperatingEnvironment"
   },
+  "Flow Test Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "FlowTestType"
+  },
   "Fluid Direction": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellFluidDirection"
@@ -285,7 +289,7 @@
   },
   "R_SEIS_DIMENSION": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "SeismicGeometryType"
+    "OSDU": "SeismicGeometryType|SeismicTraceDataDimensionalityType"
   },
   "R_SEIS_ENERGY_TYPE": {
     "AliasName": "PPDM Table Name",
@@ -330,6 +334,10 @@
   "R_WELL_STATUS": {
     "AliasName": "PPDM Table Name",
     "OSDU": "FacilityStateType|LaheeClass|PlayType|WellboreTrajectoryType|WellBusinessIntention|WellBusinessIntentionOutcome|WellCondition|WellFluidDirection|WellInterestType|WellProductType|WellRole"
+  },
+  "R_WELL_TEST_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "FlowTestType"
   },
   "Reference North": {
     "AliasName": "PPDM List Name",
@@ -414,6 +422,10 @@
   "Seismic Processing Stage Method": {
     "AliasName": "PPDM List Name",
     "OSDU": "SeismicProcessingStageType"
+  },
+  "Seismic Trace Data Dimensionality Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicTraceDataDimensionalityType"
   },
   "Seismic Velocity Direction Type": {
     "AliasName": "PPDM List Name",

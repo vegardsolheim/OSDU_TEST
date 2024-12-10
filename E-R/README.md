@@ -425,7 +425,7 @@ Total number of schemas in this group-type: 463
 * [FaultThrowType.1.0.0](reference-data/FaultThrowType.1.0.0.md) &mdash; _Classification of the fault throw type, e.g. reverse, normal etc._
 * [FeatureType.1.0.0](reference-data/FeatureType.1.0.0.md) &mdash; _Used to describe the type of features._
 * [FlowTestMeasurementType.1.0.0](reference-data/FlowTestMeasurementType.1.0.0.md) &mdash; _The kinds of quantities recorded for an instance of a flow test record._
-* [FlowTestType.1.0.0](reference-data/FlowTestType.1.0.0.md) &mdash; _The method used to produce an instance of a flow test record_
+* [FlowTestType.1.0.1](reference-data/FlowTestType.1.0.1.md) &mdash; _A test of flow rate, pressure and fluids to determine the capability of a well._ **(PPDM governed)**
 * [FluidAdditiveConcentrationType.1.0.0](reference-data/FluidAdditiveConcentrationType.1.0.0.md) &mdash; _Fluid Additive Concentration Type - Percentage concentration of additive in fluid and basis for that percentage representation._
 * [FluidAdditiveConcUnitOfMeasure.1.0.0](reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.md) &mdash; _Fluid Additive Concentration Unit of Measure - Unit of measurement for the selected Additive concentration._
 * [FluidAdditiveFormulationType.1.0.0](reference-data/FluidAdditiveFormulationType.1.0.0.md) &mdash; _Fluid Additive Formulation Type - Whether wet or dry._
@@ -632,7 +632,7 @@ Total number of schemas in this group-type: 463
 * [SeismicProcessingStageType.1.0.1](reference-data/SeismicProcessingStageType.1.0.1.md) &mdash; _A set of activities in a workflow for processing seismic data in preparation for interpretation._ **(PPDM governed)**
 * [SeismicReceiverType.1.0.0](reference-data/SeismicReceiverType.1.0.0.md) &mdash; _A catalog member defining a receiver type in seismic data acquisition._
 * [SeismicStackingType.1.0.0](reference-data/SeismicStackingType.1.0.0.md) &mdash; _Class of trace stacking state - the dimension stacked along, like partial (offset), full, angle, azimuth.  May be qualified with range indicator such as Near, Mid, Far._
-* [SeismicTraceDataDimensionalityType.1.0.0](reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) &mdash; _The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D._
+* [SeismicTraceDataDimensionalityType.1.0.1](reference-data/SeismicTraceDataDimensionalityType.1.0.1.md) &mdash; _The dimensionality of Seismic trace data sets, represent reflections of seismic waves from subsurface layers. They come in different values based on the data acquired and its representation._ **(PPDM governed)**
 * [SeismicTraceSortOrder.1.0.0](reference-data/SeismicTraceSortOrder.1.0.0.md) &mdash; _The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset._
 * [SeismicWaveType.1.0.1](reference-data/SeismicWaveType.1.0.1.md) &mdash; _The kind of elastic wave resulting from a seismic energy impulse._ **(PPDM governed)**
 * [SequenceStratigraphicSchemaType.1.0.0](reference-data/SequenceStratigraphicSchemaType.1.0.0.md) &mdash; _Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is set to Chronostratigraphic_

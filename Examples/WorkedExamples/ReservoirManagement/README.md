@@ -37,7 +37,7 @@ _Updates Nov. 2024, with Reservoir, ReservoirSegment v. 2.0.0:_
 * Both `master-data--Reservoir` and `master-data--ReservoirSegment` include
   [`AbstractGenericReservoirUnit`](../../../E-R/abstract/AbstractGenericReservoirUnit.1.1.0.md) containing
   the common properties of a reservoir/reservoir segment:
-  * A list of previous and current reservoir states, each containing a [`reference-data--ReservoirStatusType`](../../../E-R/reference-data/ReservoirStatusType.1.0.0.md) is
+  * A list of previous and current reservoir states, each containing a [`reference-data--ReservoirStatusType`](../../../E-R/reference-data/ReservoirStatusType.1.0.1.md) is
     a reference type: abandoned, active, discovery, first injection and first production.
   * A size indicator with an area measure as well as the pressure datum depth.
   * An indicator whether the Reservoir or ReservoirSegment is (further) segmented.
