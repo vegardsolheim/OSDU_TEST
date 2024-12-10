@@ -37,7 +37,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 41
+Total number of schemas in this group-type: 42
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
@@ -55,6 +55,7 @@ Total number of schemas in this group-type: 41
 * [AbstractFileCollection.1.0.0](abstract/AbstractFileCollection.1.0.0.md) &mdash; _The schema fragment representing file collections._
 * [AbstractFileSourceInfo.1.0.0](abstract/AbstractFileSourceInfo.1.0.0.md) &mdash; _A schema fragment to describe file source information._
 * [AbstractGenericReservoirUnit.1.0.0](abstract/AbstractGenericReservoirUnit.1.0.0.md) &mdash; _This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,….)_
+* [AbstractGenericReservoirUnit.1.1.0](abstract/AbstractGenericReservoirUnit.1.1.0.md) &mdash; _This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,….)_
 * [AbstractGeologicUnitInterpretation.1.0.0](abstract/AbstractGeologicUnitInterpretation.1.0.0.md) &mdash; _Common properties for entities describing an opinion of a volume-based geologic feature or unit._
 * [AbstractInterpretation.1.0.0](abstract/AbstractInterpretation.1.0.0.md) &mdash; _The group of properties shared by different kinds of interpretations_
 * [AbstractMaster.1.0.0](abstract/AbstractMaster.1.0.0.md) &mdash; _Properties shared with all master-data schema instances._
@@ -141,7 +142,7 @@ Total number of schemas in this group-type: 32
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 116
+Total number of schemas in this group-type: 118
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -206,9 +207,11 @@ Total number of schemas in this group-type: 116
 * [Reservoir.0.0.0](master-data/Reservoir.0.0.0.md) &mdash; _Preliminary placeholder for the Reservoir schema._
 * [Reservoir.1.0.0](master-data/Reservoir.1.0.0.md) &mdash; _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
 * [Reservoir.1.1.0](master-data/Reservoir.1.1.0.md) &mdash; _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
+* [Reservoir.1.2.0](master-data/Reservoir.1.2.0.md) &mdash; _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
 * [ReservoirSegment.0.0.0](master-data/ReservoirSegment.0.0.0.md) &mdash; _Preliminary placeholder for the ReservoirSegment schema._
 * [ReservoirSegment.1.0.0](master-data/ReservoirSegment.1.0.0.md) &mdash; _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.A comprehensive set of Segments can be built with a PersistedCollection._
 * [ReservoirSegment.1.1.0](master-data/ReservoirSegment.1.1.0.md) &mdash; _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.A comprehensive set of Segments can be built with a PersistedCollection._
+* [ReservoirSegment.1.2.0](master-data/ReservoirSegment.1.2.0.md) &mdash; _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.A comprehensive set of Segments can be built with a PersistedCollection._
 * [Rig.1.0.0](master-data/Rig.1.0.0.md) &mdash; _Definition of a drilling rig._
 * [Rig.1.1.0](master-data/Rig.1.1.0.md) &mdash; _Definition of a drilling rig._
 * [RigUtilization.1.0.0](master-data/RigUtilization.1.0.0.md) &mdash; _The utilization of a rig during the drilling phase of a section_
@@ -268,7 +271,7 @@ Total number of schemas in this group-type: 116
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 81
+Total number of schemas in this group-type: 82
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -318,6 +321,7 @@ Total number of schemas in this group-type: 81
 * [QualityDataRuleSet.2.0.0](reference-data/QualityDataRuleSet.2.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
 * [ReferenceValueUpgradeLookUp.1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) &mdash; _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values._
 * [ReservoirSegmentType.1.0.0](reference-data/ReservoirSegmentType.1.0.0.md) &mdash; _List of brief reservoir segment description such as intent/purpose/use_
+* [ReservoirStatusType.1.0.0](reference-data/ReservoirStatusType.1.0.0.md) &mdash; _List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection)._
 * [ReservoirType.1.0.0](reference-data/ReservoirType.1.0.0.md) &mdash; _The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions._
 * [ResourceSecurityClassification.1.0.0](reference-data/ResourceSecurityClassification.1.0.0.md) &mdash; _Used to describe the resource security classifications._
 * [RiskCategory.1.0.0](reference-data/RiskCategory.1.0.0.md) &mdash; _Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown_

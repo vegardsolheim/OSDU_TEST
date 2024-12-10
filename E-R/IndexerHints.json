@@ -77,6 +77,10 @@
   "osdu:wks:AbstractGenericReservoirUnit:1.1.0": {
     "Status[]": "object"
   },
+  "osdu:wks:AbstractGenericReservoirUnit:2.0.0": {
+    "Remarks[]": "flattened",
+    "LifeCycleStatuses[]": "nested"
+  },
   "osdu:wks:AbstractGeoJson.PropertiesBinGridCorners:1.0.0": {
     "PointProperties[]": "object"
   },
@@ -1515,6 +1519,16 @@
     "data.Status[]": "object",
     "data.Remarks[]": "flattened"
   },
+  "osdu:wks:master-data--Reservoir:2.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.Remarks[]": "flattened",
+    "data.LifeCycleStatuses[]": "nested"
+  },
   "osdu:wks:master-data--ReservoirSegment:0.0.0": {
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
@@ -1549,6 +1563,16 @@
     "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.Status[]": "object"
+  },
+  "osdu:wks:master-data--ReservoirSegment:2.0.0": {
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.Remarks[]": "flattened",
+    "data.LifeCycleStatuses[]": "nested"
   },
   "osdu:wks:master-data--Rig:1.0.0": {
     "data.NameAliases[]": "nested",
@@ -3573,6 +3597,9 @@
   "osdu:wks:reference-data--ReservoirEstimatedVolumeType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--ReservoirLifeCycleStatus:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--ReservoirSegmentType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3580,6 +3607,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ReservoirStatusType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--ReservoirStatusType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--ReservoirTrappingMechanismType:1.0.0": {

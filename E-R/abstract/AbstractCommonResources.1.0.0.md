@@ -672,6 +672,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [Reservoir.1.0.0](../master-data/Reservoir.1.0.0.md) | allOf | one |  |
 | Included by | [Reservoir.1.1.0](../master-data/Reservoir.1.1.0.md) | allOf | one |  |
 | Included by | [Reservoir.1.2.0](../master-data/Reservoir.1.2.0.md) | allOf | one |  |
+| Included by | [Reservoir.2.0.0](../master-data/Reservoir.2.0.0.md) | allOf | one |  |
 | Included by | [ReservoirCompartmentInterpretation.1.0.0](../work-product-component/ReservoirCompartmentInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirCompartmentInterpretation.1.1.0](../work-product-component/ReservoirCompartmentInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [ReservoirCompartmentInterpretation.1.2.0](../work-product-component/ReservoirCompartmentInterpretation.1.2.0.md) | allOf | one |  |
@@ -680,14 +681,17 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ReservoirEstimatedVolumes.1.0.0](../work-product-component/ReservoirEstimatedVolumes.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirEstimatedVolumes.1.1.0](../work-product-component/ReservoirEstimatedVolumes.1.1.0.md) | allOf | one |  |
 | Included by | [ReservoirEstimatedVolumeType.1.0.0](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md) | allOf | one |  |
+| Included by | [ReservoirLifeCycleStatus.1.0.0](../reference-data/ReservoirLifeCycleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirModelScenario.1.0.0](../work-product-component/ReservoirModelScenario.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.0.0.0](../master-data/ReservoirSegment.0.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.1.0.0](../master-data/ReservoirSegment.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.1.2.0](../master-data/ReservoirSegment.1.2.0.md) | allOf | one |  |
+| Included by | [ReservoirSegment.2.0.0](../master-data/ReservoirSegment.2.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegmentType.1.0.0](../reference-data/ReservoirSegmentType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegmentType.1.0.1](../reference-data/ReservoirSegmentType.1.0.1.md) | allOf | one |  |
 | Included by | [ReservoirStatusType.1.0.0](../reference-data/ReservoirStatusType.1.0.0.md) | allOf | one |  |
+| Included by | [ReservoirStatusType.1.0.1](../reference-data/ReservoirStatusType.1.0.1.md) | allOf | one |  |
 | Included by | [ReservoirTrappingMechanismType.1.0.0](../reference-data/ReservoirTrappingMechanismType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirType.1.0.0](../reference-data/ReservoirType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirType.1.0.1](../reference-data/ReservoirType.1.0.1.md) | allOf | one |  |
