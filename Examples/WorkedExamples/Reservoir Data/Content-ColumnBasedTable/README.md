@@ -18,7 +18,7 @@ Common for all variants is the complete metadata definition in the `data` block 
   * via `MasterDataID` to projects or surveys or
   * via `WorkProductComponentID` to other work-product-components, e.g., Activity records.
 
-There are significant differences in the way **_content_** is associated. Variants are explored in the following 
+There are significant differences in the way **_content_** is associated. Variants are explored in the following
 diagram, all of them using work-product-component--ColumnBasedTable as 'catalog' record type:
 
 ![Tabular Data](./illustrations/wpc-cbt-File.TabularData.drawio.png)
@@ -699,7 +699,7 @@ type, which links to the `data.DatasetProperties.EPCFile` and — in this case o
         "PreloadFileCreateDate": "2024-11-25T11:46:20.163Z",
         "PreloadFileModifyUser": "somebody.else@acme.org",
         "PreloadFileModifyDate": "2024-11-25T17:20:05.356Z",
-        "Name": "1000.witsml",
+        "Name": "NT66_AGG_AUSTRALIA.epc",
         "FileSize": "3795",
         "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fx-epc%2Bzip:",
         "Checksum": "d4846a3b0b4d06b72508b7a31f0aff46",
@@ -1152,18 +1152,18 @@ content can also be persisted in JSON datasets following OSDU schemas, in this c
 
 #### Characteristics of the Content Schema
 
-The content variant of the 
+The content variant of the
 [work-product-component--ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.3.0.md)
 tries to resolve a few problems with the 'catalog schema version':
 
 ##### 1. Simplify Absent Values
 
 The [ColumnsValues](../../../../Authoring/work-product-component/ColumnBasedTable.1.3.0.json#L61)
-are defined as arrays of simple types, not permitting `null`. 
+are defined as arrays of simple types, not permitting `null`.
 
-JSON parsers are generally handling the null and modern languages support nullable types. 
+JSON parsers are generally handling the null and modern languages support nullable types.
 
-For the content schema, schema fragments are created, which use the `anyOf` keyword, e.g. for Strings: 
+For the content schema, schema fragments are created, which use the `anyOf` keyword, e.g. for Strings:
 
 ```json
 {
@@ -1205,7 +1205,7 @@ In the existing schema definitions, the array is simply:
 ```
 This does not permit `null` values.
 
-In the catalog schema absent values are defined via indices in a parallel array, see 
+In the catalog schema absent values are defined via indices in a parallel array, see
 [schema for work-product-component--ColumnBasedTable](../../../../Authoring/work-product-component/ColumnBasedTable.1.3.0.json#L133-147).
 This is complicated to create and consume correctly.
 
@@ -1217,7 +1217,7 @@ This is complicated to create and consume correctly.
 
 JSON doesn't support IEEE 754 compatible number representation. JSON does however support a mix of types in arrays. This is already exploited in [1. Simplify Absent Values above](#1-simplify-absent-values).
 
-Som JSON parsers already support the use of strings for NaN, +Infinity and -Infinity. 
+Som JSON parsers already support the use of strings for NaN, +Infinity and -Infinity.
 
 ```json
 {
@@ -1279,7 +1279,7 @@ This tag can be used to validate the array content against the specific type. He
 
 [Back to TOC](#TOC)
 
-##### 4. Typed arrays in ColumnValues 
+##### 4. Typed arrays in ColumnValues
 
 We get away with only four types of columnar arrays (instead of 5 before, one being the UndefinedValues):
 
@@ -1345,4 +1345,3 @@ These arrays are finally combined into the well-known ColumnValues array:
 ---
 
 [Back to TOC](#TOC)
-

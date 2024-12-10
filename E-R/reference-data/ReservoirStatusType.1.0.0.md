@@ -150,13 +150,13 @@ List of reservoir status values, describing past and current state of the reserv
 * Link to the full reference value manifest for &rarr; [ReservoirStatusType](../../ReferenceValues/Manifests/reference-data/OPEN/ReservoirStatusType.1.json).
 * Link to the reference value workbook for &rarr; [ReservoirStatusType.1.xlsx](../../ReferenceValues/Published/ReservoirStatusType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--ReservoirStatusType:`|Code|Name|NameAlias|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Abandoned|Abandoned|Abandoned|-|The Reservoir has been abandoned|Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Active|Active|Active|-|The Reservoir is Active|Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Discovery|Discovery|Discovery|-|The Reservoir has been discovered|Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|FirstInjection|FirstInjection|FirstInjection|-|The First Injection has happened|Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|FirstProduction|FirstProduction|FirstProduction|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ProductionStarted"<br>&nbsp;&nbsp;}<br>]|The First Production has happened|Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|`id` with prefix `namespace:reference-data--ReservoirStatusType:`|Code|Name|NameAlias|Description|InactiveIndicator|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Abandoned|~~Abandoned~~|~~Abandoned~~|~~-~~|~~DEPRECATED: Please use Code=&quot;ReservoirLifeCycleStatus:Abandoned&quot; with Name=&quot;Abandoned&quot; instead. The Reservoir has been abandoned~~|~~True~~|~~Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 22bc4823.~~|~~2024-11-07T13:05:52+00:00~~|
+|Active|~~Active~~|~~Active~~|~~-~~|~~DEPRECATED: Please use AbstractGenericReservoirUnit.data.IsActiveCondition boolean property instead; The Reservoir is Active~~|~~True~~|~~Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 22bc4823.~~|~~2024-11-07T13:05:52+00:00~~|
+|Discovery|~~Discovery~~|~~Discovery~~|~~-~~|~~DEPRECATED: Please use Code=&quot;ReservoirLifeCycleStatus:Appraising&quot; with Name=&quot;Appraising&quot; instead. The Reservoir has been discovered~~|~~True~~|~~Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 22bc4823.~~|~~2024-11-07T13:05:52+00:00~~|
+|FirstInjection|~~FirstInjection~~|~~FirstInjection~~|~~-~~|~~DEPRECATED: Please use Code=&quot;ReservoirLifeCycleStatus:Developing.Producing&quot; with Name=&quot;Producing&quot; instead. Use in combination with the property AbstractGenericReservoirUnit.data.FirstCO2StorageInjectionDate property instead; The First Injection has happened~~|~~True~~|~~Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 22bc4823.~~|~~2024-11-07T13:05:52+00:00~~|
+|FirstProduction|~~FirstProduction~~|~~FirstProduction~~|~~[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"ProductionStarted"<br>&nbsp;&nbsp;}<br>]~~|~~DEPRECATED: Please use Code=&quot;ReservoirLifeCycleStatus:Developing.Producing&quot; with Name=&quot;Producing&quot; instead. Use in combination with the property AbstractGenericReservoirUnit.data.FirstProductionDate; The First Production has happened~~|~~True~~|~~Workbook ReferenceValues/Published/ReservoirStatusType.1.xlsx; commit SHA 22bc4823.~~|~~2024-11-07T13:05:52+00:00~~|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
