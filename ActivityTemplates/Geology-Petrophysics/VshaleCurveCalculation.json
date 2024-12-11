@@ -34,10 +34,7 @@
           "work-product-component--WellLog"
         ],
         "MaxOccurs": 1,
-        "MinOccurs": 1,
-        "DefaultValue": {
-          "Selection": "Selected by end-user - DISCUSS WITH COMMUNITY"
-        }
+        "MinOccurs": 1
       },
       {
         "Title": "Curve ID",
@@ -49,7 +46,7 @@
         "DefaultValue": {
           "Title": "Curve ID",
           "StringParameter": "GR",
-          "Selection": "Discuss with community",
+          "Selection": "'GR' is provided as a default Curve ID value. This Curve ID can be overwritten by the user in the activity instance if the gamma ray curve from the selected Well Log set has a different Curve ID or mnemonic. This is a mandatory property and with unlimited (-1) occurrences ",
           "ParameterKindID": "namespace:reference-data--ParameterKind:String:"
         }
       },
@@ -60,9 +57,6 @@
         "IsOutput": false,
         "MaxOccurs": 1,
         "MinOccurs": 1,
-        "DefaultValue": {
-          "Selection": "Selected by end-user"
-        },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
         },
       {
@@ -72,9 +66,6 @@
         "IsOutput": false,
         "MaxOccurs": 1,
         "MinOccurs": 1,
-        "DefaultValue": {
-          "Selection": "Selected by end-user"
-        },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
         },
       {
@@ -84,9 +75,6 @@
         "IsOutput": false,
         "MaxOccurs": 1,
         "MinOccurs": 1,
-        "DefaultValue": {
-          "Selection": "Selected by end-user"
-        },
         "PropertyType": {
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:",
           "Name": "gamma ray"
@@ -114,6 +102,7 @@
         "DefaultValue": {
           "Title": "IsClippped",
           "BooleanParameter": "true",
+          "Selection": "'true' is provided as a default IsClipped value. This default value can be overwritten by the user in the activity instance",
           "ParameterKindID": "namespace:reference-data--ParameterKind:Boolean:"
         }
       },
