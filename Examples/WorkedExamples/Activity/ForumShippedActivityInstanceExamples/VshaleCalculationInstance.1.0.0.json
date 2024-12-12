@@ -36,7 +36,7 @@
     "IsExtendedLoad": false,
     "IsDiscoverable": true,
     "Name": "vShale calculation activity instance",
-    "Description": "Example activity record demonstrating the 'Volume of shale calculation'.",
+    "Description": "Example activity record demonstrating the use of the OSDU Forum shipped 'Volume of shale' Activity Template.",
     "CreationDateTime": "2024-04-04T09:13:15.55Z",
     "LineageAssertions": [
       {
@@ -50,65 +50,71 @@
       {
         "Title": "GR WellLog Set",
         "Selection": "Selected by end-user",
-        "DataObjectParameter": "namespace:work-product-component--SeismicHorizon:H1-4ed87e4f-9919-4011-aa39-499953051cce:",
+        "DataObjectParameter": "namespace:work-product-component--WellLog:CompLogSet-4ed87e4f-9919-4011-aa39-499953051cce:",
         "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "Curve ID",
+        "Index": 0,
         "Selection": "Selected by end-user",
-        "DataQuantityParameter": 1500.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:"
+        "StringParameter": "GR",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "Curve ID",
+        "Index": 1,
+        "Selection": "Selected by end-user. Corrected Gamma secondary input to calculation",
+        "StringParameter": "CGR",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "Minimum Percentile Distribution",
         "Selection": "Computed by the process",
-        "DataQuantityParameter": 8200.0,
+        "DataQuantityParameter": 10,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:%25"
       },
       {
         "Title": "Maximum Percentile Distribution",
         "Selection": "Computed by the process",
-        "DataQuantityParameter": 8200.0,
+        "DataQuantityParameter": 80,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:%25"
       },
       {
         "Title": "Minimum Gamma Ray",
         "Selection": "Computed by the process",
-        "DataQuantityParameter": 8200.0,
+        "DataQuantityParameter": 10,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:gAPI"
       },
       {
         "Title": "Maximum Gamma Ray",
         "Selection": "Computed by the process",
-        "DataQuantityParameter": 8200.0,
+        "DataQuantityParameter": 80,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:gAPI"
       },
       {
         "Title": "IsClipped",
-        "Selection": "Computed by the process",
-        "DataQuantityParameter": 8200.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
+        "Selection": "Input by user",
+        "BooleanParameter": true,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Boolean:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "Calculation Model",
-        "Selection": "Computed by the process",
-        "DataQuantityParameter": 8200.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
+        "Selection": "Selected reference value from the user",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:ObjectObject:",
+        "DataObjectParameter": "namespace:reference-data--VshCalculationModel:Linear",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "Output WellLog Set",
