@@ -169,6 +169,7 @@ A general kind of reservoir based on the business or technical requirement.
 | Referred to by | [Reservoir.1.0.0](../master-data/Reservoir.1.0.0.md) | ReservoirTypeID | one |  |
 | Referred to by | [Reservoir.1.1.0](../master-data/Reservoir.1.1.0.md) | ReservoirTypeID | one |  |
 | Referred to by | [Reservoir.1.2.0](../master-data/Reservoir.1.2.0.md) | ReservoirTypeID | one |  |
+| Referred to by | [Reservoir.2.0.0](../master-data/Reservoir.2.0.0.md) | ReservoirTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

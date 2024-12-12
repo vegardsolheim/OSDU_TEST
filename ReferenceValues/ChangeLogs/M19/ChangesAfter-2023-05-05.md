@@ -236,3 +236,43 @@
 |Env|2024-10-08|Superceded by another value|Envelope|
 
 [Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--FlowTestType:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|FormationTest|2024-10-18|New definition|
+|SwabTest|2024-10-18|New definition|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|1D|2024-11-12|PPDM work group revised definition|
+|2D|2024-11-12|PPDM work group revised definition|
+|3D|2024-11-12|PPDM work group revised definition|
+|4D|2024-11-12|PPDM work group revised definition|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--FlowTestType:1.0.1`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|FormationTest|2024-10-18|New definition|
+|SwabTest|2024-10-18|New definition|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|1D|2024-11-12|PPDM work group revised definition|
+|2D|2024-11-12|PPDM work group revised definition|
+|3D|2024-11-12|PPDM work group revised definition|
+|4D|2024-11-12|PPDM work group revised definition|
+
+[Back to TOC](#TOC)

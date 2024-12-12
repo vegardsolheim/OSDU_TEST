@@ -167,6 +167,7 @@ DEPRECATED: No longer recommended for use due to a mixture of concepts. Supersed
 | Referred to by | [ReservoirSegment.1.0.0](../master-data/ReservoirSegment.1.0.0.md) | ReservoirSegmentTypeID | one |  |
 | Referred to by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | ReservoirSegmentTypeID | one |  |
 | Referred to by | [ReservoirSegment.1.2.0](../master-data/ReservoirSegment.1.2.0.md) | ReservoirSegmentTypeID | one | Deprecated |
+| Referred to by | [ReservoirSegment.2.0.0](../master-data/ReservoirSegment.2.0.0.md) | ReservoirSegmentTypeID | one | Deprecated |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
