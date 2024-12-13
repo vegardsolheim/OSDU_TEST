@@ -1,5 +1,5 @@
 {
-  "id": "namespace:work-product-component--Activity:VshaleCalculationInstance-d3ff5ea3-3070-51ec-aba2-d67370b1ed2b",
+  "id": "namespace:master-data--ActivityTemplate:GeologyPetrophysics-VshaleCalculation:123",
   "kind": "osdu:wks:work-product-component--Activity:1.4.0",
   "version": 1562066009929332,
   "acl": {
@@ -45,7 +45,7 @@
       }
     ],
     "ActivityTemplateID": "namespace:master-data--ActivityTemplate:GeologyPetrophysics-VshaleCalculation",
-    "ParentProjectID": "namespace:master-data--WellLogAcquisition:9cdfd40a-e3b7-506a-968d-0e327a4660df",
+    "ParentProjectID": "namespace:master-data--WellLogAcquisition:123",
     "Parameters": [
       {
         "Title": "GR WellLog Set",
