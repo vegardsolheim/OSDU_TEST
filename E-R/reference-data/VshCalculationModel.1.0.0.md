@@ -146,12 +146,12 @@ The volume of shale (Vsh) calculation model used to generate a Vsh curve output.
 * Link to the full reference value manifest for &rarr; [VshCalculationModel](../../ReferenceValues/Manifests/reference-data/OPEN/VshCalculationModel.1.json).
 * Link to the reference value workbook for &rarr; [VshCalculationModel.1.xlsx](../../ReferenceValues/Authoring/VshCalculationModel.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--VshCalculationModel:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Clavier|Clavier|Clavier|-|A method designed to account for mixed lithologies and is often used in formations with more complex compositions.|Clavier|OSDU|Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA No SHA yet.|
-|Larionov|Larionov|Larionov|-|A non-linear method designed for older formations. It corrects the Vsh derived from the linear method for compaction effects, particularly in older rocks.|Larionov|OSDU|Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA No SHA yet.|
-|Linear|Linear|Linear|-|A method to estimate Vsh, where the gamma-ray (GR) reading is linearly interpolated between clean (sandstone) and shale endpoints.|Linear|OSDU|Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA No SHA yet.|
-|Stieber|Stieber|Stieber|-|A method primarily used for laminated formations, assuming a parabolic relationship to better account for variations in shale distribution.|Stieber|OSDU|Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA No SHA yet.|
+|`id` with prefix `namespace:reference-data--VshCalculationModel:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Clavier|Clavier|Clavier|-|A method designed to account for mixed lithologies and is often used in formations with more complex compositions.|Clavier|OSDU|Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA cd733833.|2024-12-13T04:23:41+00:00|
+|Larionov|Larionov|Larionov|-|A non-linear method designed for older formations. It corrects the Vsh derived from the linear method for compaction effects, particularly in older rocks.|Larionov|OSDU|Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA cd733833.|2024-12-13T04:23:41+00:00|
+|Linear|Linear|Linear|-|A method to estimate Vsh, where the gamma-ray (GR) reading is linearly interpolated between clean (sandstone) and shale endpoints.|Linear|OSDU|Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA cd733833.|2024-12-13T04:23:41+00:00|
+|Stieber|Stieber|Stieber|-|A method primarily used for laminated formations, assuming a parabolic relationship to better account for variations in shale distribution.|Stieber|OSDU|Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA cd733833.|2024-12-13T04:23:41+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
