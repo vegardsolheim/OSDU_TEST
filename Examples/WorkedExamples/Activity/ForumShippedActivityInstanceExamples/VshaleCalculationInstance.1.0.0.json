@@ -1,5 +1,5 @@
 {
-  "id": "namespace:master-data--ActivityTemplate:GeologyPetrophysics-VshaleCalculation:123",
+  "id": "namespace:master-data--ActivityTemplate:GeologyPetrophysics-VshaleCalculation-123",
   "kind": "osdu:wks:work-product-component--Activity:1.4.0",
   "version": 1562066009929332,
   "acl": {
@@ -45,7 +45,7 @@
       }
     ],
     "ActivityTemplateID": "namespace:master-data--ActivityTemplate:GeologyPetrophysics-VshaleCalculation",
-    "ParentProjectID": "namespace:master-data--WellLogAcquisition:123",
+    "ParentProjectID": "namespace:master-data--WellLogAcquisition:Acme1:",
     "Parameters": [
       {
         "Title": "GR WellLog Set",
@@ -84,7 +84,7 @@
         "DataQuantityParameter": 95,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:%25"
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:%25:"
       },
       {
         "Title": "Minimum Gamma Ray",
@@ -100,7 +100,7 @@
         "DataQuantityParameter": 80,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:gAPI"
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:gAPI:"
       },
       {
         "Title": "IsClipped",
@@ -129,7 +129,7 @@
         "StringParameter": "Vsh",
         "ParameterKindID": "namespace:reference-data--ParameterKind:String:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:%25"
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:%25:"
       }
     ],
     "ExtensionProperties": {}
