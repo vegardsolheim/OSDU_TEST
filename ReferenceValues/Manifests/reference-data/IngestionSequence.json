@@ -840,10 +840,10 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
-    "kind": "reference-data--FlowTestType:1.0.0",
+    "kind": "reference-data--FlowTestType:1.0.1",
     "Key": "FlowTestType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/FlowTestType.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2024-12-04T15:40:06+00:00"
   },
   {
     "kind": "reference-data--FluidAdditiveConcUnitOfMeasure:1.0.0",
@@ -1545,7 +1545,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2024-11-15T12:51:49+00:00"
+    "LastCommitDate": "2024-12-04T16:52:05+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1911,13 +1911,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2024-11-17T10:57:56+00:00"
+    "LastCommitDate": "2024-12-04T16:52:05+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2024-11-17T10:57:56+00:00"
+    "LastCommitDate": "2024-12-04T16:52:05+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2034,10 +2034,10 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
-    "kind": "reference-data--SeismicTraceDataDimensionalityType:1.0.0",
+    "kind": "reference-data--SeismicTraceDataDimensionalityType:1.0.1",
     "Key": "SeismicTraceDataDimensionalityType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SeismicTraceDataDimensionalityType.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2024-12-04T16:27:15+00:00"
   },
   {
     "kind": "reference-data--SeismicTraceSortOrder:1.0.0",
@@ -2703,6 +2703,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-11-17T10:57:56+00:00"
+    "LastCommitDate": "2024-12-04T16:52:05+00:00"
   }
 ]

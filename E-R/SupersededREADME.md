@@ -271,7 +271,7 @@ Total number of schemas in this group-type: 118
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 82
+Total number of schemas in this group-type: 84
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -293,6 +293,7 @@ Total number of schemas in this group-type: 82
 * [DataQualityRuleSet.1.0.0](reference-data/DataQualityRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can_
 * [DocumentType.1.0.0](reference-data/DocumentType.1.0.0.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._
 * [FacetRole.1.0.0](reference-data/FacetRole.1.0.0.md) &mdash; _The role of a facet, e.g. maximum threshold, cumulative, surface condition, reservoir condition, oil, water, gas, condensate._
+* [FlowTestType.1.0.0](reference-data/FlowTestType.1.0.0.md) &mdash; _The method used to produce an instance of a flow test record_
 * [FluidRheologicalModelType.1.0.0](reference-data/FluidRheologicalModelType.1.0.0.md) &mdash; _Mathematical model used in cement calculations_
 * [FluidRole.1.0.0](reference-data/FluidRole.1.0.0.md) &mdash; _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_
 * [FluidType.1.0.0](reference-data/FluidType.1.0.0.md) &mdash; _Type of drilling or completions fluid_
@@ -340,6 +341,7 @@ Total number of schemas in this group-type: 82
 * [SeismicMigrationType.1.0.0](reference-data/SeismicMigrationType.1.0.0.md) &mdash; _Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse Time. May be qualified with domain like depth|time and prestack|poststack._
 * [SeismicPickingType.1.0.0](reference-data/SeismicPickingType.1.0.0.md) &mdash; _Picking method used for horizons, faults, and other feature types, such as Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed._
 * [SeismicProcessingStageType.1.0.0](reference-data/SeismicProcessingStageType.1.0.0.md) &mdash; _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation._
+* [SeismicTraceDataDimensionalityType.1.0.0](reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) &mdash; _The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D._
 * [SeismicWaveType.1.0.0](reference-data/SeismicWaveType.1.0.0.md) &mdash; _The observed wave mode type in this trace data set (P, Sv, etc)._
 * [SidewallCoreType.1.0.0](reference-data/SidewallCoreType.1.0.0.md) &mdash; _A reference value type for Sidewall Cores._
 * [StratigraphicColumnRankUnitType.1.0.0](reference-data/StratigraphicColumnRankUnitType.1.0.0.md) &mdash; _The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right)._

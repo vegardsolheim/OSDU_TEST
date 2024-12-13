@@ -3063,6 +3063,9 @@
   "osdu:wks:reference-data--FlowTestType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--FlowTestType:1.0.1": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--FluidAdditiveConcUnitOfMeasure:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -3841,6 +3844,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0": {

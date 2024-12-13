@@ -2245,6 +2245,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--FeatureType:1.0.0](reference-data/FeatureType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FlowTestMeasurementType:1.0.0](reference-data/FlowTestMeasurementType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FlowTestType:1.0.0](reference-data/FlowTestType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--FlowTestType:1.0.1](reference-data/FlowTestType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FluidAdditiveConcentrationType:1.0.0](reference-data/FluidAdditiveConcentrationType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FluidAdditiveConcUnitOfMeasure:1.0.0](reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FluidAdditiveFormulationType:1.0.0](reference-data/FluidAdditiveFormulationType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -2516,6 +2517,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--SeismicReceiverType:1.0.0](reference-data/SeismicReceiverType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicStackingType:1.0.0](reference-data/SeismicStackingType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0](reference-data/SeismicTraceDataDimensionalityType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1](reference-data/SeismicTraceDataDimensionalityType.1.0.1.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0](reference-data/SeismicTraceSortOrder.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicWaveType:1.0.0](reference-data/SeismicWaveType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicWaveType:1.0.1](reference-data/SeismicWaveType.1.0.1.md)|data.NameAlias[]|nested|-|

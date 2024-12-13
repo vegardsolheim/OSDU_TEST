@@ -652,6 +652,9 @@
   "osdu:wks:reference-data--FacetRole:1.1.0": [
     "osdu:wks:reference-data--FacetRole:1.0.0"
   ],
+  "osdu:wks:reference-data--FlowTestType:1.0.1": [
+    "osdu:wks:reference-data--FlowTestType:1.0.0"
+  ],
   "osdu:wks:reference-data--FluidRheologicalModelType:1.0.1": [
     "osdu:wks:reference-data--FluidRheologicalModelType:1.0.0"
   ],
@@ -798,6 +801,9 @@
   ],
   "osdu:wks:reference-data--SeismicProcessingStageType:1.0.1": [
     "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0"
+  ],
+  "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1": [
+    "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0"
   ],
   "osdu:wks:reference-data--SeismicWaveType:1.0.1": [
     "osdu:wks:reference-data--SeismicWaveType:1.0.0"

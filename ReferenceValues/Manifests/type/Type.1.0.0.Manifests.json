@@ -17314,14 +17314,14 @@
       },
       "data": {
         "Name": "FlowTestType",
-        "Description": "The method used to produce an instance of a flow test record",
+        "Description": "A test of flow rate, pressure and fluids to determine the capability of a well.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FlowTestType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--FlowTestType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FlowTestType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--FlowTestType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -17351,14 +17351,14 @@
       },
       "data": {
         "Name": "FlowTestType.1",
-        "Description": "The method used to produce an instance of a flow test record",
+        "Description": "A test of flow rate, pressure and fluids to determine the capability of a well.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FlowTestType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--FlowTestType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FlowTestType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--FlowTestType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -32707,14 +32707,14 @@
       },
       "data": {
         "Name": "SeismicTraceDataDimensionalityType",
-        "Description": "The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D.",
+        "Description": "The dimensionality of Seismic trace data sets, represent reflections of seismic waves from subsurface layers. They come in different values based on the data acquired and its representation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicTraceDataDimensionalityType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -32744,14 +32744,14 @@
       },
       "data": {
         "Name": "SeismicTraceDataDimensionalityType.1",
-        "Description": "The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D.",
+        "Description": "The dimensionality of Seismic trace data sets, represent reflections of seismic waves from subsurface layers. They come in different values based on the data acquired and its representation.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicTraceDataDimensionalityType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicTraceDataDimensionalityType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",

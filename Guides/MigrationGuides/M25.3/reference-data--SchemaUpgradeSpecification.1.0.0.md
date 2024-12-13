@@ -21,7 +21,9 @@ Content changes (schema unchanged) [osdu:wks:reference-data--SchemaUpgradeSpecif
 | ----- | ----- | ----- | ----- |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--Reservoir:2.0.0 | osdu:wks:master-data--Reservoir:2.0.0 | Schema upgrade instructions for Storage records from kind osdu:wks:master-data--Reservoir:1.2.0 to osdu:wks:master-data--Reservoir:2.0.0 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:2.0.0 | osdu:wks:master-data--ReservoirSegment:2.0.0 | Schema upgrade instructions for Storage records from kind osdu:wks:master-data--ReservoirSegment:1.2.0 to osdu:wks:master-data--ReservoirSegment:2.0.0 | Value added. |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--FlowTestType:1.0.1 | osdu:wks:reference-data--FlowTestType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--FlowTestType:1.0.0 to osdu:wks:reference-data--FlowTestType:1.0.1 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--ReservoirStatusType:1.0.1 | osdu:wks:reference-data--ReservoirStatusType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--ReservoirStatusType:1.0.0 to osdu:wks:reference-data--ReservoirStatusType:1.0.1 | Value added. |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1 | osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0 to osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1 | Value added. |
 
 # Value Spreadsheet and Manifest
 

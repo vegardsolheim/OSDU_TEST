@@ -19,6 +19,7 @@ DEPRECATED: Use ReservoirLifeCycleStatus and IsActiveCondition property instead;
 * Link to &rarr; [Generated Schema ReservoirStatusType.1.0.1.json](../../Generated/reference-data/ReservoirStatusType.1.0.1.json)
 * Link to &rarr; [Community Schema Registration Resource ReservoirStatusType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/reference-data/ReservoirStatusType.1.0.1.json)
 * Link to &rarr; [Example Record ReservoirStatusType.1.0.1.json](../../Examples/reference-data/ReservoirStatusType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Reservoir Management](../../Examples/WorkedExamples/ReservoirManagement/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

@@ -1114,8 +1114,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--FlowTestMeasurementType](../../E-R/reference-data/FlowTestMeasurementType.1.0.0.md)
 <a name="Flow-Test-Type"></a>
 * **Flow Test Type**<br>
-  (OSDU entity type **FlowTestType** in group-type reference-data) Description: _The method used to produce an instance of a flow test record_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--FlowTestType](../../E-R/reference-data/FlowTestType.1.0.0.md)
+  (OSDU entity type **FlowTestType** in group-type reference-data) Description: _A test of flow rate, pressure and fluids to determine the capability of a well._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--FlowTestType](../../E-R/reference-data/FlowTestType.1.0.1.md)
 <a name="Fluid-Additive-Conc-Unit-Of-Measure"></a>
 * **Fluid Additive Conc Unit Of Measure**<br>
   (OSDU entity type **FluidAdditiveConcUnitOfMeasure** in group-type reference-data) Description: _Fluid Additive Concentration Unit of Measure - Unit of measurement for the selected Additive concentration._<br>
@@ -2734,8 +2734,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.5.1.md)
 <a name="Seismic-Trace-Data-Dimensionality-Type"></a>
 * **Seismic Trace Data Dimensionality Type**<br>
-  (OSDU entity type **SeismicTraceDataDimensionalityType** in group-type reference-data) Description: _The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SeismicTraceDataDimensionalityType](../../E-R/reference-data/SeismicTraceDataDimensionalityType.1.0.0.md)
+  (OSDU entity type **SeismicTraceDataDimensionalityType** in group-type reference-data) Description: _The dimensionality of Seismic trace data sets, represent reflections of seismic waves from subsurface layers. They come in different values based on the data acquired and its representation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SeismicTraceDataDimensionalityType](../../E-R/reference-data/SeismicTraceDataDimensionalityType.1.0.1.md)
 <a name="Seismic-Trace-Sort-Order"></a>
 * **Seismic Trace Sort Order**<br>
   (OSDU entity type **SeismicTraceSortOrder** in group-type reference-data) Description: _The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset._<br>

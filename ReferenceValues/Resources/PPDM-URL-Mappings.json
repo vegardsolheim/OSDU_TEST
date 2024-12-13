@@ -43,6 +43,9 @@
   "FacilityStateType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life_Cycle"
   ],
+  "FlowTestType.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Flow_Test_Type"
+  ],
   "GrainDensityMeasurementType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Grain_Density_Measurement_Type"
   ],
@@ -122,6 +125,9 @@
   ],
   "SeismicProcessingStageType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Processing_Stage_Method"
+  ],
+  "SeismicTraceDataDimensionalityType.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Trace_Data_Dimensionality_Type"
   ],
   "SeismicWaveType.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Wave_Type"
