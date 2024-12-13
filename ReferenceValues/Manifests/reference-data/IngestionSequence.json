@@ -2382,6 +2382,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--VshCalculationModel:1.0.0",
+    "Key": "VshCalculationModel.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VshCalculationModel.1.json",
+    "LastCommitDate": "2024-12-13T04:23:41+00:00"
+  },
+  {
     "kind": "reference-data--WeatherType:1.0.0",
     "Key": "WeatherType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WeatherType.1.json",

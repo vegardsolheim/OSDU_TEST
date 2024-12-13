@@ -26,7 +26,8 @@
         "Description": "A method to estimate Vsh, where the gamma-ray (GR) reading is linearly interpolated between clean (sandstone) and shale endpoints.",
         "Code": "Linear",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA cd733833.",
+        "CommitDate": "2024-12-13T04:23:41+00:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "Description": "A non-linear method designed for older formations. It corrects the Vsh derived from the linear method for compaction effects, particularly in older rocks.",
         "Code": "Larionov",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA cd733833.",
+        "CommitDate": "2024-12-13T04:23:41+00:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "Description": "A method designed to account for mixed lithologies and is often used in formations with more complex compositions.",
         "Code": "Clavier",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA cd733833.",
+        "CommitDate": "2024-12-13T04:23:41+00:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "Description": "A method primarily used for laminated formations, assuming a parabolic relationship to better account for variations in shale distribution.",
         "Code": "Stieber",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA cd733833.",
+        "CommitDate": "2024-12-13T04:23:41+00:00"
       }
     }
   ]
