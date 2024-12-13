@@ -21,24 +21,24 @@
   "meta": [],
   "data": {
     "Name": "Volume of Shale",
-    "Description": "An activity template for a basic volume of shale (Vsh) calculation work-step.",
+    "Description": "An Activity Template for a basic volume of shale (Vsh) calculation process.",
     "Source": "OSDU Forum",
-    "VersionCreationReason": "Standardised activity template delivered by the OSDU Forum",
+    "VersionCreationReason": "Standardised Activity Template delivered by the OSDU Forum",
     "Parameters": [
       {
         "Title": "GR WellLog Set",
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:",
         "IsInput": true,
         "IsOutput": false,
         "DataObjectContentType": [
           "work-product-component--WellLog"
         ],
-        "MaxOccurs": 1,
+        "MaxOccurs": -1,
         "MinOccurs": 1
       },
       {
         "Title": "Curve ID",
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:String:",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
         "IsInput": true,
         "IsOutput": false,
         "MaxOccurs": -1,
@@ -46,31 +46,31 @@
         "DefaultValue": {
           "Title": "Curve ID",
           "StringParameter": "GR",
-          "Selection": "'GR' is provided as a default Curve ID value. This Curve ID can be overwritten by the user in the activity instance if the gamma ray curve from the selected Well Log set has a different Curve ID or mnemonic. This is a mandatory property and with unlimited (-1) occurrences ",
-          "ParameterKindID": "namespace:reference-data--ParameterKind:String:"
+          "Selection": "Default Curve ID value of 'GR'. Users can select and input another Curve ID value as required",
+          "ParameterKindID": "{{NAMESPACE}}:reference-data--ParameterKind:String:"
         }
       },
       {
-        "Title": "Minimum Percentile Distribution",
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "Title": "Lower Percentile Distribution",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
         "IsInput": true,
         "IsOutput": false,
-        "MaxOccurs": 1,
+        "MaxOccurs": -1,
         "MinOccurs": 1,
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
         },
       {
-        "Title": "Maximum Percentile Distribution",
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "Title": "Upper Percentile Distribution",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
         "IsInput": true,
         "IsOutput": false,
-        "MaxOccurs": 1,
+        "MaxOccurs": -1,
         "MinOccurs": 1,
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
         },
       {
         "Title": "Minimum Gamma Ray",
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
         "IsInput": true,
         "IsOutput": false,
         "MaxOccurs": 1,
@@ -82,7 +82,7 @@
         },
       {
         "Title": "Maximum Gamma Ray",
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "AllowedParameterKind": "{{NAMESPACE}}::reference-data--ParameterKind:Double:",
         "IsInput": true,
         "IsOutput": false,
         "MaxOccurs": 1,
@@ -94,7 +94,7 @@
       },
       {
         "Title": "IsClippped",
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Boolean:",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Boolean:",
         "IsInput": true,
         "IsOutput": false,
         "MaxOccurs": 1,
@@ -102,51 +102,52 @@
         "DefaultValue": {
           "Title": "IsClippped",
           "BooleanParameter": "true",
-          "Selection": "'true' is provided as a default IsClipped value. This default value can be overwritten by the user in the activity instance",
-          "ParameterKindID": "namespace:reference-data--ParameterKind:Boolean:"
+          "Selection": "Default Is Clipped value of 'true'. Users can select and input another Boolean value e.g. 'false' as required",
+          "ParameterKindID": "{{NAMESPACE}}:reference-data--ParameterKind:Boolean:"
         }
       },
       {
         "Title": "Calculation Model",
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:String:",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:",
         "IsInput": true,
         "IsOutput": false,
         "MaxOccurs": 1,
         "MinOccurs": 1,
+        "DataObjectContentType": [
+          "reference-data--VshCalculationModel"
+        ],
         "DefaultValue": {
           "Title": "Model for Vsh calculation from gamma ray curve",
-          "Index": 1,
-          "Selection": "Investigate reference value option & use data object type -- Default Linear model unless otherwise specified",
-          "StringParameter": "Linear"
+          "Selection": "Default Calculation Model value of 'Linear'. Users can select and input another Calculation Model method value as required",
+          "DataObjectParameter": "{{NAMESPACE}}:reference-data--VshCalculationModel:Linear",
+          "ParameterKindID": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:"
         }
       },
       {
         "Title": "Output WellLog Set",
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:",
         "IsInput": false,
         "IsOutput": true,
         "DataObjectContentType": [
-          "{{NAMESPACE}}:work-product-component--WellLog:"
+          "work-product-component--WellLog:"
         ],
-        "MaxOccurs": 1,
-        "MinOccurs": 1,
-        "DefaultValue": {
-          "Selection": "Be more guiding with defaults -- Selected by end-user"
-        }
+        "MaxOccurs": -1,
+        "MinOccurs": 1
       },
       {
         "Title": "Output Vsh Curve ID",
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:String:",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
         "IsInput": false,
         "IsOutput": true,
-        "MaxOccurs": 1,
+        "MaxOccurs": -1,
         "MinOccurs": 1,
         "DefaultValue": {
           "Title": "Curve ID",
-          "Selection": "Discuss with community",
+          "Selection": "Default Curve ID value of 'Vsh'. Users can select and input another Curve ID value as required",
           "StringParameter": "Vsh",
-          "ParameterKindID": "namespace:reference-data--ParameterKind:String:"
-        }
+          "ParameterKindID": "{{NAMESPACE}}::reference-data--ParameterKind:String:"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
       }
     ],
     "ExtensionProperties": {}

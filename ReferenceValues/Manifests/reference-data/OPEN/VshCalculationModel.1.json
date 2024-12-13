@@ -1,0 +1,117 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--VshCalculationModel:Linear",
+      "kind": "osdu:wks:reference-data--VshCalculationModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Linear",
+        "ID": "Linear",
+        "Description": "A method to estimate Vsh, where the gamma-ray (GR) reading is linearly interpolated between clean (sandstone) and shale endpoints.",
+        "Code": "Linear",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VshCalculationModel:Larionov",
+      "kind": "osdu:wks:reference-data--VshCalculationModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Larionov",
+        "ID": "Larionov",
+        "Description": "A non-linear method designed for older formations. It corrects the Vsh derived from the linear method for compaction effects, particularly in older rocks.",
+        "Code": "Larionov",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VshCalculationModel:Clavier",
+      "kind": "osdu:wks:reference-data--VshCalculationModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Clavier",
+        "ID": "Clavier",
+        "Description": "A method designed to account for mixed lithologies and is often used in formations with more complex compositions.",
+        "Code": "Clavier",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VshCalculationModel:Stieber",
+      "kind": "osdu:wks:reference-data--VshCalculationModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stieber",
+        "ID": "Stieber",
+        "Description": "A method primarily used for laminated formations, assuming a parabolic relationship to better account for variations in shale distribution.",
+        "Code": "Stieber",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA No SHA yet."
+      }
+    }
+  ]
+}

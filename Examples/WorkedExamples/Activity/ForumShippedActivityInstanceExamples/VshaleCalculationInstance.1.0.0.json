@@ -50,14 +50,14 @@
       {
         "Title": "GR WellLog Set",
         "Selection": "Selected by end-user",
-        "DataObjectParameter": "namespace:work-product-component--WellLog:CompLogSet-4ed87e4f-9919-4011-aa39-499953051cce:",
+        "DataObjectParameter": "namespace:work-product-component--WellLog:4ed87e4f-9919-4011-aa39-499953051cce:",
         "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "Curve ID",
         "Index": 0,
-        "Selection": "Selected by end-user",
+        "Selection": "Default",
         "StringParameter": "GR",
         "ParameterKindID": "namespace:reference-data--ParameterKind:String:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
@@ -71,17 +71,17 @@
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
       },
       {
-        "Title": "Minimum Percentile Distribution",
+        "Title": "Lower Percentile Distribution",
         "Selection": "Computed by the process",
-        "DataQuantityParameter": 10,
+        "DataQuantityParameter": 5,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
         "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:%25"
       },
       {
-        "Title": "Maximum Percentile Distribution",
+        "Title": "Upper Percentile Distribution",
         "Selection": "Computed by the process",
-        "DataQuantityParameter": 80,
+        "DataQuantityParameter": 95,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
         "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:%25"
@@ -89,7 +89,7 @@
       {
         "Title": "Minimum Gamma Ray",
         "Selection": "Computed by the process",
-        "DataQuantityParameter": 10,
+        "DataQuantityParameter": 12,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
         "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:gAPI"
@@ -104,14 +104,14 @@
       },
       {
         "Title": "IsClipped",
-        "Selection": "Input by user",
+        "Selection": "Default",
         "BooleanParameter": true,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Boolean:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
       },
       {
         "Title": "Calculation Model",
-        "Selection": "Selected reference value from the user",
+        "Selection": "Default",
         "ParameterKindID": "namespace:reference-data--ParameterKind:ObjectObject:",
         "DataObjectParameter": "namespace:reference-data--VshCalculationModel:Linear",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
@@ -119,18 +119,17 @@
       {
         "Title": "Output WellLog Set",
         "Selection": "Computed by the process",
-        "DataQuantityParameter": 8200.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
+        "DataObjectParameter": "namespace:work-product-component--WellLog:CompLogSet:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:"
       },
       {
         "Title": "Output Vsh Curve ID",
-        "Selection": "Computed by the process",
-        "DataQuantityParameter": 8200.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "Selection": "Default",
+        "StringParameter": "Vsh",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:String:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:%25"
       }
     ],
     "ExtensionProperties": {}
