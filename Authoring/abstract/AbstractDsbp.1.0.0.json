@@ -1,0 +1,39 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractDsbp.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Abstract dsbp Properties",
+  "description": "Standard bp dsbp properties applied by the dsbp source system. This is a schema fragment that can be reused by bp custom sidecar schemas.",
+  "type": "object",
+  "properties": {
+    "Comments": {
+      "type": "string",
+      "title": "Comments",
+      "description": "Comments captured within the dsbp source system."
+    },
+    "CreatedBy": {
+      "type": "string",
+      "title": "Created By",
+      "description": "The user email, the application ID or the name of the application that created the related record in the dsbp source system."
+    },
+    "CreatedDate": {
+      "type": "string",
+      "title": "Created Date",
+      "description": "The date this record was first created in the dsbp source system.",
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
+    },
+    "ChangedDate": {
+      "type": "string",
+      "title": "Changed Date",
+      "description": "The date this record was last changed or modified in the dsbp source system.",
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
+    },
+    "ChangedBy": {
+      "type": "string",
+      "title": "Changed By",
+      "description": "The user email, the application ID or the name of the application that last changed this record in the dsbp source system"
+    }
+  }
+}

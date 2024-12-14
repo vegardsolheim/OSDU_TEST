@@ -867,6 +867,14 @@
       }
     ]
   },
+  "abstract--AbstractDsbp.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractDsbp",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractDsbp:1.0.0",
+    "relations": []
+  },
   "abstract--AbstractFacet.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractFacet",
@@ -9821,6 +9829,38 @@
         "targetEntity": "AbstractMaster.1.2.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "master-data--BpWellboreSidecar.1.0.0": {
+    "dependencies": [
+      "AbstractDsbp.1.0.0"
+    ],
+    "entity_name": "BpWellboreSidecar",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--BpWellboreSidecar:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AbstractDsbp",
+        "targetEntity": "AbstractDsbp.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "x-osdu-side-car-type-to": [
+      {
+        "EntityType": "Wellbore",
+        "GroupType": "master-data",
+        "SideCarToPropertyName": "WellboreID"
       }
     ]
   },

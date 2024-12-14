@@ -81,6 +81,9 @@ WellboreID
 class "BHARun" <<master-data>> {
 WellboreID
 }
+class "BpWellboreSidecar" <<master-data>> {
+WellboreID
+}
 class "CasingDesign" <<master-data>> {
 WellboreID
 }
