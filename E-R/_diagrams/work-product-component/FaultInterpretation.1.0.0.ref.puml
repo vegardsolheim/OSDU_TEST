@@ -43,6 +43,7 @@ GridConnectionSetRepresentation  →  InterpretationID
 IjkGridNumericalAquiferRepresentation  →  InterpretationID
 SealedSurfaceFramework  →  InterpretationID
 SealedVolumeFramework  →  InterpretationID
+SeismicFault  →  AbstractRepresentation.InterpretationID
 SeismicFault  →  InterpretationID
 SeismicHorizon  →  InterpretationID
 SubRepresentation  →  InterpretationID
@@ -59,6 +60,9 @@ InterpretationIDs[]
 }
 class "ReservoirCompartmentInterpretation" <<work-product-component>> {
 BoundaryIDs[]
+}
+class "SeismicFault" <<work-product-component>> {
+InterpretationID
 }
 class "StructuralOrganizationInterpretation" <<work-product-component>> {
 FaultInterpretationIDs[]

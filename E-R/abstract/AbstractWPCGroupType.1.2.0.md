@@ -171,6 +171,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [SeismicBinGrid.1.3.0](../work-product-component/SeismicBinGrid.1.3.0.md) | allOf | one |  |
 | Included by | [SeismicFault.1.2.0](../work-product-component/SeismicFault.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicFault.1.3.0](../work-product-component/SeismicFault.1.3.0.md) | allOf | one |  |
+| Included by | [SeismicFault.2.0.0](../work-product-component/SeismicFault.2.0.0.md) | allOf | one |  |
 | Included by | [SeismicFieldTraceData.1.1.0](../work-product-component/SeismicFieldTraceData.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicHorizon.1.3.0](../work-product-component/SeismicHorizon.1.3.0.md) | allOf | one |  |
 | Included by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | allOf | one |  |

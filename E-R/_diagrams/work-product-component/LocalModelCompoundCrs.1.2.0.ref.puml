@@ -43,6 +43,7 @@ GridConnectionSetRepresentation  →  LocalModelCompoundCrsID
 IjkGridNumericalAquiferRepresentation  →  LocalModelCompoundCrsID
 SealedSurfaceFramework  →  LocalModelCompoundCrsID
 SealedVolumeFramework  →  LocalModelCompoundCrsID
+SeismicFault  →  AbstractRepresentation.LocalModelCompoundCrsID
 SeismicFault  →  LocalModelCompoundCrsID
 SeismicHorizon  →  LocalModelCompoundCrsID
 SubRepresentation  →  LocalModelCompoundCrsID
