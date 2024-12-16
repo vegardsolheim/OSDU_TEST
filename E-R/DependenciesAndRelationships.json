@@ -9832,6 +9832,38 @@
       }
     ]
   },
+  "master-data--BpWellSidecar.1.0.0": {
+    "dependencies": [
+      "AbstractDsbp.1.0.0"
+    ],
+    "entity_name": "BpWellSidecar",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--BpWellSidecar:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AbstractDsbp",
+        "targetEntity": "AbstractDsbp.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "x-osdu-side-car-type-to": [
+      {
+        "EntityType": "Well",
+        "GroupType": "master-data",
+        "SideCarToPropertyName": "WellID"
+      }
+    ]
+  },
   "master-data--BpWellboreSidecar.1.0.0": {
     "dependencies": [
       "AbstractDsbp.1.0.0"

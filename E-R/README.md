@@ -204,7 +204,7 @@ Total number of schemas in this group-type: 6
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 71
+Total number of schemas in this group-type: 72
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -218,6 +218,7 @@ Total number of schemas in this group-type: 71
 * [BlowoutPreventerComponent.1.0.0](master-data/BlowoutPreventerComponent.1.0.0.md) &mdash; _Information related to a component associated with a blowout preventer._
 * [BoundaryFeature.1.1.0](master-data/BoundaryFeature.1.1.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
 * [BpWellboreSidecar.1.0.0](master-data/BpWellboreSidecar.1.0.0.md) &mdash; _A custom bp side-car schema designed to capture bp specific wellbore information_
+* [BpWellSidecar.1.0.0](master-data/BpWellSidecar.1.0.0.md) &mdash; _Enter a meaningful description for BpWellSidecar._
 * [BusinessAssociate.1.0.0](master-data/BusinessAssociate.1.0.0.md) &mdash; _A legal or administrative body, person, institution, or company, or any of its divisions._
 * [BusinessDecision.1.0.0](master-data/BusinessDecision.1.0.0.md) &mdash; _The record of a technical or business decision capturing the context of the decision._
 * [CasingDesign.1.2.0](master-data/CasingDesign.1.2.0.md) &mdash; _The design of the Casing in a wellbore_

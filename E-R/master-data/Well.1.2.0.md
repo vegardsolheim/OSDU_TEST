@@ -276,6 +276,7 @@ The origin of a set of wellbores.
 | Referred to by | [AbstractWellLicenseViolation.1.0.0](../abstract/AbstractWellLicenseViolation.1.0.0.md) | WellID | one |  |
 | Referred to by | [BlowoutPreventer.1.0.0](BlowoutPreventer.1.0.0.md) | WellID | one |  |
 | Referred to by | [BlowoutPreventerComponent.1.0.0](BlowoutPreventerComponent.1.0.0.md) | WellID | one |  |
+| Referred to by | [BpWellSidecar.1.0.0](BpWellSidecar.1.0.0.md) | WellID | one |  |
 | Referred to by | [DowntimeEvent.1.0.0](../work-product-component/DowntimeEvent.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | ReportingEntityID | one |  |
 | Referred to by | [GeoLabelSet.1.0.0](../work-product-component/GeoLabelSet.1.0.0.md) | LabelledEntityID | one |  |

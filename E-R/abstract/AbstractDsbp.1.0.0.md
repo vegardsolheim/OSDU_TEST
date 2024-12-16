@@ -64,6 +64,7 @@ Standard bp dsbp properties applied by the dsbp source system. This is a schema 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [BpWellboreSidecar.1.0.0](../master-data/BpWellboreSidecar.1.0.0.md) | AbstractDsbp | one |  |
+| Included by | [BpWellSidecar.1.0.0](../master-data/BpWellSidecar.1.0.0.md) | AbstractDsbp | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

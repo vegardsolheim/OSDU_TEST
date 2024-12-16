@@ -1,0 +1,49 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/BpWellSidecar.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BpWellSidecar",
+  "description": "Enter a meaningful description for BpWellSidecar.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    }
+  },
+  "properties": {
+    "WellID": {
+      "type": "string",
+      "title": "Well ID",
+      "description": "The identifier of the related parent well.",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    },
+    "AbstractDsbp": {
+      "$ref": "../abstract/AbstractDsbp.1.0.0.json",
+      "title": "Abstract dsbp",
+      "description": "A schema fragment containing common properties from the dsbp source system."
+    }
+  },
+  "required": [
+    "WellID"
+  ],
+  "x-osdu-side-car-type-to": [
+    {
+      "GroupType": "master-data",
+      "EntityType": "Well",
+      "SideCarToPropertyName": "WellID"
+    }
+  ]
+}

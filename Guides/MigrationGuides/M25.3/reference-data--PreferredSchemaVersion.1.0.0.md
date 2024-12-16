@@ -19,6 +19,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PreferredSchemaVers
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:master-data--BpWellboreSidecar:1 | master-data--BpWellboreSidecar major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:master-data--BpWellboreSidecar:1". | Value added. |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:master-data--Reservoir:1 | master-data--Reservoir major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:master-data--Reservoir:1". | Changes in IsPreferredMajorVersion |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:master-data--Reservoir:2 | master-data--Reservoir major version 2 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:master-data--Reservoir:2". | Value added. |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:master-data--ReservoirSegment:1 | master-data--ReservoirSegment major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:master-data--ReservoirSegment:1". | Changes in IsPreferredMajorVersion |

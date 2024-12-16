@@ -81,6 +81,9 @@ WellID
 class "BlowoutPreventerComponent" <<master-data>> {
 WellID
 }
+class "BpWellSidecar" <<master-data>> {
+WellID
+}
 class "WellActivity" <<master-data>> {
 WellID
 }

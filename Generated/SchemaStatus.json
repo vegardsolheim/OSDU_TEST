@@ -208,6 +208,7 @@
   "osdu:wks:master-data--BlowoutPreventerComponent:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--BoundaryFeature:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--BoundaryFeature:1.1.0": "PUBLISHED",
+  "osdu:wks:master-data--BpWellSidecar:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--BpWellboreSidecar:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--BusinessAssociate:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--BusinessDecision:1.0.0": "PUBLISHED",
