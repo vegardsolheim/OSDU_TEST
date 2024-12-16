@@ -4,6 +4,14 @@
 
 # Milestone M25.3 Migration
 
+## work-product-component Group Type
+
+* [Migration from osdu:wks:work-product-component--SeismicFault:1.3.0 &rarr; osdu:wks:work-product-component--SeismicFault:2.0.0](work-product-component--SeismicFault.1.3.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ---
 
 # Links

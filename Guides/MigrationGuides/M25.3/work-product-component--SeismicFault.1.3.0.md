@@ -1,0 +1,77 @@
+<a name="TOC"></a>
+
+[[_TOC_]]
+
+# Migration to `osdu:wks:work-product-component--SeismicFault:2.0.0`
+
+Changes between [osdu:wks:work-product-component--SeismicFault:1.3.0](../../../E-R/work-product-component/SeismicFault.1.3.0.md) and [osdu:wks:work-product-component--SeismicFault:2.0.0](../../../E-R/work-product-component/SeismicFault.2.0.0.md) are listed below.
+
+[//]: # "The Schema property change table contains manual comments, which must be protected? (Yes/No): No"
+[//]: # "Please do not add any comments below this line. The following lines are auto-generated."
+
+# Schema Changes
+
+
+**_WARNING: This schema version migration has to deal with breaking changes! Removed properties are listed in table below._**
+
+|Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
+|-----|-----|-----|-----|-----|
+|data.InterpretationName|string|Name of the interpretation|Name of the interpretation the representation refers to|**_Breaking Change: REMOVED_**|
+|_data.TimeSeries_|_object_|_Time Series_|_Allow to link the geometry of the representation to a particular index of a time series. This is particularly useful for IJK grids used in geomechanical or basin context where the topology and geometry varies against the time._|**_Breaking Change: REMOVED_**|
+|data.TimeSeries.TimeIndex|integer|TimeIndices|Index of the timestamp of the representation in the associated TimeSeries|**_Breaking Change: REMOVED_**|
+|data.TimeSeries.TimeSeriesID<br> &rarr; [TimeSeries](../../../E-R/work-product-component/TimeSeries.1.2.0.md)|string|TimeSeriesID|Time series the representation is associated to|**_Breaking Change: REMOVED_**|
+|data.RealizationIndex|integer|Realization Index|The index of the realization of this representation|**_Breaking Change: REMOVED_**|
+|_data.IndexableElementCount[]_|_object_|_IndexableElementCount_|_Several optional indexable element counts Fragment Description: Defines the count of a particular indexable element in a representation_|**_Breaking Change: REMOVED_**|
+|data.IndexableElementCount[].Count|integer|Count|The count of indexable element|**_Breaking Change: REMOVED_**|
+|data.IndexableElementCount[].IndexableElementID<br> &rarr; [IndexableElement](../../../E-R/reference-data/IndexableElement.1.0.0.md)|string|IndexableElementID|The indexable element which is counted|**_Breaking Change: REMOVED_**|
+|data.LocalModelCompoundCrsID<br> &rarr; [LocalModelCompoundCrs](../../../E-R/work-product-component/LocalModelCompoundCrs.1.2.0.md)|string|ID of the compound CRS where this representation is given|Allow to link a local CRS with this representation|**_Breaking Change: REMOVED_**|
+|data.Remark|string|Remark|Optional comment to capture interpreter thoughts.  Distinguished from Description which is a general explanation of the object.|**_Breaking Change: REMOVED_**|
+|data.SeismicDomainTypeID<br> &rarr; [SeismicDomainType](../../../E-R/reference-data/SeismicDomainType.1.0.0.md)|string|Seismic Domain Type ID|Vertical domain of the fault.  E.g. Time, Depth|**_Breaking Change: REMOVED_**|
+|data.VerticalDatumOffset|number|Vertical Datum Offset|Datum value, the elevation of zero time/depth on the vertical axis in the domain of seismicdomaintype relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum).|**_Breaking Change: REMOVED_**|
+|data.VerticalMeasurementTypeID<br> &rarr; [VerticalMeasurementType](../../../E-R/reference-data/VerticalMeasurementType.1.0.2.md)|string|Vertical Measurement Type ID|Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline.|**_Breaking Change: REMOVED_**|
+|data.ReplacementVelocity|number|Replacement Velocity|Value used to produce vertical static shifts in data.|**_Breaking Change: REMOVED_**|
+|data.VerticalFaultDipAngle|number|Vertical Fault Dip Angle|Maximum vertical angle of fault|**_Breaking Change: REMOVED_**|
+|data.Role<br> &rarr; [RepresentationRole](../../../E-R/reference-data/RepresentationRole.1.0.0.md)|string|Representation Role|The RepresentationRole assigned to this SeismicFault. Examples: FaultSticks, Pick, FaultCenterLine.|**_Breaking Change: REMOVED_**|
+|data.Type<br> &rarr; [RepresentationType](../../../E-R/reference-data/RepresentationType.1.0.0.md)|string|Representation Type|The Fault RepresentationType assigned to this SeismicFault. Examples: PolylineSet, TriangulatedSurface.|**_Breaking Change: REMOVED_**|
+
+[Back to TOC](#TOC)
+
+---
+
+|Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
+|-----|-----|-----|-----|-----|
+|_data.AbstractRepresentation_|_object_|_AbstractRepresentation_|_The group of properties shared by all different kinds of representations._|Added property|
+|data.AbstractRepresentation.InterpretationID<br> &rarr; [EarthModelInterpretation](../../../E-R/work-product-component/EarthModelInterpretation.1.2.0.md)<br> &rarr; [GeobodyBoundaryInterpretation](../../../E-R/work-product-component/GeobodyBoundaryInterpretation.1.2.0.md)<br> &rarr; [GeobodyInterpretation](../../../E-R/work-product-component/GeobodyInterpretation.1.3.0.md)<br> &rarr; [HorizonInterpretation](../../../E-R/work-product-component/HorizonInterpretation.1.2.0.md)<br> &rarr; [RockFluidOrganizationInterpretation](../../../E-R/work-product-component/RockFluidOrganizationInterpretation.1.2.0.md)<br> &rarr; [RockFluidUnitInterpretation](../../../E-R/work-product-component/RockFluidUnitInterpretation.1.3.0.md)<br> &rarr; [StratigraphicUnitInterpretation](../../../E-R/work-product-component/StratigraphicUnitInterpretation.1.3.0.md)<br> &rarr; [StructuralOrganizationInterpretation](../../../E-R/work-product-component/StructuralOrganizationInterpretation.1.2.0.md)<br> &rarr; [FaultInterpretation](../../../E-R/work-product-component/FaultInterpretation.1.2.0.md)<br> &rarr; [AquiferInterpretation](../../../E-R/work-product-component/AquiferInterpretation.1.2.0.md)|string|ID of the interpretation|Allow to link an interpretation with this representation|Added property|
+|data.AbstractRepresentation.InterpretationName|string|Name of the interpretation|Name of the interpretation the representation refers to|Added property|
+|_data.AbstractRepresentation.TimeSeries_|_object_|_Time Series_|_Allow to link the geometry of the representation to a particular index of a time series. This is particularly useful for IJK grids used in geomechanical or basin context where the topology and geometry varies against the time._|Added property|
+|data.AbstractRepresentation.TimeSeries.TimeIndex|integer|TimeIndices|Index of the timestamp of the representation in the associated TimeSeries|Added property|
+|data.AbstractRepresentation.TimeSeries.TimeSeriesID<br> &rarr; [TimeSeries](../../../E-R/work-product-component/TimeSeries.1.2.0.md)|string|TimeSeriesID|Time series the representation is associated to|Added property|
+|data.AbstractRepresentation.RealizationIndex|integer|Realization Index|The index of the realization of this representation|Added property|
+|_data.AbstractRepresentation.IndexableElementCount[]_|_object_|_IndexableElementCount_|_Several optional indexable element counts Fragment Description: Defines the count of a particular indexable element in a representation_|Added property|
+|data.AbstractRepresentation.IndexableElementCount[].Count|integer|Count|The count of indexable element|Added property|
+|data.AbstractRepresentation.IndexableElementCount[].IndexableElementID<br> &rarr; [IndexableElement](../../../E-R/reference-data/IndexableElement.1.0.0.md)|string|IndexableElementID|The indexable element which is counted|Added property|
+|data.AbstractRepresentation.LocalModelCompoundCrsID<br> &rarr; [LocalModelCompoundCrs](../../../E-R/work-product-component/LocalModelCompoundCrs.1.2.0.md)|string|ID of the compound CRS where this representation is given|Allow to link a local CRS with this representation|Added property|
+|data.InterpretationID<br> &rarr; [FaultInterpretation](../../../E-R/work-product-component/FaultInterpretation.1.2.0.md)|string|InterpretationID|The relationship to the Fault Interpretation that this Fault representation is related to. In turn, the Fault Interpretation record contains the relationship to the related interpreted Feature. This named property is intended to limit the AbstractRepresentation target property to a `FaultInterpretation` for simplicity and clarity.|Changes in: Relationship Targets, Included Schema Fragment Version, Title, Description, Pattern, Format|
+|data.RepresentationRole<br> &rarr; [RepresentationRole](../../../E-R/reference-data/RepresentationRole.1.0.0.md)|string|Representation Role|The RepresentationRole assigned to this SeismicFault. Examples: FaultSticks, Pick, FaultCenterLine.|Added property|
+|data.RepresentationType<br> &rarr; [RepresentationType](../../../E-R/reference-data/RepresentationType.1.0.0.md)|string|Representation Type|The Fault RepresentationType assigned to this SeismicFault. Examples: PolylineSet, TriangulatedSurface.|Added property|
+|data.SeismicPickingTypeID<br> &rarr; [SeismicPickingType](../../../E-R/reference-data/SeismicPickingType.1.0.1.md)|string|Seismic Picking Type ID|The picking method used for the seismic faults, for example, Primary seed pick, Interpolated seed pick, Auto tracked seed pick, Mixed, etc.|Changes in: Description|
+|data.DomainTypeID<br> &rarr; [DomainType](../../../E-R/reference-data/DomainType.1.0.0.md)|string|DomainTypeID|Describes the domain of the interpretation, for example, Depth, Time and Mixed domain types. The property is added here to be human friendly and support search use cases.  This information is also captured in the `Horizon Interpretation` and abstract Interpretation fragment. Please be mindful to keep both properties synchronised|Added property|
+|data.SubjectiveClassificationRatingIDs[]<br> &rarr; [SubjectiveClassificationRating](../../../E-R/reference-data/SubjectiveClassificationRating.1.0.0.md)|string|Subjective Classification RatingIDs|An array capturing the classification of Confidence, Quality & Strength applicable to this interpretation. This is different to data quality.|Added property|
+|_data.Remark[]_|_object_|_AbstractRemark_|_An array of remarks, typically from the interpreter,  providing a comment or general explanation of the horizon. Fragment Description: A remark object, pairing a remark text with a source, e.g. an author, and a date, which is typically included in an array. The RemarkSequenceNumber acts as unique key in this case._|Added property|
+|data.Remark[].RemarkSequenceNumber|integer|Remark Sequence Number|A unique identifier for each remark record. This identifier is used to uniquely identify a member in an array of remarks.|Added property|
+|data.Remark[].Remark|string|Remark|A descriptive comment for this remark.|Added property|
+|data.Remark[].RemarkSource|string|Remark Source|The person, vendor, interpreter or other provider of information.|Added property|
+|data.Remark[].RemarkDate|string|Remark Date|The date the remark was issued.|Added property|
+
+[Back to TOC](#TOC)
+
+---
+
+
+[//]: # "End of section Schema Changes"
+
+# Links
+
+* [Back to Milestone](README.md)
+* [Back to Migration Guides](../README.md)
+* [Back to Guides](../../README.md)
