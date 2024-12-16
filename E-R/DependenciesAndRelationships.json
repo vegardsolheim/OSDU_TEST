@@ -58198,6 +58198,138 @@
       }
     ]
   },
+  "work-product-component--SeismicFault.2.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractRepresentation.1.0.0",
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "SeismicFault",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--SeismicFault:2.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "AbstractRepresentation",
+        "targetEntity": "AbstractRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationID",
+        "targetEntity": "FaultInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RepresentationRole",
+        "targetEntity": "RepresentationRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RepresentationType",
+        "targetEntity": "RepresentationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SeismicTraceDataIDs[]",
+        "targetEntity": "SeismicTraceData",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BinGridID",
+        "targetEntity": "SeismicBinGrid",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Seismic3DInterpretationSetID",
+        "targetEntity": "Seismic3DInterpretationSet",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Seismic2DInterpretationSetID",
+        "targetEntity": "Seismic2DInterpretationSet",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicPickingTypeID",
+        "targetEntity": "SeismicPickingType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DomainTypeID",
+        "targetEntity": "DomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicFaultTypeID",
+        "targetEntity": "SeismicFaultType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SubjectiveClassificationRatingIDs[]",
+        "targetEntity": "SubjectiveClassificationRating",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remark[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "work-product-component--SeismicFieldTraceData.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
