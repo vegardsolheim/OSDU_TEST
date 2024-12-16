@@ -7,8 +7,8 @@
 # BpWellboreSidecar [Status: Pending]
 A custom bp side-car schema designed to capture bp specific wellbore information
 * **This is a side-car object**, which delivers bounded context for the domain, extending:
-   * `osdu:wks:master-data--Wellbore:*.*.*` &rarr; [Wellbore](Wellbore.1.5.1.md) via relationship property `WellboreID`
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--BpWellboreSidecar:1.0.0`
+   * `bp:custom-schema:master-data--Wellbore:*.*.*` &rarr; [Wellbore](Wellbore.1.5.1.md) via relationship property `WellboreID`
+* Source `kind` (`x-osdu-schema-source`): `bp:custom-schema:master-data--BpWellboreSidecar:1.0.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M25.3, tag v0.28.3
 * Governance Authorities: OSDU

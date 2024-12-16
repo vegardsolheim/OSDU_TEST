@@ -10,6 +10,13 @@ The tables below list entity types with spatial location information and/or name
 
 [Back to TOC](#TOC)
 
+## master-data
+|Kind|`data.VirtualProperties.DefaultLocation`<br>(Priority List)|`data.VirtualProperties.DefaultName`<br>(Priority List)|Comment|
+|----|----|----|----|
+|&rarr; [bp:custom-schema:master-data--BpWellSidecar:1.0.0](master-data/BpWellSidecar.1.0.0.md) |  - |  | No location defined in schema<br>No name found|
+
+[Back to TOC](#TOC)
+
 ## dataset
 |Kind|`data.VirtualProperties.DefaultLocation`<br>(Priority List)|`data.VirtualProperties.DefaultName`<br>(Priority List)|Comment|
 |----|----|----|----|
@@ -96,7 +103,6 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--BlowoutPreventerComponent:1.0.0](master-data/BlowoutPreventerComponent.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--BoundaryFeature:1.0.0](master-data/BoundaryFeature.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--BoundaryFeature:1.1.0](master-data/BoundaryFeature.1.1.0.md) |  data.SpatialLocation | data.Name | |
-|&rarr; [osdu:wks:master-data--BpWellSidecar:1.0.0](master-data/BpWellSidecar.1.0.0.md) |  - |  | No location defined in schema<br>No name found|
 |&rarr; [osdu:wks:master-data--BpWellboreSidecar:1.0.0](master-data/BpWellboreSidecar.1.0.0.md) |  - |  | No location defined in schema<br>No name found|
 |&rarr; [osdu:wks:master-data--BusinessAssociate:1.0.0](master-data/BusinessAssociate.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--BusinessDecision:1.0.0](master-data/BusinessDecision.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
