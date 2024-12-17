@@ -108,7 +108,6 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.DomainTypeID" → DomainType
 "data.RepresentationRole" → RepresentationRole
 "data.RepresentationType" → RepresentationType
-"data.SeismicFaultTypeID" → SeismicFaultType
 "data.SeismicPickingTypeID" → SeismicPickingType
 "data.SubjectiveClassificationRatingIDs[]" → SubjectiveClassificationRating
 }

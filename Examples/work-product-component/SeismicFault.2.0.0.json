@@ -29,37 +29,7 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "SeismicFaultLength",
-        "FaultNetSlipNumber"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "m2",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m2\",\"baseMeasurement\":{\"ancestry\":\"L2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m2:",
-      "propertyNames": [
-        "SeismicFaultSurfaceArea"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "Euc",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
-      "propertyNames": [
-        "FaultHeaveNumber",
-        "StratigraphicFaultOffset"
-      ]
-    }
-  ],
+  "meta": [],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -380,17 +350,11 @@
     "Seismic2DInterpretationSetID": "namespace:master-data--Seismic2DInterpretationSet:SomeUniqueSeismic2DInterpretationSetID:",
     "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:Automatic:",
     "DomainTypeID": "namespace:reference-data--DomainType:Time:",
-    "SeismicFaultTypeID": "namespace:reference-data--SeismicFaultType:Normal:",
-    "SeismicFaultLength": 12345.6,
-    "SeismicFaultSurfaceArea": 12345.6,
-    "FaultHeaveNumber": 12345.6,
-    "FaultNetSlipNumber": 12345.6,
-    "StratigraphicFaultOffset": 12345.6,
     "Interpreter": "Example Interpreter",
     "SubjectiveClassificationRatingIDs": [
       "namespace:reference-data--SubjectiveClassificationRating:Quantity.VeryHigh:"
     ],
-    "Remark": [
+    "Remarks": [
       {
         "RemarkSequenceNumber": 1,
         "Remark": "Example Remark",

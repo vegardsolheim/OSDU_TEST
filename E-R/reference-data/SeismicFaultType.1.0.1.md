@@ -165,7 +165,6 @@ The geological type of fault that creates a seismic reflection.
 | Referred to by | [SeismicFault.1.1.0](../work-product-component/SeismicFault.1.1.0.md) | SeismicFaultTypeID | one |  |
 | Referred to by | [SeismicFault.1.2.0](../work-product-component/SeismicFault.1.2.0.md) | SeismicFaultTypeID | one |  |
 | Referred to by | [SeismicFault.1.3.0](../work-product-component/SeismicFault.1.3.0.md) | SeismicFaultTypeID | one |  |
-| Referred to by | [SeismicFault.2.0.0](../work-product-component/SeismicFault.2.0.0.md) | SeismicFaultTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

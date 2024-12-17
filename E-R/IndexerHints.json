@@ -5963,7 +5963,7 @@
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
     "data.AbstractRepresentation.IndexableElementCount[]": "object",
-    "data.Remark[]": "object"
+    "data.Remarks[]": "object"
   },
   "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": {
     "data.Artefacts[]": "flattened",

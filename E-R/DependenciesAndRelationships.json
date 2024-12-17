@@ -58310,13 +58310,6 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "SeismicFaultTypeID",
-        "targetEntity": "SeismicFaultType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
         "cardinality": "*",
         "name": "SubjectiveClassificationRatingIDs[]",
         "targetEntity": "SubjectiveClassificationRating",
@@ -58325,7 +58318,7 @@
       },
       {
         "cardinality": "*",
-        "name": "Remark[]",
+        "name": "Remarks[]",
         "targetEntity": "AbstractRemark.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"

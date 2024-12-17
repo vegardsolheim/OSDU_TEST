@@ -234,48 +234,6 @@
                 }
               ]
             },
-            "SeismicFaultTypeID": {
-              "type": "string",
-              "title": "Seismic Fault Type ID",
-              "description": "Geological type of fault geometry. E.g. Thrust (thr), Reverse (rev), Normal(norm)",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicFaultType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "SeismicFaultType"
-                }
-              ]
-            },
-            "SeismicFaultLength": {
-              "type": "number",
-              "title": "Seismic Fault Length",
-              "description": "Maximum linear dimension measured along strike of the slip surface",
-              "x-osdu-frame-of-reference": "UOM:length"
-            },
-            "SeismicFaultSurfaceArea": {
-              "type": "number",
-              "title": "Seismic Fault Surface Area",
-              "description": "Surface Area of the fault plane.",
-              "x-osdu-frame-of-reference": "UOM:area"
-            },
-            "FaultHeaveNumber": {
-              "type": "number",
-              "title": "Fault Heave Number",
-              "description": "Maximum stratigraphic heave, the apparent horizontal component of the net-slip.",
-              "x-osdu-frame-of-reference": "UOM:"
-            },
-            "FaultNetSlipNumber": {
-              "type": "number",
-              "title": "Fault Net Slip Number",
-              "description": "Net (average) Slip.",
-              "x-osdu-frame-of-reference": "UOM:length"
-            },
-            "StratigraphicFaultOffset": {
-              "type": "number",
-              "title": "Stratigraphic Fault Offset",
-              "description": "Maximum vertical offset of faulted strata.",
-              "x-osdu-frame-of-reference": "UOM:"
-            },
             "Interpreter": {
               "type": "string",
               "title": "Interpreter",
@@ -299,9 +257,9 @@
                 ]
               }
             },
-            "Remark": {
+            "Remarks": {
               "type": "array",
-              "title": "Remark",
+              "title": "Remarks",
               "description": "An array of remarks, typically from the interpreter,  providing a comment or general explanation of the horizon.",
               "items": {
                 "$ref": "../abstract/AbstractRemark.1.0.0.json"
