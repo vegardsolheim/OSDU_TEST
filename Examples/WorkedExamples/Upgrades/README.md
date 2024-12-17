@@ -698,6 +698,33 @@ version 1.1.0. The cumulative property path to which the new value
 
 This concludes the upgrade of `AdditiveType` for this particular record. The upgrade can proceed to the next record.
 
+### How to deprecate/supersede a value?
+
+Deprecations are indicated by a standardised text in the reference value's `data.Description` property value, for OSDU
+governed lists these are editable in the reference value workbooks, column Description,
+under [ReferenceValues/Authoring](../../../ReferenceValues/Authoring)
+and [ReferenceValues/Published](../../../ReferenceValues/Published). During the manifest generation, these prefixes are
+inspected using a fixed regular expression. The hints for supersession are extracted automatically. The format is as 
+follows:
+
+```text
+DEPRECATED: Please use Code="{{optional-DifferentType:}}{data.Code-value}" with Name="{data.Name-value}" instead.{optional-other-text} 
+```
+
+Example for the reference-data--AdditiveType record data.Code=Accelerator, which is superseded by a value belonging to a different reference value list reference-data--AdditiveRole with data.Code=Accelerator :
+
+```text
+DEPRECATED: Please use Code="AdditiveRole:Accelerator" with Name="Accelerator" instead.  A chemical that speeds up the rate of a reaction...
+```
+
+All characters are relevant due to the regular expression:
+```regexp
+'DEPRECATED: Please use Code=\"([^\]]+)\" with Name=\"([^\]]+)\" instead.'
+```
+The period after instead is required as well as single blanks and exact casing.
+
+See also [Appendix D.4.2 Reference Value Upgrade](../../../Guides/Chapters/93-OSDU-Schemas.md#appendix-d42-reference-value-upgrade).
+
 [Back to TOC](#TOC)
 
 ---
