@@ -262,6 +262,7 @@ Structural Model Interpretations related to geometric elements such as faults, h
 | Referred to by | [ReservoirSegment.1.0.0](../master-data/ReservoirSegment.1.0.0.md) | StructuralOrganizationInterpretationID | one |  |
 | Referred to by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | StructuralOrganizationInterpretationID | one |  |
 | Referred to by | [ReservoirSegment.1.2.0](../master-data/ReservoirSegment.1.2.0.md) | StructuralOrganizationInterpretationID | one |  |
+| Referred to by | [ReservoirSegment.2.0.0](../master-data/ReservoirSegment.2.0.0.md) | StructuralOrganizationInterpretationID | one |  |
 | Referred to by | [SealedSurfaceFramework.1.0.0](SealedSurfaceFramework.1.0.0.md) | InterpretationID | one |  |
 | Referred to by | [SealedSurfaceFramework.1.1.0](SealedSurfaceFramework.1.1.0.md) | InterpretationID | one |  |
 | Referred to by | [SealedSurfaceFramework.1.2.0](SealedSurfaceFramework.1.2.0.md) | InterpretationID | one |  |
