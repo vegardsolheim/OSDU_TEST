@@ -761,7 +761,14 @@ class OsduApp(wx.Frame):
         self.__setup_function_menu(menu_bar)
         self.__setup_proposal_options(menu_bar)
         self.__manifest_generator_option_widgets = self.__setup_manifest_generator_options(menu_bar)
+        self.__set_up_help(menu_bar)
         self.SetMenuBar(menu_bar)
+
+    def __set_up_help(self, menu_bar: wx.MenuBar):
+        help_menu = wx.Menu()
+        help_menu_item = help_menu.Append(wx.ID_ANY, 'Help', 'Open the help documentation in the browser')
+        self.Bind(wx.EVT_MENU, self.__on_help, help_menu_item)
+        menu_bar.Append(help_menu, "&Help")
 
     def __setup_function_menu(self, menu_bar: wx.MenuBar):
         functions_menu = wx.Menu()
@@ -1082,6 +1089,12 @@ class OsduApp(wx.Frame):
 
     def __on_exit(self, event):
         self.Close()
+
+    @staticmethod
+    def __on_help(event):
+        doc_url = ('https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/'
+                   '_doc/OsduSchemaComposer.md')
+        webbrowser.open(doc_url, new=0, autoraise=True)
 
     def __on_menu_bar_callback(self, event):
         mid = event.GetId()
