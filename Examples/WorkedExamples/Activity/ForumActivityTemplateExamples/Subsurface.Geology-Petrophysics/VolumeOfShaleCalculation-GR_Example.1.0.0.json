@@ -1,5 +1,5 @@
 {
-  "id": "namespace:master-data--ActivityTemplate:GeologyPetrophysics--VolumeOfShaleCalculation-GR-Example",
+  "id": "namespace:work-product-component-Activity:GeologyPetrophysics-VolumeOfShaleCalculation-GR-Example",
   "kind": "osdu:wks:work-product-component--Activity:1.4.0",
   "version": 1562066009929332,
   "acl": {

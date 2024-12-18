@@ -23,15 +23,15 @@
       "data": {
         "Name": "Linear",
         "ID": "Linear",
-        "Description": "A method to estimate Vsh, where the gamma-ray (GR) reading is linearly interpolated between clean (sandstone) and shale endpoints.",
+        "Description": "\tA method to estimate Vsh, where the gamma-ray (GR) reading is linearly interpolated between clean (sandstone) and shale endpoints. Formula: Vsh = (GRlog - GRmin) / (GRmax - GRmin).",
         "Code": "Linear",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA cd733833.",
-        "CommitDate": "2024-12-13T04:23:41+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA 85320e1d.",
+        "CommitDate": "2024-12-18T10:08:04+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--VshCalculationModel:Larionov",
+      "id": "{{NAMESPACE}}:reference-data--VshCalculationModel:LarionovOlder",
       "kind": "osdu:wks:reference-data--VshCalculationModel:1.0.0",
       "acl": {
         "owners": [
@@ -50,13 +50,42 @@
         ]
       },
       "data": {
-        "Name": "Larionov",
-        "ID": "Larionov",
-        "Description": "A non-linear method designed for older formations. It corrects the Vsh derived from the linear method for compaction effects, particularly in older rocks.",
-        "Code": "Larionov",
+        "Name": "Larionov Older",
+        "ID": "LarionovOlder",
+        "Description": "A non-linear method for older formations that corrects Vsh to account for compaction effects in highly compacted, older formations. Formula: Vsh = 0.33 * (2^(2 * Vsh_linear) - 1).",
+        "Code": "LarionovOlder",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA cd733833.",
-        "CommitDate": "2024-12-13T04:23:41+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA 85320e1d.",
+        "CommitDate": "2024-12-18T10:08:04+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--VshCalculationModel:LarionovTertiary",
+      "kind": "osdu:wks:reference-data--VshCalculationModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Larionov Tertiary",
+        "ID": "LarionovTertiary",
+        "Description": "A specific correction method applied to tertiary rocks, adjusting for lower compaction effects common in younger formations. Formula: Vsh = 0.083 * (2^(3.7 * Vsh_linear) - 1).",
+        "Code": "LarionovTertiary",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA 85320e1d.",
+        "CommitDate": "2024-12-18T10:08:04+00:00"
       }
     },
     {
@@ -81,11 +110,11 @@
       "data": {
         "Name": "Clavier",
         "ID": "Clavier",
-        "Description": "A method designed to account for mixed lithologies and is often used in formations with more complex compositions.",
+        "Description": "A method designed to handle mixed lithologies, often used in formations with complex mineral compositions. Formula: Vsh = 1.7 - (3.38 - (Vsh_linear + 0.7)^2)^0.5.",
         "Code": "Clavier",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA cd733833.",
-        "CommitDate": "2024-12-13T04:23:41+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA 85320e1d.",
+        "CommitDate": "2024-12-18T10:08:04+00:00"
       }
     },
     {
@@ -110,11 +139,11 @@
       "data": {
         "Name": "Stieber",
         "ID": "Stieber",
-        "Description": "A method primarily used for laminated formations, assuming a parabolic relationship to better account for variations in shale distribution.",
+        "Description": "A method primarily for laminated formations, using a parabolic relationship to better model shale distribution variations. Formula: Vsh = Vsh_linear / (0.5 + 0.5 * Vsh_linear).",
         "Code": "Stieber",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA cd733833.",
-        "CommitDate": "2024-12-13T04:23:41+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA 85320e1d.",
+        "CommitDate": "2024-12-18T10:08:04+00:00"
       }
     }
   ]
