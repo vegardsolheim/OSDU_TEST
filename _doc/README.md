@@ -3,7 +3,9 @@
 [[_TOC_]]
 
 # Installation, Environment
+
 ## git
+
 Install a local git client to interact with the GitLab repositories. 
 Installation details can be found on
 https://git-scm.com/book/en/v2/Getting-Started-Installing-Git.
@@ -72,8 +74,28 @@ This issue does not yet appear on OSDU Member GitLab repos, but OSDU Community G
 checksum code is found and mistaken for a secret. The default push command can be overridden by:
 
 ```shell
-`git push -o ignoreSecrets`
+git push -o ignoreSecrets
 ```
+
+## Java
+
+The [OsduSchemaComposer application](./OsduSchemaComposer.md) invokes Java  and thus requires a Java client installed 
+on the machine running the script. Please make sure that Java is installed. To find out whether Java is installed:
+
+**On Unix/MacOS:** 
+```shell
+where java
+```
+**On Windows**
+```shell
+which java
+```
+
+If no Java is found:
+
+### How to install Java
+
+Please refer to the online resource on ["How to install Java"](https://www.java.com/en/download/help/download_options.html).
 
 ## Python
 Install Python with the guidance of https://www.python.org/downloads/.
@@ -89,9 +111,9 @@ https://www.jetbrains.com/help/pycharm/installation-guide.html.
 The E-R diagrams are generated using PlantUML, which depends on GraphViz components.
 * Follow the instructions https://www.graphviz.org/download/.
 * E.g. for Windows 
-  1. download the contents of the zip file to `c:\Program Files\Graphviz`
-  1. set up the environment variable GRAPHVIZ_DOT 
-  1. try the following test command:
+  1. download the contents of the zip file to, e.g., Windows `c:\Program Files\Graphviz`
+  2. set up the environment variable GRAPHVIZ_DOT 
+  3. try the following test command from the project root (Windows):
 ```shell script
 C:\ >java -jar _jar\plantuml.jar -testdot
 The environment variable GRAPHVIZ_DOT has been set to D:\Program Files\Graphviz\bin\dot.exe
@@ -137,15 +159,58 @@ git remote set-url origin https://<username>:<personal-access-token>@gitlab.open
 
 Back to the [TOC](#TOC)
 
-## virtualenv, and requirements.txt
+## virtualenv and requirements.txt
 
 It is good practice using a virtual environment, `vitualenv` to run the Python scripts.
 The virtual environment can be created in the IDE's project settings. A new virtual environment is required when
-upgrading the Python version.
+upgrading, e.g., the Python version or upgrading certain packages — the previous 'running' version can be kept 
+unchanged. 
+
+### Creating a virtualenv (Once)
+
+If you are **_not_** using an IDE, a virtual environment can be created with the sequence below. A good convention is to
+place the virtual environment as a subdirectory of the project with the name `venv`:
+
+**Windows**
+```shell
+python -m venv C:\path\to\the\cloned\schema-project\venv
+venv/Scripts/activate
+pip install -r requirements.txt 
+```
+The command prompt is changed to `(venv) `.
+
+**Unix/MacOS**
+```shell
+python -m venv /path/to/the/cloned/schema-project/venv
+source venv/bin/activate
+pip install -r requirements.txt 
+```
+The command prompt is changed to `(venv) `.
+
+---
+Back to the [TOC](#TOC)
+
+### Activating virtualenv (each time)
+
+Each time a new terminal shell is opened, the virtual environment must be activated. Change your working directory to the root of the cloned schema project and: 
+
+**Windows**
+```shell
+venv/Scripts/activate
+```
+
+**Unix/MacOS**
+```shell
+source venv/bin/activate
+```
+
+The command prompt is changed to `(venv) `
 
 ### Installing Requirements
-The Python project dependencies are recorded in [requirements.txt](../requirements.txt). 
-Install the requirements by running 
+
+The Python project dependencies are recorded in [requirements.txt](../requirements.txt). If the dependencies were
+changed, it is **required** to update the dependencies. Install the requirements by running 
+
 ```shell
  pip install -r requirements.txt 
 ```
@@ -158,6 +223,9 @@ The schema generation scripts use environment settings to navigate to other loca
 | Environment Variable Name | Description                                                                                                                                                                                                                                                                                                                                                                                             |
 |---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | COMMUNITY_SCHEMA_REPO     | path to a local copy of the [OSDU Community Schema GitLab Repository](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master). This repo is used as reference for the generation of change reports. The scripts perform a forced synchronization with the master branch. When interacting with the OSDU Community Schema GitLab Repository, a second local repository may be advised. |
+
+If the environment variable is not set, it is possible to select the folder to the cloned community repository in the
+OsduSchemaComposer.py user interface, see [Cloning Community `data-definitions`](./OsduSchemaComposer.md#cloning-community-data-definitions).
 
 # Spell Checking
 All titles and descriptions are subject to spell checking. The dictionary of 
@@ -172,25 +240,37 @@ suppress the warnings.
 Back to the [TOC](#TOC)
 
 # Script Documentation
+
+The typical usage is through this command, assuming there is a virtual environment set up:
+
+```shell
+python OsduSchemaComposer.py -app
+```
+
+This command launches the user interface guiding you through the typical
+workflow; [detailed documentation can be found here](./OsduSchemaComposer.md).
+
+In rare cases it may be convenient to run scripts from the commandline.
+
 See documentation and error messages in the individual scripts (in the typical sequence of execution):
 1. [ProposalGenerator](ProposalGenerator.md)  - to create proposal workbooks from 
    existing schemas with new versions, or empty template workbooks.
    * Generated proposal workbooks must be opened by Microsoft Excel and saved (to calculate the formulae).
-1. [OsduSchemaComposer](OsduSchemaComposer.md) - Schema generation
+2. [OsduSchemaComposer](OsduSchemaComposer.md#command-line-usage) - Schema generation
    * parse new proposals (or all by -force) to create Authoring schemas;
    * convert Authoring schemas to Generated schemas; 
    * determine schema dependencies;
    * determine and report schema changes. 
-1. [Examples](Examples.md) - auto-generated examples
+3. [Examples](Examples.md) - auto-generated examples
    * generate example records for each entity type;
    * validate the auto-generated example records against the schema;
    * or validate OSDU records (e.g. worked examples).
-1. [ErAnalyzer](ErAnalyzer.md) - reporting
-   * creating E-R diagrams;
-   * creating reports for each schema fragment or entity type;
-   * for reference types, report reference value examples (up to 100);
-   * report usage.
-1. [SchemaServiceBootstrapper](SchemaServiceBootstrapper.md) - create resources ready
+4. [~~ErAnalyzer~~](ErAnalyzer.md) - running ErAnalyzer is no longer recommended; run via the [user interface from the OsduSchemaComposer](./OsduSchemaComposer.md#4-documentation).
+   * ~~creating E-R diagrams;~~
+   * ~~creating reports for each schema fragment or entity type;~~
+   * ~~for reference types, report reference value examples (up to 100);~~
+   * ~~report usage.~~
+5. [SchemaServiceBootstrapper](SchemaServiceBootstrapper.md) - create resources ready
    to be loaded into the 
    [Schema service](https://community.opengroup.org/osdu/platform/system/schema-service/-/tree/master/).
 
@@ -212,7 +292,8 @@ Back to the [TOC](#TOC)
 
 ## 2. Parse Proposals, Compose Schemas, Create Examples, Update Documentation
 
-it is most convenient to run the OsduSchemaComposer with a graphical user interface (GUI). The GUI is launched with the following command sequence
+It is most convenient to run the OsduSchemaComposer with a graphical user interface (GUI). The GUI is launched with the
+following command sequence
 
 ### Windows
 

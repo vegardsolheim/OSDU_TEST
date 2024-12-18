@@ -2,6 +2,16 @@
 
 [[_TOC_]]
 
+# Prerequisites
+
+Before running the `OsduSchemaComposer.py`, please make sure that the runtime environment is complete and all
+prerequisites are satisfied. Details are listed in [this section of the main README.md](./README.md#installation-environment) with important guides about
+* [**Python**](./README.md#python) to run the script
+  * To run the OsduSchemaComposer from the commandline, it is advised to use a [virtual environment](./README.md#virtualenv-and-requirementstxt).
+* [**git**](./README.md#git) (a distributed version control system required to connect to the OSDU GitLab remote server(s)).
+* [**Java**](./README.md#java) to run Java packages contained in Java archives, invoked by the OsduSchemaComposer.
+  * The installation of [GraphViz](./README.md#graphviz) is needed in addition to produce the E-R diagram graphics.
+
 # OSDU Schema Composition
 
 OSDU standard records require a number of top-level properties, which are mandated by OSDU. 
@@ -167,6 +177,8 @@ is a button, which starts the processing. If the checkbox next to the button is
    This file excluded from `git`.
 2. **disabled**, the schema generation is skipped (to be used when Worked Examples are created/worked on).
 
+The schema generation is further influenced by the [schema parsing controls](#1-schema-parsing-controls). 
+
 ### 2. Reference Values
 
 If the checkbox next to the label is
@@ -178,6 +190,13 @@ If the checkbox next to the label is
    values are available in [ChangeDetails.json](../ReferenceValues/CompareToArea/ChangeDetails.json) (this file is not part of the git repository).
 2. **disabled**, then no manifests are updated or tested.
 
+Note that [additional controls](#3-reference-values-controls) can invoke thorough re-generation and integrity tests
+validating that the sequence of reference values is ordered such that no references to reference-data records are made,
+which are not 'added' earlier in the manifests.
+
+Spelling errors in codes, names and descriptions are reported, but also saved
+in [`osdu-spelling-error-report.txt`](../osdu-spelling-error-report.txt).
+
 ### 3. Examples
 
 If the checkbox next to the label is
@@ -188,7 +207,7 @@ If the checkbox next to the label is
 2. **disabled**, then the example validation/creation is skipped. This is useful in the early phases of the schema
    proposal work.
 
-Two additional checkboxes control whether to
+Two additional [checkboxes](#2-example-controls) control whether to
 
 * Validate WorkedExamples
 * Create auto-generated examples
@@ -201,9 +220,13 @@ created for new schemas, which have not been published to the OSDU mirror site (
 If the checkbox next to the label is
 
 1. **enabled**, then the individual schema documentation pages, the links to examples, worked examples and migration
-   guides are updated. More details in [ErAnalyzer.md](ErAnalyzer.md), which can also be run via command line.<br>
+   guides are updated.<br>
    Missing entity-domain associations are reported as warning.
 2. **disabled**, then this step is skipped.
+
+Note that the [**_Documentation Controls_**](#4-documentation-controls) have an impact on the speed of the process,
+i.e., if one is sure that the relationships haven't changed then certain steps may be skipped (e.g., E-R diagram 
+updates).
 
 ### 5. Guides/JSON Injection
 
@@ -354,6 +377,10 @@ automatically recorded in the [Guides/MigrationGuides sub-folders](../Guides/Mig
 **_Removed_**. 
 
 This function is included in the ordinary [Reference Values](#2-reference-values) generation phase.
+
+## Help
+
+The final item in the menubar is the Help function, which opens the browser with this documentation page.
 
 Back to the [TOC](#TOC)
 
