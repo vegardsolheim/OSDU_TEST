@@ -11,7 +11,7 @@ The volume of shale (Vsh) calculation model used to generate a Vsh curve output.
 * First deployed with milestone M25.3, tag v0.28.3
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [VshCalculationModel.1.xlsx](../../ReferenceValues/Authoring/VshCalculationModel.1.xlsx)
+* Reference value workbook [VshCalculationModel.1.xlsx](../../ReferenceValues/Published/VshCalculationModel.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-VshCalculationModel.1.0.0.xlsx](../../Proposals/reference-data/schema-VshCalculationModel.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema VshCalculationModel.1.0.0.json](../../Authoring/reference-data/VshCalculationModel.1.0.0.json)
 * Link to &rarr; [Generated Schema VshCalculationModel.1.0.0.json](../../Generated/reference-data/VshCalculationModel.1.0.0.json)
@@ -144,7 +144,7 @@ The volume of shale (Vsh) calculation model used to generate a Vsh curve output.
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VshCalculationModel](../../ReferenceValues/Manifests/reference-data/OPEN/VshCalculationModel.1.json).
-* Link to the reference value workbook for &rarr; [VshCalculationModel.1.xlsx](../../ReferenceValues/Authoring/VshCalculationModel.1.xlsx).
+* Link to the reference value workbook for &rarr; [VshCalculationModel.1.xlsx](../../ReferenceValues/Published/VshCalculationModel.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--VshCalculationModel:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
