@@ -44,7 +44,7 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:GeologyPetrophysics--VolumeOfShaleCalculation-GR",
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:GeologyPetrophysics--VolumeOfShaleCalculation-GR:",
     "ParentProjectID": "namespace:master-data--WellLogAcquisition:Acme1:",
     "Parameters": [
       {
@@ -76,7 +76,7 @@
         "DataQuantityParameter": 5,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:%25"
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:%25:"
       },
       {
         "Title": "Upper Percentile Distribution",
@@ -92,7 +92,7 @@
         "DataQuantityParameter": 12,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:gAPI"
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:gAPI:"
       },
       {
         "Title": "Maximum Gamma Ray",
@@ -113,7 +113,7 @@
         "Title": "Calculation Model",
         "Selection": "Default",
         "ParameterKindID": "namespace:reference-data--ParameterKind:ObjectObject:",
-        "DataObjectParameter": "namespace:reference-data--VshCalculationModel:Linear",
+        "DataObjectParameter": "namespace:reference-data--VshCalculationModel:Linear:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
       },
       {
