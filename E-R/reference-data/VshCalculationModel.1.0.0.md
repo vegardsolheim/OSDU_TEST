@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # VshCalculationModel [Status: Accepted]
-The volume of shale (Vsh) calculation model used to generate a Vsh curve output.
+The volume of shale (Vsh) calculation models used to derive a Vsh output from gamma-ray (GR) measurements.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VshCalculationModel:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M25.3, tag v0.28.3
@@ -140,7 +140,7 @@ The volume of shale (Vsh) calculation model used to generate a Vsh curve output.
 
 # Reference Values for VshCalculationModel
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [VshCalculationModel](../../ReferenceValues/Manifests/reference-data/OPEN/VshCalculationModel.1.json).
@@ -148,11 +148,11 @@ The volume of shale (Vsh) calculation model used to generate a Vsh curve output.
 
 |`id` with prefix `namespace:reference-data--VshCalculationModel:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Clavier|Clavier|Clavier|-|A method designed to handle mixed lithologies, often used in formations with complex mineral compositions. Formula: Vsh = 1.7 - (3.38 - (Vsh_linear + 0.7)^2)^0.5.|Clavier|OSDU|Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA 85320e1d.|2024-12-18T10:08:04+00:00|
-|LarionovOlder|LarionovOlder|Larionov Older|-|A non-linear method for older formations that corrects Vsh to account for compaction effects in highly compacted, older formations. Formula: Vsh = 0.33 * (2^(2 * Vsh_linear) - 1).|LarionovOlder|OSDU|Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA 85320e1d.|2024-12-18T10:08:04+00:00|
-|LarionovTertiary|LarionovTertiary|Larionov Tertiary|-|A specific correction method applied to tertiary rocks, adjusting for lower compaction effects common in younger formations. Formula: Vsh = 0.083 * (2^(3.7 * Vsh_linear) - 1).|LarionovTertiary|OSDU|Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA 85320e1d.|2024-12-18T10:08:04+00:00|
-|Linear|Linear|Linear|-|A method to estimate Vsh, where the gamma-ray (GR) reading is linearly interpolated between clean (sandstone) and shale endpoints. Formula: Vsh = (GRlog - GRmin) / (GRmax - GRmin).|Linear|OSDU|Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA 85320e1d.|2024-12-18T10:08:04+00:00|
-|Stieber|Stieber|Stieber|-|A method primarily for laminated formations, using a parabolic relationship to better model shale distribution variations. Formula: Vsh = Vsh_linear / (0.5 + 0.5 * Vsh_linear).|Stieber|OSDU|Workbook ReferenceValues/Authoring/VshCalculationModel.1.xlsx; commit SHA 85320e1d.|2024-12-18T10:08:04+00:00|
+|Clavier|Clavier|Clavier|-|A method designed to handle mixed lithologies, often used in formations with complex mineral compositions. Formula: Vsh = 1.7 - (3.38 - (Vsh_linear + 0.7)^2)^0.5.|Clavier|OSDU|Workbook ReferenceValues/Published/VshCalculationModel.1.xlsx; commit SHA 2a6e3c05.|2024-12-19T05:35:10+00:00|
+|LarionovOlder|LarionovOlder|Larionov Older|-|A non-linear method for older formations that corrects Vsh to account for compaction effects in highly compacted, older formations. Formula: Vsh = 0.33 * (2^(2 * Vsh_linear) - 1).|LarionovOlder|OSDU|Workbook ReferenceValues/Published/VshCalculationModel.1.xlsx; commit SHA 2a6e3c05.|2024-12-19T05:35:10+00:00|
+|LarionovTertiary|LarionovTertiary|Larionov Tertiary|-|A specific correction method applied to tertiary rocks, adjusting for lower compaction effects common in younger formations. Formula: Vsh = 0.083 * (2^(3.7 * Vsh_linear) - 1).|LarionovTertiary|OSDU|Workbook ReferenceValues/Published/VshCalculationModel.1.xlsx; commit SHA 2a6e3c05.|2024-12-19T05:35:10+00:00|
+|Linear|Linear|Linear|-|A method to estimate Vsh, where the gamma-ray (GR) reading is linearly interpolated between clean (sandstone) and shale endpoints. Formula: Vsh = (GRlog - GRmin) / (GRmax - GRmin).|Linear|OSDU|Workbook ReferenceValues/Published/VshCalculationModel.1.xlsx; commit SHA 2a6e3c05.|2024-12-19T05:35:10+00:00|
+|Stieber|Stieber|Stieber|-|A method primarily for laminated formations, using a parabolic relationship to better model shale distribution variations. Formula: Vsh = Vsh_linear / (0.5 + 0.5 * Vsh_linear).|Stieber|OSDU|Workbook ReferenceValues/Published/VshCalculationModel.1.xlsx; commit SHA 2a6e3c05.|2024-12-19T05:35:10+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
