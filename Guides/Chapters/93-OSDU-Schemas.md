@@ -579,7 +579,9 @@ into [reference-data--ReferenceValueUpgradeLookUp](../../E-R/reference-data/Refe
 feed the Schema Upgrade Service.
 
 A number of examples have been worked out in
-the [WorkedExamples/Upgrades](../../Examples/WorkedExamples/Upgrades/README.md).
+the [WorkedExamples/Upgrades](../../Examples/WorkedExamples/Upgrades/README.md). The documentation also offers a detailed
+sequence of steps to create and validate reference value deprecations and supersession in
+section [**_How to deprecate/supersede a value?_**](../../Examples/WorkedExamples/Upgrades/README.md#how-to-deprecatesupersede-a-value)
 
 ## Appendix D.5 Schema Version Management/Configuration
 

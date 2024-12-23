@@ -700,6 +700,8 @@ This concludes the upgrade of `AdditiveType` for this particular record. The upg
 
 ### How to deprecate/supersede a value?
 
+#### 1. Supersession Definition
+
 Deprecations are indicated by a standardised text in the reference value's `data.Description` property value, for OSDU
 governed lists these are editable in the reference value workbooks, column Description,
 under [ReferenceValues/Authoring](../../../ReferenceValues/Authoring)
@@ -724,6 +726,47 @@ All characters are relevant due to the regular expression:
 The period after instead is required as well as single blanks and exact casing.
 
 See also [Appendix D.4.2 Reference Value Upgrade](../../../Guides/Chapters/93-OSDU-Schemas.md#appendix-d42-reference-value-upgrade).
+
+#### 2. Creating Supersession Resources (Member GitLab)
+
+The sequence of actions is as follows:
+
+1. Update the value **Description** reference-value workbooks as explained
+   in [Simple Reference Value Upgrade](#simple-reference-value-upgrade)
+   and [Complex Reference Value Upgrade](#complex-reference-value-upgrade).
+2. In the OsduSchemaComposer
+   app ([member GitLab only](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/OsduSchemaComposer.md#6-schema-upgrades)),
+   execute the "Schema Upgrades" step, which performs upgrade resource generation for both schemas and reference values.
+   * If the extraction of the supersession data was successful, a JSON file with the reference value list name will be 
+     created in the 
+     [member GitLab folder ReferenceValues/Resources/OSDU/SchemaAndValueUpgrade/ValueUpgradeResources/Configurations](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/ReferenceValues/Resources/OSDU/SchemaAndValueUpgrade/ValueUpgradeResources/Configurations), or as [relative link (only working on member Gitlab site)](../../../ReferenceValues/Resources/OSDU/SchemaAndValueUpgrade/ValueUpgradeResources/Configurations). 
+
+#### 3. Supersession Validation
+
+1. **_Please validate_** that the file for superseded values exists. It is supposed to contain the LookUp dictionary
+   as explained in sections
+   [3.1 Simple Swap](#31-simple-swap) and [3.2 Complex Reassignment](#32-complex-reassignment).
+2. If no such file is created or some look-up definitions are missing, please review the exact Description text, which
+   needs to match the pattern defined in section [1. Supersession Definition](#1-supersession-definition).
+3. These resources are now ready to generate/update the [ReferenceValueUpgrade manifest](../../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json), via the [Authoring/ReferenceValueUpgradeLookUp.2.xlsx](../../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx).
+4. In the OsduSchemaComposer
+   app, ([member GitLab only](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/OsduSchemaComposer.md#2-reference-values)),
+   re-run the "Reference Values". **_Make 
+   sure that the option "Run Integrity Tests on Reference Value Manifests" is checked._** This will validate that
+   the superseded codes actually exist as reference value record ids. <br>Continue only if this succeeds.
+
+#### 4. Commit Reference Value Workbooks
+
+* Commit the modified reference value
+   workbooks in [ReferenceValues/Authoring](../../../ReferenceValues/Authoring)
+   and/or [ReferenceValues/Published](../../../ReferenceValues/Published).
+
+#### 5. Finalise
+
+1. Uncheck the "Run Integrity Tests on Reference Value Manifests", since the validation was successful in step 3.
+2. Finally, rerun the "Reference Values" step in the OsduSchemaComposer to create the final version of the manifests.
+3. Under the Functions menu, please run "Update AllReferenceValues.xlsx and AllEntitiesProperties.xlsx".
+4. Commit the manifests and changed resources. If necessary, add the new markdown files under MigrationGuides and commit them. These documentation files will list all the relevant changes to the list(s), including ReferenceValueUpgradeLookUp.
 
 [Back to TOC](#TOC)
 
