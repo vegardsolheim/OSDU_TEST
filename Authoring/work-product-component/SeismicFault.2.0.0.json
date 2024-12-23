@@ -48,7 +48,7 @@
         "InterpretationID": {
           "type": "string",
           "title": "InterpretationID",
-          "description": "The relationship to the Fault Interpretation that this Fault representation is related to. In turn, the Fault Interpretation record contains the relationship to the related interpreted Feature. This named property is intended to limit the AbstractRepresentation target property to a `FaultInterpretation` for simplicity and clarity.",
+          "description": "The relationship to the Fault Interpretation that this Fault representation is associated with. The Fault Interpretation record, in turn, contains the relationship to the related interpreted Feature. This named property is intended to constrain the AbstractRepresentation target property to a FaultInterpretation for simplicity and clarity.",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-FaultInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "RepresentationRole": {
@@ -109,19 +109,19 @@
         "SeismicPickingTypeID": {
           "type": "string",
           "title": "Seismic Picking Type ID",
-          "description": "The picking method used for the seismic faults, for example, Primary seed pick, Interpolated seed pick, Auto tracked seed pick, Mixed, etc.",
+          "description": "The picking method used for the seismic fault.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SeismicPickingType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "DomainTypeID": {
           "type": "string",
           "title": "DomainTypeID",
-          "description": "Describes the domain of the interpretation, for example, Depth, Time and Mixed domain types.\nThe property is added here to be human friendly and support search use cases. \nThis information is also captured in the `Horizon Interpretation` and abstract Interpretation fragment. Please be mindful to keep both properties synchronised",
+          "description": "Describes the domain of the interpretation, for example, Depth, Time and Mixed domain types.\nThe property is added here to be human friendly and support search use cases. \nThis information is also captured in the `Fault Interpretation` WPC. Please be mindful to keep both properties synchronised.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "Interpreter": {
           "type": "string",
           "title": "Interpreter",
-          "description": "The person or team who interpreted the fault data."
+          "description": "The person or team who interpreted the fault."
         },
         "SubjectiveClassificationRatingIDs": {
           "type": "array",
