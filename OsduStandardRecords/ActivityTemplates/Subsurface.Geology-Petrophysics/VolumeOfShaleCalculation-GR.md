@@ -17,6 +17,14 @@ The Volume of Shale Activity Template defines a structured process for calculati
 
 ---
 
+# Overview Diagram of this Activity Template
+
+![overview](../Illustrations/VolumeOfShaleCalculation-GR.png)
+
+[Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
+
+---
+
 # Input and Output Parameters, and Default values of this Activity Template
 Notes:
 * Default values can be overwritten by the user
@@ -62,7 +70,11 @@ This specialised `ActivityTemplate`, developed by the OSDU Forum, supports and f
 The `ID` follows the pattern: `master-data--ActivityTemplate:<OSDU Level 1 Domain>.<OSDU Level 2 Domain>--<Template Name>`. 
 For example: `master-data--ActivityTemplate:Subsurface.GeologyPetrophysics--VolumeOfShaleCalculation-GR`. Record variables are represented using double curly brackets, e.g., `{{VARIABLE}}`, following the pattern of OSDU Data Platform reference value manifests. 
 
+[Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
+
 
 # Copyright Notice
 _**Copyright 2023, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._
+
+[Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
