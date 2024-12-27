@@ -1,140 +1,68 @@
-# `VolumeOfShaleCalculation - GR` - Activity Template Guide
+<a name="TOC"></a>
 
-## Table of Contents
+### Table of Contents
 
-1. [Activity Template Metadata](#activity-template-metadata)
-2. [Purpose and Benefits of the Activity Template](#purpose-and-benefits-of-the-activity-template)
-3. [Overview of the Volume of Shale Activity Template](#overview-of-the-volume-of-shale-activity-template)
-   - [Input Parameters](#input-parameters)
-   - [Output Parameters](#output-parameters)
+[[_TOC_]]
 
-## Activity Template Metadata
+# Volume of Shale (Vsh) Calculation from Gamma ray (GR) Measurements [Status: Accepted]
+The Volume of Shale Activity Template defines a structured process for calculating Vsh using GR measurements from selected OSDU Data Platform WellLog sets. It includes clearly defined input and output parameters, along with suggested default values to ensure accurate and consistent calculations. This enables repeatable results, with full data lineage, and facilitates ensembles and sensitivity analysis.
+* Schema `kind`: `osdu:wks:master-data--ActivityTemplate:1.1.0` 
+* Record ID: `{{NAMESPACE}}:master-data--ActivityTemplate:GeologyPetrophysics--VolumeOfShaleCalculation-GR.1.0.0`
+* Record `Version`: `1.0.0`
+* Schema status: PUBLISHED
+* First deployed with milestone M25, tag v0.28.1
+* Governance Authorities: OSDU
 
----
-
-### Overview
-| **Attribute**       | **Details**                                                                                                                                            |
-|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Name**            | Volume of Shale Calculation - GR                                                                                                      |
-| **Status**          | Accepted                                                                                                                                               |
-| **Description**     | A structured template for calculating the volume of shale (Vsh) using gamma ray (GR) measurements. |
-| **Source Kind**     | `osdu:wks:master-data--ActivityTemplate:1.1.0`                                                                                                         |
-| **Schema Status**   | Published                                                                                                                                              |
-| **First Deployed**  | Milestone M25                                                                                                                                          |
+[Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
 
 ---
 
-## Purpose and Benefits of the Activity Template
+# Input and Output Parameters, and Default values of this Activity Template
+Notes:
+* Default values can be overwritten by the user
+* Minimum Occurrence of `1` is a required property. Infinity is represented by a `-1` 
+* Parameters can have either a `UnitQuantity` or a PWLS `PropertyType`
 
-The OSDU Activity Template for Volume of Shale (Vsh) calculation standardizes workflows, ensuring consistency, accuracy, and adaptability. Key benefits include:
 
-- **Automation**: Reduces manual effort by automating Vsh calculations from gamma ray logs.
-- **Standardization**: Ensures adherence to industry methodologies for reliable results.
-- **Collaboration**: Facilitates sharing of workflows across teams and organizations.
-- **Customization**: Configurable parameters to address diverse geological scenarios.
+## 1. Table of Input Parameters
 
-This template empowers users to derive critical shale volume estimates for improved reservoir characterization and informed decision-making.
 
----
+| Parameter Name                  | Parameter Kind | Description                                                                                                        | Default Value | Data Object Content Type              | Unit Quantity | PWLS Property Name | Minimum Occurrence [Required] | Maximum Occurrence |
+|---------------------------------|----------------|--------------------------------------------------------------------------------------------------------------------|---------------|---------------------------------------|---------------|--------------------|-------------------------------|--------------------|
+| `WellLog Set`                   | DataObject     | A user selects the 'WellLog' data set that contains the required Curve ID                                          |               | `work-product-component--WellLog`     |               |                    | 1                             | Infinity           | 
+| `Curve ID`                      | String         | A user selected the relevent Curve ID from the OSDU `WellLog`                                                      | `GR`          |                                       |               |                    | 1                             | Infinity           |
+| `Lower Percentile Distribution` | Double         | A user enter section of the lower bounds of input measurement distribution, for example  a value of  5%            |               |                                       | Dimensionless |                    | 1                             | Infinity           |
+| `Upper Percentile Distribution` | Double         | A user enter section of the upper or higher bounds of input measurement distribution, for example  a value of  95% |               |                                       | Dimensionless |                    | 1                             | Infinity           |
+| `Minimum Gamma Ray`             | Double         | A user enter section of the minimum gamma ray value from the distribution                                          |               |                                       |               | gamma ray          | 1                             | Infinity           |
+| `Maximum Gamma Ray`             | Double         | A user enter section of the maximum gamma ray value from the distribution                                          |               |                                       |               | max gamma ray      | 1                             | Infinity           |
+| `IsClipped`                     | Boolean        | A user enter section to indicate if the distribution of input values i.e. GR have been clipped                     | `true`        |                                       |               |                    | 1                             | Infinity           |
+| `Calculation Model`             | DataObject     | The model used to generate the Vsh values. This is an OSDU reference value list `VshCalculationModel`              | `Linear`      | `reference-data--VshCalculationModel` |               |                    | 1                             | 1                  |
 
-## Overview of the Volume of Shale Activity Template
+[Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
 
-The Volume of Shale Activity Template defines a structured process for calculating Vsh using GR data from well logs. It includes clearly defined input and output parameters to ensure accurate and consistent calculations.
-
-### Input Parameters
-
-The following parameters are required as inputs to calculate the volume of shale:
-
-#### WellLog Set
-
-- **Purpose**: Provides the input well log data containing gamma ray measurements.
-- **Type**: DataObject
-- **Details**:
-  - Must be of type `work-product-component--WellLog`.
-  - At least one instance is required.
-  - No maximum limit.
-
-#### Curve ID
-
-- **Purpose**: Identifies the gamma ray curve in the input data.
-- **Type**: String
-- **Details**:
-  - Default value is `GR` (Gamma Ray).
-  - At least one value is required.
-  - Supports multiple instances if necessary.
-
-#### Lower Percentile Distribution
-
-- **Purpose**: Specifies the lower bound for gamma ray percentile distribution.
-- **Type**: Double
-- **Details**:
-  - Must use a recognized unit quantity ID.
-  - At least one value is required.
-
-#### Upper Percentile Distribution
-
-- **Purpose**: Specifies the upper bound for gamma ray percentile distribution.
-- **Type**: Double
-- **Details**:
-  - Must use a recognized unit quantity ID.
-  - At least one value is required.
-
-#### Minimum Gamma Ray
-
-- **Purpose**: Represents the minimum gamma ray value considered for the calculation.
-- **Type**: Double
-- **Details**:
-  - Defined by the property type `gamma ray`.
-  - At least one value is required.
-
-#### Maximum Gamma Ray
-
-- **Purpose**: Represents the maximum gamma ray value considered for the calculation.
-- **Type**: Double
-- **Details**:
-  - Defined by the property type `max gamma ray`.
-  - At least one value is required.
-
-#### IsClipped
-
-- **Purpose**: Determines whether values outside the range should be clipped.
-- **Type**: Boolean
-- **Details**:
-  - Default value is `true`.
-  - Users can set it to `false` if clipping is not required.
-  - At least one value is required.
-
-#### Calculation Model
-
-- **Purpose**: Specifies the calculation model for Vsh.
-- **Type**: DataObject
-- **Details**:
-  - Must use a content type `reference-data--VshCalculationModel`.
-  - Default value is `Linear`.
-  - Only one instance is allowed.
 
 ---
 
-### Output Parameters
+## 2. Table of Output Parameters
 
-The following parameters represent the outputs of the Vsh calculation:
+| Parameter Name        | Parameter Kind | Description                                                                     | Default Value | Data Object Content Type          | Unit Quantity | PWLS Property Name | Minimum Occurrence [Required] | Maximum Occurrence |
+|-----------------------|----------------|---------------------------------------------------------------------------------|---------------|-----------------------------------|---------------|--------------------|-------------------------------|--------------------|
+| `Output WellLog Set`  | DataObject     | Reference to the 'WellLog' data set that contains the calculated `Vsh` Curve ID |               | `work-product-component--WellLog` |               |                    | 1                             | Infinity           | 
+| `Output Vsh Curve ID` | String         | The `CurveID` identifier of the resulting calculated Vsh                        | `Vsh`         |                                   |               | Dimensionless      | 1                             | Infinity           |
 
-#### Output WellLog Set
-
-- **Purpose**: Contains the resulting well log data with calculated Vsh values.
-- **Type**: DataObject
-- **Details**:
-  - Must be of type `work-product-component--WellLog`.
-  - At least one instance is required.
-
-#### Output Vsh Curve ID
-
-- **Purpose**: Identifies the resulting Vsh curve in the output data.
-- **Type**: String
-- **Details**:
-  - Default value is `Vsh`.
-  - Users can customize this value if needed.
-  - At least one value is required.
+[Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
 
 ---
+## Activity Template Usage
 
+This specialised `ActivityTemplate`, developed by the OSDU Forum, supports and facilitates standardised processes and workflows across organisations and industries. It enhances the OSDU Data Platform’s Lineage capability, supporting complex workflows and derived data sets.  
+
+`ExtensionProperties` are not included with this record. If an organisation chooses to customise or extend the provided `ActivityTemplate`, it is recommended to create a new version with a unique and recognisable record `ID` and register it within their OSDU Data Platform environment.  
+
+The `ID` follows the pattern: `master-data--ActivityTemplate:<OSDU Level 1 Domain>.<OSDU Level 2 Domain>--<Template Name>`. 
+For example: `master-data--ActivityTemplate:Subsurface.GeologyPetrophysics--VolumeOfShaleCalculation-GR`. Record variables are represented using double curly brackets, e.g., `{{VARIABLE}}`, following the pattern of OSDU Data Platform reference value manifests. 
+
+
+# Copyright Notice
+_**Copyright 2023, The Open Group**_ <br/>
+_Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._
