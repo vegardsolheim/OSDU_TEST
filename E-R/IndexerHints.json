@@ -5962,8 +5962,8 @@
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
-    "data.AbstractRepresentation.IndexableElementCount[]": "object",
-    "data.Remarks[]": "object"
+    "data.IndexableElementCount[]": "object",
+    "data.Remarks[]": "flattened"
   },
   "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": {
     "data.Artefacts[]": "flattened",

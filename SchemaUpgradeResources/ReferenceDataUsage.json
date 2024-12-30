@@ -55189,7 +55189,7 @@
     ],
     "osdu:wks:work-product-component--SeismicFault:2.0.0": [
       {
-        "Path": "data.AbstractRepresentation.IndexableElementCount[].IndexableElementID",
+        "Path": "data.IndexableElementCount[].IndexableElementID",
         "SearchModeIDs": [
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
         ]

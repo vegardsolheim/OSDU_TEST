@@ -58241,7 +58241,7 @@
       },
       {
         "cardinality": "1",
-        "name": "AbstractRepresentation",
+        "name": "allOf",
         "targetEntity": "AbstractRepresentation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"

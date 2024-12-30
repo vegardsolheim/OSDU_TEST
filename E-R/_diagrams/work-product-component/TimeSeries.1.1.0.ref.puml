@@ -43,7 +43,6 @@ GridConnectionSetRepresentation  →  TimeSeries.TimeSeriesID
 IjkGridNumericalAquiferRepresentation  →  TimeSeries.TimeSeriesID
 SealedSurfaceFramework  →  TimeSeries.TimeSeriesID
 SealedVolumeFramework  →  TimeSeries.TimeSeriesID
-SeismicFault  →  AbstractRepresentation.TimeSeries.TimeSeriesID
 SeismicFault  →  TimeSeries.TimeSeriesID
 SeismicHorizon  →  TimeSeries.TimeSeriesID
 SubRepresentation  →  TimeSeries.TimeSeriesID

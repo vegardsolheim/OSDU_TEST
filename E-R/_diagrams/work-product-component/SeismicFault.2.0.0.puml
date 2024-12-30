@@ -62,9 +62,7 @@ class "Seismic2DInterpretationSet" <<master-data>>
 class "Seismic3DInterpretationSet" <<master-data>>
 "SeismicFault" --> "1" "Seismic3DInterpretationSet" : "Seismic3DInterpretationSetID"
 class "AquiferInterpretation" <<work-product-component>>
-abstract "AbstractRepresentation" <<nested>>
-"SeismicFault" *-- "1" "AbstractRepresentation"
-"AbstractRepresentation" --> "1" "AquiferInterpretation" : "InterpretationID"
+"SeismicFault" --> "1" "AquiferInterpretation" : "InterpretationID"
 class "DataQuality" <<work-product-component>>
 abstract "AcceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "AcceptableUsage[]"
@@ -73,39 +71,39 @@ abstract "UnacceptableUsage[]" <<nested array>>
 "TechnicalAssurances[]" *-- "*" "UnacceptableUsage[]"
 "UnacceptableUsage[]" --> "1" "DataQuality" : "DataQualityID"
 class "EarthModelInterpretation" <<work-product-component>>
-"AbstractRepresentation" --> "1" "EarthModelInterpretation" : "InterpretationID"
+"SeismicFault" --> "1" "EarthModelInterpretation" : "InterpretationID"
 class "FaultInterpretation" <<work-product-component>>
-"AbstractRepresentation" --> "1" "FaultInterpretation" : "InterpretationID"
 "SeismicFault" --> "1" "FaultInterpretation" : "InterpretationID"
 class "GeobodyBoundaryInterpretation" <<work-product-component>>
-"AbstractRepresentation" --> "1" "GeobodyBoundaryInterpretation" : "InterpretationID"
+"SeismicFault" --> "1" "GeobodyBoundaryInterpretation" : "InterpretationID"
 class "GeobodyInterpretation" <<work-product-component>>
-"AbstractRepresentation" --> "1" "GeobodyInterpretation" : "InterpretationID"
+"SeismicFault" --> "1" "GeobodyInterpretation" : "InterpretationID"
 class "HorizonInterpretation" <<work-product-component>>
-"AbstractRepresentation" --> "1" "HorizonInterpretation" : "InterpretationID"
+"SeismicFault" --> "1" "HorizonInterpretation" : "InterpretationID"
 class "LocalModelCompoundCrs" <<work-product-component>>
-"AbstractRepresentation" --> "1" "LocalModelCompoundCrs" : "LocalModelCompoundCrsID"
+"SeismicFault" --> "1" "LocalModelCompoundCrs" : "LocalModelCompoundCrsID"
 class "RockFluidOrganizationInterpretation" <<work-product-component>>
-"AbstractRepresentation" --> "1" "RockFluidOrganizationInterpretation" : "InterpretationID"
+"SeismicFault" --> "1" "RockFluidOrganizationInterpretation" : "InterpretationID"
 class "RockFluidUnitInterpretation" <<work-product-component>>
-"AbstractRepresentation" --> "1" "RockFluidUnitInterpretation" : "InterpretationID"
+"SeismicFault" --> "1" "RockFluidUnitInterpretation" : "InterpretationID"
 class "SeismicBinGrid" <<work-product-component>>
 "SeismicFault" --> "1" "SeismicBinGrid" : "BinGridID"
 class "SeismicTraceData" <<work-product-component>>
 "SeismicFault" --> "*" "SeismicTraceData" : "SeismicTraceDataIDs[]"
 class "StratigraphicUnitInterpretation" <<work-product-component>>
-"AbstractRepresentation" --> "1" "StratigraphicUnitInterpretation" : "InterpretationID"
+"SeismicFault" --> "1" "StratigraphicUnitInterpretation" : "InterpretationID"
 class "StructuralOrganizationInterpretation" <<work-product-component>>
-"AbstractRepresentation" --> "1" "StructuralOrganizationInterpretation" : "InterpretationID"
+"SeismicFault" --> "1" "StructuralOrganizationInterpretation" : "InterpretationID"
 class "TimeSeries" <<work-product-component>>
 abstract "TimeSeries" <<nested>>
-"AbstractRepresentation" *-- "1" "TimeSeries"
+"SeismicFault" *-- "1" "TimeSeries"
 "TimeSeries" --> "1" "TimeSeries" : "TimeSeriesID"
 
 class "Reference Data Relationships" <<reference-data>> {
-"data.AbstractRepresentation.IndexableElementCount[].IndexableElementID" → IndexableElement
-==
 "data.DomainTypeID" → DomainType
+==
+"data.IndexableElementCount[].IndexableElementID" → IndexableElement
+==
 "data.RepresentationRole" → RepresentationRole
 "data.RepresentationType" → RepresentationType
 "data.SeismicPickingTypeID" → SeismicPickingType

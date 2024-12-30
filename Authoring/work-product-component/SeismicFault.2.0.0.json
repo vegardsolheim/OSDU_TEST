@@ -38,12 +38,11 @@
       "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
     },
     {
+      "$ref": "../abstract/AbstractRepresentation.1.0.0.json"
+    },
+    {
       "type": "object",
       "properties": {
-        "AllOf": {
-          "$ref": "../abstract/AbstractRepresentation.1.0.0.json",
-          "description": "The group of properties shared by all different kinds of representations."
-        },
         "InterpretationID": {
           "type": "string",
           "title": "InterpretationID",

@@ -47,7 +47,6 @@ GridConnectionSetRepresentation  →  InterpretationID
 IjkGridNumericalAquiferRepresentation  →  InterpretationID
 SealedSurfaceFramework  →  InterpretationID
 SealedVolumeFramework  →  InterpretationID
-SeismicFault  →  AbstractRepresentation.InterpretationID
 SeismicFault  →  InterpretationID
 SeismicHorizon  →  InterpretationID
 SubRepresentation  →  InterpretationID

@@ -100,13 +100,11 @@
           "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
         },
         {
+          "$ref": "../abstract/AbstractRepresentation.1.0.0.json"
+        },
+        {
           "type": "object",
           "properties": {
-            "AbstractRepresentation": {
-              "$ref": "../abstract/AbstractRepresentation.1.0.0.json",
-              "title": "Abstract Representation",
-              "description": "The group of properties shared by all different kinds of representations."
-            },
             "InterpretationID": {
               "type": "string",
               "title": "InterpretationID",
@@ -151,9 +149,6 @@
               "type": "array",
               "title": "Seismic Trace Data IDs",
               "description": "The seismic volumes/sections on which the fault was picked.",
-              "x-osdu-indexing": {
-                "type": "flattened"
-              },
               "items": {
                 "type": "string",
                 "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicTraceData:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -261,6 +256,9 @@
               "type": "array",
               "title": "Remarks",
               "description": "An array of remarks, typically from the interpreter,  providing a comment or general explanation of the horizon.",
+              "x-osdu-indexing": {
+                "type": "flattened"
+              },
               "items": {
                 "$ref": "../abstract/AbstractRemark.1.0.0.json"
               }
