@@ -255,7 +255,7 @@
             "Remarks": {
               "type": "array",
               "title": "Remarks",
-              "description": "An array of remarks, typically from the interpreter,  providing a comment or general explanation of the horizon.",
+              "description": "An array of remarks, typically from the interpreter, providing a comment or general explanation of the fault.",
               "x-osdu-indexing": {
                 "type": "flattened"
               },
