@@ -59,6 +59,13 @@ following table explains the values.
 This folder contains the change documentation organised by OSDU platform milestones, e.g. M7, M9, M10. The entry point
 is the [ChangeLogs/README.md](./ChangeLogs/README.md).
 
+One file in the ChangeLog folder is of particular importance:
+* [**ReferenceValues/ChangeLogs/KnownIssues.json**](./ChangeLogs/KnownIssues.json)
+
+  This file contains the names of reference value lists, which have dropped (previously existing but now removed
+  records). In some cases deprecation of obviously mistaken values can be done without supersession, as in, e.g., the 
+  case of FlowTest, which was moved to PPDM governance.
+
 [Back to TOC](#TOC)
 
 ## Process
@@ -175,6 +182,8 @@ The following table lists error messages and their meaning:
 | Warning: one or more reference value workbooks contain uncommitted changes.<br>- Please commit changed workbooks:<br>- AuthoringOrPublished/{ReferenceValueType.1}.xlsx<br>Then check "Reference Values", run "Schema Generation"<br>- and commit the updated manifests and ReferenceValues/Manifests/README.md. | Follow the instructions, commit the workbooks and re-run the required steps in the OsduSchemaComposer.                                                                                                                                                                           |
 | Warning: multiple manifests for same type: {ReferenceValueType}                                                                                                                                                                                                                                                  | Did the governance type change? JSON manifests for the same type are found in different folders.                                                                                                                                                                                 |
 | Error (likely): the current workbook {ReferenceValueType} produced less records ({#}) then earlier {#}.                                                                                                                                                                                                          | This is often a symptom of a workbook augmentation conflict - the reference value workbook was edited in a local branch but the master branch received augmentations with more values. Git does not merge Excel files. This calls for a detailed investigation and manual merge. |
+| Warning: Dropped reference values (consider deprecations)<br> {ReferenceValueType}.1, 3 dropped items<br>Details in ReferenceValues/CompareToArea/ChangeDetails.json                                                                                                                                             | Warning about dropped reference value records — consider deprecation and supersession, or, add the dropped values to the [ReferenceValues/ChangeLogs/KnownIssues.json](./ChangeLogs/KnownIssues.json).                                                                           |
+
 
 [Back to TOC](#TOC)
 
