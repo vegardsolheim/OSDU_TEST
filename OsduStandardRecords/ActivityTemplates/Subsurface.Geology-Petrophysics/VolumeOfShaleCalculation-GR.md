@@ -4,13 +4,14 @@
 
 [[_TOC_]]
 
-# Volume of Shale (Vsh) Calculation from Gamma ray (GR) Measurements [Status: Accepted]
+# Volume of Shale (Vsh) Calculation from Gamma ray (GR) Measurements <br> [Status: Pending]
 The Volume of Shale Activity Template defines a structured process for calculating Vsh using GR measurements from selected OSDU Data Platform WellLog sets. It includes clearly defined input and output parameters, along with suggested default values to ensure accurate and consistent calculations. This enables repeatable results, with full data lineage, and facilitates ensembles and sensitivity analysis.
-* Schema `kind`: `osdu:wks:master-data--ActivityTemplate:1.1.0` 
+
 * Record ID: `{{NAMESPACE}}:master-data--ActivityTemplate:GeologyPetrophysics--VolumeOfShaleCalculation-GR.1.0.0`
-* Record `Version`: `1.0.0`
-* Schema status: PUBLISHED
-* First deployed with milestone M25, tag v0.28.1
+* Schema Kind: `osdu:wks:master-data--ActivityTemplate:1.1.0` 
+* Version: `1`
+* Status: `PUBLISHED`
+* First deployed with milestone M25, tag v0.28.3
 * Governance Authorities: OSDU
 
 [Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
@@ -19,7 +20,7 @@ The Volume of Shale Activity Template defines a structured process for calculati
 
 # Overview Diagram of this Activity Template
 
-![overview](../Illustrations/VolumeOfShaleCalculation-GR.png)
+![overview](../_diagrams/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR.png)
 
 [Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
 
@@ -61,20 +62,18 @@ Notes:
 [Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
 
 ---
-## Activity Template Usage
+# Activity Template Usage
 
-This specialised `ActivityTemplate`, developed by the OSDU Forum, supports and facilitates standardised processes and workflows across organisations and industries. It enhances the OSDU Data Platform’s Lineage capability, supporting complex workflows and derived data sets.  
+This specialised Activity Template, developed by the OSDU Forum, supports and facilitates standardised processes and workflows across organisations. Activity Templates enhance the OSDU Data Platform’s Lineage capability, supporting complex workflows and derived data sets.  
 
-`ExtensionProperties` are not included with this record. If an organisation chooses to customise or extend the provided `ActivityTemplate`, it is recommended to create a new version with a unique and recognisable record `ID` and register it within their OSDU Data Platform environment.  
+The `ExtensionProperties` block is not included with this Activity Template record. Should an organisation choose to customise or extend this  rovided Activity Template, it is recommended that hey create a new record version with a unique and recognisable record `ID`, and register it within their own OSDU Data Platform environment.  
 
-The `ID` follows the pattern: `master-data--ActivityTemplate:<OSDU Level 1 Domain>.<OSDU Level 2 Domain>--<Template Name>`. 
+The Activity Template record `ID` follows the pattern: `master-data--ActivityTemplate:<OSDU Level 1 Domain>.<OSDU Level 2 Domain>--<Template Name>`. 
 For example: `master-data--ActivityTemplate:Subsurface.GeologyPetrophysics--VolumeOfShaleCalculation-GR`. Record variables are represented using double curly brackets, e.g., `{{VARIABLE}}`, following the pattern of OSDU Data Platform reference value manifests. 
 
 [Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
 
-
+---
 # Copyright Notice
 _**Copyright 2023, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._
-
-[Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
