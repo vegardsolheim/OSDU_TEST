@@ -726,6 +726,8 @@ class ReferenceCatalogs(object):
     COMMUNITY_FILES = {}
     #         "Source": "Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.",
     SOURCE_RE = re.compile('Workbook ([^\]]+); commit SHA ([^\]]+).')
+    __KNOWN_ISSUES_FILE = str(os.path.join(Constants.REFERENCE_VALUES_REPO, RvConstants.CHANGE_LOGS,
+                                           'KnownIssues.json'))
     VALUES = 'Values'
     DROPPED = 'Dropped Items'
     CHANGED = "Changed Items"
@@ -735,6 +737,13 @@ class ReferenceCatalogs(object):
     __CATALOG_CACHE = {}
     __NAME_2_MANIFEST_KEYS = {}
     __KNOWN_ISSUES = {
+        'FlowTestType.1': {
+            VALUES: [
+                "{{NAMESPACE}}:reference-data--FlowTestType:Multirate%20Test",
+                "{{NAMESPACE}}:reference-data--FlowTestType:Production%20test",
+                "{{NAMESPACE}}:reference-data--FlowTestType:Injection%20flow%20test"
+            ]
+        },
         'SchemaUpgradeSpecification': {
             VALUES: [
                 "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularAssembly:1.0.0",
@@ -748,6 +757,7 @@ class ReferenceCatalogs(object):
     }
 
     def __init__(self, root=os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES)):
+        self.__load_known_issues()
         self.__dependencies = ReferenceValueTypeDependencies()
         Logger.stage_info_push('Loading ReferenceCatalogs')
         self.community = {}
@@ -762,6 +772,14 @@ class ReferenceCatalogs(object):
             self.community = file_dict
         Logger.stage_info_pop()
 
+    def __load_known_issues(self):
+        if os.path.isfile(self.__KNOWN_ISSUES_FILE):
+            known_issues = Utility.load_json(self.__KNOWN_ISSUES_FILE)
+            if known_issues:
+                self.__KNOWN_ISSUES = known_issues
+        else:
+            Utility.save_json(self.__KNOWN_ISSUES, self.__KNOWN_ISSUES_FILE)
+        
     @staticmethod
     def __add_highest_version(file_dict: dict, manifest_key: str, path: str):
         manifest_name = TypeCatalog.extract_name(manifest_key)
