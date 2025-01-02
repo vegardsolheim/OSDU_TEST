@@ -904,6 +904,7 @@ class OsduApp(wx.Frame):
         args = ManifestGenerator.external_arguments()
         args.no_integrity_tests = not self.integrity_tests.GetValue()
         args.force = self.re_parse_ref_value_workbooks.GetValue()
+        args.community_repo_path = self.paired_repos.get_community_mirror()
         return args
 
     def __er_analyzer_arguments(self) -> argparse.Namespace:

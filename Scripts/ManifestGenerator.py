@@ -947,6 +947,7 @@ class ManifestGenerator(object):
     CHANGE_DETAILS_PATH = os.path.join(Constants.SCHEMA_ROOT, Constants.REFERENCE_VALUES,
                                        RvConstants.COMPARE_TO_AREA, 'ChangeDetails.json')
     SKIPPED = 'skipped'
+    __COMMUNITY_MIRROR = ''
     __ID_CHECK = re.compile(r'^[\w\-\.\:\%]+$')
 
     def __init__(self, arguments=None):
@@ -960,6 +961,7 @@ class ManifestGenerator(object):
         Progress.REF_VALUES_RANGE = 0
         self.force = arguments.force
         self.to_process = arguments.r
+        ManifestGenerator.__COMMUNITY_MIRROR = arguments.community_repo_path
         if arguments.r is not None and isinstance(arguments.r, str):
             items = arguments.r.split(',')
             self.to_process = [Constants.MERGED_MANIFESTS]  # merge anyway
@@ -1047,12 +1049,15 @@ class ManifestGenerator(object):
                             action='store_true', default=False)
         parser.add_argument('-no_integrity_tests', help='Do not run the referential integrity tests',
                             action='store_true', default=False)
+        parser.add_argument('-community_repo_path', type=str, help='Path to community repo clone',
+                            default=None)
         return parser.parse_args()
 
     @staticmethod
     def external_arguments() -> argparse.Namespace:
         controls = {'r': None, 'force': False,
-                    'report_community': None, 'no_manifests': False, 'no_integrity_tests': True}
+                    'report_community': None, 'no_manifests': False, 'no_integrity_tests': True,
+                    'community_repo_path': None}
         return argparse.Namespace(**controls)
 
     @staticmethod
@@ -1275,7 +1280,9 @@ class ManifestGenerator(object):
             new_record['meta'] = meta_block
 
     @staticmethod
-    def __read_previous_manifest_records(file_path: str) -> Tuple[dict, list]:
+    def __read_previous_manifest_records(local_repo_file_path: str) -> Tuple[dict, list]:
+        community_repo_file_path = ManifestGenerator.__community_repo_file_path(local_repo_file_path)
+        file_path = community_repo_file_path if community_repo_file_path else local_repo_file_path
         records = ReferenceCatalogs.load_manifest_records(file_path)
         look_up = {}
         for i, record in enumerate(records):
@@ -1283,6 +1290,19 @@ class ManifestGenerator(object):
             if record_id is not None:
                 look_up[record_id] = i
         return look_up, records
+
+    @staticmethod
+    def __community_repo_file_path(local_repo_file_path: str) -> str:
+        parts = [os.path.basename(local_repo_file_path)]
+        p = os.path.dirname(local_repo_file_path)
+        while 1:
+            part = os.path.basename(p)
+            parts.insert(0, part)
+            if part == Constants.REFERENCE_VALUES:
+                break
+            p = os.path.dirname(p)
+        try_this = str(os.path.join(ManifestGenerator.__COMMUNITY_MIRROR, *parts))
+        return try_this if os.path.isfile(try_this) else ''
 
     @staticmethod
     def __create_data_block(row: dict) -> Tuple[dict, bool]:
@@ -1795,7 +1815,7 @@ class ManifestGenerator(object):
     @staticmethod
     def __compare_records(new_record, old_record):
         if isinstance(new_record, dict) and isinstance(old_record, dict):
-            if len(new_record) != len(old_record):
+            if not ManifestGenerator.__compare_significant_properties(new_record, old_record):
                 return False
             for key, value in new_record.items():
                 if key == RvConstants.DATA_SOURCE:
@@ -1827,6 +1847,20 @@ class ManifestGenerator(object):
             return new_record == old_record
         else:
             return False
+
+    @staticmethod
+    def __compare_significant_properties(new_record: dict, old_record: dict) -> bool:
+        new_keys = list(new_record.keys())
+        old_keys = list(old_record.keys())
+        if RvConstants.COMMIT_DATE in new_keys:
+            new_keys.remove(RvConstants.COMMIT_DATE)
+        if RvConstants.DATA_SOURCE in new_keys:
+            new_keys.remove(RvConstants.DATA_SOURCE)
+        if RvConstants.COMMIT_DATE in old_keys:
+            old_keys.remove(RvConstants.COMMIT_DATE)
+        if RvConstants.DATA_SOURCE in old_keys:
+            old_keys.remove(RvConstants.DATA_SOURCE)
+        return len(new_keys) == len(old_keys)
 
     def __create_ingestion_sequence(self) -> dict:
         result = []
