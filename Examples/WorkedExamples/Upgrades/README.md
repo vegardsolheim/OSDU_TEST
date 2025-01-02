@@ -137,8 +137,8 @@ Note: The example uses `{{NAMESPACE}}` as variable for the data partition-id, wh
         "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0",
         "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0"
       ],
-      "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA b4c8897a.",
-      "CommitDate": "2024-12-04T16:52:05+00:00"
+      "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA f0648c6b.",
+      "CommitDate": "2024-11-15T08:41:24+00:00"
     }
   }
 }
@@ -706,11 +706,11 @@ Deprecations are indicated by a standardised text in the reference value's `data
 governed lists these are editable in the reference value workbooks, column Description,
 under [ReferenceValues/Authoring](../../../ReferenceValues/Authoring)
 and [ReferenceValues/Published](../../../ReferenceValues/Published). During the manifest generation, these prefixes are
-inspected using a fixed regular expression. The hints for supersession are extracted automatically. The format is as 
+inspected using a fixed regular expression. The hints for supersession are extracted automatically. The format is as
 follows:
 
 ```text
-DEPRECATED: Please use Code="{{optional-DifferentType:}}{data.Code-value}" with Name="{data.Name-value}" instead.{optional-other-text} 
+DEPRECATED: Please use Code="{{optional-DifferentType:}}{data.Code-value}" with Name="{data.Name-value}" instead.{optional-other-text}
 ```
 
 Example for the reference-data--AdditiveType record data.Code=Accelerator, which is superseded by a value belonging to a different reference value list reference-data--AdditiveRole with data.Code=Accelerator :
@@ -737,9 +737,9 @@ The sequence of actions is as follows:
 2. In the OsduSchemaComposer
    app ([member GitLab only](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/OsduSchemaComposer.md#6-schema-upgrades)),
    execute the "Schema Upgrades" step, which performs upgrade resource generation for both schemas and reference values.
-   * If the extraction of the supersession data was successful, a JSON file with the reference value list name will be 
-     created in the 
-     [member GitLab folder ReferenceValues/Resources/OSDU/SchemaAndValueUpgrade/ValueUpgradeResources/Configurations](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/ReferenceValues/Resources/OSDU/SchemaAndValueUpgrade/ValueUpgradeResources/Configurations), or as [relative link (only working on member Gitlab site)](../../../ReferenceValues/Resources/OSDU/SchemaAndValueUpgrade/ValueUpgradeResources/Configurations). 
+   * If the extraction of the supersession data was successful, a JSON file with the reference value list name will be
+     created in the
+     [member GitLab folder ReferenceValues/Resources/OSDU/SchemaAndValueUpgrade/ValueUpgradeResources/Configurations](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master/ReferenceValues/Resources/OSDU/SchemaAndValueUpgrade/ValueUpgradeResources/Configurations), or as [relative link (only working on member Gitlab site)](../../../ReferenceValues/Resources/OSDU/SchemaAndValueUpgrade/ValueUpgradeResources/Configurations).
 
 #### 3. Supersession Validation
 
@@ -751,7 +751,7 @@ The sequence of actions is as follows:
 3. These resources are now ready to generate/update the [ReferenceValueUpgrade manifest](../../../ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json), via the [Authoring/ReferenceValueUpgradeLookUp.2.xlsx](../../../ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx).
 4. In the OsduSchemaComposer
    app, ([member GitLab only](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/_doc/OsduSchemaComposer.md#2-reference-values)),
-   re-run the "Reference Values". **_Make 
+   re-run the "Reference Values". **_Make
    sure that the option "Run Integrity Tests on Reference Value Manifests" is checked._** This will validate that
    the superseded codes actually exist as reference value record ids. <br>Continue only if this succeeds.
 
