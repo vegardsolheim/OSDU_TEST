@@ -84,11 +84,11 @@ on the machine running the script. Please make sure that Java is installed. To f
 
 **On Unix/MacOS:** 
 ```shell
-where java
+which java
 ```
 **On Windows**
 ```shell
-which java
+where java
 ```
 
 If no Java is found:
