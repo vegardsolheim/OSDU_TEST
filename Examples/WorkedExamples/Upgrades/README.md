@@ -698,7 +698,7 @@ version 1.1.0. The cumulative property path to which the new value
 
 This concludes the upgrade of `AdditiveType` for this particular record. The upgrade can proceed to the next record.
 
-### How to deprecate/supersede a value?
+### How to deprecate/supersede a reference value?
 
 #### 1. Supersession Definition
 

@@ -581,7 +581,7 @@ feed the Schema Upgrade Service.
 A number of examples have been worked out in
 the [WorkedExamples/Upgrades](../../Examples/WorkedExamples/Upgrades/README.md). The documentation also offers a detailed
 sequence of steps to create and validate reference value deprecations and supersession in
-section [**_How to deprecate/supersede a value?_**](../../Examples/WorkedExamples/Upgrades/README.md#how-to-deprecatesupersede-a-value)
+section [**_How to deprecate/supersede a reference value?_**](../../Examples/WorkedExamples/Upgrades/README.md#how-to-deprecatesupersede-a-reference-value)
 
 ## Appendix D.5 Schema Version Management/Configuration
 

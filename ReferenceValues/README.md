@@ -112,7 +112,7 @@ different `id`. This is done via
 
 The augmented `data.Description` will trigger the generation of upgrade look-up resources, which are consumed by the
 schema upgrade service. Details and the process sequence are explained in
-the [Examples/WorkedExamples|Upgrades](../Examples/WorkedExamples/Upgrades/README.md#how-to-deprecatesupersede-a-value).
+the [Examples/WorkedExamples|Upgrades](../Examples/WorkedExamples/Upgrades/README.md#how-to-deprecatesupersede-a-reference-value).
 
 [Back to TOC](#TOC)
 
@@ -126,7 +126,7 @@ relevant for data architects and developers.
 ### Upgrade Resources
 
 If a reference value workbook contains deprecated and superseded record references, it will be required to run
-the [Schema Upgrades step](../_doc/OsduSchemaComposer.md#6-schema-upgrades) in the OsduSchemaComposer. Details are explained in the [worked examples about reference value upgrades](../Examples/WorkedExamples/Upgrades/README.md#how-to-deprecatesupersede-a-value).
+the [Schema Upgrades step](../_doc/OsduSchemaComposer.md#6-schema-upgrades) in the OsduSchemaComposer. Details are explained in the [worked examples about reference value upgrades](../Examples/WorkedExamples/Upgrades/README.md#how-to-deprecatesupersede-a-reference-value).
 
 [Back to TOC](#TOC)
 
