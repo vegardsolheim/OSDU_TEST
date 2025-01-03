@@ -351,7 +351,7 @@
     "Model": "Example Model",
     "SerialNumber": "Example SerialNumber",
     "SectionTypeID": "namespace:reference-data--SectionType:Casing:",
-    "TubularComponentTypeID": "namespace:reference-data--TubularComponentType:AdjustableUnion:",
+    "TubularComponentTypeID": "namespace:reference-data--TubularComponentType:IBS.RM3:",
     "TubularComponentMaterialTypeID": "namespace:reference-data--MaterialType:Water:",
     "TubularComponentTubingGradeID": "namespace:reference-data--TubularComponentGrade:CRAC27612515Cr60Ni16Mo:",
     "TubularComponentTubingGradeStrength": 12345.6,
