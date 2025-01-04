@@ -27,8 +27,8 @@
         "Code": "Casing",
         "Description": "DEPRECATED: Please use Code=\"CAS\" with Name=\"Casing\" instead.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -57,8 +57,8 @@
         "Code": "CasingScraper",
         "Description": "DEPRECATED: Please use Code=\"SRP\" with Name=\"CasingScraper\" instead.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -87,8 +87,8 @@
         "Code": "FloatCollar",
         "Description": "DEPRECATED: Please use Code=\"FCL\" with Name=\"FloatCollar\" instead.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -117,8 +117,8 @@
         "Code": "Hangers",
         "Description": "DEPRECATED: Please use Code=\"HGR\" with Name=\"Hangers\" instead.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -147,8 +147,8 @@
         "Code": "Packer",
         "Description": "DEPRECATED: Please use Code=\"PKR\" with Name=\"Packer\" instead.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -177,8 +177,8 @@
         "Code": "PolishedBoreReceptacles",
         "Description": "DEPRECATED: Please use Code=\"PBR\" with Name=\"PolishedBoreReceptacles\" instead.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -207,8 +207,8 @@
         "Code": "Unknown",
         "Description": "DEPRECATED: Please use Code=\"UNK\" with Name=\"Unknown\" instead.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -237,8 +237,8 @@
         "Code": "WellboreEquipment",
         "Description": "DEPRECATED: Please use Code=\"WBEQP\" with Name=\"WellboreEquipment\" instead.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -270,8 +270,8 @@
         "Description": "Accelerator",
         "Code": "ACC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -303,8 +303,8 @@
         "Description": "Accessory",
         "Code": "ACCY",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -336,8 +336,8 @@
         "Description": "Adj. Near Bit Reamer",
         "Code": "ANBR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -369,8 +369,8 @@
         "Description": "Anchor Shoe",
         "Code": "AS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -402,8 +402,8 @@
         "Description": "Bit",
         "Code": "BIT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -435,8 +435,8 @@
         "Description": "Block",
         "Code": "BLK",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -468,8 +468,8 @@
         "Description": "Casing",
         "Code": "CAS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -501,8 +501,8 @@
         "Description": "Casing Scraper",
         "Code": "SRP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -534,8 +534,8 @@
         "Description": "Casing Shoe",
         "Code": "CSH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -567,8 +567,8 @@
         "Description": "Centralizer",
         "Code": "CEN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -600,8 +600,8 @@
         "Description": "Coiled Tubing",
         "Code": "CT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -633,8 +633,8 @@
         "Description": "Connectors",
         "Code": "CON",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -666,8 +666,8 @@
         "Description": "Conventional Pump",
         "Code": "CPUMP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -699,8 +699,8 @@
         "Description": "Core Barrel",
         "Code": "CBL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -732,8 +732,8 @@
         "Description": "Cuttings Bed Impeller",
         "Code": "CBI",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -765,8 +765,8 @@
         "Description": "Downhole Instrument",
         "Code": "INS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -798,8 +798,8 @@
         "Description": "Drill Collar",
         "Code": "DC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -831,8 +831,8 @@
         "Description": "Drill Pipe",
         "Code": "DP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -864,8 +864,8 @@
         "Description": "Eccentric Stabilizer",
         "Code": "ECC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -897,8 +897,8 @@
         "Description": "Electrical Submersible Pump",
         "Code": "ESP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -930,8 +930,8 @@
         "Description": "Fish",
         "Code": "FISHL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -963,8 +963,8 @@
         "Description": "Fishing Tool",
         "Code": "FISH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -996,8 +996,8 @@
         "Description": "Float Collar",
         "Code": "FCL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1029,8 +1029,8 @@
         "Description": "Hangers",
         "Code": "HGR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1062,8 +1062,8 @@
         "Description": "Heavy Weight",
         "Code": "HW",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1095,8 +1095,8 @@
         "Description": "Hole Opener",
         "Code": "HOO",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1128,8 +1128,8 @@
         "Description": "Hydraulic Lift Pump",
         "Code": "HLP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1161,8 +1161,8 @@
         "Description": "Hydraulic Valve",
         "Code": "HVL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1194,8 +1194,8 @@
         "Description": "Intelligent Well Tool",
         "Code": "IWT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1227,8 +1227,8 @@
         "Description": "Jar",
         "Code": "JAR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1260,8 +1260,8 @@
         "Description": "Mandrel",
         "Code": "MNDRL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1293,8 +1293,8 @@
         "Description": "Mud Motor",
         "Code": "BHM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1326,8 +1326,8 @@
         "Description": "MWD",
         "Code": "MWD",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1359,8 +1359,8 @@
         "Description": "Open Hole",
         "Code": "OH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1392,8 +1392,8 @@
         "Description": "Packer",
         "Code": "PKR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1425,8 +1425,8 @@
         "Description": "Polished Bore Receptacles",
         "Code": "PBR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1458,8 +1458,8 @@
         "Description": "Port Collar/Diverter Sub/Circulating Sub",
         "Code": "DIS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1491,8 +1491,8 @@
         "Description": "Progressing Cavity Pump",
         "Code": "PCP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1524,8 +1524,8 @@
         "Description": "Pump Rod",
         "Code": "ROD",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1557,8 +1557,8 @@
         "Description": "Recorder",
         "Code": "REC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1590,8 +1590,8 @@
         "Description": "Riser",
         "Code": "RSR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1623,8 +1623,8 @@
         "Description": "Rotating Shut in Tool",
         "Code": "RST",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1656,8 +1656,8 @@
         "Description": "Safety Joint",
         "Code": "SJT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1689,8 +1689,8 @@
         "Description": "Sand Control Screen",
         "Code": "GPSCRN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1722,8 +1722,8 @@
         "Description": "Stabilizer",
         "Code": "IBS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1755,8 +1755,8 @@
         "Description": "Sub",
         "Code": "BS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1788,8 +1788,8 @@
         "Description": "Sub-Surface Safety Valve",
         "Code": "SSSV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1821,8 +1821,8 @@
         "Description": "Tree Components",
         "Code": "TRC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1854,8 +1854,8 @@
         "Description": "Tubing",
         "Code": "TBG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1887,8 +1887,8 @@
         "Description": "Umbilical",
         "Code": "UMB",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1920,8 +1920,8 @@
         "Description": "Underreamer",
         "Code": "UNR",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1953,8 +1953,8 @@
         "Description": "Unknown",
         "Code": "UNK",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -1986,8 +1986,8 @@
         "Description": "Valves",
         "Code": "VLV",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -2019,8 +2019,8 @@
         "Description": "Wellbore Equipment",
         "Code": "WBEQP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -2052,8 +2052,8 @@
         "Description": "Wellhead Components",
         "Code": "WHC",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     },
     {
@@ -2085,8 +2085,8 @@
         "Description": "Wellhead Gauges",
         "Code": "GGE",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA ce093c9f.",
-        "CommitDate": "2024-12-21T17:01:29+00:00"
+        "Source": "Workbook ReferenceValues/Published/TubularSectionType.1.xlsx; commit SHA 242cc7c8.",
+        "CommitDate": "2024-12-21T17:41:30+00:00"
       }
     }
   ]

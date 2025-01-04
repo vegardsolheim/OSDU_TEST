@@ -1,0 +1,19 @@
+{
+  "FlowTestType.1": {
+    "Values": [
+      "{{NAMESPACE}}:reference-data--FlowTestType:Multirate%20Test",
+      "{{NAMESPACE}}:reference-data--FlowTestType:Production%20test",
+      "{{NAMESPACE}}:reference-data--FlowTestType:Injection%20flow%20test"
+    ]
+  },
+  "SchemaUpgradeSpecification": {
+    "Values": [
+      "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularAssembly:1.0.0",
+      "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularComponent:1.0.0",
+      "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularExternalComponent:1.0.0",
+      "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--TubularUmbilical:1.0.0",
+      "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--WellFluidsReport:1.0.0",
+      "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--WellOperationsReport:1.0.0"
+    ]
+  }
+}

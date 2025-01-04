@@ -27,7 +27,6 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PreferredSchemaVers
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ReservoirLifeCycleStatus:1 | reference-data--ReservoirLifeCycleStatus major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--ReservoirLifeCycleStatus:1". | Value added. |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--ReservoirStatusType:1 | reference-data--ReservoirStatusType major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--ReservoirStatusType:1". | Changes in PreferredKindVersion, MaximumKindVersion |
 | partition-id:reference-data--PreferredSchemaVersion:osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1 | reference-data--SeismicTraceDataDimensionalityType major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1". | Changes in PreferredKindVersion, MaximumKindVersion |
-| partition-id:reference-data--PreferredSchemaVersion:osdu:wks:work-product-component--FaultInterpretation:1 | work-product-component--FaultInterpretation major version 1 | Minimum, maximum and preferred schema version (also known as kind) for "osdu:wks:work-product-component--FaultInterpretation:1". | Changes in PreferredKindVersion, MaximumKindVersion |
 
 # Value Spreadsheet and Manifest
 
