@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "RESQML",
     "csv"
@@ -84,9 +84,6 @@
           "type": "array",
           "title": "Seismic Line Geometry IDs",
           "description": "The list of explicit 2D seismic line geometries overriding any definitions inferred from Seismic2DInterpretationSet. If empty and Seismic2DInterpretationSetID is populated, Seismic2DInterpretationSet.SeismicLineGeometries[].SeismicLineGeometryID apply.",
-          "x-osdu-indexing": {
-            "type": "flattened"
-          },
           "items": {
             "type": "string"
           }
