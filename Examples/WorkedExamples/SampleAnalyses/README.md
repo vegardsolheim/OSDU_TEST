@@ -262,9 +262,13 @@ Sample Acquisition Job Data Model and usage can be seen below:
 Outlined below are the high level processes that can be used in the creation of samples.
 
 ### Initial Sample Acquisition Events 
+
+_Please see Sample Acquisition Location and Sample Acquisition Type below._
  
 ### Sample Recombination 
-: 
+
+Look for `SampleOriginTypeID` to identify this.
+
 Sample recombination is a process which involves combining fractions of different samples to create a new sample. Examples of scenarios where samples area created through recombination process can be seen below:
 - Oil and gas fluid samples obtained from separators or production streams could be recombined at certain conditions to emulate reservoir operating conditions. This sample could then be subjected to further PVT analysis to get a better understanding of fluid regime within the reservoirs from which the parent samples were obtained.
 - Creation of synthetic fluid samples. A synthetic sample is one that is created by a recombination of fluids that are not necessary collected from production stream directly. For example, if you replace a separator gas sample with a mixture of pure component gas such as C1, C2, C3 in the lab to mimic the separator gas sample, then you will end up with a synthetic fluid. In other words, if you create mixtures of pure gases and liquids in the lab to either mimic sample obtained directly from production streams, then you will end up with a synthetic sample.
@@ -278,16 +282,31 @@ Sample Recombination Scenario usage within the Sample object can be seen below:
 
 ### Sample Extraction 
 
+Look for `SampleOriginTypeID` to identify this.
+
 This is mostly focused on the extraction of fluid samples from rock samples.
 
 ### Sub-Sampling 
 
+Look for `SampleOriginTypeID` to identify this.
+
 This is the process of extracting a piece of a sample wile ensuring the smaller sample extracted has the same chemical composition and properties of the larger sample. Aliquoting of samples is a perfect example of the sub-sampling process in action.
 
-## SAMPLE ACQUISITION 
+## SAMPLE ACQUISITION LOCATION
+
+Look for `WellboreID` or `SiteID` to identify one of the three types of acquisition locations.
+
+![RockFluidSampleUnifiedAcquisitionLocations](./Illustrations/RockAndFluidSampleAcquisitionLocation.drawio.png)
+
+
+
+## SAMPLE ACQUISITION TYPE 
  
+Look for `SampleAcquisitionTypeID` to identify the following in a `Sample` data record.
+
 The Sample acquisition events refers to the various types of acquisition events or approaches used in retrieving either rock or fluid samples. OSDU maintains a reference list of the different types of sample acquisition events: ReferenceValues/Published/SampleAcquisitionType.1.0.0.xlsx · master · OSDU Forum / OSDU Subcommittees / Data Definitions / Data Definitions Work Products / Schema Definitions · GitLab (opengroup.org). It should be noted that different types of acquisition events will model different acquisition parameters. However, there are parameters that are common across board such as the Acquisition Condition (Pressure and Temperature). Within the OSDU data model, the Sample Acquisition parameters are stored within nested objects (SampleAcquisition->SampleAcquisitionDetail) in the Sample object.
 Itemized below are the different types of sample acquisition events and the typical attributes provided that support their use case.  
+
 ### Formation Sample Acquisition Event 
   
 Formation testing activities provide pressure measurements at different depths as well as fluid samples which when analyzed provide information that can be used in understanding the pressure profile within the formation as well as characterizing aspects of the target formation. Typical parameters captured during sample formation testing acquisition events include VerticalMeasurements, TopDepth, BaseDepth, WellboreID, FormationCondition (Pressure and Temperature), SampleCarrierSlotName, ToolSectionName, GrossFluidKindID, Acquisition GOR and AcquisitionCondition (Pressure and Temperature). For more information on the definition, refer to the SampleAcquisition->SampleAcquisitionDetail nested object under the Sample object. 

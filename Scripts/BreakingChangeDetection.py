@@ -47,9 +47,10 @@ class BreakingChangeDetection(object):
             )
         sys.stdout.flush()
         for line in process.stdout:
-            response = line.decode('utf-8')
+            response = line.decode('utf-8').strip()
             if not response.startswith('Success'):
-                sys.stdout.write(line.decode('utf-8'))
-                result.append(line.decode('utf-8'))
+                item = line.decode('utf-8').strip()
+                sys.stdout.write(item + '\n')
+                result.append(item)
         sys.stdout.flush()
         return result

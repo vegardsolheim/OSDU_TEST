@@ -74,6 +74,7 @@ An object with properties that describe a specific person or other point-of-cont
 | Included by | [OperationsReport.1.4.0](../master-data/OperationsReport.1.4.0.md) | JobContact[] | many (as array) |  |
 | Included by | [Reservoir.1.1.0](../master-data/Reservoir.1.1.0.md) | BusinessAssociate | one |  |
 | Included by | [Reservoir.1.2.0](../master-data/Reservoir.1.2.0.md) | BusinessAssociate | one |  |
+| Included by | [Reservoir.2.0.0](../master-data/Reservoir.2.0.0.md) | BusinessAssociate | one |  |
 | Included by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | Preventions[].Responsibles[] | many (as array) |  |
 | Included by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | Mitigations[].Responsibles[] | many (as array) |  |
 | Included by | [Risk.1.1.0](../master-data/Risk.1.1.0.md) | RiskResponsibles[] | many (as array) |  |

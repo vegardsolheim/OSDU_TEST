@@ -1,0 +1,25 @@
+{
+  "SourceKind": "osdu:wks:master-data--ReservoirSegment:1.2.0",
+  "TargetKind": "osdu:wks:master-data--ReservoirSegment:2.0.0",
+  "JoltConfigurations": [
+    {
+      "operation": "remove",
+      "spec": {
+        "kind": ""
+      }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "data": {
+          "*": "&1.ExtensionProperties.&"
+        },
+        "*": "&",
+        "#osdu:wks:master-data--ReservoirSegment:2\\.0\\.0": "kind"
+      }
+    }
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:master-data--ReservoirSegment:2.0.0"
+  }
+}

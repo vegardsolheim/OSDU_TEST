@@ -1,6 +1,6 @@
 # Reference Value Migration Resources
 
-In total 42 reference-value lists provide migration configurations:
+In total 45 reference-value lists provide migration configurations:
 
 | `kind` with Migration Configurations | Number of Configurations |
 |---|---:|
@@ -25,6 +25,7 @@ In total 42 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--ProspectType](Configurations/ProspectType.json) | 2 |
 | [osdu:wks:reference-data--QualityDataRule](Configurations/QualityDataRule.json) | 23 |
 | [osdu:wks:reference-data--QuantitativeAccuracyBand](Configurations/QuantitativeAccuracyBand.json) | 12 |
+| [osdu:wks:reference-data--ReservoirStatusType](Configurations/ReservoirStatusType.json) | 4 |
 | [osdu:wks:reference-data--ReservoirType](Configurations/ReservoirType.json) | 1 |
 | [osdu:wks:reference-data--ResourceCurationStatus](Configurations/ResourceCurationStatus.json) | 3 |
 | [osdu:wks:reference-data--ResourceLifecycleStatus](Configurations/ResourceLifecycleStatus.json) | 5 |
@@ -39,6 +40,8 @@ In total 42 reference-value lists provide migration configurations:
 | [osdu:wks:reference-data--SeismicWaveType](Configurations/SeismicWaveType.json) | 5 |
 | [osdu:wks:reference-data--SidewallCoreType](Configurations/SidewallCoreType.json) | 2 |
 | [osdu:wks:reference-data--StratigraphicColumnRankUnitType](Configurations/StratigraphicColumnRankUnitType.json) | 4 |
+| [osdu:wks:reference-data--TubularComponentType](Configurations/TubularComponentType.json) | 207 |
+| [osdu:wks:reference-data--TubularSectionType](Configurations/TubularSectionType.json) | 8 |
 | [osdu:wks:reference-data--VelocityAnalysisMethod](Configurations/VelocityAnalysisMethod.json) | 1 |
 | [osdu:wks:reference-data--VelocityType](Configurations/VelocityType.json) | 2 |
 | [osdu:wks:reference-data--VerticalMeasurementPath](Configurations/VerticalMeasurementPath.json) | 3 |

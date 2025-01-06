@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 408 configurations defined.
+There are 413 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -102,9 +102,11 @@ There are 408 configurations defined.
 |[osdu:wks:master-data--Reservoir:1.0.0](master-data/Reservoir.1.0.0.json)|**Customized**|
 |[osdu:wks:master-data--Reservoir:1.1.0](master-data/Reservoir.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Reservoir:1.2.0](master-data/Reservoir.1.2.0.json)|_Default_|
+|[osdu:wks:master-data--Reservoir:2.0.0](master-data/Reservoir.2.0.0.json)|_Default_|
 |[osdu:wks:master-data--ReservoirSegment:1.0.0](master-data/ReservoirSegment.1.0.0.json)|**Customized**|
 |[osdu:wks:master-data--ReservoirSegment:1.1.0](master-data/ReservoirSegment.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--ReservoirSegment:1.2.0](master-data/ReservoirSegment.1.2.0.json)|_Default_|
+|[osdu:wks:master-data--ReservoirSegment:2.0.0](master-data/ReservoirSegment.2.0.0.json)|_Default_|
 |[osdu:wks:master-data--Rig:1.1.0](master-data/Rig.1.1.0.json)|_Default_|
 |[osdu:wks:master-data--Rig:1.2.0](master-data/Rig.1.2.0.json)|_Default_|
 |[osdu:wks:master-data--RigUtilization:1.1.0](master-data/RigUtilization.1.1.0.json)|_Default_|
@@ -179,6 +181,7 @@ There are 408 configurations defined.
 |[osdu:wks:reference-data--DataQualityRuleSet:1.0.1](reference-data/DataQualityRuleSet.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--DocumentType:1.0.1](reference-data/DocumentType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FacetRole:1.1.0](reference-data/FacetRole.1.1.0.json)|_Default_|
+|[osdu:wks:reference-data--FlowTestType:1.0.1](reference-data/FlowTestType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FluidRheologicalModelType:1.0.1](reference-data/FluidRheologicalModelType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FluidRole:1.0.1](reference-data/FluidRole.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--FluidType:1.0.1](reference-data/FluidType.1.0.1.json)|_Default_|
@@ -207,6 +210,7 @@ There are 408 configurations defined.
 |[osdu:wks:reference-data--QualityDataRuleSet:2.0.1](reference-data/QualityDataRuleSet.2.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data/ReferenceValueUpgradeLookUp.2.0.0.json)|_Default_|
 |[osdu:wks:reference-data--ReservoirSegmentType:1.0.1](reference-data/ReservoirSegmentType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--ReservoirStatusType:1.0.1](reference-data/ReservoirStatusType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ReservoirType:1.0.1](reference-data/ReservoirType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--ResourceSecurityClassification:1.0.1](reference-data/ResourceSecurityClassification.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--RiskCategory:1.0.1](reference-data/RiskCategory.1.0.1.json)|_Default_|
@@ -225,6 +229,7 @@ There are 408 configurations defined.
 |[osdu:wks:reference-data--SeismicMigrationType:1.0.1](reference-data/SeismicMigrationType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicPickingType:1.0.1](reference-data/SeismicPickingType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicProcessingStageType:1.0.1](reference-data/SeismicProcessingStageType.1.0.1.json)|_Default_|
+|[osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1](reference-data/SeismicTraceDataDimensionalityType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SeismicWaveType:1.0.1](reference-data/SeismicWaveType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--SidewallCoreType:1.0.1](reference-data/SidewallCoreType.1.0.1.json)|_Default_|
 |[osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.1.0](reference-data/StratigraphicColumnRankUnitType.1.1.0.json)|_Default_|
@@ -265,6 +270,7 @@ There are 408 configurations defined.
 |[osdu:wks:work-product-component--EarthModelInterpretation:1.2.0](work-product-component/EarthModelInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultInterpretation:1.1.0](work-product-component/FaultInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultInterpretation:1.2.0](work-product-component/FaultInterpretation.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--FaultInterpretation:1.3.0](work-product-component/FaultInterpretation.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultSystem:1.1.0](work-product-component/FaultSystem.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultSystem:1.2.0](work-product-component/FaultSystem.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultSystem:1.3.0](work-product-component/FaultSystem.1.3.0.json)|_Default_|
@@ -345,7 +351,6 @@ There are 408 configurations defined.
 |[osdu:wks:work-product-component--SeismicFault:1.1.0](work-product-component/SeismicFault.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicFault:1.2.0](work-product-component/SeismicFault.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicFault:1.3.0](work-product-component/SeismicFault.1.3.0.json)|_Default_|
-|[osdu:wks:work-product-component--SeismicFault:2.0.0](work-product-component/SeismicFault.2.0.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicFieldTraceData:1.1.0](work-product-component/SeismicFieldTraceData.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicHorizon:1.1.0](work-product-component/SeismicHorizon.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--SeismicHorizon:1.2.0](work-product-component/SeismicHorizon.1.2.0.json)|_Default_|
