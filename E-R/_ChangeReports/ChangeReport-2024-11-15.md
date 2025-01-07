@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 758-extending-fault-interpretation-wpc</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 753-seismicfault-review</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2024-11-15T17:28:29+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Pierrick Gaudin|_To be updated manually when publishing to the community repository._|
 |Commit SHA|0ca69394bdb812046e3b4b6f935d210f2d085149|_To be updated manually when publishing to the community repository._|
@@ -1140,6 +1140,7 @@
 |&rarr; [`osdu:wks:work-product-component--SeismicFault:1.1.0`](../work-product-component/SeismicFault.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicFault:1.2.0`](../work-product-component/SeismicFault.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicFault:1.3.0`](../work-product-component/SeismicFault.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--SeismicFault:2.0.0`](../work-product-component/SeismicFault.2.0.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0`](../work-product-component/SeismicFieldTraceData.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicFieldTraceData:1.1.0`](../work-product-component/SeismicFieldTraceData.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicHorizon:1.0.0`](../work-product-component/SeismicHorizon.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1249,7 +1250,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 8**
+**Number of new Schemas: 9**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -1261,3 +1262,4 @@
 |&rarr; [`osdu:wks:reference-data--ReservoirStatusType:1.0.1`](../reference-data/ReservoirStatusType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1`](../reference-data/SeismicTraceDataDimensionalityType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--FaultInterpretation:1.3.0`](../work-product-component/FaultInterpretation.1.3.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--SeismicFault:2.0.0`](../work-product-component/SeismicFault.2.0.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
