@@ -46,7 +46,7 @@
         "InterpretationID": {
           "type": "string",
           "title": "InterpretationID",
-          "description": "The relationship to the Fault Interpretation that this Fault representation is associated with. The Fault Interpretation record, in turn, contains the relationship to the related interpreted Feature. This named property is intended to constrain the AbstractRepresentation target property to a FaultInterpretation for simplicity and clarity.",
+          "description": "The relationship to the Fault Interpretation that this representation is associated with. The Fault Interpretation record, in turn, contains the relationship to the related interpreted Feature. This named property is intended to constrain the AbstractRepresentation target property to a FaultInterpretation for simplicity and clarity.",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-FaultInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "RepresentationRole": {
@@ -119,9 +119,6 @@
           "type": "array",
           "title": "Subjective Classification RatingIDs",
           "description": "An array capturing the classification of Confidence, Quality & Strength applicable to this interpretation. This is different to data quality.",
-          "x-osdu-indexing": {
-            "type": "flattened"
-          },
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SubjectiveClassificationRating:[\\w\\-\\.\\:\\%]+:[0-9]*$"
