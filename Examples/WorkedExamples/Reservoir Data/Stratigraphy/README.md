@@ -185,7 +185,7 @@ Links to example records in the stratigraphic sequence established by the
 
 Wellbore markers typically identify interfaces between stratigraphic units, i.e., feature boundaries. Markers can be
 associated with [HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.2.0.md),
-[FaultInterpretation](../../../../E-R/work-product-component/FaultInterpretation.1.2.0.md) or
+[FaultInterpretation](../../../../E-R/work-product-component/FaultInterpretation.1.3.0.md) or
 [GeobodyBoundaryInterpretation](../../../../E-R/work-product-component/GeobodyBoundaryInterpretation.1.2.0.md). Since
 [WellboreMarkerSet](../../../../E-R/work-product-component/WellboreMarkerSet.1.5.0.md) this relationship can be
 established.
@@ -333,7 +333,7 @@ Each interval structure in the `data.Intervals[]` may refer to
 2. a top interpretation and/or
 3. a base interpretation, each of which can be of type:
    1. [HorizonInterpretation](../../../../E-R/work-product-component/HorizonInterpretation.1.2.0.md) or
-   2. [FaultInterpretation](../../../../E-R/work-product-component/FaultInterpretation.1.2.0.md) or
+   2. [FaultInterpretation](../../../../E-R/work-product-component/FaultInterpretation.1.3.0.md) or
    3. [GeobodyBoundaryInterpretation](../../../../E-R/work-product-component/GeobodyBoundaryInterpretation.1.2.0.md).
 
 ![Illustrations/E-R-Stratigraphy-IntervalSet.png](Illustrations/WellboreIntervalSetER.drawio.png)
