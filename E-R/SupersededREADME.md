@@ -394,6 +394,7 @@ Total number of schemas in this group-type: 179
 * [EarthModelInterpretation.1.1.0](work-product-component/EarthModelInterpretation.1.1.0.md) &mdash; _A single, consistent interpretation of an entire earth model._
 * [FaultInterpretation.1.0.0](work-product-component/FaultInterpretation.1.0.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
 * [FaultInterpretation.1.1.0](work-product-component/FaultInterpretation.1.1.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
+* [FaultInterpretation.1.2.0](work-product-component/FaultInterpretation.1.2.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
 * [FaultSystem.1.0.0](work-product-component/FaultSystem.1.0.0.md) &mdash; _A set of picked faults._
 * [FaultSystem.1.1.0](work-product-component/FaultSystem.1.1.0.md) &mdash; _A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items._
 * [FaultSystem.1.2.0](work-product-component/FaultSystem.1.2.0.md) &mdash; _A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items._

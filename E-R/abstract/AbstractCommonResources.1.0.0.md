@@ -302,6 +302,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [FaultInterpretation.1.1.0](../work-product-component/FaultInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [FaultInterpretation.1.2.0](../work-product-component/FaultInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [FaultInterpretation.1.3.0](../work-product-component/FaultInterpretation.1.3.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | allOf | one |  |

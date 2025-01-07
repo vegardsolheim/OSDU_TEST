@@ -136,6 +136,7 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [EarthModelInterpretation.1.2.0](../work-product-component/EarthModelInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [FaultInterpretation.1.1.0](../work-product-component/FaultInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [FaultInterpretation.1.2.0](../work-product-component/FaultInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [FaultInterpretation.1.3.0](../work-product-component/FaultInterpretation.1.3.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.3.0](../work-product-component/FaultSystem.1.3.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.4.0](../work-product-component/FaultSystem.1.4.0.md) | allOf | one |  |

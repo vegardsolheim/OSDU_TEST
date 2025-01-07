@@ -7,7 +7,7 @@
 List of [upgrade target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT upgrade configurations.
 
-There are 412 configurations defined.
+There are 413 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -270,6 +270,7 @@ There are 412 configurations defined.
 |[osdu:wks:work-product-component--EarthModelInterpretation:1.2.0](work-product-component/EarthModelInterpretation.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultInterpretation:1.1.0](work-product-component/FaultInterpretation.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultInterpretation:1.2.0](work-product-component/FaultInterpretation.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--FaultInterpretation:1.3.0](work-product-component/FaultInterpretation.1.3.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultSystem:1.1.0](work-product-component/FaultSystem.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultSystem:1.2.0](work-product-component/FaultSystem.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--FaultSystem:1.3.0](work-product-component/FaultSystem.1.3.0.json)|_Default_|

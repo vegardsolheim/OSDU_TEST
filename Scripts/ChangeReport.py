@@ -852,9 +852,8 @@ class ChangeReport(object):
             errors = BreakingChangeDetection.execute_comparison(older, younger) if not skip else []
             if errors:
                 result = f'Error: breaking change: {comparer.report_context()}'
-                Logger.log_error_or_warning(result)
-                all_errors = '\n'.join(errors)
-                Logger.log_error_or_warning(all_errors)
+                all_errors = '\n...'.join(errors)  # each errors line ends with  \n
+                Logger.log_error_or_warning(f'{result}\n{all_errors}')
                 file_path = ChangeReport.__trace_to_source_schema(younger)
                 ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.SCHEMAS, file_path)
                 result = '; {}<br />{}'.format(result.replace('->', '&rarr;'), all_errors.replace('\n', ChangeReport.__BR))
