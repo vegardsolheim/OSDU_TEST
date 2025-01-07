@@ -10,13 +10,15 @@
 The [work-product-component--ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.4.0.md) serves
 as a 'Swiss army knife' for tabular data. There are multiple ways table content can be represented:
 
-Common for all variants is the complete metadata definition in the `data` block of the work-product-component, specifically:
+Common for all variants is the complete metadata definition in the `data` block of the work-product-component,
+specifically:
+
 * `KeyColumns`, mandatory for look-up tables, absent or empty for generic tabular data.
 * `Columns`, all non-key data columns.
 * `ColumnSize`, the number of 'rows' in the table.
 * Since version 1.4.0, the ColumnBasedTable can refer explicitly to its context, either
-  * via `MasterDataID` to projects or surveys or
-  * via `WorkProductComponentID` to other work-product-components, e.g., Activity records.
+    * via `MasterDataID` to projects or surveys or
+    * via `WorkProductComponentID` to other work-product-components, e.g., Activity records.
 
 There are significant differences in the way **_content_** is associated. Variants are explored in the following
 diagram, all of them using work-product-component--ColumnBasedTable as 'catalog' record type:
@@ -326,6 +328,7 @@ the ASEG GDF2 standard.
   }
 }
 ```
+
 </details>
 
 <details>
@@ -599,6 +602,7 @@ the ASEG GDF2 standard.
   }
 }
 ```
+
 </details>
 
 <details>
@@ -628,6 +632,7 @@ the ASEG GDF2 standard.
   }
 }
 ```
+
 </details>
 
 The example is using a fixed columnar format with format specifications provided by `ColumnSpecifications`. For
@@ -656,27 +661,33 @@ Elements in the `ColumnSpecifications` are keyed to `KeyColumns[]` and `Columns[
   }
 }
 ```
+
 </details>
 
 ---
 
 [Back to TOC](#TOC)
 
-## 3. Size-Unlimited, Structured Data (JSON, XML)
+## 3. Size-Unlimited, Structured Data (JSON, XML, HDF5)
 
 ### 3.1 Energistics FileCollection.EPC
 
 ![Tabular Data FileCollection.EPC](./illustrations/wpc-cbt-FileCollection.EPC.drawio.png)
 
-A RESQML-friendly representation, which is easily consumable in the Reservoir DDMS can be persisted as [dataset--FileCollection.EPC](../../../../E-R/dataset/FileCollection.EPC.1.0.2.md). This schema holds a reference to the inventory, the `data.EPCFile` and the 'external' `data.EPCExternalParts[]`. The EPCFile inventory contains in our case:
+A RESQML-friendly representation, which is easily consumable in the Reservoir DDMS can be persisted
+as [dataset--FileCollection.EPC](../../../../E-R/dataset/FileCollection.EPC.1.0.2.md). This schema holds a reference to
+the inventory, the `data.EPCFile` and the 'external' `data.EPCExternalParts[]`. The EPCFile inventory contains in our
+case:
 
 ![EPC content](./illustrations/epc-file-content.png)
 
-The HDF5 file is viewable in https://myhdf5.hdfgroup.org/. Our [example can be found here as NT66_AGG_AUSTRALIA.h5](./content/NT66_AGG_AUSTRALIA.h5).
+The HDF5 file is viewable in https://myhdf5.hdfgroup.org/.
+Our [example can be found here as NT66_AGG_AUSTRALIA.h5](./content/NT66_AGG_AUSTRALIA.h5).
 
 Example [EML 2.3 ColumnBasedTable as XML (File ColumnBasedTable_8174a3e5-4377-40c9-9e02-8196859827dd.xml in the EPC archive)](./content/ColumnBasedTable_EPC-entry.xml)
 
-The content is referred to by the OSDU [dataset--FileCollection.EPC](../../../../E-R/dataset/FileCollection.EPC.1.0.2.md)
+The content is referred to by the
+OSDU [dataset--FileCollection.EPC](../../../../E-R/dataset/FileCollection.EPC.1.0.2.md)
 type, which links to the `data.DatasetProperties.EPCFile` and — in this case one —
 `data.DatasetProperties.EPCExternalParts`.
 
@@ -724,6 +735,7 @@ type, which links to the `data.DatasetProperties.EPCFile` and — in this case o
   }
 }
 ```
+
 </details>
 
 <details>
@@ -744,28 +756,103 @@ type, which links to the `data.DatasetProperties.EPCFile` and — in this case o
   }
 }
 ```
+
 </details>
 
 ---
 
 [Back to TOC](#TOC)
 
-### 3.2 OSDU File.TabularData, JSON Content
+### 3.2 OSDU File.HDF5
+
+It is also possible to refer directly to individual HDF5 files. We are using the same h5 file example as
+in [3.1 Energistics FileCollection.EPC](#31-energistics-filecollectionepc). The HDF5 file is viewable
+in https://myhdf5.hdfgroup.org/.
+Our [example can be found here as NT66_AGG_AUSTRALIA.h5](./content/NT66_AGG_AUSTRALIA.h5).
+
+![HDF5 content](./illustrations/wpc-cbt-File.HDF5.drawio.png)
+
+<details>
+
+<summary>3.2 File.HDF5 referring to the HDF5 file</summary>
+
+<OsduImportJSON>[Full File.HDF5 record](./dataset/File.HDF5.H5-NT66-AGG.json#only.data.Name|Description|DatasetProperties)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "NT66-AGG-Data",
+    "Description": "As originally delivered by TerraNexus, converted by Jean Fran\u00e7ois Rainaud.",
+    "DatasetProperties": {
+      "FileSourceInfo": {
+        "FileSource": "s3://default_bucket/r1/data/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.h5",
+        "PreloadFilePath": "https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/Examples/WorkedExamples/Reservoir Data/Content-ColumnBasedTable/content/NT66_AGG_AUSTRALIA.h5",
+        "PreloadFileCreateUser": "somebody@acme.org",
+        "PreloadFileCreateDate": "2025-01-06T14:21:49+00:00",
+        "PreloadFileModifyUser": "somebody.else@acme.org",
+        "PreloadFileModifyDate": "2025-01-06T14:21:49+00:00",
+        "Name": "NT66_AGG_AUSTRALIA.h5",
+        "FileSize": "83296",
+        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fx-hdf5:",
+        "Checksum": "6be6d8a6f309135fd3be8747a08dee25",
+        "ChecksumAlgorithm": "MD5"
+      }
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary>3.2 work-product-component--ColumnBasedTable referring to dataset--File.HDF5</summary>
+
+<OsduImportJSON>[Full work-product-component--ColumnBasedTable record](./work-product-component/wpc--ColumnBasedTable-HDF5-NT66-AGG-AUSTRALIA.json#only.data.Name|Description|Datasets|MasterDataID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "NT66-AGG-AUSTRALIA, content in File.HDF5",
+    "Description": "Example of a Column Based Table using potentially very large data arrays.",
+    "Datasets": [
+      "namespace:dataset--File.HDF5:content--HDF5-acfff0bf-ffd1-4d9f-a11e-c16d1b53095c:"
+    ],
+    "MasterDataID": "namespace:master-data--GravityMagneticAcquisitionSurvey:Falcon-FAS1663:"
+  }
+}
+```
+
+</details>
+
+**_Note:_** This example **_does not_** follow the
+[master-data--ColumnBasedTableTemplate:ASEG-GDF2-NT66-AGD](./master-data/master-data--ColumnBasedTableTemplate-ASEG-GDF2-NT66-AGD.json)
+because the ColumnName values and the order are not aligned. If an arbitrary column definition in an HDF5 file needs to
+be associated with a ColumnBasedTableTemplate, then the usage of the FileCollection.EPC is indicated. In this case the
+EPC file's `PathInExternalFile` maps the ColumnBasedTableTemplate columns and ColumnNames to the structured content.
+
+---
+
+[Back to TOC](#TOC)
+
+### 3.3 OSDU File.TabularData, JSON Content
 
 ![Tabular Data](./illustrations/wpc-cbt-File.TabularData-JSON.drawio.png)
 
 #### content--ColumnBasedTable JSON
 
-This content schema, [content--ColumnBasedTable](../../../../E-R/content/ColumnBasedTable.1.0.0.md), reuses
+This content schema, [content--ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.4.0.md), reuses
 the [column metadata](../../../../E-R/abstract/AbstractReferencePropertyType.1.2.0.md) from
-the [work-product-component--ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.3.0.md) but
+the [work-product-component--ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.4.0.md) but
 simplifies the `ColumnValues[]` to allow embedded absent array values (`null`) and IEEE floating point numbers
 including `NaN`, `+Infinity`, `-Infinity`. The arrays are defined via
+
 1. [AbstractBooleanArray:1.0.0](../../../../E-R/abstract/AbstractBooleanArray.1.0.0.md)
 2. [AbstractIntegerArray:1.0.0](../../../../E-R/abstract/AbstractIntegerArray.1.0.0.md)
 3. [AbstractNumberArray:1.0.0](../../../../E-R/abstract/AbstractNumberArray.1.0.0.md)
 4. [AbstractStringArray:1.0.0](../../../../E-R/abstract/AbstractStringArray.1.0.0.md)
-5. and all array definitions combined [AbstractColumnValues:1.0.0](../../../../E-R/abstract/AbstractColumnValues.1.0.0.md)
+5. and all array definitions
+   combined [AbstractColumnValues:1.0.0](../../../../E-R/abstract/AbstractColumnValues.1.0.0.md)
 
 This simplification avoids the use of the separate `UndefinedValueRows[]` as in
 work-product-component--ColumnBasedTable.
@@ -773,17 +860,18 @@ work-product-component--ColumnBasedTable.
 #### content--ColumnBasedTable Usage
 
 Similar to [2. Size-Unlimited, Structured Raw Data](#2-size-unlimited-structured-raw-data) above, platform generated
-content can also be persisted in JSON datasets following OSDU schemas, in this case [content--ColumnBasedTable](../../../../E-R/content/ColumnBasedTable.1.0.0.md).
+content can also be persisted in JSON datasets following OSDU schemas, in this
+case [content--ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.4.0.md).
 
 <details>
 
-<summary>3.2 content--ColumnBasedTable Column Metadata, 37 Columns </summary>
+<summary>3.3 content--ColumnBasedTable Column Metadata, 37 Columns </summary>
 
 <OsduImportJSON>[Full ColumnBasedTable content record](./content/content--ColumnBasedTable.json#only.SchemaKind|ColumnBasedTableType|Columns)</OsduImportJSON>
 
 ```json
 {
-  "SchemaKind": "osdu:wks:content--ColumnBasedTable:1.0.0",
+  "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.4.0",
   "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:ColumnBasedTableTemplate:",
   "Columns": [
     {
@@ -1040,11 +1128,12 @@ content can also be persisted in JSON datasets following OSDU schemas, in this c
   ]
 }
 ```
+
 </details>
 
 <details>
 
-<summary>3.2 content--ColumnBasedTable ColumnValues,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;showing only array column index 10 with 5 absent numbers</summary>
+<summary>3.3 content--ColumnBasedTable ColumnValues,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;showing only array column index 10 with 5 absent numbers</summary>
 
 <OsduImportJSON>[Full ColumnBasedTable content record](./content/content--ColumnBasedTable.json#only.ColumnSize|ColumnsOfValues[10])</OsduImportJSON>
 
@@ -1093,11 +1182,12 @@ content can also be persisted in JSON datasets following OSDU schemas, in this c
   ]
 }
 ```
+
 </details>
 
 <details>
 
-<summary>3.2 File.TabularData referring to JSON dataset</summary>
+<summary>3.3 File.TabularData referring to JSON dataset</summary>
 
 <OsduImportJSON>[Full File.TabularData record](./dataset/File.TabularData.JSON-NT66-AGG.json#only.data.Name|Description|DatasetProperties)</OsduImportJSON>
 
@@ -1124,11 +1214,12 @@ content can also be persisted in JSON datasets following OSDU schemas, in this c
   }
 }
 ```
+
 </details>
 
 <details>
 
-<summary>3.2 work-product-component--ColumnBasedTable referring to dataset--File.TabularData above</summary>
+<summary>3.3 work-product-component--ColumnBasedTable referring to dataset--File.TabularData above</summary>
 
 <OsduImportJSON>[Full work-product-component--ColumnBasedTable record](./work-product-component/wpc--ColumnBasedTable-JSON-NT66-AGG-AUSTRALIA.json#only.data.Name|Description|Datasets|MasterDataID)</OsduImportJSON>
 
@@ -1144,6 +1235,7 @@ content can also be persisted in JSON datasets following OSDU schemas, in this c
   }
 }
 ```
+
 </details>
 
 ---
@@ -1153,7 +1245,7 @@ content can also be persisted in JSON datasets following OSDU schemas, in this c
 #### Characteristics of the Content Schema
 
 The content variant of the
-[work-product-component--ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.3.0.md)
+[work-product-component--ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.4.0.md)
 tries to resolve a few problems with the 'catalog schema version':
 
 ##### 1. Simplify Absent Values
@@ -1203,6 +1295,7 @@ In the existing schema definitions, the array is simply:
   }
 }
 ```
+
 This does not permit `null` values.
 
 In the catalog schema absent values are defined via indices in a parallel array, see
@@ -1215,7 +1308,8 @@ This is complicated to create and consume correctly.
 
 ##### 2. Support IEEE NaN and +Infinity/-Infinity
 
-JSON doesn't support IEEE 754 compatible number representation. JSON does however support a mix of types in arrays. This is already exploited in [1. Simplify Absent Values above](#1-simplify-absent-values).
+JSON doesn't support IEEE 754 compatible number representation. JSON does however support a mix of types in arrays. This
+is already exploited in [1. Simplify Absent Values above](#1-simplify-absent-values).
 
 Som JSON parsers already support the use of strings for NaN, +Infinity and -Infinity.
 
@@ -1326,21 +1420,27 @@ These arrays are finally combined into the well-known ColumnValues array:
 ##### content--ColumnBasedTable Schemas
 
 ###### 1. Array Types
-   1. [AbstractBooleanArray](../../../../E-R/abstract/AbstractBooleanArray.1.0.0.md)
-   2. [AbstractIntegerArray](../../../../E-R/abstract/AbstractIntegerArray.1.0.0.md)
-   3. [AbstractNumberArray](../../../../E-R/abstract/AbstractNumberArray.1.0.0.md)
-   4. [AbstractStringArray](../../../../E-R/abstract/AbstractStringArray.1.0.0.md)
+
+1. [AbstractBooleanArray](../../../../E-R/abstract/AbstractBooleanArray.1.0.0.md)
+2. [AbstractIntegerArray](../../../../E-R/abstract/AbstractIntegerArray.1.0.0.md)
+3. [AbstractNumberArray](../../../../E-R/abstract/AbstractNumberArray.1.0.0.md)
+4. [AbstractStringArray](../../../../E-R/abstract/AbstractStringArray.1.0.0.md)
+
 ###### 2. Arrays combined
-   1. [AbstractColumnValues](../../../../E-R/abstract/AbstractColumnValues.1.0.0.md)
+
+1. [AbstractColumnValues](../../../../E-R/abstract/AbstractColumnValues.1.0.0.md)
+
 ###### 3. Final content schema
-   1. [content--ColumnBasedTable](../../../../E-R/content/ColumnBasedTable.1.0.0.md)
-   2. [content--ColumnBasedTable Proposal](../../../../Proposals/content/ColumnBasedTable.1.0.0.xlsx)
+
+1. [content--ColumnBasedTable](../../../../E-R/work-product-component/ColumnBasedTable.1.4.0.md)
+2. [content--ColumnBasedTable Proposal](../../../../Proposals/content/ColumnBasedTable.1.0.0.xlsx)
 
 ###### 4. Existing, used OSDU schema fragments
-   1. [AbstractContent](../../../../E-R/abstract/AbstractContent.1.0.0.md)
-   2. [AbstractFacet](../../../../E-R/abstract/AbstractFacet.1.0.0.md)
-   3. [AbstractPropertyType](../../../../E-R/abstract/AbstractPropertyType.1.0.0.md)
-   4. [AbstractReferencePropertyType](../../../../E-R/abstract/AbstractReferencePropertyType.1.2.0.md)
+
+1. [AbstractContent](../../../../E-R/abstract/AbstractContent.1.0.0.md)
+2. [AbstractFacet](../../../../E-R/abstract/AbstractFacet.1.0.0.md)
+3. [AbstractPropertyType](../../../../E-R/abstract/AbstractPropertyType.1.0.0.md)
+4. [AbstractReferencePropertyType](../../../../E-R/abstract/AbstractReferencePropertyType.1.2.0.md)
 
 ---
 

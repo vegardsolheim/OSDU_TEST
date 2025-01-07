@@ -1,5 +1,5 @@
 {
-  "SchemaKind": "osdu:wks:content--ColumnBasedTable:1.0.0",
+  "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.4.0",
   "ColumnBasedTableType": "namespace:reference-data--ColumnBasedTableType:ColumnBasedTableTemplate:",
   "KeyColumns": [],
   "Columns": [
