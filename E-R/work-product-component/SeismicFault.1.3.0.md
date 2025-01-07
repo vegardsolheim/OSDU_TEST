@@ -11,6 +11,8 @@ A representation of a single fault picked on the basis of seismic data. The reco
 * First deployed with milestone M22, tag v0.25.1
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`, `csv`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicFault:2.0.0`](SeismicFault.2.0.0.md)
+* **Migration Guide (M25.3)** [`osdu:wks:work-product-component--SeismicFault:1.3.0` &rarr; `osdu:wks:work-product-component--SeismicFault:2.0.0`](../../Guides/MigrationGuides/M25.3/work-product-component--SeismicFault.1.3.0.md)
 * **Migration Guide (M22)** [`osdu:wks:work-product-component--SeismicFault:1.2.0` &rarr; `osdu:wks:work-product-component--SeismicFault:1.3.0`](../../Guides/MigrationGuides/M22/work-product-component--SeismicFault.1.2.0.md)
 * Link to &rarr; Proposal workbook [SeismicFault.1.3.0.xlsx](../../Proposals/work-product-component/SeismicFault.1.3.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicFault.1.3.0.json](../../Authoring/work-product-component/SeismicFault.1.3.0.json)

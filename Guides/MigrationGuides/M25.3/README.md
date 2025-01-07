@@ -40,6 +40,7 @@
 ## work-product-component Group Type
 
 * [Migration from osdu:wks:work-product-component--FaultInterpretation:1.2.0 &rarr; osdu:wks:work-product-component--FaultInterpretation:1.3.0](work-product-component--FaultInterpretation.1.2.0.md)
+* [Migration from osdu:wks:work-product-component--SeismicFault:1.3.0 &rarr; osdu:wks:work-product-component--SeismicFault:2.0.0](work-product-component--SeismicFault.1.3.0.md)
 
 ---
 

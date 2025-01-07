@@ -38,6 +38,7 @@ class "GenericRepresentation" <<work-product-component>> {
 Role
 }
 class "SeismicFault" <<work-product-component>> {
+RepresentationRole
 Role
 }
 class "SeismicHorizon" <<work-product-component>> {

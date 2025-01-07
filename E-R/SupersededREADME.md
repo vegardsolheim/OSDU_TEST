@@ -354,7 +354,7 @@ Total number of schemas in this group-type: 84
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 179
+Total number of schemas in this group-type: 180
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -462,6 +462,7 @@ Total number of schemas in this group-type: 179
 * [SeismicFault.1.0.0](work-product-component/SeismicFault.1.0.0.md) &mdash; _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._
 * [SeismicFault.1.1.0](work-product-component/SeismicFault.1.1.0.md) &mdash; _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._
 * [SeismicFault.1.2.0](work-product-component/SeismicFault.1.2.0.md) &mdash; _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._
+* [SeismicFault.1.3.0](work-product-component/SeismicFault.1.3.0.md) &mdash; _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._
 * [SeismicFieldTraceData.1.0.0](work-product-component/SeismicFieldTraceData.1.0.0.md) &mdash; _A logical dataset containing seismic traces. The traces are the original recordings, prior to processing._
 * [SeismicHorizon.1.0.0](work-product-component/SeismicHorizon.1.0.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._
 * [SeismicHorizon.1.1.0](work-product-component/SeismicHorizon.1.1.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._

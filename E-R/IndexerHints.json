@@ -6000,6 +6000,18 @@
     "data.LineageAssertions[]": "flattened",
     "data.IndexableElementCount[]": "object"
   },
+  "osdu:wks:work-product-component--SeismicFault:2.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened",
+    "data.IndexableElementCount[]": "object",
+    "data.Remarks[]": "flattened"
+  },
   "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",

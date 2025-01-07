@@ -29,6 +29,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceCurationStatus | ResourceCurationStatus | Reference value upgrade look-up table and usage references for ResourceCurationStatus. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceLifecycleStatus | ResourceLifecycleStatus | Reference value upgrade look-up table and usage references for ResourceLifecycleStatus. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceSecurityClassification | ResourceSecurityClassification | Reference value upgrade look-up table and usage references for ResourceSecurityClassification. | Changes in UsingKinds |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:SeismicPickingType | SeismicPickingType | Reference value upgrade look-up table and usage references for SeismicPickingType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:TubularComponentType | TubularComponentType | Reference value upgrade look-up table and usage references for TubularComponentType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:TubularSectionType | TubularSectionType | Reference value upgrade look-up table and usage references for TubularSectionType. | Value added. |
 

@@ -281,6 +281,7 @@ Geologic information associated to fault-related objects  (marker, fault sticks,
 | Referred to by | [ReservoirCompartmentInterpretation.1.0.0](ReservoirCompartmentInterpretation.1.0.0.md) | BoundaryIDs[] | many (as array) |  |
 | Referred to by | [ReservoirCompartmentInterpretation.1.1.0](ReservoirCompartmentInterpretation.1.1.0.md) | BoundaryIDs[] | many (as array) |  |
 | Referred to by | [ReservoirCompartmentInterpretation.1.2.0](ReservoirCompartmentInterpretation.1.2.0.md) | BoundaryIDs[] | many (as array) |  |
+| Referred to by | [SeismicFault.2.0.0](SeismicFault.2.0.0.md) | InterpretationID | one |  |
 | Referred to by | [StructuralOrganizationInterpretation.1.0.0](StructuralOrganizationInterpretation.1.0.0.md) | FaultInterpretationIDs[] | many (as array) |  |
 | Referred to by | [StructuralOrganizationInterpretation.1.1.0](StructuralOrganizationInterpretation.1.1.0.md) | FaultInterpretationIDs[] | many (as array) |  |
 | Referred to by | [StructuralOrganizationInterpretation.1.2.0](StructuralOrganizationInterpretation.1.2.0.md) | FaultInterpretationIDs[] | many (as array) |  |

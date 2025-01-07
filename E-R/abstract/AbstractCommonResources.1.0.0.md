@@ -810,6 +810,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SeismicFault.1.1.0](../work-product-component/SeismicFault.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicFault.1.2.0](../work-product-component/SeismicFault.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicFault.1.3.0](../work-product-component/SeismicFault.1.3.0.md) | allOf | one |  |
+| Included by | [SeismicFault.2.0.0](../work-product-component/SeismicFault.2.0.0.md) | allOf | one |  |
 | Included by | [SeismicFaultType.1.0.0](../reference-data/SeismicFaultType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicFaultType.1.0.1](../reference-data/SeismicFaultType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | allOf | one |  |

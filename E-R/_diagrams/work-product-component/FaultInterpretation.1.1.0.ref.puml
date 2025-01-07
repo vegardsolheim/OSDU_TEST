@@ -60,6 +60,9 @@ InterpretationIDs[]
 class "ReservoirCompartmentInterpretation" <<work-product-component>> {
 BoundaryIDs[]
 }
+class "SeismicFault" <<work-product-component>> {
+InterpretationID
+}
 class "StructuralOrganizationInterpretation" <<work-product-component>> {
 FaultInterpretationIDs[]
 }
