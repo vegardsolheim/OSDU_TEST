@@ -53,7 +53,6 @@
           "type": "string",
           "title": "Representation Role",
           "description": "The RepresentationRole assigned to this SeismicFault. Examples: FaultSticks, Pick, FaultCenterLine.",
-          "format": "uri-reference",
           "example": "namespace:reference-data--RepresentationRole:FaultSticks:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RepresentationRole:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
@@ -61,7 +60,6 @@
           "type": "string",
           "title": "Representation Type",
           "description": "The Fault RepresentationType assigned to this SeismicFault. Examples: PolylineSet, TriangulatedSurface.",
-          "format": "uri-reference",
           "example": "namespace:reference-data--RepresentationType:PolylineSet:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RepresentationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
