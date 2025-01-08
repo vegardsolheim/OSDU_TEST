@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2025-01-06T14:24:56+00:00 UTC**
+**Youngest commit date for all manifests: 2025-01-08T13:41:34+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -316,7 +316,7 @@ There are some interdependencies between different reference value types, which 
 |SampleAcquisitionType:1.0.0|OPEN|Published|10|`56f7c736`|Committed|&rarr; [SampleAcquisitionType.1.xlsx](../Published/SampleAcquisitionType.1.xlsx)|&rarr; [SampleAcquisitionType.1.json](reference-data/OPEN/SampleAcquisitionType.1.json) [300]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |SampleAnalysisFamily:1.0.0|OPEN|Published|27|`a60f7069`|Committed|&rarr; [SampleAnalysisFamily.1.xlsx](../Published/SampleAnalysisFamily.1.xlsx)|&rarr; [SampleAnalysisFamily.1.json](reference-data/OPEN/SampleAnalysisFamily.1.json) [301]|<tt>2024&#8209;04&#8209;03T06:53:16</tt>|
 |SampleAnalysisSubFamily:1.0.0|OPEN|Published|97|`56f7c736`|Committed|&rarr; [SampleAnalysisSubFamily.1.xlsx](../Published/SampleAnalysisSubFamily.1.xlsx)|&rarr; [SampleAnalysisSubFamily.1.json](reference-data/OPEN/SampleAnalysisSubFamily.1.json) [302]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
-|SampleAnalysisType:1.0.0|OPEN|Published|114|`a60f7069`|Committed|&rarr; [SampleAnalysisType.1.xlsx](../Published/SampleAnalysisType.1.xlsx)|&rarr; [SampleAnalysisType.1.json](reference-data/OPEN/SampleAnalysisType.1.json) [303]|<tt>2024&#8209;04&#8209;03T06:53:16</tt>|
+|SampleAnalysisType:1.0.0|OPEN|Published|118|`f12209ed`|Committed|&rarr; [SampleAnalysisType.1.xlsx](../Published/SampleAnalysisType.1.xlsx)|&rarr; [SampleAnalysisType.1.json](reference-data/OPEN/SampleAnalysisType.1.json) [303]|<tt>2025&#8209;01&#8209;08T13:41:34</tt>|
 |SampleCompositionComponent:1.0.0|OPEN|Published|85|`56f7c736`|Committed|&rarr; [SampleCompositionComponent.1.xlsx](../Published/SampleCompositionComponent.1.xlsx)|&rarr; [SampleCompositionComponent.1.json](reference-data/OPEN/SampleCompositionComponent.1.json) [304]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |SampleContainerServiceType:1.0.0|OPEN|Published|6|`56f7c736`|Committed|&rarr; [SampleContainerServiceType.1.xlsx](../Published/SampleContainerServiceType.1.xlsx)|&rarr; [SampleContainerServiceType.1.json](reference-data/OPEN/SampleContainerServiceType.1.json) [305]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |SampleContainerType:1.0.0|OPEN|Published|10|`56f7c736`|Committed|&rarr; [SampleContainerType.1.xlsx](../Published/SampleContainerType.1.xlsx)|&rarr; [SampleContainerType.1.json](reference-data/OPEN/SampleContainerType.1.json) [306]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
