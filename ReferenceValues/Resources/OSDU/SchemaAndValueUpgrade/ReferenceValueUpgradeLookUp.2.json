@@ -43824,6 +43824,35 @@
       ]
     }
   },
+  "SampleOriginType": {
+    "Code": "SampleOriginType",
+    "Description": "Reference value upgrade look-up table and usage references for SampleOriginType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--SampleOriginType:Recombined:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleOriginType:Combined:"
+      }
+    },
+    "Name": "SampleOriginType",
+    "UsingKinds": {
+      "osdu:wks:master-data--Sample:2.0.0": [
+        {
+          "Path": "data.SampleOriginTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:2.1.0": [
+        {
+          "Path": "data.SampleOriginTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
   "SeismicEnergySourceType": {
     "Code": "SeismicEnergySourceType",
     "Description": "Reference value upgrade look-up table and usage references for SeismicEnergySourceType.",
