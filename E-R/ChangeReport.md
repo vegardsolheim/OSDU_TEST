@@ -2252,6 +2252,7 @@ Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-20
          * `EDSMapping`
          * `AmottHarvey`
          * `AmottUSBM`
+      2. Deprecated the `Recombined` [SampleOriginType](./reference-data/SampleOriginType.1.0.0.md) reference value, superseded with a new  `Combined` reference value  
     
        
   2. **Well**
