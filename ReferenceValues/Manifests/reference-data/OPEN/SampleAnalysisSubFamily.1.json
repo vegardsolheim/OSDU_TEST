@@ -2,6 +2,114 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Non-Gas",
+        "Description": "DEPRECATED: Please use Code=\"NonGas\" with Name=\"Non Gas\" instead. Isotope analysis (for example, d13C, dD, d34S) of a bulk sample, which might be a whole oil, saturate fraction, water, rock, etc.",
+        "Code": "Non%2DGas",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
+        "CommitDate": "2025-01-09T04:43:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS-Mapping",
+        "Description": "DEPRECATED: Please use Code=\"EDSMapping\" with Name=\"EDS Mapping\" instead. Elemental Dispersive Spectroscopy technique applied to the surface of a thin section",
+        "Code": "EDS%2DMapping",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
+        "CommitDate": "2025-01-09T04:43:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Amott-Harvey",
+        "Description": "DEPRECATED: Please use Code=\"AmottHarvey\" with Name=\"Amott Harvey\" instead. Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbibition of the two fluids ",
+        "Code": "Amott%2DHarvey",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
+        "CommitDate": "2025-01-09T04:43:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Amott-USBM",
+        "Description": "DEPRECATED: Please use Code=\"AmottUSBM\" with Name=\"Amott USBM\" instead. Experiment which measures the interaction between two fluids and the rock sample surface by utilising the ratio of drainage to imbibition capillary pressure curves. ",
+        "Code": "Amott%2DUSBM",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
+        "CommitDate": "2025-01-09T04:43:58+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CrushedRockAnalysis",
       "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
       "acl": {
@@ -650,33 +758,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas",
-      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Non-Gas",
-        "Description": "Isotope analysis (for example, d13C, dD, d34S) of a bulk sample, which might be a whole oil, saturate fraction, water, rock, etc.",
-        "Code": "Non%2DGas",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CompositionalAnalysis",
       "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
       "acl": {
@@ -1077,33 +1158,6 @@
         "Name": "Vapor Liquid Equilibria",
         "Description": "In this test, a mixture of oil and injection gas is equilibrated in a fixed condition of pressure and temperature where two distinct vapor and liquid phases are present. Properties of each phase (composition, density, viscosity) are also used to optimize an equation-of-state model to represent phase equilibria during gas injection EOR process.",
         "Code": "VaporLiquidEquilibria",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping",
-      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "EDS-Mapping",
-        "Description": "Elemental Dispersive Spectroscopy technique applied to the surface of a thin section",
-        "Code": "EDS%2DMapping",
         "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 56f7c736.",
         "CommitDate": "2024-02-09T16:51:15+00:00"
       }
@@ -2567,7 +2621,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:NonGas",
       "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2586,15 +2640,15 @@
         ]
       },
       "data": {
-        "Name": "Amott-Harvey",
-        "Description": "Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbibition of the two fluids ",
-        "Code": "Amott%2DHarvey",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Name": "Non Gas",
+        "Description": "Isotope analysis (for example, d13C, dD, d34S) of a bulk sample, which might be a whole oil, saturate fraction, water, rock, etc.",
+        "Code": "NonGas",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
+        "CommitDate": "2025-01-09T04:43:58+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM",
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDSMapping",
       "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
       "acl": {
         "owners": [
@@ -2613,11 +2667,65 @@
         ]
       },
       "data": {
-        "Name": "Amott-USBM",
+        "Name": "EDS Mapping",
+        "Description": "Elemental Dispersive Spectroscopy technique applied to the surface of a thin section",
+        "Code": "EDSMapping",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
+        "CommitDate": "2025-01-09T04:43:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottHarvey",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Amott Harvey",
+        "Description": "Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbibition of the two fluids ",
+        "Code": "AmottHarvey",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
+        "CommitDate": "2025-01-09T04:43:58+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottUSBM",
+      "kind": "osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Amott USBM",
         "Description": "Experiment which measures the interaction between two fluids and the rock sample surface by utilising the ratio of drainage to imbibition capillary pressure curves. ",
-        "Code": "Amott%2DUSBM",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Code": "AmottUSBM",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
+        "CommitDate": "2025-01-09T04:43:58+00:00"
       }
     }
   ]

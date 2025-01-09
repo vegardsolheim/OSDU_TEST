@@ -28,8 +28,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Isotope:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -59,8 +59,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -90,8 +90,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -121,8 +121,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -152,8 +152,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Stratigraphy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CoreDescription:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -182,8 +182,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BasicRockProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CrushedRockAnalysis:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -212,8 +212,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BasicRockProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Retort:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -242,8 +242,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BasicRockProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:RoutineCoreAnalysis:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -272,8 +272,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BasicRockProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DigitalRockModelling:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -301,8 +301,8 @@
         "Code": "BasicRockProperties",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BasicRockProperties:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -331,8 +331,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BasicRockProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ProbePermeameter:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -361,8 +361,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CapillaryPressure:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Centrifuge:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -391,8 +391,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CapillaryPressure:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:MercuryInjection:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -421,8 +421,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CapillaryPressure:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ResearchAndDevelopmentMethod:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -451,8 +451,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CapillaryPressure:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:PorousPlate:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -481,8 +481,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CapillaryPressure:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DigitalRockModelling:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -510,8 +510,8 @@
         "Code": "CapillaryPressure",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CapillaryPressure:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -540,8 +540,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElectricalProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CationExchangeCapacity:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -570,8 +570,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElectricalProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CoCw:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -600,8 +600,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElectricalProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ResistivityIndex:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -629,8 +629,8 @@
         "Code": "ElectricalProperties",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElectricalProperties:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -659,8 +659,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElectricalProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DigitalRockModelling:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -689,8 +689,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElectricalProperties:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:FormationResistivityFactor:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -718,8 +718,8 @@
         "Code": "Extraction",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Extraction:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -748,8 +748,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Asphaltene:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -778,8 +778,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ChemicalScreening:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -808,8 +808,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Emulsion:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -838,8 +838,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Hydrate:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -868,8 +868,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:InorganicScale:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -898,8 +898,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Naphthenate:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -928,8 +928,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Rheology:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -958,8 +958,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FlowAssurance:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Wax:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -987,8 +987,8 @@
         "Code": "FluidInclusion",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:FluidInclusion:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1016,8 +1016,8 @@
         "Code": "GasChromatographyGasChromatography",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyGasChromatography:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1046,8 +1046,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GammaRay:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CoreGammaRay:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1076,8 +1076,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Isotope:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CompoundSpecificIsotopeAnalysis:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1106,8 +1106,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Isotope:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Gas:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1136,8 +1136,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CompositionalAnalysis:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1166,8 +1166,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ConstantCompositionExpansion:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1196,8 +1196,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ConstantVolumeDepletion:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1226,8 +1226,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DifferentialLiberation:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1256,8 +1256,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:InterfacialTension:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1286,8 +1286,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:MultiContactMiscibility:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1316,8 +1316,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:MultiStageSeparatorTest:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1346,8 +1346,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SampleIntegrity:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1376,8 +1376,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SaturationTest:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1406,8 +1406,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SingleStageFlash:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1436,8 +1436,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SlimTube:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1466,8 +1466,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SolubilitySwelling:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1496,8 +1496,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:StockTankOilCharacterization:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1526,8 +1526,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:TransportProperties:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1556,8 +1556,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:PVT:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:VaporLiquidEquilibria:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1585,8 +1585,8 @@
         "Code": "WaterAnalysis",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:WaterAnalysis:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1615,8 +1615,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ICPMS:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1645,8 +1645,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Combustion:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1674,8 +1674,8 @@
         "Code": "ElementalComposition",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1704,8 +1704,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:XRF:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1734,8 +1734,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Fractionation:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SARA:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1763,8 +1763,8 @@
         "Code": "Fractionation",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Fractionation:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1793,8 +1793,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Aromatic:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1823,8 +1823,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:GasComposition:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1853,8 +1853,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Gasoline:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1883,8 +1883,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:HighTemperature:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1913,8 +1913,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Pyrolysis:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1943,8 +1943,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Saturate:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -1973,8 +1973,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SimulatedDistillation:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2003,8 +2003,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SulfurDetection:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2033,8 +2033,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ThermalExtraction:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2063,8 +2063,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:WholeOil:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2092,8 +2092,8 @@
         "Code": "GasChromatography",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatography:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2122,8 +2122,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Aromatic:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2152,8 +2152,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Diamondoid:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2182,8 +2182,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Pyrolysis:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2212,8 +2212,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Saturate:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2242,8 +2242,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:TandemMassSpectroscopy:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2272,8 +2272,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ThermalExtract:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2301,8 +2301,8 @@
         "Code": "GasChromatographyMassSpectroscopy",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopy:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2330,8 +2330,8 @@
         "Code": "GasChromatographyMassSpectroscopyMassSpectroscopy",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopyMassSpectroscopy:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2360,8 +2360,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:QQQ:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2390,8 +2390,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GasChromatographyMassSpectroscopyMassSpectroscopy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:MRM:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2420,8 +2420,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:IndexTest:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2450,8 +2450,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:TensileStrengthAnalysis:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2480,8 +2480,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:TriaxialStrengthTesting:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2510,8 +2510,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:UniaxialTesting:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2540,8 +2540,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Compressibility:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2570,8 +2570,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CoreLog:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2600,8 +2600,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Thermal:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2630,8 +2630,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ResearchAndDevelopmentMethod:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2659,8 +2659,8 @@
         "Code": "Geomechanics",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Geomechanics:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2689,8 +2689,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Mineralogy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:FTIR:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2719,8 +2719,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Mineralogy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:HyperspectralAnalysis:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2749,8 +2749,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Mineralogy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:PointCounting:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2779,8 +2779,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Mineralogy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ResearchAndDevelopmentMethod:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2808,8 +2808,8 @@
         "Code": "Mineralogy",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Mineralogy:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2838,8 +2838,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Mineralogy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:XRD:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2867,8 +2867,8 @@
         "Code": "BrinePermeability",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:BrinePermeability:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2897,8 +2897,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Petrography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:VisualKerogen:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2927,8 +2927,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Petrography:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:VitriniteReflectance:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2956,8 +2956,8 @@
         "Code": "NMR",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:NMR:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -2986,8 +2986,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:NMR:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ResearchAndDevelopmentMethod:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3016,8 +3016,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Pyrolysis:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Bulk:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3046,8 +3046,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Pyrolysis:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Kinetics:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3076,8 +3076,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:RelativePermeability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SteadyState:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3106,8 +3106,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:RelativePermeability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SingleSpeedCentrifuge:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3136,8 +3136,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:RelativePermeability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DigitalRockModelling:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3166,8 +3166,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:RelativePermeability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:UnsteadyState:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3196,8 +3196,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GrainSizeAnalysis:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:DrySieveAnalysis:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3226,8 +3226,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GrainSizeAnalysis:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:LaserParticleSizeDistributionAnalysis:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3255,8 +3255,8 @@
         "Code": "GrainSizeAnalysis",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:GrainSizeAnalysis:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3285,8 +3285,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Stratigraphy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:BiostratigraphicAnalysis:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3315,8 +3315,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Stratigraphy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SampleDescription:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3345,8 +3345,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Stratigraphy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:SEM:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3375,8 +3375,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Stratigraphy:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:ThinSectionDescription:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3404,8 +3404,8 @@
         "Code": "CoreDescription",
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CoreDescription:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3434,8 +3434,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Isotope:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:NonGas:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3464,8 +3464,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDSMapping:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3494,8 +3494,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottHarvey:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     },
     {
@@ -3524,8 +3524,8 @@
         "AttributionAuthority": "OSDU",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
         "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottUSBM:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA f12209ed.",
-        "CommitDate": "2025-01-08T13:41:34+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 8163965c.",
+        "CommitDate": "2025-01-08T14:27:23+00:00"
       }
     }
   ]

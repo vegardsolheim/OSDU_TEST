@@ -43684,6 +43684,36 @@
       ]
     }
   },
+  "SampleAnalysisSubFamily": {
+    "Code": "SampleAnalysisSubFamily",
+    "Description": "Reference value upgrade look-up table and usage references for SampleAnalysisSubFamily.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottHarvey:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottUSBM:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDSMapping:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:NonGas:"
+      }
+    },
+    "Name": "SampleAnalysisSubFamily",
+    "UsingKinds": {
+      "osdu:wks:reference-data--SampleAnalysisType:1.0.0": [
+        {
+          "Path": "data.SubFamilyID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
   "SampleAnalysisType": {
     "Code": "SampleAnalysisType",
     "Description": "Reference value upgrade look-up table and usage references for SampleAnalysisType.",
