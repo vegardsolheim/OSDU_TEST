@@ -2236,19 +2236,27 @@ Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-20
            [**reference-data--ReservoirLifeCycleStatus:1.0.0**](./reference-data/ReservoirLifeCycleStatus.1.0.0.md),
            migration instructions for the
            deprecated [ReservoirStatusType:1.0.0 here](../Guides/MigrationGuides/M25.3/reference-data--ReservoirStatusType.1.0.0.md)
+ 
+   2. **Geophysics**<br>
+      1.   **New** [SeismicFault.2.0.0](./work-product-component/SeismicFault.2.0.0.md) schema added, superseding the previous [SeismicFault.1.3.0.](./work-product-component/SeismicFault.1.3.0.md) Detailed changes, including **breaking changes**, can be found in the [M25 Migration Guide](../Guides/MigrationGuides/M25.3/work-product-component--SeismicFault.1.3.0.md).
 
-    3. **Geophysics**<br>
-       1.   **New** [SeismicFault.2.0.0](./work-product-component/SeismicFault.2.0.0.md) schema added, superseding the previous [SeismicFault.1.3.0.](./work-product-component/SeismicFault.1.3.0.md) Detailed changes, including **breaking changes**, can be found in the [M25 Migration Guide](../Guides/MigrationGuides/M25.3/work-product-component--SeismicFault.1.3.0.md).
+   3. **Reservoir**<br>
+        1. Revised [FaultInterpretation.1.3.0](./work-product-component/FaultInterpretation.1.3.0.md) schema by adding three new fault description properties: 
+           * `FaultLength`
+           * `MaximumFaultStrikeSlip`
+           * `SurfaceArea`     
 
-   2.  **Reservoir**<br>
-         1. Revised [FaultInterpretation.1.3.0](./work-product-component/FaultInterpretation.1.3.0.md) schema by adding three new fault description properties: 
-            * `FaultLength`
-            * `MaximumFaultStrikeSlip`
-            * `SurfaceArea`                    
+   4. **Geology Petrophysics**
+      1. Replaced and deprecated the below reference values from `SampleAnalysisType` and `SampleAnalysisSubFamily` reference value lists, removing the `%252D` encoding from the previous codes. The revised superseded codes are:
+         * `NonGas`
+         * `EDSMapping`
+         * `AmottHarvey`
+         * `AmottUSBM`
+    
        
-   2. **Well**
-      1. **Well Equipment**<br>
-         Revised Codes and extended coverage for:
-         1. [reference-data--TubularSectionType](../Guides/MigrationGuides/M25.3/reference-data--TubularSectionType.1.0.0.md) with deprecations and new codes
-         2. [reference-data--TubularComponentType](../Guides/MigrationGuides/M25.3/reference-data--TubularComponentType.1.1.0.md) with deprecations and new codes
-         3. and upgrade resources in [reference-data--ReferenceValueUpgradeLookUp](../Guides/MigrationGuides/M25.3/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md).
+  2. **Well**
+     1. **Well Equipment**<br>
+        Revised Codes and extended coverage for:
+        1. [reference-data--TubularSectionType](../Guides/MigrationGuides/M25.3/reference-data--TubularSectionType.1.0.0.md) with deprecations and new codes
+        2. [reference-data--TubularComponentType](../Guides/MigrationGuides/M25.3/reference-data--TubularComponentType.1.1.0.md) with deprecations and new codes
+        3. and upgrade resources in [reference-data--ReferenceValueUpgradeLookUp](../Guides/MigrationGuides/M25.3/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md).

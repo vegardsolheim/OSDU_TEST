@@ -1815,13 +1815,13 @@
     "kind": "reference-data--SampleAnalysisSubFamily:1.0.0",
     "Key": "SampleAnalysisSubFamily.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-01-09T07:52:59+00:00"
   },
   {
     "kind": "reference-data--SampleAnalysisType:1.0.0",
     "Key": "SampleAnalysisType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisType.1.json",
-    "LastCommitDate": "2024-04-03T06:53:16+00:00"
+    "LastCommitDate": "2025-01-09T08:10:52+00:00"
   },
   {
     "kind": "reference-data--SampleCompositionComponent:1.0.0",
@@ -2703,6 +2703,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-01-06T14:24:56+00:00"
+    "LastCommitDate": "2025-01-09T05:23:06+00:00"
   }
 ]
