@@ -44,7 +44,7 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:GeologyPetrophysics--VolumeOfShaleCalculation-GR:",
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:GeologyPetrophysics--VolumeOfShaleCalculation-GR.1:",
     "ParentProjectID": "namespace:master-data--WellLogAcquisition:Acme1:",
     "Parameters": [
       {

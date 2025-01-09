@@ -7,9 +7,9 @@
 # Volume of Shale (Vsh) Calculation from Gamma ray (GR) Measurements <br> [Status: Pending]
 The Volume of Shale Activity Template defines a structured process for calculating Vsh using GR measurements from selected OSDU Data Platform WellLog sets. It includes clearly defined input and output parameters, along with suggested default values to ensure accurate and consistent calculations. This enables repeatable results, with full data lineage, and facilitates ensembles and sensitivity analysis.
 
-* Record ID: `{{NAMESPACE}}:master-data--ActivityTemplate:GeologyPetrophysics--VolumeOfShaleCalculation-GR.1.0.0`
+* Record ID: `{{NAMESPACE}}:master-data--ActivityTemplate:GeologyPetrophysics--VolumeOfShaleCalculation-GR.1`
 * Schema Kind: `osdu:wks:master-data--ActivityTemplate:1.1.0` 
-* Version: `1`
+* Record Version: `1`
 * Status: `PUBLISHED`
 * First deployed with milestone M25, tag v0.28.3
 * Governance Authorities: OSDU

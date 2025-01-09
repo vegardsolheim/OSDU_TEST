@@ -1324,7 +1324,7 @@ The OSDU Forum has developed standardized Activity Templates for common industry
 
 1.  Subsurface
     1. Geology/Petrophysics
-        1. [VolumeOfShaleCalculation-GR](../../../OsduStandardRecords/ActivityTemplates/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR.json)
+        1. [VolumeOfShaleCalculation-GR](../../../OsduStandardRecords/ActivityTemplates/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR.1.json)
         
 
 [Back to TOC](#TOC)

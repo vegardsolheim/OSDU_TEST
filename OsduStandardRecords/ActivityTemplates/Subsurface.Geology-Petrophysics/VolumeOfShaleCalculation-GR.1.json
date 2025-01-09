@@ -1,5 +1,5 @@
 {
-  "id": "{{NAMESPACE}}:master-data--ActivityTemplate:Subsurface.GeologyPetrophysics--VolumeOfShaleCalculation-GR",
+  "id": "{{NAMESPACE}}:master-data--ActivityTemplate:Subsurface.GeologyPetrophysics--VolumeOfShaleCalculation-GR.1",
   "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
   "version": 1,
   "acl": {
