@@ -1851,7 +1851,7 @@
     "kind": "reference-data--SampleOriginType:1.0.0",
     "Key": "SampleOriginType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleOriginType.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-01-09T12:46:36+00:00"
   },
   {
     "kind": "reference-data--SamplePreparationMethod:1.0.0",
@@ -2703,6 +2703,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-01-09T05:23:06+00:00"
+    "LastCommitDate": "2024-11-15T11:59:31+00:00"
   }
 ]

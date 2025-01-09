@@ -31,6 +31,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--ReferenceValueUpgra
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:ResourceSecurityClassification | ResourceSecurityClassification | Reference value upgrade look-up table and usage references for ResourceSecurityClassification. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SampleAnalysisSubFamily | SampleAnalysisSubFamily | Reference value upgrade look-up table and usage references for SampleAnalysisSubFamily. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SampleAnalysisType | SampleAnalysisType | Reference value upgrade look-up table and usage references for SampleAnalysisType. | Changes in LookUp |
+| partition-id:reference-data--ReferenceValueUpgradeLookUp:SampleOriginType | SampleOriginType | Reference value upgrade look-up table and usage references for SampleOriginType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:SeismicPickingType | SeismicPickingType | Reference value upgrade look-up table and usage references for SeismicPickingType. | Changes in UsingKinds |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:TubularComponentType | TubularComponentType | Reference value upgrade look-up table and usage references for TubularComponentType. | Value added. |
 | partition-id:reference-data--ReferenceValueUpgradeLookUp:TubularSectionType | TubularSectionType | Reference value upgrade look-up table and usage references for TubularSectionType. | Value added. |

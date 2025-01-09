@@ -5420,8 +5420,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -9285,8 +9284,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -12895,8 +12893,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -18545,8 +18542,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -18677,8 +18673,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -18744,8 +18739,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -27177,8 +27171,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -35616,8 +35609,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -44046,8 +44038,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -44098,8 +44089,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -44161,8 +44151,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -44254,6 +44243,56 @@
         },
         "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 83ac380c.",
         "CommitDate": "2024-11-15T11:59:31+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:SampleOriginType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleOriginType",
+        "Description": "Reference value upgrade look-up table and usage references for SampleOriginType.",
+        "Code": "SampleOriginType",
+        "IsComplexUpgrade": false,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--SampleOriginType:Recombined:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--SampleOriginType:Combined:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:master-data--Sample:2.0.0": [
+            {
+              "Path": "data.SampleOriginTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:master-data--Sample:2.1.0": [
+            {
+              "Path": "data.SampleOriginTypeID",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ]
+        },
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -44867,8 +44906,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -45873,8 +45911,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -45969,8 +46006,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -48949,8 +48985,7 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 7daef49b.",
-        "CommitDate": "2025-01-09T05:23:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA No SHA yet."
       }
     },
     {
