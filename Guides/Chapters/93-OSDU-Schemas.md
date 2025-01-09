@@ -549,14 +549,39 @@ under LOCAL governance. For detailed examples, please see the
 Over time, OSDU in collaboration with PPDM have improved reference-value lists. This means that a number of reference
 values have been deprecated and superseded by better codes.
 
-OSDU Data Definitions transforms the deprecation information into upgrade look-up tables. At the same time, the usage of
-the reference-data types is known via the schema definitions. This usage information is packaged together with the value
-look-up
-into [reference-data--ReferenceValueUpgradeLookUp](../../E-R/reference-data/ReferenceValueUpgradeLookUp.1.0.0.md)) to
+Deprecations are indicated by a standardised text in the reference value's `data.Description` property value, for OSDU
+governed lists these are editable in the reference value workbooks, column Description,
+under [ReferenceValues/Authoring](../../ReferenceValues/Authoring)
+and [ReferenceValues/Published](../../ReferenceValues/Published). During the manifest generation, these prefixes are
+inspected using a fixed regular expression. The hints for supersession are extracted automatically. The format is as 
+follows:
+
+```text
+DEPRECATED: Please use Code="{{optional-DifferentType:}}{data.Code-value}" with Name="{data.Name-value}" instead.{optional-other-text} 
+```
+
+Example for the reference-data--AdditiveType record data.Code=Accelerator, which is superseded by a value belonging to a different reference value list reference-data--AdditiveRole with data.Code=Accelerator :
+
+```text
+DEPRECATED: Please use Code="AdditiveRole:Accelerator" with Name="Accelerator" instead.  A chemical that speeds up the rate of a reaction...
+```
+
+All characters are relevant due to the regular expression:
+```regexp
+'DEPRECATED: Please use Code=\"([^\]]+)\" with Name=\"([^\]]+)\" instead.'
+```
+The period after instead is required as well as single blanks and exact casing.
+
+The OSDU Data Definitions manifest creation process transforms the deprecation information into upgrade look-up tables. 
+At the same time, the usage of the reference-data types is known via the schema definitions. This usage information is 
+packaged together with the value look-up
+into [reference-data--ReferenceValueUpgradeLookUp](../../E-R/reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) to
 feed the Schema Upgrade Service.
 
 A number of examples have been worked out in
-the [WorkedExamples/Upgrades](../../Examples/WorkedExamples/Upgrades/README.md).
+the [WorkedExamples/Upgrades](../../Examples/WorkedExamples/Upgrades/README.md). The documentation also offers a detailed
+sequence of steps to create and validate reference value deprecations and supersession in
+section [**_How to deprecate/supersede a reference value?_**](../../Examples/WorkedExamples/Upgrades/README.md#how-to-deprecatesupersede-a-reference-value)
 
 ## Appendix D.5 Schema Version Management/Configuration
 
@@ -651,7 +676,7 @@ resources and eventually costs. There are two opportunities for optimization:
 |               **_Illustration of the Schema to Index Schema Mapping_**             |
 
 
-OSDU Data Definition provides a resource for each schema, which maps each schema kind to a indexing schema kind, which
+OSDU Data Definition provides a resource for each schema, which maps each schema kind to an indexing schema kind, which
 represents the optimization. This resource is located in the
 subfolder [Generated/SchemaToIndexSchema.json](../../Generated/SchemaToIndexSchema.json). This mapping resource is
 updated during each schema generation cycle.

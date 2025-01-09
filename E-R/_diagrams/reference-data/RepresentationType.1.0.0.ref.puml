@@ -38,6 +38,7 @@ class "GenericRepresentation" <<work-product-component>> {
 Type
 }
 class "SeismicFault" <<work-product-component>> {
+RepresentationType
 Type
 }
 class "SeismicHorizon" <<work-product-component>> {

@@ -1545,7 +1545,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2024-12-04T16:52:05+00:00"
+    "LastCommitDate": "2025-01-06T14:24:56+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1815,13 +1815,13 @@
     "kind": "reference-data--SampleAnalysisSubFamily:1.0.0",
     "Key": "SampleAnalysisSubFamily.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-01-09T07:52:59+00:00"
   },
   {
     "kind": "reference-data--SampleAnalysisType:1.0.0",
     "Key": "SampleAnalysisType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisType.1.json",
-    "LastCommitDate": "2024-04-03T06:53:16+00:00"
+    "LastCommitDate": "2025-01-09T08:10:52+00:00"
   },
   {
     "kind": "reference-data--SampleCompositionComponent:1.0.0",
@@ -1911,13 +1911,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2024-12-04T16:52:05+00:00"
+    "LastCommitDate": "2025-01-06T14:24:56+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2024-12-04T16:52:05+00:00"
+    "LastCommitDate": "2025-01-06T14:24:56+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2277,7 +2277,7 @@
     "kind": "reference-data--TubularSectionType:1.0.0",
     "Key": "TubularSectionType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/TubularSectionType.1.json",
-    "LastCommitDate": "2024-12-21T17:01:29+00:00"
+    "LastCommitDate": "2024-12-21T17:41:30+00:00"
   },
   {
     "kind": "reference-data--TubularComponentType:1.1.0",
@@ -2703,6 +2703,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2024-12-21T17:41:30+00:00"
+    "LastCommitDate": "2025-01-09T05:23:06+00:00"
   }
 ]

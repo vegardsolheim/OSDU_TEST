@@ -3436,6 +3436,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--FaultSystem:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -4405,6 +4413,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicFault:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -7245,6 +7261,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--FaultSystem:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -8214,6 +8238,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicFault:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -10817,6 +10849,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--FaultSystem:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -11786,6 +11826,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicFault:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -14919,6 +14967,20 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--FaultSystem:1.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
@@ -16662,6 +16724,20 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicFault:1.3.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -24981,6 +25057,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--FaultSystem:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -25950,6 +26034,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicFault:1.3.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -33382,6 +33474,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--FaultSystem:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -34351,6 +34451,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicFault:1.3.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -41774,6 +41882,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--FaultSystem:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -42750,6 +42866,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -43560,13 +43684,55 @@
       ]
     }
   },
+  "SampleAnalysisSubFamily": {
+    "Code": "SampleAnalysisSubFamily",
+    "Description": "Reference value upgrade look-up table and usage references for SampleAnalysisSubFamily.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottHarvey:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottUSBM:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDSMapping:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:NonGas:"
+      }
+    },
+    "Name": "SampleAnalysisSubFamily",
+    "UsingKinds": {
+      "osdu:wks:reference-data--SampleAnalysisType:1.0.0": [
+        {
+          "Path": "data.SubFamilyID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
   "SampleAnalysisType": {
     "Code": "SampleAnalysisType",
     "Description": "Reference value upgrade look-up table and usage references for SampleAnalysisType.",
     "IsComplexUpgrade": false,
     "LookUp": {
+      "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDS%252DMapping:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDSMapping:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.Non%252DGas:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.NonGas:"
+      },
       "{{NAMESPACE}}:reference-data--SampleAnalysisType:Stratigraphy.CoreDescription:": {
         "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:CoreDescription:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DHarvey:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.AmottHarvey:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DUSBM:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.AmottUSBM:"
       }
     },
     "Name": "SampleAnalysisType",
@@ -44106,6 +44272,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicFault:1.3.0": [
+        {
+          "Path": "data.SeismicPickingTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
         {
           "Path": "data.SeismicPickingTypeID",
           "SearchModeIDs": [

@@ -256,6 +256,7 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [SeismicFault.1.3.0](../work-product-component/SeismicFault.1.3.0.md) | Seismic2DInterpretationSetID | one |  |
+| Referred to by | [SeismicFault.2.0.0](../work-product-component/SeismicFault.2.0.0.md) | Seismic2DInterpretationSetID | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | Seismic2DInterpretationSetID | one |  |
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | Seismic2DInterpretationSetID | one |  |
 | Referred to by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | Seismic2DInterpretationSetID | one |  |
