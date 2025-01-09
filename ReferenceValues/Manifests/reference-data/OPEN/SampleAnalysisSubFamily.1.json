@@ -22,10 +22,11 @@
       },
       "data": {
         "Name": "Non-Gas",
+        "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"NonGas\" with Name=\"Non Gas\" instead. Isotope analysis (for example, d13C, dD, d34S) of a bulk sample, which might be a whole oil, saturate fraction, water, rock, etc.",
         "Code": "Non%2DGas",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
-        "CommitDate": "2025-01-09T04:43:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 1060eb17.",
+        "CommitDate": "2025-01-09T07:52:59+00:00"
       }
     },
     {
@@ -49,10 +50,11 @@
       },
       "data": {
         "Name": "EDS-Mapping",
-        "Description": "DEPRECATED: Please use Code=\"EDSMapping\" with Name=\"EDS Mapping\" instead. Elemental Dispersive Spectroscopy technique applied to the surface of a thin section",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"EDSMapping\" with Name=\"EDS Mapping\" instead. Elemental Dispersive Spectroscopy technique applied to the surface of a thin section.",
         "Code": "EDS%2DMapping",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
-        "CommitDate": "2025-01-09T04:43:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 1060eb17.",
+        "CommitDate": "2025-01-09T07:52:59+00:00"
       }
     },
     {
@@ -76,10 +78,11 @@
       },
       "data": {
         "Name": "Amott-Harvey",
-        "Description": "DEPRECATED: Please use Code=\"AmottHarvey\" with Name=\"Amott Harvey\" instead. Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbibition of the two fluids ",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"AmottHarvey\" with Name=\"Amott Harvey\" instead. Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbibition of the two fluids.",
         "Code": "Amott%2DHarvey",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
-        "CommitDate": "2025-01-09T04:43:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 1060eb17.",
+        "CommitDate": "2025-01-09T07:52:59+00:00"
       }
     },
     {
@@ -103,10 +106,11 @@
       },
       "data": {
         "Name": "Amott-USBM",
+        "InactiveIndicator": true,
         "Description": "DEPRECATED: Please use Code=\"AmottUSBM\" with Name=\"Amott USBM\" instead. Experiment which measures the interaction between two fluids and the rock sample surface by utilising the ratio of drainage to imbibition capillary pressure curves. ",
         "Code": "Amott%2DUSBM",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
-        "CommitDate": "2025-01-09T04:43:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 1060eb17.",
+        "CommitDate": "2025-01-09T07:52:59+00:00"
       }
     },
     {
@@ -2643,8 +2647,8 @@
         "Name": "Non Gas",
         "Description": "Isotope analysis (for example, d13C, dD, d34S) of a bulk sample, which might be a whole oil, saturate fraction, water, rock, etc.",
         "Code": "NonGas",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
-        "CommitDate": "2025-01-09T04:43:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 1060eb17.",
+        "CommitDate": "2025-01-09T07:52:59+00:00"
       }
     },
     {
@@ -2670,8 +2674,8 @@
         "Name": "EDS Mapping",
         "Description": "Elemental Dispersive Spectroscopy technique applied to the surface of a thin section",
         "Code": "EDSMapping",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
-        "CommitDate": "2025-01-09T04:43:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 1060eb17.",
+        "CommitDate": "2025-01-09T07:52:59+00:00"
       }
     },
     {
@@ -2697,8 +2701,8 @@
         "Name": "Amott Harvey",
         "Description": "Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbibition of the two fluids ",
         "Code": "AmottHarvey",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
-        "CommitDate": "2025-01-09T04:43:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 1060eb17.",
+        "CommitDate": "2025-01-09T07:52:59+00:00"
       }
     },
     {
@@ -2724,8 +2728,8 @@
         "Name": "Amott USBM",
         "Description": "Experiment which measures the interaction between two fluids and the rock sample surface by utilising the ratio of drainage to imbibition capillary pressure curves. ",
         "Code": "AmottUSBM",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 267f7203.",
-        "CommitDate": "2025-01-09T04:43:58+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisSubFamily.1.xlsx; commit SHA 1060eb17.",
+        "CommitDate": "2025-01-09T07:52:59+00:00"
       }
     }
   ]

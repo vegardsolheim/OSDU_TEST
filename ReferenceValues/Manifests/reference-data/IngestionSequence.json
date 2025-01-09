@@ -1815,13 +1815,13 @@
     "kind": "reference-data--SampleAnalysisSubFamily:1.0.0",
     "Key": "SampleAnalysisSubFamily.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisSubFamily.1.json",
-    "LastCommitDate": "2025-01-09T04:43:58+00:00"
+    "LastCommitDate": "2025-01-09T07:52:59+00:00"
   },
   {
     "kind": "reference-data--SampleAnalysisType:1.0.0",
     "Key": "SampleAnalysisType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleAnalysisType.1.json",
-    "LastCommitDate": "2025-01-08T14:27:23+00:00"
+    "LastCommitDate": "2025-01-09T08:10:52+00:00"
   },
   {
     "kind": "reference-data--SampleCompositionComponent:1.0.0",
