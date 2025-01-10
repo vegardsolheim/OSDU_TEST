@@ -26,7 +26,7 @@ The Volume of Shale Activity Template defines a structured process for calculati
 
 ![overview diagram](../_diagrams/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR.1.png)
 
-**Note:** This diagram is for informational purposes only. For complete details, please refer to the [tables below](#input-and-output-parameters-and-default-values-of-this-activity-template) and the [Activity Template documentation](https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/Examples/WorkedExamples/Activity/README.md). Where arrays of parameters are permitted, the number (or length) of parameter arrays (e.g., index or indices: 0, 1, 2) **must match**. Refer to [Parameter Array Index and Indices Usage](#parameter-array-index-and-indices-usage-).
+**Note:** This diagram is for informational purposes only. For complete details, please refer to the [tables below](#input-and-output-parameters-and-default-values-of-this-activity-template) and the [Activity Template documentation](https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/Examples/WorkedExamples/Activity/README.md). Where arrays of parameters are permitted, the number (or length) of parameter arrays (e.g., index or indices: 0, 1, 2) **must match**. Refer to [Parameter Array Index and Indices Usage](#parameter-array-index-and-indices-usage).
 
 [Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
 
@@ -80,7 +80,7 @@ Record variables are represented using double curly brackets, e.g., `{{VARIABLE}
 
 ---
 
-### Parameter Array Index and Indices Usage  
+### Parameter Array Index and Indices Usage
 
 When working with parameter arrays in this Activity Template, it is essential to maintain consistency in the **number** (or **length**) of arrays across all parameters. Each **index** (or collectively, **indices**) within the arrays represents a specific "sub-activity" or data mapping (e.g., `Index 0` aligns parameters across all arrays for one sub-activity, `Index 1` for the next, and so on).  
 
