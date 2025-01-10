@@ -15,7 +15,7 @@ Accompanying **WorkedExample** records for these Activity Templates can be found
 1. **Subsurface**
     1. Geology/Petrophysics  
        - [VolumeOfShaleCalculation-GR.1.json](../../../OsduStandardRecords/ActivityTemplates/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR.1.json)  
-         Link to Activity Template **WorkedExample** → [VolumeOfShaleCalculation-GR_Example.1.json](../../../OsduStandardRecords/ActivityTemplates/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR_Example.1.json)  
+         Link to Activity Template **WorkedExample** → [VolumeOfShaleCalculation-GR_Example.1.json](Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR_Example.1.json)  
 
 [Back to TOC](#TOC)
 
