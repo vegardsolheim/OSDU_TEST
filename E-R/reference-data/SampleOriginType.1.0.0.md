@@ -12,6 +12,7 @@ This provides information about the type of the origin of the sample. It can be 
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Reference value workbook [SampleOriginType.1.xlsx](../../ReferenceValues/Published/SampleOriginType.1.xlsx)
+* **Migration Guide (M25.3)** [`osdu:wks:reference-data--SampleOriginType:1.0.0`](../../Guides/MigrationGuides/M25.3/reference-data--SampleOriginType.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-SampleOriginType.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleOriginType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleOriginType.1.0.0.json](../../Authoring/reference-data/SampleOriginType.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleOriginType.1.0.0.json](../../Generated/reference-data/SampleOriginType.1.0.0.json)
@@ -142,17 +143,18 @@ This provides information about the type of the origin of the sample. It can be 
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 5 values in the reference-values repository's manifest.
+* The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleOriginType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleOriginType.1.json).
 * Link to the reference value workbook for &rarr; [SampleOriginType.1.xlsx](../../ReferenceValues/Published/SampleOriginType.1.xlsx).
 
-|`id` with prefix `namespace:reference-data--SampleOriginType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Commingled|Commingled|Commingled|-|This describes samples which are obtained from the commingling of production streams from multiple reservoirs|Commingled|OpenGroup|Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Recombined|Recombined|Recombined|-|This describes samples that are created through a recombination process involving 2 or more samples.|Recombined|OpenGroup|Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Slick|Slick|Slick|-|This describes hydrocarbon sample that originated as a slick (unintentional spill) on any environmental surface.|Slick|OpenGroup|Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|SubSampled|SubSampled|SubSampled|-|This describes samples which are obtained from sub-sampling process into child samples.|SubSampled|OpenGroup|Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
-|Synthetic|Synthetic|Synthetic|-|A synthetic sample is one that is created by a recombination of fluids that are not necessary collected from production stream directly. For example if you replace a separator gas sample with a mixture of pure component gas such as C1, C2, C3 in the lab to mimic the separator gas sample, then you will end up with a synthetic fluid. In other words, if you create mixtures of pure gases and liquids in the lab to either mimic the any production streams for recombination work ,then you will end up with a synthetic sample|Synthetic|OpenGroup|Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 56f7c736.|2024-02-09T16:51:15+00:00|
+|`id` with prefix `namespace:reference-data--SampleOriginType:`|Code|Name|NameAlias|Description|ID|AttributionAuthority|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Combined|Combined|Combined|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Recombined"<br>&nbsp;&nbsp;}<br>]|This describes samples that are created through two or more samples being combined. Which includes composite samples such as multiple rock samples likely from a core or core plugs from the same or similar facies combined (stacked on top of each other) for special core analysis measurements. These samples will be separated after analysis. It includes composites, combined, or recombined sample that could be only rocks, only fluids, or a mixture. Alias: Recombined, Composite, Mixed|Combined|OSDU|Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 8230d460.|2025-01-09T12:46:36+00:00|-|
+|Commingled|Commingled|Commingled|-|This describes samples which are obtained from the commingling of production streams from multiple reservoirs|Commingled|OSDU|Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 8230d460.|2025-01-09T12:46:36+00:00|-|
+|Recombined|~~Recombined~~|~~Recombined~~|~~-~~|~~DEPRECATED: Please use Code=&quot;Combined&quot; with Name=&quot;Combined&quot; instead.This describes samples that are created through a recombination process involving 2 or more samples.~~|~~Recombined~~|~~OSDU~~|~~Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 8230d460.~~|~~2025-01-09T12:46:36+00:00~~|~~True~~|
+|Slick|Slick|Slick|-|This describes hydrocarbon sample that originated as a slick (unintentional spill) on any environmental surface.|Slick|OSDU|Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 8230d460.|2025-01-09T12:46:36+00:00|-|
+|SubSampled|SubSampled|SubSampled|-|This describes samples which are obtained from sub-sampling process into child samples.|SubSampled|OSDU|Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 8230d460.|2025-01-09T12:46:36+00:00|-|
+|Synthetic|Synthetic|Synthetic|-|A synthetic sample is one that is created by a recombination of fluids that are not necessary collected from production stream directly. For example if you replace a separator gas sample with a mixture of pure component gas such as C1, C2, C3 in the lab to mimic the separator gas sample, then you will end up with a synthetic fluid. In other words, if you create mixtures of pure gases and liquids in the lab to either mimic the any production streams for recombination work ,then you will end up with a synthetic sample|Synthetic|OSDU|Workbook ReferenceValues/Published/SampleOriginType.1.xlsx; commit SHA 8230d460.|2025-01-09T12:46:36+00:00|-|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

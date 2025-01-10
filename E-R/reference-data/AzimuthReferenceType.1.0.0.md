@@ -162,6 +162,7 @@ The definition of north in a spatial reference survey. A reference table identif
 | Referred to by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | RepresentativeDipDirection.NorthKind | one |  |
 | Referred to by | [FaultInterpretation.1.1.0](../work-product-component/FaultInterpretation.1.1.0.md) | RepresentativeDipDirection.NorthKind | one |  |
 | Referred to by | [FaultInterpretation.1.2.0](../work-product-component/FaultInterpretation.1.2.0.md) | RepresentativeDipDirection.NorthKind | one |  |
+| Referred to by | [FaultInterpretation.1.3.0](../work-product-component/FaultInterpretation.1.3.0.md) | RepresentativeDipDirection.NorthKind | one |  |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | AzimuthReferenceType | one |  |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | AzimuthReferenceType | one |  |
 | Referred to by | [WellboreTrajectory.1.2.0](../work-product-component/WellboreTrajectory.1.2.0.md) | AzimuthReferenceType | one |  |

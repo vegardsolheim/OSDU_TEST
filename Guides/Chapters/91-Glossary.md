@@ -756,6 +756,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Deprecation**<br>
   (OSDU Data Definition) OSDU Data Definitions may discourage usage of properties or entire entity types by declaring them DEPRECATED. The properties are still indexed and the schemas are still including the definitions.<br>
     &rarr; _Schema Usage Guide:_ [Appendix C.13 Deprecation](92-Proposals.md#appendix-c13-deprecation)
+<a name="Deprecation-of-Reference-Values"></a>
+* **Deprecation of Reference Values**<br>
+  (OSDU Data Definition) OSDU does not remove reference value records, instead it deprecates the records with the old record `id` and, if feasible, provides the upgrade resources to supersede the references.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.4.2 Reference Value Upgrade](93-OSDU-Schemas.md#appendix-d42-reference-value-upgrade)   <br>&rarr; _OSDU types/schemas:_ [reference-data--ReferenceValueUpgradeLookUp](../../E-R/reference-data/ReferenceValueUpgradeLookUp.2.0.0.md)
+<a name="Deprecation-of-Schema-Properties"></a>
+* **Deprecation of Schema Properties**<br>
+  (OSDU Data Definition) Schema properties or entire entity types no longer recommended for use are declared deprecated; this is done by prefixing the property description with DEPRECATED. The properties are still indexed and the schemas are still including the definitions.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.4 Schema Upgrade](93-OSDU-Schemas.md#appendix-d4-schema-upgrade)   <br>&rarr; _OSDU types/schemas:_ [reference-data--SchemaUpgradeSpecification](../../E-R/reference-data/SchemaUpgradeSpecification.1.0.0.md)
 <a name="Dimension"></a>
 * **Dimension**<br>
   (PPDM) Dimensions describe the number and kind of spatial and temporal properties. A 2D object is linear, 3D objects are polygonal, 4D objects include time. Example: 2D, 3D, 4D, 5D,…
@@ -972,7 +980,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Fault-Interpretation"></a>
 * **Fault Interpretation**<br>
   (OSDU entity type **FaultInterpretation** in group-type work-product-component) Description: _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--FaultInterpretation](../../E-R/work-product-component/FaultInterpretation.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--FaultInterpretation](../../E-R/work-product-component/FaultInterpretation.1.3.0.md)
 <a name="Fault-Plane"></a>
 * **Fault Plane**<br>
   (ProspectType) Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault. Fault Plane is represented as ProspectType in OSDU.<br>
@@ -2231,6 +2239,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Reference Level**<br>
   (OSDU entity type **ReferenceLevel** in group-type master-data) Description: _A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._<br>
     &rarr; _OSDU types/schemas:_ [master-data--ReferenceLevel](../../E-R/master-data/ReferenceLevel.1.1.0.md)
+<a name="Reference-Value-Deprecation"></a>
+* **Reference Value Deprecation**<br>
+  (OSDU Data Definition) OSDU does not remove reference value records, instead it deprecates the records with the old record `id` and, if feasible, provides the upgrade resources to supersede the references.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.4.2 Reference Value Upgrade](93-OSDU-Schemas.md#appendix-d42-reference-value-upgrade)   <br>&rarr; _OSDU types/schemas:_ [reference-data--ReferenceValueUpgradeLookUp](../../E-R/reference-data/ReferenceValueUpgradeLookUp.2.0.0.md)
 <a name="Reference-Value-Lists"></a>
 * **Reference Value Lists**<br>
   (OSDU, PPDM) Also called pick lists - OSDU assigns many specific value lists or catalog as reference value controlled lists. All such lists belong to the reference-data group type. Some codes appear in multiple reference value lists. OSDU delivers an overview of all published reference value Code and Name for each reference-data types. The result is available in [AllReferenceValues.xlsx](../../ReferenceValues/Manifests/AllReferenceValues.xlsx). Links to the source spreadsheets and manifest resources are available in ths [README](../../ReferenceValues/Manifests/README.md).
@@ -2581,6 +2593,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Schema Format Type**<br>
   (OSDU entity type **SchemaFormatType** in group-type reference-data) Description: _Used to describe the type of schema formats._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SchemaFormatType](../../E-R/reference-data/SchemaFormatType.1.0.0.md)
+<a name="Schema-Property-Deprecation"></a>
+* **Schema Property Deprecation**<br>
+  (OSDU Data Definition) Schema properties no longer recommended for use are declared deprecated; this is done by prefixing the property description with DEPRECATED. The properties are still indexed and the schemas are still including the definitions.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.4 Schema Upgrade](93-OSDU-Schemas.md#appendix-d4-schema-upgrade)   <br>&rarr; _OSDU types/schemas:_ [reference-data--SchemaUpgradeSpecification](../../E-R/reference-data/SchemaUpgradeSpecification.1.0.0.md)
 <a name="Schema-To-Index-Schema"></a>
 * **Schema To Index Schema**<br>
   (OSDU) An optimization for the [indexer service](https://community.opengroup.org/osdu/platform/system/indexer-service/-/tree/master/docs/docs) providing a look-up table for `kind`s to find the appropriate indexing schema. The optimization resource is provided in [Generated/SchemaToIndexSchema.json](../../Generated/SchemaToIndexSchema.json).<br>
@@ -2659,7 +2675,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Seismic-Fault"></a>
 * **Seismic Fault**<br>
   (OSDU entity type **SeismicFault** in group-type work-product-component) Description: _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicFault](../../E-R/work-product-component/SeismicFault.1.3.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicFault](../../E-R/work-product-component/SeismicFault.2.0.0.md)
 <a name="Seismic-Fault-Type"></a>
 * **Seismic Fault Type**<br>
   (OSDU entity type **SeismicFaultType** in group-type reference-data) Description: _The geological type of fault that creates a seismic reflection._<br>

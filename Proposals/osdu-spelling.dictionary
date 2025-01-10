@@ -181,6 +181,7 @@ ades
 adev
 adex
 adfl
+adflg
 adhv
 adia
 adico
@@ -215,6 +216,7 @@ adstck
 adt
 advl
 advlvsta
+aec
 aecef
 aecf
 aeco
@@ -273,6 +275,7 @@ agd
 agdt
 agglomerated
 aggradational
+agi
 agit
 agma
 agmi
@@ -394,6 +397,7 @@ airk
 aitc
 aitd
 aitm
+aiv
 alat
 alata
 alatb
@@ -492,6 +496,7 @@ analysed
 analyte
 anastomosing
 anatase
+anbr
 anch
 anco
 anderdrift
@@ -802,6 +807,7 @@ astswi
 astvm
 asud
 asue
+asvp
 atav
 atava
 atavr
@@ -1086,6 +1092,7 @@ bailer
 bajocian
 bakcground
 bakken
+ballcatcher
 bamler
 bandpass
 bandsaw
@@ -1236,6 +1243,7 @@ bfv
 bfvt
 bg
 bgas
+bgauge
 bggm
 bgic
 bgis
@@ -1276,6 +1284,7 @@ bhgfy
 bhgt
 bhk
 bhkgr
+bhm
 bho
 bhof
 bhofw
@@ -1367,17 +1376,21 @@ bkz
 bladeface
 blds
 bldt
+blflg
 blick
 blk
 blka
 blkc
 blkp
 blkv
+blnd
 blns
 blockcomp
 blockucomp
+blp
 blpr
 blrt
+bls
 blsh
 blueschist
 bluware
@@ -1409,10 +1422,12 @@ bnpb
 bnph
 bnpu
 bns
+bnt
 bodp
 bof
 bolivarian
 boliviano
+bolw
 bolívar
 bomford
 bonaire
@@ -1454,6 +1469,7 @@ bpnt
 bpos
 bposf
 bppr
+bpr
 bprcorr
 bpre
 bpress
@@ -1492,6 +1508,7 @@ brn
 brokenup
 brookite
 brop
+brp
 brq
 brr
 brs
@@ -1764,11 +1781,13 @@ cc
 cca
 ccac
 ccal
+ccap
 ccarop
 ccat
 ccbp
 ccbpo
 ccbu
+ccc
 ccca
 cccb
 cccc
@@ -1802,6 +1821,7 @@ cchrld
 cchrls
 ccht
 ccin
+ccj
 ccksum
 ccl
 cclaj
@@ -1975,6 +1995,7 @@ cementcasingtiebackotheractivities
 cementer
 cementitious
 cementlinerotheractivities
+cemh
 cemm
 cemo
 cemr
@@ -2014,6 +2035,7 @@ centralising
 centralizer
 centralizers
 centsta
+cep
 ceql
 cerex
 cerp
@@ -2146,6 +2168,7 @@ cheremshanskian
 chert
 chf
 chfr
+chhs
 chibanian
 chichimeq
 chir
@@ -2181,6 +2204,7 @@ chsf
 chsh
 chshpo
 chsm
+chss
 chstmp
 chsu
 cht
@@ -2214,11 +2238,13 @@ cild
 cilm
 cils
 cilx
+cim
 cima
 cimp
 cimq
 cimr
 cinc
+cinj
 cinv
 cipd
 cipm
@@ -2255,6 +2281,7 @@ cix
 cixd
 cixm
 cjfn
+cjs
 ck
 ckar
 ckb
@@ -2270,6 +2297,7 @@ ckv
 ckva
 ckvk
 ckvl
+ckvlv
 cl
 clamper
 clastic
@@ -2383,6 +2411,7 @@ cmsf
 cmss
 cmsx
 cmt
+cmtb
 cmtc
 cmtt
 cmv
@@ -2499,6 +2528,7 @@ concatenated
 concatenating
 concentr
 concessionagreement
+conco
 concordance
 concordant
 concretions
@@ -2565,6 +2595,7 @@ corms
 cormsr
 cormst
 cormt
+corod
 corpres
 corqr
 corqt
@@ -2576,6 +2607,7 @@ corxr
 corxt
 coryr
 coryt
+cosp
 cosr
 costonian
 coth
@@ -2608,6 +2640,7 @@ cpdt
 cpesuf
 cpet
 cpfac
+cpflg
 cpfr
 cpgain
 cphi
@@ -2627,6 +2660,8 @@ cplus
 cpmb
 cpmc
 cpmin
+cpmp
+cpmpt
 cpnd
 cpnl
 cpnlf
@@ -2689,6 +2724,7 @@ cpst
 cpstc
 cpsv
 cpt
+cptch
 cpte
 cpth
 cptp
@@ -2698,6 +2734,7 @@ cptv
 cptvf
 cptvrc
 cptvs
+cpump
 cpup
 cpvdb
 cpvds
@@ -2774,6 +2811,7 @@ csa
 csai
 csat
 csatb
+csb
 csbc
 csbd
 csbl
@@ -2797,6 +2835,7 @@ csgp
 csgr
 csgt
 csgw
+csh
 cshk
 csho
 csia
@@ -2863,6 +2902,7 @@ csumd
 csut
 csuu
 csv
+csw
 cswc
 cswi
 cswm
@@ -2891,6 +2931,7 @@ cter
 ctg
 cth
 cthf
+cthgr
 cthi
 ctho
 cthr
@@ -2949,12 +2990,14 @@ cutcasingrigfloor
 cutcasingrunotheractivities
 cutcasingsurface
 cuth
+cutj
 cutl
 cuttubingdownhole
 cuttubingrunotheractivities
 cutwindow
 cuvo
 cv
+cvassy
 cvbf
 cvbl
 cvd
@@ -3265,9 +3308,11 @@ ddx
 ddy
 deadtime
 debasis
+debch
 debias
 debonding
 debrites
+debur
 decafoot
 decameter
 decane
@@ -3483,6 +3528,7 @@ dgdt
 dgfbm
 dgfhm
 dgfm
+dgg
 dgk
 dgl
 dglg
@@ -3793,6 +3839,7 @@ dphs
 dphu
 dphz
 dpil
+dpk
 dpl
 dplm
 dpls
@@ -3803,8 +3850,10 @@ dpn
 dpnb
 dpo
 dpoa
+dpob
 dpoint
 dpor
+dpoth
 dpp
 dppc
 dppv
@@ -3824,6 +3873,7 @@ dps
 dpsanot
 dpsb
 dpscalpr
+dpsj
 dpsm
 dpss
 dpsx
@@ -3909,6 +3959,7 @@ drilplex
 drim
 drit
 driveconductortodepth
+drivehead
 drl
 drlbitdepth
 drlbitpen
@@ -3921,6 +3972,7 @@ drmx
 drnb
 drne
 drolltest
+dropoff
 dropstagecollaropeningdevice
 dropstone
 dropsurveyingtoolinsidedrillstring
@@ -3936,21 +3988,25 @@ drrt
 drs
 drsc
 drsi
+drt
 drta
 drtime
 drtsmx
 drud
 drumian
+drv
 drva
 drw
 drx
 drxb
+drymate
 drytest
 ds
 dsa
 dsaa
 dsab
 dsam
+dsan
 dsd
 dse
 dsealelement
@@ -3986,6 +4042,7 @@ dspa
 dspb
 dspc
 dspf
+dspg
 dspr
 dspstat
 dsr
@@ -4153,6 +4210,7 @@ dummytubinghangerrun
 dumpbailer
 dumpc
 dusbm
+dutr
 dv
 dvamp
 dvc
@@ -4433,6 +4491,7 @@ egd
 egdt
 egf
 egm
+egms
 egp
 egrc
 ehbk
@@ -4446,6 +4505,7 @@ ehmd
 ehmr
 ehmz
 ehr
+ehyd
 eiax
 eifelian
 eigenvalue
@@ -4455,6 +4515,7 @@ eigvec
 eimp
 einv
 eiu
+ejn
 eko
 ekob
 ekoc
@@ -4463,6 +4524,7 @@ ekofisk
 elachi
 elanmodels
 elasticsearch
+elb
 elcr
 elec
 electroacoustic
@@ -4484,6 +4546,7 @@ elsr
 elsz
 eltd
 elth
+eltsr
 elutes
 ema
 emag
@@ -4650,6 +4713,7 @@ eqlz
 eqmw
 eqn
 eqp
+eqsu
 equalising
 equilibrated
 equilibration
@@ -4714,7 +4778,17 @@ esigf
 esmptim
 esmptpres
 esn
+espboh
+espcnt
+espcp
+espi
+espiva
+espmtr
+esppmp
 esps
+espsen
+espsep
+espsnr
 espstf
 esptim
 esra
@@ -4872,6 +4946,7 @@ exif
 expandcompletiontodepthpullingoutofhole
 expandcompletiontodepthrunninginhole
 expandlowercompletionrunotheractivities
+expg
 expl
 expon
 expvolcust
@@ -4879,6 +4954,7 @@ expw
 exrb
 exsolved
 exsp
+exsu
 exten
 extenda
 extendachem
@@ -4886,6 +4962,7 @@ extendedclass
 extendospheres
 extensible
 extensional
+extn
 extrernal
 extrusive
 exxx
@@ -5247,6 +5324,7 @@ figf
 fiir
 fild
 fillcasing
+filld
 fillliner
 fillpipe
 fillreservepits
@@ -5270,7 +5348,13 @@ firint
 firmwarep
 firoozabadi
 fishingrunotheractivities
+fishl
+fishlc
+fishlg
+fishll
+fishlp
 fishneck
+fishra
 fisp
 fitm
 fitni
@@ -5299,6 +5383,7 @@ flbi
 flbm
 flbs
 flc
+flcd
 flch
 flcp
 fld
@@ -5359,6 +5444,7 @@ flsa
 flsktemp
 flt
 fltemp
+flth
 fltm
 fltt
 flua
@@ -5426,6 +5512,7 @@ fncc
 fncr
 fnic
 fnin
+fnmdc
 fnor
 fnr
 fnt
@@ -5782,6 +5869,7 @@ fwsi
 fwsm
 fwt
 fwtw
+fwv
 fwvn
 fx
 fxod
@@ -5798,10 +5886,12 @@ fzls
 fzpv
 fzss
 g
+gaas
 gabbro
 gabbroic
 gabbroid
 gabon
+gabp
 gacc
 gacl
 gafa
@@ -5826,6 +5916,8 @@ gasflg
 gasgate
 gasi
 gasin
+gask
+gaslift
 gasn
 gasq
 gasqc
@@ -5840,6 +5932,7 @@ gaus
 gb
 gbad
 gbfd
+gbn
 gbnd
 gbp
 gbr
@@ -5930,6 +6023,7 @@ geomechanics
 geomechnanics
 geomorphological
 geomorphology
+geop
 geoscience
 geoscientist
 geoshare
@@ -5938,6 +6032,7 @@ geostress
 geostrophic
 geothermally
 geotiff
+geqp
 gete
 gf
 gfaa
@@ -5952,6 +6047,7 @@ gg
 ggauss
 ggcf
 ggci
+gge
 ggn
 ggnc
 gh
@@ -6016,6 +6112,7 @@ glau
 glauconite
 glauconitic
 gleedonian
+glft
 glit
 glse
 glst
@@ -6076,6 +6173,7 @@ gowb
 gp
 gpco
 gpd
+gpe
 gpir
 gpit
 gpitf
@@ -6083,6 +6181,7 @@ gpls
 gplus
 gpm
 gpop
+gpos
 gpot
 gpp
 gppe
@@ -6090,6 +6189,7 @@ gppt
 gprs
 gps
 gpsc
+gpscrn
 gpt
 gpta
 gpvr
@@ -6261,6 +6361,7 @@ gsmp
 gsodgt
 gsodimg
 gspp
+gsr
 gss
 gssb
 gssn
@@ -6676,6 +6777,8 @@ hlef
 hlen
 hlfa
 hlgu
+hlhso
+hlifd
 hlit
 hll
 hlld
@@ -6684,6 +6787,8 @@ hllg
 hlll
 hlls
 hllu
+hlos
+hlp
 hlrgb
 hlrh
 hls
@@ -6711,6 +6816,7 @@ hmcs
 hmcu
 hmcx
 hmdv
+hmem
 hmfc
 hmfl
 hmfx
@@ -6758,6 +6864,7 @@ hnpu
 hnrh
 hns
 hntdt
+hocs
 holeopeningrunotheractivities
 holeopentodepthpullingoutofhole
 holeopentodepthrunninginhole
@@ -6797,6 +6904,7 @@ hpfg
 hpfr
 hpgd
 hpgp
+hph
 hphn
 hpht
 hpli
@@ -6823,6 +6931,7 @@ hpth
 hptl
 hpud
 hpv
+hpwhh
 hqls
 hqss
 hr
@@ -6959,6 +7068,7 @@ htnd
 htnp
 htnr
 htnt
+htpcp
 htphi
 htpr
 htrat
@@ -6993,6 +7103,7 @@ hvar
 hvc
 hvcm
 hvdc
+hvl
 hvml
 hvmm
 hvmn
@@ -7022,6 +7133,7 @@ hxwa
 hxxx
 hyaloclastite
 hyaloclastites
+hybr
 hyd
 hydacom
 hydapres
@@ -7098,6 +7210,7 @@ ibmfloat
 ibmk
 ibmt
 ibo
+ibop
 ibra
 ibrt
 ibsf
@@ -7106,6 +7219,7 @@ ibts
 ibvw
 icap
 icaq
+icc
 icd
 icec
 icesuf
@@ -7316,6 +7430,7 @@ inct
 incx
 incy
 indb
+indc
 inderwiesen
 indexable
 indexadas
@@ -7336,6 +7451,7 @@ infd
 inflatecasingpacker
 informatics
 infos
+infp
 infpres
 infr
 infs
@@ -7349,6 +7465,7 @@ injectite
 injectites
 injectivity
 injectrol
+injp
 injr
 injv
 inline
@@ -7396,6 +7513,7 @@ instantiated
 instantiations
 insulance
 int32
+intakescreen
 integ
 integrals
 integrators
@@ -7469,6 +7587,7 @@ ipds
 iperm
 iphe
 ipip
+ipkr
 ipl
 ipls
 iplt
@@ -7535,6 +7654,7 @@ irvlcl
 irx
 isam
 isat
+isbc
 isbd
 isbn
 isbs
@@ -7635,6 +7755,7 @@ iwmumn
 iwmux
 iwmuxn
 iwob
+iwt
 ixd
 ixdn
 ixdp
@@ -7689,6 +7810,7 @@ jetsubrunotheractivities
 jfe
 jfehp
 jgw
+jhm
 jhp
 jiangshanian
 jiax
@@ -7706,6 +7828,7 @@ jobset
 johannessen
 jointing
 joti
+jp
 jpa
 jpb
 jpg
@@ -7713,6 +7836,8 @@ jpoc
 jpy
 jrb
 jrco
+jrh
+jrm
 jrpa
 jrpb
 js
@@ -7862,6 +7987,7 @@ knv
 knvo
 kohm
 koil
+koiv
 komatiitic
 kompsat
 kone
@@ -7901,6 +8027,7 @@ ksi
 ksig
 ksph
 kspt
+ksw
 kt
 ktau
 ktdmr
@@ -7925,6 +8052,7 @@ kwd
 kwet
 kwik
 kwtr
+kwv
 kx
 kyat
 kyd
@@ -7974,6 +8102,7 @@ lapuls
 lari
 larionov
 larmor
+lasn
 latchontowhipstock
 laterite
 laterolog
@@ -8008,6 +8137,7 @@ lback
 lbackc
 lbc
 lbcf
+lbcs
 lbf
 lbft
 lbksum
@@ -8024,6 +8154,7 @@ lbpergal
 lbpersk
 lbpm
 lbs
+lbull
 lc
 lcal
 lcap
@@ -8054,9 +8185,11 @@ lcsv
 lcut
 ld
 ldat
+ldb
 ldd
 lddt
 ldff
+ldh
 ldia
 ldir
 ldis
@@ -8065,6 +8198,7 @@ ldl
 ldm
 ldmm
 ldmt
+ldot
 ldp
 ldpe
 ldpm
@@ -8109,6 +8243,7 @@ lfanum
 lfclass
 lfech
 lflg
+lflv
 lfod
 lfof
 lfors
@@ -8123,24 +8258,30 @@ lftex
 lftp
 lftr
 lfts
+lfun
 lfv
 lfy
 lg
 lgain
 lgaok
+lgb
 lgc
 lgn
 lgr
 lgs
+lh
 lhch
 lhew
 lhff
+lhnsa
+lhp
 lhr
 lhsp
 lhvd
 lias
 liax
 liberia
+lic
 licensees
 lidunka
 liechtenstein
@@ -8226,6 +8367,7 @@ lmag
 lmod
 lmp
 lmtp
+lmv
 lmvl
 ln
 lna
@@ -8257,6 +8399,7 @@ lnll
 lnlr
 lnlu
 lnrhov
+lnrv
 lnta
 lntb
 lntfgtq
@@ -8307,13 +8450,16 @@ lp
 lpa
 lpai
 lpav
+lpbh
 lpc
 lpe
 lper
 lpercubicmetrewt
 lpff
 lpg
+lph
 lphi
+lpk
 lplt
 lpm
 lpmhv
@@ -8326,6 +8472,7 @@ lps
 lpsa
 lpsg
 lpuf
+lpwhh
 lpws
 lq
 lqc
@@ -8347,13 +8494,16 @@ lrd
 lrg
 lrgb
 lrgm
+lrng
 lrop
+lrpc
 lrqi
 lrt
 ls
 lsam
 lsao
 lsarec
+lsas
 lsatav
 lsatavr
 lsatmn
@@ -8378,6 +8528,7 @@ lshv
 lshx
 lsin
 lsl
+lsm
 lsn
 lsni
 lsnr
@@ -8399,6 +8550,7 @@ lsr
 lsrh
 lsrr
 lss
+lssl
 lssp
 lssr
 lst
@@ -8411,7 +8563,9 @@ lswu
 lt
 ltaz
 ltb
+ltbp
 ltbrt
+ltbs
 ltbv
 ltd
 ltemp
@@ -8424,10 +8578,14 @@ ltov
 ltr
 ltrpm
 lts
+ltsa
 ltspermr
 ltt
+ltts
+lttw
 ltvo
 lubricity
+lubv
 ludfordian
 lurh
 lutetian
@@ -8445,7 +8603,9 @@ lwr
 lwrp
 lwrpresvolt
 lwto
+lwws
 lx
+lxb
 lxom
 lxp
 lyd
@@ -8520,6 +8680,7 @@ malta
 malvinas
 manat
 mandrel
+mandrels
 mantissa
 mapa
 mapc
@@ -8620,6 +8781,7 @@ mcgc
 mcgn
 mcgr
 mcgrd
+mch
 mchl
 mci
 mcia
@@ -8670,6 +8832,7 @@ mdip
 mdkp
 mdl
 mdlcust
+mdls
 mdlt
 mdly
 mdm
@@ -8682,6 +8845,7 @@ mdpc
 mdps
 mdqr
 mdr
+mdrli
 mdsb
 mdst
 mdsu
@@ -8879,6 +9043,7 @@ microvolt
 microwatt
 microweber
 midd
+midl
 midm
 midn
 midpad
@@ -8962,6 +9127,7 @@ mittmp
 mixability
 mixable
 mj
+mjc
 mjet
 mk
 mkc
@@ -8989,13 +9155,17 @@ mlrm
 mlrp
 mlru
 mls
+mlscap
+mlsha
 mlskew
 mlsp
+mlsrt
 mlstck
 mlt
 mlta
 mltaa
 mltba
+mlth
 mlvw
 mlx
 mlxc
@@ -9021,6 +9191,7 @@ mmm
 mmn
 mmof
 mmol
+mmpcp
 mmrk
 mmrpm
 mms
@@ -9036,6 +9207,7 @@ mnbt
 mncr
 mncs
 mndp
+mndrl
 mneu
 mnew
 mnfr
@@ -9077,14 +9249,17 @@ moca
 mocp
 modeler
 modeling
+modr
 moduli
 modulo
 mohm
 mohr
+moineau
 mol
 molarity
 moldova
 moldovan
+molkp
 molm
 molodensky
 mols
@@ -9409,6 +9584,7 @@ mudﬂat
 mue
 muhh
 muhp
+muleshoe
 mulit
 multicomponent
 multiconductor
@@ -9685,6 +9861,7 @@ nctrhob
 ncyt
 nd
 nda
+ndc
 nddr
 nddv
 ndec
@@ -9771,6 +9948,7 @@ ngaok
 ngauss
 ngdc
 ngit
+ngl
 ngn
 ngpt
 ngrt
@@ -9785,6 +9963,7 @@ nh
 nhch
 nhea
 nhm
+nhw
 ni
 niax
 nibg
@@ -9916,6 +10095,7 @@ np
 npb
 npbm
 npbx
+npc
 npclfm
 npclm
 npclx
@@ -9990,6 +10170,7 @@ nsam
 nsamp
 nsbf
 nsbs
+nsc
 nsca
 nsch
 nscm
@@ -10044,6 +10225,7 @@ ntnp
 ntpu
 nts
 ntsi
+ntt
 ntu
 nuca
 nuclide
@@ -10075,6 +10257,7 @@ nwin
 nwra
 nwta
 nx
+nxo
 nxx
 nzd
 oaa
@@ -10170,6 +10353,7 @@ ohmic
 ohmm
 ohms
 ohpg
+ohpk
 ohsr
 oia
 oiaaa
@@ -10501,6 +10685,7 @@ pbft
 pbhc
 pbhk
 pbin
+pbl
 pbmap
 pbms
 pbmst
@@ -10509,6 +10694,9 @@ pbqp
 pbqr
 pbqt
 pbr
+pbrf
+pbrs
+pbrt
 pbsf
 pbsi
 pbsp
@@ -10561,6 +10749,7 @@ pcp
 pcr
 pcri
 pcrs
+pcs
 pcsp
 pct
 pcvl
@@ -10586,6 +10775,7 @@ pdev
 pdf
 pdfs
 pdgt
+pdhg
 pdia
 pdif
 pdincl
@@ -10739,6 +10929,7 @@ pfms
 pfn
 pfo
 pfpg
+pfpj
 pfpt
 pfra
 pfre
@@ -10906,6 +11097,7 @@ pils
 pilsa
 pinchout
 pipd
+pipewoshoe
 pipewt
 piql
 pir
@@ -10915,6 +11107,8 @@ pistion
 pitcairn
 pitvol
 pixler
+pj
+pjc
 pjva
 pk
 pkce
@@ -10963,7 +11157,9 @@ plcors
 plds
 pleistocene
 plf
+plg
 plgr
+pli
 pliensbachian
 pliocene
 pll
@@ -11065,6 +11261,7 @@ pnph
 pns
 pnsi
 pnt
+poa
 pob
 poccr
 poccv
@@ -11078,6 +11275,7 @@ pohm
 pohp
 pohs
 pointbar
+pointthe
 point—at
 poir
 poirq
@@ -11231,6 +11429,7 @@ ppgv
 ppgvseis
 ppgzadj
 pphi
+ppj
 ppk
 pplog
 ppm
@@ -11314,6 +11513,7 @@ pravgatsrcbsmp
 praz
 prb
 prbp
+prc
 prchan
 prchansrc
 prco
@@ -11441,6 +11641,7 @@ prx
 prxo
 ps
 psbu
+psc
 psca
 pscat
 pscats
@@ -11592,10 +11793,14 @@ ptvrc
 ptvrs
 ptvs
 ptx
+puan
 pubmed
 puc
 pucs
 pucsa
+pucv
+pudh
+puga
 pulc
 pullanchors
 pullcasingrunotheractivities
@@ -11612,11 +11817,15 @@ pulloutwirelinetodepthinsidedrillstring
 pulltubingrunotheractivities
 puls
 pulser
+pumo
 pumpd
 pumpout
 pumpoutconductor
 pumpslugsweeppillspacer
+pupb
 pupgen
+pupm
+pupp
 pupstat
 pusgillian
 puu
@@ -12392,6 +12601,7 @@ rbsa
 rbsat
 rbsb
 rbsg
+rbsh
 rbsl
 rbsr
 rbst
@@ -12495,6 +12705,7 @@ rdats
 rdba
 rdbd
 rdbl
+rdbop
 rdbr
 rdbu
 rdc
@@ -13192,6 +13403,7 @@ rpfcx
 rpftem
 rpi
 rpih
+rpk
 rpm
 rpmar
 rpmax
@@ -13201,8 +13413,10 @@ rpmmnr
 rpmmnx
 rpmmxr
 rpmmxx
+rpmp
 rpmx
 rpo
+rpob
 rpor
 rporr
 rpos
@@ -13251,6 +13465,7 @@ rrpp
 rrpq
 rrps
 rrst
+rrt
 rs
 rsamp
 rsav
@@ -13327,6 +13542,7 @@ rspr
 rspref
 rspt
 rsquared
+rsr
 rsrpd
 rsrv
 rss
@@ -13749,6 +13965,7 @@ sbpm
 sbpo
 sbpp
 sbpw
+sbr
 sbrt
 sbsd
 sbsi
@@ -13814,6 +14031,7 @@ scpr
 scr
 scra
 scrd
+scrtr
 scs
 scsi
 scsn
@@ -13834,6 +14052,7 @@ sdata
 sdatemp
 sdbi
 sdbs
+sdc
 sdcent
 sdcg
 sdco
@@ -14192,6 +14411,7 @@ shapefile
 shapefiles
 sharc
 shc
+shct
 shdr
 shdt
 shdw
@@ -14202,6 +14422,7 @@ shff
 shgr
 shhp
 shif
+shj
 shk
 shka
 shkl
@@ -14321,9 +14542,12 @@ sitecore
 siv
 siw
 siwa
+sj
 sjs
+sjt
 sk
 skarn
+skb
 ske
 skewness
 skidorwalkinrig
@@ -14360,6 +14584,7 @@ slicklinerunotheractivities
 slickwater
 slimhole
 slimkone
+slipand
 slir
 slk
 sll
@@ -14384,6 +14609,7 @@ slsp
 slspq
 slsr
 slsu
+slt
 slti
 sltj
 sltl
@@ -14420,6 +14646,7 @@ smno
 smnx
 smob
 smon
+smp
 smpdev
 smpdevsrc
 smpdevvol
@@ -14472,6 +14699,7 @@ sngb
 sngl
 sngr
 sngu
+snl
 snla
 snlb
 snll
@@ -14634,8 +14862,11 @@ spj
 spl
 splays
 splicecontrollines
+splin
 spline
 splitless
+splt
+spltr
 splw
 spm
 spmn
@@ -14706,6 +14937,7 @@ spt
 sptex
 spth
 sptl
+sptu
 spudded
 spuddet
 spulse
@@ -14728,6 +14960,7 @@ sqc
 sqctr
 sqer
 sqf
+sqr
 sqravx
 sqrd
 sqrdx
@@ -14737,6 +14970,7 @@ sqrt
 sqrux
 sqsst
 sqsw
+sqz
 sr
 sra
 srad
@@ -14798,6 +15032,7 @@ srnc
 srns
 srnx
 srot
+srp
 srpb
 srpc
 srpd
@@ -14845,6 +15080,7 @@ ss
 ssamp
 ssat
 ssb
+ssbc
 ssc
 sschnl
 sscn
@@ -14853,6 +15089,7 @@ sscspk
 ssd
 ssdisc
 ssdl
+ssdo
 ssdr
 ssdt
 ssdtf
@@ -14900,6 +15137,9 @@ ssscv
 sssp
 ssspm
 sssv
+sssvd
+sssvf
+sssvn
 sssw
 sssy
 sst
@@ -14975,6 +15215,7 @@ stdf
 stds
 stdv
 steb
+stee
 steerable
 stemp
 stenian
@@ -14987,6 +15228,7 @@ stereonet
 stetho
 stewarding
 stf
+stfbx
 stfc
 stgc
 stgca
@@ -15015,6 +15257,7 @@ stksvrty
 stkwf
 stlv
 stm
+stmgun
 stmob
 stmp
 stn
@@ -15179,6 +15422,7 @@ svlvsta
 svno
 svol
 svp
+svs
 svy
 sw
 swaco
@@ -15209,6 +15453,7 @@ swg
 swgp
 swgt
 swirr
+swl
 swld
 swm
 swmfl
@@ -15253,6 +15498,7 @@ swu
 swuh
 swul
 swur
+swv
 swxd
 swxh
 swxl
@@ -15331,6 +15577,8 @@ tazd
 tazm
 tazn
 tb
+tba
+tbb
 tbccl
 tbco
 tbd
@@ -15378,6 +15626,7 @@ tcop
 tcorr
 tcou
 tcp
+tcprs
 tcra
 tcrd
 tcrdw
@@ -15556,6 +15805,7 @@ tgauss
 tgbcmdecho
 tgc
 tgei
+tgg
 tgr
 tgra
 tgrad
@@ -15578,8 +15828,10 @@ thbf
 thbk
 thbkn
 thbm
+thbw
 thc
 thck
+thcpl
 thdd
 theorical
 thermachem
@@ -15674,6 +15926,7 @@ tmap
 tmax
 tmbc
 tmc
+tmcp
 tmd
 tmds
 tmed
@@ -15841,6 +16094,7 @@ tpmc
 tpmf
 tpmptim
 tpmpvol
+tpni
 tpo
 tpor
 tpora
@@ -15913,6 +16167,8 @@ trdwv
 tremadoc
 tremadocian
 trendline
+trfce
+trfch
 trgr
 trgt
 triaxial
@@ -15975,12 +16231,16 @@ trqp
 trqpf
 trra
 trs
+trscsv
 trsp
+trsssv
 trst
+trsv
 trt
 trti
 truncation
 truncations
+trvj
 trwmm
 trx
 trxgn
@@ -15997,6 +16257,7 @@ tscf
 tscn
 tscp
 tscv
+tsd
 tsdcm
 tsdp
 tsec
@@ -16046,6 +16307,7 @@ tsw
 tswtbh
 tswv
 tswvf
+tswvl
 tt
 ttav
 ttbk
@@ -16349,6 +16611,7 @@ uhtt
 uhyd
 uhz
 uiax
+uib
 uint
 uio
 uiwa
@@ -16370,6 +16633,7 @@ ult
 ultr
 ultradril
 ultrajet
+umb
 umho
 umol
 umsd
@@ -16403,6 +16667,7 @@ underbal
 underbalance
 underbalanced
 underflow
+undergauge
 underreamer
 undiff
 undiscriminated
@@ -16559,6 +16824,7 @@ utmx
 utnd
 utq
 utqc
+utr
 utrasonic
 utrpm
 uttd
@@ -16570,6 +16836,7 @@ uvt
 uwal
 uwat
 uwav
+uwb
 uwbi
 uwf
 uwfd
@@ -16632,6 +16899,7 @@ vcea
 vcf
 vcgr
 vchd
+vchek
 vchl
 vcl
 vcla
@@ -16701,6 +16969,7 @@ vfs
 vgap
 vgaz
 vgbv
+vgg
 vgla
 vgs
 vgyp
@@ -16744,6 +17013,7 @@ vlct
 vlim
 vlrt
 vlst
+vlv
 vlvdiag
 vlvpos
 vlvsta
@@ -16818,8 +17088,10 @@ vresmin
 vrl
 vrmn
 vrmx
+vrp
 vrph
 vrpm
+vrs
 vrth
 vrtl
 vrtm
@@ -16986,10 +17258,12 @@ wavetrain
 waxman
 wb
 wbe
+wbeqp
 wbfit
 wbgcr
 wbio
 wbm
+wbs
 wc
 wca
 wcal
@@ -17006,6 +17280,7 @@ wclay
 wclc
 wclf
 wcmat
+wcmd
 wcmn
 wcmx
 wco
@@ -17019,6 +17294,7 @@ wcycl
 wd
 wdata
 wdav
+wdc
 wdcr
 wddcp
 wddcu
@@ -17034,6 +17310,7 @@ wdp
 wds
 wdsp
 weaklink
+wearbushing
 wellbore
 wellbores
 welleye
@@ -17111,6 +17388,7 @@ wgyp
 wh
 whal
 whatisawell
+whc
 whdtre
 whead
 whiile
@@ -17123,6 +17401,7 @@ whitwellian
 whndx
 wholebore
 whp
+whsa
 whsr
 wht
 wiax
@@ -17130,6 +17409,7 @@ wic
 wign
 wiki
 wikipedia
+wini
 winr
 winv
 wip
@@ -17150,7 +17430,9 @@ wline
 wlkn
 wlmnpp
 wlmxpp
+wlpl
 wlsurfdevice
+wm
 wmet
 wmg
 wmgt
@@ -17188,6 +17470,7 @@ wordian
 workflows
 workover
 workstring
+wos
 wp
 wpal
 wpavel
@@ -17226,10 +17509,15 @@ wqfm
 wqua
 wr
 wrat
+wrbp
 wrco
+wrfce
+wrfch
 wrhd
 wrho
 wrm
+wrscsv
+wrsssv
 wrt
 ws
 wsalt
@@ -17313,6 +17601,7 @@ wvn
 wvng
 wvngcb
 wvnng
+wvr
 wvsb
 ww
 wwal
@@ -17323,6 +17612,7 @@ wwgd
 wwk
 wwm
 wwmg
+wwohms
 wws
 wwsi
 wwsu
@@ -17431,6 +17721,7 @@ xn
 xncr
 xnv
 xnvo
+xod
 xodh
 xof
 xohd
@@ -17441,6 +17732,8 @@ xor
 xorh
 xort
 xoruhp
+xot
+xou
 xover
 xp
 xpad
@@ -17540,6 +17833,8 @@ xzai
 xzar
 yatt
 yb
+yblk
+ybtr
 yby
 yca
 ycho
@@ -17593,6 +17888,7 @@ ysbp
 ysh
 ysi
 ysl
+yt
 ytd
 ytem
 ytho

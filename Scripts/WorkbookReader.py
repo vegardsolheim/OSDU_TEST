@@ -10,8 +10,7 @@ from Scripts.Logger import Logger
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
 from Scripts.TypeCatalog import TypeCatalog
-
-from Scripts.SchemaUpgradeConfiguration import CreateReferenceValueUpgradeResources
+from Scripts.ItemsRequiringUpdates import ItemsRequiringUpdates
 
 
 class PPDMUtility(object):
@@ -454,6 +453,21 @@ class WorkbookReader(object):
                             record[col_name] = final_value
                 if record:
                     self.table.append(record)
+        if not header_complete:
+            self.__report_header_problem(look_up)
+
+    def __report_header_problem(self, look_up: dict):
+        file_name = os.path.basename(self.path)
+        if file_name == Constants.OSDU_CRS_CT_CATALOG_XLS:
+            return
+        missing = []
+        for header in WorkbookReader.DEFAULT_PRP:
+            if header not in look_up:
+                missing.append(header)
+        msg = (f'Error: Missing mandatory columns in workbook {file_name} '
+               f'sheet {self.wb.active.title}: {", ".join(missing)}')
+        Logger.log_error_or_warning(msg)
+        ItemsRequiringUpdates.add_required_update(ItemsRequiringUpdates.REFERENCE_VALUE_WORKBOOKS, self.path)
 
     @staticmethod
     def __adjust_type_and_handle_relationships(cell, v_types: dict, t_types: dict):

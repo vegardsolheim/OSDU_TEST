@@ -2,6 +2,156 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.Non%252DGas",
+      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Isotope, Non-Gas",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Isotope.NonGas\" with Name=\"Isotope, Non Gas\" instead. Isotope analysis (for example, d13C, dD, d34S) of a bulk sample, which might be a whole oil, saturate fraction, water, rock, etc.",
+        "Code": "Isotope.Non%2DGas",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Isotope:",
+        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas:",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 0b77d9e4.",
+        "CommitDate": "2025-01-09T08:10:52+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDS%252DMapping",
+      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Elemental Composition, EDS-Mapping",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"ElementalComposition.EDSMapping\" with Name=\"Elemental Composition, EDS Mapping\" instead. Elemental Dispersive Spectroscopy technique applied to the surface of a thin section.",
+        "Code": "ElementalComposition.EDS%2DMapping",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
+        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping:",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 0b77d9e4.",
+        "CommitDate": "2025-01-09T08:10:52+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DHarvey",
+      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wettability, Amott-Harvey",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Wettability.AmottHarvey\" with Name=\"Wettability, Amott Harvey\" instead. Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbibition of the two fluids.",
+        "Code": "Wettability.Amott%2DHarvey",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
+        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey:",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 0b77d9e4.",
+        "CommitDate": "2025-01-09T08:10:52+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DUSBM",
+      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wettability, Amott-USBM",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"Wettability.AmottUSBM\" with Name=\"Wettability, Amott USBM\" instead. Experiment which measures the interaction between two fluids and the rock sample surface by utilising the ratio of drainage to imbibition capillary pressure curves. ",
+        "Code": "Wettability.Amott%2DUSBM",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
+        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM:",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 0b77d9e4.",
+        "CommitDate": "2025-01-09T08:10:52+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Stratigraphy.CoreDescription",
+      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stratigraphy, Core Description",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: Please use Code=\"CoreDescription\" with Name=\"Core Description\" instead. Written and/or diagrammatic representation of the core to describe the lithologies, minerals, fractures, fossils, and structure of the core ",
+        "Code": "Stratigraphy.CoreDescription",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Stratigraphy:",
+        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CoreDescription:",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
+        "CommitDate": "2024-04-03T06:53:16+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:BasicRockProperties.CrushedRockAnalysis",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
@@ -924,35 +1074,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.Non%252DGas",
-      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Isotope, Non-Gas",
-        "Description": "Isotope analysis (for example, d13C, dD, d34S) of a bulk sample, which might be a whole oil, saturate fraction, water, rock, etc.",
-        "Code": "Isotope.Non%2DGas",
-        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Isotope:",
-        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
-        "CommitDate": "2024-04-03T06:53:16+00:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:PVT.CompositionalAnalysis",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
@@ -1412,35 +1533,6 @@
         "Code": "WaterAnalysis",
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:WaterAnalysis:",
         "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
-        "CommitDate": "2024-04-03T06:53:16+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDS%252DMapping",
-      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Elemental Composition, EDS-Mapping",
-        "Description": "Elemental Dispersive Spectroscopy technique applied to the surface of a thin section",
-        "Code": "ElementalComposition.EDS%2DMapping",
-        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
-        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping:",
         "CommitDate": "2024-04-03T06:53:16+00:00"
       }
     },
@@ -3088,36 +3180,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Stratigraphy.CoreDescription",
-      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Stratigraphy, Core Description",
-        "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"CoreDescription\" with Name=\"Core Description\" instead. Written and/or diagrammatic representation of the core to describe the lithologies, minerals, fractures, fossils, and structure of the core ",
-        "Code": "Stratigraphy.CoreDescription",
-        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Stratigraphy:",
-        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:CoreDescription:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
-        "CommitDate": "2024-04-03T06:53:16+00:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Stratigraphy.SampleDescription",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
@@ -3205,64 +3267,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DHarvey",
-      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Wettability, Amott-Harvey",
-        "Description": "Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbibition of the two fluids ",
-        "Code": "Wettability.Amott%2DHarvey",
-        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
-        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
-        "CommitDate": "2024-04-03T06:53:16+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DUSBM",
-      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Wettability, Amott-USBM",
-        "Description": "Experiment which measures the interaction between two fluids and the rock sample surface by utilising the ratio of drainage to imbibition capillary pressure curves. ",
-        "Code": "Wettability.Amott%2DUSBM",
-        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
-        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM:",
-        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
-        "CommitDate": "2024-04-03T06:53:16+00:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:CoreDescription",
       "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
       "acl": {
@@ -3288,6 +3292,122 @@
         "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:CoreDescription:",
         "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA a60f7069.",
         "CommitDate": "2024-04-03T06:53:16+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.NonGas",
+      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Isotope, Non Gas",
+        "Description": "Isotope analysis (for example, d13C, dD, d34S) of a bulk sample, which might be a whole oil, saturate fraction, water, rock, etc.",
+        "Code": "Isotope.NonGas",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Isotope:",
+        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:NonGas:",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 0b77d9e4.",
+        "CommitDate": "2025-01-09T08:10:52+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDSMapping",
+      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Elemental Composition, EDS Mapping",
+        "Description": "Elemental Dispersive Spectroscopy technique applied to the surface of a thin section.",
+        "Code": "ElementalComposition.EDSMapping",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:ElementalComposition:",
+        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDSMapping:",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 0b77d9e4.",
+        "CommitDate": "2025-01-09T08:10:52+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.AmottHarvey",
+      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wettability, Amott Harvey",
+        "Description": "Experiment which measures the interaction between two fluids and the rock sample surface by comparing the spontaneous imbibition of the two fluids.",
+        "Code": "Wettability.AmottHarvey",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
+        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottHarvey:",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 0b77d9e4.",
+        "CommitDate": "2025-01-09T08:10:52+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.AmottUSBM",
+      "kind": "osdu:wks:reference-data--SampleAnalysisType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wettability, Amott USBM",
+        "Description": "Experiment which measures the interaction between two fluids and the rock sample surface by utilising the ratio of drainage to imbibition capillary pressure curves. ",
+        "Code": "Wettability.AmottUSBM",
+        "FamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisFamily:Wettability:",
+        "SubFamilyID": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottUSBM:",
+        "Source": "Workbook ReferenceValues/Published/SampleAnalysisType.1.xlsx; commit SHA 0b77d9e4.",
+        "CommitDate": "2025-01-09T08:10:52+00:00"
       }
     }
   ]

@@ -197,7 +197,9 @@ class OsduProposalTemplate(object):
                                                    'error_message': 'N or Y:which-entity:which-property to derive from'}
                            )
         for i in range(sr, sr + nr + 1):
-            formula = f'=IF(E{i + 1}="array",IndexerHints,YesNo)'
+            formula = (f'=IF(AND(E{i + 1}="array",'
+                       f'OR(F{i + 1}="object",F{i + 1}="array(integer)",'
+                       f'F{i + 1}="array(number)",F{i + 1}="array(string)")),IndexerHints,YesNo)')
             cell = f'S{i + 1}'
             ws.data_validation(cell, {'validate': 'list',
                                       'input_title': 'Is property indexed?',
