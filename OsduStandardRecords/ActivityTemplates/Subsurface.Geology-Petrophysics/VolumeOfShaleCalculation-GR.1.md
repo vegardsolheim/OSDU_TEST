@@ -16,7 +16,7 @@ The Volume of Shale Activity Template defines a structured process for calculati
 * Link to &rarr; [Authoring Schema ActivityTemplate.1.1.0.json](../../../Authoring/master-data/ActivityTemplate.1.1.0.json)
 * Link to &rarr; [Generated Schema ActivityTemplate.1.1.0.json](../../../Generated/master-data/ActivityTemplate.1.1.0.json)
 * Link to &rarr; [Community Schema Registration Resource ActivityTemplate.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/SchemaRegistrationResources/shared-schemas/osdu/master-data/ActivityTemplate.1.1.0.json?ref_type=heads)
-* Link to &rarr; [Example Record VolumeOfShaleCalculation-GR.1.json](../../Examples/master-data/BHARun.1.0.0.json) 
+* Link to &rarr; [Example Record VolumeOfShaleCalculation-GR.1.json](../../../Examples/WorkedExamples/OsduStandardActivityExamples/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR_Example.1.json) 
 
 [Back to Overview README](../../../E-R/README.md) --- [Back to TOC](#TOC)
 
