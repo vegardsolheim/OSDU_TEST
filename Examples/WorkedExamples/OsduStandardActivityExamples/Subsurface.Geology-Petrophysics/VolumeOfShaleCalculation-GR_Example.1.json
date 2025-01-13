@@ -82,7 +82,7 @@
       {
         "Title": "Lower Percentile Distribution",
         "Index": 0,
-        "Selection": "Computed by the process - How can this be an input?",
+        "Selection": "Value selected by the user for this process",
         "DataQuantityParameter": 5,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
@@ -91,7 +91,7 @@
       {
         "Title": "Lower Percentile Distribution",
         "Index": 1,
-        "Selection": "Computed by the process - How can this be an input?",
+        "Selection": "Value selected by the user for this process",
         "DataQuantityParameter": 10,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
@@ -100,7 +100,7 @@
       {
         "Title": "Upper Percentile Distribution",
         "Index": 0,
-        "Selection": "Computed by the process - How can this be an input?",
+        "Selection": "Value selected by the user for this process",
         "DataQuantityParameter": 95,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
@@ -109,7 +109,7 @@
       {
         "Title": "Upper Percentile Distribution",
         "Index": 1,
-        "Selection": "Computed by the process - How can this be an input?",
+        "Selection": "Value selected by the user for this process",
         "DataQuantityParameter": 90,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
@@ -118,7 +118,7 @@
       {
         "Title": "Minimum Gamma Ray",
         "Index": 0,
-        "Selection": "Computed by the process - How can this be an input?",
+        "Selection": "Value selected by the user for this process",
         "DataQuantityParameter": 12,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
@@ -127,7 +127,7 @@
       {
         "Title": "Minimum Gamma Ray",
         "Index": 1,
-        "Selection": "Computed by the process - How can this be an input?",
+        "Selection": "Value selected by the user for this process",
         "DataQuantityParameter": 12,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
@@ -136,7 +136,7 @@
       {
         "Title": "Maximum Gamma Ray",
         "Index": 0,
-        "Selection": "Computed by the process - How can this be an input?",
+        "Selection": "Value selected by the user for this process",
         "DataQuantityParameter": 80,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
@@ -145,7 +145,7 @@
       {
         "Title": "Maximum Gamma Ray",
         "Index": 1,
-        "Selection": "Computed by the process - How can this be an input?",
+        "Selection": "Value selected by the user for this process",
         "DataQuantityParameter": 80,
         "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
         "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
