@@ -221,7 +221,7 @@ Total number of schemas in this group-type: 70
 * [CasingDesign.1.2.0](master-data/CasingDesign.1.2.0.md) &mdash; _The design of the Casing in a wellbore_
 * [CollaborationProject.1.0.0](master-data/CollaborationProject.1.0.0.md) &mdash; _The context for a collaboration project, a multi-user collaboration space, also known as "system of engagement" with references to data in the "system of record"._
 * [ColumnBasedTableTemplate.1.0.0](master-data/ColumnBasedTableTemplate.1.0.0.md) &mdash; _An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself._
-* [ConnectedSourceDataJob.1.6.0](master-data/ConnectedSourceDataJob.1.6.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
+* [ConnectedSourceDataJob.1.7.0](master-data/ConnectedSourceDataJob.1.7.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [Coring.1.1.0](master-data/Coring.1.1.0.md) &mdash; _The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling._
 * [EvaluationPlan.1.1.0](master-data/EvaluationPlan.1.1.0.md) &mdash; _A planned evaluation on a drilling operation_
@@ -284,7 +284,7 @@ Total number of schemas in this group-type: 70
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 463
+Total number of schemas in this group-type: 464
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -411,6 +411,7 @@ Total number of schemas in this group-type: 463
 * [DrillingActivityClassType.1.0.0](reference-data/DrillingActivityClassType.1.0.0.md) &mdash; _The type of drilling activity classes_
 * [DrillingReasonType.1.0.0](reference-data/DrillingReasonType.1.0.0.md) &mdash; _Used to describe the type of drilling reasons._
 * [DurationContext.1.0.0](reference-data/DurationContext.1.0.0.md) &mdash; _The explicit duration of activity within a nominal reporting period._
+* [EdsExternalProcessType.1.0.0](reference-data/EdsExternalProcessType.1.0.0.md) &mdash; _Type of processing applied by external data source ingestion system._
 * [EncodingFormatType.1.0.0](reference-data/EncodingFormatType.1.0.0.md) &mdash; _Used to describe the type of encoding formats._
 * [ExistenceKind.1.0.0](reference-data/ExistenceKind.1.0.0.md) &mdash; _ExistenceKind describes at which stage the instance is in the cradle-to-grave span of its existence. Typical values are: "Proposed", "Planned", "Active", "Inactive", "Marked for Disposal"._
 * [ExternalCatalogNamespace.1.0.0](reference-data/ExternalCatalogNamespace.1.0.0.md) &mdash; _A namespace for a group of catalog records. This is used in conjunction with external catalogs to group records of a particular kind belonging together to achieve unique code and name look-ups._

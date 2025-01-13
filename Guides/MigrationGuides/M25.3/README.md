@@ -14,6 +14,7 @@
 
 ## master-data Group Type
 
+* [Migration from osdu:wks:master-data--ConnectedSourceDataJob:1.6.0 &rarr; osdu:wks:master-data--ConnectedSourceDataJob:1.7.0](master-data--ConnectedSourceDataJob.1.6.0.md)
 * [Migration from osdu:wks:master-data--Reservoir:1.2.0 &rarr; osdu:wks:master-data--Reservoir:2.0.0](master-data--Reservoir.1.2.0.md)
 * [Migration from osdu:wks:master-data--ReservoirSegment:1.2.0 &rarr; osdu:wks:master-data--ReservoirSegment:2.0.0](master-data--ReservoirSegment.1.2.0.md)
 
