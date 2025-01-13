@@ -58,7 +58,7 @@
         "MaxOccurs": -1,
         "MinOccurs": 1,
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
-        },
+      },
       {
         "Title": "Upper Percentile Distribution",
         "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
@@ -67,7 +67,7 @@
         "MaxOccurs": -1,
         "MinOccurs": 1,
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
-        },
+      },
       {
         "Title": "Minimum Gamma Ray",
         "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
@@ -79,10 +79,10 @@
           "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:",
           "Name": "gamma ray"
         }
-        },
+      },
       {
         "Title": "Maximum Gamma Ray",
-        "AllowedParameterKind": "{{NAMESPACE}}::reference-data--ParameterKind:Double:",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
         "IsInput": true,
         "IsOutput": false,
         "MaxOccurs": -1,
@@ -101,7 +101,7 @@
         "MinOccurs": 1,
         "DefaultValue": {
           "Title": "IsClipped",
-          "BooleanParameter": "true",
+          "BooleanParameter": true,
           "Selection": "Default Is Clipped value of 'true'. Users can select and input another Boolean value e.g. 'false' as required",
           "ParameterKindID": "{{NAMESPACE}}:reference-data--ParameterKind:Boolean:"
         }
@@ -119,7 +119,7 @@
         "DefaultValue": {
           "Title": "Model for Vsh calculation from gamma ray curve",
           "Selection": "Default Calculation Model value of 'Linear'. Users can select and input another Calculation Model method value as required",
-          "DataObjectParameter": "{{NAMESPACE}}:reference-data--VshCalculationModel:Linear",
+          "DataObjectParameter": "{{NAMESPACE}}:reference-data--VshCalculationModel:Linear:",
           "ParameterKindID": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:"
         }
       },
@@ -145,7 +145,7 @@
           "Title": "Curve ID",
           "Selection": "Default Curve ID value of 'Vsh'. Users can select and input another Curve ID value as required",
           "StringParameter": "Vsh",
-          "ParameterKindID": "{{NAMESPACE}}::reference-data--ParameterKind:String:"
+          "ParameterKindID": "{{NAMESPACE}}:reference-data--ParameterKind:String:"
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
       }
