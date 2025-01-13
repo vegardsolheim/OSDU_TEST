@@ -82,18 +82,8 @@ Record variables are represented using double curly brackets, e.g., `{{VARIABLE}
 
 ### Parameter Array Index and Indices Usage
 
-When working with parameter arrays in this Activity Template, it is essential to maintain consistency in the **number** (or **length**) of arrays across all parameters. Each **index** (or collectively, **indices**) within the arrays represents a specific "sub-activity" or data mapping (e.g., `Index 0` aligns parameters across all arrays for one sub-activity, `Index 1` for the next, and so on).
+When working with parameter arrays in this Activity Template, it is essential to maintain consistency in the **number** (or **length**) of arrays across all parameters. Each **index** (or collectively, **indices**) within the arrays represents a specific "sub-activity" or data mapping (e.g., `Index 0` aligns parameters across all arrays for one sub-activity, `Index 1` for the next, and so on). An example of matching array parameters can be seen below:
 
-For example (**_no: not like that!_**):
-```json
-{
-  "Parameters": {
-    "Curve ID": ["GR", "DT"],
-    "Well Log Set": ["WellLog1", "WellLog2"]
-  }
-}
-```
-**_Instead, it should be like below: (the json link inside brings you to the worked example)_**
 <details>
 
 <summary markdown="span">Input parameter object <code>WellLog Set</code> for Index 0 (assuming to belong to Wellbore WB1)</summary>
