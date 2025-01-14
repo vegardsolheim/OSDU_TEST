@@ -447,15 +447,16 @@ class MilestoneSyncRepo(object):
     def __all_actions() -> dict[str, list[list[str]]]:
         """The constant dictionary of 'what' with folder groups - all the items to synchronize."""
         actions = {'Schema Registration Resources':  [['SchemaRegistrationResources', 'shared-schemas', 'osdu']],
-                   'Authoring Schemas':[['Authoring']],
-                   'Generated Schemas':[['Generated']],
-                   'Examples, WorkedExamples': [['Examples']],
-                   'E-R and Documentation': [['E-R']],
-                   'Reference Data': [['ReferenceValues', 'Authoring'],
-                                      ['ReferenceValues', 'ChangeLogs'],
-                                      ['ReferenceValues', 'Manifests'],
-                                      ['ReferenceValues', 'Published']],
-                   'Usage Guide': [['Guides']]
+                   'Authoring Schemas':[Constants.AUTHORING_FOLDER],
+                   'Generated Schemas':[Constants.GENERATED_FOLDER],
+                   'Examples, WorkedExamples': [Constants.EXAMPLES_FOLDER],
+                   'E-R and Documentation': [Constants.ER_FOLDER],
+                   'Reference Data': [[Constants.REFERENCE_VALUES, Constants.AUTHORING_FOLDER[0]],
+                                      [Constants.REFERENCE_VALUES, Constants.CHANGE_LOGS],
+                                      [Constants.REFERENCE_VALUES, Constants.MANIFESTS_FOLDER[0]],
+                                      [Constants.REFERENCE_VALUES, Constants.PUBLISHED_FOLDER[0]]],
+                   'Usage Guide': [[Constants.GUIDES]],
+                   'OSDU Standard Records': [[Constants.OSDU_STANDARD_RECORDS]]
                    }
         return actions
 

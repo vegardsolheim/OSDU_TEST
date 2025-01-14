@@ -55,6 +55,7 @@ class Constants(object):
     PROPOSALS_FOLDER = ['Proposals']
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
+    CHANGE_LOGS = 'ChangeLogs'
     SCHEMA_UPGRADE_RESOURCES = 'SchemaUpgradeResources'
     SCHEMA_UPGRADE_RESOURCES_FOLDER = str(os.path.join(SCHEMA_ROOT, SCHEMA_UPGRADE_RESOURCES))
     SCHEMA_UPGRADE_KNOWN_ERRORS = 'KnownValidationErrors.json'
@@ -68,7 +69,9 @@ class Constants(object):
     REFERENCE_DATA_WITHOUT_VALUES = ['IndexPropertyPathConfiguration', 'QualityDataRuleSet']
     WORKED_EXAMPLES_FOLDER = ['Examples', 'WorkedExamples']
     WORKED_EXAMPLES_GUIDE_FOLDER = [*WORKED_EXAMPLES_FOLDER, '_Guide']
-    MIGRATION_FOLDER = ['Guides', 'MigrationGuides']
+    GUIDES = 'Guides'
+    MIGRATION_FOLDER = [GUIDES, 'MigrationGuides']
+    OSDU_STANDARD_RECORDS = 'OsduStandardRecords'
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'

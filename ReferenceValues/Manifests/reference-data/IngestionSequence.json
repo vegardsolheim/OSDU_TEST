@@ -1545,7 +1545,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-01-06T14:24:56+00:00"
+    "LastCommitDate": "2025-01-10T07:27:23+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -2382,6 +2382,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--VshCalculationModel:1.0.0",
+    "Key": "VshCalculationModel.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/VshCalculationModel.1.json",
+    "LastCommitDate": "2024-12-19T10:06:26+00:00"
+  },
+  {
     "kind": "reference-data--WeatherType:1.0.0",
     "Key": "WeatherType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/WeatherType.1.json",
@@ -2703,6 +2709,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-01-14T05:50:47+00:00"
+    "LastCommitDate": "2025-01-10T07:27:23+00:00"
   }
 ]

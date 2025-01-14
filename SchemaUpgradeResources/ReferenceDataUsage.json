@@ -6894,6 +6894,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
+      {
+        "Path": "data.NameAlias[].AliasNameTypeID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--WeatherType:1.0.0": [
       {
         "Path": "data.NameAlias[].AliasNameTypeID",
@@ -46145,6 +46153,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
+      {
+        "Path": "data.ExistenceKind",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--WeatherType:1.0.0": [
       {
         "Path": "data.ExistenceKind",
@@ -69254,6 +69270,20 @@
       }
     ],
     "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
+      {
+        "Path": "data.ResourceHomeRegionID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      },
+      {
+        "Path": "data.ResourceHostRegionIDs[]",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
       {
         "Path": "data.ResourceHomeRegionID",
         "SearchModeIDs": [
@@ -106850,6 +106880,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
+      {
+        "Path": "data.ResourceCurationStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--WeatherType:1.0.0": [
       {
         "Path": "data.ResourceCurationStatus",
@@ -115252,6 +115290,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
+      {
+        "Path": "data.ResourceLifecycleStatus",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--WeatherType:1.0.0": [
       {
         "Path": "data.ResourceLifecycleStatus",
@@ -123647,6 +123693,14 @@
       }
     ],
     "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
+      {
+        "Path": "data.ResourceSecurityClassification",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
       {
         "Path": "data.ResourceSecurityClassification",
         "SearchModeIDs": [
@@ -145922,6 +145976,14 @@
         ]
       }
     ],
+    "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
+      {
+        "Path": "data.NameAlias[].DefinitionOrganisationID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+        ]
+      }
+    ],
     "osdu:wks:reference-data--WeatherType:1.0.0": [
       {
         "Path": "data.NameAlias[].DefinitionOrganisationID",
@@ -156005,6 +156067,14 @@
       }
     ],
     "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
+      {
+        "Path": "data.TechnicalAssuranceID",
+        "SearchModeIDs": [
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+        ]
+      }
+    ],
+    "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
       {
         "Path": "data.TechnicalAssuranceID",
         "SearchModeIDs": [
@@ -175965,6 +176035,7 @@
       }
     ]
   },
+  "VshCalculationModel": {},
   "WeatherType": {
     "osdu:wks:master-data--OperationsReport:1.0.0": [
       {
