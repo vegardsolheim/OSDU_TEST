@@ -4090,6 +4090,9 @@
   "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--VshCalculationModel:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--WeatherType:1.0.0": {
     "data.NameAlias[]": "nested"
   },

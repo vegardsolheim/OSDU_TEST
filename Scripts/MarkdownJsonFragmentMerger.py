@@ -26,6 +26,7 @@ class MarkdownJsonFragmentMerger(object):
         markdowns = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT, '*.md')
         markdowns.extend(Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, '*.md'))
         markdowns.extend(Utility.find_files(UsageGuide.GUIDE_CHAPTERS, Constants.SCHEMA_ROOT, '*.md'))
+        markdowns.extend(Utility.find_files([Constants.OSDU_STANDARD_RECORDS], Constants.SCHEMA_ROOT, '*.md'))
         return markdowns
 
     @staticmethod

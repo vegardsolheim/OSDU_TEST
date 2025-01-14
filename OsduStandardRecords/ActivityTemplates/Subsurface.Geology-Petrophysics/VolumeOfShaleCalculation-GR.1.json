@@ -1,0 +1,155 @@
+{
+  "id": "{{NAMESPACE}}:master-data--ActivityTemplate:Subsurface.GeologyPetrophysics--VolumeOfShaleCalculation-GR.1",
+  "kind": "osdu:wks:master-data--ActivityTemplate:1.1.0",
+  "version": 1,
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "meta": [],
+  "data": {
+    "Name": "Volume of shale from gamma ray",
+    "Description": "An Activity Template for a basic volume of shale (Vsh) calculation process from gamma ray (GR) measurements.",
+    "Source": "OSDU Forum",
+    "VersionCreationReason": "Standardised Activity Template delivered by the OSDU Forum",
+    "Parameters": [
+      {
+        "Title": "WellLog Set",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "DataObjectContentType": [
+          "work-product-component--WellLog"
+        ],
+        "MaxOccurs": -1,
+        "MinOccurs": 1
+      },
+      {
+        "Title": "Curve ID",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": -1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Title": "Curve ID",
+          "StringParameter": "GR",
+          "Selection": "Default Curve ID value of 'GR'. Users can select and input another Curve ID value as required",
+          "ParameterKindID": "{{NAMESPACE}}:reference-data--ParameterKind:String:"
+        }
+      },
+      {
+        "Title": "Lower Percentile Distribution",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": -1,
+        "MinOccurs": 1,
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
+      },
+      {
+        "Title": "Upper Percentile Distribution",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": -1,
+        "MinOccurs": 1,
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
+      },
+      {
+        "Title": "Minimum Gamma Ray",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": -1,
+        "MinOccurs": 1,
+        "PropertyType": {
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:26c54ec7-76a0-4fae-966a-c3bae13c81e0:",
+          "Name": "gamma ray"
+        }
+      },
+      {
+        "Title": "Maximum Gamma Ray",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": -1,
+        "MinOccurs": 1,
+        "PropertyType": {
+          "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f63d1e2b-6578-4c2a-8aee-72904478ce3f:",
+          "Name": "max gamma ray"
+        }
+      },
+      {
+        "Title": "IsClipped",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:Boolean:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": -1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Title": "IsClipped",
+          "BooleanParameter": true,
+          "Selection": "Default Is Clipped value of 'true'. Users can select and input another Boolean value e.g. 'false' as required",
+          "ParameterKindID": "{{NAMESPACE}}:reference-data--ParameterKind:Boolean:"
+        }
+      },
+      {
+        "Title": "Calculation Model",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "DataObjectContentType": [
+          "reference-data--VshCalculationModel"
+        ],
+        "DefaultValue": {
+          "Title": "Model for Vsh calculation from gamma ray curve",
+          "Selection": "Default Calculation Model value of 'Linear'. Users can select and input another Calculation Model method value as required",
+          "DataObjectParameter": "{{NAMESPACE}}:reference-data--VshCalculationModel:Linear:",
+          "ParameterKindID": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:"
+        }
+      },
+      {
+        "Title": "Output WellLog Set",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:DataObject:",
+        "IsInput": false,
+        "IsOutput": true,
+        "DataObjectContentType": [
+          "work-product-component--WellLog:"
+        ],
+        "MaxOccurs": -1,
+        "MinOccurs": 1
+      },
+      {
+        "Title": "Output Vsh Curve ID",
+        "AllowedParameterKind": "{{NAMESPACE}}:reference-data--ParameterKind:String:",
+        "IsInput": false,
+        "IsOutput": true,
+        "MaxOccurs": -1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Title": "Curve ID",
+          "Selection": "Default Curve ID value of 'Vsh'. Users can select and input another Curve ID value as required",
+          "StringParameter": "Vsh",
+          "ParameterKindID": "{{NAMESPACE}}:reference-data--ParameterKind:String:"
+        },
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}

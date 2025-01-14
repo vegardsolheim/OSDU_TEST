@@ -698,6 +698,7 @@ Total number of schemas in this group-type: 464
 * [VerticalMeasurementSource.1.0.0](reference-data/VerticalMeasurementSource.1.0.0.md) &mdash; _Used to describe the type of vertical measurement sources._
 * [VerticalMeasurementType.1.0.2](reference-data/VerticalMeasurementType.1.0.2.md) &mdash; _A horizontal plane of reference for well depth and elevation measurements._ **(PPDM governed)**
 * [VolumeFlowMeasurementType.1.0.0](reference-data/VolumeFlowMeasurementType.1.0.0.md) &mdash; _The direction of flow into, or out of the entity to which a production value recorded is associatedORHAL : "This table is used to store information for the types of volumes flow . Ex. Open Inventory , Closing Inventory, Production, Injection Disposition."_
+* [VshCalculationModel.1.0.0](reference-data/VshCalculationModel.1.0.0.md) &mdash; _The volume of shale (Vsh) calculation models used to derive a Vsh output from gamma-ray (GR) measurements._
 * [WeatherType.1.0.0](reference-data/WeatherType.1.0.0.md) &mdash; _Type of weather observed during the operations reporting period_
 * [WellActivityPhaseType.1.0.0](reference-data/WellActivityPhaseType.1.0.0.md) &mdash; _Key milestones in a well activity program, usually based on the major sections of the well or non well-related work_
 * [WellActivityProgramType.1.0.0](reference-data/WellActivityProgramType.1.0.0.md) &mdash; _Type of well activity program. Can be "Primary" or "Contingency"_

@@ -736,6 +736,7 @@
   "osdu:wks:reference-data--VerticalMeasurementType:1.0.1": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--VerticalMeasurementType:1.0.2": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
+  "osdu:wks:reference-data--VshCalculationModel:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--WeatherType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--WellActivityPhaseType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
   "osdu:wks:reference-data--WellActivityProgramType:1.0.0": "osdu:wks:reference-data--ReferenceDataIndexTemplate:1.0.0",
