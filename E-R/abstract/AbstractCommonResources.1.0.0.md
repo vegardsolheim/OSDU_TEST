@@ -216,6 +216,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ConnectedSourceDataJob.1.4.0](../master-data/ConnectedSourceDataJob.1.4.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.5.0](../master-data/ConnectedSourceDataJob.1.5.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.6.0](../master-data/ConnectedSourceDataJob.1.6.0.md) | allOf | one |  |
+| Included by | [ConnectedSourceDataJob.1.7.0](../master-data/ConnectedSourceDataJob.1.7.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.0.0](../master-data/ConnectedSourceRegistryEntry.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.1.0](../master-data/ConnectedSourceRegistryEntry.1.1.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.2.0](../master-data/ConnectedSourceRegistryEntry.1.2.0.md) | allOf | one |  |
@@ -282,6 +283,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [EarthModelInterpretation.1.0.0](../work-product-component/EarthModelInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [EarthModelInterpretation.1.1.0](../work-product-component/EarthModelInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [EarthModelInterpretation.1.2.0](../work-product-component/EarthModelInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [EdsExternalProcessType.1.0.0](../reference-data/EdsExternalProcessType.1.0.0.md) | allOf | one |  |
 | Included by | [EncodingFormatType.1.0.0](../reference-data/EncodingFormatType.1.0.0.md) | allOf | one |  |
 | Included by | [ETPDataspace.1.0.0](../dataset/ETPDataspace.1.0.0.md) | allOf | one |  |
 | Included by | [ETPDataspace.1.0.1](../dataset/ETPDataspace.1.0.1.md) | allOf | one |  |
