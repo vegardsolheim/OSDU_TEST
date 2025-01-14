@@ -180,6 +180,7 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
 | Referred to by | [SeismicFault.1.1.0](../work-product-component/SeismicFault.1.1.0.md) | Type | one |  |
 | Referred to by | [SeismicFault.1.2.0](../work-product-component/SeismicFault.1.2.0.md) | Type | one |  |
 | Referred to by | [SeismicFault.1.3.0](../work-product-component/SeismicFault.1.3.0.md) | Type | one |  |
+| Referred to by | [SeismicFault.2.0.0](../work-product-component/SeismicFault.2.0.0.md) | RepresentationType | one |  |
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | Type | one |  |
 | Referred to by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | Type | one |  |
 | Referred to by | [SeismicHorizon.1.3.0](../work-product-component/SeismicHorizon.1.3.0.md) | Type | one |  |

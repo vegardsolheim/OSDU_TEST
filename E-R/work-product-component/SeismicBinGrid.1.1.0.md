@@ -279,6 +279,7 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [SeismicFault.1.1.0](SeismicFault.1.1.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicFault.1.2.0](SeismicFault.1.2.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicFault.1.3.0](SeismicFault.1.3.0.md) | BinGridID | one |  |
+| Referred to by | [SeismicFault.2.0.0](SeismicFault.2.0.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicHorizon.1.1.0](SeismicHorizon.1.1.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicHorizon.1.2.0](SeismicHorizon.1.2.0.md) | BinGridID | one |  |

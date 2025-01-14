@@ -171,6 +171,7 @@ The method that is used to make the seismic picks.
 | Referred to by | [SeismicFault.1.1.0](../work-product-component/SeismicFault.1.1.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [SeismicFault.1.2.0](../work-product-component/SeismicFault.1.2.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [SeismicFault.1.3.0](../work-product-component/SeismicFault.1.3.0.md) | SeismicPickingTypeID | one |  |
+| Referred to by | [SeismicFault.2.0.0](../work-product-component/SeismicFault.2.0.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.2.0](../work-product-component/SeismicHorizon.1.2.0.md) | SeismicPickingTypeID | one |  |
