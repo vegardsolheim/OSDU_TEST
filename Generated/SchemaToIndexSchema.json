@@ -55,6 +55,7 @@
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0",
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0",
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0": "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0",
+  "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0": "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0",
   "osdu:wks:dataset--PhysicalMedia:1.0.0": "osdu:wks:dataset--PhysicalMedia:1.0.1",
   "osdu:wks:dataset--PhysicalMedia:1.0.1": "osdu:wks:dataset--PhysicalMedia:1.0.1",
   "osdu:wks:master-data--ActivityPlan:1.0.0": "osdu:wks:master-data--ActivityPlan:1.2.0",

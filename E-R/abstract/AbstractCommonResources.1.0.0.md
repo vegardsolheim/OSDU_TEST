@@ -364,6 +364,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [FileCollection.Slb.OpenZGY.1.0.0](../dataset/FileCollection.Slb.OpenZGY.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.Slb.OpenZGY.1.1.0](../dataset/FileCollection.Slb.OpenZGY.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.Slb.OpenZGY.1.2.0](../dataset/FileCollection.Slb.OpenZGY.1.2.0.md) | allOf | one |  |
+| Included by | [FileCollection.TGS.MDIO.1.0.0](../dataset/FileCollection.TGS.MDIO.1.0.0.md) | allOf | one |  |
 | Included by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | allOf | one |  |
 | Included by | [FlowTestMeasurementType.1.0.0](../reference-data/FlowTestMeasurementType.1.0.0.md) | allOf | one |  |
 | Included by | [FlowTestType.1.0.0](../reference-data/FlowTestType.1.0.0.md) | allOf | one |  |

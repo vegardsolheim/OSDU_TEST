@@ -185,6 +185,7 @@
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0": "PUBLISHED",
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0": "PUBLISHED",
+  "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--GenericDataset:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--PhysicalMedia:1.0.0": "PUBLISHED",
   "osdu:wks:dataset--PhysicalMedia:1.0.1": "PUBLISHED",
