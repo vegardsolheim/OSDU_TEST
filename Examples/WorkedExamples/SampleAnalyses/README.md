@@ -93,7 +93,7 @@ More information can be found in the [Petrophysics DD Project Issue 62](https://
 
 The examples are built based on the [Basic_WCR_Kentish_Knock_South_1_Rev_0.pdf](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/docs/-/blob/master/Design%20Documents/Kentish%20Knock%20South%201%20-%20Example%20Well/Basic_WCR_Kentish_Knock_South_1_Rev_0.pdf)
 located int the Petrophysics work-stream repository in the OSDU Member GitLab. The document itself is represented by a
-generic `work-product-component--Document` referring to a `dataset--File.Generic` as PDF.
+generic `work-product-component--SamplesAnalysesReport` referring to a `dataset--File.Generic` as PDF.
 
 <details>
 <summary markdown="span">Completion Report, <code>dataset--File.Generic</code> example.</summary>
@@ -120,121 +120,7 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 ```
 </details>
 
-<details>
 
-<summary markdown="span">Completion Report, <code>work-product-component--Document</code> example.</summary>
-
-<OsduImportJSON>[Document WPC, Full record](../RockSampleAnalysis/work-product-component/Document-CompletionReport-KKS1.json#only.data)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
-    "Datasets": [
-      "partition-id:dataset--File.Generic:WellCompletionReport-KentishKnockSouth1-WA-365-P--R1:"
-    ],
-    "Artefacts": [],
-    "Name": "Kentish Knock South 1, Initial Well Completion Report Carnarvon Basin: WA-365-P (R1)",
-    "Description": "Document ID: ABU130500045 Rev 0",
-    "CreationDateTime": "2020-02-13T09:13:15.55Z",
-    "Tags": [
-      "Example Tags"
-    ],
-    "SpatialPoint": {
-      "AsIngestedCoordinates": {
-        "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::28349_EPSG::1150:",
-        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"28349001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"28349\"},\"name\":\"GDA_1994_MGA_Zone_49\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"GDA_1994_MGA_Zone_49\\\",GEOGCS[\\\"GCS_GDA_1994\\\",DATUM[\\\"D_GDA_1994\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",10000000.0],PARAMETER[\\\"Central_Meridian\\\",111.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",28349]]\"},\"name\":\"GDA94 * EPSG-Aus / Map Grid of Australia zone 49 [28349,1150]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1150\"},\"name\":\"GDA_1994_To_WGS_1984\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"GDA_1994_To_WGS_1984\\\",GEOGCS[\\\"GCS_GDA_1994\\\",DATUM[\\\"D_GDA_1994\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",0.0],PARAMETER[\\\"Y_Axis_Translation\\\",0.0],PARAMETER[\\\"Z_Axis_Translation\\\",0.0],PARAMETER[\\\"X_Axis_Rotation\\\",0.0],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0],PARAMETER[\\\"Z_Axis_Rotation\\\",0.0],PARAMETER[\\\"Scale_Difference\\\",0.0],OPERATIONACCURACY[3.2],AUTHORITY[\\\"EPSG\\\",1150]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
-        "features": [
-          {
-            "type": "AnyCrsFeature",
-            "geometry": {
-              "type": "AnyCrsPoint",
-              "coordinates": [
-                689960.85,
-                7811747.53
-              ]
-            },
-            "properties": {}
-          }
-        ]
-      },
-      "Wgs84Coordinates": {
-        "type": "FeatureCollection",
-        "features": [
-          {
-            "type": "Feature",
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                112.81324757107716,
-                -19.7808907610266
-              ]
-            },
-            "properties": {}
-          }
-        ]
-      },
-      "AppliedOperations": [
-        "conversion from GDA_1994_MGA_Zone_49 to GCS_GDA_1994; 1 points converted",
-        "transformation GCS_GDA_1994 to GCS_WGS_1984 using GDA_1994_To_WGS_1984; 1 points successfully transformed"
-      ]
-    },
-    "GeoContexts": [
-      {
-        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:3298:",
-        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
-      },
-      {
-        "BasinID": "partition-id:master-data--Basin:Carnarvon:",
-        "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
-      },
-      {
-        "FieldID": "partition-id:master-data--Field:Gorgon:",
-        "GeoTypeID": "Field"
-      }
-    ],
-    "SubmitterName": "Chevron Australia Pty Ltd",
-    "BusinessActivities": [
-      "Drilling"
-    ],
-    "AuthorIDs": [
-      "Daniel van der Aa",
-      "Phil Allen"
-    ],
-    "LineageAssertions": [
-      {
-        "ID": "partition-id:master-data--Wellbore:KKS1:",
-        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Reference:"
-      },
-      {
-        "ID": "partition-id:master-data--Coring:KKS1-Core-1:",
-        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Reference:"
-      },
-      {
-        "ID": "partition-id:master-data--Coring:KKS1-Core-2:",
-        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Reference:"
-      },
-      {
-        "ID": "partition-id:master-data--Coring:KKS1-Core-3:",
-        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Reference:"
-      },
-      {
-        "ID": "partition-id:master-data--Coring:KKS1-SidewallCoring-1-26:",
-        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Reference:"
-      }
-    ],
-    "DocumentTypeID": "partition-id:reference-data--DocumentType:CompletionReport:",
-    "NumberOfPages": 1082,
-    "SubTitle": "Document ID: ABU130500045 Rev 0",
-    "DocumentSubject": "Kentish Knock South 1 Initial Well Completion Report",
-    "DatePublished": "2013-07-30",
-    "DocumentLanguage": "English",
-    "ExtensionProperties": {}
-  }
-}
-```
-</details>
 
 #### Figure 1. Location Map
 
@@ -252,17 +138,18 @@ Sample Container Data Model and usage can be seen below:
 - Example 2: Sample Container for a Rock Sample 
 
 
-# MODELLING THE SAMPLE ACQUISITION JOB 
+# SAMPLE ACQUISITION
 
-The sample acquisition process is a critical piece in modelling the Unified Sample object. It seeks to provide information and understanding on the sample acquisition method used, acquisition parameters recorded during sample retrieval, site from which the sample was acquired, equipment used, quality control applied as well as other relevant information needed for the subsequent laboratory analysis. There are two (2) master data objects primarily responsible for modelling the acquisition process – SampleAcquisitionJob and SampleAcquisition events. The information here provides information about the Sample Acquisition Job object.
+The sample acquisition process is a critical piece in modelling the Unified Sample object. It seeks to provide information and understanding on the sample acquisition method used, acquisition parameters recorded during sample retrieval, site from which the sample was acquired, equipment used, quality control applied as well as other relevant information needed for the subsequent laboratory analysis. There are two (2) master data objects primarily responsible for modelling the acquisition process – `SampleAcquisitionJob` and `SampleAcquisition` events. The information here provides information about the Sample Acquisition Job object.
 
-The sample acquisition job is an overarching project containing a series of activities capable of handling acquisition of samples using varied sample acquisition events. High level information about the project, its description, operator, and service companies involved are captured within this object definition. An important note here is that the model accommodates a single acquisition job having multiple acquisition events of varying types e.g. a single acquisition job used for both conventional core sample acquisition events as well as formation sample acquisition events. 
+The **sample acquisition job** is an overarching project containing a series of activities capable of handling acquisition of samples using varied sample acquisition events. High level information about the project, its description, operator, and service companies involved are captured within this object definition. An important note here is that the model accommodates a single acquisition job having multiple acquisition events of varying types e.g. a single acquisition job used for both conventional core sample acquisition events as well as formation sample acquisition events. 
 
 Sample Acquisition Job Data Model and usage can be seen below:
 - Sample Acquisition Job Schema.
 - Sample Acquisition Job ERD
 - Example 1:  Sample Acquisition Job used in acquiring both rock and fluid samples.
 
+**Sample Acquisition** is a nested object within the `Sample` schema. It captures information about the acquisition of the sample from the original source location from which it was obtained, before subsequent sub-sampling and analysis. This set of attributes should only be used when associating the sample with an acquisition event from its original source and not for sub-sampling or derivative sources.
 
 # SAMPLE 
 
@@ -270,6 +157,9 @@ Sample Acquisition Job Data Model and usage can be seen below:
 |:----------------------------------------------------------------------------------:|
 | A Sample acquired in a Wellbore (This png image has embedded draw.io instructions) |
 
+The `Sample` schema represents a physical rock or fluid specimen such as a core slab, a core plug, rock cuttings, or a vial of oil. The sample is defined by various attributes and reference lists such as `SampleType`.
+
+This is because physical specimens are often modified. In many cases, various smaller specimens come from larger specimens via cutting, crushing, or other methods. For example, a conventional core section is cut into a slab, a plug is drilled from that slab, and an endtrim is cut from that plug. In some cases two batches of specimens are recombined. The `Sample` schema is used for any of these kinds of samples/specimens, and the chain of relationship of these _physical_ specimens to each other is captured via `ParentSampleIDs`. 
 
 ## SAMPLE CREATION PROCESS 
 
@@ -304,14 +194,13 @@ This is mostly focused on the extraction of fluid samples from rock samples.
 
 Look for `SampleOriginTypeID` to identify this.
 
-This is the process of extracting a piece of a sample wile ensuring the smaller sample extracted has the same chemical composition and properties of the larger sample. Aliquoting of samples is a perfect example of the sub-sampling process in action.
+This is the process of extracting a piece of a sample while ensuring the smaller sample extracted has the same chemical composition and properties of the larger sample. In fluids, aliquoting of samples is an example of the sub-sampling process in action. For rock samples, as mentioned elsewhere, a conventional core section is cut into a slab, a plug is drilled from that slab, and an endtrim is cut from that plug.
 
 ## SAMPLE ACQUISITION LOCATION
 
 Look for `WellboreID` or `SiteID` to identify one of the three types of acquisition locations.
 
 ![RockFluidSampleUnifiedAcquisitionLocations](./Illustrations/RockAndFluidSampleAcquisitionLocation.drawio.png)
-
 
 
 ## SAMPLE ACQUISITION TYPE 
@@ -386,7 +275,19 @@ The `SamplesAnalysis` work-product-component is intended to catalog a single dat
 Sometimes a `SamplesAnalysis` record will have a file of its own, representing its dataset. In other cases, a `SamplesAnalysis` record will reference a parent `SamplesAnalysesReport` and the location in that original report where the current dataset can be found. These references and relationships can be established in an ingestion and/or enrichment process.
 
 # SAMPLES ANALYSIS CONTENT
+In the OSDU Data Platform, data content (as opposed to a data catalog record/metadata), can be captured various ways. 
 
+1. In rare cases, no content/file is necessary. All data needed is captured in the OSDU well known schema.
+2. Sometimes a file is attached via `Datasets`
+3. Sometimes an optimized dataset is related via `DDMSDatasets`
+
+When content must be captured and a DDMS exists, the DDMS option is the optimal solution recommended by the OSDU Forum.
+
+(See the OSDU Schema Usage Guide for more on this.)
+
+For Rock and Fluid Samples (RAFS), there is a RAFS DDMS. This DDMS supports more than 40 Sample Analysis Types via structured schemas and optimized indexing and storage. 
+
+Learn more in the [RAFS DDMS wiki](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/RAFSDDMSDEV/home/-/wikis/home) and associated pages.
 
 # TRANSITIONING TO THE UNIFIED SAMPLE MODEL
 See "A Note about Deprecated Sample-related Schemas" above.
