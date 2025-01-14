@@ -196,6 +196,10 @@ Look for `SampleOriginTypeID` to identify this.
 
 This is the process of extracting a piece of a sample while ensuring the smaller sample extracted has the same chemical composition and properties of the larger sample. In fluids, aliquoting of samples is an example of the sub-sampling process in action. For rock samples, as mentioned elsewhere, a conventional core section is cut into a slab, a plug is drilled from that slab, and an endtrim is cut from that plug.
 
+### Sample Preparation 
+
+At various times in their life cycle, rock and fluid samples are prepared for subsequent steps via slicing, crushing, cleaning, acidizing, washing, drying, and more. The properties referring to reference lists `SamplePreparationMethod` and `SamplePreparationType` help capture this information, as it can affect the interpretation of sample lab analysis.
+
 ## SAMPLE ACQUISITION LOCATION
 
 Look for `WellboreID` or `SiteID` to identify one of the three types of acquisition locations.
