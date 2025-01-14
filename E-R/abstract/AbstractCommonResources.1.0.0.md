@@ -1002,6 +1002,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [VoidageGroupInterpretation.1.1.0](../work-product-component/VoidageGroupInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [VoidageGroupInterpretation.1.2.0](../work-product-component/VoidageGroupInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [VolumeFlowMeasurementType.1.0.0](../reference-data/VolumeFlowMeasurementType.1.0.0.md) | allOf | one |  |
+| Included by | [VshCalculationModel.1.0.0](../reference-data/VshCalculationModel.1.0.0.md) | allOf | one |  |
 | Included by | [WeatherType.1.0.0](../reference-data/WeatherType.1.0.0.md) | allOf | one |  |
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |  |
 | Included by | [Well.1.1.0](../master-data/Well.1.1.0.md) | allOf | one |  |

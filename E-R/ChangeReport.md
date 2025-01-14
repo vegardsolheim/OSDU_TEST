@@ -2253,6 +2253,7 @@ Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-20
          * `AmottHarvey`
          * `AmottUSBM`
       2. Deprecated the `Recombined` [SampleOriginType](./reference-data/SampleOriginType.1.0.0.md) reference value, superseded with a new  `Combined` reference value  
+      3. Added a specialised **Activity Template** developed by the OSDU Forum to support the basic volume of shale calculation process using gamma ray measurements through the [VolumeOfShaleCalculation-GR.1](../OsduStandardRecords/ActivityTemplates/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR.1.md) Activity Template. A corresponding [WorkedExample](../Examples/WorkedExamples/OsduStandardActivityExamples/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR_Example.1.json) record has also been included for reference and guidance.
     
        
   2. **Well**
@@ -2261,3 +2262,10 @@ Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-20
         1. [reference-data--TubularSectionType](../Guides/MigrationGuides/M25.3/reference-data--TubularSectionType.1.0.0.md) with deprecations and new codes
         2. [reference-data--TubularComponentType](../Guides/MigrationGuides/M25.3/reference-data--TubularComponentType.1.1.0.md) with deprecations and new codes
         3. and upgrade resources in [reference-data--ReferenceValueUpgradeLookUp](../Guides/MigrationGuides/M25.3/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md).
+
+
+  3. **Generic**
+     1. Added an [OsduStandardRecords](../OsduStandardRecords) level 1 folder and a [ActivityTemplates](../OsduStandardRecords/ActivityTemplates) level 2 folder to the OSDU Data Definitions GitLab structure to accommodate OSDU Standard records, such as Activity Templates. The [ActivityTemplates](../OsduStandardRecords/ActivityTemplates) folder is further organised using the `<Level 1>.<Level 2>` OSDU Domain hierarchy. For example, the `Subsurface.Geology-Petrophysics` subfolder contains specialised Activity Template records along with their accompanying documentation.
+
+     2. Created a new [OsduStandardActivityExamples](../Examples/WorkedExamples/OsduStandardActivityExamples) folder within the `WorkedExamples` directory. This folder is similarly classified using the `<Level 1>.<Level 2>` OSDU Domain hierarchy and contains worked examples accompanying the specialised Activity Templates.
+
