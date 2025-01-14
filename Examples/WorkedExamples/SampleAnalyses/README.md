@@ -2,21 +2,35 @@
 
 [[_TOC_]]
 
-# OSDU UNIFIED SAMPLE CONCEPT (ROCK AND FLUIDS) 
+# OSDU UNIFIED SAMPLE DATA MODEL CONCEPT (ROCK AND FLUID SAMPLES) 
 
-The Unified Sample model provides a means to harmonize the “sample” concept for both rock and fluid sample types as well as associated processes used to acquire, create, store, analyze and characterize samples. It leverages the commonalities available between both rock and fluid samples as well as accounting for the differences between both sample types. A key deliverable for this approach is establishing the relationship, where applicable, between rock and fluid samples which are acquired from a single source e.g. fluid samples extracted from core samples acquired from target formations.
+The Unified Sample model provides a means to harmonize the “sample” concept for both rock and fluid sample types as well as associated processes used to acquire, create, store, analyze and characterize samples. It leverages the commonalities available between both rock and fluid samples as well as accounting for the differences between both sample types. A key deliverable for this approach is establishing the relationship, where applicable, between rock and fluid samples which are acquired from a single source; e.g. fluid samples extracted from core samples acquired from target formations.
 
-The E-R diagram showing the relationships between the different objects as well as the list of all objects defined for tne Unified Sample Model can be seen below :
+The E-R diagram showing the relationships between the different objects as well as the list of all objects defined for the Unified Sample Model can be seen below:
 
 ## E-R Diagram 
 
 
-| ![RockFluidSampleUnifiedWKS_OSDU_ERD_2024Jan25](./Illustrations/RockFluidSampleUnifiedERD.drawio.png) |
+| ![RockFluidSampleUnifiedERD-ERDSimple](./Illustrations/RockFluidSampleUnifiedERD-ERDSimple.drawio.png) |
 |:-----------------------------------------------------------------------------------------------------:|
-|         **The complete E-R Diagram**  (This png image has embedded draw.io instructions)              |
+|         **The simplified E-R Diagram**  (This png image has embedded draw.io metadata, making it editable again in its native form.)              |
+
+## A Note about Deprecated Sample-related Schemas
+Before the created of the "unified" data model, and the development of the RAFS (Rock and Fluid Sample) DDMS, some schemas were published in OSDU without this unified approach. As a result of the unified approach, some of those older schemas are in the process of being deprecated (Jan. 2025), and should not be used moving forward.
+
+Schemas that should no longer be used:
+
+1. `RockSample` >> Use `Sample` instead
+2. `Coring` >> Use `SampleAcquisitionJob` and `Sample.SampleAcquisition` instead
+3. `RockSampleAnalysis` >> Use `SamplesAnalysis` and `SamplesAnalysesReport` instead
+4. `RockImage` >> Use `SampleImage` instead
+
+As the data model evolves, certain other schemas - particularly reference schemas - are expected to be consolidated.
+
+More information can be found in the [Petrophysics DD Project Issue 62](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/home/-/issues/62).
 
 
-## Master Data Schema 
+## Master Data Schemas 
  
 - [SampleAcquisitionJob](../../../Generated/master-data/SampleAcquisitionJob.1.0.0.json)
 - [Sample](../../../Generated/master-data/Sample.2.1.0.json)
@@ -226,7 +240,7 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 
 ![Illustrations/KKS1-location.png](../RockSampleAnalysis/Illustrations/KKS1-location.png)
 
-# MODELLING THE SAMPLE CONTAINER 
+# SAMPLE CONTAINER 
  
 The sample container is used in storing samples generated or acquired through some sample creation process (e.g. initial acquisition events / operations, sample recombination processes, sub sampling processes, etc.). Sample containers are usually associated with the lifecycle of the sample and could change over time especially during chain of custody events. Sample containers will also typically undergo a certification process to determine its viability for both storage and transportation. Information about the certification process are part of the collection of attributes stored within the sample container data object.
 
@@ -250,7 +264,7 @@ Sample Acquisition Job Data Model and usage can be seen below:
 - Example 1:  Sample Acquisition Job used in acquiring both rock and fluid samples.
 
 
-# MODELLING THE SAMPLE 
+# SAMPLE 
 
 |            ![WellboreSample](./Illustrations/WellboreSample.drawio.png)            |
 |:----------------------------------------------------------------------------------:|
@@ -358,13 +372,21 @@ Involves the collection and analysis of sediment samples from the top layer of t
 - Example: Sample object with Surface Sediment Sample Acquisition Event 
 
 
-# MODELLING THE CHAIN OF CUSTODY 
+# CHAIN OF CUSTODY EVENT
 
 
-# MODELLING THE SAMPLE ANALYSIS 
+# SAMPLES ANALYSES REPORT 
+ The `SamplesAnalysesReport` work-product-component is intended to catalog a document that is delivered in its full form (e.g. PDF, Excel, etc.), which contains more than one type of rock and/or fluid analysis. Often it also references more than rock or fluid sample, and sometimes references even more than one wellbore. Such a document may be only a few pages or hundreds of pages. 
 
+ If data is delivered in a form where it contains only one `SampleAnalysisType` from one site/facility/wellbore, then `SamplesAnalyesReport` is optional and unneeded. 
 
-# MODELLING SAMPLE ANALYSIS REPORT 
- 
+# SAMPLES ANALYSIS 
+The `SamplesAnalysis` work-product-component is intended to catalog a single dataset of a single `SampleAnalysisType`. Note that SampleAnalysisType is an array, technically allowing multiples, only to flexibly account for edge cases or imperfections in the reference list; However typically only one `SampleAnalysisType` should characterize the entire dataset.
+
+Sometimes a `SamplesAnalysis` record will have a file of its own, representing its dataset. In other cases, a `SamplesAnalysis` record will reference a parent `SamplesAnalysesReport` and the location in that original report where the current dataset can be found. These references and relationships can be established in an ingestion and/or enrichment process.
+
+# SAMPLES ANALYSIS CONTENT
+
 
 # TRANSITIONING TO THE UNIFIED SAMPLE MODEL
+See "A Note about Deprecated Sample-related Schemas" above.
