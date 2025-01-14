@@ -1928,6 +1928,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -5745,6 +5753,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -9334,6 +9350,14 @@
         }
       ],
       "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -13118,6 +13142,14 @@
         }
       ],
       "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -19193,6 +19225,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -21530,6 +21570,14 @@
         }
       ],
       "osdu:wks:reference-data--DurationContext:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--EdsExternalProcessType:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -27618,6 +27666,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -29955,6 +30011,14 @@
         }
       ],
       "osdu:wks:reference-data--DurationContext:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--EdsExternalProcessType:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -36034,6 +36098,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -38371,6 +38443,14 @@
         }
       ],
       "osdu:wks:reference-data--DurationContext:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--EdsExternalProcessType:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
