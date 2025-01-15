@@ -304,7 +304,7 @@ class LogCurvesConverter(object):
 
 
 class EnergisticsPropertyConverter(object):
-    PROPERTIES_XLSX = 'PWLS v3.0 Properties.xlsx'
+    PROPERTIES_XLSX = 'PWLS_Properties_v3.1.xlsx'
     PROPERTY_KEY = 'Property GUID'
     PROPERTY_NAME = 'PWLS 3 property'
     PARENT = 'Parent PWLS 3 Property'
