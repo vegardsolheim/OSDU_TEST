@@ -31,7 +31,5 @@ abstract "AbstractCommonResources" <<Abstraction>>
 "FileCollection·TGS·MDIO" -right-|>  "AbstractCommonResources"
 abstract "AbstractDataset" <<Abstraction>>
 "FileCollection·TGS·MDIO" -right-|>  "AbstractDataset"
-abstract "AbstractFileCollection" <<Abstraction>>
-"FileCollection·TGS·MDIO" -right-|>  "AbstractFileCollection"
 }
 @enduml

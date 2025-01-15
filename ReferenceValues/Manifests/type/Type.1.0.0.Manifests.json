@@ -1806,14 +1806,14 @@
       },
       "data": {
         "Name": "FileCollection.TGS.MDIO",
-        "Description": "A generic representation for TGS MDIO dataset represented as set of files.",
+        "Description": "The dataset representation for optimized seismic access using the (Multi-dimensional input-output) framework.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.TGS.MDIO.1.0.0.json",
         "SchemaKind": "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
-          "OSDU"
+          "TGS"
         ]
       }
     },
@@ -1838,14 +1838,14 @@
       },
       "data": {
         "Name": "FileCollection.TGS.MDIO.1",
-        "Description": "A generic representation for TGS MDIO dataset represented as set of files.",
+        "Description": "The dataset representation for optimized seismic access using the (Multi-dimensional input-output) framework.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.TGS.MDIO.1.0.0.json",
         "SchemaKind": "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0",
         "GroupType": "dataset",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
-          "OSDU"
+          "TGS"
         ]
       }
     },

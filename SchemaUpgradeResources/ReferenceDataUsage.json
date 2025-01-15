@@ -40381,12 +40381,6 @@
         "SearchModeIDs": [
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
-      },
-      {
-        "Path": "data.DatasetProperties.FileSourceInfos[].EncodingFormatTypeID",
-        "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
-        ]
       }
     ],
     "osdu:wks:dataset--PhysicalMedia:1.0.0": [

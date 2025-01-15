@@ -4,12 +4,13 @@
 
 [[_TOC_]]
 
-# FileCollection.TGS.MDIO [Status: Pending]
-A generic representation for TGS MDIO dataset represented as set of files.
+# FileCollection.TGS.MDIO [Status: Accepted]
+The dataset representation for optimized seismic access using the (Multi-dimensional input-output) framework.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.3, tag v0.28.3
-* Governance Authorities: OSDU
+* Governance Authorities: TGS
+* Supported formats: `MDIO`
 * Link to &rarr; Proposal workbook [FileCollection.TGS.MDIO.1.0.0.xlsx](../../Proposals/dataset/FileCollection.TGS.MDIO.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.TGS.MDIO.1.0.0.json](../../Authoring/dataset/FileCollection.TGS.MDIO.1.0.0.json)
 * Link to &rarr; [Generated Schema FileCollection.TGS.MDIO.1.0.0.json](../../Generated/dataset/FileCollection.TGS.MDIO.1.0.0.json)
@@ -31,7 +32,6 @@ A generic representation for TGS MDIO dataset represented as set of files.
 | ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
 | ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
 | ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.1.png) |
-| ![AbstractFileCollection](../_diagrams/FragmentRelations/AbstractFileCollection.1.0.1.png) |
 
 </details>
 
@@ -112,44 +112,24 @@ A generic representation for TGS MDIO dataset represented as set of files.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of FileCollection.TGS.MDIO Data Properties, Section AbstractFileCollection
-
-|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|_data_|_[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)_|_object_|_optional_|_AbstractFileCollection_|_The schema fragment representing file collections._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|_data.DatasetProperties_|_[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)_|_object_|_required_|_Dataset Properties_|_The dataset properties for a file collection._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.DatasetProperties.FileCollectionPath|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)|string|required|File Collection Path|The mandatory path to the file collection. A FileCollectionPath should represent folder level access to a set of files.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://default_bucket/opendes/data/vds-dataset/|
-|data.DatasetProperties.IndexFilePath|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)|string|optional|Index File Path|An optional path to an index file.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://default_bucket/opendes/data/vds-dataset/vds-dataset.index|
-|_data.DatasetProperties.FileSourceInfos[]_|_[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)_|_object_|_optional_|_AbstractFileSourceInfo_|_Array of file collection members as FileSourceInfo. Fragment Description: A schema fragment to describe file source information._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.DatasetProperties.FileSourceInfos[].FileSource|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|required|File Source|The location of the file. It can be a relative path. The actual access is provided via the File Service. When used in context of a FileCollection (dataset--FileCollection*) FileSource is a relative path from the FileCollectionPath. It can be used by consumers to pull an individual file if they so choose by concatenating the FileCollectionPath with the FileSource. This property is required.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://default_bucket/r1/data/provided/documents/1000.witsml|
-|data.DatasetProperties.FileSourceInfos[].PreloadFilePath|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Path|File system path to the data file as it existed before loading to the data platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://staging-area/r7/raw-data/provided/documents/1000.witsml|
-|data.DatasetProperties.FileSourceInfos[].PreloadFileCreateUser|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Create User|Optional user name or reference, who created the file prior to up-loading to the platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|somebody@acme.org|
-|data.DatasetProperties.FileSourceInfos[].PreloadFileCreateDate|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Create Date|Optional create date and time of the file prior to up-loading to the platform.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2019-12-16T11:46:20.163Z|
-|data.DatasetProperties.FileSourceInfos[].PreloadFileModifyUser|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Modify User|Optional user name or reference, who last modified the file prior to up-loading to the platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|somebody.else@acme.org|
-|data.DatasetProperties.FileSourceInfos[].PreloadFileModifyDate|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Modify Date|Optional last modified date and time of the file prior to up-loading to the platform.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2019-12-20T17:20:05.356Z|
-|data.DatasetProperties.FileSourceInfos[].Name|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Name|Optional, user-friendly file name.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1000.witsml|
-|data.DatasetProperties.FileSourceInfos[].FileSize|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|File Size|Length of file in bytes. Implemented as string. The value must be convertible to a long integer (sizes can become very large).|<code>^[0-9]+$</code>|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|42949672960|
-|data.DatasetProperties.FileSourceInfos[].EncodingFormatTypeID<br> &rarr; [EncodingFormatType](../reference-data/EncodingFormatType.1.0.0.md)|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Encoding Format Type ID|Only used in FileCollection where the EncodingFormatType differs from data DatasetDefault specified in data.EncodingFormatTypeID: the media type specification for this dataset.|<code>^[\w\-\.]+:reference-data\-\-EncodingFormatType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [EncodingFormatType](../reference-data/EncodingFormatType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:|
-|data.DatasetProperties.FileSourceInfos[].Checksum|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Checksum|Checksum of file bytes - a hexadecimal number with even number of bytes.|<code>^([0-9a-fA-F]{2})+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|d41d8cd98f00b204e9800998ecf8427e|
-|data.DatasetProperties.FileSourceInfos[].ChecksumAlgorithm|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Checksum Algorithm|The name of the checksum algorithm e.g. MD5, SHA-256.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|SHA-256|
-|data.DatasetProperties.Checksum|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)|string|optional|MD5 Checksum|MD5 checksum of file bytes - a 32 byte hexadecimal number.|<code>^[0-9a-fA-F]{32}</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|d41d8cd98f00b204e9800998ecf8427e|
-
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
-
-
-## 5. Table of FileCollection.TGS.MDIO Data Properties, Section IndividualProperties
+## 4. Table of FileCollection.TGS.MDIO Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.Chunksize[]| |integer|optional|Chunksize|Represents the dimensions or sizes of chunks in the data. Each number in the array defines the size along a specific dimension.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[512, 512, 256]|
-|data.Lossless| |boolean|optional|Lossless|Indicates whether the data is stored in a lossless format.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Yes|
-|data.CompressionTolerance| |number|optional|Compression Tolerance|Defines the level of allowable error during compression. A value of 0 represents strict lossless compression.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|0.01|
+|data.ChunkSize[]| |integer|optional|Chunk Size|The size of the data chunks (commonly called "brick size") into which the seismic data is divided. Populate one array entry per dimension.|<code>^[0-9]+$</code>|integer|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.IsLossless| |boolean|optional|Is Lossless|A "true" flag indicates that the data compression applied does not lose data (aka lossless), and therefore can be perfectly reconstructed. "False" indicates the compression is "lossy".|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CompressionTolerance| |number|optional|Compression Tolerance|This tolerance ensures that values (e.g. seismic amplitudes) in the decompressed array differ from the input array by no more than this tolerance. CompressionTolerance is only used when IsLossless = false.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_data.GridOverrides_| |_object_|_optional_|_Grid Overrides_|_GridOverrides supports processes to re-index and sort seismic data to a logical grid (e.g. 3D Shot Grid or CDP Grid) for SEGY files that lack certain required information in their headers. This is usually used for prestack seismic data._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.GridOverrides.ApplyChannelWrap| |boolean|optional|Apply Channel Wrap|Setting this to “true” directs the system to apply a transformation that maps unwrapped (e.g. one cable ends at channel 20, next cable starts at channel 21) sequential channel header "channel" into a wrapped layout (meaning every cable starts at channel 1) when converting from SEGY to MDIO. This process relies on the total number of channels per cable, specified by “ChannelsPerCable.” Because it overrides the default header-parsing logic, it cannot be enabled at the same time as “AutoChannelWrap.”  It is recommended to use ApplyChannelWrap when ingesting 3D Streamer Shots with sequential "channel" numbers in the headers and unknown "cable" number identifiers. Designed to be run in after (and in conjunction with) "CalculateCable".|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.GridOverrides.ChannelsPerCable| |number|optional|Channels Per Cable|This attribute specifies the total number of channels (often corresponding to receivers) in each cable used for 3D seismic streamer acquisition. This number is required whenever “ApplyChannelWrap” or "CalculateCable" are "true", as it determines how unwrapped (e.g. one cable ends at channel 20, next cable starts at channel 21) channel numbers are folded into their corresponding cables.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.GridOverrides.CalculateCable| |boolean|optional|Calculate Cable|Setting this to “true” directs the system to compute the cable number identifier using the unwrapped (e.g. one cable ends at 20, next cable starts at 21) channel index and the “ChannelsPerCable.” This calculation helps ensure each channel is assigned to the correct cable.  It is recommended to use this setting when ingesting 3D Streamer Shots with sequential "channel" numbers in the headers and unknown "cable" number identifiers. Designed to be run in prior to (and in conjunction with) "ApplyChannelWrap" when cable numbers are needed.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.GridOverrides.ApplyAutoChannelWrap| |boolean|optional|Apply Auto Channel Wrap|Setting this to “true” directs the system to apply a channel-numbering transformation based solely on values found in the seismic headers. Unlike “ApplyChannelWrap,” which requires an explicit “ChannelsPerCable” value, “AutoChannelWrap” uses built-in header data (cable number key "cable" and channel header key "channel"). Cannot be enabled at the same time as “ApplyChannelWrap.”|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 6. Table of FileCollection.TGS.MDIO Data Properties, Section ExtensionProperties
+## 5. Table of FileCollection.TGS.MDIO Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

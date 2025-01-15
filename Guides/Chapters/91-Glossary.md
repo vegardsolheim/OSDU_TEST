@@ -1050,7 +1050,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Slb.OpenZGY](../../E-R/dataset/FileCollection.Slb.OpenZGY.1.2.0.md)
 <a name="File-Collection-TGSMDIO"></a>
 * **File Collection TGSMDIO**<br>
-  (OSDU entity type **FileCollection.TGS.MDIO** in group-type dataset) Description: _A generic representation for TGS MDIO dataset represented as set of files._<br>
+  (OSDU entity type **FileCollection.TGS.MDIO** in group-type dataset) Description: _The dataset representation for optimized seismic access using the (Multi-dimensional input-output) framework._<br>
     &rarr; _OSDU types/schemas:_ [dataset--FileCollection.TGS.MDIO](../../E-R/dataset/FileCollection.TGS.MDIO.1.0.0.md)
 <a name="File-Compressed-Vector-Headers"></a>
 * **File Compressed Vector Headers**<br>
