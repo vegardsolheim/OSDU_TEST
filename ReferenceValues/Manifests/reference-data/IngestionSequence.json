@@ -780,6 +780,12 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--EdsExternalProcessType:1.0.0",
+    "Key": "EdsExternalProcessType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/FIXED/EdsExternalProcessType.1.json",
+    "LastCommitDate": "2025-01-13T07:17:59+00:00"
+  },
+  {
     "kind": "reference-data--EncodingFormatType:1.0.0",
     "Key": "EncodingFormatType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/EncodingFormatType.1.json",
@@ -1545,7 +1551,7 @@
     "kind": "reference-data--PreferredSchemaVersion:1.0.0",
     "Key": "PreferredSchemaVersion.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/PreferredSchemaVersion.1.json",
-    "LastCommitDate": "2025-01-10T07:27:23+00:00"
+    "LastCommitDate": "2025-01-14T10:57:06+00:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.1",
@@ -1911,13 +1917,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-01-06T14:24:56+00:00"
+    "LastCommitDate": "2025-01-14T10:57:06+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2025-01-06T14:24:56+00:00"
+    "LastCommitDate": "2025-01-14T10:57:06+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2709,6 +2715,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-01-14T09:11:12+00:00"
+    "LastCommitDate": "2025-01-14T10:57:06+00:00"
   }
 ]

@@ -203,6 +203,7 @@ System-level object containing business and technical metadata for an external O
 | Referred to by | [ConnectedSourceDataJob.1.4.0](ConnectedSourceDataJob.1.4.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.5.0](ConnectedSourceDataJob.1.5.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.6.0](ConnectedSourceDataJob.1.6.0.md) | ConnectedSourceRegistryEntryID | one |  |
+| Referred to by | [ConnectedSourceDataJob.1.7.0](ConnectedSourceDataJob.1.7.0.md) | ConnectedSourceRegistryEntryID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

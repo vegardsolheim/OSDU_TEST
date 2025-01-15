@@ -19,6 +19,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--SchemaUpgradeSpecif
 
 | `id` | Name | Description | Change Notes |
 | ----- | ----- | ----- | ----- |
+| partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.7.0 | osdu:wks:master-data--ConnectedSourceDataJob:1.7.0 | Schema upgrade instructions for Storage records from kind osdu:wks:master-data--ConnectedSourceDataJob:1.6.0 to osdu:wks:master-data--ConnectedSourceDataJob:1.7.0 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--Reservoir:2.0.0 | osdu:wks:master-data--Reservoir:2.0.0 | Schema upgrade instructions for Storage records from kind osdu:wks:master-data--Reservoir:1.2.0 to osdu:wks:master-data--Reservoir:2.0.0 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ReservoirSegment:2.0.0 | osdu:wks:master-data--ReservoirSegment:2.0.0 | Schema upgrade instructions for Storage records from kind osdu:wks:master-data--ReservoirSegment:1.2.0 to osdu:wks:master-data--ReservoirSegment:2.0.0 | Value added. |
 | partition-id:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--FlowTestType:1.0.1 | osdu:wks:reference-data--FlowTestType:1.0.1 | Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--FlowTestType:1.0.0 to osdu:wks:reference-data--FlowTestType:1.0.1 | Value added. |
