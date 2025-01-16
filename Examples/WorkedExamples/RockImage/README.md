@@ -2,6 +2,25 @@
 
 [[_TOC_]]
 
+# A Note about Deprecated Sample-related Schemas
+
+:warning: **WARNING** 
+
+This page represents old, out-of-date, information. This page represents a data model from before the creation of the "unified" data model for Rock and Fluid Samples, and the development of the RAFS (Rock and Fluid Sample) DDMS. As a result of the unified approach, some of these older schemas are in the process of being deprecated (Jan. 2025), and should not be used moving forward.
+
+Schemas that should no longer be used:
+
+- `RockSample` >> Use `Sample` instead
+- `Coring` >> Use `SampleAcquisitionJob` and `Sample.SampleAcquisition` instead
+- `RockSampleAnalysis` >> Use `SamplesAnalysis` and `SamplesAnalysesReport` instead
+- `RockImage` >> Use `SampleImage` instead  _(note that `SampleImage` is derived from `RockImage` however.)_
+
+As the data model evolves, certain other schemas - particularly reference schemas - are expected to be consolidated.
+
+More information can be found in the [Petrophysics DD Project Issue 62](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/home/-/issues/62).
+
+**For the more up to date documentation on the Rock and Fluid Data Model, please see [SampleAnalyses Worked Examples](./Examples/WorkedExamples/SampleAnalyses).**
+
 # Rock Image, Kentish Knock South 1
 
 ## File and Document
