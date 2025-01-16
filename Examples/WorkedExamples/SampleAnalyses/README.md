@@ -16,7 +16,7 @@ The E-R diagram showing the relationships between the different objects as well 
 |         **The simplified E-R Diagram**  (This png image has embedded draw.io metadata, making it editable again in its native form.)              |
 
 ## A Note about Deprecated Sample-related Schemas
-Before the created of the "unified" data model, and the development of the RAFS (Rock and Fluid Sample) DDMS, some schemas were published in OSDU without this unified approach. As a result of the unified approach, some of those older schemas are in the process of being deprecated (Jan. 2025), and should not be used moving forward.
+Before the creation of the "unified" data model, and the development of the [RAFS (Rock and Fluid Sample) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/wikis/home), some schemas were published in OSDU without this unified approach. As a result of the unified approach, some of those older schemas are in the process of being deprecated (Jan. 2025), and should not be used moving forward.
 
 Schemas that should no longer be used:
 
@@ -291,7 +291,7 @@ When content must be captured and a DDMS exists, the DDMS option is the optimal 
 
 For Rock and Fluid Samples (RAFS), there is a RAFS DDMS. This DDMS supports more than 40 Sample Analysis Types via structured schemas and optimized indexing and storage. 
 
-Learn more in the [RAFS DDMS wiki](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/RAFSDDMSDEV/home/-/wikis/home) and associated pages.
+Learn more in the [RAFS DDMS wiki](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/wikis/home) and associated pages.
 
 # TRANSITIONING TO THE UNIFIED SAMPLE MODEL
 See "A Note about Deprecated Sample-related Schemas" above.
