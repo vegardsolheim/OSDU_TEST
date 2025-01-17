@@ -4,10 +4,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 764-add-dataset-filecollection-tgs-mdio-schema</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2024-11-15T17:28:29+00:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Pierrick Gaudin|_To be updated manually when publishing to the community repository._|
-|Commit SHA|0ca69394bdb812046e3b4b6f935d210f2d085149|_To be updated manually when publishing to the community repository._|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2024-11-15T17:28:29+00:00|2025-01-17T06:33:20+00:00|
+|Last changed by|Pierrick Gaudin|Chris Hough|
+|Commit SHA|0ca69394bdb812046e3b4b6f935d210f2d085149|6d09f7a15ea18ce1e90e63953941bcc0e26f340a|
 
 
 # `abstract` Schemas
