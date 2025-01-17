@@ -82,7 +82,6 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PropertyType:1.0.0]
 | partition-id:reference-data--PropertyType:3912d725-c7c5-4ebf-a97c-e0dcbe69212a | volume concentration - solution | Concentration of material in a solution expressed as volume of the material per unit volume of solution. | Value added. |
 | partition-id:reference-data--PropertyType:39a83616-b17a-475a-954d-2318d815d60d | wellhead density | Fluid density at the wellhead | Value added. |
 | partition-id:reference-data--PropertyType:3a0c95ea-e611-43cd-8e1d-761215c531c5 | fiber concentration | Concentration of Fiber | Value added. |
-| partition-id:reference-data--PropertyType:3af584b7-d9d0-4032-accd-354dbc0f968f | slurry friction reduction percent | Measure of friction reduction (frictional pressure loss reduction) of the slurry | Value added. |
 | partition-id:reference-data--PropertyType:3b8879b0-6cea-4f8a-840b-8868aed3cadb | fiber mass substage cumulative | Cumulative mass of fiber for the frac substage | Value added. |
 | partition-id:reference-data--PropertyType:3c9da1c2-bbe0-453f-b010-3d9325d85201 | frac vendor | Frac vendor | Value added. |
 | partition-id:reference-data--PropertyType:3e0a66e8-278d-4db5-af82-94bdd6c0eee6 | auger proppant concentration | Mass of proppant added per volume of fracturing fluid by an auger at the blender | Value added. |
@@ -123,7 +122,6 @@ Content changes (schema unchanged) [osdu:wks:reference-data--PropertyType:1.0.0]
 | partition-id:reference-data--PropertyType:57f225c4-f738-4dcb-9862-5ac873aeddde | blender suction pressure | Outlet pressure of the blender suction pump | Value added. |
 | partition-id:reference-data--PropertyType:5830caae-66b3-4053-b074-3050d74e638e | crosslinker name | Chemical name for Crosslinker (used to increase viscosity of fluid) | Value added. |
 | partition-id:reference-data--PropertyType:5a1af594-5ce4-4e69-805c-68d7efe07a75 | near wellbore diverter concentration | Concentration of near wellbore diverter | Value added. |
-| partition-id:reference-data--PropertyType:5bfe93ae-238d-477b-8a9a-0f8b0a5bfdd4 | clean fluid friction reduction percent | Measure of friction reduction (frictional pressure loss reduction) of the clean fluid | Value added. |
 | partition-id:reference-data--PropertyType:5cbd14f7-c935-43b8-b439-a48b3acc4b13 | slurry volume substage cumulative | Cumulative volume of slurry for the substage | Value added. |
 | partition-id:reference-data--PropertyType:5e9e4bee-59c6-4609-96f9-f7909f46d5ba | mass concentration | Concentration of material in a sample expressed as mass of the material per unit volume of sample (solution, solvent, or other) | Changes in Description |
 | partition-id:reference-data--PropertyType:603d18bc-c7fc-40ba-8e89-d72e1d77be38 | clean fluid sample conductivity | Electrical conductivity of the clean fluid at the sample location | Value added. |

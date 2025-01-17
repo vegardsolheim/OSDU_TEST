@@ -17810,50 +17810,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "proppant concentration",
-        "NameAlias": [
-          {
-            "AliasName": "Proppant_Concentration",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%201:"
-          },
-          {
-            "AliasName": "Proppant_Concentration",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%202:"
-          }
-        ],
-        "ID": "0340cc27-09c3-4fa9-b22c-2acab21bf40a",
-        "Description": "Proppant concentration expressed as mass of proppant added per volume of fluid",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "mass concentration - solvent",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3f156fa9-cd64-4b84-b989-cc6b11f872f4:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "proppant concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--PropertyType:3b02c4fe-1e66-4e51-bc53-81855e72d147",
       "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
       "acl": {
@@ -62053,38 +62009,6 @@
         "Code": "rectangle height",
         "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 56f7c736.",
         "CommitDate": "2024-02-09T16:51:15+00:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:baa332c8-38be-4458-82ec-30a29b50a90b",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "dimensionless rectangle height",
-        "ID": "baa332c8-38be-4458-82ec-30a29b50a90b",
-        "Description": "Rectangle height divided by reference length (\"ByD\")",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "rectangle width",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:67625358-ebe3-470f-a9d8-30dd68570adf:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Code": "dimensionless rectangle height",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -148174,38 +148098,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:e0134d93-06b7-4108-881c-68093d431627",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "calculated bottom hole proppant concentration",
-        "ID": "e0134d93-06b7-4108-881c-68093d431627",
-        "Description": "Calculated proppant concentration at the bottom of the treatment stage",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "proppant concentration",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "calculated bottom hole proppant concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--PropertyType:bac6b089-9a95-409c-b20e-20a4aac9c310",
       "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
       "acl": {
@@ -148554,38 +148446,6 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:db383a18-5d91-4f3d-9c52-b3b2712b4153:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "frac additive volume per volume concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "frac additive mass per volume concentration",
-        "ID": "14584f7a-3fc4-4f09-8dbd-c29814179f31",
-        "Description": "Mass (1) of frac fluid additive over volume (1000) of clean fluid",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "mass concentration - solvent",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3f156fa9-cd64-4b84-b989-cc6b11f872f4:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "frac additive mass per volume concentration",
         "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
       }
     },
@@ -150062,38 +149922,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:a8430b4a-5b0a-4d4a-adf2-089ae8add911",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "far field diverter concentration",
-        "ID": "a8430b4a-5b0a-4d4a-adf2-089ae8add911",
-        "Description": "Concentration of far field diverter",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "frac additive mass per volume concentration",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "far field diverter concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--PropertyType:87f4b34b-54b8-49b6-9456-61d9b6156fed",
       "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
       "acl": {
@@ -150218,38 +150046,6 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7d509299-a601-4dde-8542-8d357fcb09ef:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:",
         "Code": "far field diverter mass rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:5a1af594-5ce4-4e69-805c-68d7efe07a75",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "near wellbore diverter concentration",
-        "ID": "5a1af594-5ce4-4e69-805c-68d7efe07a75",
-        "Description": "Concentration of near wellbore diverter",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "frac additive mass per volume concentration",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "near wellbore diverter concentration",
         "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
       }
     },
@@ -150382,38 +150178,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:83c5021f-688a-4316-9ed1-e4fbc1da549c",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "dry friction reducer concentration",
-        "ID": "83c5021f-688a-4316-9ed1-e4fbc1da549c",
-        "Description": "Concentration of Dry Friction Reducer",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "frac additive mass per volume concentration",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "dry friction reducer concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--PropertyType:aaa4fbcd-adf1-4b46-8849-18f46aa1b730",
       "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
       "acl": {
@@ -150538,38 +150302,6 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7d509299-a601-4dde-8542-8d357fcb09ef:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:",
         "Code": "dry friction reducer mass rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:9b2530e6-2be3-4327-aece-fccdcff32c24",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "dry gel concentration",
-        "ID": "9b2530e6-2be3-4327-aece-fccdcff32c24",
-        "Description": "Concentration of Dry Gel",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "frac additive mass per volume concentration",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "dry gel concentration",
         "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
       }
     },
@@ -151018,38 +150750,6 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "gel stabilizer volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:3a0c95ea-e611-43cd-8e1d-761215c531c5",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "fiber concentration",
-        "ID": "3a0c95ea-e611-43cd-8e1d-761215c531c5",
-        "Description": "Concentration of Fiber",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "frac additive mass per volume concentration",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "fiber concentration",
         "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
       }
     },
@@ -151662,38 +151362,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:4e469a37-2c3b-4a46-9fe9-474e8ac40fa3",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "dry scale inhibitor concentration",
-        "ID": "4e469a37-2c3b-4a46-9fe9-474e8ac40fa3",
-        "Description": "Concentration of dry Scale Inhibitor",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "frac additive mass per volume concentration",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "dry scale inhibitor concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--PropertyType:f69f8a69-fe4e-4fce-8b5f-d7506afd3b39",
       "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
       "acl": {
@@ -152138,38 +151806,6 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "mutual solvent volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:03eea3ab-b41c-4b98-b498-c3270133102f",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "solid breaker concentration",
-        "ID": "03eea3ab-b41c-4b98-b498-c3270133102f",
-        "Description": "Concentration of Solid Breaker",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "frac additive mass per volume concentration",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "solid breaker concentration",
         "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
       }
     },
@@ -153966,38 +153602,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:695b315f-9782-4a86-8fe7-c20682c56f0f",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "wellhead proppant concentration",
-        "ID": "695b315f-9782-4a86-8fe7-c20682c56f0f",
-        "Description": "Mass of proppant added per volume of fracturing fluid at the wellhead",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "proppant concentration",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "wellhead proppant concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--PropertyType:8db3ee91-c28b-4f67-a9c8-01ba56174919",
       "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
       "acl": {
@@ -155630,198 +155234,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:5bfe93ae-238d-477b-8a9a-0f8b0a5bfdd4",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "clean fluid friction reduction percent",
-        "ID": "5bfe93ae-238d-477b-8a9a-0f8b0a5bfdd4",
-        "Description": "Measure of friction reduction (frictional pressure loss reduction) of the clean fluid",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "friction reduction percent",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:9ad69919-39a2-4320-8884-71e297322e7b:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Code": "clean fluid friction reduction percent",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:3af584b7-d9d0-4032-accd-354dbc0f968f",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "slurry friction reduction percent",
-        "ID": "3af584b7-d9d0-4032-accd-354dbc0f968f",
-        "Description": "Measure of friction reduction (frictional pressure loss reduction) of the slurry",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "friction reduction percent",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:9ad69919-39a2-4320-8884-71e297322e7b:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
-        "Code": "slurry friction reduction percent",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:3e0a66e8-278d-4db5-af82-94bdd6c0eee6",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "auger proppant concentration",
-        "ID": "3e0a66e8-278d-4db5-af82-94bdd6c0eee6",
-        "Description": "Mass of proppant added per volume of fracturing fluid by an auger at the blender",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "proppant concentration",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "auger proppant concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:62bdd5be-b6f2-4a6f-8080-f750e894afa6",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "inline proppant concentration",
-        "ID": "62bdd5be-b6f2-4a6f-8080-f750e894afa6",
-        "Description": "Measured mass of proppant added per volume of fracturing fluid by an inline sensor",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "proppant concentration",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "inline proppant concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:f0183541-445a-48fa-bdff-83c4b45ed6c6",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "blender proppant concentration",
-        "ID": "f0183541-445a-48fa-bdff-83c4b45ed6c6",
-        "Description": "Measured mass of proppant added per volume of fracturing fluid by the blender densometer",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "proppant concentration",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "blender proppant concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PropertyType:c6f77a4a-38b6-4b9b-acaf-3fc091bd64b7",
-      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "proppant concentration set point",
-        "ID": "c6f77a4a-38b6-4b9b-acaf-3fc091bd64b7",
-        "Description": "Set point for mass of proppant added per volume of fracturing fluid",
-        "AttributionAuthority": "Energistics PWLS-3",
-        "AttributionRevision": "2021-02-25T12:00:00Z",
-        "ParentName": "proppant concentration",
-        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
-        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
-        "Code": "proppant concentration set point",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--PropertyType:add8b316-6090-4675-9dcd-d5d4f6e896e7",
       "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
       "acl": {
@@ -156010,6 +155422,530 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:953ff2be-41d4-4b3a-bc6c-21f5ed6cd1cd:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20potential%20difference:",
         "Code": "wireline CCL voltage",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "proppant concentration",
+        "NameAlias": [
+          {
+            "AliasName": "Proppant_Concentration",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%201:"
+          },
+          {
+            "AliasName": "Proppant_Concentration",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%202:"
+          }
+        ],
+        "ID": "0340cc27-09c3-4fa9-b22c-2acab21bf40a",
+        "Description": "Proppant concentration expressed as mass of proppant added per volume of fluid",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "mass concentration - solvent",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3f156fa9-cd64-4b84-b989-cc6b11f872f4:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "proppant concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:baa332c8-38be-4458-82ec-30a29b50a90b",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "dimensionless rectangle height",
+        "ID": "baa332c8-38be-4458-82ec-30a29b50a90b",
+        "Description": "Rectangle height divided by reference length (\"ByD\")",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "rectangle width",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:67625358-ebe3-470f-a9d8-30dd68570adf:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
+        "Code": "dimensionless rectangle height",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:e0134d93-06b7-4108-881c-68093d431627",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "calculated bottom hole proppant concentration",
+        "ID": "e0134d93-06b7-4108-881c-68093d431627",
+        "Description": "Calculated proppant concentration at the bottom of the treatment stage",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "proppant concentration",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "calculated bottom hole proppant concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "frac additive mass per volume concentration",
+        "ID": "14584f7a-3fc4-4f09-8dbd-c29814179f31",
+        "Description": "Mass (1) of frac fluid additive over volume (1000) of clean fluid",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "mass concentration - solvent",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3f156fa9-cd64-4b84-b989-cc6b11f872f4:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "frac additive mass per volume concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:a8430b4a-5b0a-4d4a-adf2-089ae8add911",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "far field diverter concentration",
+        "ID": "a8430b4a-5b0a-4d4a-adf2-089ae8add911",
+        "Description": "Concentration of far field diverter",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "frac additive mass per volume concentration",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "far field diverter concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:5a1af594-5ce4-4e69-805c-68d7efe07a75",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "near wellbore diverter concentration",
+        "ID": "5a1af594-5ce4-4e69-805c-68d7efe07a75",
+        "Description": "Concentration of near wellbore diverter",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "frac additive mass per volume concentration",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "near wellbore diverter concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:83c5021f-688a-4316-9ed1-e4fbc1da549c",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "dry friction reducer concentration",
+        "ID": "83c5021f-688a-4316-9ed1-e4fbc1da549c",
+        "Description": "Concentration of Dry Friction Reducer",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "frac additive mass per volume concentration",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "dry friction reducer concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:9b2530e6-2be3-4327-aece-fccdcff32c24",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "dry gel concentration",
+        "ID": "9b2530e6-2be3-4327-aece-fccdcff32c24",
+        "Description": "Concentration of Dry Gel",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "frac additive mass per volume concentration",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "dry gel concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:3a0c95ea-e611-43cd-8e1d-761215c531c5",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "fiber concentration",
+        "ID": "3a0c95ea-e611-43cd-8e1d-761215c531c5",
+        "Description": "Concentration of Fiber",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "frac additive mass per volume concentration",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "fiber concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:4e469a37-2c3b-4a46-9fe9-474e8ac40fa3",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "dry scale inhibitor concentration",
+        "ID": "4e469a37-2c3b-4a46-9fe9-474e8ac40fa3",
+        "Description": "Concentration of dry Scale Inhibitor",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "frac additive mass per volume concentration",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "dry scale inhibitor concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:03eea3ab-b41c-4b98-b498-c3270133102f",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "solid breaker concentration",
+        "ID": "03eea3ab-b41c-4b98-b498-c3270133102f",
+        "Description": "Concentration of Solid Breaker",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "frac additive mass per volume concentration",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "solid breaker concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:695b315f-9782-4a86-8fe7-c20682c56f0f",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "wellhead proppant concentration",
+        "ID": "695b315f-9782-4a86-8fe7-c20682c56f0f",
+        "Description": "Mass of proppant added per volume of fracturing fluid at the wellhead",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "proppant concentration",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "wellhead proppant concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:3e0a66e8-278d-4db5-af82-94bdd6c0eee6",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "auger proppant concentration",
+        "ID": "3e0a66e8-278d-4db5-af82-94bdd6c0eee6",
+        "Description": "Mass of proppant added per volume of fracturing fluid by an auger at the blender",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "proppant concentration",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "auger proppant concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:62bdd5be-b6f2-4a6f-8080-f750e894afa6",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "inline proppant concentration",
+        "ID": "62bdd5be-b6f2-4a6f-8080-f750e894afa6",
+        "Description": "Measured mass of proppant added per volume of fracturing fluid by an inline sensor",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "proppant concentration",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "inline proppant concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:f0183541-445a-48fa-bdff-83c4b45ed6c6",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "blender proppant concentration",
+        "ID": "f0183541-445a-48fa-bdff-83c4b45ed6c6",
+        "Description": "Measured mass of proppant added per volume of fracturing fluid by the blender densometer",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "proppant concentration",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "blender proppant concentration",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:c6f77a4a-38b6-4b9b-acaf-3fc091bd64b7",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "proppant concentration set point",
+        "ID": "c6f77a4a-38b6-4b9b-acaf-3fc091bd64b7",
+        "Description": "Set point for mass of proppant added per volume of fracturing fluid",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "proppant concentration",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
+        "Code": "proppant concentration set point",
         "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
       }
     }
