@@ -69,6 +69,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0](dataset/FileCollection.Slb.OpenZGY.1.1.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0](dataset/FileCollection.Slb.OpenZGY.1.2.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0](dataset/FileCollection.TGS.MDIO.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--PhysicalMedia:1.0.0](dataset/PhysicalMedia.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--PhysicalMedia:1.0.1](dataset/PhysicalMedia.1.0.1.md) |  - | data.Name | No location defined in schema|
 
