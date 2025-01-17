@@ -26,6 +26,9 @@
       "$ref": "../abstract/AbstractDataset.1.0.1.json"
     },
     {
+      "$ref": "../abstract/AbstractFileCollection.1.0.1.json"
+    },
+    {
       "type": "object",
       "properties": {
         "ChunkSize": {

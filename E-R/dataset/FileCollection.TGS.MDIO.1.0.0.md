@@ -32,6 +32,7 @@ The dataset representation for optimized seismic access using the (Multi-dimensi
 | ![AbstractSystemProperties](../_diagrams/FragmentRelations/AbstractSystemProperties.1.0.0.png) |
 | ![AbstractCommonResources](../_diagrams/FragmentRelations/AbstractCommonResources.1.0.0.png) |
 | ![AbstractDataset](../_diagrams/FragmentRelations/AbstractDataset.1.0.1.png) |
+| ![AbstractFileCollection](../_diagrams/FragmentRelations/AbstractFileCollection.1.0.1.png) |
 
 </details>
 
@@ -112,7 +113,32 @@ The dataset representation for optimized seismic access using the (Multi-dimensi
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 4. Table of FileCollection.TGS.MDIO Data Properties, Section IndividualProperties
+## 4. Table of FileCollection.TGS.MDIO Data Properties, Section AbstractFileCollection
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_|_[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)_|_object_|_optional_|_AbstractFileCollection_|_The schema fragment representing file collections._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.DatasetProperties_|_[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)_|_object_|_required_|_Dataset Properties_|_The dataset properties for a file collection._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.DatasetProperties.FileCollectionPath|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)|string|required|File Collection Path|The mandatory path to the file collection. A FileCollectionPath should represent folder level access to a set of files.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://default_bucket/opendes/data/vds-dataset/|
+|data.DatasetProperties.IndexFilePath|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)|string|optional|Index File Path|An optional path to an index file.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://default_bucket/opendes/data/vds-dataset/vds-dataset.index|
+|_data.DatasetProperties.FileSourceInfos[]_|_[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)_|_object_|_optional_|_AbstractFileSourceInfo_|_Array of file collection members as FileSourceInfo. Fragment Description: A schema fragment to describe file source information._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.DatasetProperties.FileSourceInfos[].FileSource|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|required|File Source|The location of the file. It can be a relative path. The actual access is provided via the File Service. When used in context of a FileCollection (dataset--FileCollection*) FileSource is a relative path from the FileCollectionPath. It can be used by consumers to pull an individual file if they so choose by concatenating the FileCollectionPath with the FileSource. This property is required.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://default_bucket/r1/data/provided/documents/1000.witsml|
+|data.DatasetProperties.FileSourceInfos[].PreloadFilePath|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Path|File system path to the data file as it existed before loading to the data platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|s3://staging-area/r7/raw-data/provided/documents/1000.witsml|
+|data.DatasetProperties.FileSourceInfos[].PreloadFileCreateUser|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Create User|Optional user name or reference, who created the file prior to up-loading to the platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|somebody@acme.org|
+|data.DatasetProperties.FileSourceInfos[].PreloadFileCreateDate|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Create Date|Optional create date and time of the file prior to up-loading to the platform.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2019-12-16T11:46:20.163Z|
+|data.DatasetProperties.FileSourceInfos[].PreloadFileModifyUser|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Modify User|Optional user name or reference, who last modified the file prior to up-loading to the platform.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|somebody.else@acme.org|
+|data.DatasetProperties.FileSourceInfos[].PreloadFileModifyDate|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Preload File Modify Date|Optional last modified date and time of the file prior to up-loading to the platform.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|2019-12-20T17:20:05.356Z|
+|data.DatasetProperties.FileSourceInfos[].Name|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Name|Optional, user-friendly file name.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1000.witsml|
+|data.DatasetProperties.FileSourceInfos[].FileSize|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|File Size|Length of file in bytes. Implemented as string. The value must be convertible to a long integer (sizes can become very large).|<code>^[0-9]+$</code>|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|42949672960|
+|data.DatasetProperties.FileSourceInfos[].EncodingFormatTypeID<br> &rarr; [EncodingFormatType](../reference-data/EncodingFormatType.1.0.0.md)|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Encoding Format Type ID|Only used in FileCollection where the EncodingFormatType differs from data DatasetDefault specified in data.EncodingFormatTypeID: the media type specification for this dataset.|<code>^[\w\-\.]+:reference-data\-\-EncodingFormatType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [EncodingFormatType](../reference-data/EncodingFormatType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:|
+|data.DatasetProperties.FileSourceInfos[].Checksum|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Checksum|Checksum of file bytes - a hexadecimal number with even number of bytes.|<code>^([0-9a-fA-F]{2})+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|d41d8cd98f00b204e9800998ecf8427e|
+|data.DatasetProperties.FileSourceInfos[].ChecksumAlgorithm|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md) [AbstractFileSourceInfo.1.0.1](../abstract/AbstractFileSourceInfo.1.0.1.md)|string|optional|Checksum Algorithm|The name of the checksum algorithm e.g. MD5, SHA-256.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|SHA-256|
+|data.DatasetProperties.Checksum|[AbstractFileCollection.1.0.1](../abstract/AbstractFileCollection.1.0.1.md)|string|optional|MD5 Checksum|MD5 checksum of file bytes - a 32 byte hexadecimal number.|<code>^[0-9a-fA-F]{32}</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|d41d8cd98f00b204e9800998ecf8427e|
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
+## 5. Table of FileCollection.TGS.MDIO Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -129,7 +155,7 @@ The dataset representation for optimized seismic access using the (Multi-dimensi
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 5. Table of FileCollection.TGS.MDIO Data Properties, Section ExtensionProperties
+## 6. Table of FileCollection.TGS.MDIO Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

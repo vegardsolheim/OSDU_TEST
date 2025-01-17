@@ -7271,7 +7271,8 @@
   "dataset--FileCollection.TGS.MDIO.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
-      "AbstractDataset.1.0.1"
+      "AbstractDataset.1.0.1",
+      "AbstractFileCollection.1.0.1"
     ],
     "entity_name": "FileCollection.TGS.MDIO",
     "group": "dataset",
@@ -7279,6 +7280,10 @@
       {
         "kind": "osdu:wks:AbstractDataset:1.0.1",
         "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.1",
+        "name": "FileCollection"
       }
     ],
     "kind": "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0",
@@ -7294,6 +7299,13 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       }

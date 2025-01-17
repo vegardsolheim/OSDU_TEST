@@ -97,6 +97,9 @@
           "$ref": "../abstract/AbstractDataset.1.0.1.json"
         },
         {
+          "$ref": "../abstract/AbstractFileCollection.1.0.1.json"
+        },
+        {
           "type": "object",
           "properties": {
             "ChunkSize": {
@@ -181,6 +184,10 @@
     {
       "name": "Dataset",
       "kind": "osdu:wks:AbstractDataset:1.0.1"
+    },
+    {
+      "name": "FileCollection",
+      "kind": "osdu:wks:AbstractFileCollection:1.0.1"
     }
   ]
 }
