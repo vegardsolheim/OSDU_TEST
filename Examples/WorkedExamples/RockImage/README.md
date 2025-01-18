@@ -19,7 +19,7 @@ As the data model evolves, certain other schemas - particularly reference schema
 
 More information can be found in the [Petrophysics DD Project Issue 62](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/home/-/issues/62).
 
-**For the more up to date documentation on the Rock and Fluid Data Model, please see [SampleAnalyses Worked Examples](./Examples/WorkedExamples/SampleAnalyses).**
+**For the more up to date documentation on the Rock and Fluid Data Model, please see [SampleAnalyses Worked Examples](../SampleAnalyses/README.md).**
 
 # Rock Image, Kentish Knock South 1
 
