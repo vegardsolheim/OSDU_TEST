@@ -37,7 +37,7 @@ Legend: each bullet links to the entity type documentation &mdash; followed by t
 
 ## "abstract" Schemas
 
-Total number of schemas in this group-type: 41
+Total number of schemas in this group-type: 42
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
 * [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
@@ -55,6 +55,7 @@ Total number of schemas in this group-type: 41
 * [AbstractFileCollection.1.0.0](abstract/AbstractFileCollection.1.0.0.md) &mdash; _The schema fragment representing file collections._
 * [AbstractFileSourceInfo.1.0.0](abstract/AbstractFileSourceInfo.1.0.0.md) &mdash; _A schema fragment to describe file source information._
 * [AbstractGenericReservoirUnit.1.0.0](abstract/AbstractGenericReservoirUnit.1.0.0.md) &mdash; _This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,….)_
+* [AbstractGenericReservoirUnit.1.1.0](abstract/AbstractGenericReservoirUnit.1.1.0.md) &mdash; _This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,….)_
 * [AbstractGeologicUnitInterpretation.1.0.0](abstract/AbstractGeologicUnitInterpretation.1.0.0.md) &mdash; _Common properties for entities describing an opinion of a volume-based geologic feature or unit._
 * [AbstractInterpretation.1.0.0](abstract/AbstractInterpretation.1.0.0.md) &mdash; _The group of properties shared by different kinds of interpretations_
 * [AbstractMaster.1.0.0](abstract/AbstractMaster.1.0.0.md) &mdash; _Properties shared with all master-data schema instances._
@@ -129,7 +130,7 @@ Total number of schemas in this group-type: 32
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 116
+Total number of schemas in this group-type: 119
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -151,6 +152,7 @@ Total number of schemas in this group-type: 116
 * [ConnectedSourceDataJob.1.3.0](master-data/ConnectedSourceDataJob.1.3.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceDataJob.1.4.0](master-data/ConnectedSourceDataJob.1.4.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceDataJob.1.5.0](master-data/ConnectedSourceDataJob.1.5.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
+* [ConnectedSourceDataJob.1.6.0](master-data/ConnectedSourceDataJob.1.6.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.0.0](master-data/ConnectedSourceRegistryEntry.1.0.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [ConnectedSourceRegistryEntry.1.1.0](master-data/ConnectedSourceRegistryEntry.1.1.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [ConnectedSourceRegistryEntry.1.2.0](master-data/ConnectedSourceRegistryEntry.1.2.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
@@ -194,9 +196,11 @@ Total number of schemas in this group-type: 116
 * [Reservoir.0.0.0](master-data/Reservoir.0.0.0.md) &mdash; _Preliminary placeholder for the Reservoir schema._
 * [Reservoir.1.0.0](master-data/Reservoir.1.0.0.md) &mdash; _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
 * [Reservoir.1.1.0](master-data/Reservoir.1.1.0.md) &mdash; _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
+* [Reservoir.1.2.0](master-data/Reservoir.1.2.0.md) &mdash; _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
 * [ReservoirSegment.0.0.0](master-data/ReservoirSegment.0.0.0.md) &mdash; _Preliminary placeholder for the ReservoirSegment schema._
 * [ReservoirSegment.1.0.0](master-data/ReservoirSegment.1.0.0.md) &mdash; _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.A comprehensive set of Segments can be built with a PersistedCollection._
 * [ReservoirSegment.1.1.0](master-data/ReservoirSegment.1.1.0.md) &mdash; _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.A comprehensive set of Segments can be built with a PersistedCollection._
+* [ReservoirSegment.1.2.0](master-data/ReservoirSegment.1.2.0.md) &mdash; _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.A comprehensive set of Segments can be built with a PersistedCollection._
 * [Rig.1.0.0](master-data/Rig.1.0.0.md) &mdash; _Definition of a drilling rig._
 * [Rig.1.1.0](master-data/Rig.1.1.0.md) &mdash; _Definition of a drilling rig._
 * [RigUtilization.1.0.0](master-data/RigUtilization.1.0.0.md) &mdash; _The utilization of a rig during the drilling phase of a section_
@@ -256,7 +260,7 @@ Total number of schemas in this group-type: 116
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 81
+Total number of schemas in this group-type: 84
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -278,6 +282,7 @@ Total number of schemas in this group-type: 81
 * [DataQualityRuleSet.1.0.0](reference-data/DataQualityRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data. It can_
 * [DocumentType.1.0.0](reference-data/DocumentType.1.0.0.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._
 * [FacetRole.1.0.0](reference-data/FacetRole.1.0.0.md) &mdash; _The role of a facet, e.g. maximum threshold, cumulative, surface condition, reservoir condition, oil, water, gas, condensate._
+* [FlowTestType.1.0.0](reference-data/FlowTestType.1.0.0.md) &mdash; _The method used to produce an instance of a flow test record_
 * [FluidRheologicalModelType.1.0.0](reference-data/FluidRheologicalModelType.1.0.0.md) &mdash; _Mathematical model used in cement calculations_
 * [FluidRole.1.0.0](reference-data/FluidRole.1.0.0.md) &mdash; _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_
 * [FluidType.1.0.0](reference-data/FluidType.1.0.0.md) &mdash; _Type of drilling or completions fluid_
@@ -306,6 +311,7 @@ Total number of schemas in this group-type: 81
 * [QualityDataRuleSet.2.0.0](reference-data/QualityDataRuleSet.2.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
 * [ReferenceValueUpgradeLookUp.1.0.0](reference-data/ReferenceValueUpgradeLookUp.1.0.0.md) &mdash; _ReferenceValueUpgradeLookUp provides a list of reference-data usages, associated to a look-up table from deprecated to superseded reference values._
 * [ReservoirSegmentType.1.0.0](reference-data/ReservoirSegmentType.1.0.0.md) &mdash; _List of brief reservoir segment description such as intent/purpose/use_
+* [ReservoirStatusType.1.0.0](reference-data/ReservoirStatusType.1.0.0.md) &mdash; _List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection)._
 * [ReservoirType.1.0.0](reference-data/ReservoirType.1.0.0.md) &mdash; _The type of hydrocarbon reservoir described (Could be conventional or oil sands deposit - Could also refers to the reason: administrative reasons or for geologic definitions._
 * [ResourceSecurityClassification.1.0.0](reference-data/ResourceSecurityClassification.1.0.0.md) &mdash; _Used to describe the resource security classifications._
 * [RiskCategory.1.0.0](reference-data/RiskCategory.1.0.0.md) &mdash; _Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown_
@@ -324,6 +330,7 @@ Total number of schemas in this group-type: 81
 * [SeismicMigrationType.1.0.0](reference-data/SeismicMigrationType.1.0.0.md) &mdash; _Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse Time. May be qualified with domain like depth|time and prestack|poststack._
 * [SeismicPickingType.1.0.0](reference-data/SeismicPickingType.1.0.0.md) &mdash; _Picking method used for horizons, faults, and other feature types, such as Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed._
 * [SeismicProcessingStageType.1.0.0](reference-data/SeismicProcessingStageType.1.0.0.md) &mdash; _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation._
+* [SeismicTraceDataDimensionalityType.1.0.0](reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) &mdash; _The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D._
 * [SeismicWaveType.1.0.0](reference-data/SeismicWaveType.1.0.0.md) &mdash; _The observed wave mode type in this trace data set (P, Sv, etc)._
 * [SidewallCoreType.1.0.0](reference-data/SidewallCoreType.1.0.0.md) &mdash; _A reference value type for Sidewall Cores._
 * [StratigraphicColumnRankUnitType.1.0.0](reference-data/StratigraphicColumnRankUnitType.1.0.0.md) &mdash; _The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right)._
@@ -348,7 +355,7 @@ Total number of schemas in this group-type: 81
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 178
+Total number of schemas in this group-type: 180
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -375,6 +382,7 @@ Total number of schemas in this group-type: 178
 * [EarthModelInterpretation.1.1.0](work-product-component/EarthModelInterpretation.1.1.0.md) &mdash; _A single, consistent interpretation of an entire earth model._
 * [FaultInterpretation.1.0.0](work-product-component/FaultInterpretation.1.0.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
 * [FaultInterpretation.1.1.0](work-product-component/FaultInterpretation.1.1.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
+* [FaultInterpretation.1.2.0](work-product-component/FaultInterpretation.1.2.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
 * [FaultSystem.1.0.0](work-product-component/FaultSystem.1.0.0.md) &mdash; _A set of picked faults._
 * [FaultSystem.1.1.0](work-product-component/FaultSystem.1.1.0.md) &mdash; _A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items._
 * [FaultSystem.1.2.0](work-product-component/FaultSystem.1.2.0.md) &mdash; _A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items._
@@ -455,6 +463,7 @@ Total number of schemas in this group-type: 178
 * [SeismicFault.1.0.0](work-product-component/SeismicFault.1.0.0.md) &mdash; _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._
 * [SeismicFault.1.1.0](work-product-component/SeismicFault.1.1.0.md) &mdash; _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._
 * [SeismicFault.1.2.0](work-product-component/SeismicFault.1.2.0.md) &mdash; _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._
+* [SeismicFault.1.3.0](work-product-component/SeismicFault.1.3.0.md) &mdash; _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._
 * [SeismicFieldTraceData.1.0.0](work-product-component/SeismicFieldTraceData.1.0.0.md) &mdash; _A logical dataset containing seismic traces. The traces are the original recordings, prior to processing._
 * [SeismicHorizon.1.0.0](work-product-component/SeismicHorizon.1.0.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._
 * [SeismicHorizon.1.1.0](work-product-component/SeismicHorizon.1.1.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._

@@ -89,16 +89,18 @@ class MainExampleGenerator(object):
         all_entities = self.__all_example_entities()
         Progress.EXAMPLES_RANGE = len(all_entities) if arguments.auto_generate_examples else 0
         if arguments.v is None and arguments.e is None and arguments.validate_worked_examples:
-            Logger.stage_info_push('Validate worked example')
+            Logger.stage_info_push('Schema-validate')
             we = WorkedExamples()
             all_jsons = we.get_jsons_to_validate()
+            all_jsons.extend(self.__get_standard_records())
             Progress.EXAMPLES_RANGE += len(all_jsons)
             for file in all_jsons:
                 if arguments.file:
                     print(f'...validating file File {file}')
+                what = 'OSDU Standard Record' if Constants.OSDU_STANDARD_RECORDS in file else 'Worked Example'
                 record = Utility.load_json(file)
                 context = Utility.get_relative_path(file, Constants.SCHEMA_ROOT)
-                Logger.stage_info_push(os.path.basename(file))
+                Logger.stage_info_push(f'{what} {os.path.basename(file)}')
                 MainExampleGenerator.RECORD_IN_CONTEXT = file
                 self.__validate_one_json_record(record, context)
                 Progress.increment_examples()
@@ -120,6 +122,13 @@ class MainExampleGenerator(object):
         ExampleValidator.validate_all_activity_templates()
         AllSchemaProperties.report()
         Logger.report(report_spelling=False, what='Example Generation')
+
+    @staticmethod
+    def __get_standard_records() -> list[str]:
+        records = []
+        if files := Utility.find_files([Constants.OSDU_STANDARD_RECORDS], Constants.SCHEMA_ROOT):
+            records = sorted(files)
+        return records
 
     def __auto_generate_entities(self, arguments, entities):
         Logger.stage_info_push('Auto-generated example')

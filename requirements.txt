@@ -5,7 +5,7 @@ parse
 XlsxWriter
 GitPython
 gitdb
-wxPython
+wxPython==4.2.1
 tzlocal
 pytz
 python-dateutil

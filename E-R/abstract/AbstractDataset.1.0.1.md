@@ -93,6 +93,7 @@ Schema fragment holding properties common for all datasets.
 | Included by | [FileCollection.SEGD.1.2.0](../dataset/FileCollection.SEGD.1.2.0.md) | allOf | one |  |
 | Included by | [FileCollection.SEGY.1.3.0](../dataset/FileCollection.SEGY.1.3.0.md) | allOf | one |  |
 | Included by | [FileCollection.Slb.OpenZGY.1.2.0](../dataset/FileCollection.Slb.OpenZGY.1.2.0.md) | allOf | one |  |
+| Included by | [FileCollection.TGS.MDIO.1.0.0](../dataset/FileCollection.TGS.MDIO.1.0.0.md) | allOf | one |  |
 | Included by | [PhysicalMedia.1.0.1](../dataset/PhysicalMedia.1.0.1.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -215,6 +215,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DrillingActivityClassType.1.0.0](../reference-data/DrillingActivityClassType.1.0.0.md) | allOf | one |  |
 | Included by | [DrillingReasonType.1.0.0](../reference-data/DrillingReasonType.1.0.0.md) | allOf | one |  |
 | Included by | [DurationContext.1.0.0](../reference-data/DurationContext.1.0.0.md) | allOf | one |  |
+| Included by | [EdsExternalProcessType.1.0.0](../reference-data/EdsExternalProcessType.1.0.0.md) | allOf | one |  |
 | Included by | [EncodingFormatType.1.0.0](../reference-data/EncodingFormatType.1.0.0.md) | allOf | one |  |
 | Included by | [ExistenceKind.1.0.0](../reference-data/ExistenceKind.1.0.0.md) | allOf | one |  |
 | Included by | [ExternalCatalogNamespace.1.0.0](../reference-data/ExternalCatalogNamespace.1.0.0.md) | allOf | one |  |
@@ -231,6 +232,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [FeatureType.1.0.0](../reference-data/FeatureType.1.0.0.md) | allOf | one |  |
 | Included by | [FlowTestMeasurementType.1.0.0](../reference-data/FlowTestMeasurementType.1.0.0.md) | allOf | one |  |
 | Included by | [FlowTestType.1.0.0](../reference-data/FlowTestType.1.0.0.md) | allOf | one |  |
+| Included by | [FlowTestType.1.0.1](../reference-data/FlowTestType.1.0.1.md) | allOf | one |  |
 | Included by | [FluidAdditiveConcentrationType.1.0.0](../reference-data/FluidAdditiveConcentrationType.1.0.0.md) | allOf | one |  |
 | Included by | [FluidAdditiveConcUnitOfMeasure.1.0.0](../reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.md) | allOf | one |  |
 | Included by | [FluidAdditiveFormulationType.1.0.0](../reference-data/FluidAdditiveFormulationType.1.0.0.md) | allOf | one |  |
@@ -403,9 +405,11 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ReservoirDriveMechanismType.1.0.0](../reference-data/ReservoirDriveMechanismType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirEstimatedVolumePropertyType.1.0.0](../reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirEstimatedVolumeType.1.0.0](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md) | allOf | one |  |
+| Included by | [ReservoirLifeCycleStatus.1.0.0](../reference-data/ReservoirLifeCycleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegmentType.1.0.0](../reference-data/ReservoirSegmentType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegmentType.1.0.1](../reference-data/ReservoirSegmentType.1.0.1.md) | allOf | one | Deprecated |
 | Included by | [ReservoirStatusType.1.0.0](../reference-data/ReservoirStatusType.1.0.0.md) | allOf | one |  |
+| Included by | [ReservoirStatusType.1.0.1](../reference-data/ReservoirStatusType.1.0.1.md) | allOf | one | Deprecated |
 | Included by | [ReservoirTrappingMechanismType.1.0.0](../reference-data/ReservoirTrappingMechanismType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirType.1.0.0](../reference-data/ReservoirType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirType.1.0.1](../reference-data/ReservoirType.1.0.1.md) | allOf | one |  |
@@ -482,6 +486,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SeismicReceiverType.1.0.0](../reference-data/SeismicReceiverType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicStackingType.1.0.0](../reference-data/SeismicStackingType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicTraceDataDimensionalityType.1.0.0](../reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) | allOf | one |  |
+| Included by | [SeismicTraceDataDimensionalityType.1.0.1](../reference-data/SeismicTraceDataDimensionalityType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicTraceSortOrder.1.0.0](../reference-data/SeismicTraceSortOrder.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicWaveType.1.0.0](../reference-data/SeismicWaveType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicWaveType.1.0.1](../reference-data/SeismicWaveType.1.0.1.md) | allOf | one |  |
@@ -559,6 +564,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [VerticalMeasurementType.1.0.1](../reference-data/VerticalMeasurementType.1.0.1.md) | allOf | one |  |
 | Included by | [VerticalMeasurementType.1.0.2](../reference-data/VerticalMeasurementType.1.0.2.md) | allOf | one |  |
 | Included by | [VolumeFlowMeasurementType.1.0.0](../reference-data/VolumeFlowMeasurementType.1.0.0.md) | allOf | one |  |
+| Included by | [VshCalculationModel.1.0.0](../reference-data/VshCalculationModel.1.0.0.md) | allOf | one |  |
 | Included by | [WeatherType.1.0.0](../reference-data/WeatherType.1.0.0.md) | allOf | one |  |
 | Included by | [WellActivityPhaseType.1.0.0](../reference-data/WellActivityPhaseType.1.0.0.md) | allOf | one |  |
 | Included by | [WellActivityProgramType.1.0.0](../reference-data/WellActivityProgramType.1.0.0.md) | allOf | one |  |

@@ -1446,7 +1446,7 @@
       }
     ],
     "superseded_by": "abstract--AbstractGenericReservoirUnit.1.1.0",
-    "superseded_by_latest": "abstract--AbstractGenericReservoirUnit.1.1.0"
+    "superseded_by_latest": "abstract--AbstractGenericReservoirUnit.2.0.0"
   },
   "abstract--AbstractGenericReservoirUnit.1.1.0": {
     "dependencies": [],
@@ -1491,6 +1491,47 @@
         "name": "ParentReservoirEntityID",
         "targetEntity": "ReservoirSegment",
         "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "abstract--AbstractGenericReservoirUnit.2.0.0",
+    "superseded_by_latest": "abstract--AbstractGenericReservoirUnit.2.0.0"
+  },
+  "abstract--AbstractGenericReservoirUnit.2.0.0": {
+    "dependencies": [
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "AbstractGenericReservoirUnit",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractGenericReservoirUnit:2.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "CurrentLifeCycleStatusID",
+        "targetEntity": "ReservoirLifeCycleStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "LifeCycleStatuses[].LifeCycleStatusID",
+        "targetEntity": "ReservoirLifeCycleStatus",
+        "targetGroup": "reference-data",
         "type": "relation"
       }
     ]
@@ -7245,6 +7286,49 @@
       }
     ]
   },
+  "dataset--FileCollection.TGS.MDIO.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFileCollection.1.0.1"
+    ],
+    "entity_name": "FileCollection.TGS.MDIO",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.1",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "dataset--PhysicalMedia.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -10508,7 +10592,7 @@
       }
     ],
     "superseded_by": "master-data--ConnectedSourceDataJob.1.1.0",
-    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.6.0"
+    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.7.0"
   },
   "master-data--ConnectedSourceDataJob.1.1.0": {
     "dependencies": [
@@ -10566,7 +10650,7 @@
       }
     ],
     "superseded_by": "master-data--ConnectedSourceDataJob.1.2.0",
-    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.6.0"
+    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.7.0"
   },
   "master-data--ConnectedSourceDataJob.1.2.0": {
     "dependencies": [
@@ -10617,7 +10701,7 @@
       }
     ],
     "superseded_by": "master-data--ConnectedSourceDataJob.1.3.0",
-    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.6.0"
+    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.7.0"
   },
   "master-data--ConnectedSourceDataJob.1.3.0": {
     "dependencies": [
@@ -10681,7 +10765,7 @@
       }
     ],
     "superseded_by": "master-data--ConnectedSourceDataJob.1.4.0",
-    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.6.0"
+    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.7.0"
   },
   "master-data--ConnectedSourceDataJob.1.4.0": {
     "dependencies": [
@@ -10757,7 +10841,7 @@
       }
     ],
     "superseded_by": "master-data--ConnectedSourceDataJob.1.5.0",
-    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.6.0"
+    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.7.0"
   },
   "master-data--ConnectedSourceDataJob.1.5.0": {
     "dependencies": [
@@ -10833,7 +10917,7 @@
       }
     ],
     "superseded_by": "master-data--ConnectedSourceDataJob.1.6.0",
-    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.6.0"
+    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.7.0"
   },
   "master-data--ConnectedSourceDataJob.1.6.0": {
     "dependencies": [
@@ -10906,6 +10990,89 @@
         "targetEntity": "AbstractAccessControlList.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ],
+    "superseded_by": "master-data--ConnectedSourceDataJob.1.7.0",
+    "superseded_by_latest": "master-data--ConnectedSourceDataJob.1.7.0"
+  },
+  "master-data--ConnectedSourceDataJob.1.7.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.2.0",
+      "AbstractLegalTags.1.0.0",
+      "AbstractAccessControlList.1.0.0"
+    ],
+    "entity_name": "ConnectedSourceDataJob",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.2.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConnectedSourceRegistryEntryID",
+        "targetEntity": "ConnectedSourceRegistryEntry",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OnIngestionLegalTags",
+        "targetEntity": "AbstractLegalTags.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "OnIngestionAcl",
+        "targetEntity": "AbstractAccessControlList.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ExternalProcesses[].EdsExternalProcessTypeID",
+        "targetEntity": "EdsExternalProcessType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -16412,7 +16579,7 @@
       }
     ],
     "superseded_by": "master-data--Reservoir.1.0.0",
-    "superseded_by_latest": "master-data--Reservoir.1.2.0"
+    "superseded_by_latest": "master-data--Reservoir.2.0.0"
   },
   "master-data--Reservoir.1.0.0": {
     "dependencies": [
@@ -16463,7 +16630,7 @@
       }
     ],
     "superseded_by": "master-data--Reservoir.1.1.0",
-    "superseded_by_latest": "master-data--Reservoir.1.2.0"
+    "superseded_by_latest": "master-data--Reservoir.2.0.0"
   },
   "master-data--Reservoir.1.1.0": {
     "dependencies": [
@@ -16514,7 +16681,7 @@
       }
     ],
     "superseded_by": "master-data--Reservoir.1.2.0",
-    "superseded_by_latest": "master-data--Reservoir.1.2.0"
+    "superseded_by_latest": "master-data--Reservoir.2.0.0"
   },
   "master-data--Reservoir.1.2.0": {
     "dependencies": [
@@ -16571,6 +16738,57 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
+    ],
+    "superseded_by": "master-data--Reservoir.2.0.0",
+    "superseded_by_latest": "master-data--Reservoir.2.0.0"
+  },
+  "master-data--Reservoir.2.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0",
+      "AbstractGenericReservoirUnit.2.0.0",
+      "AbstractContact.1.1.0"
+    ],
+    "entity_name": "Reservoir",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Reservoir:2.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractGenericReservoirUnit.2.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BusinessAssociate",
+        "targetEntity": "AbstractContact.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReservoirTypeID",
+        "targetEntity": "ReservoirType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
     ]
   },
   "master-data--ReservoirSegment.0.0.0": {
@@ -16606,7 +16824,7 @@
       }
     ],
     "superseded_by": "master-data--ReservoirSegment.1.0.0",
-    "superseded_by_latest": "master-data--ReservoirSegment.1.2.0"
+    "superseded_by_latest": "master-data--ReservoirSegment.2.0.0"
   },
   "master-data--ReservoirSegment.1.0.0": {
     "dependencies": [
@@ -16656,7 +16874,7 @@
       }
     ],
     "superseded_by": "master-data--ReservoirSegment.1.1.0",
-    "superseded_by_latest": "master-data--ReservoirSegment.1.2.0"
+    "superseded_by_latest": "master-data--ReservoirSegment.2.0.0"
   },
   "master-data--ReservoirSegment.1.1.0": {
     "dependencies": [
@@ -16734,7 +16952,7 @@
       }
     ],
     "superseded_by": "master-data--ReservoirSegment.1.2.0",
-    "superseded_by_latest": "master-data--ReservoirSegment.1.2.0"
+    "superseded_by_latest": "master-data--ReservoirSegment.2.0.0"
   },
   "master-data--ReservoirSegment.1.2.0": {
     "dependencies": [
@@ -16765,6 +16983,85 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractGenericReservoirUnit.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentReservoirEntityID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentReservoirEntityID",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CompartmentInterpretationID",
+        "targetEntity": "ReservoirCompartmentInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SectorID",
+        "targetEntity": "PersistedCollection",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StructuralOrganizationInterpretationID",
+        "targetEntity": "StructuralOrganizationInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
+        "name": "ReservoirSegmentTypeID",
+        "targetEntity": "ReservoirSegmentType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "master-data--ReservoirSegment.2.0.0",
+    "superseded_by_latest": "master-data--ReservoirSegment.2.0.0"
+  },
+  "master-data--ReservoirSegment.2.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractMaster.1.2.0",
+      "AbstractGenericReservoirUnit.2.0.0"
+    ],
+    "entity_name": "ReservoirSegment",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ReservoirSegment:2.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractGenericReservoirUnit.2.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -30126,6 +30423,37 @@
       }
     ]
   },
+  "reference-data--EdsExternalProcessType.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "EdsExternalProcessType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--EdsExternalProcessType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--EncodingFormatType.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -30713,6 +31041,39 @@
       }
     ],
     "kind": "osdu:wks:reference-data--FlowTestType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "reference-data--FlowTestType.1.0.1",
+    "superseded_by_latest": "reference-data--FlowTestType.1.0.1"
+  },
+  "reference-data--FlowTestType.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "FlowTestType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--FlowTestType:1.0.1",
     "relations": [
       {
         "cardinality": "1",
@@ -36355,6 +36716,37 @@
       }
     ]
   },
+  "reference-data--ReservoirLifeCycleStatus.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ReservoirLifeCycleStatus",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ReservoirLifeCycleStatus:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "reference-data--ReservoirSegmentType.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -36445,6 +36837,41 @@
       },
       {
         "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "reference-data--ReservoirStatusType.1.0.1",
+    "superseded_by_latest": "reference-data--ReservoirStatusType.1.0.1"
+  },
+  "reference-data--ReservoirStatusType.1.0.1": {
+    "DEPRECATED": true,
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ReservoirStatusType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ReservoirStatusType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "isDeprecated": true,
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
@@ -38902,6 +39329,39 @@
       }
     ],
     "kind": "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "reference-data--SeismicTraceDataDimensionalityType.1.0.1",
+    "superseded_by_latest": "reference-data--SeismicTraceDataDimensionalityType.1.0.1"
+  },
+  "reference-data--SeismicTraceDataDimensionalityType.1.0.1": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SeismicTraceDataDimensionalityType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1",
     "relations": [
       {
         "cardinality": "1",
@@ -41394,6 +41854,37 @@
       }
     ],
     "kind": "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "reference-data--VshCalculationModel.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "VshCalculationModel",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--VshCalculationModel:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -47089,7 +47580,7 @@
       }
     ],
     "superseded_by": "work-product-component--FaultInterpretation.1.1.0",
-    "superseded_by_latest": "work-product-component--FaultInterpretation.1.2.0"
+    "superseded_by_latest": "work-product-component--FaultInterpretation.1.3.0"
   },
   "work-product-component--FaultInterpretation.1.1.0": {
     "dependencies": [
@@ -47152,7 +47643,7 @@
       }
     ],
     "superseded_by": "work-product-component--FaultInterpretation.1.2.0",
-    "superseded_by_latest": "work-product-component--FaultInterpretation.1.2.0"
+    "superseded_by_latest": "work-product-component--FaultInterpretation.1.3.0"
   },
   "work-product-component--FaultInterpretation.1.2.0": {
     "dependencies": [
@@ -47170,6 +47661,69 @@
       }
     ],
     "kind": "osdu:wks:work-product-component--FaultInterpretation:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractInterpretation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "FaultThrowDescriptions[].FaultThrowTypeID",
+        "targetEntity": "FaultThrowType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RepresentativeDipDirection.NorthKind",
+        "targetEntity": "AzimuthReferenceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "work-product-component--FaultInterpretation.1.3.0",
+    "superseded_by_latest": "work-product-component--FaultInterpretation.1.3.0"
+  },
+  "work-product-component--FaultInterpretation.1.3.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractInterpretation.1.1.0"
+    ],
+    "entity_name": "FaultInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--FaultInterpretation:1.3.0",
     "relations": [
       {
         "cardinality": "1",
@@ -57887,7 +58441,7 @@
       }
     ],
     "superseded_by": "work-product-component--SeismicFault.1.1.0",
-    "superseded_by_latest": "work-product-component--SeismicFault.1.3.0"
+    "superseded_by_latest": "work-product-component--SeismicFault.2.0.0"
   },
   "work-product-component--SeismicFault.1.1.0": {
     "dependencies": [
@@ -57992,7 +58546,7 @@
       }
     ],
     "superseded_by": "work-product-component--SeismicFault.1.2.0",
-    "superseded_by_latest": "work-product-component--SeismicFault.1.3.0"
+    "superseded_by_latest": "work-product-component--SeismicFault.2.0.0"
   },
   "work-product-component--SeismicFault.1.2.0": {
     "dependencies": [
@@ -58097,7 +58651,7 @@
       }
     ],
     "superseded_by": "work-product-component--SeismicFault.1.3.0",
-    "superseded_by_latest": "work-product-component--SeismicFault.1.3.0"
+    "superseded_by_latest": "work-product-component--SeismicFault.2.0.0"
   },
   "work-product-component--SeismicFault.1.3.0": {
     "dependencies": [
@@ -58213,6 +58767,133 @@
         "targetEntity": "Seismic2DInterpretationSet",
         "targetGroup": "master-data",
         "type": "relation"
+      }
+    ],
+    "superseded_by": "work-product-component--SeismicFault.2.0.0",
+    "superseded_by_latest": "work-product-component--SeismicFault.2.0.0"
+  },
+  "work-product-component--SeismicFault.2.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractWPCGroupType.1.2.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractRepresentation.1.0.0",
+      "AbstractRemark.1.0.0"
+    ],
+    "entity_name": "SeismicFault",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.2.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--SeismicFault:2.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationID",
+        "targetEntity": "FaultInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RepresentationRole",
+        "targetEntity": "RepresentationRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RepresentationType",
+        "targetEntity": "RepresentationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SeismicTraceDataIDs[]",
+        "targetEntity": "SeismicTraceData",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BinGridID",
+        "targetEntity": "SeismicBinGrid",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Seismic3DInterpretationSetID",
+        "targetEntity": "Seismic3DInterpretationSet",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Seismic2DInterpretationSetID",
+        "targetEntity": "Seismic2DInterpretationSet",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicPickingTypeID",
+        "targetEntity": "SeismicPickingType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DomainTypeID",
+        "targetEntity": "DomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SubjectiveClassificationRatingIDs[]",
+        "targetEntity": "SubjectiveClassificationRating",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

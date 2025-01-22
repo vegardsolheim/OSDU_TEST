@@ -2212,3 +2212,69 @@ Detailed report of changes _after_ [2024-10-04](./_ChangeReports/ChangeReport-20
 # Milestone M25.3 Tag v0.28.3
 
 Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-2024-11-15.md).
+
+1. **Subsurface**
+    1. **Reservoir Management**<br>
+       Major revisions of master-data--Reservoir and master-data--ReservoirSegment:
+        1. New major version AbstractGenericReservoirUnit:2.0.0, including:
+            * Refining the concept of reservoir status (to ReservoirLifeCycleStatus & IsActiveCondition) along with its reference values (deprecating old, adding new)
+            * Better capturing current status (deprecating old, adding new)
+            * Better capturing the Vertical CRS for relevant reservoir depths
+            * Moving certain attributes to this abstract schema fragment for re-use by both Reservoir and ReservoirSegment
+            <br>
+            Considerable documentation is in [Production Issue 2](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/production/docs/-/issues/2) and in the [Worked Examples](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/Examples/WorkedExamples/ReservoirManagement).
+           <br> The detailed list of
+           removed and added properties is presented
+           [here for **AbstractGenericReservoirUnit:2.0.0**](../Guides/MigrationGuides/M25.3/abstract--AbstractGenericReservoirUnit.1.1.0.md), [documentation](./abstract/AbstractGenericReservoirUnit.2.0.0.md).<br>
+           As a consequence the following master-data type Reservoir and ReservoirSegment are also upgraded to new major
+           version 2.0.0:
+        2. Detailed changes for
+           [**master-data--Reservoir:2.0.0**](../Guides/MigrationGuides/M25.3/master-data--Reservoir.1.2.0.md), [documentation](./master-data/Reservoir.2.0.0.md).
+        3. Detailed changes for
+           [**master-data--ReservoirSegment:2.0.0**](../Guides/MigrationGuides/M25.3/master-data--ReservoirSegment.1.2.0.md), [documentation](./master-data/ReservoirSegment.2.0.0.md).
+        4. Reference values for ReservoirStatus are superseded by a new reference value list
+           [**reference-data--ReservoirLifeCycleStatus:1.0.0**](./reference-data/ReservoirLifeCycleStatus.1.0.0.md),
+           migration instructions for the
+           deprecated [ReservoirStatusType:1.0.0 here](../Guides/MigrationGuides/M25.3/reference-data--ReservoirStatusType.1.0.0.md)
+
+   2. **Geophysics**<br>
+      1. New major version of the [SeismicFault.2.0.0](./work-product-component/SeismicFault.2.0.0.md) work-product-component schema added, superseding the previous [SeismicFault.1.3.0.](./work-product-component/SeismicFault.1.3.0.md) Detailed changes, including **breaking changes**, can be found in the [M25 Migration Guide](../Guides/MigrationGuides/M25.3/work-product-component--SeismicFault.1.3.0.md).
+      2. New [FileCollection.TGS.MDIO](./dataset/FileCollection.TGS.MDIO.1.0.0.md) dataset schema added. The dataset representation for optimized seismic access using the Multi-dimensional input-output (MDIO) framework.
+
+
+   3. **Reservoir**<br>
+        1. Revised [FaultInterpretation.1.3.0](./work-product-component/FaultInterpretation.1.3.0.md) schema by adding three new fault description properties:
+           * `FaultLength`
+           * `MaximumFaultStrikeSlip`
+           * `SurfaceArea`
+
+   4. **Geology Petrophysics**
+      1. Replaced and deprecated the below reference values from `SampleAnalysisType` and `SampleAnalysisSubFamily` reference value lists, removing the `%252D` encoding from the previous codes. The revised superseded codes are:
+         * `NonGas`
+         * `EDSMapping`
+         * `AmottHarvey`
+         * `AmottUSBM`
+      2. Deprecated the `Recombined` [SampleOriginType](./reference-data/SampleOriginType.1.0.0.md) reference value, superseded with a new  `Combined` reference value
+      3. Added a specialised **Activity Template** developed by the OSDU Forum to support the basic volume of shale calculation process using gamma ray measurements through the [VolumeOfShaleCalculation-GR.1](../OsduStandardRecords/ActivityTemplates/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR.1.md) Activity Template. A corresponding [WorkedExample](../Examples/WorkedExamples/OsduStandardActivityExamples/Subsurface.Geology-Petrophysics/VolumeOfShaleCalculation-GR_Example.1.json) record has also been included for reference and guidance.
+
+2. **Well**
+     1. **Well Equipment**<br>
+        Revised Codes and extended coverage for:
+        1. [reference-data--TubularSectionType](../Guides/MigrationGuides/M25.3/reference-data--TubularSectionType.1.0.0.md) with deprecations and new codes
+        2. [reference-data--TubularComponentType](../Guides/MigrationGuides/M25.3/reference-data--TubularComponentType.1.1.0.md) with deprecations and new codes
+        3. and upgrade resources in [reference-data--ReferenceValueUpgradeLookUp](../Guides/MigrationGuides/M25.3/reference-data--ReferenceValueUpgradeLookUp.2.0.0.md).
+
+3. **Generic**
+   1. **ProjectActivityStudyLifecycle**<br>
+     1. [master-data--ConnectedSourceDataJob:1.7.0](../Guides/MigrationGuides/M25.3/master-data--ConnectedSourceDataJob.1.6.0.md): Added the capability to record post-processing linkage to an external API that will perform the curation/processes related to DDMS. The new object array `data.ExternalProcesses[]` was added.
+     2. A new, fixed [reference-data--EdsExternalProcessType](./reference-data/EdsExternalProcessType.1.0.0.md) was added to control the process type `PostIngestion` or `PostNaturalization`.
+
+4. **New: Osdu Standard Records**
+   1. Added a [OsduStandardRecords](../OsduStandardRecords) level 1 folder and a [ActivityTemplates](../OsduStandardRecords/ActivityTemplates) level 2 folder to the OSDU Data Definitions GitLab structure to accommodate OSDU Standard records, such as Activity Templates. The [ActivityTemplates](../OsduStandardRecords/ActivityTemplates) folder is further organised using the `<Level 1>.<Level 2>` OSDU Domain hierarchy. For example, the `Subsurface.Geology-Petrophysics` subfolder contains specialised Activity Template records along with their accompanying documentation.
+   2. Created a new [OsduStandardActivityExamples](../Examples/WorkedExamples/OsduStandardActivityExamples) folder within the `WorkedExamples` directory. This folder is similarly classified using the `<Level 1>.<Level 2>` OSDU Domain hierarchy and contains worked examples accompanying the specialised Activity Templates.
+
+
+
+# Milestone M25.4 Tag v0.28.4
+
+Detailed report of changes _after_ [2025-01-17](./_ChangeReports/ChangeReport-2025-01-17.md).

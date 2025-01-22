@@ -216,6 +216,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ConnectedSourceDataJob.1.4.0](../master-data/ConnectedSourceDataJob.1.4.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.5.0](../master-data/ConnectedSourceDataJob.1.5.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.6.0](../master-data/ConnectedSourceDataJob.1.6.0.md) | allOf | one |  |
+| Included by | [ConnectedSourceDataJob.1.7.0](../master-data/ConnectedSourceDataJob.1.7.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.0.0](../master-data/ConnectedSourceRegistryEntry.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.1.0](../master-data/ConnectedSourceRegistryEntry.1.1.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.2.0](../master-data/ConnectedSourceRegistryEntry.1.2.0.md) | allOf | one |  |
@@ -282,6 +283,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [EarthModelInterpretation.1.0.0](../work-product-component/EarthModelInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [EarthModelInterpretation.1.1.0](../work-product-component/EarthModelInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [EarthModelInterpretation.1.2.0](../work-product-component/EarthModelInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [EdsExternalProcessType.1.0.0](../reference-data/EdsExternalProcessType.1.0.0.md) | allOf | one |  |
 | Included by | [EncodingFormatType.1.0.0](../reference-data/EncodingFormatType.1.0.0.md) | allOf | one |  |
 | Included by | [ETPDataspace.1.0.0](../dataset/ETPDataspace.1.0.0.md) | allOf | one |  |
 | Included by | [ETPDataspace.1.0.1](../dataset/ETPDataspace.1.0.1.md) | allOf | one |  |
@@ -301,6 +303,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [FaultInterpretation.1.1.0](../work-product-component/FaultInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [FaultInterpretation.1.2.0](../work-product-component/FaultInterpretation.1.2.0.md) | allOf | one |  |
+| Included by | [FaultInterpretation.1.3.0](../work-product-component/FaultInterpretation.1.3.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | allOf | one |  |
@@ -363,9 +366,11 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [FileCollection.Slb.OpenZGY.1.0.0](../dataset/FileCollection.Slb.OpenZGY.1.0.0.md) | allOf | one |  |
 | Included by | [FileCollection.Slb.OpenZGY.1.1.0](../dataset/FileCollection.Slb.OpenZGY.1.1.0.md) | allOf | one |  |
 | Included by | [FileCollection.Slb.OpenZGY.1.2.0](../dataset/FileCollection.Slb.OpenZGY.1.2.0.md) | allOf | one |  |
+| Included by | [FileCollection.TGS.MDIO.1.0.0](../dataset/FileCollection.TGS.MDIO.1.0.0.md) | allOf | one |  |
 | Included by | [FlowTest.1.0.0](../work-product-component/FlowTest.1.0.0.md) | allOf | one |  |
 | Included by | [FlowTestMeasurementType.1.0.0](../reference-data/FlowTestMeasurementType.1.0.0.md) | allOf | one |  |
 | Included by | [FlowTestType.1.0.0](../reference-data/FlowTestType.1.0.0.md) | allOf | one |  |
+| Included by | [FlowTestType.1.0.1](../reference-data/FlowTestType.1.0.1.md) | allOf | one |  |
 | Included by | [FluidAdditiveConcentrationType.1.0.0](../reference-data/FluidAdditiveConcentrationType.1.0.0.md) | allOf | one |  |
 | Included by | [FluidAdditiveConcUnitOfMeasure.1.0.0](../reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.md) | allOf | one |  |
 | Included by | [FluidAdditiveFormulationType.1.0.0](../reference-data/FluidAdditiveFormulationType.1.0.0.md) | allOf | one |  |
@@ -670,6 +675,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [Reservoir.1.0.0](../master-data/Reservoir.1.0.0.md) | allOf | one |  |
 | Included by | [Reservoir.1.1.0](../master-data/Reservoir.1.1.0.md) | allOf | one |  |
 | Included by | [Reservoir.1.2.0](../master-data/Reservoir.1.2.0.md) | allOf | one |  |
+| Included by | [Reservoir.2.0.0](../master-data/Reservoir.2.0.0.md) | allOf | one |  |
 | Included by | [ReservoirCompartmentInterpretation.1.0.0](../work-product-component/ReservoirCompartmentInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirCompartmentInterpretation.1.1.0](../work-product-component/ReservoirCompartmentInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [ReservoirCompartmentInterpretation.1.2.0](../work-product-component/ReservoirCompartmentInterpretation.1.2.0.md) | allOf | one |  |
@@ -678,14 +684,17 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [ReservoirEstimatedVolumes.1.0.0](../work-product-component/ReservoirEstimatedVolumes.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirEstimatedVolumes.1.1.0](../work-product-component/ReservoirEstimatedVolumes.1.1.0.md) | allOf | one |  |
 | Included by | [ReservoirEstimatedVolumeType.1.0.0](../reference-data/ReservoirEstimatedVolumeType.1.0.0.md) | allOf | one |  |
+| Included by | [ReservoirLifeCycleStatus.1.0.0](../reference-data/ReservoirLifeCycleStatus.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirModelScenario.1.0.0](../work-product-component/ReservoirModelScenario.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.0.0.0](../master-data/ReservoirSegment.0.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.1.0.0](../master-data/ReservoirSegment.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.1.1.0](../master-data/ReservoirSegment.1.1.0.md) | allOf | one |  |
 | Included by | [ReservoirSegment.1.2.0](../master-data/ReservoirSegment.1.2.0.md) | allOf | one |  |
+| Included by | [ReservoirSegment.2.0.0](../master-data/ReservoirSegment.2.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegmentType.1.0.0](../reference-data/ReservoirSegmentType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirSegmentType.1.0.1](../reference-data/ReservoirSegmentType.1.0.1.md) | allOf | one |  |
 | Included by | [ReservoirStatusType.1.0.0](../reference-data/ReservoirStatusType.1.0.0.md) | allOf | one |  |
+| Included by | [ReservoirStatusType.1.0.1](../reference-data/ReservoirStatusType.1.0.1.md) | allOf | one |  |
 | Included by | [ReservoirTrappingMechanismType.1.0.0](../reference-data/ReservoirTrappingMechanismType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirType.1.0.0](../reference-data/ReservoirType.1.0.0.md) | allOf | one |  |
 | Included by | [ReservoirType.1.0.1](../reference-data/ReservoirType.1.0.1.md) | allOf | one |  |
@@ -804,6 +813,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SeismicFault.1.1.0](../work-product-component/SeismicFault.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicFault.1.2.0](../work-product-component/SeismicFault.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicFault.1.3.0](../work-product-component/SeismicFault.1.3.0.md) | allOf | one |  |
+| Included by | [SeismicFault.2.0.0](../work-product-component/SeismicFault.2.0.0.md) | allOf | one |  |
 | Included by | [SeismicFaultType.1.0.0](../reference-data/SeismicFaultType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicFaultType.1.0.1](../reference-data/SeismicFaultType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicFieldTraceData.1.0.0](../work-product-component/SeismicFieldTraceData.1.0.0.md) | allOf | one |  |
@@ -846,6 +856,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [SeismicTraceData.1.5.0](../work-product-component/SeismicTraceData.1.5.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.5.1](../work-product-component/SeismicTraceData.1.5.1.md) | allOf | one |  |
 | Included by | [SeismicTraceDataDimensionalityType.1.0.0](../reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) | allOf | one |  |
+| Included by | [SeismicTraceDataDimensionalityType.1.0.1](../reference-data/SeismicTraceDataDimensionalityType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicTraceSortOrder.1.0.0](../reference-data/SeismicTraceSortOrder.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicWaveType.1.0.0](../reference-data/SeismicWaveType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicWaveType.1.0.1](../reference-data/SeismicWaveType.1.0.1.md) | allOf | one |  |
@@ -994,6 +1005,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [VoidageGroupInterpretation.1.1.0](../work-product-component/VoidageGroupInterpretation.1.1.0.md) | allOf | one |  |
 | Included by | [VoidageGroupInterpretation.1.2.0](../work-product-component/VoidageGroupInterpretation.1.2.0.md) | allOf | one |  |
 | Included by | [VolumeFlowMeasurementType.1.0.0](../reference-data/VolumeFlowMeasurementType.1.0.0.md) | allOf | one |  |
+| Included by | [VshCalculationModel.1.0.0](../reference-data/VshCalculationModel.1.0.0.md) | allOf | one |  |
 | Included by | [WeatherType.1.0.0](../reference-data/WeatherType.1.0.0.md) | allOf | one |  |
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |  |
 | Included by | [Well.1.1.0](../master-data/Well.1.1.0.md) | allOf | one |  |

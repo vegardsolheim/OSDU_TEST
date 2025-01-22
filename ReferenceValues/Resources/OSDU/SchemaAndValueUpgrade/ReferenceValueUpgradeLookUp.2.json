@@ -1928,6 +1928,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -2452,6 +2460,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -2477,6 +2493,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -3012,7 +3036,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
+      "osdu:wks:master-data--WellPlanningWellbore:1.3.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -3020,7 +3044,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--WellPlanningWellbore:1.3.0": [
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -3413,6 +3437,14 @@
         }
       ],
       "osdu:wks:work-product-component--FaultInterpretation:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -4389,6 +4421,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicFault:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -5713,6 +5753,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -6237,6 +6285,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -6262,6 +6318,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -6797,7 +6861,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
+      "osdu:wks:master-data--WellPlanningWellbore:1.3.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -6805,7 +6869,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--WellPlanningWellbore:1.3.0": [
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -7206,6 +7270,14 @@
         }
       ],
       "osdu:wks:work-product-component--FaultInterpretation:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -8182,6 +8254,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicFault:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -9277,6 +9357,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -9801,6 +9889,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
@@ -9826,6 +9922,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -10361,7 +10465,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
+      "osdu:wks:master-data--WellPlanningWellbore:1.3.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -10369,7 +10473,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--WellPlanningWellbore:1.3.0": [
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -10762,6 +10866,14 @@
         }
       ],
       "osdu:wks:work-product-component--FaultInterpretation:1.2.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -11738,6 +11850,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicFault:1.3.0": [
+        {
+          "Path": "data.GeoContexts[].GeoTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
         {
           "Path": "data.GeoContexts[].GeoTypeID",
           "SearchModeIDs": [
@@ -13029,6 +13149,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -13567,6 +13695,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
@@ -13592,6 +13728,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.SpatialLocation.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -14842,6 +14986,20 @@
         }
       ],
       "osdu:wks:work-product-component--FaultInterpretation:1.2.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -16598,6 +16756,20 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicFault:1.3.0": [
+        {
+          "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.SpatialArea.QuantitativeAccuracyBandID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
         {
           "Path": "data.SpatialPoint.QuantitativeAccuracyBandID",
           "SearchModeIDs": [
@@ -18117,6 +18289,152 @@
       ]
     }
   },
+  "ReservoirLifeCycleStatus": {
+    "Code": "ReservoirLifeCycleStatus",
+    "Description": "Reference value upgrade look-up table and usage references for ReservoirLifeCycleStatus.",
+    "IsComplexUpgrade": false,
+    "Name": "ReservoirLifeCycleStatus",
+    "UsingKinds": {
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.CurrentLifeCycleStatusID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.LifeCycleStatuses[].LifeCycleStatusID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
+        {
+          "Path": "data.CurrentLifeCycleStatusID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        },
+        {
+          "Path": "data.LifeCycleStatuses[].LifeCycleStatusID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          ]
+        }
+      ]
+    }
+  },
+  "ReservoirStatusType": {
+    "Code": "ReservoirStatusType",
+    "Description": "Reference value upgrade look-up table and usage references for ReservoirStatusType.",
+    "IsComplexUpgrade": true,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--ReservoirStatusType:Abandoned:": {
+        "MigrateToKind": "osdu:wks:reference-data--ReservoirLifeCycleStatus:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirLifeCycleStatus:Abandoned:"
+      },
+      "{{NAMESPACE}}:reference-data--ReservoirStatusType:Discovery:": {
+        "MigrateToKind": "osdu:wks:reference-data--ReservoirLifeCycleStatus:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirLifeCycleStatus:Appraising:"
+      },
+      "{{NAMESPACE}}:reference-data--ReservoirStatusType:FirstInjection:": {
+        "MigrateToKind": "osdu:wks:reference-data--ReservoirLifeCycleStatus:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirLifeCycleStatus:Developing.Producing:"
+      },
+      "{{NAMESPACE}}:reference-data--ReservoirStatusType:FirstProduction:": {
+        "MigrateToKind": "osdu:wks:reference-data--ReservoirLifeCycleStatus:",
+        "SupersededBy": "{{NAMESPACE}}:reference-data--ReservoirLifeCycleStatus:Developing.Producing:"
+      }
+    },
+    "Name": "ReservoirStatusType",
+    "UsingKinds": {
+      "osdu:wks:master-data--Reservoir:1.0.0": [
+        {
+          "Path": "data.Status[].StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.CurrentStatus.StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Reservoir:1.1.0": [
+        {
+          "Path": "data.Status[].StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.CurrentStatus.StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Reservoir:1.2.0": [
+        {
+          "Path": "data.Status[].StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.CurrentStatus.StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:1.0.0": [
+        {
+          "Path": "data.Status[].StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.CurrentStatus.StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:1.1.0": [
+        {
+          "Path": "data.Status[].StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.CurrentStatus.StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.Status[].StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+          ]
+        },
+        {
+          "Path": "data.CurrentStatus.StatusTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
   "ReservoirType": {
     "Code": "ReservoirType",
     "Description": "Reference value upgrade look-up table and usage references for ReservoirType.",
@@ -18145,6 +18463,14 @@
         }
       ],
       "osdu:wks:master-data--Reservoir:1.2.0": [
+        {
+          "Path": "data.ReservoirTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
         {
           "Path": "data.ReservoirTypeID",
           "SearchModeIDs": [
@@ -18619,6 +18945,14 @@
           ]
         }
       ],
+      "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:dataset--PhysicalMedia:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -18892,6 +19226,14 @@
         }
       ],
       "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -19411,6 +19753,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -19436,6 +19786,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -19971,7 +20329,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
+      "osdu:wks:master-data--WellPlanningWellbore:1.3.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -19979,7 +20337,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--WellPlanningWellbore:1.3.0": [
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -21227,6 +21585,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--EdsExternalProcessType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--EncodingFormatType:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -21348,6 +21714,14 @@
         }
       ],
       "osdu:wks:reference-data--FlowTestType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--FlowTestType:1.0.1": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -22731,6 +23105,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--ReservoirLifeCycleStatus:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--ReservoirSegmentType:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -22748,6 +23130,14 @@
         }
       ],
       "osdu:wks:reference-data--ReservoirStatusType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--ReservoirStatusType:1.0.1": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -23356,6 +23746,14 @@
         }
       ],
       "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -23972,6 +24370,14 @@
         }
       ],
       "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -24708,6 +25114,14 @@
         }
       ],
       "osdu:wks:work-product-component--FaultInterpretation:1.2.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -25684,6 +26098,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicFault:1.3.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
           "SearchModeIDs": [
@@ -26972,6 +27394,14 @@
           ]
         }
       ],
+      "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:dataset--PhysicalMedia:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -27245,6 +27675,14 @@
         }
       ],
       "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -27764,6 +28202,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -27789,6 +28235,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -29580,6 +30034,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--EdsExternalProcessType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--EncodingFormatType:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -29701,6 +30163,14 @@
         }
       ],
       "osdu:wks:reference-data--FlowTestType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--FlowTestType:1.0.1": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -31084,6 +31554,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--ReservoirLifeCycleStatus:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--ReservoirSegmentType:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -31101,6 +31579,14 @@
         }
       ],
       "osdu:wks:reference-data--ReservoirStatusType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--ReservoirStatusType:1.0.1": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -31709,6 +32195,14 @@
         }
       ],
       "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -32325,6 +32819,14 @@
         }
       ],
       "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -33061,6 +33563,14 @@
         }
       ],
       "osdu:wks:work-product-component--FaultInterpretation:1.2.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -34037,6 +34547,14 @@
         }
       ],
       "osdu:wks:work-product-component--SeismicFault:1.3.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
           "SearchModeIDs": [
@@ -35316,6 +35834,14 @@
           ]
         }
       ],
+      "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:dataset--PhysicalMedia:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -35589,6 +36115,14 @@
         }
       ],
       "osdu:wks:master-data--ConnectedSourceDataJob:1.6.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -36108,6 +36642,14 @@
           ]
         }
       ],
+      "osdu:wks:master-data--Reservoir:2.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:master-data--ReservoirSegment:0.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -36133,6 +36675,14 @@
         }
       ],
       "osdu:wks:master-data--ReservoirSegment:1.2.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--ReservoirSegment:2.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -36668,7 +37218,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
+      "osdu:wks:master-data--WellPlanningWellbore:1.3.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -36676,7 +37226,7 @@
           ]
         }
       ],
-      "osdu:wks:master-data--WellPlanningWellbore:1.3.0": [
+      "osdu:wks:master-data--WellPressureTestAcquisitionJob:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -37924,6 +38474,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--EdsExternalProcessType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--EncodingFormatType:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -38045,6 +38603,14 @@
         }
       ],
       "osdu:wks:reference-data--FlowTestType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--FlowTestType:1.0.1": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -39428,6 +39994,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--ReservoirLifeCycleStatus:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--ReservoirSegmentType:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -39445,6 +40019,14 @@
         }
       ],
       "osdu:wks:reference-data--ReservoirStatusType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--ReservoirStatusType:1.0.1": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -40053,6 +40635,14 @@
         }
       ],
       "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -40669,6 +41259,14 @@
         }
       ],
       "osdu:wks:reference-data--VolumeFlowMeasurementType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--VshCalculationModel:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -41405,6 +42003,14 @@
         }
       ],
       "osdu:wks:work-product-component--FaultInterpretation:1.2.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--FaultInterpretation:1.3.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
@@ -42388,6 +42994,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--SeismicFieldTraceData:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
@@ -43198,13 +43812,55 @@
       ]
     }
   },
+  "SampleAnalysisSubFamily": {
+    "Code": "SampleAnalysisSubFamily",
+    "Description": "Reference value upgrade look-up table and usage references for SampleAnalysisSubFamily.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DHarvey:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottHarvey:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Amott%252DUSBM:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:AmottUSBM:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDS%252DMapping:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:EDSMapping:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:Non%252DGas:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisSubFamily:NonGas:"
+      }
+    },
+    "Name": "SampleAnalysisSubFamily",
+    "UsingKinds": {
+      "osdu:wks:reference-data--SampleAnalysisType:1.0.0": [
+        {
+          "Path": "data.SubFamilyID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
   "SampleAnalysisType": {
     "Code": "SampleAnalysisType",
     "Description": "Reference value upgrade look-up table and usage references for SampleAnalysisType.",
     "IsComplexUpgrade": false,
     "LookUp": {
+      "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDS%252DMapping:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:ElementalComposition.EDSMapping:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.Non%252DGas:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Isotope.NonGas:"
+      },
       "{{NAMESPACE}}:reference-data--SampleAnalysisType:Stratigraphy.CoreDescription:": {
         "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:CoreDescription:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DHarvey:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.AmottHarvey:"
+      },
+      "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.Amott%252DUSBM:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleAnalysisType:Wettability.AmottUSBM:"
       }
     },
     "Name": "SampleAnalysisType",
@@ -43289,6 +43945,35 @@
       "osdu:wks:work-product-component--RockSampleAnalysis:1.3.0": [
         {
           "Path": "data.SampleOrientationID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
+  "SampleOriginType": {
+    "Code": "SampleOriginType",
+    "Description": "Reference value upgrade look-up table and usage references for SampleOriginType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--SampleOriginType:Recombined:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--SampleOriginType:Combined:"
+      }
+    },
+    "Name": "SampleOriginType",
+    "UsingKinds": {
+      "osdu:wks:master-data--Sample:2.0.0": [
+        {
+          "Path": "data.SampleOriginTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--Sample:2.1.0": [
+        {
+          "Path": "data.SampleOriginTypeID",
           "SearchModeIDs": [
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
           ]
@@ -43751,6 +44436,14 @@
           ]
         }
       ],
+      "osdu:wks:work-product-component--SeismicFault:2.0.0": [
+        {
+          "Path": "data.SeismicPickingTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
         {
           "Path": "data.SeismicPickingTypeID",
@@ -44049,6 +44742,767 @@
       "osdu:wks:work-product-component--TubularAssembly:1.3.0": [
         {
           "Path": "data.ActivityTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
+  "TubularComponentType": {
+    "Code": "TubularComponentType",
+    "Description": "Reference value upgrade look-up table and usage references for TubularComponentType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--TubularComponentType:AdjustableUnion:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.AU:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Anchor-Catcher:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.AC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:AnchorSealAssembly:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.ASA:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:AnnularDumpValve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.ADV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:AnnularIsolationValve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.AIV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:AnnularSafetyValvePacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.ASVP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:AnnulusBarrier:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.AB:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:BackFlowValve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.BFV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:BackPressureValve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.BPV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:BallShearSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.BSS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:BlankingSleeve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.BLS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:BlastJoints:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.BJ:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:BlindPipe:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.BLP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:BollWeevil:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:HGR.BOLW:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:BottomHoleSpring:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.BHS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:BridgePlug:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.BRP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:BullNose:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:BIT.BN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:BullPlug:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.BUP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:BurstDisc:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.BD:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Casing:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.CAS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CasingCollar:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.CC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CasingExternalPacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.CEP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CasingHeadHousing:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.CHHS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CasingMLSHanger:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.MLSHA:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CasingMLSRunningTool:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.MLSRT:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CasingPatch:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.CPTCH:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CasingScraper:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:SRP.SRP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CasingSealbore:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.CSB:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CasingSwivel:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.CSW:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CementRetainer:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.RET:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CementStageTool:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.CST:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ChemicalInjectionValve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.CIV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ChokeSleeve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.CS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CirculatingSleeve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.CSL:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CirculatingString:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.CS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CollarLatch:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.CL:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CommunicationCoupling:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.CC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Conductor.StovePipe:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.COSP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Connector.Collar.Coupling:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.CONCO:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ControlLineAnchor:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.CLA:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CrossoverDiameterChangeDown:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.XOD:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CrossoverDiameterChangeUp:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.XOU:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:CrossoverThreadChange:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.XOT:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:DebraSealPacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.DSP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:DebrisSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:BS.DS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Deflector:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.DEF:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:DisappointmentPlug:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.DSPG:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:DragSpring:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.DSP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:DrillableBridgePlug:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.DBP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:DualPackOffTubingHanger:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:HGR.DPOTH:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:DualPacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.DPK:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:DualTubing:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:HGR.DUAL:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:DualTubingHanger:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.DTH:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ESPPacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:ESP.ESP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:EntryGuide_HalfMuleShoe:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.EGMS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:EqualisingSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.EQSU:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ExitSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.EXSU:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ExpandableSolidCasing:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.ESC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ExpansionJoint:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.EJ:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ExpansionJointWithNipple:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.EJN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Extenda:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PBR.EXT:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ExtendedNeck:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:HGR.EXTN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ExternalCasingPatch:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.CASE:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ExtraLongTubingSealReceptacle:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PBR.ELTSR:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:FilterUnit:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.FU:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:FlagJoint:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:FISH.FJ:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:FlexLockTubingHanger:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:HGR.FLTH:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:FloatCollar:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:FCL.FCL:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:FlowCoupling:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.FC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:FlutedCentralizer:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.FLC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:FracPlug:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.FP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:GasAnchor:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.GA:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:GasAnchorAdapterSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.GAAS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:GasAnchorBullPlug:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.GABP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:GaugeCarrier:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.GC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:GravelPackExtension:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.GPE:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:GravelPackSealbore:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.GPS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:GravelPacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.GP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:GravelpackO-RingSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.GPOS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:GuideString:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.GS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:GunBullNose:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.GBN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:GunRelease:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.TGR:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:HoledCasing:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.HC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:HotOilCirculatingString:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.HOCS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:HydraulicPacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:IWT.HYD:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:IndicatingSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.IS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:InflatablePacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.INFP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:InjectThroughPacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.INJP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:IsolationValve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.IV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:KillValve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.KV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:KnockOutIsolationValve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.KOIV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LandingCollar:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LateralWindow:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LW:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Launcher:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LA:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerBallCatcherSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LBCS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerBullnose:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LBULL:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerCollar:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LIC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerDrop-offTool:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LDOT:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerFlapperValve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LFLV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerFunnel:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LFUN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerHanger-NippleSub-Assy:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LHNSA:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerHanger:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LH:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerHangerPacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.LHP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerNonReturnValve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LNRV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerOvershot:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LO:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerPacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.LPK:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerPlugBushingHolder:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LPBH:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerReversePlugCutter:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LRPC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerSettingSleeve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LSSL:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerShearSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LSS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerSlottedTelltale:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LTTS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerSwivel:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LSW:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerTieBackPacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.LTBP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerTieBackSeal:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LTBS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerTiebackReceptacle:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LTR:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerTiebackSealAssembly:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LTSA:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerTiebackSleeve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LTS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerWWS:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LWWS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerWWSTelltale:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LTTW:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LinerX-OBushing:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.LXB:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Loc-AnchSealNippleBxP:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.LASN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LocatorSealAssy-w-wo-HMS:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.LSAS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LockSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.LS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:LubricatingValve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.LUBV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:MandrelInsert:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:HGR.MDRLI:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:MechanicalPacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.MCH:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:MilledWindow:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.MWI:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:MilloutExtension:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.ME:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:MiragePlug:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.MP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:MonoLockPlug:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.MOLKP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Mud-LineTubingHanger:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:HGR.MLTH:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:MudLineSuspensionCap:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.MLSCAP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:MuleShoe:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.MS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:NoGoNipple:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.NGN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:On-OffTool:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.OOT:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:OpenHolePacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.OHPK:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:OrientingSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:BS.OS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PBRFemale:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PBR.PBRF:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PBRTraveller:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PBR.PBRT:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PBRWithSealStem:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PBR.PBRS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PTSChamber:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.PTSC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PackOffTubingHanger:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:HGR.POTH:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Packer:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.PKR:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ParallelStringCatcher:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.PSC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PerforatedJoints:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.PJ:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PerforatedNipple-w-Straddle:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.PEN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PerforatingGun:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.PER:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PermanentDownholeSensor:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.PDS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PermanentPacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.PERM:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Plug:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.PLG:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PlungerLift:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.PLI:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PolishedBoreReceptacles:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PBR.PBR:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Pop-OutPlug:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.POP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PortedSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:BS.PS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ProfileNipple:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.PN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PunchCommunicationNipple:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.PUN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PupJoint:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.PPJ:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:PupJointWithCentralizer:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.PJC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:RatchLatch:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.RL:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:RatchetingMuleShoe:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.RMS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Re-entryGuide:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.RG:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:RetrievablePacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.RPK:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:RunningTool:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.RT:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SSSV-Nipple:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.SSSVN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SealAssembly:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.SA:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SealboreExtension:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.SE:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SeatingNipple:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.SEN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SelectionNipple:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.SN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:ShearOutSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.SOS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SlidingSideDoor:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.SSDO:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SlidingSleeve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:BS.SS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SlipAndSeal:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:HGR.SAS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SlottedCasing:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.SC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SnapLatch:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.SNL:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Spacer:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.SP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SpacerSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.SPS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Split:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:HGR.SPLT:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SqueezePacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.SQZ:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:StageCollar:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.STC:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SteamSub:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:IBS.STS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:StimGun:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.STMGUN:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:StraddlePacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PCP.STR:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SubsurfaceSafetyValveDummy:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.SSSVD:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:SwellingPacker:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:PKR.SWL:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:TCPReleaseSub-WETEA:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.TCPRS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:TailEnd-ForPipe-w-wo-Shoe:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.TE:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:TailJoint:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:CAS.TJ:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Tripping-PackingNipple:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.TPNI:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:TubingConveyedPerforatingGun:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.TCP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:TubingDrain:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.TDR:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:TubingHanger-BowlWeevil:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:HGR.THBW:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:TubingHanger:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:HGR.TH:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:TubingHangerTension:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:HGR.THT:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:TubingSwivel:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.TSWVL:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:TwoWayCheckValve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.TWCV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Unknown:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:UNK.UNK:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:WearSleeve:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.WS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:WellboreEquipment:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.WBEQP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Whipstock:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:BS.WHP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:WirelineGeneralEquipment:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.GEQP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:WirelineNipple:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.WINI:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:WirelinePlugs:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.WLPL:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:WirelineRe-entry:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.WR:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:WirelineRetrievableBridgePlug:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.WRBP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:WirelineSCSSSV-Nipple:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:SSSV.WRSCSV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:WirelineSSSV-Nipple:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:SSSV.WRSSSV:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularComponentType:Y-Tool:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularComponentType:WBEQP.YT:"
+      }
+    },
+    "Name": "TubularComponentType",
+    "UsingKinds": {
+      "osdu:wks:master-data--TubularComponent:2.0.0": [
+        {
+          "Path": "data.TubularComponentTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.1.0": [
+        {
+          "Path": "data.TubularComponentTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.2.0": [
+        {
+          "Path": "data.TubularComponentTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--TubularComponent:1.0.0": [
+        {
+          "Path": "data.TubularComponentTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--TubularComponent:1.1.0": [
+        {
+          "Path": "data.TubularComponentTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--TubularComponent:1.2.0": [
+        {
+          "Path": "data.TubularComponentTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--TubularComponent:1.3.0": [
+        {
+          "Path": "data.TubularComponentTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
+  "TubularSectionType": {
+    "Code": "TubularSectionType",
+    "Description": "Reference value upgrade look-up table and usage references for TubularSectionType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:CAS:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularSectionType:CasingScraper:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:PBR:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularSectionType:FloatCollar:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:SRP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:FCL:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:PKR:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularSectionType:PolishedBoreReceptacles:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:HGR:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularSectionType:Unknown:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:WBEQP:"
+      },
+      "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:UNK:"
+      }
+    },
+    "Name": "TubularSectionType",
+    "UsingKinds": {
+      "osdu:wks:master-data--TubularComponent:2.0.0": [
+        {
+          "Path": "data.SectionTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.1.0": [
+        {
+          "Path": "data.SectionTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:master-data--TubularComponent:2.2.0": [
+        {
+          "Path": "data.SectionTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--TubularComponentType:1.1.0": [
+        {
+          "Path": "data.SectionTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--TubularComponent:1.3.0": [
+        {
+          "Path": "data.SectionTypeID",
           "SearchModeIDs": [
             "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
           ]

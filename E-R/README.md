@@ -69,7 +69,7 @@ Total number of schemas in this group-type: 85
 * [AbstractFileCollection.1.0.1](abstract/AbstractFileCollection.1.0.1.md) &mdash; _The schema fragment representing file collections._
 * [AbstractFileSourceInfo.1.0.1](abstract/AbstractFileSourceInfo.1.0.1.md) &mdash; _A schema fragment to describe file source information._
 * [AbstractFluidAdditive.1.0.0](abstract/AbstractFluidAdditive.1.0.0.md) &mdash; _Properties of an additive mixed into a Drilling, Stimulation or other type of Wellbore Fluid._
-* [AbstractGenericReservoirUnit.1.1.0](abstract/AbstractGenericReservoirUnit.1.1.0.md) &mdash; _This abstract entity gathers all the properties universally required to describe any kind of reservoir - at any level considered (Reservoir, Reservoir Segment,….)_
+* [AbstractGenericReservoirUnit.2.0.0](abstract/AbstractGenericReservoirUnit.2.0.0.md) &mdash; _This abstract entity gathers all the properties universally required to describe any kind of reservoir - at multiple levels of granularity (e.g. Reservoir or Reservoir Segment)._
 * [AbstractGeoBasinContext.1.0.0](abstract/AbstractGeoBasinContext.1.0.0.md) &mdash; _A single, typed basin entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
 * [AbstractGeoContext.1.0.0](abstract/AbstractGeoContext.1.0.0.md) &mdash; _A geographic context to an entity. It can be either a reference to a GeoPoliticalEntity, Basin, Field, Play or Prospect._
 * [AbstractGeoFieldContext.1.0.0](abstract/AbstractGeoFieldContext.1.0.0.md) &mdash; _A single, typed field entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
@@ -153,7 +153,7 @@ Total number of schemas in this group-type: 1
 
 ## "dataset" Group-Type Schemas
 
-Total number of schemas in this group-type: 26
+Total number of schemas in this group-type: 27
 
 &rarr; [Usage Guide documentation for group type `dataset`, Chapter 2.3 Dataset](../Guides/Chapters/02-GroupType.md#23-dataset)
 
@@ -182,6 +182,7 @@ Total number of schemas in this group-type: 26
 * [FileCollection.SEGD.1.2.0](dataset/FileCollection.SEGD.1.2.0.md) &mdash; _A generic representation for  SEGD dataset represented as set of files, e.g. representing original tape reels._
 * [FileCollection.SEGY.1.3.0](dataset/FileCollection.SEGY.1.3.0.md) &mdash; _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._
 * [FileCollection.Slb.OpenZGY.1.2.0](dataset/FileCollection.Slb.OpenZGY.1.2.0.md) &mdash; _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._
+* [FileCollection.TGS.MDIO.1.0.0](dataset/FileCollection.TGS.MDIO.1.0.0.md) &mdash; _The dataset representation for optimized seismic access using the (Multi-dimensional input-output) framework._
 * [PhysicalMedia.1.0.1](dataset/PhysicalMedia.1.0.1.md) &mdash; _A dataset record representing physical (non-digital) media, for example tape reels, tape cassettes, paper hard copies, prints, which are located in some warehouse represented by a StorageFacility._
 
 ---
@@ -222,7 +223,7 @@ Total number of schemas in this group-type: 70
 * [CasingDesign.1.2.0](master-data/CasingDesign.1.2.0.md) &mdash; _The design of the Casing in a wellbore_
 * [CollaborationProject.1.0.0](master-data/CollaborationProject.1.0.0.md) &mdash; _The context for a collaboration project, a multi-user collaboration space, also known as "system of engagement" with references to data in the "system of record"._
 * [ColumnBasedTableTemplate.1.0.0](master-data/ColumnBasedTableTemplate.1.0.0.md) &mdash; _An instance of a ColumnBasedTableTemplate provides a re-usable set of column definitions, or column meta data, which column based table records may selectively refer to. The references is established via the ColumnName in the Columns[] array. The ColumnBasedTableTemplate can be used with all (typically work-product-component) types, which include AbstractColumnBasedTable  or the generic work-product-component--ColumnBasedTable itself._
-* [ConnectedSourceDataJob.1.6.0](master-data/ConnectedSourceDataJob.1.6.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
+* [ConnectedSourceDataJob.1.7.0](master-data/ConnectedSourceDataJob.1.7.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
 * [ConnectedSourceRegistryEntry.1.4.0](master-data/ConnectedSourceRegistryEntry.1.4.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [Coring.1.1.0](master-data/Coring.1.1.0.md) &mdash; _The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling._
 * [EvaluationPlan.1.1.0](master-data/EvaluationPlan.1.1.0.md) &mdash; _A planned evaluation on a drilling operation_
@@ -243,8 +244,8 @@ Total number of schemas in this group-type: 70
 * [Play.1.1.0](master-data/Play.1.1.0.md) &mdash; _A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics._
 * [Prospect.1.1.0](master-data/Prospect.1.1.0.md) &mdash; _A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location.._
 * [ReferenceLevel.1.1.0](master-data/ReferenceLevel.1.1.0.md) &mdash; _A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._
-* [Reservoir.1.2.0](master-data/Reservoir.1.2.0.md) &mdash; _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
-* [ReservoirSegment.1.2.0](master-data/ReservoirSegment.1.2.0.md) &mdash; _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.A comprehensive set of Segments can be built with a PersistedCollection._
+* [Reservoir.2.0.0](master-data/Reservoir.2.0.0.md) &mdash; _A reservoir is a subsurface rock formation which 1) is a volume of porous and permeable rock and 2) contains an individual and separate natural accumulation of moveable fluids that are confined by impermeable rock formations. Fluids may be produced from a reservoir and injected into a reservoir for increased recovery, storage or disposal._
+* [ReservoirSegment.2.0.0](master-data/ReservoirSegment.2.0.0.md) &mdash; _A reservoir segment is an earth volume within a reservoir (e.g., reservoir zone, reservoir pattern, subsidence bowl, drainage region of one or more wells, etc.). Each reservoir segment is a unique and spatially non-overlapping part of a reservoir.A comprehensive set of Segments can be built with a PersistedCollection._
 * [Rig.1.2.0](master-data/Rig.1.2.0.md) &mdash; _Definition of a drilling rig._
 * [RigUtilization.1.1.0](master-data/RigUtilization.1.1.0.md) &mdash; _The utilization of a rig during the drilling phase of a section_
 * [Risk.1.2.0](master-data/Risk.1.2.0.md) &mdash; _The exposure to the possibility of loss, injury, or other adverse or unwelcome circumstance; a chance or situation involving such a possibility. For example, the possible loss, injury, or other adverse or unwelcome circumstance encountered during the run of a drilling program or a single drilling string run._
@@ -285,7 +286,7 @@ Total number of schemas in this group-type: 70
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 462
+Total number of schemas in this group-type: 465
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -412,6 +413,7 @@ Total number of schemas in this group-type: 462
 * [DrillingActivityClassType.1.0.0](reference-data/DrillingActivityClassType.1.0.0.md) &mdash; _The type of drilling activity classes_
 * [DrillingReasonType.1.0.0](reference-data/DrillingReasonType.1.0.0.md) &mdash; _Used to describe the type of drilling reasons._
 * [DurationContext.1.0.0](reference-data/DurationContext.1.0.0.md) &mdash; _The explicit duration of activity within a nominal reporting period._
+* [EdsExternalProcessType.1.0.0](reference-data/EdsExternalProcessType.1.0.0.md) &mdash; _Type of processing applied by external data source ingestion system._
 * [EncodingFormatType.1.0.0](reference-data/EncodingFormatType.1.0.0.md) &mdash; _Used to describe the type of encoding formats._
 * [ExistenceKind.1.0.0](reference-data/ExistenceKind.1.0.0.md) &mdash; _ExistenceKind describes at which stage the instance is in the cradle-to-grave span of its existence. Typical values are: "Proposed", "Planned", "Active", "Inactive", "Marked for Disposal"._
 * [ExternalCatalogNamespace.1.0.0](reference-data/ExternalCatalogNamespace.1.0.0.md) &mdash; _A namespace for a group of catalog records. This is used in conjunction with external catalogs to group records of a particular kind belonging together to achieve unique code and name look-ups._
@@ -426,7 +428,7 @@ Total number of schemas in this group-type: 462
 * [FaultThrowType.1.0.0](reference-data/FaultThrowType.1.0.0.md) &mdash; _Classification of the fault throw type, e.g. reverse, normal etc._
 * [FeatureType.1.0.0](reference-data/FeatureType.1.0.0.md) &mdash; _Used to describe the type of features._
 * [FlowTestMeasurementType.1.0.0](reference-data/FlowTestMeasurementType.1.0.0.md) &mdash; _The kinds of quantities recorded for an instance of a flow test record._
-* [FlowTestType.1.0.0](reference-data/FlowTestType.1.0.0.md) &mdash; _The method used to produce an instance of a flow test record_
+* [FlowTestType.1.0.1](reference-data/FlowTestType.1.0.1.md) &mdash; _A test of flow rate, pressure and fluids to determine the capability of a well._ **(PPDM governed)**
 * [FluidAdditiveConcentrationType.1.0.0](reference-data/FluidAdditiveConcentrationType.1.0.0.md) &mdash; _Fluid Additive Concentration Type - Percentage concentration of additive in fluid and basis for that percentage representation._
 * [FluidAdditiveConcUnitOfMeasure.1.0.0](reference-data/FluidAdditiveConcUnitOfMeasure.1.0.0.md) &mdash; _Fluid Additive Concentration Unit of Measure - Unit of measurement for the selected Additive concentration._
 * [FluidAdditiveFormulationType.1.0.0](reference-data/FluidAdditiveFormulationType.1.0.0.md) &mdash; _Fluid Additive Formulation Type - Whether wet or dry._
@@ -573,8 +575,9 @@ Total number of schemas in this group-type: 462
 * [ReservoirDriveMechanismType.1.0.0](reference-data/ReservoirDriveMechanismType.1.0.0.md) &mdash; _A reservoir drive mechanism refers to the energy source that helps displace hydrocarbons from a subsurface reservoir and push them toward the production well. The drive mechanism is crucial for designing effective reservoir management strategies and optimizing hydrocarbon recovery._
 * [ReservoirEstimatedVolumePropertyType.1.0.0](reference-data/ReservoirEstimatedVolumePropertyType.1.0.0.md) &mdash; _The list of estimated in-place or technical recoverable volume property types. Used by ReservoirEstimatedVolume._
 * [ReservoirEstimatedVolumeType.1.0.0](reference-data/ReservoirEstimatedVolumeType.1.0.0.md) &mdash; _The discriminator type to scope work-product-component--ReservoirEstimatedVolumes to either in-place or technical recoverable volume._
+* [ReservoirLifeCycleStatus.1.0.0](reference-data/ReservoirLifeCycleStatus.1.0.0.md) &mdash; _The Life Cycle Status of the Reservoir or ReservoirSegment, a concept which is typically chronological._
 * [ReservoirSegmentType.1.0.1](reference-data/ReservoirSegmentType.1.0.1.md) &mdash; _~~DEPRECATED: No longer recommended for use due to a mixture of concepts. Superseded by a free-text property on master-data--ReservoirSegment. Previously: List of brief reservoir segment description. such as intent/purpose/use~~_
-* [ReservoirStatusType.1.0.0](reference-data/ReservoirStatusType.1.0.0.md) &mdash; _List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection)._
+* [ReservoirStatusType.1.0.1](reference-data/ReservoirStatusType.1.0.1.md) &mdash; _~~DEPRECATED: Use ReservoirLifeCycleStatus and IsActiveCondition property instead; List of reservoir status values, describing past and current state of the reservoir entity (Active / Abandoned / First Production / Discovery / First Injection).~~_
 * [ReservoirTrappingMechanismType.1.0.0](reference-data/ReservoirTrappingMechanismType.1.0.0.md) &mdash; _A reservoir trapping mechanism refers to the geological processes and conditions that lead to the retention of hydrocarbons (oil and gas) within a subsurface reservoir. The presence of an effective trapping mechanism enhances the chances of discovering and exploiting economically viable hydrocarbon reserves._
 * [ReservoirType.1.0.1](reference-data/ReservoirType.1.0.1.md) &mdash; _A general kind of reservoir based on the business or technical requirement._ **(PPDM governed)**
 * [ResourceCurationStatus.1.0.0](reference-data/ResourceCurationStatus.1.0.0.md) &mdash; _Used to describe the resource curation statuses._
@@ -632,7 +635,7 @@ Total number of schemas in this group-type: 462
 * [SeismicProcessingStageType.1.0.1](reference-data/SeismicProcessingStageType.1.0.1.md) &mdash; _A set of activities in a workflow for processing seismic data in preparation for interpretation._ **(PPDM governed)**
 * [SeismicReceiverType.1.0.0](reference-data/SeismicReceiverType.1.0.0.md) &mdash; _A catalog member defining a receiver type in seismic data acquisition._
 * [SeismicStackingType.1.0.0](reference-data/SeismicStackingType.1.0.0.md) &mdash; _Class of trace stacking state - the dimension stacked along, like partial (offset), full, angle, azimuth.  May be qualified with range indicator such as Near, Mid, Far._
-* [SeismicTraceDataDimensionalityType.1.0.0](reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) &mdash; _The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D._
+* [SeismicTraceDataDimensionalityType.1.0.1](reference-data/SeismicTraceDataDimensionalityType.1.0.1.md) &mdash; _The dimensionality of Seismic trace data sets, represent reflections of seismic waves from subsurface layers. They come in different values based on the data acquired and its representation._ **(PPDM governed)**
 * [SeismicTraceSortOrder.1.0.0](reference-data/SeismicTraceSortOrder.1.0.0.md) &mdash; _The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset._
 * [SeismicWaveType.1.0.1](reference-data/SeismicWaveType.1.0.1.md) &mdash; _The kind of elastic wave resulting from a seismic energy impulse._ **(PPDM governed)**
 * [SequenceStratigraphicSchemaType.1.0.0](reference-data/SequenceStratigraphicSchemaType.1.0.0.md) &mdash; _Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is set to Chronostratigraphic_
@@ -697,6 +700,7 @@ Total number of schemas in this group-type: 462
 * [VerticalMeasurementSource.1.0.0](reference-data/VerticalMeasurementSource.1.0.0.md) &mdash; _Used to describe the type of vertical measurement sources._
 * [VerticalMeasurementType.1.0.2](reference-data/VerticalMeasurementType.1.0.2.md) &mdash; _A horizontal plane of reference for well depth and elevation measurements._ **(PPDM governed)**
 * [VolumeFlowMeasurementType.1.0.0](reference-data/VolumeFlowMeasurementType.1.0.0.md) &mdash; _The direction of flow into, or out of the entity to which a production value recorded is associatedORHAL : "This table is used to store information for the types of volumes flow . Ex. Open Inventory , Closing Inventory, Production, Injection Disposition."_
+* [VshCalculationModel.1.0.0](reference-data/VshCalculationModel.1.0.0.md) &mdash; _The volume of shale (Vsh) calculation models used to derive a Vsh output from gamma-ray (GR) measurements._
 * [WeatherType.1.0.0](reference-data/WeatherType.1.0.0.md) &mdash; _Type of weather observed during the operations reporting period_
 * [WellActivityPhaseType.1.0.0](reference-data/WellActivityPhaseType.1.0.0.md) &mdash; _Key milestones in a well activity program, usually based on the major sections of the well or non well-related work_
 * [WellActivityProgramType.1.0.0](reference-data/WellActivityProgramType.1.0.0.md) &mdash; _Type of well activity program. Can be "Primary" or "Contingency"_
@@ -781,7 +785,7 @@ Total number of schemas in this group-type: 79
 * [Document.1.3.0](work-product-component/Document.1.3.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [DowntimeEvent.1.0.0](work-product-component/DowntimeEvent.1.0.0.md) &mdash; _A downtime event is an event that spans a discrete period that negatively affects the production or processing of hydrocarbon products (e.g. produced oil, processed diesel, etc.) at different levels of the operations (e.g. well, facility, operating unit). The event  information includes a descriptions of the event, why it occurred, etc., and free format comments that further expand on the incident. An associated record recording deferred volumes due to the event may also exist referencing this event._
 * [EarthModelInterpretation.1.2.0](work-product-component/EarthModelInterpretation.1.2.0.md) &mdash; _A single, consistent interpretation of an entire earth model._
-* [FaultInterpretation.1.2.0](work-product-component/FaultInterpretation.1.2.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
+* [FaultInterpretation.1.3.0](work-product-component/FaultInterpretation.1.3.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
 * [FaultSystem.1.4.1](work-product-component/FaultSystem.1.4.1.md) &mdash; _~~DEPRECATED: use the SeismicFault or GenericRepresentation WPCs instead. These are representations of an individual fault. The grouping of individual faults can be achieved through the UnsealedSurfaceFramework or Persisted Collection WPCs. ~~A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.~~~~_
 * [FlowTest.1.0.0](work-product-component/FlowTest.1.0.0.md) &mdash; _A flow measurement captured for a discrete period using a test measurement vessel or other measurement device (well test separator, wellhead MPFM, etc.) to obtain individual flow rates. During the testing period pressure, temperature, and fluid samples may be obtained so that an estimated 24-hour flow rate at standard conditions can be calculated. This theoretical volume will typically be used for hydrocarbon allocation and well surveillance purposes._
 * [FluidBoundaryInterpretation.1.2.0](work-product-component/FluidBoundaryInterpretation.1.2.0.md) &mdash; _FluidBoundary information  associated to Fluid boundary-related objects  (planes, triangulated surfaces)_
@@ -823,7 +827,7 @@ Total number of schemas in this group-type: 79
 * [SealedVolumeFramework.1.2.0](work-product-component/SealedVolumeFramework.1.2.0.md) &mdash; _Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SeismicAcquisitionDocuments.1.1.0](work-product-component/SeismicAcquisitionDocuments.1.1.0.md) &mdash; _Files produced during the course of Seismic Acquisition, including observer logs, source and receiver information tables, and unprocessed navigation._
 * [SeismicBinGrid.1.3.0](work-product-component/SeismicBinGrid.1.3.0.md) &mdash; _A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid._
-* [SeismicFault.1.3.0](work-product-component/SeismicFault.1.3.0.md) &mdash; _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._
+* [SeismicFault.2.0.0](work-product-component/SeismicFault.2.0.0.md) &mdash; _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._
 * [SeismicFieldTraceData.1.1.0](work-product-component/SeismicFieldTraceData.1.1.0.md) &mdash; _A logical dataset containing seismic traces. The traces are the original recordings, prior to processing._
 * [SeismicHorizon.2.0.0](work-product-component/SeismicHorizon.2.0.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project. This is specialisation of GenericRepresentation._
 * [SeismicLineGeometry.1.2.0](work-product-component/SeismicLineGeometry.1.2.0.md) &mdash; _The 2D processing geometry of a 2D seismic line.  This is not the navigation (acquisition surface geometry). The fully sampled geometry is contained in the work product component's file.  This shows the relationship between CMP, X, Y, and station label. The ends and bends version for mapping purposes is in the work product component's spatial area.  The Name universal property is essential for describing the Line Name._

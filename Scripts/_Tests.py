@@ -22,6 +22,7 @@ from Scripts.CommunityRepo import MilestoneSyncRepo
 from Scripts.PreferredSchemaVersion import PreferredSchemaVersion
 from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
 
+
 class SchemaUtilityUnitTest(unittest.TestCase):
 
     @staticmethod
@@ -121,9 +122,9 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         self.assertFalse(updated)
 
     def test_all_entities_properties(self):
-        aep = AllEntitiesProperties(write=False)
+        aep = AllEntitiesProperties(write_file=False)
         if aep.updated:
-            AllEntitiesProperties(write=True)
+            AllEntitiesProperties(write_file=True)
             print(f'Warning: the workbook was updated {aep.save_message}')
             aep = AllEntitiesProperties()  # second time there should not be any updates
         self.assertFalse(aep.updated)
@@ -139,6 +140,14 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         label = Utility.json_pack_lookup_label(path=path, entity_key='ProspectType',
                                                key=CreateReferenceValueUpgradeResources.LOOK_UP)
         self.assertEqual(label, '')
+
+    def test_find_files_in_utility(self):
+        files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
+        self.assertIsNotNone(files)
+        self.assertGreater(len(files), 0)
+        files = Utility.find_files(['FolderDoesNotExists'], Constants.SCHEMA_ROOT)
+        self.assertIsNotNone(files)
+        self.assertEqual(len(files), 0)
 
     def test_ref_value_upgrade(self):
         usage = ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
