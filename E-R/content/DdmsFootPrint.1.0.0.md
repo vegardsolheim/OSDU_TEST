@@ -8,7 +8,7 @@
 A content schema defining which group-type--EntityType a given DDMS instance can serve.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:content--DdmsFootPrint:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M25.3, tag v0.28.3
+* First deployed with milestone M25.4, tag v0.28.4
 * Link to &rarr; Proposal workbook [DdmsFootPrint.1.0.0.xlsx](../../Proposals/content/DdmsFootPrint.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DdmsFootPrint.1.0.0.json](../../Authoring/content/DdmsFootPrint.1.0.0.json)
 * Link to &rarr; [Generated Schema DdmsFootPrint.1.0.0.json](../../Generated/content/DdmsFootPrint.1.0.0.json)
