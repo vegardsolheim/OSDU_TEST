@@ -4,35 +4,35 @@
 
 [[_TOC_]]
 
-# DdmsFootPrint [Status: Pending]
+# Ddms Footprint [Status: Pending]
 A content schema defining which group-type--EntityType a given DDMS instance can serve.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:content--DdmsFootPrint:1.0.0`
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:content--DdmsFootprint:1.0.0`
 * Schema status: DEVELOPMENT
 * First deployed with milestone M25.4, tag v0.28.4
-* Link to &rarr; Proposal workbook [DdmsFootPrint.1.0.0.xlsx](../../Proposals/content/DdmsFootPrint.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
-* Link to &rarr; [Authoring Schema DdmsFootPrint.1.0.0.json](../../Authoring/content/DdmsFootPrint.1.0.0.json)
-* Link to &rarr; [Generated Schema DdmsFootPrint.1.0.0.json](../../Generated/content/DdmsFootPrint.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource DdmsFootPrint.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/content/DdmsFootPrint.1.0.0.json)
-* Link to &rarr; [Example Record DdmsFootPrint.1.0.0.json](../../Examples/content/DdmsFootPrint.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; Proposal workbook [DdmsFootprint.1.0.0.xlsx](../../Proposals/content/DdmsFootprint.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
+* Link to &rarr; [Authoring Schema DdmsFootprint.1.0.0.json](../../Authoring/content/DdmsFootprint.1.0.0.json)
+* Link to &rarr; [Generated Schema DdmsFootprint.1.0.0.json](../../Generated/content/DdmsFootprint.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DdmsFootprint.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu/content/DdmsFootprint.1.0.0.json)
+* Link to &rarr; [Example Record DdmsFootprint.1.0.0.json](../../Examples/content/DdmsFootprint.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Capabilities of DDMSs](../../Examples/WorkedExamples/Capabilities/README.md)
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# E-R Diagrams DdmsFootPrint
+# E-R Diagrams Ddms Footprint
 
 
-## Outgoing Relationships for DdmsFootPrint
+## Outgoing Relationships for Ddms Footprint
 
-![DdmsFootPrint](../_diagrams/content/DdmsFootPrint.1.0.0.png)
+![Ddms Footprint](../_diagrams/content/DdmsFootprint.1.0.0.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## DdmsFootPrint Referenced by other Entities
+## Ddms Footprint Referenced by other Entities
 
-![DdmsFootPrint](../_diagrams/content/DdmsFootPrint.1.0.0.ref.png)
+![Ddms Footprint](../_diagrams/content/DdmsFootprint.1.0.0.ref.png)
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -46,9 +46,9 @@ A content schema defining which group-type--EntityType a given DDMS instance can
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-# DdmsFootPrint Properties
+# Ddms Footprint Properties
 
-## 1. Table of DdmsFootPrint Properties (Version 1.0.0)
+## 1. Table of Ddms Footprint Properties (Version 1.0.0)
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -61,7 +61,7 @@ A content schema defining which group-type--EntityType a given DDMS instance can
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
-## 2. Table of DdmsFootPrint Data Properties, Section DdmsFootPrint
+## 2. Table of Ddms Footprint Data Properties, Section DdmsFootprint
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -103,5 +103,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 # Copyright Notice
-_**Copyright 2024, The Open Group**_ <br/>
+_**Copyright 2025, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -127,7 +127,7 @@
   "osdu:wks:AbstractWorkProductComponent:1.1.0": "PUBLISHED",
   "osdu:wks:DataCollection:1.0.0": "PUBLISHED",
   "osdu:wks:Manifest:1.0.0": "PUBLISHED",
-  "osdu:wks:content--DdmsFootPrint:1.0.0": "DEVELOPMENT",
+  "osdu:wks:content--DdmsFootprint:1.0.0": "DEVELOPMENT",
   "osdu:wks:content--SeismicHistogram:1.0.0": "PUBLISHED",
   "osdu:wks:content--SeismicTraceNavigation:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--ConnectedSource.Generic:1.0.0": "PUBLISHED",

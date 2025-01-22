@@ -1,5 +1,5 @@
 {
-  "SchemaKind": "osdu:wks:content--DdmsFootPrint:1.0.0",
+  "SchemaKind": "osdu:wks:content--DdmsFootprint:1.0.0",
   "Name": "Reservoir DDMS",
   "Description": "The data footprint declared by the Reservoir DDMS as capability.",
   "ExtensionProperties": {},

@@ -7,15 +7,15 @@
 OSDU endorsed Domain Data Management Systems are organized in the corresponding
 [GitLab Project Folder](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services).
 DDMS APIs are linked to well-known Data Definition schemas, also known as catalog schemas. The
-[content--DdmsFootPrint](../../../E-R/content/DdmsFootPrint.1.0.0.md) offers a content schema definition for a
+[content--DdmsFootprint](../../../E-R/content/DdmsFootprint.1.0.0.md) offers a content schema definition for a
 DDMS inventory, which links OSDU WKS schemas with internal DDMS schemas.
 
-The DdmsFootPrint content schema can be explained in the following diagram (see also Chapter
+The DdmsFootprint content schema can be explained in the following diagram (see also Chapter
 [2.4.3 Relationships to DDMS Capabilities](../../../Guides/Chapters/02-GroupType.md#243-relationships-to-ddms-capabilities)):
 
-| ![DdmsFootPrint](../../../Guides/Chapters/Illustrations/02/DdmsFootprint.drawio.png) |
+| ![DdmsFootprint](../../../Guides/Chapters/Illustrations/02/DdmsFootprint.drawio.png) |
 |:------------------------------------------------------------------------------------:|
-|       **DdmsFootPrint as contract linking 'catalog' schemas to DDMS content**        |
+|       **DdmsFootprint as contract linking 'catalog' schemas to DDMS content**        |
 
 
 ## DDMS Metadata
@@ -27,11 +27,11 @@ DDMS metadata.
 
 <summary markdown="span">Reservoir DDMS Metadata</summary>
 
-<OsduImportJSON>[Complete Reservoir DDMS Capabilities](./records/RdmsFootPrint.json#only.SchemaKind|Name|Description|DdmsVersion)</OsduImportJSON>
+<OsduImportJSON>[Complete Reservoir DDMS Capabilities](./records/RdmsFootprint.json#only.SchemaKind|Name|Description|DdmsVersion)</OsduImportJSON>
 
 ```json
 {
-  "SchemaKind": "osdu:wks:content--DdmsFootPrint:1.0.0",
+  "SchemaKind": "osdu:wks:content--DdmsFootprint:1.0.0",
   "Name": "Reservoir DDMS",
   "Description": "The data footprint declared by the Reservoir DDMS as capability.",
   "DdmsVersion": "DDMS Version 1.1"
@@ -51,7 +51,7 @@ expandable section below:
 
 <summary markdown="span">Reservoir DDMS Metadata, CoveredItem <code>Activity</code></summary>
 
-<OsduImportJSON>[Complete Reservoir DDMS Capabilities](./records/RdmsFootPrint.json#only.CoveredItems[0])</OsduImportJSON>
+<OsduImportJSON>[Complete Reservoir DDMS Capabilities](./records/RdmsFootprint.json#only.CoveredItems[0])</OsduImportJSON>
 
 ```json
 {
@@ -84,7 +84,7 @@ indicate the schema or standard version associated with the type.
 
 <summary markdown="span">Reservoir DDMS Metadata, AuthorityToContentTypes for <code>resqml20.obj_Activity</code></summary>
 
-<OsduImportJSON>[Complete Reservoir DDMS Capabilities](./records/RdmsFootPrint.json#only.AuthorityToContentTypes[0])</OsduImportJSON>
+<OsduImportJSON>[Complete Reservoir DDMS Capabilities](./records/RdmsFootprint.json#only.AuthorityToContentTypes[0])</OsduImportJSON>
 
 ```json
 {

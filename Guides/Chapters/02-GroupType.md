@@ -472,16 +472,16 @@ Services (DDMS) play an increasingly important role in providing efficient, and 
 is beyond the governance of OSDU Data Definition. DDMSs should keep their autonomy in provided data access capabilities,
 yet describe and publish the capabilities independently of the published OSDU 'catalog' schemas.
 
-For this purpose a content schema [content--DdmsFootPrint](../../E-R/content/DdmsFootPrint.1.0.0.md) has been created,
+For this purpose a content schema [content--DdmsFootprint](../../E-R/content/DdmsFootprint.1.0.0.md) has been created,
 which is used as contract for the definition of DDMS capabilities related to OSDU 'content' schemas. The possible
 relationships and associations are demonstrated in the illustration below:
 
-|       ![DdmsFootPrint](./Illustrations/02/DdmsFootprint.drawio.png)      |
+|       ![DdmsFootprint](./Illustrations/02/DdmsFootprint.drawio.png)      |
 |:------------------------------------------------------------------------:|
-| **DdmsFootPrint as contract linking 'catalog' schemas to DDMS content**  |
+| **DdmsFootprint as contract linking 'catalog' schemas to DDMS content**  |
 
-Similar to the API specification, DDMSs publish their DdmsFootPrint at a well-defined location in GitLab. The
-capabilities are described via the [DdmsFootPrint](../../E-R/content/DdmsFootPrint.1.0.0.md) schema. Name, description
+Similar to the API specification, DDMSs publish their DdmsFootprint at a well-defined location in GitLab. The
+capabilities are described via the [DdmsFootprint](../../E-R/content/DdmsFootprint.1.0.0.md) schema. Name, description
 and version are part of the record.
 
 The core information is captured in the array of `CoveredItems[]`, where the well-known schema `WKS` is linked to one or

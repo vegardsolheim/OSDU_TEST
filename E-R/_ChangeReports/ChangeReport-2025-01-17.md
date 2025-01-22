@@ -145,7 +145,7 @@
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|&rarr; [`osdu:wks:content--DdmsFootPrint:1.0.0`](../content/DdmsFootPrint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:content--DdmsFootprint:1.0.0`](../content/DdmsFootprint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:content--SeismicHistogram:1.0.0`](../content/SeismicHistogram.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:content--SeismicTraceNavigation:1.0.0`](../content/SeismicTraceNavigation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 
@@ -1259,4 +1259,4 @@
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|&rarr; [`osdu:wks:content--DdmsFootPrint:1.0.0`](../content/DdmsFootPrint.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:content--DdmsFootprint:1.0.0`](../content/DdmsFootprint.1.0.0.md)|**New schema**|DEVELOPMENT|-|

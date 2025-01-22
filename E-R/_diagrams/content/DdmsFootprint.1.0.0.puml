@@ -24,8 +24,8 @@ skinparam class {
     BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
-package "DdmsFootPrint Outgoing Relationships View" <<rectangle>>
+package "DdmsFootprint Outgoing Relationships View" <<rectangle>>
 {
-class "<size:16>DdmsFootPrint</size>" as DdmsFootPrint <<content>>
+class "<size:16>DdmsFootprint</size>" as DdmsFootprint <<content>>
 }
 @enduml

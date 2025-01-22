@@ -4374,14 +4374,14 @@
       }
     ]
   },
-  "content--DdmsFootPrint.1.0.0": {
+  "content--DdmsFootprint.1.0.0": {
     "dependencies": [
       "AbstractContent.1.0.0"
     ],
-    "entity_name": "DdmsFootPrint",
+    "entity_name": "DdmsFootprint",
     "group": "content",
     "inherited_from": [],
-    "kind": "osdu:wks:content--DdmsFootPrint:1.0.0",
+    "kind": "osdu:wks:content--DdmsFootprint:1.0.0",
     "relations": [
       {
         "cardinality": "1",

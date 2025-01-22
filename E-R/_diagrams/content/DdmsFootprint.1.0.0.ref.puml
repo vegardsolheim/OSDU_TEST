@@ -24,10 +24,10 @@ skinparam class {
     BackgroundColor<<nested>> #f1f1f1
     packageStyle rectangle
 }
-package "DdmsFootPrint Referenced-by View" <<rectangle>>
+package "DdmsFootprint Referenced-by View" <<rectangle>>
 {
-class "<size:16>DdmsFootPrint</size>" as DdmsFootPrint <<content>>
+class "<size:16>DdmsFootprint</size>" as DdmsFootprint <<content>>
 left to right direction
-class "DdmsFootPrint" <<content>>
+class "DdmsFootprint" <<content>>
 }
 @enduml
