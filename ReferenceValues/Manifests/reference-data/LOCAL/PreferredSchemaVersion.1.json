@@ -1180,6 +1180,68 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:master-data--BpWellboreSidecar:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "master-data--BpWellboreSidecar major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:master-data--BpWellboreSidecar:1\".",
+        "Code": "osdu:wks:master-data--BpWellboreSidecar:1",
+        "MinimumKindVersion": "osdu:wks:master-data--BpWellboreSidecar:1.0.0",
+        "PreferredKindVersion": "osdu:wks:master-data--BpWellboreSidecar:1.0.0",
+        "MaximumKindVersion": "osdu:wks:master-data--BpWellboreSidecar:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 05ca33f4.",
+        "CommitDate": "2025-01-24T06:23:49+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:master-data--BpWellSidecar:1",
+      "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "master-data--BpWellSidecar major version 1",
+        "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:master-data--BpWellSidecar:1\".",
+        "Code": "osdu:wks:master-data--BpWellSidecar:1",
+        "MinimumKindVersion": "osdu:wks:master-data--BpWellSidecar:1.0.0",
+        "PreferredKindVersion": "osdu:wks:master-data--BpWellSidecar:1.0.0",
+        "MaximumKindVersion": "osdu:wks:master-data--BpWellSidecar:1.0.0",
+        "IsPreferredMajorVersion": true,
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 05ca33f4.",
+        "CommitDate": "2025-01-24T06:23:49+00:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--PreferredSchemaVersion:osdu:wks:master-data--BusinessAssociate:1",
       "kind": "osdu:wks:reference-data--PreferredSchemaVersion:1.0.0",
       "acl": {

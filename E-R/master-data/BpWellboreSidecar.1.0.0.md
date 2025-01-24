@@ -7,10 +7,10 @@
 # BpWellboreSidecar [Status: Pending]
 A custom bp side-car schema designed to capture bp specific wellbore information
 * **This is a side-car object**, which delivers bounded context for the domain, extending:
-   * `bp:custom-schema:master-data--Wellbore:*.*.*` &rarr; [Wellbore](Wellbore.1.5.1.md) via relationship property `WellboreID`
-* Source `kind` (`x-osdu-schema-source`): `bp:custom-schema:master-data--BpWellboreSidecar:1.0.0`
+   * `osdu:wks:master-data--Wellbore:*.*.*` &rarr; [Wellbore](Wellbore.1.5.1.md) via relationship property `WellboreID`
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--BpWellboreSidecar:1.0.0`
 * Schema status: DEVELOPMENT
-* First deployed with milestone M25.3, tag v0.28.3
+* First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Link to &rarr; Proposal workbook [BpWellboreSidecar.1.0.0.xlsx](../../Proposals/master-data/BpWellboreSidecar.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema BpWellboreSidecar.1.0.0.json](../../Authoring/master-data/BpWellboreSidecar.1.0.0.json)
@@ -167,5 +167,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 # Copyright Notice
-_**Copyright 2024, The Open Group**_ <br/>
+_**Copyright 2025, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

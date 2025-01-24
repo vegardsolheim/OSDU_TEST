@@ -278,6 +278,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Boundary Relation Type**<br>
   (OSDU entity type **BoundaryRelationType** in group-type reference-data) Description: _Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BoundaryRelationType](../../E-R/reference-data/BoundaryRelationType.1.0.0.md)
+<a name="Bp-Well-Sidecar"></a>
+* **Bp Well Sidecar**<br>
+  (OSDU entity type **BpWellSidecar** in group-type master-data) Description: _Enter a meaningful description for BpWellSidecar._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--BpWellSidecar](../../E-R/master-data/BpWellSidecar.1.0.0.md)
+<a name="Bp-Wellbore-Sidecar"></a>
+* **Bp Wellbore Sidecar**<br>
+  (OSDU entity type **BpWellboreSidecar** in group-type master-data) Description: _A custom bp side-car schema designed to capture bp specific wellbore information_<br>
+    &rarr; _OSDU types/schemas:_ [master-data--BpWellboreSidecar](../../E-R/master-data/BpWellboreSidecar.1.0.0.md)
 <a name="Business-Associate"></a>
 * **Business Associate**<br>
   (OSDU entity type **BusinessAssociate** in group-type master-data) Description: _A legal or administrative body, person, institution, or company, or any of its divisions._<br>
