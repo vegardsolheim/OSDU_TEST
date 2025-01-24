@@ -317,7 +317,7 @@ Parent object for all the information for one Frac / Stimulation Job within a We
 |data.PadPercent| |number|optional|Pad Percent|The ratio of proppant placed in formation vs proppant pumped|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|1|
 |data.IsCoiledTubingConveyed| |boolean|optional|Is Coiled Tubing Conveyed|Is the stimulation conveyed via coiled tubing?|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|No|
 |data.CleanTotalVolume| |number|optional|Clean Total Volume|Total clean volume pumped for all job stages during this stim job.  Clean volume is amount of fluid before proppant is added.|(No pattern)|(No format)|UOM:volume|(No indexing hint)|(Not derived)|(No natural key)|4100000 gal[US]|
-|data.WellLog[]<br> &rarr; [WellLog](WellLog.1.5.0.md)| |string|optional|Well Log|Log(s) associated to the Stim Job e.g. Composite Log(s)|<code>^[\w\-\.]+:work-product-component\-\-WellLog:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLog](WellLog.1.5.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellLog[]<br> &rarr; [WellLog](WellLog.2.0.0.md)| |string|optional|Well Log|Log(s) associated to the Stim Job e.g. Composite Log(s)|<code>^[\w\-\.]+:work-product-component\-\-WellLog:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLog](WellLog.2.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Remarks| |string|optional|Remarks|General remarks about this Stim Job.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|27 Stage Perf & Frac Ops|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

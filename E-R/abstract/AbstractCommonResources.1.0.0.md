@@ -1089,6 +1089,7 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [WellLog.1.3.0](../work-product-component/WellLog.1.3.0.md) | allOf | one |  |
 | Included by | [WellLog.1.4.0](../work-product-component/WellLog.1.4.0.md) | allOf | one |  |
 | Included by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | allOf | one |  |
+| Included by | [WellLog.2.0.0](../work-product-component/WellLog.2.0.0.md) | allOf | one |  |
 | Included by | [WellLogAcquisition.1.0.0](../master-data/WellLogAcquisition.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogClass.1.0.0](../reference-data/WellLogClass.1.0.0.md) | allOf | one |  |
 | Included by | [WellLogDirection.1.0.0](../reference-data/WellLogDirection.1.0.0.md) | allOf | one |  |

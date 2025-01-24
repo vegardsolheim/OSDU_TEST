@@ -164,6 +164,7 @@ Identifies the business domain of a set of associated well log curves. Examples 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [WellLog.1.5.0](../work-product-component/WellLog.1.5.0.md) | WellLogClassID | one |  |
+| Referred to by | [WellLog.2.0.0](../work-product-component/WellLog.2.0.0.md) | WellLogClassID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
