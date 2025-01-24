@@ -1,0 +1,26 @@
+{
+  "{{NAMESPACE}}:reference-data--TubularSectionType:Casing:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:CAS:"
+  },
+  "{{NAMESPACE}}:reference-data--TubularSectionType:CasingScraper:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:PBR:"
+  },
+  "{{NAMESPACE}}:reference-data--TubularSectionType:FloatCollar:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:SRP:"
+  },
+  "{{NAMESPACE}}:reference-data--TubularSectionType:Hangers:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:FCL:"
+  },
+  "{{NAMESPACE}}:reference-data--TubularSectionType:Packer:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:PKR:"
+  },
+  "{{NAMESPACE}}:reference-data--TubularSectionType:PolishedBoreReceptacles:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:HGR:"
+  },
+  "{{NAMESPACE}}:reference-data--TubularSectionType:Unknown:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:WBEQP:"
+  },
+  "{{NAMESPACE}}:reference-data--TubularSectionType:WellboreEquipment:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--TubularSectionType:UNK:"
+  }
+}

@@ -166,6 +166,7 @@ Classification of the fault throw type, e.g. reverse, normal etc.
 | Referred to by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | FaultThrowDescriptions[].FaultThrowTypeID | one |  |
 | Referred to by | [FaultInterpretation.1.1.0](../work-product-component/FaultInterpretation.1.1.0.md) | FaultThrowDescriptions[].FaultThrowTypeID | one |  |
 | Referred to by | [FaultInterpretation.1.2.0](../work-product-component/FaultInterpretation.1.2.0.md) | FaultThrowDescriptions[].FaultThrowTypeID | one |  |
+| Referred to by | [FaultInterpretation.1.3.0](../work-product-component/FaultInterpretation.1.3.0.md) | FaultThrowDescriptions[].FaultThrowTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

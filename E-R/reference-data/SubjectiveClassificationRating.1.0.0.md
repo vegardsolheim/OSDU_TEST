@@ -179,6 +179,7 @@ It’s important to note that these classifications are not designed for use whe
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [SeismicFault.2.0.0](../work-product-component/SeismicFault.2.0.0.md) | SubjectiveClassificationRatingIDs[] | many (as array) |  |
 | Referred to by | [SeismicHorizon.2.0.0](../work-product-component/SeismicHorizon.2.0.0.md) | SubjectiveClassificationRatingIDs[] | many (as array) |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
