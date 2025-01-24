@@ -11,6 +11,7 @@ The position on a seismic waveform where a reflection or refraction horizon is p
 * First deployed with milestone M25.2, tag v0.28.2
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* **Migration Guide (M25.4)** [`osdu:wks:reference-data--SeismicHorizonType:1.0.2`](../../Guides/MigrationGuides/M25.4/reference-data--SeismicHorizonType.1.0.2.md)
 * **Migration Guide (M25.2)** [`osdu:wks:reference-data--SeismicHorizonType:1.0.1` &rarr; `osdu:wks:reference-data--SeismicHorizonType:1.0.2`](../../Guides/MigrationGuides/M25.2/reference-data--SeismicHorizonType.1.0.1.md)
 * Link to &rarr; [Authoring Schema SeismicHorizonType.1.0.2.json](../../Authoring/reference-data/SeismicHorizonType.1.0.2.json)
 * Link to &rarr; [Generated Schema SeismicHorizonType.1.0.2.json](../../Generated/reference-data/SeismicHorizonType.1.0.2.json)
