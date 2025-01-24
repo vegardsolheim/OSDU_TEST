@@ -467,7 +467,7 @@ example Technical Assurance results using the Source Rock Screening data rule-se
 The [DataQuality schema](../../../E-R/work-product-component/DataQuality.2.0.0.md) contains a number of optional
 properties, which are intended as de-normalized values derived from
 [reference-data--DataQualityRuleSet](../../../E-R/reference-data/DataQualityRuleSet.1.0.1.md)s and
-the [reference-data--DataQualityRule](../../../E-R/reference-data/DataQualityRule.1.0.0.md)s at the time of assessment.
+the [reference-data--DataQualityRule](../../../E-R/reference-data/DataQualityRule.1.1.0.md)s at the time of assessment.
 The `data.DataRules[].DataQualityRuleID` is mandatory for each element in the array of `data.DataRules[]`.
 
 ### De-Normalizations in DataQuality
@@ -477,9 +477,9 @@ descriptions as follows (DataQuality `DeNormalizedPropertyName` &larr; SourceKin
 
 1. `data.DataRules[].DataRulePurposeTypeID` &larr; [reference-data--DataQualityRuleSet](../../../E-R/reference-data/DataQualityRuleSet.1.0.1.md) `data.DataRules[].DataRulePurposeTypeID`; _this DataQualityRuleSet may be nested_.
 2. `data.DataRules[].Weight` &larr; [reference-data--DataQualityRuleSet](../../../E-R/reference-data/DataQualityRuleSet.1.0.1.md) `data.DataRules[].Weight`; _this DataQualityRuleSet may be nested_.
-3. `data.DataRules[].DataRuleStatement` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.0.0.md) `data.DataRuleStatement`
-4. `data.DataRules[].DataRuleDimensionTypeID` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.0.0.md) `data.DataRuleDimensionTypeID`
-5. `data.DataRules[].DataQualityRuleStatusID` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.0.0.md) `data.DataRuleStatus`
+3. `data.DataRules[].DataRuleStatement` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.1.0.md) `data.DataRuleStatement`
+4. `data.DataRules[].DataRuleDimensionTypeID` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.1.0.md) `data.DataRuleDimensionTypeID`
+5. `data.DataRules[].DataQualityRuleStatusID` &larr; [reference-data--DataRule](../../../E-R/reference-data/DataQualityRule.1.1.0.md) `data.DataRuleStatus`
 
 Note that the DataQualityRuleSet supports composition, that means, a DataQualityRuleSet can aggregate DataQualityRules
 and other DataQualityRuleSets, each of them can exist in multiple record versions.
