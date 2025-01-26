@@ -5,41 +5,41 @@
   "DdmsVersion": "DDMS Version 1.1",
   "CoveredItems": [
     {
-      "WKS": "work-product-component--Activity",
+      "WKS": "osdu:wks:work-product-component--Activity:1.",
       "ContentTypes": [
         "resqml20.obj_Activity",
         "eml23.Activity"
       ]
     },
     {
-      "WKS": "master-data--ActivityTemplate",
+      "WKS": "osdu:wks:master-data--ActivityTemplate:1.",
       "ContentTypes": [
         "resqml20.obj_ActivityTemplate",
         "eml23.ActivityTemplate"
       ]
     },
     {
-      "WKS": "work-product-component--EarthModelInterpretation",
+      "WKS": "osdu:wks:work-product-component--EarthModelInterpretation:1.",
       "ContentTypes": [
         "resqml20.obj_EarthModelInterpretation",
         "resqml22.EarthModelInterpretation"
       ]
     },
     {
-      "WKS": "work-product-component--FaultInterpretation",
+      "WKS": "osdu:wks:work-product-component--FaultInterpretation:1.",
       "ContentTypes": [
         "resqml20.obj_FaultInterpretation",
         "resqml22.FaultInterpretation"
       ]
     },
     {
-      "WKS": "work-product-component--ColumnBasedTable",
+      "WKS": "osdu:wks:work-product-component--ColumnBasedTable:1.",
       "ContentTypes": [
         "resqml20.obj_StringTableLookup"
       ]
     },
     {
-      "WKS": "work-product-component--GenericProperty",
+      "WKS": "osdu:wks:work-product-component--GenericProperty:1.",
       "ContentTypes": [
         "resqml20.obj_CategoricalProperty",
         "resqml20.obj_ContinuousProperty",
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "WKS": "work-product-component--GenericRepresentation",
+      "WKS": "osdu:wks:work-product-component--GenericRepresentation:1.",
       "ContentTypes": [
         "resqml20.obj_Grid2dRepresentation",
         "resqml20.obj_PolylineRepresentation",
@@ -65,35 +65,35 @@
       ]
     },
     {
-      "WKS": "work-product-component--GeobodyInterpretation",
+      "WKS": "osdu:wks:work-product-component--GeobodyInterpretation:1.",
       "ContentTypes": [
         "resqml20.obj_GeobodyInterpretation",
         "resqml22.GeobodyInterpretation"
       ]
     },
     {
-      "WKS": "work-product-component--GridConnectionSetRepresentation",
+      "WKS": "osdu:wks:work-product-component--GridConnectionSetRepresentation:1.",
       "ContentTypes": [
         "resqml20.obj_GridConnectionSetRepresentation",
         "resqml22.GridConnectionSetRepresentation"
       ]
     },
     {
-      "WKS": "work-product-component--HorizonInterpretation",
+      "WKS": "osdu:wks:work-product-component--HorizonInterpretation:1.",
       "ContentTypes": [
         "resqml20.obj_HorizonInterpretation",
         "resqml22.HorizonInterpretation"
       ]
     },
     {
-      "WKS": "work-product-component--IjkGridRepresentation",
+      "WKS": "osdu:wks:work-product-component--IjkGridRepresentation:1.",
       "ContentTypes": [
         "resqml20.obj_IjkGridRepresentation",
         "resqml22.IjkGridRepresentation"
       ]
     },
     {
-      "WKS": "work-product-component--LocalBoundaryFeature",
+      "WKS": "osdu:wks:work-product-component--LocalBoundaryFeature:1.",
       "ContentTypes": [
         "resqml20.obj_GeneticBoundaryFeature",
         "resqml20.obj_TectonicBoundaryFeature",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "WKS": "work-product-component--LocalModelCompoundCrs",
+      "WKS": "osdu:wks:work-product-component--LocalModelCompoundCrs:1.",
       "ContentTypes": [
         "resqml20.obj_LocalDepth3dCrs",
         "resqml20.obj_LocalTime3dCrs",
@@ -109,21 +109,21 @@
       ]
     },
     {
-      "WKS": "work-product-component--LocalModelFeature",
+      "WKS": "osdu:wks:work-product-component--LocalModelFeature:1.",
       "ContentTypes": [
         "resqml20.obj_OrganizationFeature",
         "resqml22.OrganizationFeature"
       ]
     },
     {
-      "WKS": "work-product-component--LocalRockVolumeFeature",
+      "WKS": "osdu:wks:work-product-component--LocalRockVolumeFeature:1.",
       "ContentTypes": [
         "resqml20.obj_StratigraphicUnitFeature",
         "resqml22.StratigraphicUnitFeature"
       ]
     },
     {
-      "WKS": "work-product-component--PersistedCollection",
+      "WKS": "osdu:wks:work-product-component--PersistedCollection:1.",
       "ContentTypes": [
         "resqml20.obj_PropertySet",
         "resqml20.obj_RepresentationSetRepresentation",
@@ -131,63 +131,63 @@
       ]
     },
     {
-      "WKS": "reference-data--PropertyType",
+      "WKS": "osdu:wks:reference-data--PropertyType:1.",
       "ContentTypes": [
         "resqml20.obj_PropertyKind",
         "resqml22.PropertyKind"
       ]
     },
     {
-      "WKS": "work-product-component--SeismicBinGrid",
+      "WKS": "osdu:wks:work-product-component--SeismicBinGrid:1.",
       "ContentTypes": [
         "resqml20.obj_Grid2dRepresentation",
         "resqml22.Grid2dRepresentation"
       ]
     },
     {
-      "WKS": "work-product-component--SeismicHorizon",
+      "WKS": "osdu:wks:work-product-component--SeismicHorizon:1.",
       "ContentTypes": [
         "resqml20.obj_Grid2dRepresentation",
         "resqml22.Grid2dRepresentation"
       ]
     },
     {
-      "WKS": "work-product-component--StratigraphicColumn",
+      "WKS": "osdu:wks:work-product-component--StratigraphicColumn:1.",
       "ContentTypes": [
         "resqml20.obj_StratigraphicColumn",
         "resqml22.StratigraphicColumn"
       ]
     },
     {
-      "WKS": "work-product-component--StratigraphicColumnRankInterpretation",
+      "WKS": "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.",
       "ContentTypes": [
         "resqml20.obj_StratigraphicColumnRankInterpretation",
         "resqml22.StratigraphicColumnRankInterpretation"
       ]
     },
     {
-      "WKS": "work-product-component--StratigraphicUnitInterpretation",
+      "WKS": "osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.",
       "ContentTypes": [
         "resqml20.obj_StratigraphicUnitInterpretation",
         "resqml22.StratigraphicUnitInterpretation"
       ]
     },
     {
-      "WKS": "work-product-component--SubRepresentation",
+      "WKS": "osdu:wks:work-product-component--SubRepresentation:1.",
       "ContentTypes": [
         "resqml20.obj_SubRepresentation",
         "resqml22.SubRepresentation"
       ]
     },
     {
-      "WKS": "work-product-component--TimeSeries",
+      "WKS": "osdu:wks:work-product-component--TimeSeries:1.",
       "ContentTypes": [
         "resqml20.obj_TimeSeries",
         "resqml22.TimeSeries"
       ]
     },
     {
-      "WKS": "work-product-component--UnstructuredGridRepresentation",
+      "WKS": "osdu:wks:work-product-component--UnstructuredGridRepresentation:1.",
       "ContentTypes": [
         "resqml20.obj_UnstructuredGridRepresentation",
         "resqml22.UnstructuredGridRepresentation"

@@ -35,14 +35,14 @@
           "description": "The data footprint of the DDMS.",
           "example": [
             {
-              "WKS": "work-product-component--Activity",
+              "WKS": "osdu:wks:work-product-component--Activity:1.",
               "ContentTypes": [
                 "resqml20.obj_Activity",
                 "eml23.Activity"
               ]
             },
             {
-              "WKS": "master-data--ActivityTemplate",
+              "WKS": "osdu:wks:master-data--ActivityTemplate:1.",
               "ContentTypes": [
                 "resqml20.obj_ActivityTemplate",
                 "eml23.ActivityTemplate"
@@ -57,7 +57,8 @@
               "WKS": {
                 "type": "string",
                 "title": "Well-Known-Schema",
-                "description": "The well-known schema expressed as group-type--EntityType, which is handled by the DDMS instance. The WKS value may contain the major schema version if the DDMS is sensitive to parallel major schema versions."
+                "description": "The well-known schema expressed as `authority:wks:group-type--EntityType:N.M.`, where the major version number N and minor M are optional. This way DDMSs can express minimum required major and minor version numbers for a given DDMS instance. If no major version N is specified, the DDMS is insensitive to schema versions.",
+                "example": "osdu:wks:group-type--EntityName:2."
               },
               "ContentTypes": {
                 "type": "array",

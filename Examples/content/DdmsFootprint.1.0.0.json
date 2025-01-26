@@ -6,14 +6,14 @@
   "DdmsVersion": "DDMS Version 1.1",
   "CoveredItems": [
     {
-      "WKS": "work-product-component--Activity",
+      "WKS": "osdu:wks:work-product-component--Activity:1.",
       "ContentTypes": [
         "resqml20.obj_Activity",
         "eml23.Activity"
       ]
     },
     {
-      "WKS": "master-data--ActivityTemplate",
+      "WKS": "osdu:wks:master-data--ActivityTemplate:1.",
       "ContentTypes": [
         "resqml20.obj_ActivityTemplate",
         "eml23.ActivityTemplate"

@@ -57,7 +57,7 @@ expandable section below:
 {
   "CoveredItems": [
     {
-      "WKS": "work-product-component--Activity",
+      "WKS": "osdu:wks:work-product-component--Activity:1.",
       "ContentTypes": [
         "resqml20.obj_Activity",
         "eml23.Activity"
@@ -230,10 +230,10 @@ indicate the schema or standard version associated with the type.
 
 </details>
 
-The "Authority" for the content type is declared in the common metadata and an association with the main documentation 
+The "Authority" for the content type is declared in the common metadata and an association with the main documentation
 page for RESQML 2.0.1 in this [example](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html).
 
-The internal RESQML 2.0.1 content type `resqml20.obj_Activity` is associated with the official RESQML documentation for 
+The internal RESQML 2.0.1 content type `resqml20.obj_Activity` is associated with the official RESQML documentation for
 [Activity](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-292-0-R-sv2010.html).
 
 [Back to TOC](#TOC)
