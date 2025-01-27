@@ -4,6 +4,7 @@
   "Description": "The data footprint declared by the Reservoir DDMS as capability.",
   "ExtensionProperties": {},
   "DdmsVersion": "DDMS Version 1.1",
+  "DocumentationURL": "https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md",
   "CoveredItems": [
     {
       "WKS": "osdu:wks:work-product-component--Activity:1.",

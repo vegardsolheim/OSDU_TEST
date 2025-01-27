@@ -29,6 +29,13 @@
           "description": "The version number this footprint belongs to, typically an API version.",
           "example": "DDMS Version 1.1"
         },
+        "DocumentationURL": {
+          "type": "string",
+          "title": "Documentation URL",
+          "description": "The URL to the DDMS documentation.",
+          "format": "uri",
+          "example": "https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md"
+        },
         "CoveredItems": {
           "type": "array",
           "title": "Covered Items",
