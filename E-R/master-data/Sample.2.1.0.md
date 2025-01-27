@@ -328,6 +328,12 @@ This object captures attributes of a sample/ specimen (rock or fluid) acquired e
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
+# Sample.2.1.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/readme.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 

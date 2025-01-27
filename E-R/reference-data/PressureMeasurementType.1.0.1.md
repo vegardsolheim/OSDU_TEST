@@ -155,6 +155,12 @@ The actual or theoretical pressure conditions applied to a rock or fluid sample 
 |Saturation|Saturation|Saturation|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"SAT",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:Abbreviation:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Bubble&nbsp;Point",<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasNameTypeID":&nbsp;"AliasNameType:IndustryName:",<br>&nbsp;&nbsp;&nbsp;&nbsp;"DefinitionOrganisationID":&nbsp;"StandardsOrganisation:PPDM:"<br>&nbsp;&nbsp;}<br>]|The pressure at which the first bubble of gas appears at a specific temperature (assume reservoir temp if not specified.)|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2024-03-26T22:40:01+00:00|
 
 
+# PressureMeasurementType.1.0.1 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/readme.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 

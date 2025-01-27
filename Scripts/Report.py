@@ -29,6 +29,7 @@ from Scripts.DomainManagement import EntityDomainAssignments, DomainAssignment
 from Scripts.CommunityRepo import CommunityRepo
 from Scripts.PPDMLists import PPDMLists
 from Scripts.TypeCatalog import TypeCatalog
+from Scripts.DdmsFootprint import DdmsFootprintInventory
 
 
 class Report(object):
@@ -342,6 +343,8 @@ class Report(object):
             lines.extend(self.workbook_reader.create_markdown())
 
     def __used_by_table(self, lines: list):
+        if ddms_lines := DdmsFootprintInventory.wks_covered_by_ddms_report(self.kind):
+            lines.extend(['', f'# {self.entity_wo_group} DDMS Coverage', '', *ddms_lines])
         entity_version = self.entity
         entity = entity_version.split('.')[0]
         usage = {}

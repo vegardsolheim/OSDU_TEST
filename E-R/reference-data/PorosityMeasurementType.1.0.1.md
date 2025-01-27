@@ -153,6 +153,12 @@ The method of porosity measurement used to determine basic rock properties by ro
 |SummationOfFluids|SummationOfFluids|Summation of fluids|-|The pore volume is computed by measuring and summing oil, gas, and water volumes present in a freshly recovered core sample. Porosity is determined by dividing pore volume by bulk volume of the rock sample.|PPDM Association|Workbook curated by PPDM; commit SHA - No SHA (Workbook not committed).|2023-11-09T16:23:57+00:00|
 
 
+# PorosityMeasurementType.1.0.1 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Rock and Fluid Sample (RAFS) DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/readme.md), Version: v2<br>Description: _The data footprint declared by the RAFS DDMS as capability._ |  |
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
