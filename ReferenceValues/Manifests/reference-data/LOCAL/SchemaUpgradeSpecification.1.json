@@ -8019,7 +8019,8 @@
         ],
         "SourceKind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
         "TargetKind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeSpecification.1.xlsx; commit SHA 4d280655.",
+        "CommitDate": "2025-01-24T13:24:37+00:00"
       }
     },
     {

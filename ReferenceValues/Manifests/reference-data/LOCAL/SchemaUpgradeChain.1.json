@@ -5600,7 +5600,8 @@
         "SourceKinds": [
           "osdu:wks:reference-data--DataQualityRule:1.0.0"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 4d280655.",
+        "CommitDate": "2025-01-24T13:24:37+00:00"
       }
     },
     {
@@ -16757,7 +16758,8 @@
         "SchemaUpgradeSpecificationIDs": [
           "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--DataQualityRule:1.1.0:"
         ],
-        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Authoring/SchemaUpgradeChain.1.xlsx; commit SHA 4d280655.",
+        "CommitDate": "2025-01-24T13:24:37+00:00"
       }
     },
     {

@@ -1141,7 +1141,7 @@ manifest. The individual rules are:
   "ReferenceData": [
     {
       "id": "namespace:reference-data--DataQualityRule:6c6962-5061747465726e20436865636b",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "data": {
         "Source": "Alloy",
         "AttributionAuthority": "Alloy",
@@ -1184,7 +1184,7 @@ manifest. The individual rules are:
   "ReferenceData": [
     {
       "id": "namespace:reference-data--DataQualityRule:6c6962-4e61747572616c204b657920436865636b",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "data": {
         "Source": "Alloy",
         "AttributionAuthority": "Alloy",
@@ -1227,7 +1227,7 @@ manifest. The individual rules are:
   "ReferenceData": [
     {
       "id": "namespace:reference-data--DataQualityRule:6c6962-52657175697265642050726f70657274696573",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "data": {
         "Source": "Alloy",
         "AttributionAuthority": "Alloy",
