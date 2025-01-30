@@ -62012,6 +62012,13 @@
       },
       {
         "cardinality": "1",
+        "name": "JobTypeID",
+        "targetEntity": "StimJobType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "WellboreID",
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
@@ -62043,13 +62050,6 @@
         "name": "HoleSectionID",
         "targetEntity": "HoleSection",
         "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "JobTypeID",
-        "targetEntity": "StimJobType",
-        "targetGroup": "reference-data",
         "type": "relation"
       },
       {

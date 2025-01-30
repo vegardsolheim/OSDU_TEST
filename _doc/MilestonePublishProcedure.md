@@ -202,4 +202,47 @@ When there is confidence that all is ok and the trusted branch build for the Sys
 
 [Back to TOC](#TOC)
 
+# Milestone Patches
 
+Sometimes schema reviews weren't thorough enough or breaking changes were not recognised in time due to other build
+failures obscuring the schema registration tests. In such cases it may become necessary to patch the schema registration
+resources and create a new milestone tag on the Community DD Mirror.
+
+First, the schema registration must be patched to become successful.
+
+1. For the schema registration resources to be patched, please change `"status": "DEVELOPMENT"` — this allows to change
+   the schema in place as many times as required until the schema service successfully registers the patched schema.
+2. Try to narrow in on possible breaking changes, this is easiest done by comparing to the previous schema version.
+3. Once the schema registered successfully registered, go back to the schema repo and prepare the official changes
+4. Add the kind to be patched to the [Proposals/MilestonePatches.json](../Proposals/MilestonePatches.json) file. This
+   will alter the message in the automatically created milestone report in the
+   [E-R/_ChangeReports](../E-R/_ChangeReports) folder, but avoids listing it as a new or changed schema in the currently
+   active milestone.
+5. Make the necessary changes to the schema proposal or Authoring schemas to generate the schemas as registered in 
+   step 3. above.
+6. Create a merge request for the schema repository with the updated schemas and documentation.
+7. Generate the schema registration resources (OsduSchemaComposer Function _Create Bootstrap Resources_)
+   1. Copy the **_changed_** schema registration resources into the schema service project's branch (typically the one
+      associated with the merge request leading to the bootstrap error(s)). This time the status will be reset to 
+      `"status": "PUBLISHED"`.
+   2. Complete the schema service repository merge request. 
+8. After step 6. has been merged with master, check out the schema repository's master branch locally 
+   (**_but never push back to master!_**).
+   1. Generate schemas and documentation (this will prepare the URLs in the markdowns for the Community DD Mirror).
+9. On the Community DD Mirror repository, create a patch branch from the milestone tag, which has to be patched.
+   1. Copy the changed registration resources from schema repo to the local patch branch of Community DD Mirror. This
+      should overwrite the resources, which failed to register.
+   2. Copy the changed E-R/_ChangeReports/ChangeReport-YYYY-MM-DD.md (overwriting the file).
+   3. Copy changed Authoring, Generated schemas and changed Examples (overwriting the files).
+   4. Copy changed E-R documentation, carefully checking that the links are correct for the Community DD Mirror, e.g.
+      absolute paths to proposal workbooks and relative links to schema registration resources.
+   5. Commit the changes and push the changes to the remote Community DD Mirror. 
+   6. Create a new tag based on that last commit formed like the tag to be patched, suffixed by the incremental patch
+      number. Example: let `v0.27.2` be the tag to be patched for the first time, then the new patched tag would
+      be `v0.27.2.1` 
+   7. Rollback all changes to the schema repository.
+   8. Checkout another working branch to avoid altering master by mistake.
+
+---
+
+[Back to TOC](#TOC)

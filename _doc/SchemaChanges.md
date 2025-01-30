@@ -59,7 +59,7 @@ with `"DEPRECATED: "`.
 Any changes are permitted, specifically
 * removal of properties
 * removal of structures in `allOf`, `anyOf`, `oneOf`
-* changing the list of `required` properties
+* changing the list of `required` properties - **this includes changing the order**
 * changing the state of `additionalProperties`.
 
 # Schema Validation App
