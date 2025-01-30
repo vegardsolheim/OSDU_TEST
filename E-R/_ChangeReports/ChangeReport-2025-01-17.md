@@ -267,7 +267,7 @@
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.4.0`](../master-data/ConnectedSourceDataJob.1.4.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.5.0`](../master-data/ConnectedSourceDataJob.1.5.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.6.0`](../master-data/ConnectedSourceDataJob.1.6.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.7.0`](../master-data/ConnectedSourceDataJob.1.7.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.7.0`](../master-data/ConnectedSourceDataJob.1.7.0.md)|Patched; Conformal with semantic versioning; patched in v0.28.3|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`](../master-data/ConnectedSourceRegistryEntry.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](../master-data/ConnectedSourceRegistryEntry.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0`](../master-data/ConnectedSourceRegistryEntry.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1166,7 +1166,7 @@
 |&rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.0.0`](../work-product-component/SoilGasMonitoring.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.1.0`](../work-product-component/SoilGasMonitoring.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--StimulationJob:1.0.0`](../work-product-component/StimulationJob.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--StimulationJob:1.1.0`](../work-product-component/StimulationJob.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--StimulationJob:1.1.0`](../work-product-component/StimulationJob.1.1.0.md)|Patched; Conformal with semantic versioning; patched in v0.28.2|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--StimulationStage:1.0.0`](../work-product-component/StimulationStage.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--StratigraphicColumn:1.0.0`](../work-product-component/StratigraphicColumn.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--StratigraphicColumn:1.1.0`](../work-product-component/StratigraphicColumn.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1229,7 +1229,7 @@
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.5.0`](../work-product-component/WellLog.1.5.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellMAASP:1.0.0`](../work-product-component/WellMAASP.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.0.0`](../work-product-component/WellOperationsReport.2.0.0.md)|No Changes; group-type migration|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.1.0`](../work-product-component/WellOperationsReport.2.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.1.0`](../work-product-component/WellOperationsReport.2.1.0.md)|Patched; Conformal with semantic versioning; patched in v0.28.2|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0`](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.0.0`](../work-product-component/WellboreIntervalSet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.1.0`](../work-product-component/WellboreIntervalSet.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|

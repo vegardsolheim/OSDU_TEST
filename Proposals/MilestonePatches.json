@@ -1,0 +1,9 @@
+{
+  "v0.28.2": [
+    "osdu:wks:work-product-component--StimulationJob:1.1.0",
+    "osdu:wks:work-product-component--WellOperationsReport:2.1.0"
+  ],
+  "v0.28.3": [
+    "osdu:wks:master-data--ConnectedSourceDataJob:1.7.0"
+  ]
+}

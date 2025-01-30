@@ -345,7 +345,7 @@
     "TriggerNaturalizationDAG": true,
     "ExternalProcesses": [
       {
-        "SecuritySchemaName": "Example Security Schema Name",
+        "SecuritySchemeName": "Example Security Scheme Name",
         "Url": "Example Endpoint Url",
         "EdsExternalProcessTypeID": "namespace:reference-data--EdsExternalProcessType:PostIngestion:"
       }
