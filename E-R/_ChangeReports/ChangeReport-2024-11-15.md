@@ -5,9 +5,9 @@
 |Reference Information|Community Repository|Branch|
 |----|----|----|
 |Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2024-11-15T17:28:29+00:00|2025-01-17T06:33:20+00:00|
-|Last changed by|Pierrick Gaudin|Chris Hough|
-|Commit SHA|0ca69394bdb812046e3b4b6f935d210f2d085149|6d09f7a15ea18ce1e90e63953941bcc0e26f340a|
+|Last updated|2025-01-17T09:47:04+00:00|2025-01-29T09:11:28+00:00|
+|Last changed by|Chris Hough|Chris Hough|
+|Commit SHA|cafd96124f9c1e41c21e1f1be5a69a7040923494|496db706b9e2b498a23926d7833a0a0cf194b6c1|
 
 
 # `abstract` Schemas
@@ -266,7 +266,7 @@
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.4.0`](../master-data/ConnectedSourceDataJob.1.4.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.5.0`](../master-data/ConnectedSourceDataJob.1.5.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.6.0`](../master-data/ConnectedSourceDataJob.1.6.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.7.0`](../master-data/ConnectedSourceDataJob.1.7.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.7.0`](../master-data/ConnectedSourceDataJob.1.7.0.md)|**New schema**; Patched; Conformal with semantic versioning; patched in v0.28.3|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`](../master-data/ConnectedSourceRegistryEntry.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](../master-data/ConnectedSourceRegistryEntry.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.2.0`](../master-data/ConnectedSourceRegistryEntry.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1165,7 +1165,7 @@
 |&rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.0.0`](../work-product-component/SoilGasMonitoring.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SoilGasMonitoring:1.1.0`](../work-product-component/SoilGasMonitoring.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--StimulationJob:1.0.0`](../work-product-component/StimulationJob.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--StimulationJob:1.1.0`](../work-product-component/StimulationJob.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--StimulationJob:1.1.0`](../work-product-component/StimulationJob.1.1.0.md)|Patched; Conformal with semantic versioning; patched in v0.28.3|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--StimulationStage:1.0.0`](../work-product-component/StimulationStage.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--StratigraphicColumn:1.0.0`](../work-product-component/StratigraphicColumn.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--StratigraphicColumn:1.1.0`](../work-product-component/StratigraphicColumn.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1228,7 +1228,7 @@
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.5.0`](../work-product-component/WellLog.1.5.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellMAASP:1.0.0`](../work-product-component/WellMAASP.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.0.0`](../work-product-component/WellOperationsReport.2.0.0.md)|No Changes; group-type migration|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.1.0`](../work-product-component/WellOperationsReport.2.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:work-product-component--WellOperationsReport:2.1.0`](../work-product-component/WellOperationsReport.2.1.0.md)|Patched; Conformal with semantic versioning; patched in v0.28.3|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellPressureTestRawMeasurement:1.0.0`](../work-product-component/WellPressureTestRawMeasurement.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.0.0`](../work-product-component/WellboreIntervalSet.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--WellboreIntervalSet:1.1.0`](../work-product-component/WellboreIntervalSet.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
@@ -1260,7 +1260,7 @@
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractGenericReservoirUnit:2.0.0`](../abstract/AbstractGenericReservoirUnit.2.0.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0`](../dataset/FileCollection.TGS.MDIO.1.0.0.md)|**New schema**|PUBLISHED|-|
-|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.7.0`](../master-data/ConnectedSourceDataJob.1.7.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.7.0`](../master-data/ConnectedSourceDataJob.1.7.0.md)|**New schema**; Patched; Conformal with semantic versioning; patched in v0.28.3|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Reservoir:2.0.0`](../master-data/Reservoir.2.0.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--ReservoirSegment:2.0.0`](../master-data/ReservoirSegment.2.0.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--EdsExternalProcessType:1.0.0`](../reference-data/EdsExternalProcessType.1.0.0.md)|**New schema**|PUBLISHED|-|
