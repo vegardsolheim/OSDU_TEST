@@ -42,7 +42,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "property",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -13930,7 +13931,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4fb32a5e-3814-4051-a140-8d62a08e0c17:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "property multiplier",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -25558,7 +25560,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
         "Code": "dimensionless",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -26397,7 +26400,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electromagnetic%20moment:",
         "Code": "electromagnetic moment",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -62172,7 +62176,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:67625358-ebe3-470f-a9d8-30dd68570adf:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "dimensionless rectangle width",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -65891,7 +65896,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:light%20exposure:",
         "Code": "luminous exposure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -67373,7 +67379,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:luminance:",
         "Code": "luminance",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -69063,7 +69070,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "mass concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -70487,7 +70495,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:1571ae82-1fc8-451b-bb08-1a19af391289:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "lessor bonus",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -94544,7 +94553,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:radiance:",
         "Code": "radiance",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -107716,7 +107726,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:608644e2-3cd4-461e-92d3-5d7768472bbd:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
         "Code": "vapor oil-gas ratio",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -113328,7 +113339,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:second%20moment%20of%20area:",
         "Code": "second moment of area",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -147710,7 +147722,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f0eb380f-345a-4530-913c-7d608429c4c1:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "annulus pressure-a",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -147742,7 +147755,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f0eb380f-345a-4530-913c-7d608429c4c1:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "annulus pressure-b",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -147774,7 +147788,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f0eb380f-345a-4530-913c-7d608429c4c1:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "annulus pressure-c",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -147806,7 +147821,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f0eb380f-345a-4530-913c-7d608429c4c1:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "annulus pressure-d",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -147838,7 +147854,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f0eb380f-345a-4530-913c-7d608429c4c1:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "annulus pressure-e",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -147870,7 +147887,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "crown pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -147902,7 +147920,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "treating pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -147934,7 +147953,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:af043912-6c62-4052-8646-a5e3d8320992:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "pumpside treating pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -147966,7 +147986,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:af043912-6c62-4052-8646-a5e3d8320992:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "zipper manifold treating pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -147998,7 +148019,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:564b29d5-bdcb-4697-8147-9bcc5dc9b9bb:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "clean density",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148030,7 +148052,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3ef7e418-d480-46bc-9bd6-3d5b6149d11a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "clean rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148062,7 +148085,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:08ecf768-6504-43b3-ae1a-2fe1fbec762b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "wellhead clean rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148094,7 +148118,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:08ecf768-6504-43b3-ae1a-2fe1fbec762b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "dry friction reducer skid clean rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148126,7 +148151,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f5006c3e-1404-4830-a574-894784a96408:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "calculated frictional pressure loss",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148158,7 +148184,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:89c89659-0733-4666-9a23-b156fc7500bd:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "calculated hydrostatic pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148190,7 +148217,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "frac additive fluid volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148222,7 +148250,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "frac additive mass stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148254,7 +148283,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "frac additive fluid volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148286,7 +148316,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "frac additive mass substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148318,7 +148349,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "volume per volume",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148350,7 +148382,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power%20per%20power:",
         "Code": "power per power",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148382,7 +148415,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11a650af-51b2-4d4d-98c1-4b096d237317:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "volume concentration - solvent",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148414,7 +148448,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11a650af-51b2-4d4d-98c1-4b096d237317:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "volume concentration - solution",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148446,7 +148481,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:db383a18-5d91-4f3d-9c52-b3b2712b4153:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "frac additive volume per volume concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148478,7 +148514,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3ef7e418-d480-46bc-9bd6-3d5b6149d11a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "frac additive volume per time",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148510,7 +148547,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7efdbb5e-6cb1-4bdd-974b-7902bf885090:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:",
         "Code": "frac additive mass per time",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148542,7 +148580,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7efdbb5e-6cb1-4bdd-974b-7902bf885090:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:",
         "Code": "proppant mass per time",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148574,7 +148613,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c1cc24f5-db8c-4bf2-be5c-f086b5d232f0:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:angular%20velocity:",
         "Code": "dry additive screw speed",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148606,7 +148646,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c1cc24f5-db8c-4bf2-be5c-f086b5d232f0:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:angular%20velocity:",
         "Code": "auger screw speed",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148638,7 +148679,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:69be320d-fe33-48a3-a0d4-52fda386e0fa:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:",
         "Code": "auger delivery rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148670,7 +148712,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "biocide concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148702,7 +148745,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "biocide name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148734,7 +148778,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "biocide volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148766,7 +148811,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "biocide volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148798,7 +148844,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "biocide volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148830,7 +148877,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "breaker concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148862,7 +148910,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "breaker name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148894,7 +148943,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "breaker volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148926,7 +148976,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "breaker volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148958,7 +149009,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "breaker volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -148990,7 +149042,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "buffer concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149022,7 +149075,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "buffer name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149054,7 +149108,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "buffer volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149086,7 +149141,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "buffer volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149118,7 +149174,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "buffer volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149150,7 +149207,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "caustic concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149182,7 +149240,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "caustic name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149214,7 +149273,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "caustic volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149246,7 +149306,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "caustic volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149278,7 +149339,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "caustic volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149310,7 +149372,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "clay control concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149342,7 +149405,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "clay control name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149374,7 +149438,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "clay control volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149406,7 +149471,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "clay control volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149438,7 +149504,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "clay control volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149470,7 +149537,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "crosslinker concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149502,7 +149570,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "crosslinker name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149534,7 +149603,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "crosslinker volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149566,7 +149636,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "crosslinker volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149598,7 +149669,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "crosslinker volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149630,7 +149702,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a9028215-e1fc-4c81-9c87-dcc0dedd7557:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "delayed crosslinker concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149662,7 +149735,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5830caae-66b3-4053-b074-3050d74e638e:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "delayed crosslinker name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149694,7 +149768,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:9e34a3f0-cffe-4ff9-b2e9-e7d7a6ccaa8d:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "delayed crosslinker volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149726,7 +149801,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d0de1f2a-3d68-4748-9737-9b848de8d9a3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "delayed crosslinker volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149758,7 +149834,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d0067c73-85fd-4b15-b693-c3afb9bea5e6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "delayed crosslinker volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149790,7 +149867,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a9028215-e1fc-4c81-9c87-dcc0dedd7557:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "early crosslinker concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149822,7 +149900,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5830caae-66b3-4053-b074-3050d74e638e:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "early crosslinker name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149854,7 +149933,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:9e34a3f0-cffe-4ff9-b2e9-e7d7a6ccaa8d:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "early crosslinker volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149886,7 +149966,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d0de1f2a-3d68-4748-9737-9b848de8d9a3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "early crosslinker volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149918,7 +149999,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d0067c73-85fd-4b15-b693-c3afb9bea5e6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "early crosslinker volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149950,7 +150032,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "far field diverter name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -149982,7 +150065,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:32c8f1e0-e7b2-4a70-9350-598781fdb8b0:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "far field diverter mass stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150014,7 +150098,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4aa8a0d1-5deb-4e67-82a7-e7760587f463:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "far field diverter mass substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150046,7 +150131,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7d509299-a601-4dde-8542-8d357fcb09ef:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:",
         "Code": "far field diverter mass rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150078,7 +150164,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "near wellbore diverter name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150110,7 +150197,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:32c8f1e0-e7b2-4a70-9350-598781fdb8b0:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "near wellbore diverter mass stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150142,7 +150230,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4aa8a0d1-5deb-4e67-82a7-e7760587f463:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "near wellbore diverter mass substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150174,7 +150263,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7d509299-a601-4dde-8542-8d357fcb09ef:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:",
         "Code": "near wellbore diverter mass rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150206,7 +150296,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "dry friction reducer name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150238,7 +150329,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:32c8f1e0-e7b2-4a70-9350-598781fdb8b0:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "dry friction reducer mass stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150270,7 +150362,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4aa8a0d1-5deb-4e67-82a7-e7760587f463:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "dry friction reducer mass substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150302,7 +150395,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7d509299-a601-4dde-8542-8d357fcb09ef:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:",
         "Code": "dry friction reducer mass rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150334,7 +150428,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "dry gel name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150366,7 +150461,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:32c8f1e0-e7b2-4a70-9350-598781fdb8b0:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "dry gel mass stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150398,7 +150494,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4aa8a0d1-5deb-4e67-82a7-e7760587f463:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "dry gel reducer mass substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150430,7 +150527,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7d509299-a601-4dde-8542-8d357fcb09ef:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:",
         "Code": "dry gel reducer mass rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150462,7 +150560,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "friction reducer concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150494,7 +150593,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "friction reducer name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150526,7 +150626,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "friction reducer volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150558,7 +150659,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "friction reducer volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150590,7 +150692,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "friction reducer volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150622,7 +150725,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "gel stabilizer concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150654,7 +150758,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "gel stabilizer name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150686,7 +150791,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "gel stabilizer volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150718,7 +150824,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "gel stabilizer volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150750,7 +150857,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "gel stabilizer volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150782,7 +150890,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "fiber name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150814,7 +150923,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:32c8f1e0-e7b2-4a70-9350-598781fdb8b0:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "fiber mass stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150846,7 +150956,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4aa8a0d1-5deb-4e67-82a7-e7760587f463:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "fiber mass substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150878,7 +150989,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7d509299-a601-4dde-8542-8d357fcb09ef:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:",
         "Code": "fiber mass rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150910,7 +151022,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "hydration acid concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150942,7 +151055,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "hydration acid name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -150974,7 +151088,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "hydration acid volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151006,7 +151121,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "hydration acid volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151038,7 +151154,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "hydration acid volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151070,7 +151187,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "liquid gel concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151102,7 +151220,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "liquid gel name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151134,7 +151253,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "liquid gel volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151166,7 +151286,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "liquid gel volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151198,7 +151319,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "liquid gel volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151230,7 +151352,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "scale inhibitor concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151262,7 +151385,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "scale inhibitor name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151294,7 +151418,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "scale inhibitor volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151326,7 +151451,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "scale inhibitor volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151358,7 +151484,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "scale inhibitor volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151390,7 +151517,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "dry scale inhibitor name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151422,7 +151550,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:32c8f1e0-e7b2-4a70-9350-598781fdb8b0:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "dry scale inhibitor mass stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151454,7 +151583,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4aa8a0d1-5deb-4e67-82a7-e7760587f463:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "dry scale inhibitor mass substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151486,7 +151616,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7d509299-a601-4dde-8542-8d357fcb09ef:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:",
         "Code": "dry scale inhibitor mass rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151518,7 +151649,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "surfactant concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151550,7 +151682,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "surfactant name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151582,7 +151715,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "surfactant volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151614,7 +151748,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "surfactant volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151646,7 +151781,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "surfactant volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151678,7 +151814,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "mutual solvent concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151710,7 +151847,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "mutual solvent name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151742,7 +151880,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "mutual solvent volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151774,7 +151913,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "mutual solvent volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151806,7 +151946,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "mutual solvent volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151838,7 +151979,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "solid breaker name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151870,7 +152012,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:32c8f1e0-e7b2-4a70-9350-598781fdb8b0:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "solid breaker mass stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151902,7 +152045,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4aa8a0d1-5deb-4e67-82a7-e7760587f463:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "solid breaker mass substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151934,7 +152078,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7d509299-a601-4dde-8542-8d357fcb09ef:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:",
         "Code": "solid breaker mass rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151966,7 +152111,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "non-emulsifier concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -151998,7 +152144,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "non-emulsifier  name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152030,7 +152177,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "non-emulsifier volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152062,7 +152210,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "non-emulsifier volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152094,7 +152243,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "non-emulsifier volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152126,7 +152276,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d01fb130-1d09-4d3e-8966-a390e1a11ed3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "iron control concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152158,7 +152309,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d7c8a0d4-829a-4ca5-8768-781d6962755f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "iron control name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152190,7 +152342,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e94555b7-45eb-4a82-b54e-87224bb76370:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "iron control volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152222,7 +152375,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:991b743d-c765-4a7a-a4ff-7503e4d3d292:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "iron control volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152254,7 +152408,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c0b51288-4717-40fb-ad6c-72db894c141b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "iron control volume rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152286,7 +152441,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "slurry rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152318,7 +152474,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:cfe43b9b-7942-41c8-8c89-674802a4d917:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "frac vendor",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152350,7 +152507,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:311dcaba-6512-4144-aa7c-79a9de19b4ab:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "wellbore number",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152382,7 +152540,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:311dcaba-6512-4144-aa7c-79a9de19b4ab:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "stage number",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152414,7 +152573,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:311dcaba-6512-4144-aa7c-79a9de19b4ab:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "substage number",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152446,7 +152606,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:311dcaba-6512-4144-aa7c-79a9de19b4ab:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "bottomhole stage number",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152478,7 +152639,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:311dcaba-6512-4144-aa7c-79a9de19b4ab:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "bottomhole substage number",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152510,7 +152672,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:311dcaba-6512-4144-aa7c-79a9de19b4ab:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "refrac number",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152542,7 +152705,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:311dcaba-6512-4144-aa7c-79a9de19b4ab:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "well multi-frac side assignment",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152574,7 +152738,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:32d5a555-a55e-4339-998b-f9d49e9d6dc4:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:",
         "Code": "elapsed time stage",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152606,7 +152771,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:32d5a555-a55e-4339-998b-f9d49e9d6dc4:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:",
         "Code": "elapsed time substage",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152638,7 +152804,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "pumpdown pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152670,7 +152837,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3ef7e418-d480-46bc-9bd6-3d5b6149d11a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "pumpdown rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152702,7 +152870,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "pumpdown volume well cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152734,7 +152903,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "pumpdown volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152766,7 +152936,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "pumpdown volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152798,7 +152969,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "pumpdown volume stage remaining",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152830,7 +153002,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "pumpdown volume substage remaining",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152862,7 +153035,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "clean volume well cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152894,7 +153068,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "clean volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152926,7 +153101,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "clean volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152958,7 +153134,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "clean volume stage remaining",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -152990,7 +153167,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "clean volume substage remaining",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153022,7 +153200,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "slurry volume well cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153054,7 +153233,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "slurry volume stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153086,7 +153266,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "slurry volume substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153118,7 +153299,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "slurry volume stage remaining",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153150,7 +153332,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "slurry volume substage remaining",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153182,7 +153365,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "proppant mass pumped well cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153214,7 +153398,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "proppant mass pumped stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153246,7 +153431,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "proppant mass pumped substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153278,7 +153464,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "proppant mass in pipe well cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153310,7 +153497,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "proppant mass in pipe stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153342,7 +153530,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "proppant mass in pipe substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153374,7 +153563,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "proppant mass in formation well cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153406,7 +153596,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "proppant mass in formation stage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153438,7 +153629,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "proppant mass in formation substage cumulative",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153470,7 +153662,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "proppant mass stage remaining",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153502,7 +153695,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:",
         "Code": "proppant mass substage remaining",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153534,7 +153728,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:564b29d5-bdcb-4697-8147-9bcc5dc9b9bb:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "wellhead density",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153566,7 +153761,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5e9e4bee-59c6-4609-96f9-f7909f46d5ba:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "mass concentration - solution",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153598,7 +153794,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5e9e4bee-59c6-4609-96f9-f7909f46d5ba:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "mass concentration - solvent",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153630,7 +153827,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "dead leg pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153662,7 +153860,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "frac net pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153694,7 +153893,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "wellbore pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153726,7 +153926,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "calculated bottom hole slurry rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153758,7 +153959,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "dirty side pump rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153790,7 +153992,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "clean side pump rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153822,7 +154025,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "booster pump rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153854,7 +154058,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "booster pump pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153886,7 +154091,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:08ecf768-6504-43b3-ae1a-2fe1fbec762b:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "blender suction rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153918,7 +154124,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "blender suction pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153950,7 +154157,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3ef7e418-d480-46bc-9bd6-3d5b6149d11a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "blender discharge rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -153982,7 +154190,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "blender discharge pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154014,7 +154223,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11a650af-51b2-4d4d-98c1-4b096d237317:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "blender tub level percentage",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154046,7 +154256,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3ef7e418-d480-46bc-9bd6-3d5b6149d11a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "acid rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154078,7 +154289,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "natural gas pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154110,7 +154322,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:1831900d-3578-4045-8d36-d2757ac9ab18:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "natural gas flowrate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154142,7 +154355,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "stage natural gas volume",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154174,7 +154388,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "pad natural gas volume",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154206,7 +154421,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3ef7e418-d480-46bc-9bd6-3d5b6149d11a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "diesel rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154238,7 +154454,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "stage diesel volume",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154270,7 +154487,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2f4430fe-7667-4deb-a8a1-bc13422ca9f6:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:",
         "Code": "pad diesel volume",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154302,7 +154520,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0eb70eac-c3d2-4448-b617-10260c4abee3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "frac vendor fleet name",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154334,7 +154553,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:6e97defa-c26e-4cb4-99e8-ffdccf76723a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power:",
         "Code": "frac fleet power available",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154366,7 +154586,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:87a09d27-5da1-4b22-8bec-7f31610a3156:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power%20per%20power:",
         "Code": "frac fleet power usage percent",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154398,7 +154619,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:6e97defa-c26e-4cb4-99e8-ffdccf76723a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power:",
         "Code": "frac fleet power remaining",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154430,7 +154652,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:6e97defa-c26e-4cb4-99e8-ffdccf76723a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power:",
         "Code": "frac fleet power consumed",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154462,7 +154685,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f2000e7d-522c-46af-bed5-b2386cfe69b3:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:energy:",
         "Code": "frac spread energy output",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154494,7 +154718,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11a650af-51b2-4d4d-98c1-4b096d237317:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "bi-fuel average fleet natural gas substitution percentage",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154526,7 +154751,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:87a09d27-5da1-4b22-8bec-7f31610a3156:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power%20per%20power:",
         "Code": "average fleet engine load percentage",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154558,7 +154784,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11a650af-51b2-4d4d-98c1-4b096d237317:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:",
         "Code": "frac pump bi-fuel natural gas substitution percentage",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154590,7 +154817,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:87a09d27-5da1-4b22-8bec-7f31610a3156:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power%20per%20power:",
         "Code": "frac pump engine load percentage",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154622,7 +154850,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:953ff2be-41d4-4b3a-bc6c-21f5ed6cd1cd:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20potential%20difference:",
         "Code": "oxidation-reduction potential",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154654,7 +154883,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5e9e4bee-59c6-4609-96f9-f7909f46d5ba:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "clean fluid sample chlorides mass concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154686,7 +154916,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0d7fb1cb-7e4f-4ac2-aed3-c532d2b7e53f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20conductivity:",
         "Code": "clean fluid sample conductivity",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154718,7 +154949,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e4c90408-aaf7-46e6-a97d-2022f62be522:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:",
         "Code": "clean fluid sample corrosion rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154750,7 +154982,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fb3aebb8-9c4f-4536-82dc-ce635a882451:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20potential%20difference:",
         "Code": "clean fluid sample oxidation-reduction potential",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154782,7 +155015,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:1e7ee52b-b3b4-4c1a-8edd-ede50d9902ea:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "clean fluid sample ph",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154814,7 +155048,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3ef7e418-d480-46bc-9bd6-3d5b6149d11a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "clean fluid sample flowrate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154846,7 +155081,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "clean fluid sample pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154878,7 +155114,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5e9e4bee-59c6-4609-96f9-f7909f46d5ba:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "clean fluid sample total dissolved solids mass concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154910,7 +155147,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e3ac3937-4f5a-46ae-9c1d-48f631111e85:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:",
         "Code": "clean fluid sample temperature",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154942,7 +155180,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:cd706e7e-8ed2-45db-8e67-6301d5b18d44:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:%28mass%20per%20time%29%20per%20length:",
         "Code": "clean fluid sample viscosity",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -154974,7 +155213,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0d7fb1cb-7e4f-4ac2-aed3-c532d2b7e53f:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20conductivity:",
         "Code": "slurry sample conductivity",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155006,7 +155246,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e4c90408-aaf7-46e6-a97d-2022f62be522:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:",
         "Code": "slurry sample corrosion rate",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155038,7 +155279,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fd8a4e2e-63d7-43d9-926a-a23da337dc6c:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "slurry sample density",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155070,7 +155312,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fb3aebb8-9c4f-4536-82dc-ce635a882451:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20potential%20difference:",
         "Code": "slurry sample oxidation-reduction potential",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155102,7 +155345,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:1e7ee52b-b3b4-4c1a-8edd-ede50d9902ea:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:none:",
         "Code": "slurry sample fluid ph",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155134,7 +155378,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3ef7e418-d480-46bc-9bd6-3d5b6149d11a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:",
         "Code": "slurry sample flow",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155166,7 +155411,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:",
         "Code": "slurry sample pressure",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155198,7 +155444,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:08260920-c22a-4000-af25-60a8f28e19f7:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:",
         "Code": "slurry sample temperature",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155230,7 +155477,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:9ee00d9c-840f-4972-9ad2-3609b3545047:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:%28mass%20per%20time%29%20per%20length:",
         "Code": "slurry sample viscosity",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155262,7 +155510,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "Code": "wireline depth",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155294,7 +155543,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d80b7b4d-f51d-4821-b1db-c595f18c51db:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:",
         "Code": "wireline speed",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155326,7 +155576,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:729a5030-c92f-425b-8e3b-38732a3351fa:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force:",
         "Code": "wireline tension",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155358,7 +155609,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:b55f43ed-f752-47b0-b94b-a80183e0e056:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20current:",
         "Code": "wireline current",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155390,7 +155642,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:953ff2be-41d4-4b3a-bc6c-21f5ed6cd1cd:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20potential%20difference:",
         "Code": "wireline voltage",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155422,7 +155675,41 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:953ff2be-41d4-4b3a-bc6c-21f5ed6cd1cd:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20potential%20difference:",
         "Code": "wireline CCL voltage",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:5d9a67a4-8228-420b-8b65-97d6d5781839",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "length per plane angle",
+        "ID": "5d9a67a4-8228-420b-8b65-97d6d5781839",
+        "Description": "Length per plane angle",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "property",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a48c9c25-1e3a-43c8-be6a-044224cc69cb:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20angle:",
+        "Code": "length per plane angle",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155466,7 +155753,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3f156fa9-cd64-4b84-b989-cc6b11f872f4:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "proppant concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155498,7 +155786,74 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:67625358-ebe3-470f-a9d8-30dd68570adf:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:",
         "Code": "dimensionless rectangle height",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:d2bae48a-fdf8-4e4d-91fe-891f7a296f22",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "length per rotation",
+        "ID": "d2bae48a-fdf8-4e4d-91fe-891f7a296f22",
+        "Description": "Length per angle of rotation",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "length per plane angle",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5d9a67a4-8228-420b-8b65-97d6d5781839:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20angle:",
+        "Code": "length per rotation",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PropertyType:a619ab15-f6ef-4b42-999a-4bde81d64d1a",
+      "kind": "osdu:wks:reference-data--PropertyType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "penetration per rotation",
+        "ID": "a619ab15-f6ef-4b42-999a-4bde81d64d1a",
+        "Description": "It is usually used to describe the formation penetrated distance per drill bit rotation during drilling operation.",
+        "AttributionAuthority": "Energistics PWLS-3",
+        "AttributionRevision": "2021-02-25T12:00:00Z",
+        "ParentName": "length per rotation",
+        "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:d2bae48a-fdf8-4e4d-91fe-891f7a296f22:",
+        "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20angle:",
+        "Code": "penetration per rotation",
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155530,7 +155885,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "calculated bottom hole proppant concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155562,7 +155918,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3f156fa9-cd64-4b84-b989-cc6b11f872f4:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "frac additive mass per volume concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155594,7 +155951,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "far field diverter concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155626,7 +155984,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "near wellbore diverter concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155658,7 +156017,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "dry friction reducer concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155690,7 +156050,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "dry gel concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155722,7 +156083,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "fiber concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155754,7 +156116,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "dry scale inhibitor concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155786,7 +156149,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:14584f7a-3fc4-4f09-8dbd-c29814179f31:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "solid breaker concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155818,7 +156182,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "wellhead proppant concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155850,7 +156215,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "auger proppant concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155882,7 +156248,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "inline proppant concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155914,7 +156281,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "blender proppant concentration",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     },
     {
@@ -155946,7 +156314,8 @@
         "ParentPropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0340cc27-09c3-4fa9-b22c-2acab21bf40a:",
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:",
         "Code": "proppant concentration set point",
-        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook ReferenceValues/Published/PropertyType.1.xlsx; commit SHA 55c4ef81.",
+        "CommitDate": "2025-02-03T15:32:57+00:00"
       }
     }
   ]
