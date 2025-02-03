@@ -26,7 +26,6 @@
 
 * [Migration from osdu:wks:reference-data--FlowTestType:1.0.0 &rarr; osdu:wks:reference-data--FlowTestType:1.0.1](reference-data--FlowTestType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--PreferredSchemaVersion:1.0.0](reference-data--PreferredSchemaVersion.1.0.0.md)
-* [Content change in osdu:wks:reference-data--PropertyType:1.0.0](reference-data--PropertyType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--ReferenceValueUpgradeLookUp:2.0.0](reference-data--ReferenceValueUpgradeLookUp.2.0.0.md)
 * [Migration from osdu:wks:reference-data--ReservoirStatusType:1.0.0 &rarr; osdu:wks:reference-data--ReservoirStatusType:1.0.1](reference-data--ReservoirStatusType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--SampleAnalysisSubFamily:1.0.0](reference-data--SampleAnalysisSubFamily.1.0.0.md)
@@ -37,7 +36,6 @@
 * [Migration from osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0 &rarr; osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.1](reference-data--SeismicTraceDataDimensionalityType.1.0.0.md)
 * [Content change in osdu:wks:reference-data--TubularComponentType:1.1.0](reference-data--TubularComponentType.1.1.0.md)
 * [Content change in osdu:wks:reference-data--TubularSectionType:1.0.0](reference-data--TubularSectionType.1.0.0.md)
-* [Content change in osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0](reference-data--UnitOfMeasureConfiguration.1.0.0.md)
 
 ---
 

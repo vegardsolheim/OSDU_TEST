@@ -12,7 +12,7 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Reference value workbook [UnitOfMeasureConfiguration.1.xlsx](../../ReferenceValues/Published/UnitOfMeasureConfiguration.1.xlsx)
-* **Migration Guide (M25.3)** [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../../Guides/MigrationGuides/M25.3/reference-data--UnitOfMeasureConfiguration.1.0.0.md)
+* **Migration Guide (M25.4)** [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../../Guides/MigrationGuides/M25.4/reference-data--UnitOfMeasureConfiguration.1.0.0.md)
 * Link to &rarr; Proposal workbook [schema-UnitOfMeasureConfiguration.1.0.0.xlsx](../../Proposals/reference-data/schema-UnitOfMeasureConfiguration.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema UnitOfMeasureConfiguration.1.0.0.json](../../Authoring/reference-data/UnitOfMeasureConfiguration.1.0.0.json)
 * Link to &rarr; [Generated Schema UnitOfMeasureConfiguration.1.0.0.json](../../Generated/reference-data/UnitOfMeasureConfiguration.1.0.0.json)

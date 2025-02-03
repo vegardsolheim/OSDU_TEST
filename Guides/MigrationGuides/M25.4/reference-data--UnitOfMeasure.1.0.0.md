@@ -402,7 +402,7 @@ Content changes (schema unchanged) [osdu:wks:reference-data--UnitOfMeasure:1.0.0
 | partition-id:reference-data--UnitOfMeasure:deltaC%2Fm | delta Celsius per metre | No Description | Changes in AttributionPublication, AttributionRevision |
 | partition-id:reference-data--UnitOfMeasure:deltaC%2Fmin | delta Celsius per minute | No Description | Changes in AttributionPublication, AttributionRevision |
 | partition-id:reference-data--UnitOfMeasure:deltaC%2Fs | delta Celsius per second | No Description | Changes in AttributionPublication, AttributionRevision |
-| partition-id:reference-data--UnitOfMeasure:deltaC.m2.h%2Fkcal%5Bth%5D | delta Celsius square metre hour per thousand calorie | No Description | Changes in AttributionPublication, AttributionRevision |
+| partition-id:reference-data--UnitOfMeasure:deltaC.m2.h%2Fkcal%5Bth%5D | delta Celsius square metre hour per thousand calory | No Description | Changes in Name, AttributionPublication, AttributionRevision |
 | partition-id:reference-data--UnitOfMeasure:deltaF | delta Fahrenheit | Change in degrees Fahrenheit. Kelvin=(Fahrenheit + 459.67) x 5/9 so a difference in Fahrenheit temperature cancels out the 459.67 offset. For temperature intervals rather than specific temperatures, 1 deltaF = 1 deltaR = 5/9 deltaC = 5/9 deltaK. | Changes in Description, AttributionPublication, AttributionRevision |
 | partition-id:reference-data--UnitOfMeasure:deltaF%2Fft | delta Fahrenheit per foot | No Description | Changes in AttributionPublication, AttributionRevision |
 | partition-id:reference-data--UnitOfMeasure:deltaF%2Fh | delta Fahrenheit per hour | No Description | Changes in AttributionPublication, AttributionRevision |
