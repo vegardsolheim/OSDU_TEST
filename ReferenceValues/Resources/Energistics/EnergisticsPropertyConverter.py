@@ -67,7 +67,7 @@ class Utility(object):
 
 class Constants(object):
     PARTITION = '{{NAMESPACE}}'
-    RAW_E_UOM = 'EnergisticsUoM.json'
+    RAW_E_UOM = 'Energistics_Unit_of_Measure_Dictionary.json'
     POSC = 'Energistics.POSC'
     OPEN_SPIRIT = 'Energistics.OpenSpirit'
     OPEN_SPIRIT_JSON = 'OpenSpirit.json'
@@ -108,7 +108,7 @@ class GeneratorOptions(object):
                             action='store_true', default=False)
         parser.add_argument('-f', help='MainFamilies and Families',
                             action='store_true', default=False)
-        parser.add_argument('-p', help='PropertyType parsing (PWLS 3)',
+        parser.add_argument('-p', help='PropertyType parsing (PWLS 3.1)',
                             action='store_true', default=False)
         parser.add_argument('-uq', help='UnitQuantity V1 parsing and workbook generation',
                             action='store_true', default=False)
@@ -407,6 +407,9 @@ class EnergisticsPropertyConverter(object):
             if name == 'property':
                 result = 'none'
             else:
+                # Some unit quantities do not exist in the Energistics UoM; they are prefixed with PWLS.
+                # Newer unit quantities are prefixed with the UoM version
+                name = name.split(':')[-1] if (name.startswith('UoM') and ':' in name) else name
                 result = self.uom.look_up.get(name)
                 if result is None:
                     n = self.unit_quantities_not_found.get(name, 0) + 1
@@ -459,7 +462,9 @@ class ReferenceDataWorkBook(object):
         #   'Revision', ParentName	ParentPropertyTypeID	UnitQuantityID 'Action', 'Comment',
         #   '(COMPANY: insert comment)', 'State']
         look_up = ReferenceDataWorkBook.__get_workbook_look_up(ws)
-        for row, (code, item) in enumerate(catalog.items(), start=2):
+        l_row = 2
+        for row, (code, item) in enumerate(catalog.items(), start=l_row):
+            l_row = row
             for k, v in item.items():
                 key = translate.get(k, '')
                 column = look_up.get(key)
@@ -470,6 +475,11 @@ class ReferenceDataWorkBook(object):
                 column = look_up.get(k)
                 if column is not None:
                     ws.cell(row, column, v)
+        l_row +=1
+        while l_row <= ws.max_row:
+            for c in range(1, ws.max_column):
+                ws.cell(l_row, c).value = None
+            l_row += 1
 
     @staticmethod
     def __handle_relationships(column_name: str, raw_value: str) -> str:
@@ -529,15 +539,15 @@ class EnergisticsUoM(object):
         print(os.path.join(Constants.ENERGISTICS_ROOT, self.UOM))
         self.energistics_uom = Utility.load_json(os.path.join(Constants.ENERGISTICS_ROOT, self.UOM))
         self.look_up = {}
-        for dim in self.energistics_uom['uomDictionary']['unitDimensionSet']['unitDimension']:
-            name = dim['name']
-            dm = dim['dimension']
+        for dim in self.energistics_uom['UnitDimensionSet']['UnitDimension']:
+            name = dim['Name']
+            dm = dim['Dimension']
             qty = dm
             self.look_up[name] = {'name': name, 'dimension': dm, 'quantity': dm}
             self.look_up[dm] = {'name': name, 'dimension': dm, 'quantity': dm}
-        for qty in self.energistics_uom['uomDictionary']['quantityClassSet']['quantityClass']:
-            name = qty['name']
-            dm = self.look_up[qty['dimension']]['dimension']
+        for qty in self.energistics_uom['QuantityClassSet']['QuantityClass']:
+            name = qty['Name']
+            dm = self.look_up[qty['Dimension']]['dimension']
             self.look_up[name] = {'name': name, 'dimension': dm, 'quantity': name}
             if '(' in name:
                 n = name.replace('(', '').replace(')', '')
@@ -1055,39 +1065,39 @@ class EnergisticsUoMCatalog(object):
 
     def get_dimension(self, dimension_code):
         for dim in self.get_dimensions():
-            if dim['dimension'] == dimension_code:
+            if dim['Dimension'] == dimension_code:
                 return dim
         return None
 
     def get_units(self):
-        return self.catalog['uomDictionary']['unitSet']['unit']
+        return self.catalog['UnitSet']['Unit']
 
     def get_dimensions(self):
-        return self.catalog['uomDictionary']['unitDimensionSet']['unitDimension']
+        return self.catalog['UnitDimensionSet']['UnitDimension']
 
     def get_quantities(self):
-        return self.catalog['uomDictionary']['quantityClassSet']['quantityClass']
+        return self.catalog['QuantityClassSet']['QuantityClass']
 
     def get_authority_publication_revision(self) -> Tuple[str, str, str]:
-        return self.catalog['uomDictionary']['originator'], self.catalog['uomDictionary']['title'], \
-               self.catalog['uomDictionary']['@version']
+        return self.catalog['Originator'], self.catalog['Title'], \
+               self.catalog['Version']
 
 
 class Measurement(object):
     def __init__(self, measurements: dict, energistics_um: dict, is_dim):
-        code = energistics_um['name']
+        code = energistics_um['Name']
         name = code
-        dim = energistics_um['dimension']
+        dim = energistics_um['Dimension']
         code = dim if is_dim else name
         prp = measurements.get(code, dict())
         ancestry = dim if is_dim else '.'.join([dim, code])
-        member_units = energistics_um.get('memberUnit')
+        member_units = energistics_um.get('MemberUnit')
         prp['Name'] = name
         prp['Code'] = code
         prp['ID'] = code
         prp['InactiveIndicator'] = False
         prp['UnitDimension'] = dim
-        prp['BaseForConversion'] = energistics_um['baseForConversion']
+        prp['BaseForConversion'] = energistics_um['BaseForConversion']
         if member_units:
             prp['MemberUnits'] = '|'.join(member_units)
         prp['ParentUnitQuantity'] = dim
@@ -1104,21 +1114,21 @@ class Measurement(object):
 class Unit(object):
     def __init__(self, energistics_unit: dict, catalog: EnergisticsUoMCatalog):
         prp = {}
-        sym = energistics_unit['symbol']
+        sym = energistics_unit['Symbol']
         prp['InactiveIndicator'] = False
-        description = energistics_unit.get('description')
+        description = energistics_unit.get('Description')
         if description:
             prp['Description'] = description
         prp['Code'] = sym
         prp['ID'] = sym
-        uq_id = self.__get_unit_quantity_id(sym, energistics_unit['dimension'], catalog)
+        uq_id = self.__get_unit_quantity_id(sym, energistics_unit['Dimension'], catalog)
         prp['UnitQuantityID'] = uq_id
         prp['UnitOfMeasureSymbol'] = sym
-        prp['UnitDimensionCode'] = energistics_unit['dimension']
-        prp['Name'] = energistics_unit['name']
-        prp['IsBaseUnit'] = 'isBase' in energistics_unit
-        dim = catalog.get_dimension(energistics_unit['dimension'])
-        prp['UnitDimensionName'] = dim['name']
+        prp['UnitDimensionCode'] = energistics_unit['Dimension']
+        prp['Name'] = energistics_unit['Name']
+        prp['IsBaseUnit'] = 'IsBase' in energistics_unit
+        dim = catalog.get_dimension(energistics_unit['Dimension'])
+        prp['UnitDimensionName'] = dim['Name']
         a = self.get_number(energistics_unit, 'A')
         b = self.get_number(energistics_unit, 'B')
         c = self.get_number(energistics_unit, 'C')
