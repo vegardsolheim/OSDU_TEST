@@ -386,7 +386,7 @@ Total number of schemas in this group-type: 465
 * [CurveSampleType.1.0.0](reference-data/CurveSampleType.1.0.0.md) &mdash; _The value type of well log curve samples, e.g. Float, double, string._
 * [CustodyEventType.1.0.0](reference-data/CustodyEventType.1.0.0.md) &mdash; _Type of Chain of Custody Action_
 * [DataGovernanceRoleType.1.0.0](reference-data/DataGovernanceRoleType.1.0.0.md) &mdash; _The data governance role a persona in data management can play as defined by the data governance processes._
-* [DataQualityRule.1.0.0](reference-data/DataQualityRule.1.0.0.md) &mdash; _A reference value describing a data quality rule._
+* [DataQualityRule.1.1.0](reference-data/DataQualityRule.1.1.0.md) &mdash; _A reference value describing a data quality rule._
 * [DataQualityRuleSet.1.0.1](reference-data/DataQualityRuleSet.1.0.1.md) &mdash; _A set of data quality rules to assess specific aspects of the trustworthiness of data. It can aggregate references to individual DataQualityRule records as well as other DataQualityRuleSet  records. It is not permitted to create cyclic references._
 * [DataQualityRuleStatus.1.0.0](reference-data/DataQualityRuleStatus.1.0.0.md) &mdash; _The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development._
 * [DataRuleDimensionType.1.0.0](reference-data/DataRuleDimensionType.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._ **(PPDM governed)**

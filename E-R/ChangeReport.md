@@ -2278,3 +2278,6 @@ Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-20
 # Milestone M25.4 Tag v0.28.4
 
 Detailed report of changes _after_ [2025-01-17](./_ChangeReports/ChangeReport-2025-01-17.md).
+
+1. **Generic**
+   1. DataQualityRuleSet.1.0.0 revised to [DataQualityRuleSet.1.1.0](../Guides/MigrationGuides/M25.4/reference-data--DataQualityRule.1.0.0.md) with an added `EvaluatedKind` property. EvaluatedKind identifies the kind that a ruleset applies.
