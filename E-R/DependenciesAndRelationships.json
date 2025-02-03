@@ -7268,6 +7268,49 @@
       }
     ]
   },
+  "dataset--FileCollection.TGS.MDIO.1.0.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractDataset.1.0.1",
+      "AbstractFileCollection.1.0.1"
+    ],
+    "entity_name": "FileCollection.TGS.MDIO",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.1",
+        "name": "Dataset"
+      },
+      {
+        "kind": "osdu:wks:AbstractFileCollection:1.0.1",
+        "name": "FileCollection"
+      }
+    ],
+    "kind": "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFileCollection.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "dataset--PhysicalMedia.1.0.0": {
     "dependencies": [
       "AbstractCommonResources.1.0.0",
@@ -29434,6 +29477,46 @@
       }
     ],
     "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataRuleDimensionTypeID",
+        "targetEntity": "DataRuleDimensionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "reference-data--DataQualityRule.1.1.0",
+    "superseded_by_latest": "reference-data--DataQualityRule.1.1.0"
+  },
+  "reference-data--DataQualityRule.1.1.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.0",
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DataQualityRule",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
     "relations": [
       {
         "cardinality": "1",
@@ -61929,6 +62012,13 @@
       },
       {
         "cardinality": "1",
+        "name": "JobTypeID",
+        "targetEntity": "StimJobType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "WellboreID",
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
@@ -61960,13 +62050,6 @@
         "name": "HoleSectionID",
         "targetEntity": "HoleSection",
         "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "JobTypeID",
-        "targetEntity": "StimJobType",
-        "targetGroup": "reference-data",
         "type": "relation"
       },
       {

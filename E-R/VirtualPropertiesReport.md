@@ -69,6 +69,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.1.0](dataset/FileCollection.Slb.OpenZGY.1.1.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0](dataset/FileCollection.Slb.OpenZGY.1.2.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0](dataset/FileCollection.TGS.MDIO.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--PhysicalMedia:1.0.0](dataset/PhysicalMedia.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--PhysicalMedia:1.0.1](dataset/PhysicalMedia.1.0.1.md) |  - | data.Name | No location defined in schema|
 
@@ -385,6 +386,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--CustodyEventType:1.0.0](reference-data/CustodyEventType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DataGovernanceRoleType:1.0.0](reference-data/DataGovernanceRoleType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DataQualityRule:1.0.0](reference-data/DataQualityRule.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--DataQualityRule:1.1.0](reference-data/DataQualityRule.1.1.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DataQualityRuleSet:1.0.0](reference-data/DataQualityRuleSet.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DataQualityRuleSet:1.0.1](reference-data/DataQualityRuleSet.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--DataQualityRuleStatus:1.0.0](reference-data/DataQualityRuleStatus.1.0.0.md) |  - | data.Name | No location defined in schema|

@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConsistencySourcePotential",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -36,7 +36,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceHI",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -69,7 +69,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceOI",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -102,7 +102,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformancePI",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -135,7 +135,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceS1",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -168,7 +168,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceS2",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -201,7 +201,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceS3",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -234,7 +234,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceTMax",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -267,7 +267,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:VendorNamespace.ConformanceTOC",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -300,7 +300,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellProducing-ProductionDateDefined",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -333,7 +333,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicAcquisitionSurveyingCompanyDefined",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -366,7 +366,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicAcquisitionClientCompanyDefined",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -399,7 +399,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellCompleted-CompletionDateDefined",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -432,7 +432,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.FacilityGeoPoliticalContextDefined",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -465,7 +465,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellTotalDepthIsReasonable",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -498,7 +498,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellOffshoreRelativeDrillFloorElevationIsReasonable",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -531,7 +531,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellBasinDefined",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -564,7 +564,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellGroundLevelLessThanKellyBushing",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -597,7 +597,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellGroundLevelIsReasonable",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -630,7 +630,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellLocationTypeDefined",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -663,7 +663,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellboreProfileTypeDefined",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -696,7 +696,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellSpudDateLaterThan1900",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -729,7 +729,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellSpudDateIsReasonable",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -762,7 +762,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellRigReleaseDateYoungerThanSpudDate",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -795,7 +795,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellFinalDrillDateLaterThan1900",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -828,7 +828,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.WellNameIsDefined",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -861,7 +861,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicAcquisitionDatesConsistent",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -894,7 +894,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicReferenceElevationDefined",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -927,7 +927,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicBinGridCornerPointsDefined",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -960,7 +960,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicActivityEndTimeTimeZoneDefined",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -993,7 +993,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.SeismicBinGridMinInlineLessThanMaxInline",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1026,7 +1026,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:PPDM.BinGridRotationRange",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1059,7 +1059,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginI",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1090,7 +1090,7 @@
     },
     {
       "id": "{{NAMESPACE}}:reference-data--DataQualityRule:OperatorNamespace.MDR.SeismicBinGrid.P6BinGridOriginJ",
-      "kind": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+      "kind": "osdu:wks:reference-data--DataQualityRule:1.1.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"

@@ -188,6 +188,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [CustodyEventType.1.0.0](../reference-data/CustodyEventType.1.0.0.md) | allOf | one |  |
 | Included by | [DataGovernanceRoleType.1.0.0](../reference-data/DataGovernanceRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRule.1.0.0](../reference-data/DataQualityRule.1.0.0.md) | allOf | one |  |
+| Included by | [DataQualityRule.1.1.0](../reference-data/DataQualityRule.1.1.0.md) | allOf | one |  |
 | Included by | [DataQualityRuleSet.1.0.0](../reference-data/DataQualityRuleSet.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRuleSet.1.0.1](../reference-data/DataQualityRuleSet.1.0.1.md) | allOf | one |  |
 | Included by | [DataQualityRuleStatus.1.0.0](../reference-data/DataQualityRuleStatus.1.0.0.md) | allOf | one |  |

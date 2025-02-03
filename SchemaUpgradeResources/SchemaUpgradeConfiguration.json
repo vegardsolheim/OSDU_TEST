@@ -652,6 +652,9 @@
   "osdu:wks:reference-data--CorePreservationType:1.0.1": [
     "osdu:wks:reference-data--CorePreservationType:1.0.0"
   ],
+  "osdu:wks:reference-data--DataQualityRule:1.1.0": [
+    "osdu:wks:reference-data--DataQualityRule:1.0.0"
+  ],
   "osdu:wks:reference-data--DataQualityRuleSet:1.0.1": [
     "osdu:wks:reference-data--DataQualityRuleSet:1.0.0"
   ],

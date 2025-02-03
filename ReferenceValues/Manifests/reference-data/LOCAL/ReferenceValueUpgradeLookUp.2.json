@@ -5428,8 +5428,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
+        "CommitDate": "2025-01-15T03:32:55+00:00"
       }
     },
     {
@@ -9301,8 +9301,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
+        "CommitDate": "2025-01-15T03:32:55+00:00"
       }
     },
     {
@@ -12919,8 +12919,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
+        "CommitDate": "2025-01-15T03:32:55+00:00"
       }
     },
     {
@@ -18577,8 +18577,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
+        "CommitDate": "2025-01-15T03:32:55+00:00"
       }
     },
     {
@@ -18709,8 +18709,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
+        "CommitDate": "2025-01-15T03:32:55+00:00"
       }
     },
     {
@@ -18776,8 +18776,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
+        "CommitDate": "2025-01-15T03:32:55+00:00"
       }
     },
     {
@@ -19257,6 +19257,14 @@
             }
           ],
           "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -21673,6 +21681,14 @@
             }
           ],
           "osdu:wks:reference-data--DataQualityRule:1.0.0": [
+            {
+              "Path": "data.ResourceCurationStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--DataQualityRule:1.1.0": [
             {
               "Path": "data.ResourceCurationStatus",
               "SearchModeIDs": [
@@ -27233,8 +27249,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 4d280655.",
+        "CommitDate": "2025-01-24T13:24:37+00:00"
       }
     },
     {
@@ -27727,6 +27743,14 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--PhysicalMedia:1.0.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
@@ -30136,6 +30160,14 @@
             }
           ],
           "osdu:wks:reference-data--DataQualityRule:1.0.0": [
+            {
+              "Path": "data.ResourceLifecycleStatus",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--DataQualityRule:1.1.0": [
             {
               "Path": "data.ResourceLifecycleStatus",
               "SearchModeIDs": [
@@ -35696,8 +35728,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 4d280655.",
+        "CommitDate": "2025-01-24T13:24:37+00:00"
       }
     },
     {
@@ -36181,6 +36213,14 @@
               ]
             }
           ],
+          "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
           "osdu:wks:dataset--PhysicalMedia:1.0.0": [
             {
               "Path": "data.ResourceSecurityClassification",
@@ -38590,6 +38630,14 @@
             }
           ],
           "osdu:wks:reference-data--DataQualityRule:1.0.0": [
+            {
+              "Path": "data.ResourceSecurityClassification",
+              "SearchModeIDs": [
+                "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+              ]
+            }
+          ],
+          "osdu:wks:reference-data--DataQualityRule:1.1.0": [
             {
               "Path": "data.ResourceSecurityClassification",
               "SearchModeIDs": [
@@ -44150,8 +44198,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 4d280655.",
+        "CommitDate": "2025-01-24T13:24:37+00:00"
       }
     },
     {
@@ -44202,8 +44250,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
+        "CommitDate": "2025-01-15T03:32:55+00:00"
       }
     },
     {
@@ -44265,8 +44313,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
+        "CommitDate": "2025-01-15T03:32:55+00:00"
       }
     },
     {
@@ -44407,8 +44455,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
+        "CommitDate": "2025-01-15T03:32:55+00:00"
       }
     },
     {
@@ -45022,8 +45070,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
+        "CommitDate": "2025-01-15T03:32:55+00:00"
       }
     },
     {
@@ -46028,8 +46076,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
+        "CommitDate": "2025-01-15T03:32:55+00:00"
       }
     },
     {
@@ -46124,8 +46172,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
+        "CommitDate": "2025-01-15T03:32:55+00:00"
       }
     },
     {
@@ -49104,8 +49152,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA f067a2cc.",
-        "CommitDate": "2025-01-14T10:57:06+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 6262022e.",
+        "CommitDate": "2025-01-15T03:32:55+00:00"
       }
     },
     {

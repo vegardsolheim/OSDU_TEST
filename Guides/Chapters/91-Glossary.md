@@ -687,7 +687,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Data-Quality-Rule"></a>
 * **Data Quality Rule**<br>
   (OSDU entity type **DataQualityRule** in group-type reference-data) Description: _A reference value describing a data quality rule._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--DataQualityRule](../../E-R/reference-data/DataQualityRule.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [reference-data--DataQualityRule](../../E-R/reference-data/DataQualityRule.1.1.0.md)
 <a name="Data-Quality-Rule-Set"></a>
 * **Data Quality Rule Set**<br>
   (OSDU entity type **DataQualityRuleSet** in group-type reference-data) Description: _A set of data quality rules to assess specific aspects of the trustworthiness of data. It can aggregate references to individual DataQualityRule records as well as other DataQualityRuleSet  records. It is not permitted to create cyclic references._<br>
@@ -1048,6 +1048,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **File Collection Slb Open ZGY**<br>
   (OSDU entity type **FileCollection.Slb.OpenZGY** in group-type dataset) Description: _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._<br>
     &rarr; _OSDU types/schemas:_ [dataset--FileCollection.Slb.OpenZGY](../../E-R/dataset/FileCollection.Slb.OpenZGY.1.2.0.md)
+<a name="File-Collection-TGSMDIO"></a>
+* **File Collection TGSMDIO**<br>
+  (OSDU entity type **FileCollection.TGS.MDIO** in group-type dataset) Description: _The dataset representation for optimized seismic access using the (Multi-dimensional input-output) framework._<br>
+    &rarr; _OSDU types/schemas:_ [dataset--FileCollection.TGS.MDIO](../../E-R/dataset/FileCollection.TGS.MDIO.1.0.0.md)
 <a name="File-Compressed-Vector-Headers"></a>
 * **File Compressed Vector Headers**<br>
   (OSDU entity type **File.CompressedVectorHeaders** in group-type dataset) Description: _A File type carrying compression and vector header mapping information._<br>

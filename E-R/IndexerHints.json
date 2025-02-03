@@ -345,6 +345,9 @@
   "osdu:wks:dataset--FileCollection.Slb.OpenZGY:1.2.0": {
     "data.DatasetProperties.FileSourceInfos[]": "object"
   },
+  "osdu:wks:dataset--FileCollection.TGS.MDIO:1.0.0": {
+    "data.DatasetProperties.FileSourceInfos[]": "object"
+  },
   "osdu:wks:dataset--PhysicalMedia:1.0.0": {
     "data.DatasetProperties.PreviousStorageLocations[]": "object",
     "data.DatasetProperties.NameAliases[]": "nested"
@@ -2934,6 +2937,9 @@
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--DataQualityRule:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--DataQualityRule:1.1.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--DataQualityRuleSet:1.0.0": {

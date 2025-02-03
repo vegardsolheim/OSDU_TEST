@@ -152,7 +152,7 @@ Total number of schemas in this group-type: 1
 
 ## "dataset" Group-Type Schemas
 
-Total number of schemas in this group-type: 26
+Total number of schemas in this group-type: 27
 
 &rarr; [Usage Guide documentation for group type `dataset`, Chapter 2.3 Dataset](../Guides/Chapters/02-GroupType.md#23-dataset)
 
@@ -181,6 +181,7 @@ Total number of schemas in this group-type: 26
 * [FileCollection.SEGD.1.2.0](dataset/FileCollection.SEGD.1.2.0.md) &mdash; _A generic representation for  SEGD dataset represented as set of files, e.g. representing original tape reels._
 * [FileCollection.SEGY.1.3.0](dataset/FileCollection.SEGY.1.3.0.md) &mdash; _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._
 * [FileCollection.Slb.OpenZGY.1.2.0](dataset/FileCollection.Slb.OpenZGY.1.2.0.md) &mdash; _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._
+* [FileCollection.TGS.MDIO.1.0.0](dataset/FileCollection.TGS.MDIO.1.0.0.md) &mdash; _The dataset representation for optimized seismic access using the (Multi-dimensional input-output) framework._
 * [PhysicalMedia.1.0.1](dataset/PhysicalMedia.1.0.1.md) &mdash; _A dataset record representing physical (non-digital) media, for example tape reels, tape cassettes, paper hard copies, prints, which are located in some warehouse represented by a StorageFacility._
 
 ---
@@ -385,7 +386,7 @@ Total number of schemas in this group-type: 465
 * [CurveSampleType.1.0.0](reference-data/CurveSampleType.1.0.0.md) &mdash; _The value type of well log curve samples, e.g. Float, double, string._
 * [CustodyEventType.1.0.0](reference-data/CustodyEventType.1.0.0.md) &mdash; _Type of Chain of Custody Action_
 * [DataGovernanceRoleType.1.0.0](reference-data/DataGovernanceRoleType.1.0.0.md) &mdash; _The data governance role a persona in data management can play as defined by the data governance processes._
-* [DataQualityRule.1.0.0](reference-data/DataQualityRule.1.0.0.md) &mdash; _A reference value describing a data quality rule._
+* [DataQualityRule.1.1.0](reference-data/DataQualityRule.1.1.0.md) &mdash; _A reference value describing a data quality rule._
 * [DataQualityRuleSet.1.0.1](reference-data/DataQualityRuleSet.1.0.1.md) &mdash; _A set of data quality rules to assess specific aspects of the trustworthiness of data. It can aggregate references to individual DataQualityRule records as well as other DataQualityRuleSet  records. It is not permitted to create cyclic references._
 * [DataQualityRuleStatus.1.0.0](reference-data/DataQualityRuleStatus.1.0.0.md) &mdash; _The status of a DataQualityRule in assessments controlling whether or not the rule is evaluated or under development._
 * [DataRuleDimensionType.1.0.0](reference-data/DataRuleDimensionType.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._ **(PPDM governed)**

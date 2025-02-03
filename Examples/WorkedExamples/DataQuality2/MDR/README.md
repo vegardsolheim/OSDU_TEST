@@ -4,7 +4,7 @@
 
 # Minimum Data Requirements
 
-Minimum Data requirements can be expressed as [DataQualityRule](../../../../E-R/reference-data/DataQualityRule.1.0.0.md)
+Minimum Data requirements can be expressed as [DataQualityRule](../../../../E-R/reference-data/DataQualityRule.1.1.0.md)
 and grouped or reused in [DataQualityRuleSet](../../../../E-R/reference-data/DataQualityRuleSet.1.0.1.md).
 
 ExxonMobil donated a set of Minimum Data Requirements as a
