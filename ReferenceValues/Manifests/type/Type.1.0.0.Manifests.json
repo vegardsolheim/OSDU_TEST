@@ -30393,6 +30393,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SampleImageParameters",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleImageParameters",
+        "Description": "The Image parameters for sample related images. Examples include sample image type, magnification and lighting conditions.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleImageParameters.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SampleImageParameters:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SampleImageParameters.1",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SampleImageParameters.1",
+        "Description": "The Image parameters for sample related images. Examples include sample image type, magnification and lighting conditions.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleImageParameters.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SampleImageParameters:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:SampleOrientationType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -44649,8 +44723,8 @@
         "Name": "SampleImage",
         "Description": "An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SampleImage.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--SampleImage:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SampleImage.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SampleImage:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -44681,8 +44755,8 @@
         "Name": "SampleImage.1",
         "Description": "An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SampleImage.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--SampleImage:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SampleImage.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SampleImage:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

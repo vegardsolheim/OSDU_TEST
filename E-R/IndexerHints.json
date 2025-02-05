@@ -3724,6 +3724,9 @@
   "osdu:wks:reference-data--SampleContainerType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--SampleImageParameters:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--SampleOrientationType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
@@ -5827,6 +5830,16 @@
     "data.Remarks[]": "flattened"
   },
   "osdu:wks:work-product-component--SampleImage:1.0.0": {
+    "data.Artefacts[]": "flattened",
+    "data.TechnicalAssurances[]": "nested",
+    "data.TechnicalAssurances[].Reviewers[]": "flattened",
+    "data.TechnicalAssurances[].AcceptableUsage[]": "flattened",
+    "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
+    "data.NameAliases[]": "nested",
+    "data.GeoContexts[]": "nested",
+    "data.LineageAssertions[]": "flattened"
+  },
+  "osdu:wks:work-product-component--SampleImage:1.1.0": {
     "data.Artefacts[]": "flattened",
     "data.TechnicalAssurances[]": "nested",
     "data.TechnicalAssurances[].Reviewers[]": "flattened",

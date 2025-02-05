@@ -1,0 +1,86 @@
+{
+  "x-osdu-review-status": "Pending",
+  "x-osdu-governance-model": "OPEN",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/SampleImageParameters.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SampleImageParameters",
+  "description": "The Image parameters for sample related images. Examples include sample image type, magnification and lighting conditions.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ParameterValueType": {
+          "type": "string",
+          "title": "Parameter Value Type",
+          "description": "The expected `ImageParameters` value type for this image parameter, for example  a numeric value, a boolean value, a string or a reference.",
+          "example": "Numeric|Boolean|String"
+        },
+        "ResolutionSourceTypeID": {
+          "type": "string",
+          "title": "Resolution Source TypeID",
+          "description": "The source of the pixel resolution for this sample image. For example, inferred from a scale bar or known. Only applicable to the `ResolutionSource` property.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageResolutionSourceType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ColourSpaceTypeID": {
+          "type": "string",
+          "title": "Colour Space Type ID",
+          "description": "The colour space type for this sample image. Examples include RGB, Monochrome & CYMK. Only applicable to the `ColourSpace` property",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageColourSpaceType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ImageTypeID": {
+          "type": "string",
+          "title": "Image Type ID",
+          "description": "The type of sample image. For example optical, electron or X ray. Only applicable to the `ImageType` property.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "OpticalLightPathTypeID": {
+          "type": "string",
+          "title": "Optical Light Path Type ID",
+          "description": "The light path for this sample image. For example incident or transmitted. Only applicable to the `OpticalLightPath` property",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageOpticalLightPathType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "LightingConditionTypeID": {
+          "type": "string",
+          "title": "Image Lighting Condition Type ID",
+          "description": "The mode of lighting for this sample image. Examples include Natural, White and Ultraviolet. Only applicable to the `OpticalLightMode` property.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageImageLightingCondition:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "OpticalLightFilterTypeID": {
+          "type": "string",
+          "title": "Optical Light Filter Type ID",
+          "description": "The type of filter applied to the light source of this sample image. Examples include Cross Polarised, Brightfield and Darkfield. Only applicable to the `OpticalLightFilterType` property.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageOpticalLightFilterType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "BeamTypeID": {
+          "type": "string",
+          "title": "BeamTypeID",
+          "description": "The type of beam in the electron microscope for this sample image. For example, electron or ion beam. Only applicable to the `ImagingBeamType` property.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageBeamTypeID:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "XRayDetectorTypeID": {
+          "type": "string",
+          "title": "XRayDetectorTypeID",
+          "description": "The type of X Ray detector used for this sample image. Examples include Wavelength Dispersive Detector WDS/WDX) and Energy Dispersive Detector (EDS/EDX). Only applicable to the `XRayDetectorType` property.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageXRayDetectorTypeID:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        }
+      }
+    }
+  ]
+}

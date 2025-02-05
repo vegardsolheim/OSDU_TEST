@@ -16,6 +16,14 @@
 
 [Back to TOC](#TOC)
 
+## work-product-component Group Type
+
+* [Migration from osdu:wks:work-product-component--SampleImage:1.0.0 &rarr; osdu:wks:work-product-component--SampleImage:1.1.0](work-product-component--SampleImage.1.0.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ---
 
 # Links
