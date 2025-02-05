@@ -56,7 +56,9 @@ class Constants(object):
     PROPOSALS_FOLDER = ['Proposals']
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
-    DDMS_FOOTPRINT_CACHE_FOLDER = ['SelfContainedSchemas', 'DdmsFootprintCache']  # ignored in .gitignore
+    DDMS_FOOTPRINT_CACHE_FOLDER = ['Examples', 'WorkedExamples', 'Capabilities', 'records']
+    # once the content is really owned by the DDMSs, this can move into a real cache
+    # ['SelfContainedSchemas', 'DdmsFootprintCache']  # ignored in .gitignore
     CHANGE_LOGS = 'ChangeLogs'
     SCHEMA_UPGRADE_RESOURCES = 'SchemaUpgradeResources'
     SCHEMA_UPGRADE_RESOURCES_FOLDER = str(os.path.join(SCHEMA_ROOT, SCHEMA_UPGRADE_RESOURCES))
