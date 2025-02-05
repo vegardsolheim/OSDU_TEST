@@ -53,7 +53,7 @@ should help to inform users of the platform of those who can provide that protec
 * Consumers will have to guard themselves against incomplete data. The following mechanisms can be used:
   * Technical Assurance — this is a sophisticated method to tag data records for usage by specific personas and
     workflows, for more details, see [6.3 Technical Assurance](06-LifecycleProperties.md#63-technical-assurance).
-  * Data Quality Assessments — [DataQualityRule](../../E-R/reference-data/DataQualityRule.1.0.0.md) aggregated in
+  * Data Quality Assessments — [DataQualityRule](../../E-R/reference-data/DataQualityRule.1.1.0.md) aggregated in
     [DataQualityRuleSet](../../E-R/reference-data/DataQualityRuleSet.1.0.1.md) supply the rules, which can be required
     for data to become consumable according to company standards and application requirements. Results can be captured
     by [DataQuality](../../E-R/work-product-component/DataQuality.2.0.0.md) records associated to the assessed objects.
@@ -76,9 +76,9 @@ The `data.ExtensionProperties` is intended as container for non-OSDU content, ho
 `"type": "object"` which doesn't provide the indexer with any useful information. All content in
 `data.ExtensionProperties` remains invisible to Search.
 
-Arrays of objects are a challenge for the indexer and search - there are metadata in the schema, explained in 
-[Appendix D.3.3 `x-osdu-indexing` - Indexing Hints](93-OSDU-Schemas.md#appendix-d33-x-osdu-indexing-indexing-hints). 
-There is [Indexer Hints Report](../../E-R/IndexerHintsReport.md) listing the settings for all the arrays in all 
+Arrays of objects are a challenge for the indexer and search - there are metadata in the schema, explained in
+[Appendix D.3.3 `x-osdu-indexing` - Indexing Hints](93-OSDU-Schemas.md#appendix-d33-x-osdu-indexing-indexing-hints).
+There is [Indexer Hints Report](../../E-R/IndexerHintsReport.md) listing the settings for all the arrays in all
 entities.
 
 ### 1.4.2 Extensions

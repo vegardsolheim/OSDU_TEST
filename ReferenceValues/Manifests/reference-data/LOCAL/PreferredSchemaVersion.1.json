@@ -6318,11 +6318,11 @@
         "Description": "Minimum, maximum and preferred schema version (also known as kind) for \"osdu:wks:reference-data--DataQualityRule:1\".",
         "Code": "osdu:wks:reference-data--DataQualityRule:1",
         "MinimumKindVersion": "osdu:wks:reference-data--DataQualityRule:1.0.0",
-        "PreferredKindVersion": "osdu:wks:reference-data--DataQualityRule:1.0.0",
-        "MaximumKindVersion": "osdu:wks:reference-data--DataQualityRule:1.0.0",
+        "PreferredKindVersion": "osdu:wks:reference-data--DataQualityRule:1.1.0",
+        "MaximumKindVersion": "osdu:wks:reference-data--DataQualityRule:1.1.0",
         "IsPreferredMajorVersion": true,
-        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA 69d7c778.",
-        "CommitDate": "2024-11-15T12:51:49+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/PreferredSchemaVersion.1.xlsx; commit SHA be5771bd.",
+        "CommitDate": "2025-01-24T13:27:33+00:00"
       }
     },
     {

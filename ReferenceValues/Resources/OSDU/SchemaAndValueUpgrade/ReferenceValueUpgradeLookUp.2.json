@@ -21369,6 +21369,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--DataQualityRule:1.1.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--DataQualityRuleSet:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -29818,6 +29826,14 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--DataQualityRule:1.1.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--DataQualityRuleSet:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -38251,6 +38267,14 @@
         }
       ],
       "osdu:wks:reference-data--DataQualityRule:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--DataQualityRule:1.1.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
