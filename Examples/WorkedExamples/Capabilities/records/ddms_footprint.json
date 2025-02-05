@@ -3,7 +3,7 @@
     "Name": "Rock and Fluid Sample (RAFS) DDMS",
     "Description": "The data footprint declared by the RAFS DDMS as capability.",
     "DdmsVersion": "v2",
-    "DocumentationURL": "https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/readme.md",
+    "DocumentationURL": "https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/rock-and-fluid-sample/rafs-ddms-services/-/blob/main/docs/tutorial/README.md",
     "CoveredItems": [
         {
             "WKS": "rafsddms:wks:work-product-component--MultiPhaseFlowMeterCalibration:1.0.0"
