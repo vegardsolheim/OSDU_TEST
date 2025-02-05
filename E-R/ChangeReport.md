@@ -2281,3 +2281,9 @@ Detailed report of changes _after_ [2025-01-17](./_ChangeReports/ChangeReport-20
 
 1. **Generic**
    1. DataQualityRuleSet.1.0.0 revised to [DataQualityRuleSet.1.1.0](../Guides/MigrationGuides/M25.4/reference-data--DataQualityRule.1.0.0.md) with an added `EvaluatedKind` property. EvaluatedKind identifies the kind that a ruleset applies.
+   2. **Catalogs:** Content updates for
+      1. Energistics Unit of Measure 1.0.1 update for 
+         [reference-data--UnitQuantity](../Guides/MigrationGuides/M25.4/reference-data--UnitQuantity.1.0.0.md),
+         [reference-data--UnitOfMeasure](../Guides/MigrationGuides/M25.4/reference-data--UnitOfMeasure.1.0.0.md) and 
+         related [reference-data--UnitOfMeasureConfiguration](../Guides/MigrationGuides/M25.4/reference-data--UnitOfMeasureConfiguration.1.0.0.md).
+      2. Snapshot update for Energistics PWLS Property 3.1 [reference-data--PropertyType](../Guides/MigrationGuides/M25.4/reference-data--PropertyType.1.0.0.md).
