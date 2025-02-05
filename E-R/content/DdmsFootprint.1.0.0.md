@@ -4,10 +4,10 @@
 
 [[_TOC_]]
 
-# Ddms Footprint [Status: Pending]
+# Ddms Footprint [Status: Accepted]
 A content schema defining which group-type--EntityType a given DDMS instance can serve.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:content--DdmsFootprint:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.4, tag v0.28.4
 * Link to &rarr; Proposal workbook [DdmsFootprint.1.0.0.xlsx](../../Proposals/content/DdmsFootprint.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema DdmsFootprint.1.0.0.json](../../Authoring/content/DdmsFootprint.1.0.0.json)
