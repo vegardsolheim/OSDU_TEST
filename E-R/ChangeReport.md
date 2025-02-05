@@ -2281,3 +2281,11 @@ Detailed report of changes _after_ [2025-01-17](./_ChangeReports/ChangeReport-20
 
 1. **Generic**
    1. DataQualityRuleSet.1.0.0 revised to [DataQualityRuleSet.1.1.0](../Guides/MigrationGuides/M25.4/reference-data--DataQualityRule.1.0.0.md) with an added `EvaluatedKind` property. EvaluatedKind identifies the kind that a ruleset applies.
+
+2. OSDU Capability Mapping
+    1. Added a content schema [DdmsFootprint](./content/DdmsFootprint.1.0.0.md), which enables eventually DDMS
+       implementations to publish their provided content associated to the co-called 'catalog' schemas provided by OSDU
+       Data Definitions. Currently, the DDMS footprints are kept as a copy in
+       the [WorkedExamples](../Examples/WorkedExamples/Capabilities/records) folder. Eventually, they will be downloaded
+       from the DDMS implementation repositories. More details in the 
+       [WorkedExamples](../Examples/WorkedExamples/Capabilities/README.md) section.
