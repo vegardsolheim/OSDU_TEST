@@ -1848,6 +1848,54 @@
     "LastCommitDate": "2024-02-09T16:51:15+00:00"
   },
   {
+    "kind": "reference-data--SampleImageBeamType:1.0.0",
+    "Key": "SampleImageBeamType.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleImageBeamType.1.json",
+    "LastCommitDate": "2025-02-07T06:33:11+00:00"
+  },
+  {
+    "kind": "reference-data--SampleImageColourSpace:1.0.0",
+    "Key": "SampleImageColourSpace.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleImageColourSpace.1.json",
+    "LastCommitDate": "2025-02-07T06:33:11+00:00"
+  },
+  {
+    "kind": "reference-data--SampleImageLightingCondition:1.0.0",
+    "Key": "SampleImageLightingCondition.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleImageLightingCondition.1.json",
+    "LastCommitDate": "2025-02-07T06:33:11+00:00"
+  },
+  {
+    "kind": "reference-data--SampleImageOpticalLightFilter:1.0.0",
+    "Key": "SampleImageOpticalLightFilter.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleImageOpticalLightFilter.1.json",
+    "LastCommitDate": "2025-02-07T06:33:11+00:00"
+  },
+  {
+    "kind": "reference-data--SampleImageOpticalLightPath:1.0.0",
+    "Key": "SampleImageOpticalLightPath.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleImageOpticalLightPath.1.json",
+    "LastCommitDate": "2025-02-07T06:33:11+00:00"
+  },
+  {
+    "kind": "reference-data--SampleImageParameters:1.0.0",
+    "Key": "SampleImageParameters.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleImageParameters.1.json",
+    "LastCommitDate": "2025-02-07T06:33:11+00:00"
+  },
+  {
+    "kind": "reference-data--SampleImageResolutionSource:1.0.0",
+    "Key": "SampleImageResolutionSource.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleImageResolutionSource.1.json",
+    "LastCommitDate": "2025-02-07T06:33:11+00:00"
+  },
+  {
+    "kind": "reference-data--SampleImageXRayDetector:1.0.0",
+    "Key": "SampleImageXRayDetector.1",
+    "FileName": "ReferenceValues/Manifests/reference-data/OPEN/SampleImageXRayDetector.1.json",
+    "LastCommitDate": "2025-02-07T06:33:11+00:00"
+  },
+  {
     "kind": "reference-data--SampleOrientationType:1.0.1",
     "Key": "SampleOrientationType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/FIXED/SampleOrientationType.1.json",
@@ -1917,13 +1965,13 @@
     "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
     "Key": "SchemaUpgradeSpecification.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.json",
-    "LastCommitDate": "2025-01-24T13:24:37+00:00"
+    "LastCommitDate": "2025-02-07T03:50:37+00:00"
   },
   {
     "kind": "reference-data--SchemaUpgradeChain:1.0.0",
     "Key": "SchemaUpgradeChain.1",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.json",
-    "LastCommitDate": "2025-01-24T13:24:37+00:00"
+    "LastCommitDate": "2025-02-07T03:23:11+00:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.1",
@@ -2715,6 +2763,6 @@
     "kind": "reference-data--ReferenceValueUpgradeLookUp:2.0.0",
     "Key": "ReferenceValueUpgradeLookUp.2",
     "FileName": "ReferenceValues/Manifests/reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json",
-    "LastCommitDate": "2025-02-05T07:19:40+00:00"
+    "LastCommitDate": "2025-01-15T03:32:55+00:00"
   }
 ]

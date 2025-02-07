@@ -1,0 +1,173 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleImageLightingCondition:Ambient",
+      "kind": "osdu:wks:reference-data--SampleImageLightingCondition:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ambient",
+        "Description": "Image collected in natural light.",
+        "Code": "Ambient",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx; commit SHA b0e160e6.",
+        "CommitDate": "2025-02-07T06:33:11+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleImageLightingCondition:Tuneable",
+      "kind": "osdu:wks:reference-data--SampleImageLightingCondition:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tuneable",
+        "Description": "Tuneable source, including hyperspectral (100 to 1000 nm)",
+        "Code": "Tuneable",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx; commit SHA b0e160e6.",
+        "CommitDate": "2025-02-07T06:33:11+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleImageLightingCondition:Natural",
+      "kind": "osdu:wks:reference-data--SampleImageLightingCondition:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Natural",
+        "Description": "Image collected in natural light.",
+        "Code": "Natural",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx; commit SHA b0e160e6.",
+        "CommitDate": "2025-02-07T06:33:11+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleImageLightingCondition:UltraViolet",
+      "kind": "osdu:wks:reference-data--SampleImageLightingCondition:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ultraviolet",
+        "Description": "Image collected in ultraviolet light, of wavelengths from 10 to 400 nm",
+        "Code": "UltraViolet",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx; commit SHA b0e160e6.",
+        "CommitDate": "2025-02-07T06:33:11+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleImageLightingCondition:White",
+      "kind": "osdu:wks:reference-data--SampleImageLightingCondition:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "White",
+        "Description": "Image collected in artificial white light.",
+        "Code": "White",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx; commit SHA b0e160e6.",
+        "CommitDate": "2025-02-07T06:33:11+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleImageLightingCondition:WhiteWithFlash",
+      "kind": "osdu:wks:reference-data--SampleImageLightingCondition:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "White With Flash",
+        "Description": "Image collected in artificial white light with flash.",
+        "Code": "WhiteWithFlash",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx; commit SHA b0e160e6.",
+        "CommitDate": "2025-02-07T06:33:11+00:00"
+      }
+    }
+  ]
+}

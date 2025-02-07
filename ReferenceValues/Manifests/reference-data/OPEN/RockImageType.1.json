@@ -28,11 +28,11 @@
           }
         ],
         "ID": "Photo",
-        "Description": "An image created using a camera",
+        "Description": "DEPRECATED: Please use Code=\"OpticalPhotograph\" with Name=\"Optical Photograph\" instead. An image created using a camera",
         "Code": "Photo",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Deprecated.",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -62,11 +62,11 @@
           }
         ],
         "ID": "Micro.Standard",
-        "Description": "An image created through a microscope and a microscopy camera",
+        "Description": "DEPRECATED: Please use Code=\"OpticalPhotomicrograph\" with Name=\"Optical Photomicrograph\" instead. a microscope and a microscopy camera",
         "Code": "Micro.Standard",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Deprecated.",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -99,8 +99,8 @@
         "Description": "An image created through a microscope and a microscopy camera using a Nicol Prism polariser",
         "Code": "Micro.CrossedPolar",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Deprecated.",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -198,11 +198,11 @@
           }
         ],
         "ID": "CT",
-        "Description": "An image created using an x-ray source",
+        "Description": "An image created using X-ray computed tomography, which captures multiple X-ray images from different angles to reconstruct detailed 3D models or cross-sectional slices of a sample. Commonly used for visualising internal structures in geological samples, CT provides high-resolution insights into a sample's internal features.",
         "Code": "CT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "(COMPANY: insert comment)": "Updated description to accommodate a new `X-rayImaging` value.",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -232,11 +232,10 @@
           }
         ],
         "ID": "SEM.BackScattered",
-        "Description": "An image created using a Back-scattered Light Scanning electron Microscope",
+        "Description": "DEPRECATED: Please use Code=\"Electron.BackscatteredElectron\" with Name=\"Backscattered Electron\" instead. An image created using a Back-scattered Light Scanning electron Microscope",
         "Code": "SEM.BackScattered",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
       }
     },
     {
@@ -266,11 +265,323 @@
           }
         ],
         "ID": "SEM.FocussedIonBeam",
-        "Description": "An image created using a Focussed Ion Beam Scanning Electron Microscope",
+        "Description": "DEPRECATED: Please use Code=\"Electron\" with Name=\"Electron\" instead. An image created using a Focussed Ion Beam Scanning Electron Microscope",
         "Code": "SEM.FocussedIonBeam",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA 56f7c736.",
-        "CommitDate": "2024-02-09T16:51:15+00:00"
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockImageType:Electron",
+      "kind": "osdu:wks:reference-data--RockImageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Electron",
+        "NameAlias": [
+          {
+            "AliasName": "Scanning Electron Microscope"
+          }
+        ],
+        "Description": "An image created using an electron beam",
+        "Code": "Electron",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockImageType:Electron.SecondaryElectron",
+      "kind": "osdu:wks:reference-data--RockImageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Secondary Electron",
+        "NameAlias": [
+          {
+            "AliasName": "SE"
+          }
+        ],
+        "Description": "A scanning electron microscope image created using detected secondary electrons",
+        "Code": "Electron.SecondaryElectron",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockImageType:Electron.BackscatteredElectron",
+      "kind": "osdu:wks:reference-data--RockImageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Backscattered Electron",
+        "NameAlias": [
+          {
+            "AliasName": "BSE"
+          }
+        ],
+        "Description": "A scanning electron microscope image created using detected backscattered electrons",
+        "Code": "Electron.BackscatteredElectron",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockImageType:Electron.AugerElectron",
+      "kind": "osdu:wks:reference-data--RockImageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Auger Electron",
+        "Description": "A scanning electron microscope image created using detected auger electrons",
+        "Code": "Electron.AugerElectron",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockImageType:Electron.Cathodoluminescence",
+      "kind": "osdu:wks:reference-data--RockImageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cathodoluminescence",
+        "NameAlias": [
+          {
+            "AliasName": "CL"
+          }
+        ],
+        "Description": "A scanning electron microscope image created using cathodoluminescence",
+        "Code": "Electron.Cathodoluminescence",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockImageType:Electron.CharacteristicXRay",
+      "kind": "osdu:wks:reference-data--RockImageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Characteristic X-ray",
+        "Description": "A scanning electron microscope image created using detected characteristic x-rays",
+        "Code": "Electron.CharacteristicXRay",
+        "AttributionAuthority": "OSDU",
+        "(COMPANY: insert comment)": "Rejected in favour of a simplified and single X-ray imaging value",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockImageType:Electron.ContinuousXRay",
+      "kind": "osdu:wks:reference-data--RockImageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Continuous X-ray",
+        "Description": "A scanning electron microscope image created using detected continuous x-rays",
+        "Code": "Electron.ContinuousXRay",
+        "AttributionAuthority": "OSDU",
+        "(COMPANY: insert comment)": "Rejected in favour of a simplified and single X-ray imaging value",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockImageType:OpticalPhotograph",
+      "kind": "osdu:wks:reference-data--RockImageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Optical Photograph",
+        "NameAlias": [
+          {
+            "AliasName": "Photo"
+          }
+        ],
+        "Description": "An image created using a camera",
+        "Code": "OpticalPhotograph",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockImageType:OpticalPhotomicrograph",
+      "kind": "osdu:wks:reference-data--RockImageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Optical Photomicrograph",
+        "NameAlias": [
+          {
+            "AliasName": "Photomicrograph"
+          },
+          {
+            "AliasName": "Micrograph"
+          }
+        ],
+        "Description": "An image created through a microscope and a microscopy camera",
+        "Code": "OpticalPhotomicrograph",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockImageType:XrayImaging",
+      "kind": "osdu:wks:reference-data--RockImageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "X-ray Imaging",
+        "NameAlias": [
+          {
+            "AliasName": "Characteristic X-ray"
+          },
+          {
+            "AliasName": "Continuous X-ray"
+          }
+        ],
+        "Description": "An image produced using X-ray radiation, including techniques like radiography, phase-contrast imaging, and spectroscopic imaging. This category encompasses both Characteristic X-ray Imaging (for elemental mapping) and Continuous X-ray Imaging (for general radiography). Applications include inspecting materials for internal flaws, elemental analysis in sciences, and studying crystallography or microstructures.",
+        "Code": "XrayImaging",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook ReferenceValues/Published/RockImageType.1.xlsx; commit SHA No SHA yet."
       }
     }
   ]
