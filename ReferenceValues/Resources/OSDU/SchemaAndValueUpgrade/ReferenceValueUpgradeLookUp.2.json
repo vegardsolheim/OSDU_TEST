@@ -44090,6 +44090,76 @@
       ]
     }
   },
+  "RockImageType": {
+    "Code": "RockImageType",
+    "Description": "Reference value upgrade look-up table and usage references for RockImageType.",
+    "IsComplexUpgrade": false,
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--RockImageType:Micro.Standard:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--RockImageType:OpticalPhotomicrograph:"
+      },
+      "{{NAMESPACE}}:reference-data--RockImageType:Photo:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--RockImageType:OpticalPhotograph:"
+      },
+      "{{NAMESPACE}}:reference-data--RockImageType:SEM.BackScattered:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--RockImageType:Electron.BackscatteredElectron:"
+      },
+      "{{NAMESPACE}}:reference-data--RockImageType:SEM.FocussedIonBeam:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--RockImageType:Electron:"
+      }
+    },
+    "Name": "RockImageType",
+    "UsingKinds": {
+      "osdu:wks:work-product-component--RockImage:1.0.0": [
+        {
+          "Path": "data.RockImageTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--RockImage:1.1.0": [
+        {
+          "Path": "data.RockImageTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--RockImage:1.2.0": [
+        {
+          "Path": "data.RockImageTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--RockImage:1.3.0": [
+        {
+          "Path": "data.RockImageTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SampleImage:1.0.0": [
+        {
+          "Path": "data.ImageTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:work-product-component--SampleImage:1.1.0": [
+        {
+          "Path": "data.ImageTypeID",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ]
+    }
+  },
   "SampleAnalysisSubFamily": {
     "Code": "SampleAnalysisSubFamily",
     "Description": "Reference value upgrade look-up table and usage references for SampleAnalysisSubFamily.",

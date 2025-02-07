@@ -29,6 +29,13 @@ package "SampleImageParameters Referenced-by View" <<rectangle>>
 class "<size:16>SampleImageParameters</size>" as SampleImageParameters <<reference-data>>
 left to right direction
 class "SampleImageParameters" <<reference-data>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "SampleImage" <<work-product-component>> {
+ImageParameters[].ImageParameterType
+}
+}
+"WorkProductComponent" -->  "SampleImageParameters"
 abstract "AbstractCommonResources" <<Abstraction>>
 "SampleImageParameters" -right-|>  "AbstractCommonResources"
 abstract "AbstractReferenceType" <<Abstraction>>

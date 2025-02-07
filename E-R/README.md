@@ -285,7 +285,7 @@ Total number of schemas in this group-type: 70
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 466
+Total number of schemas in this group-type: 473
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -601,7 +601,14 @@ Total number of schemas in this group-type: 466
 * [SampleCompositionComponent.1.0.0](reference-data/SampleCompositionComponent.1.0.0.md) &mdash; _The list of sample components that make up a sample._
 * [SampleContainerServiceType.1.0.0](reference-data/SampleContainerServiceType.1.0.0.md) &mdash; _The list of substances, certified by the manufacturer, that the sample container can hold._
 * [SampleContainerType.1.0.0](reference-data/SampleContainerType.1.0.0.md) &mdash; _The type or kind of the sample container used._
+* [SampleImageBeamType.1.0.0](reference-data/SampleImageBeamType.1.0.0.md) &mdash; _The type of beam used in an electron microscope for a sample image, for example, electron or ion beam._
+* [SampleImageColourSpace.1.0.0](reference-data/SampleImageColourSpace.1.0.0.md) &mdash; _The colour space for a sample image, for example, could be RGB, Monochrome, or CMYK._
+* [SampleImageLightingCondition.1.0.0](reference-data/SampleImageLightingCondition.1.0.0.md) &mdash; _The mode of lighting for a sample image, for example, Natural, White and Ultraviolet._
+* [SampleImageOpticalLightFilter.1.0.0](reference-data/SampleImageOpticalLightFilter.1.0.0.md) &mdash; _The type of filter applied to the light source of a sample image, for example, Cross Polarised, Brightfield and Darkfield._
+* [SampleImageOpticalLightPath.1.0.0](reference-data/SampleImageOpticalLightPath.1.0.0.md) &mdash; _The light path for a sample image, for example, incident or transmitted._
 * [SampleImageParameters.1.0.0](reference-data/SampleImageParameters.1.0.0.md) &mdash; _The Image parameters for sample related images. Examples include sample image type, magnification and lighting conditions._
+* [SampleImageResolutionSource.1.0.0](reference-data/SampleImageResolutionSource.1.0.0.md) &mdash; _The source of the pixel resolution for s sample image, for example, it may be inferred from a scale bar or a known reference._
+* [SampleImageXRayDetector.1.0.0](reference-data/SampleImageXRayDetector.1.0.0.md) &mdash; _The type of X Ray detector used for a sample image, for example, Wavelength Dispersive Detector WDS/WDX) and Energy Dispersive Detector (EDS/EDX)._
 * [SampleOrientationType.1.0.1](reference-data/SampleOrientationType.1.0.1.md) &mdash; _The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path._ **(PPDM governed)**
 * [SampleOriginType.1.0.0](reference-data/SampleOriginType.1.0.0.md) &mdash; _This provides information about the type of the origin of the sample. It can be used to determine if the sample was acquired from an original source location, result of recombination, subsampling or derived from some laboratory process._
 * [SamplePreparationMethod.1.0.0](reference-data/SamplePreparationMethod.1.0.0.md) &mdash; _Provide additional details on which industrial/lab method used to conduct the sample preparation._

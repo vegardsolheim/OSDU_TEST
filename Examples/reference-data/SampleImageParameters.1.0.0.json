@@ -59,14 +59,6 @@
     "AttributionRevision": "Example AttributionRevision",
     "CommitDate": "2021-02-08T21:36:40-05:00",
     "ParameterValueType": "Numeric|Boolean|String",
-    "ResolutionSourceTypeID": "namespace:reference-data--SampleImageResolutionSourceType:SomeUniqueSampleImageResolutionSourceTypeID:",
-    "ColourSpaceTypeID": "namespace:reference-data--SampleImageColourSpaceType:SomeUniqueSampleImageColourSpaceTypeID:",
-    "ImageTypeID": "namespace:reference-data--SampleImageType:SomeUniqueSampleImageTypeID:",
-    "OpticalLightPathTypeID": "namespace:reference-data--SampleImageOpticalLightPathType:SomeUniqueSampleImageOpticalLightPathTypeID:",
-    "LightingConditionTypeID": "namespace:reference-data--SampleImageImageLightingCondition:SomeUniqueSampleImageImageLightingConditionID:",
-    "OpticalLightFilterTypeID": "namespace:reference-data--SampleImageOpticalLightFilterType:SomeUniqueSampleImageOpticalLightFilterTypeID:",
-    "BeamTypeID": "namespace:reference-data--SampleImageBeamTypeID:SomeUniqueSampleImageBeamTypeIDID:",
-    "XRayDetectorTypeID": "namespace:reference-data--SampleImageXRayDetectorTypeID:SomeUniqueSampleImageXRayDetectorTypeIDID:",
     "ExtensionProperties": {}
   }
 }

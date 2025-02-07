@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2025-02-07T06:33:11+00:00 UTC**
+**Youngest commit date for all manifests: 2025-02-07T07:11:06+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -286,7 +286,7 @@ There are some interdependencies between different reference value types, which 
 |QuantitativeAccuracyBand:1.0.0|OPEN|-|37|-|Committed|&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative_Accuracy_Band)|&rarr; [QuantitativeAccuracyBand.1.json](reference-data/OPEN/QuantitativeAccuracyBand.1.json) [273]|<tt>2023&#8209;11&#8209;09T16:21:37</tt>|
 |QuantityMethod:1.0.0|OPEN|Authoring|8|`56f7c736`|Committed|&rarr; [QuantityMethod.1.xlsx](../Authoring/QuantityMethod.1.xlsx)|&rarr; [QuantityMethod.1.json](reference-data/OPEN/QuantityMethod.1.json) [274]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |ReasonTripType:1.0.0|OPEN|Published|20|`56f7c736`|Committed|&rarr; [ReasonTripType.1.xlsx](../Published/ReasonTripType.1.xlsx)|&rarr; [ReasonTripType.1.json](reference-data/OPEN/ReasonTripType.1.json) [275]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
-|ReferenceValueUpgradeLookUp:2.0.0|LOCAL|Authoring|55|`No SHA yet`|Uncommitted changes|&rarr; [ReferenceValueUpgradeLookUp.2.xlsx](../Authoring/ReferenceValueUpgradeLookUp.2.xlsx)|&rarr; [ReferenceValueUpgradeLookUp.2.json](reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json) [460]|<tt>2025&#8209;01&#8209;15T03:32:55</tt>|
+|ReferenceValueUpgradeLookUp:2.0.0|LOCAL|Authoring|55|`cb835b88`|Committed|&rarr; [ReferenceValueUpgradeLookUp.2.xlsx](../Authoring/ReferenceValueUpgradeLookUp.2.xlsx)|&rarr; [ReferenceValueUpgradeLookUp.2.json](reference-data/LOCAL/ReferenceValueUpgradeLookUp.2.json) [460]|<tt>2025&#8209;02&#8209;07T07:08:20</tt>|
 |ReportingPeriod:1.0.0|OPEN|Authoring|9|`56f7c736`|Committed|&rarr; [ReportingPeriod.1.xlsx](../Authoring/ReportingPeriod.1.xlsx)|&rarr; [ReportingPeriod.1.json](reference-data/OPEN/ReportingPeriod.1.json) [276]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |RepresentationRole:1.0.0|OPEN|Published|12|`56f7c736`|Committed|&rarr; [RepresentationRole.1.xlsx](../Published/RepresentationRole.1.xlsx)|&rarr; [RepresentationRole.1.json](reference-data/OPEN/RepresentationRole.1.json) [277]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |RepresentationType:1.0.0|OPEN|Published|11|`56f7c736`|Committed|&rarr; [RepresentationType.1.xlsx](../Published/RepresentationType.1.xlsx)|&rarr; [RepresentationType.1.json](reference-data/OPEN/RepresentationType.1.json) [278]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
@@ -310,7 +310,7 @@ There are some interdependencies between different reference value types, which 
 |RiskResponseStatus:1.0.0|OPEN|Published|6|`56f7c736`|Committed|&rarr; [RiskResponseStatus.1.xlsx](../Published/RiskResponseStatus.1.xlsx)|&rarr; [RiskResponseStatus.1.json](reference-data/OPEN/RiskResponseStatus.1.json) [293]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |RiskSubCategory:1.0.1|OPEN|Published|111|`56f7c736`|Committed|&rarr; [RiskSubCategory.1.xlsx](../Published/RiskSubCategory.1.xlsx)|&rarr; [RiskSubCategory.1.json](reference-data/OPEN/RiskSubCategory.1.json) [294]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |RiskType:1.0.0|FIXED|Published|5|`56f7c736`|Committed|&rarr; [RiskType.1.xlsx](../Published/RiskType.1.xlsx)|&rarr; [RiskType.1.json](reference-data/FIXED/RiskType.1.json) [295]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
-|RockImageType:1.0.0|OPEN|Published|18|`No SHA yet`|Uncommitted changes|&rarr; [RockImageType.1.xlsx](../Published/RockImageType.1.xlsx)|&rarr; [RockImageType.1.json](reference-data/OPEN/RockImageType.1.json) [296]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
+|RockImageType:1.0.0|OPEN|Published|18|`83673857`|Committed|&rarr; [RockImageType.1.xlsx](../Published/RockImageType.1.xlsx)|&rarr; [RockImageType.1.json](reference-data/OPEN/RockImageType.1.json) [296]|<tt>2025&#8209;02&#8209;07T07:11:06</tt>|
 |RockSampleAnalysisType:1.0.0|FIXED|Published|2|`56f7c736`|Committed|&rarr; [RockSampleAnalysisType.1.xlsx](../Published/RockSampleAnalysisType.1.xlsx)|&rarr; [RockSampleAnalysisType.1.json](reference-data/FIXED/RockSampleAnalysisType.1.json) [297]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |RockSampleType:1.0.0|OPEN|Published|25|`56f7c736`|Committed|&rarr; [RockSampleType.1.xlsx](../Published/RockSampleType.1.xlsx)|&rarr; [RockSampleType.1.json](reference-data/OPEN/RockSampleType.1.json) [298]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |SEGY-HeaderMappingTemplate:1.0.0|LOCAL|Published|8|`56f7c736`|Committed|&rarr; [SEGY-HeaderMappingTemplate.1.xlsx](../Published/SEGY-HeaderMappingTemplate.1.xlsx)|&rarr; [SEGY-HeaderMappingTemplate.1.json](reference-data/LOCAL/SEGY-HeaderMappingTemplate.1.json) [300]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|

@@ -3724,7 +3724,28 @@
   "osdu:wks:reference-data--SampleContainerType:1.0.0": {
     "data.NameAlias[]": "nested"
   },
+  "osdu:wks:reference-data--SampleImageBeamType:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SampleImageColourSpace:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SampleImageLightingCondition:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SampleImageOpticalLightFilter:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SampleImageOpticalLightPath:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
   "osdu:wks:reference-data--SampleImageParameters:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SampleImageResolutionSource:1.0.0": {
+    "data.NameAlias[]": "nested"
+  },
+  "osdu:wks:reference-data--SampleImageXRayDetector:1.0.0": {
     "data.NameAlias[]": "nested"
   },
   "osdu:wks:reference-data--SampleOrientationType:1.0.0": {
@@ -5847,7 +5868,8 @@
     "data.TechnicalAssurances[].UnacceptableUsage[]": "flattened",
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
-    "data.LineageAssertions[]": "flattened"
+    "data.LineageAssertions[]": "flattened",
+    "data.ImageParameters[]": "nested"
   },
   "osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0": {
     "data.Artefacts[]": "flattened",

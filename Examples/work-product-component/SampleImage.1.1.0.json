@@ -363,6 +363,21 @@
       "File Size: 322 kB\nFile Type: JPEG\nMIME Type: image/jpeg\nImage Width: 1231\nImage Height: 927\nEncoding Process: Baseline DCT, Huffman coding\nBits Per Sample: 8\nColor Components: 3\nX Resolution: 1\nY Resolution: 1\nSoftware: Google\nYCbCr Sub Sampling: YCbCr4:2:0 (2 2)"
     ],
     "Magnification": 5.0,
+    "ImageParameters": [
+      {
+        "ImageParameterType": "namespace:reference-data--SampleImageParameters:Format:",
+        "NumericParameterValue": 10.0,
+        "BooleanParameterValue": true,
+        "StringParameterValue": "Example String Parameter Value",
+        "ResolutionSourceTypeID": "namespace:reference-data--SampleImageResolutionSource:Inferred:",
+        "ColourSpaceTypeID": "namespace:reference-data--SampleImageColourSpace:Monochrome:",
+        "OpticalLightPathTypeID": "namespace:reference-data--SampleImageOpticalLightPath:Incident:",
+        "LightingConditionTypeID": "namespace:reference-data--SampleImageLightingCondition:Ambient:",
+        "OpticalLightFilterTypeID": "namespace:reference-data--SampleImageOpticalLightFilter:Brightfield:",
+        "BeamTypeID": "namespace:reference-data--SampleImageBeamType:Electron:",
+        "XRayDetectorTypeID": "namespace:reference-data--SampleImageXRayDetector:WavelengthDispersiveDetector:"
+      }
+    ],
     "ExtensionProperties": {}
   }
 }
