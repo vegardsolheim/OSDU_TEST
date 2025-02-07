@@ -23439,6 +23439,70 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--SampleImageBeamType:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageColourSpace:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageLightingCondition:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageOpticalLightFilter:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageOpticalLightPath:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageParameters:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageResolutionSource:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageXRayDetector:1.0.0": [
+        {
+          "Path": "data.ResourceCurationStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--SampleOrientationType:1.0.0": [
         {
           "Path": "data.ResourceCurationStatus",
@@ -31904,6 +31968,70 @@
           ]
         }
       ],
+      "osdu:wks:reference-data--SampleImageBeamType:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageColourSpace:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageLightingCondition:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageOpticalLightFilter:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageOpticalLightPath:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageParameters:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageResolutionSource:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageXRayDetector:1.0.0": [
+        {
+          "Path": "data.ResourceLifecycleStatus",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
       "osdu:wks:reference-data--SampleOrientationType:1.0.0": [
         {
           "Path": "data.ResourceLifecycleStatus",
@@ -40353,6 +40481,70 @@
         }
       ],
       "osdu:wks:reference-data--SampleContainerType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageBeamType:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageColourSpace:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageLightingCondition:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageOpticalLightFilter:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageOpticalLightPath:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageParameters:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageResolutionSource:1.0.0": [
+        {
+          "Path": "data.ResourceSecurityClassification",
+          "SearchModeIDs": [
+            "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+          ]
+        }
+      ],
+      "osdu:wks:reference-data--SampleImageXRayDetector:1.0.0": [
         {
           "Path": "data.ResourceSecurityClassification",
           "SearchModeIDs": [
