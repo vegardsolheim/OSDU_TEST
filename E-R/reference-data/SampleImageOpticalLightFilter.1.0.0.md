@@ -4,14 +4,14 @@
 
 [[_TOC_]]
 
-# SampleImageOpticalLightFilter [Status: Pending]
+# SampleImageOpticalLightFilter [Status: Accepted]
 The type of filter applied to the light source of a sample image, for example, Cross Polarised, Brightfield and Darkfield.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleImageOpticalLightFilter:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleImageOpticalLightFilter.1.xlsx](../../ReferenceValues/Authoring/SampleImageOpticalLightFilter.1.xlsx)
+* Reference value workbook [SampleImageOpticalLightFilter.1.xlsx](../../ReferenceValues/Published/SampleImageOpticalLightFilter.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleImageOpticalLightFilter.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleImageOpticalLightFilter.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleImageOpticalLightFilter.1.0.0.json](../../Authoring/reference-data/SampleImageOpticalLightFilter.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleImageOpticalLightFilter.1.0.0.json](../../Generated/reference-data/SampleImageOpticalLightFilter.1.0.0.json)
@@ -140,20 +140,20 @@ The type of filter applied to the light source of a sample image, for example, C
 
 # Reference Values for SampleImageOpticalLightFilter
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleImageOpticalLightFilter](../../ReferenceValues/Manifests/reference-data/OPEN/SampleImageOpticalLightFilter.1.json).
-* Link to the reference value workbook for &rarr; [SampleImageOpticalLightFilter.1.xlsx](../../ReferenceValues/Authoring/SampleImageOpticalLightFilter.1.xlsx).
+* Link to the reference value workbook for &rarr; [SampleImageOpticalLightFilter.1.xlsx](../../ReferenceValues/Published/SampleImageOpticalLightFilter.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleImageOpticalLightFilter:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Brightfield|Brightfield|Brightfield|-|Image acquired in brightfield and without polarisation|OSDU|Workbook ReferenceValues/Authoring/SampleImageOpticalLightFilter.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|CircularPolarised|CircularPolarised|Circular Polarised|-|Image acquired in circular polarised light|OSDU|Workbook ReferenceValues/Authoring/SampleImageOpticalLightFilter.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|CrossPolarised|CrossPolarised|Cross Polarised|-|Image acquired in cross polarised light|OSDU|Workbook ReferenceValues/Authoring/SampleImageOpticalLightFilter.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|Darkfield|Darkfield|Darkfield|-|Image acquired in darkfield and without polarisation|OSDU|Workbook ReferenceValues/Authoring/SampleImageOpticalLightFilter.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|Fluorescence|Fluorescence|Fluorescence|-|Image acquired using tuneable wavelengths for fluorescence (not limited to UV), 100-760nm|OSDU|Workbook ReferenceValues/Authoring/SampleImageOpticalLightFilter.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|PlanePolarised|PlanePolarised|Plane Polarised|-|Image acquired in plane polarised light|OSDU|Workbook ReferenceValues/Authoring/SampleImageOpticalLightFilter.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
+|Brightfield|Brightfield|Brightfield|-|Image acquired in brightfield and without polarisation|OSDU|Workbook ReferenceValues/Published/SampleImageOpticalLightFilter.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|CircularPolarised|CircularPolarised|Circular Polarised|-|Image acquired in circular polarised light|OSDU|Workbook ReferenceValues/Published/SampleImageOpticalLightFilter.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|CrossPolarised|CrossPolarised|Cross Polarised|-|Image acquired in cross polarised light|OSDU|Workbook ReferenceValues/Published/SampleImageOpticalLightFilter.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|Darkfield|Darkfield|Darkfield|-|Image acquired in darkfield and without polarisation|OSDU|Workbook ReferenceValues/Published/SampleImageOpticalLightFilter.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|Fluorescence|Fluorescence|Fluorescence|-|Image acquired using tuneable wavelengths for fluorescence (not limited to UV), 100-760nm|OSDU|Workbook ReferenceValues/Published/SampleImageOpticalLightFilter.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|PlanePolarised|PlanePolarised|Plane Polarised|-|Image acquired in plane polarised light|OSDU|Workbook ReferenceValues/Published/SampleImageOpticalLightFilter.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

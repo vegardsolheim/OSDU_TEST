@@ -91,6 +91,8 @@ class "Reference Data Relationships" <<reference-data>> {
 "data.ImageParameters[].ResolutionSourceTypeID" → SampleImageResolutionSource
 "data.ImageParameters[].XRayDetectorTypeID" → SampleImageXRayDetector
 ==
+"data.ImageTypeID" → RockImageType
+==
 "data.VerticalMeasurement.VerticalCRSID" → CoordinateReferenceSystem
 "data.VerticalMeasurement.VerticalMeasurementPathID" → VerticalMeasurementPath
 "data.VerticalMeasurement.VerticalMeasurementSourceID" → VerticalMeasurementSource

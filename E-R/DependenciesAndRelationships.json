@@ -57609,7 +57609,8 @@
       "AbstractCommonResources.1.0.0",
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
-      "AbstractFacilityVerticalMeasurement.1.0.0"
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractRemark.1.0.0"
     ],
     "entity_name": "SampleImage",
     "group": "work-product-component",
@@ -57658,7 +57659,6 @@
       },
       {
         "cardinality": "1",
-        "isDeprecated": true,
         "name": "ImageTypeID",
         "targetEntity": "RockImageType",
         "targetGroup": "reference-data",
@@ -57748,6 +57748,13 @@
         "targetEntity": "SampleImageXRayDetector",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Remarks[]",
+        "targetEntity": "AbstractRemark.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

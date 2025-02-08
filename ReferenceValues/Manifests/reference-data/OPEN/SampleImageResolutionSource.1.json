@@ -25,8 +25,8 @@
         "Description": "The pixel resolution has been derived from the scale bar burnt into the image",
         "Code": "Inferred",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/SampleImageResolutionSource.1.xlsx; commit SHA b0e160e6.",
-        "CommitDate": "2025-02-07T06:33:11+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleImageResolutionSource.1.xlsx; commit SHA 853a3036.",
+        "CommitDate": "2025-02-08T04:51:45+00:00"
       }
     },
     {
@@ -58,8 +58,8 @@
         "Description": "The pixel resolution derives directly from the image metadata",
         "Code": "Metadata",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/SampleImageResolutionSource.1.xlsx; commit SHA b0e160e6.",
-        "CommitDate": "2025-02-07T06:33:11+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleImageResolutionSource.1.xlsx; commit SHA 853a3036.",
+        "CommitDate": "2025-02-08T04:51:45+00:00"
       }
     }
   ]

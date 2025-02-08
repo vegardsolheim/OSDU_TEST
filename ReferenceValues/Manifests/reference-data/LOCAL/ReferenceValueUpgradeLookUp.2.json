@@ -5436,8 +5436,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA cb835b88.",
-        "CommitDate": "2025-02-07T07:08:20+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 81ed6726.",
+        "CommitDate": "2025-02-07T07:48:15+00:00"
       }
     },
     {
@@ -9317,8 +9317,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA cb835b88.",
-        "CommitDate": "2025-02-07T07:08:20+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 81ed6726.",
+        "CommitDate": "2025-02-07T07:48:15+00:00"
       }
     },
     {
@@ -12943,8 +12943,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA cb835b88.",
-        "CommitDate": "2025-02-07T07:08:20+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 81ed6726.",
+        "CommitDate": "2025-02-07T07:48:15+00:00"
       }
     },
     {
@@ -18615,8 +18615,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA cb835b88.",
-        "CommitDate": "2025-02-07T07:08:20+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 81ed6726.",
+        "CommitDate": "2025-02-07T07:48:15+00:00"
       }
     },
     {
@@ -27359,8 +27359,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA cb835b88.",
-        "CommitDate": "2025-02-07T07:08:20+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 81ed6726.",
+        "CommitDate": "2025-02-07T07:48:15+00:00"
       }
     },
     {
@@ -35910,8 +35910,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA cb835b88.",
-        "CommitDate": "2025-02-07T07:08:20+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 81ed6726.",
+        "CommitDate": "2025-02-07T07:48:15+00:00"
       }
     },
     {
@@ -44452,8 +44452,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA cb835b88.",
-        "CommitDate": "2025-02-07T07:08:20+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 81ed6726.",
+        "CommitDate": "2025-02-07T07:48:15+00:00"
       }
     },
     {
@@ -44482,7 +44482,7 @@
         "IsComplexUpgrade": false,
         "LookUp": {
           "{{NAMESPACE}}:reference-data--RockImageType:Micro.Standard:": {
-            "SupersededBy": "{{NAMESPACE}}:reference-data--RockImageType:OpticalPhotomicrograph\" with Name=\"Optical Photomicrograph\" instead. An image created through DEPRECATED: Please use Code=\"OpticalPhotomicrograph:"
+            "SupersededBy": "{{NAMESPACE}}:reference-data--RockImageType:OpticalPhotomicrograph:"
           },
           "{{NAMESPACE}}:reference-data--RockImageType:Photo:": {
             "SupersededBy": "{{NAMESPACE}}:reference-data--RockImageType:OpticalPhotograph:"
@@ -44544,8 +44544,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA cb835b88.",
-        "CommitDate": "2025-02-07T07:08:20+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 81ed6726.",
+        "CommitDate": "2025-02-07T07:48:15+00:00"
       }
     },
     {
@@ -47550,8 +47550,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA cb835b88.",
-        "CommitDate": "2025-02-07T07:08:20+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 81ed6726.",
+        "CommitDate": "2025-02-07T07:48:15+00:00"
       }
     },
     {
@@ -48719,8 +48719,8 @@
             }
           ]
         },
-        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA cb835b88.",
-        "CommitDate": "2025-02-07T07:08:20+00:00"
+        "Source": "Workbook ReferenceValues/Authoring/ReferenceValueUpgradeLookUp.2.xlsx; commit SHA 81ed6726.",
+        "CommitDate": "2025-02-07T07:48:15+00:00"
       }
     },
     {

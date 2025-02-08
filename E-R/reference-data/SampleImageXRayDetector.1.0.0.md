@@ -4,14 +4,14 @@
 
 [[_TOC_]]
 
-# SampleImageXRayDetector [Status: Pending]
+# SampleImageXRayDetector [Status: Accepted]
 The type of X Ray detector used for a sample image, for example, Wavelength Dispersive Detector WDS/WDX) and Energy Dispersive Detector (EDS/EDX).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleImageXRayDetector:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleImageXRayDetector.1.xlsx](../../ReferenceValues/Authoring/SampleImageXRayDetector.1.xlsx)
+* Reference value workbook [SampleImageXRayDetector.1.xlsx](../../ReferenceValues/Published/SampleImageXRayDetector.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleImageXRayDetector.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleImageXRayDetector.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleImageXRayDetector.1.0.0.json](../../Authoring/reference-data/SampleImageXRayDetector.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleImageXRayDetector.1.0.0.json](../../Generated/reference-data/SampleImageXRayDetector.1.0.0.json)
@@ -140,16 +140,16 @@ The type of X Ray detector used for a sample image, for example, Wavelength Disp
 
 # Reference Values for SampleImageXRayDetector
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleImageXRayDetector](../../ReferenceValues/Manifests/reference-data/OPEN/SampleImageXRayDetector.1.json).
-* Link to the reference value workbook for &rarr; [SampleImageXRayDetector.1.xlsx](../../ReferenceValues/Authoring/SampleImageXRayDetector.1.xlsx).
+* Link to the reference value workbook for &rarr; [SampleImageXRayDetector.1.xlsx](../../ReferenceValues/Published/SampleImageXRayDetector.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleImageXRayDetector:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|EnergyDispersiveDetector|EnergyDispersiveDetector|Energy Dispersive Detector|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"EDS"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"EDX"<br>&nbsp;&nbsp;}<br>]|Characteristic x-rays detected using an energy dispersive system|OSDU|Workbook ReferenceValues/Authoring/SampleImageXRayDetector.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|WavelengthDispersiveDetector|WavelengthDispersiveDetector|Wavelength Dispersive Detector|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WDS"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WDX"<br>&nbsp;&nbsp;}<br>]|Characteristic x-rays detected using a wavelength dispersive system|OSDU|Workbook ReferenceValues/Authoring/SampleImageXRayDetector.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
+|EnergyDispersiveDetector|EnergyDispersiveDetector|Energy Dispersive Detector|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"EDS"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"EDX"<br>&nbsp;&nbsp;}<br>]|Characteristic x-rays detected using an energy dispersive system|OSDU|Workbook ReferenceValues/Published/SampleImageXRayDetector.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|WavelengthDispersiveDetector|WavelengthDispersiveDetector|Wavelength Dispersive Detector|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WDS"<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"WDX"<br>&nbsp;&nbsp;}<br>]|Characteristic x-rays detected using a wavelength dispersive system|OSDU|Workbook ReferenceValues/Published/SampleImageXRayDetector.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

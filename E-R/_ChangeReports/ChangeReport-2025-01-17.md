@@ -795,14 +795,14 @@
 |&rarr; [`osdu:wks:reference-data--SampleCompositionComponent:1.0.0`](../reference-data/SampleCompositionComponent.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--SampleContainerServiceType:1.0.0`](../reference-data/SampleContainerServiceType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--SampleContainerType:1.0.0`](../reference-data/SampleContainerType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--SampleImageBeamType:1.0.0`](../reference-data/SampleImageBeamType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageColourSpace:1.0.0`](../reference-data/SampleImageColourSpace.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageLightingCondition:1.0.0`](../reference-data/SampleImageLightingCondition.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageOpticalLightFilter:1.0.0`](../reference-data/SampleImageOpticalLightFilter.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageOpticalLightPath:1.0.0`](../reference-data/SampleImageOpticalLightPath.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageParameters:1.0.0`](../reference-data/SampleImageParameters.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageResolutionSource:1.0.0`](../reference-data/SampleImageResolutionSource.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageXRayDetector:1.0.0`](../reference-data/SampleImageXRayDetector.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageBeamType:1.0.0`](../reference-data/SampleImageBeamType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageColourSpace:1.0.0`](../reference-data/SampleImageColourSpace.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageLightingCondition:1.0.0`](../reference-data/SampleImageLightingCondition.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageOpticalLightFilter:1.0.0`](../reference-data/SampleImageOpticalLightFilter.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageOpticalLightPath:1.0.0`](../reference-data/SampleImageOpticalLightPath.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageParameters:1.0.0`](../reference-data/SampleImageParameters.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageResolutionSource:1.0.0`](../reference-data/SampleImageResolutionSource.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageXRayDetector:1.0.0`](../reference-data/SampleImageXRayDetector.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SampleOrientationType:1.0.0`](../reference-data/SampleOrientationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SampleOrientationType:1.0.1`](../reference-data/SampleOrientationType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SampleOriginType:1.0.0`](../reference-data/SampleOriginType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -1135,7 +1135,7 @@
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.2.0`](../work-product-component/RockSampleAnalysis.1.2.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.3.0`](../work-product-component/RockSampleAnalysis.1.3.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SampleImage:1.0.0`](../work-product-component/SampleImage.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:work-product-component--SampleImage:1.1.0`](../work-product-component/SampleImage.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--SampleImage:1.1.0`](../work-product-component/SampleImage.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0`](../work-product-component/SamplesAnalysesReport.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SamplesAnalysis:1.0.0`](../work-product-component/SamplesAnalysis.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0`](../work-product-component/SealedSurfaceFramework.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -1269,12 +1269,12 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:reference-data--DataQualityRule:1.1.0`](../reference-data/DataQualityRule.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageBeamType:1.0.0`](../reference-data/SampleImageBeamType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageColourSpace:1.0.0`](../reference-data/SampleImageColourSpace.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageLightingCondition:1.0.0`](../reference-data/SampleImageLightingCondition.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageOpticalLightFilter:1.0.0`](../reference-data/SampleImageOpticalLightFilter.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageOpticalLightPath:1.0.0`](../reference-data/SampleImageOpticalLightPath.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageParameters:1.0.0`](../reference-data/SampleImageParameters.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageResolutionSource:1.0.0`](../reference-data/SampleImageResolutionSource.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--SampleImageXRayDetector:1.0.0`](../reference-data/SampleImageXRayDetector.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:work-product-component--SampleImage:1.1.0`](../work-product-component/SampleImage.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageBeamType:1.0.0`](../reference-data/SampleImageBeamType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageColourSpace:1.0.0`](../reference-data/SampleImageColourSpace.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageLightingCondition:1.0.0`](../reference-data/SampleImageLightingCondition.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageOpticalLightFilter:1.0.0`](../reference-data/SampleImageOpticalLightFilter.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageOpticalLightPath:1.0.0`](../reference-data/SampleImageOpticalLightPath.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageParameters:1.0.0`](../reference-data/SampleImageParameters.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageResolutionSource:1.0.0`](../reference-data/SampleImageResolutionSource.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SampleImageXRayDetector:1.0.0`](../reference-data/SampleImageXRayDetector.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:work-product-component--SampleImage:1.1.0`](../work-product-component/SampleImage.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

@@ -4,14 +4,14 @@
 
 [[_TOC_]]
 
-# SampleImageBeamType [Status: Pending]
+# SampleImageBeamType [Status: Accepted]
 The type of beam used in an electron microscope for a sample image, for example, electron or ion beam.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleImageBeamType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleImageBeamType.1.xlsx](../../ReferenceValues/Authoring/SampleImageBeamType.1.xlsx)
+* Reference value workbook [SampleImageBeamType.1.xlsx](../../ReferenceValues/Published/SampleImageBeamType.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleImageBeamType.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleImageBeamType.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleImageBeamType.1.0.0.json](../../Authoring/reference-data/SampleImageBeamType.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleImageBeamType.1.0.0.json](../../Generated/reference-data/SampleImageBeamType.1.0.0.json)
@@ -140,16 +140,16 @@ The type of beam used in an electron microscope for a sample image, for example,
 
 # Reference Values for SampleImageBeamType
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleImageBeamType](../../ReferenceValues/Manifests/reference-data/OPEN/SampleImageBeamType.1.json).
-* Link to the reference value workbook for &rarr; [SampleImageBeamType.1.xlsx](../../ReferenceValues/Authoring/SampleImageBeamType.1.xlsx).
+* Link to the reference value workbook for &rarr; [SampleImageBeamType.1.xlsx](../../ReferenceValues/Published/SampleImageBeamType.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleImageBeamType:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Electron|Electron|Electron|-|A scanning electron microscope image acquired using an electron beam|OSDU|Workbook ReferenceValues/Authoring/SampleImageBeamType.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|Ion|Ion|Ion|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FIB"<br>&nbsp;&nbsp;}<br>]|A scanning electron microscope image acquired using an ion beam|OSDU|Workbook ReferenceValues/Authoring/SampleImageBeamType.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
+|Electron|Electron|Electron|-|A scanning electron microscope image acquired using an electron beam|OSDU|Workbook ReferenceValues/Published/SampleImageBeamType.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|Ion|Ion|Ion|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"FIB"<br>&nbsp;&nbsp;}<br>]|A scanning electron microscope image acquired using an ion beam|OSDU|Workbook ReferenceValues/Published/SampleImageBeamType.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

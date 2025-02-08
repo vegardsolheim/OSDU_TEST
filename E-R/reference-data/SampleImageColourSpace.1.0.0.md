@@ -4,14 +4,14 @@
 
 [[_TOC_]]
 
-# SampleImageColourSpace [Status: Pending]
+# SampleImageColourSpace [Status: Accepted]
 The colour space for a sample image, for example, could be RGB, Monochrome, or CMYK.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleImageColourSpace:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleImageColourSpace.1.xlsx](../../ReferenceValues/Authoring/SampleImageColourSpace.1.xlsx)
+* Reference value workbook [SampleImageColourSpace.1.xlsx](../../ReferenceValues/Published/SampleImageColourSpace.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleImageColourSpace.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleImageColourSpace.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleImageColourSpace.1.0.0.json](../../Authoring/reference-data/SampleImageColourSpace.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleImageColourSpace.1.0.0.json](../../Generated/reference-data/SampleImageColourSpace.1.0.0.json)
@@ -140,19 +140,19 @@ The colour space for a sample image, for example, could be RGB, Monochrome, or C
 
 # Reference Values for SampleImageColourSpace
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleImageColourSpace](../../ReferenceValues/Manifests/reference-data/OPEN/SampleImageColourSpace.1.json).
-* Link to the reference value workbook for &rarr; [SampleImageColourSpace.1.xlsx](../../ReferenceValues/Authoring/SampleImageColourSpace.1.xlsx).
+* Link to the reference value workbook for &rarr; [SampleImageColourSpace.1.xlsx](../../ReferenceValues/Published/SampleImageColourSpace.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleImageColourSpace:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|CMYK|CMYK|CMYK|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Cyan,&nbsp;Magenta,&nbsp;Yellow,&nbsp;Key"<br>&nbsp;&nbsp;}<br>]|Colour space based on four components: cyan, magenta, yellow and black (key). Unlike RGB, which is additive, CMYK is subtractive where colours are created by subtracting light from white|OSDU|Workbook ReferenceValues/Authoring/SampleImageColourSpace.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|HSV|HSV|HSV|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"HSL"<br>&nbsp;&nbsp;}<br>]|Used in image processing and computer vision applications. These colour spaces separate colour information in hue (the dominant wavelength), saturation (the intensity or purity of the colour) and the value or lightness (the brightness of the colour)|OSDU|Workbook ReferenceValues/Authoring/SampleImageColourSpace.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|LAB|LAB|LAB|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Lightness,&nbsp;A,&nbsp;B"<br>&nbsp;&nbsp;}<br>]|Used for colour correction and image enhancement. This colour space is separated into lightness (L) and chromaticity (A and B)|OSDU|Workbook ReferenceValues/Authoring/SampleImageColourSpace.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|Monochrome|Monochrome|Monochrome|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Greyscale"<br>&nbsp;&nbsp;}<br>]|Black and white colour space composed exclusively of shades of grey and no colour. The value of a pixel in this colour space equates to luminance and the amount of light|OSDU|Workbook ReferenceValues/Authoring/SampleImageColourSpace.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|RGB|RGB|RGB|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Red,&nbsp;Green,&nbsp;Blue"<br>&nbsp;&nbsp;}<br>]|Represents colours using red, green and blue components. In RGB colour space, colours are created by mixing different intensities of these three primary colours|OSDU|Workbook ReferenceValues/Authoring/SampleImageColourSpace.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
+|CMYK|CMYK|CMYK|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Cyan,&nbsp;Magenta,&nbsp;Yellow,&nbsp;Key"<br>&nbsp;&nbsp;}<br>]|Colour space based on four components: cyan, magenta, yellow and black (key). Unlike RGB, which is additive, CMYK is subtractive where colours are created by subtracting light from white|OSDU|Workbook ReferenceValues/Published/SampleImageColourSpace.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|HSV|HSV|HSV|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"HSL"<br>&nbsp;&nbsp;}<br>]|Used in image processing and computer vision applications. These colour spaces separate colour information in hue (the dominant wavelength), saturation (the intensity or purity of the colour) and the value or lightness (the brightness of the colour)|OSDU|Workbook ReferenceValues/Published/SampleImageColourSpace.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|LAB|LAB|LAB|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Lightness,&nbsp;A,&nbsp;B"<br>&nbsp;&nbsp;}<br>]|Used for colour correction and image enhancement. This colour space is separated into lightness (L) and chromaticity (A and B)|OSDU|Workbook ReferenceValues/Published/SampleImageColourSpace.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|Monochrome|Monochrome|Monochrome|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Greyscale"<br>&nbsp;&nbsp;}<br>]|Black and white colour space composed exclusively of shades of grey and no colour. The value of a pixel in this colour space equates to luminance and the amount of light|OSDU|Workbook ReferenceValues/Published/SampleImageColourSpace.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|RGB|RGB|RGB|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Red,&nbsp;Green,&nbsp;Blue"<br>&nbsp;&nbsp;}<br>]|Represents colours using red, green and blue components. In RGB colour space, colours are created by mixing different intensities of these three primary colours|OSDU|Workbook ReferenceValues/Published/SampleImageColourSpace.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

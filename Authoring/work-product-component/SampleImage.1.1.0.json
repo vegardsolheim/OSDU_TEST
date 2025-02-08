@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "JPEG",
     "PNG",
@@ -60,7 +60,7 @@
         "ImageTypeID": {
           "type": "string",
           "title": "Image Type ID",
-          "description": "DEPRECATED Use the `ImageParameters[].ImageTypeID` property instead. The type of image. Examples include Photograph, Computed Tomography, Thin Section, etc.",
+          "description": "The type of image. Examples include Photograph, Computed Tomography, Thin Section, etc.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RockImageType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "TopDepthMeasuredDepth": {
@@ -111,7 +111,7 @@
         "Remark": {
           "type": "string",
           "title": "Remark",
-          "description": "Remarks regarding the image acquisition and or processing environment or parameters",
+          "description": "DEPRECATED: Use the Remarks array object instead. Remarks regarding the image acquisition and or processing environment or parameters.",
           "example": "Natural light. Taken in the field."
         },
         "FormatInterval": {
@@ -219,6 +219,14 @@
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageXRayDetector:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               }
             }
+          }
+        },
+        "Remarks": {
+          "type": "array",
+          "title": "Remarks",
+          "description": "Remarks regarding the image acquisition and or processing environment or parameters.  One or many remarks can be captured.",
+          "items": {
+            "$ref": "../abstract/AbstractRemark.1.0.0.json"
           }
         }
       }

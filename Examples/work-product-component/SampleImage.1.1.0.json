@@ -337,6 +337,7 @@
       "namespace:master-data--Sample:SomeUniqueSampleID:"
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "ImageTypeID": "namespace:reference-data--RockImageType:Micro.CrossedPolar:",
     "TopDepthMeasuredDepth": 3000.0,
     "BaseDepthMeasuredDepth": 3000.0,
     "VerticalMeasurement": {
@@ -376,6 +377,14 @@
         "OpticalLightFilterTypeID": "namespace:reference-data--SampleImageOpticalLightFilter:Brightfield:",
         "BeamTypeID": "namespace:reference-data--SampleImageBeamType:Electron:",
         "XRayDetectorTypeID": "namespace:reference-data--SampleImageXRayDetector:WavelengthDispersiveDetector:"
+      }
+    ],
+    "Remarks": [
+      {
+        "RemarkSequenceNumber": 1,
+        "Remark": "Example Remark",
+        "RemarkSource": "Example Remark Source",
+        "RemarkDate": "2020-02-13"
       }
     ],
     "ExtensionProperties": {}

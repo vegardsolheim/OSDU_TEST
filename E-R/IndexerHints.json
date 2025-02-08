@@ -5869,7 +5869,8 @@
     "data.NameAliases[]": "nested",
     "data.GeoContexts[]": "nested",
     "data.LineageAssertions[]": "flattened",
-    "data.ImageParameters[]": "nested"
+    "data.ImageParameters[]": "nested",
+    "data.Remarks[]": "object"
   },
   "osdu:wks:work-product-component--SamplesAnalysesReport:1.0.0": {
     "data.Artefacts[]": "flattened",

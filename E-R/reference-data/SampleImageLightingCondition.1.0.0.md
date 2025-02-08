@@ -4,14 +4,14 @@
 
 [[_TOC_]]
 
-# SampleImageLightingCondition [Status: Pending]
+# SampleImageLightingCondition [Status: Accepted]
 The mode of lighting for a sample image, for example, Natural, White and Ultraviolet.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleImageLightingCondition:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleImageLightingCondition.1.xlsx](../../ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx)
+* Reference value workbook [SampleImageLightingCondition.1.xlsx](../../ReferenceValues/Published/SampleImageLightingCondition.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleImageLightingCondition.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleImageLightingCondition.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleImageLightingCondition.1.0.0.json](../../Authoring/reference-data/SampleImageLightingCondition.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleImageLightingCondition.1.0.0.json](../../Generated/reference-data/SampleImageLightingCondition.1.0.0.json)
@@ -140,20 +140,20 @@ The mode of lighting for a sample image, for example, Natural, White and Ultravi
 
 # Reference Values for SampleImageLightingCondition
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleImageLightingCondition](../../ReferenceValues/Manifests/reference-data/OPEN/SampleImageLightingCondition.1.json).
-* Link to the reference value workbook for &rarr; [SampleImageLightingCondition.1.xlsx](../../ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx).
+* Link to the reference value workbook for &rarr; [SampleImageLightingCondition.1.xlsx](../../ReferenceValues/Published/SampleImageLightingCondition.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleImageLightingCondition:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Ambient|Ambient|Ambient|-|Image collected in natural light.|OSDU|Workbook ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|Natural|Natural|Natural|-|Image collected in natural light.|OSDU|Workbook ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|Tuneable|Tuneable|Tuneable|-|Tuneable source, including hyperspectral (100 to 1000 nm)|OSDU|Workbook ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|UltraViolet|UltraViolet|Ultraviolet|-|Image collected in ultraviolet light, of wavelengths from 10 to 400 nm|OSDU|Workbook ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|WhiteWithFlash|WhiteWithFlash|White With Flash|-|Image collected in artificial white light with flash.|OSDU|Workbook ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|White|White|White|-|Image collected in artificial white light.|OSDU|Workbook ReferenceValues/Authoring/SampleImageLightingCondition.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
+|Ambient|Ambient|Ambient|-|Image collected in natural light.|OSDU|Workbook ReferenceValues/Published/SampleImageLightingCondition.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|Natural|Natural|Natural|-|Image collected in natural light.|OSDU|Workbook ReferenceValues/Published/SampleImageLightingCondition.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|Tuneable|Tuneable|Tuneable|-|Tuneable source, including hyperspectral (100 to 1000 nm)|OSDU|Workbook ReferenceValues/Published/SampleImageLightingCondition.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|UltraViolet|UltraViolet|Ultraviolet|-|Image collected in ultraviolet light, of wavelengths from 10 to 400 nm|OSDU|Workbook ReferenceValues/Published/SampleImageLightingCondition.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|WhiteWithFlash|WhiteWithFlash|White With Flash|-|Image collected in artificial white light with flash.|OSDU|Workbook ReferenceValues/Published/SampleImageLightingCondition.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|White|White|White|-|Image collected in artificial white light.|OSDU|Workbook ReferenceValues/Published/SampleImageLightingCondition.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

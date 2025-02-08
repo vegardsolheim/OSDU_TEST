@@ -83,6 +83,7 @@ A remark object, pairing a remark text with a source, e.g. an author, and a date
 | Included by | [Sample.2.1.0](../master-data/Sample.2.1.0.md) | SamplePreparation[].Remarks[] | many (as array) |  |
 | Included by | [SampleChainOfCustodyEvent.1.0.0](../master-data/SampleChainOfCustodyEvent.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [SampleContainer.1.0.0](../master-data/SampleContainer.1.0.0.md) | Remarks | one |  |
+| Included by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | Remarks[] | many (as array) |  |
 | Included by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | Remarks[] | many (as array) |  |
 | Included by | [SeismicFault.2.0.0](../work-product-component/SeismicFault.2.0.0.md) | Remarks[] | many (as array) |  |

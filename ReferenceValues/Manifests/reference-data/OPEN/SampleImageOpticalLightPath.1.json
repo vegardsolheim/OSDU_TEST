@@ -25,8 +25,8 @@
         "Description": "Image collected in incident light",
         "Code": "Incident",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/SampleImageOpticalLightPath.1.xlsx; commit SHA b0e160e6.",
-        "CommitDate": "2025-02-07T06:33:11+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleImageOpticalLightPath.1.xlsx; commit SHA 853a3036.",
+        "CommitDate": "2025-02-08T04:51:45+00:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Image collected in transmitted light",
         "Code": "Transmitted",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Authoring/SampleImageOpticalLightPath.1.xlsx; commit SHA b0e160e6.",
-        "CommitDate": "2025-02-07T06:33:11+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleImageOpticalLightPath.1.xlsx; commit SHA 853a3036.",
+        "CommitDate": "2025-02-08T04:51:45+00:00"
       }
     }
   ]

@@ -4,14 +4,14 @@
 
 [[_TOC_]]
 
-# SampleImageResolutionSource [Status: Pending]
+# SampleImageResolutionSource [Status: Accepted]
 The source of the pixel resolution for s sample image, for example, it may be inferred from a scale bar or a known reference.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleImageResolutionSource:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleImageResolutionSource.1.xlsx](../../ReferenceValues/Authoring/SampleImageResolutionSource.1.xlsx)
+* Reference value workbook [SampleImageResolutionSource.1.xlsx](../../ReferenceValues/Published/SampleImageResolutionSource.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleImageResolutionSource.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleImageResolutionSource.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleImageResolutionSource.1.0.0.json](../../Authoring/reference-data/SampleImageResolutionSource.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleImageResolutionSource.1.0.0.json](../../Generated/reference-data/SampleImageResolutionSource.1.0.0.json)
@@ -140,16 +140,16 @@ The source of the pixel resolution for s sample image, for example, it may be in
 
 # Reference Values for SampleImageResolutionSource
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleImageResolutionSource](../../ReferenceValues/Manifests/reference-data/OPEN/SampleImageResolutionSource.1.json).
-* Link to the reference value workbook for &rarr; [SampleImageResolutionSource.1.xlsx](../../ReferenceValues/Authoring/SampleImageResolutionSource.1.xlsx).
+* Link to the reference value workbook for &rarr; [SampleImageResolutionSource.1.xlsx](../../ReferenceValues/Published/SampleImageResolutionSource.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleImageResolutionSource:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Inferred|Inferred|Inferred|-|The pixel resolution has been derived from the scale bar burnt into the image|OSDU|Workbook ReferenceValues/Authoring/SampleImageResolutionSource.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|Metadata|Metadata|Metadata|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Image"<br>&nbsp;&nbsp;}<br>]|The pixel resolution derives directly from the image metadata|OSDU|Workbook ReferenceValues/Authoring/SampleImageResolutionSource.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
+|Inferred|Inferred|Inferred|-|The pixel resolution has been derived from the scale bar burnt into the image|OSDU|Workbook ReferenceValues/Published/SampleImageResolutionSource.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|Metadata|Metadata|Metadata|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Image"<br>&nbsp;&nbsp;}<br>]|The pixel resolution derives directly from the image metadata|OSDU|Workbook ReferenceValues/Published/SampleImageResolutionSource.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

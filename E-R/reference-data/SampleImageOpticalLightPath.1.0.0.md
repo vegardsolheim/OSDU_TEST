@@ -4,14 +4,14 @@
 
 [[_TOC_]]
 
-# SampleImageOpticalLightPath [Status: Pending]
+# SampleImageOpticalLightPath [Status: Accepted]
 The light path for a sample image, for example, incident or transmitted.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleImageOpticalLightPath:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * First deployed with milestone M25.4, tag v0.28.4
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Reference value workbook [SampleImageOpticalLightPath.1.xlsx](../../ReferenceValues/Authoring/SampleImageOpticalLightPath.1.xlsx)
+* Reference value workbook [SampleImageOpticalLightPath.1.xlsx](../../ReferenceValues/Published/SampleImageOpticalLightPath.1.xlsx)
 * Link to &rarr; Proposal workbook [schema-SampleImageOpticalLightPath.1.0.0.xlsx](../../Proposals/reference-data/schema-SampleImageOpticalLightPath.1.0.0.xlsx) — (the link refers to a resource in the OSDU Member GitLab)
 * Link to &rarr; [Authoring Schema SampleImageOpticalLightPath.1.0.0.json](../../Authoring/reference-data/SampleImageOpticalLightPath.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleImageOpticalLightPath.1.0.0.json](../../Generated/reference-data/SampleImageOpticalLightPath.1.0.0.json)
@@ -140,16 +140,16 @@ The light path for a sample image, for example, incident or transmitted.
 
 # Reference Values for SampleImageOpticalLightPath
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleImageOpticalLightPath](../../ReferenceValues/Manifests/reference-data/OPEN/SampleImageOpticalLightPath.1.json).
-* Link to the reference value workbook for &rarr; [SampleImageOpticalLightPath.1.xlsx](../../ReferenceValues/Authoring/SampleImageOpticalLightPath.1.xlsx).
+* Link to the reference value workbook for &rarr; [SampleImageOpticalLightPath.1.xlsx](../../ReferenceValues/Published/SampleImageOpticalLightPath.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleImageOpticalLightPath:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Incident|Incident|Incident|-|Image collected in incident light|OSDU|Workbook ReferenceValues/Authoring/SampleImageOpticalLightPath.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
-|Transmitted|Transmitted|Transmitted|-|Image collected in transmitted light|OSDU|Workbook ReferenceValues/Authoring/SampleImageOpticalLightPath.1.xlsx; commit SHA b0e160e6.|2025-02-07T06:33:11+00:00|
+|Incident|Incident|Incident|-|Image collected in incident light|OSDU|Workbook ReferenceValues/Published/SampleImageOpticalLightPath.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|Transmitted|Transmitted|Transmitted|-|Image collected in transmitted light|OSDU|Workbook ReferenceValues/Published/SampleImageOpticalLightPath.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
 
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
