@@ -48,7 +48,6 @@ This example record reflects a type/kind, which does not exist in OSDU.
     ],
     "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
     "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
     "Components": [

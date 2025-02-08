@@ -21,7 +21,6 @@
   "meta": [],
   "data": {
     "Source": "Volve Demo",
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
     "Components": [
       "partition-id:work-product-component--SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1:"

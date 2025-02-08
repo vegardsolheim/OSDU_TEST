@@ -25,7 +25,6 @@
       "meta": [],
       "data": {
         "Source": "Equinor",
-        "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
         "Components": [
           "surrogate-key:wpc-1"

@@ -485,7 +485,6 @@ Time-lapse or 4D acquisition surveys are accommodated by populating the `Precedi
     ],
     "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Australian NOPTA Database",
     "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
     "NameAliases": [

@@ -51,7 +51,6 @@
         ],
         "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
         "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-        "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Source": "Example Data Source",
         "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:"
       }
@@ -108,7 +107,6 @@
         ],
         "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
         "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-        "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Source": "Example Data Source",
         "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:"
       }
@@ -165,7 +163,6 @@
         ],
         "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
         "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-        "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Source": "Example Data Source",
         "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
         "Components": [
@@ -426,7 +423,6 @@
           ],
           "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
           "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-          "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Source": "Example Data Source",
           "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
           "Datasets": [
@@ -521,7 +517,6 @@
           ],
           "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
           "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-          "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Source": "Example Data Source",
           "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
           "Name": "Dataset X221/15",
@@ -583,7 +578,6 @@
           ],
           "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
           "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-          "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Source": "Example Data Source",
           "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
           "Name": "Dataset X221/15",
