@@ -9,6 +9,7 @@
   "title": "Target Type",
   "description": "Target Category such as geological target or driller target",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

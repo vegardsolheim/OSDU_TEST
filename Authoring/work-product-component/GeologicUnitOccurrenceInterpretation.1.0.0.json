@@ -5,6 +5,7 @@
   "title": "GeologicUnitOccurrenceInterpretation",
   "description": "Interpretation of a sequence of geologic units actually observed (interpreted)  along or inside a representation, the representation can be \n\u2022\t1D such as a well or an arbitrary line\n\u2022\t2D like a cross section\n\u2022\t3D like a entire model or a group of fault blocks\nIt is typically based on a stratigraphic column rank but can include more units (example intrusive bodies), duplicated units (repeated sequence along a well or lines), or less units (Eroded or non-deposited).\nAn ordering criteria indicates the reason for the order (age, apparent depth or measured depth).",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

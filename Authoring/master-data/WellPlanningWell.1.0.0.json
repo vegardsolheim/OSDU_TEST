@@ -5,6 +5,7 @@
   "title": "WellPlanningWell",
   "description": "Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "properties": {
     "WellID": {
       "type": "string",

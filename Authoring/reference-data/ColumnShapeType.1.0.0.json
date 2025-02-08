@@ -9,6 +9,7 @@
   "title": "ColumnShapeType",
   "description": "An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

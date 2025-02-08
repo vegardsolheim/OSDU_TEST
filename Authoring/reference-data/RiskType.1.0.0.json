@@ -9,6 +9,7 @@
   "title": "Risk Type",
   "description": "Proposed reference values: risk, event, near miss, best practice, lessons learned, other, unknown",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

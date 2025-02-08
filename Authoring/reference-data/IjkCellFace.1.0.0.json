@@ -9,6 +9,7 @@
   "title": "IjkCellFace",
   "description": "An enumeration of the face of a cell in an IJK grid.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

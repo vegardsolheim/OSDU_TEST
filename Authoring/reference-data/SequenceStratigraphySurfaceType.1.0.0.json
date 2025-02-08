@@ -9,6 +9,7 @@
   "title": "SequenceStratigraphySurfaceType",
   "description": "Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive).",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

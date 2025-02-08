@@ -5,6 +5,7 @@
   "title": "Planned Lithology",
   "description": "Describes the sequence of expected lithologic intervals for the Wellbore",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

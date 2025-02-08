@@ -9,6 +9,7 @@
   "title": "CorePreservationType",
   "description": "The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
