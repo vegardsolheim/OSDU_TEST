@@ -1,3 +1,7 @@
+<a name="TOC"></a>
+
+[[_TOC_]]
+
 # Fundamental Principles
 
 - “Horizon” is only one example. We see similar cases of apparently “repeated representations” for Bingrid, Fault and likely some more. We may make a “stand” and clear statement – yes it is needed, and for so and so reason(s).
