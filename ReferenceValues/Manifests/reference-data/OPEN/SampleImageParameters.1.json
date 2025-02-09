@@ -263,35 +263,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SampleImageParameters:AcquisitionDate",
-      "kind": "osdu:wks:reference-data--SampleImageParameters:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": " Acquisition Date",
-        "Description": "The date of image acquisition",
-        "Code": "AcquisitionDate",
-        "AttributionAuthority": "OSDU",
-        "ParameterValueType": "String",
-        "Source": "Workbook ReferenceValues/Published/SampleImageParameters.1.xlsx; commit SHA 853a3036.",
-        "CommitDate": "2025-02-08T04:51:45+00:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--SampleImageParameters:AcquisitionLocation",
       "kind": "osdu:wks:reference-data--SampleImageParameters:1.0.0",
       "acl": {

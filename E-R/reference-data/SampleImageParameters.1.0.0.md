@@ -125,7 +125,7 @@ The Image parameters for sample related images. Examples include sample image ty
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.ParameterValueType| |string|optional|Parameter Value Type|The expected `ImageParameters` value type for this image parameter, for example  a numeric value, a boolean value, a string or a reference.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Numeric&#124;Boolean&#124;String|
+|data.ParameterValueType| |string|optional|Parameter Value Type|The expected `Image Parameter Value Type` for this image parameter, for example, numeric, boolean, or string.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Numeric&#124;Boolean&#124;String|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -143,13 +143,12 @@ The Image parameters for sample related images. Examples include sample image ty
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 62 values in the reference-values repository's manifest.
+* The table below shows all 61 values in the reference-values repository's manifest.
 * Link to the full reference value manifest for &rarr; [SampleImageParameters](../../ReferenceValues/Manifests/reference-data/OPEN/SampleImageParameters.1.json).
 * Link to the reference value workbook for &rarr; [SampleImageParameters.1.xlsx](../../ReferenceValues/Published/SampleImageParameters.1.xlsx).
 
 |`id` with prefix `namespace:reference-data--SampleImageParameters:`|Code|Name|NameAlias|Description|AttributionAuthority|ParameterValueType|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AcquisitionDate|AcquisitionDate|Acquisition Date|-|The date of image acquisition|OSDU|String|Workbook ReferenceValues/Published/SampleImageParameters.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
 |AcquisitionLocation|AcquisitionLocation|Acquisition Location|-|The geographic location of image acquisition|OSDU|String|Workbook ReferenceValues/Published/SampleImageParameters.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
 |BitDepth|BitDepth|Bit Depth|-|The number of bits used to represent each pixel in the image (e.g., 8-bit, 16-bit, 24-bit)|OSDU|Numeric|Workbook ReferenceValues/Published/SampleImageParameters.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
 |CameraBinningMode|CameraBinningMode|Camera Binning Mode|-|The pixel binning mode (e.g., 1x1, 2x2)|OSDU|String|Workbook ReferenceValues/Published/SampleImageParameters.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|

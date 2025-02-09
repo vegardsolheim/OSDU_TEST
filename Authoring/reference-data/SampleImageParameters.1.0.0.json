@@ -29,7 +29,7 @@
         "ParameterValueType": {
           "type": "string",
           "title": "Parameter Value Type",
-          "description": "The expected `ImageParameters` value type for this image parameter, for example  a numeric value, a boolean value, a string or a reference.",
+          "description": "The expected `Image Parameter Value Type` for this image parameter, for example, numeric, boolean, or string.",
           "example": "Numeric|Boolean|String"
         }
       }

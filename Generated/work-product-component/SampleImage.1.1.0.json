@@ -132,7 +132,7 @@
             "ImageTypeID": {
               "type": "string",
               "title": "Image Type ID",
-              "description": "The type of image. Examples include Photograph, Computed Tomography, Thin Section, etc.",
+              "description": "The type of image, for examples, Optical Photography, Computed Tomography (CT) and Hyperspectral.",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RockImageType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
