@@ -2,29 +2,37 @@
 
 [[_TOC_]]
 
-# Fundamental Principles
+# Introduction
 
-- “Horizon” is only one example. We see similar cases of apparently “repeated representations” for Bingrid, Fault and likely some more. We may make a “stand” and clear statement – yes it is needed, and for so and so reason(s).
+- “Horizon” is only one example. We see similar cases of apparently “repeated representations” for Bingrid, Fault and likely some more. 
+We may make a “stand” and clear statement – yes it is needed, and for so and so reason(s).
 - For anything like this, learning curve is steep.
-  - Start learning what is covered by with dd Geophysics (SeismicHorizon)
-  - Start with dd Reservoir (HorizonInterpretation – need as umbrella record “catch all”)
+  - Start learning what is covered by with Data Definition Geophysics (SeismicHorizon)
+  - Start with Data Definition Reservoir (HorizonInterpretation – need as umbrella record “catch all”)
   - Start with RESQML
-- More importantly, which catalog record should be created? – PV – “data” and not “metadata”. LD-agree. Metadata – **no overlap**. Multiple types of Horizon are possible, not all are coming from Seismic source (w/o Seismic, ex: only well markers). “data.InterpretationID” which is the link between SeismicHorizon and HorizonInterpretation.
-- DC question – what purpose will SeismicHorizon serve? Seismic DDMS does not have any special use/handling of Horizon data. (Unlike Wellbore DDMS – log data in Apache Parquet). Abhi – Seismic DDMS V3, V4…
-- Need To CONSIDER 3 type of information: 1. Business Meta Data ; 2. Meta data to describe data, 3. Data Values
-- FOR “shared Entities between DDMS (eg:SeismicHorizon, Welllogs) Business meta data should be delivered in the Catalog, MetaData to describe data in the catalog and DataValues in “Core datasets” or “DDMS Datasets”)
+- More importantly, which catalog record should be created? –  
+Multiple types of Horizon are possible, not all are coming from Seismic source (w/o Seismic, ex: only well markers). 
+“data.InterpretationID” which is the link between SeismicHorizon and HorizonInterpretation.
+- Question – what purpose will SeismicHorizon serve? Seismic DDMS does not have any special use/handling of Horizon data. 
+(Unlike Wellbore DDMS – log data in Apache Parquet). Abhi – Seismic DDMS V3, V4…
+- Need To consider three type of information: 
+1. Business Meta Data ; 
+2. Meta data to describe data, 
+3. Data Values
+- FOR “shared Entities between DDMS (eg:SeismicHorizon, Welllogs) Business meta data should be delivered in the Catalog, 
+MetaData to describe data in the catalog and DataValues in “Core datasets” or “DDMS Datasets”.
 
 # Ingestion, Data Preparation
 
 ## Seismic Trace Data in SegY format
 
-See the diagram
+For context setting, we remind reader about data flow involving Seismic Trace data (commonly in SegY format).
 
 ![Illustrations/Horizon-slide03.png](Illustrations/Horizon-slide03.png)
 
 ## Seismic Bingrid data in Seg P6 format
 
-See the diagram
+For context setting, we remind reader about data flow involving Seismic Bingrid data (commonly in Seg P6 format).
 
 ![Illustrations/Horizon-slide04.png](Illustrations/Horizon-slide04.png)
 
@@ -32,13 +40,13 @@ See the diagram
 
 ## Step-1
 
-See the diagram
+See part-1 of data flow in this diagram.
 
 ![Illustrations/Horizon-slide06.png](Illustrations/Horizon-slide06.png)
 
 ## Step-2
 
-See the diagram
+See part-2 of data flow in this diagram.
 
 ![Illustrations/Horizon-slide07.png](Illustrations/Horizon-slide07.png)
 
@@ -57,13 +65,13 @@ See the diagram
 
 ## Step-1
 
-See the diagram
+See part-1 of data flow in this diagram.
 
 ![Illustrations/Horizon-slide10.png](Illustrations/Horizon-slide10.png)
 
 ## Step-2
 
-See the diagram
+See part-2 of data flow in this diagram.
 
 ![Illustrations/Horizon-slide11.png](Illustrations/Horizon-slide11.png)
 
