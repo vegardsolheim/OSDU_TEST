@@ -13,6 +13,7 @@ Changes between [osdu:wks:work-product-component--SampleImage:1.0.0](../../../E-
 
 |Cumulative Name|Value Type|Title|Description|Migration/Recommendation|
 |-----|-----|-----|-----|-----|
+|data.ImageTypeID<br> &rarr; [RockImageType](../../../E-R/reference-data/RockImageType.1.0.0.md)|string|Image Type ID|The type of image, for examples, Optical Photography, Computed Tomography (CT) and Hyperspectral.|Changes in: Description|
 |~~data.Remark~~|~~string~~|~~Remark~~|~~DEPRECATED: Use the Remarks array object instead. Remarks regarding the image acquisition and or processing environment or parameters.~~|Deprecated|
 |~~data.LightingConditionID<br> &rarr; [ImageLightingCondition](../../../E-R/reference-data/ImageLightingCondition.1.0.1.md)~~|~~string~~|~~Lighting Condition ID~~|~~DEPRECATED Use the `ImageParameters[].LightingConditionTypeID` property instead. The type of lighting conditions used when capturing the image. Examples include Ultraviolet, White, Natural, etc~~|Deprecated|
 |~~data.Magnification~~|~~number~~|~~Magnification~~|~~DEPRECATED Use the `ImageParameters[].ImageParameterType` property along with the `Magnification` reference value and the `ImageParameterNumericValue` instead. Magnification of the image~~|Deprecated|
