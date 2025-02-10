@@ -32,6 +32,7 @@
       ]
     }
   },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.1",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.2.0.json"
@@ -141,8 +142,7 @@
         "Magnification": {
           "type": "number",
           "title": "Magnification",
-          "description": "DEPRECATED Use the `ImageParameters[].ImageParameterType` property along with the `Magnification` reference value and the `ImageParameterNumericValue` instead. Magnification of the image",
-          "example": 5
+          "description": "DEPRECATED Use the `ImageParameters[].ImageParameterType` property along with the `Magnification` reference value and the `ImageParameterNumericValue` instead. Magnification of the image"
         },
         "ImageParameters": {
           "type": "array",

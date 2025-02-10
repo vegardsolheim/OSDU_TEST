@@ -37921,7 +37921,7 @@
   },
   "reference-data--SampleImageBeamType.1.0.0": {
     "dependencies": [
-      "AbstractCommonResources.1.0.0",
+      "AbstractCommonResources.1.0.1",
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "SampleImageBeamType",
@@ -37937,7 +37937,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetEntity": "AbstractCommonResources.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -37952,7 +37952,7 @@
   },
   "reference-data--SampleImageColourSpace.1.0.0": {
     "dependencies": [
-      "AbstractCommonResources.1.0.0",
+      "AbstractCommonResources.1.0.1",
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "SampleImageColourSpace",
@@ -37968,7 +37968,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetEntity": "AbstractCommonResources.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -37983,7 +37983,7 @@
   },
   "reference-data--SampleImageLightingCondition.1.0.0": {
     "dependencies": [
-      "AbstractCommonResources.1.0.0",
+      "AbstractCommonResources.1.0.1",
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "SampleImageLightingCondition",
@@ -37999,7 +37999,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetEntity": "AbstractCommonResources.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -38014,7 +38014,7 @@
   },
   "reference-data--SampleImageOpticalLightFilter.1.0.0": {
     "dependencies": [
-      "AbstractCommonResources.1.0.0",
+      "AbstractCommonResources.1.0.1",
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "SampleImageOpticalLightFilter",
@@ -38030,7 +38030,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetEntity": "AbstractCommonResources.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -38045,7 +38045,7 @@
   },
   "reference-data--SampleImageOpticalLightPath.1.0.0": {
     "dependencies": [
-      "AbstractCommonResources.1.0.0",
+      "AbstractCommonResources.1.0.1",
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "SampleImageOpticalLightPath",
@@ -38061,7 +38061,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetEntity": "AbstractCommonResources.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -38076,7 +38076,7 @@
   },
   "reference-data--SampleImageParameters.1.0.0": {
     "dependencies": [
-      "AbstractCommonResources.1.0.0",
+      "AbstractCommonResources.1.0.1",
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "SampleImageParameters",
@@ -38092,7 +38092,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetEntity": "AbstractCommonResources.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -38107,7 +38107,7 @@
   },
   "reference-data--SampleImageResolutionSource.1.0.0": {
     "dependencies": [
-      "AbstractCommonResources.1.0.0",
+      "AbstractCommonResources.1.0.1",
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "SampleImageResolutionSource",
@@ -38123,7 +38123,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetEntity": "AbstractCommonResources.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -38138,7 +38138,7 @@
   },
   "reference-data--SampleImageXRayDetector.1.0.0": {
     "dependencies": [
-      "AbstractCommonResources.1.0.0",
+      "AbstractCommonResources.1.0.1",
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "SampleImageXRayDetector",
@@ -38154,7 +38154,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetEntity": "AbstractCommonResources.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -57606,7 +57606,7 @@
   },
   "work-product-component--SampleImage.1.1.0": {
     "dependencies": [
-      "AbstractCommonResources.1.0.0",
+      "AbstractCommonResources.1.0.1",
       "AbstractWPCGroupType.1.2.0",
       "AbstractWorkProductComponent.1.1.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
@@ -57625,7 +57625,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetEntity": "AbstractCommonResources.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },

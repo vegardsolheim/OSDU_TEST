@@ -91,7 +91,7 @@
     "data": {
       "allOf": [
         {
-          "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
+          "$ref": "../abstract/AbstractCommonResources.1.0.1.json"
         },
         {
           "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

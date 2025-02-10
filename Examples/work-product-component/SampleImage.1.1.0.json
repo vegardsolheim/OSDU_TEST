@@ -50,7 +50,6 @@
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [
@@ -363,7 +362,6 @@
     "TextualHeader": [
       "File Size: 322 kB\nFile Type: JPEG\nMIME Type: image/jpeg\nImage Width: 1231\nImage Height: 927\nEncoding Process: Baseline DCT, Huffman coding\nBits Per Sample: 8\nColor Components: 3\nX Resolution: 1\nY Resolution: 1\nSoftware: Google\nYCbCr Sub Sampling: YCbCr4:2:0 (2 2)"
     ],
-    "Magnification": 5.0,
     "ImageParameters": [
       {
         "ImageParameterType": "namespace:reference-data--SampleImageParameters:Format:",
@@ -373,7 +371,7 @@
         "ResolutionSourceTypeID": "namespace:reference-data--SampleImageResolutionSource:Inferred:",
         "ColourSpaceTypeID": "namespace:reference-data--SampleImageColourSpace:Monochrome:",
         "OpticalLightPathTypeID": "namespace:reference-data--SampleImageOpticalLightPath:Incident:",
-3.        "LightingConditionTypeID": "namespace:reference-data--SampleImageLightingCondition:Tuneable:",
+        "LightingConditionTypeID": "namespace:reference-data--SampleImageLightingCondition:Tuneable:",
         "OpticalLightFilterTypeID": "namespace:reference-data--SampleImageOpticalLightFilter:Brightfield:",
         "BeamTypeID": "namespace:reference-data--SampleImageBeamType:Electron:",
         "XRayDetectorTypeID": "namespace:reference-data--SampleImageXRayDetector:WavelengthDispersiveDetector:"
