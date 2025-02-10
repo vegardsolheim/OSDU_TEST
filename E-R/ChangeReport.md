@@ -2297,19 +2297,20 @@ AbstractCommonResources.1.0.1 is included. All example records are changed to dr
 2. **Geology Petrophysics**
    1. Added [SampleImage.1.1.0](../E-R/work-product-component/SampleImage.1.1.0.md) following Forum member contributions and feedback, and the schema `STATUS` changed to **PUBLISHED** with the following significant changes:
       1. Added a nested object of `ImageParameters[]` to capture an array of parameters associated with an image
-      2. Added the `ImageParameters[].ImageParameterType` property and an **OPEN** reference value list [SampleImageParameters](../E-R/reference-data/SampleImageParameters.1.0.0.md)
+      2. Added the `ImageParameters[].ImageParameterTypeID` property and an **OPEN** reference value list [SampleImageParameters](../E-R/reference-data/SampleImageParameters.1.0.0.md)
       3. Added the related ImageParameterType value fields:
          - `ImageParameters[].NumericParameterValue`
          - `ImageParameters[].BooleanParameterValue`
          - `ImageParameters[].StringParameterValue`
-      4. Added the of following `ImageParameters[]` as named reference values:
-         - `ImageParameters[].ResolutionSourceTypeID` property along with an **OPEN** reference value list [SampleImageResolutionSource](../E-R/reference-data/SampleImageResolutionSource.1.0.0.md)
-         - `ImageParameters[].ColourSpaceTypeID` property along with an **OPEN** reference value list [SampleImageColourSpace](../E-R/reference-data/SampleImageColourSpace.1.0.0.md) 
-         - `ImageParameters[].OpticalLightPathTypeID` property along with an **OPEN** reference value list [OpticalLightPathTypeID](../E-R/reference-data/SampleImageOpticalLightPath.1.0.0.md) 
-         - `ImageParameters[].OpticalLightFilterTypeID` property along with an **OPEN** reference value list [SampleImageOpticalLightFilter](../E-R/reference-data/SampleImageOpticalLightFilter.1.0.0.md) 
-         - `ImageParameters[].BeamTypeID` property along with an **OPEN** reference value list [SampleImageBeamType](../E-R/reference-data/SampleImageBeamType.1.0.0.md) 
-         - `ImageParameters[].XRayDetectorTypeID` property along with an **OPEN** reference value list [SampleImageXRayDetector](../E-R/reference-data/SampleImageBeamType.1.0.0.md) 
+      4. Added the of following `ImageReferenceParameters` as named reference values:
+         - `ImageReferenceParameters.ResolutionSourceTypeID` property along with an **OPEN** reference value list [SampleImageResolutionSource](../E-R/reference-data/SampleImageResolutionSource.1.0.0.md)
+         - `ImageReferenceParameters.ColourSpaceTypeID` property along with an **OPEN** reference value list [SampleImageColourSpace](../E-R/reference-data/SampleImageColourSpace.1.0.0.md) 
+         - `ImageReferenceParameters.OpticalLightPathTypeID` property along with an **OPEN** reference value list [OpticalLightPathTypeID](../E-R/reference-data/SampleImageOpticalLightPath.1.0.0.md) 
+         - `ImageReferenceParameters.OpticalLightFilterTypeID` property along with an **OPEN** reference value list [SampleImageOpticalLightFilter](../E-R/reference-data/SampleImageOpticalLightFilter.1.0.0.md) 
+         - `ImageReferenceParameters.BeamTypeID` property along with an **OPEN** reference value list [SampleImageBeamType](../E-R/reference-data/SampleImageBeamType.1.0.0.md) 
+         - `ImageReferenceParameters.XRayDetectorTypeID` property along with an **OPEN** reference value list [SampleImageXRayDetector](../E-R/reference-data/SampleImageBeamType.1.0.0.md) 
+         - `ImageReferenceParameters.LightingConditionTypeID`, existing reference value list
       5. The following image properties (parameters) that were previously located at the `.data` level are **DEPRECATED**:
          - `data.Magnification` - Relocated to the `ImageParameters[].ImageParameterType` reference value of `Magnification` along with the `ImageParameterNumericValue`
-         - `data.LightingConditionID` -  Relocated to the `ImageParameters[].LightingConditionTypeID` and added a new (Non PPDM governed) reference value list of [SampleImageLightingCondition](../E-R/reference-data/SampleImageLightingCondition.1.0.0.md)
+         - `data.LightingConditionID` -  Relocated to the `ImageReferenceParameters.LightingConditionTypeID` and added a new (Non PPDM governed) reference value list of [SampleImageLightingCondition](../E-R/reference-data/SampleImageLightingCondition.1.0.0.md)
          - `data.Remark` - Replaced with the more structured `Remarks[]` and the [AbstractRemark](../E-R/abstract/AbstractRemark.1.0.0.md) fragment 

@@ -127767,9 +127767,9 @@
   "SampleImageBeamType": {
     "osdu:wks:work-product-component--SampleImage:1.1.0": [
       {
-        "Path": "data.ImageParameters[].BeamTypeID",
+        "Path": "data.ImageReferenceParameters.BeamTypeID",
         "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
       }
     ]
@@ -127777,9 +127777,9 @@
   "SampleImageColourSpace": {
     "osdu:wks:work-product-component--SampleImage:1.1.0": [
       {
-        "Path": "data.ImageParameters[].ColourSpaceTypeID",
+        "Path": "data.ImageReferenceParameters.ColourSpaceTypeID",
         "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
       }
     ]
@@ -127787,9 +127787,9 @@
   "SampleImageLightingCondition": {
     "osdu:wks:work-product-component--SampleImage:1.1.0": [
       {
-        "Path": "data.ImageParameters[].LightingConditionTypeID",
+        "Path": "data.ImageReferenceParameters.LightingConditionTypeID",
         "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
       }
     ]
@@ -127797,9 +127797,9 @@
   "SampleImageOpticalLightFilter": {
     "osdu:wks:work-product-component--SampleImage:1.1.0": [
       {
-        "Path": "data.ImageParameters[].OpticalLightFilterTypeID",
+        "Path": "data.ImageReferenceParameters.OpticalLightFilterTypeID",
         "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
       }
     ]
@@ -127807,9 +127807,9 @@
   "SampleImageOpticalLightPath": {
     "osdu:wks:work-product-component--SampleImage:1.1.0": [
       {
-        "Path": "data.ImageParameters[].OpticalLightPathTypeID",
+        "Path": "data.ImageReferenceParameters.OpticalLightPathTypeID",
         "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
       }
     ]
@@ -127817,7 +127817,7 @@
   "SampleImageParameters": {
     "osdu:wks:work-product-component--SampleImage:1.1.0": [
       {
-        "Path": "data.ImageParameters[].ImageParameterType",
+        "Path": "data.ImageParameters[].ImageParameterTypeID",
         "SearchModeIDs": [
           "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
         ]
@@ -127827,9 +127827,9 @@
   "SampleImageResolutionSource": {
     "osdu:wks:work-product-component--SampleImage:1.1.0": [
       {
-        "Path": "data.ImageParameters[].ResolutionSourceTypeID",
+        "Path": "data.ImageReferenceParameters.ResolutionSourceTypeID",
         "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
       }
     ]
@@ -127837,9 +127837,9 @@
   "SampleImageXRayDetector": {
     "osdu:wks:work-product-component--SampleImage:1.1.0": [
       {
-        "Path": "data.ImageParameters[].XRayDetectorTypeID",
+        "Path": "data.ImageReferenceParameters.XRayDetectorTypeID",
         "SearchModeIDs": [
-          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+          "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
         ]
       }
     ]

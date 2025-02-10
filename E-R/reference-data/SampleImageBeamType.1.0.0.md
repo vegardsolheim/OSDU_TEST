@@ -159,7 +159,7 @@ The type of beam used in an electron microscope for a sample image, for example,
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | ImageParameters[].BeamTypeID | one |  |
+| Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | ImageReferenceParameters.BeamTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

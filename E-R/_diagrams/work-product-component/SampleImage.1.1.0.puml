@@ -82,14 +82,15 @@ class "WellboreTrajectory" <<work-product-component>>
 "VerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
 
 class "Reference Data Relationships" <<reference-data>> {
-"data.ImageParameters[].BeamTypeID" → SampleImageBeamType
-"data.ImageParameters[].ColourSpaceTypeID" → SampleImageColourSpace
-"data.ImageParameters[].ImageParameterType" → SampleImageParameters
-"data.ImageParameters[].LightingConditionTypeID" → SampleImageLightingCondition
-"data.ImageParameters[].OpticalLightFilterTypeID" → SampleImageOpticalLightFilter
-"data.ImageParameters[].OpticalLightPathTypeID" → SampleImageOpticalLightPath
-"data.ImageParameters[].ResolutionSourceTypeID" → SampleImageResolutionSource
-"data.ImageParameters[].XRayDetectorTypeID" → SampleImageXRayDetector
+"data.ImageParameters[].ImageParameterTypeID" → SampleImageParameters
+==
+"data.ImageReferenceParameters.BeamTypeID" → SampleImageBeamType
+"data.ImageReferenceParameters.ColourSpaceTypeID" → SampleImageColourSpace
+"data.ImageReferenceParameters.LightingConditionTypeID" → SampleImageLightingCondition
+"data.ImageReferenceParameters.OpticalLightFilterTypeID" → SampleImageOpticalLightFilter
+"data.ImageReferenceParameters.OpticalLightPathTypeID" → SampleImageOpticalLightPath
+"data.ImageReferenceParameters.ResolutionSourceTypeID" → SampleImageResolutionSource
+"data.ImageReferenceParameters.XRayDetectorTypeID" → SampleImageXRayDetector
 ==
 "data.ImageTypeID" → RockImageType
 ==

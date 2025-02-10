@@ -102,8 +102,9 @@
             "ParameterValueType": {
               "type": "string",
               "title": "Parameter Value Type",
-              "description": "The expected `Image Parameter Value Type` for this image parameter, for example, numeric, boolean, or string.",
-              "example": "Numeric|Boolean|String"
+              "description": "The expected `Image Parameter Value Type` for this image parameter, for example, \"Numeric\", \"Boolean\", or \"String\".",
+              "example": "Numeric",
+              "pattern": "^Numeric$|^Boolean$|^String$"
             }
           },
           "title": "IndividualProperties"

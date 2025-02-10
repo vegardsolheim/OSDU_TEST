@@ -163,7 +163,7 @@ The type of filter applied to the light source of a sample image, for example, C
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | ImageParameters[].OpticalLightFilterTypeID | one |  |
+| Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | ImageReferenceParameters.OpticalLightFilterTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

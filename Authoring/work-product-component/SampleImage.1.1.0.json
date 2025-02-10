@@ -148,76 +148,101 @@
           "type": "array",
           "title": "Image Parameters",
           "description": "The type of parameters under which the image was acquired",
+          "example": [
+            {
+              "ImageParameterTypeID": "namespace:reference-data--SampleImageParameters:PixelWidth:",
+              "NumericParameterValue": 1231
+            },
+            {
+              "ImageParameterTypeID": "namespace:reference-data--SampleImageParameters:PixelHeight:",
+              "NumericParameterValue": 927
+            },
+            {
+              "ImageParameterTypeID": "namespace:reference-data--SampleImageParameters:ScaleBar:",
+              "BooleanParameterValue": false
+            },
+            {
+              "ImageParameterTypeID": "namespace:reference-data--SampleImageParameters:CameraModel:",
+              "StringParameterValue": "MobilePhone"
+            }
+          ],
           "x-osdu-indexing": {
             "type": "nested"
           },
           "items": {
             "type": "object",
             "properties": {
-              "ImageParameterType": {
+              "ImageParameterTypeID": {
                 "type": "string",
-                "title": "Image Parameter Type",
-                "description": "The type of parameter under which the image was acquired.",
+                "title": "Image Parameter Type ID",
+                "description": "The type of parameter under which the image was acquired. In the array of data.ImageParameters[] objects, a particular ImageParameterTypeID value should appear at most once.",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageParameters:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
               "NumericParameterValue": {
                 "type": "number",
                 "title": "Numeric Parameter Value",
-                "description": "The image parameter value of type numeric under which the image was acquired.",
+                "description": "The image parameter value of type \"Numeric\" under which the image was acquired.",
                 "example": 10
               },
               "BooleanParameterValue": {
                 "type": "boolean",
                 "title": "Boolean Parameter Value",
-                "description": "The image parameter value of type boolean under which the image was acquired."
+                "description": "The image parameter value of type \"Boolean\" under which the image was acquired."
               },
               "StringParameterValue": {
                 "type": "string",
                 "title": "String Parameter Value",
-                "description": "The image parameter value of type string under which the image was acquired."
-              },
-              "ResolutionSourceTypeID": {
-                "type": "string",
-                "title": "Resolution Source TypeID",
-                "description": "The source of the pixel resolution for this sample image, for example, it may be inferred from a scale bar or a known reference.",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageResolutionSource:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              },
-              "ColourSpaceTypeID": {
-                "type": "string",
-                "title": "Colour Space Type ID",
-                "description": "The colour space for this sample image, for example, could be RGB, Monochrome, or CMYK.",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageColourSpace:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              },
-              "OpticalLightPathTypeID": {
-                "type": "string",
-                "title": "Optical Light Path Type ID",
-                "description": "The light path for this sample image, for example, incident or transmitted.",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageOpticalLightPath:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              },
-              "LightingConditionTypeID": {
-                "type": "string",
-                "title": "Image Lighting Condition Type ID",
-                "description": "The mode of lighting for this sample image, for example, Natural, White and Ultraviolet.",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageLightingCondition:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              },
-              "OpticalLightFilterTypeID": {
-                "type": "string",
-                "title": "Optical Light Filter Type ID",
-                "description": "The type of filter applied to the light source of this sample image, for example, Cross Polarised, Brightfield and Darkfield.",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageOpticalLightFilter:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              },
-              "BeamTypeID": {
-                "type": "string",
-                "title": "BeamTypeID",
-                "description": "The type of beam in the electron microscope for this sample image, for example, electron or ion beam.",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageBeamType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-              },
-              "XRayDetectorTypeID": {
-                "type": "string",
-                "title": "XRayDetectorTypeID",
-                "description": "The type of X Ray detector used for this sample image, for example, Wavelength Dispersive Detector WDS/WDX) and Energy Dispersive Detector (EDS/EDX).",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageXRayDetector:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                "description": "The image parameter value of type \"String\" under which the image was acquired."
               }
+            }
+          }
+        },
+        "ImageReferenceParameters": {
+          "type": "object",
+          "title": "Image Reference Parameters",
+          "description": "Similar to ImageParameters, but reference-data relationships describing reference-value list controlled image properties.",
+          "properties": {
+            "ResolutionSourceTypeID": {
+              "type": "string",
+              "title": "Resolution Source TypeID",
+              "description": "The source of the pixel resolution for this sample image, for example, it may be inferred from a scale bar or a known reference.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageResolutionSource:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            },
+            "ColourSpaceTypeID": {
+              "type": "string",
+              "title": "Colour Space Type ID",
+              "description": "The colour space for this sample image, for example, could be RGB, Monochrome, or CMYK.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageColourSpace:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            },
+            "OpticalLightPathTypeID": {
+              "type": "string",
+              "title": "Optical Light Path Type ID",
+              "description": "The light path for this sample image, for example, incident or transmitted.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageOpticalLightPath:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            },
+            "LightingConditionTypeID": {
+              "type": "string",
+              "title": "Image Lighting Condition Type ID",
+              "description": "The mode of lighting for this sample image, for example, Natural, White and Ultraviolet.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageLightingCondition:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            },
+            "OpticalLightFilterTypeID": {
+              "type": "string",
+              "title": "Optical Light Filter Type ID",
+              "description": "The type of filter applied to the light source of this sample image, for example, Cross Polarised, Brightfield and Darkfield.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageOpticalLightFilter:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            },
+            "BeamTypeID": {
+              "type": "string",
+              "title": "BeamTypeID",
+              "description": "The type of beam in the electron microscope for this sample image, for example, electron or ion beam.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageBeamType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            },
+            "XRayDetectorTypeID": {
+              "type": "string",
+              "title": "XRayDetectorTypeID",
+              "description": "The type of X Ray detector used for this sample image, for example, Wavelength Dispersive Detector WDS/WDX) and Energy Dispersive Detector (EDS/EDX).",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleImageXRayDetector:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             }
           }
         },
@@ -225,6 +250,9 @@
           "type": "array",
           "title": "Remarks",
           "description": "Remarks regarding the image acquisition and or processing environment or parameters.  One or many remarks can be captured.",
+          "x-osdu-indexing": {
+            "type": "flattened"
+          },
           "items": {
             "$ref": "../abstract/AbstractRemark.1.0.0.json"
           }

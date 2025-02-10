@@ -159,7 +159,7 @@ The source of the pixel resolution for s sample image, for example, it may be in
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | ImageParameters[].ResolutionSourceTypeID | one |  |
+| Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | ImageReferenceParameters.ResolutionSourceTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

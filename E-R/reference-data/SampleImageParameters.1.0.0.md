@@ -125,7 +125,7 @@ The Image parameters for sample related images. Examples include sample image ty
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.ParameterValueType| |string|optional|Parameter Value Type|The expected `Image Parameter Value Type` for this image parameter, for example, numeric, boolean, or string.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Numeric&#124;Boolean&#124;String|
+|data.ParameterValueType| |string|optional|Parameter Value Type|The expected `Image Parameter Value Type` for this image parameter, for example, "Numeric", "Boolean", or "String".|<code>^Numeric$&#124;^Boolean$&#124;^String$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Numeric|
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
@@ -219,7 +219,7 @@ The Image parameters for sample related images. Examples include sample image ty
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | ImageParameters[].ImageParameterType | one |  |
+| Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | ImageParameters[].ImageParameterTypeID | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

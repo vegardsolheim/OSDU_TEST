@@ -364,19 +364,31 @@
     ],
     "ImageParameters": [
       {
-        "ImageParameterType": "namespace:reference-data--SampleImageParameters:Format:",
-        "NumericParameterValue": 10.0,
-        "BooleanParameterValue": true,
-        "StringParameterValue": "Example String Parameter Value",
-        "ResolutionSourceTypeID": "namespace:reference-data--SampleImageResolutionSource:Inferred:",
-        "ColourSpaceTypeID": "namespace:reference-data--SampleImageColourSpace:Monochrome:",
-        "OpticalLightPathTypeID": "namespace:reference-data--SampleImageOpticalLightPath:Incident:",
-        "LightingConditionTypeID": "namespace:reference-data--SampleImageLightingCondition:Tuneable:",
-        "OpticalLightFilterTypeID": "namespace:reference-data--SampleImageOpticalLightFilter:Brightfield:",
-        "BeamTypeID": "namespace:reference-data--SampleImageBeamType:Electron:",
-        "XRayDetectorTypeID": "namespace:reference-data--SampleImageXRayDetector:WavelengthDispersiveDetector:"
+        "ImageParameterTypeID": "namespace:reference-data--SampleImageParameters:PixelWidth:",
+        "NumericParameterValue": 1231
+      },
+      {
+        "ImageParameterTypeID": "namespace:reference-data--SampleImageParameters:PixelHeight:",
+        "NumericParameterValue": 927
+      },
+      {
+        "ImageParameterTypeID": "namespace:reference-data--SampleImageParameters:ScaleBar:",
+        "BooleanParameterValue": false
+      },
+      {
+        "ImageParameterTypeID": "namespace:reference-data--SampleImageParameters:CameraModel:",
+        "StringParameterValue": "MobilePhone"
       }
     ],
+    "ImageReferenceParameters": {
+      "ResolutionSourceTypeID": "namespace:reference-data--SampleImageResolutionSource:Inferred:",
+      "ColourSpaceTypeID": "namespace:reference-data--SampleImageColourSpace:Monochrome:",
+      "OpticalLightPathTypeID": "namespace:reference-data--SampleImageOpticalLightPath:Incident:",
+      "LightingConditionTypeID": "namespace:reference-data--SampleImageLightingCondition:Tuneable:",
+      "OpticalLightFilterTypeID": "namespace:reference-data--SampleImageOpticalLightFilter:Brightfield:",
+      "BeamTypeID": "namespace:reference-data--SampleImageBeamType:Electron:",
+      "XRayDetectorTypeID": "namespace:reference-data--SampleImageXRayDetector:WavelengthDispersiveDetector:"
+    },
     "Remarks": [
       {
         "RemarkSequenceNumber": 1,

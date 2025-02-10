@@ -57695,56 +57695,56 @@
       },
       {
         "cardinality": "1",
-        "name": "ImageParameters[].ImageParameterType",
+        "name": "ImageParameters[].ImageParameterTypeID",
         "targetEntity": "SampleImageParameters",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "ImageParameters[].ResolutionSourceTypeID",
+        "name": "ImageReferenceParameters.ResolutionSourceTypeID",
         "targetEntity": "SampleImageResolutionSource",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "ImageParameters[].ColourSpaceTypeID",
+        "name": "ImageReferenceParameters.ColourSpaceTypeID",
         "targetEntity": "SampleImageColourSpace",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "ImageParameters[].OpticalLightPathTypeID",
+        "name": "ImageReferenceParameters.OpticalLightPathTypeID",
         "targetEntity": "SampleImageOpticalLightPath",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "ImageParameters[].LightingConditionTypeID",
+        "name": "ImageReferenceParameters.LightingConditionTypeID",
         "targetEntity": "SampleImageLightingCondition",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "ImageParameters[].OpticalLightFilterTypeID",
+        "name": "ImageReferenceParameters.OpticalLightFilterTypeID",
         "targetEntity": "SampleImageOpticalLightFilter",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "ImageParameters[].BeamTypeID",
+        "name": "ImageReferenceParameters.BeamTypeID",
         "targetEntity": "SampleImageBeamType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "ImageParameters[].XRayDetectorTypeID",
+        "name": "ImageReferenceParameters.XRayDetectorTypeID",
         "targetEntity": "SampleImageXRayDetector",
         "targetGroup": "reference-data",
         "type": "relation"
