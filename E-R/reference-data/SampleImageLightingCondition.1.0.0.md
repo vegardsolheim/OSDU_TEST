@@ -148,7 +148,7 @@ The mode of lighting for a sample image, for example, Natural, White and Ultravi
 
 |`id` with prefix `namespace:reference-data--SampleImageLightingCondition:`|Code|Name|NameAlias|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Ambient|Ambient|Ambient|-|Image collected in natural light.|OSDU|Workbook ReferenceValues/Published/SampleImageLightingCondition.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
+|Ambient|Ambient|Ambient|[<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;&nbsp;"AliasName":&nbsp;"Natural"<br>&nbsp;&nbsp;}<br>]|Image collected in natural light.|OSDU|Workbook ReferenceValues/Published/SampleImageLightingCondition.1.xlsx; commit SHA a2756325.|2025-02-10T04:05:57+00:00|
 |Natural|Natural|Natural|-|Image collected in natural light.|OSDU|Workbook ReferenceValues/Published/SampleImageLightingCondition.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
 |Tuneable|Tuneable|Tuneable|-|Tuneable source, including hyperspectral (100 to 1000 nm)|OSDU|Workbook ReferenceValues/Published/SampleImageLightingCondition.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|
 |UltraViolet|UltraViolet|Ultraviolet|-|Image collected in ultraviolet light, of wavelengths from 10 to 400 nm|OSDU|Workbook ReferenceValues/Published/SampleImageLightingCondition.1.xlsx; commit SHA 853a3036.|2025-02-08T04:51:45+00:00|

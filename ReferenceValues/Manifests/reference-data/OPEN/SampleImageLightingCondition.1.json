@@ -22,11 +22,16 @@
       },
       "data": {
         "Name": "Ambient",
+        "NameAlias": [
+          {
+            "AliasName": "Natural"
+          }
+        ],
         "Description": "Image collected in natural light.",
         "Code": "Ambient",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook ReferenceValues/Published/SampleImageLightingCondition.1.xlsx; commit SHA 853a3036.",
-        "CommitDate": "2025-02-08T04:51:45+00:00"
+        "Source": "Workbook ReferenceValues/Published/SampleImageLightingCondition.1.xlsx; commit SHA a2756325.",
+        "CommitDate": "2025-02-10T04:05:57+00:00"
       }
     },
     {

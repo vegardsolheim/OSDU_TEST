@@ -6,7 +6,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
 
-**Youngest commit date for all manifests: 2025-02-08T07:34:42+00:00 UTC**
+**Youngest commit date for all manifests: 2025-02-10T04:05:57+00:00 UTC**
 
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -323,7 +323,7 @@ There are some interdependencies between different reference value types, which 
 |SampleContainerType:1.0.0|OPEN|Published|10|`56f7c736`|Committed|&rarr; [SampleContainerType.1.xlsx](../Published/SampleContainerType.1.xlsx)|&rarr; [SampleContainerType.1.json](reference-data/OPEN/SampleContainerType.1.json) [307]|<tt>2024&#8209;02&#8209;09T16:51:15</tt>|
 |SampleImageBeamType:1.0.0|OPEN|Published|2|`853a3036`|Committed|&rarr; [SampleImageBeamType.1.xlsx](../Published/SampleImageBeamType.1.xlsx)|&rarr; [SampleImageBeamType.1.json](reference-data/OPEN/SampleImageBeamType.1.json) [308]|<tt>2025&#8209;02&#8209;08T04:51:45</tt>|
 |SampleImageColourSpace:1.0.0|OPEN|Published|5|`853a3036`|Committed|&rarr; [SampleImageColourSpace.1.xlsx](../Published/SampleImageColourSpace.1.xlsx)|&rarr; [SampleImageColourSpace.1.json](reference-data/OPEN/SampleImageColourSpace.1.json) [309]|<tt>2025&#8209;02&#8209;08T04:51:45</tt>|
-|SampleImageLightingCondition:1.0.0|OPEN|Published|6|`853a3036`|Committed|&rarr; [SampleImageLightingCondition.1.xlsx](../Published/SampleImageLightingCondition.1.xlsx)|&rarr; [SampleImageLightingCondition.1.json](reference-data/OPEN/SampleImageLightingCondition.1.json) [310]|<tt>2025&#8209;02&#8209;08T04:51:45</tt>|
+|SampleImageLightingCondition:1.0.0|OPEN|Published|6|`a2756325`|Committed|&rarr; [SampleImageLightingCondition.1.xlsx](../Published/SampleImageLightingCondition.1.xlsx)|&rarr; [SampleImageLightingCondition.1.json](reference-data/OPEN/SampleImageLightingCondition.1.json) [310]|<tt>2025&#8209;02&#8209;10T04:05:57</tt>|
 |SampleImageOpticalLightFilter:1.0.0|OPEN|Published|6|`853a3036`|Committed|&rarr; [SampleImageOpticalLightFilter.1.xlsx](../Published/SampleImageOpticalLightFilter.1.xlsx)|&rarr; [SampleImageOpticalLightFilter.1.json](reference-data/OPEN/SampleImageOpticalLightFilter.1.json) [311]|<tt>2025&#8209;02&#8209;08T04:51:45</tt>|
 |SampleImageOpticalLightPath:1.0.0|OPEN|Published|2|`853a3036`|Committed|&rarr; [SampleImageOpticalLightPath.1.xlsx](../Published/SampleImageOpticalLightPath.1.xlsx)|&rarr; [SampleImageOpticalLightPath.1.json](reference-data/OPEN/SampleImageOpticalLightPath.1.json) [312]|<tt>2025&#8209;02&#8209;08T04:51:45</tt>|
 |SampleImageParameters:1.0.0|OPEN|Published|61|`0f8ec20c`|Committed|&rarr; [SampleImageParameters.1.xlsx](../Published/SampleImageParameters.1.xlsx)|&rarr; [SampleImageParameters.1.json](reference-data/OPEN/SampleImageParameters.1.json) [313]|<tt>2025&#8209;02&#8209;08T04:51:45</tt>|
