@@ -11,6 +11,7 @@
   "title": "FileCollection.Slb.OpenZGY",
   "description": "The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractDataset.1.0.0.json"

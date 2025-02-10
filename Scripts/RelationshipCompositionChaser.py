@@ -1,3 +1,4 @@
+import copy
 import os.path
 from typing import Union
 
@@ -77,7 +78,7 @@ class RelationshipCompositionChaser(object):
     __COMMON_RESOURCES_REL = {
         EntityDependencies.CARDINALITY: "1",
         EntityDependencies.NAME: "allOf",
-        EntityDependencies.TARGET_ENTITY: Constants.COMMON_RESOURCES_NAME,
+        EntityDependencies.TARGET_ENTITY: Constants.ABSTRACT_COMMON_RESOURCES_DEFAULT_VERSION,
         EntityDependencies.TARGET_GROUP: "abstract",
         Constants.TYPE: "composition"
     }
@@ -109,6 +110,8 @@ class RelationshipCompositionChaser(object):
         self.__schema_properties = SchemaPropertyList(self.__kind)
         cumulative_path = ''
         deprecated = self.schema.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED)
+        self.__common_resources_version = self.schema.get(Constants.X_COMMON_RESOURCES_VERSION,
+                                                          Constants.ABSTRACT_COMMON_RESOURCES_DEFAULT_VERSION)
         self.__process_schema_dict(self.schema, cumulative_path, deprecated)
 
     @classmethod
@@ -230,8 +233,10 @@ class RelationshipCompositionChaser(object):
                 Constants.is_generic_entity_type(self.__entity_name)):  # not relevant
             return
         # all other entity types get AbstractCommonResources programmatically injected
-        self.direct_dependencies.append(Constants.COMMON_RESOURCES_NAME)
-        self.direct_relationships.append(self.__COMMON_RESOURCES_REL)
+        self.direct_dependencies.append(self.__common_resources_version)
+        relationship = copy.deepcopy(self.__COMMON_RESOURCES_REL)
+        relationship['targetEntity'] = self.__common_resources_version  # override actual
+        self.direct_relationships.append(relationship)
 
     def __add_relationships(self, cumulative_path: str, schema: dict, deprecated: bool):
         if self.__in_main_schema() and cumulative_path != f'{Constants.PROPERTIES}.{Constants.SYS_ID}':

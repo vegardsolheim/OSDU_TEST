@@ -5,6 +5,7 @@
   "title": "HorizonInterpretation",
   "description": "Geologic information associated to horizon-related object types (marker, seismic picks, modeled objects etc\u2026)",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

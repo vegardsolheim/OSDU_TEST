@@ -9,6 +9,7 @@
   "title": "SeismicGatherType",
   "description": "The type of gathers represented in seismic pre-stack datasets.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

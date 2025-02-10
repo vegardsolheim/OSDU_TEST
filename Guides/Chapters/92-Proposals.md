@@ -173,7 +173,6 @@ In a Proposal Excel workbook, select `master-data/Project` in the Group Type pul
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "NameAliases": [
@@ -682,7 +681,6 @@ at [here](../../E-R/abstract/AbstractWorkProductComponent.1.0.0.md#table-of-abst
 ```json
 {
   "data": {
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Name": "8816.csv",
     "Description": "Wellbore Trajectory; the column with name HorizontalCRS contains the EPSG code for the 'grid', in which the column Azimuth is computed.",
     "Datasets": [
@@ -869,7 +867,6 @@ In a Proposal Excel workbook, select `dataset` in the Group Type pull down menu:
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Name": "Dataset X221/15",
@@ -976,7 +973,6 @@ In a Proposal Excel workbook, select `dataset/FileCollection` in the Group Type 
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Name": "Dataset X221/15",

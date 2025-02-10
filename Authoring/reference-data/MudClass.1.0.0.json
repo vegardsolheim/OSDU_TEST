@@ -9,6 +9,7 @@
   "title": "Mud Class",
   "description": "The status of the fluid liquid. Proposed reference values: water based, oil based, other, pneumatic, unknown",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

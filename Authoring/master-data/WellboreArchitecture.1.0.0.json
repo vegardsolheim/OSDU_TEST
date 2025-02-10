@@ -5,6 +5,7 @@
   "title": "Wellbore Architecture",
   "description": "Describes the physical structures for a borehole",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractMaster.1.0.0.json"

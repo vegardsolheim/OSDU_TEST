@@ -4,7 +4,6 @@
     "WorkProduct": {
       "kind": "osdu:wks:work-product--WorkProduct:1.0.0",
       "data": {
-        "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Components": [
           "surrogate-key:wpc-1"
         ],
@@ -47,7 +46,6 @@
           }
         ],
         "data": {
-          "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Datasets": [
             "surrogate-key:file-1"
           ],

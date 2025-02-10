@@ -11,6 +11,7 @@
   "title": "FileCollection.Bluware.OpenVDS",
   "description": "The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractDataset.1.0.0.json"

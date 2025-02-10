@@ -9,6 +9,7 @@
   "title": "Target Shape",
   "description": "Target shape such as point, rectangular etc.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

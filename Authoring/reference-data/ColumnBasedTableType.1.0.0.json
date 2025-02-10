@@ -9,6 +9,7 @@
   "title": "Column Based Table Type",
   "description": "ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

@@ -9,6 +9,7 @@
   "title": "CatalogMapStateType",
   "description": "A qualification of a mapping between catalog items. Mappings can be between 'identical' items, similar but not identical items or not supported.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

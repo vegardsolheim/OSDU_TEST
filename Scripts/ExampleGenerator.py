@@ -28,6 +28,7 @@ class ExampleGenerator(object):
                                     'osdu:wks:master-data--ConnectedSourceRegistryEntry:',
                                     'osdu:wks:dataset--GenericDataset',
                                     'osdu:wks:reference-data--SchemaUpgradeSpecification:']
+    __SUPPRESS_EXAMPLES = ['.data.ResourceSecurityClassification']
 
     def __init__(self, schema, schema_id, all_properties=None, sub_schema_stack=None):
         self.__schema_kind = schema.get(Constants.X_SCHEMA_SOURCE, '')
@@ -361,6 +362,8 @@ class ExampleGenerator(object):
         return v_t
 
     def __generate_recursive(self, example: dict, key: str, schema_fragment):
+        if key in ExampleGenerator.__SUPPRESS_EXAMPLES:
+            return  # do not populate 'bad guidance' examples
         if isinstance(schema_fragment, str) and schema_fragment == 'object':
             self.__merge_example(example, key.replace('.type', ''), {}, schema_fragment)
         elif isinstance(schema_fragment, dict):

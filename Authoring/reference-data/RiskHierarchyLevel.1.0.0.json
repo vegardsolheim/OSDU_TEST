@@ -9,6 +9,7 @@
   "title": "Risk Hierarchy Level",
   "description": "Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

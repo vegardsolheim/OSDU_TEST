@@ -11,6 +11,7 @@
   "title": "StratigraphicColumn",
   "description": "Representation describing the vertical location of rock units in a particular area",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

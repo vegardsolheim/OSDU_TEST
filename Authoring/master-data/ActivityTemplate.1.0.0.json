@@ -5,6 +5,7 @@
   "title": "Activity Template",
   "description": "Description of one type of activity, e.g., a work-step in a workflow.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractMaster.1.0.0.json"

@@ -605,9 +605,9 @@ class ProposalGenerator(object):
 
             for one in prp:
                 d_ref = one.get(Constants.D_REF, '')
-                if 'AbstractProject' in d_ref:
+                if Constants.ABSTRACT_PROJECT in d_ref:
                     result[Pgc.HDR_GTY] = Constants.MASTER_DATA_PROJECT
-                elif 'AbstractFacility' in d_ref:
+                elif Constants.ABSTRACT_FACILITY in d_ref:
                     result[Pgc.HDR_GTY] = Constants.MASTER_DATA_FACILITY
 
     def __set_wpc_sub_type(self, result: dict, side_car: Union[list, None]):
@@ -621,7 +621,7 @@ class ProposalGenerator(object):
         all_of = self.generated.get(Constants.PROPERTIES, {}).get(Constants.SYS_DATA, {}).get(Constants.ALL_OF, [])
         for one in all_of:
             d_ref = one.get(Constants.D_REF) if isinstance(one, dict) else None
-            if d_ref is not None and 'AbstractWPCActivity' in d_ref:
+            if d_ref is not None and Constants.ABSTRACT_WPC_ACTIVITY in d_ref:
                 return f'{result}/Activity'
         return result
 

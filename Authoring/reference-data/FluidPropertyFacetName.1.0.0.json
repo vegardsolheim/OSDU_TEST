@@ -9,6 +9,7 @@
   "title": "Fluid Property Facet Name",
   "description": "Reference list of facet names, includes items such as such as  Minimum, Maximum  and Average",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

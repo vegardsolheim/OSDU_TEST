@@ -46,7 +46,6 @@
     }
   ],
   "data": {
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Equinor",
     "Datasets": [
       "partition-id:dataset--File.Generic:7c6c0a0d-9e6d-5087-bed9-106233ba57ea:"

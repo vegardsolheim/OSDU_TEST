@@ -86,8 +86,25 @@ class Constants(object):
     GEO_JSON_OSDU_PROPERTIES = 'GeoJsonWithOsduProperties'
     ANY_CRS_GEO_JSON_OSDU_PROPERTIES = 'AnyCrsGeoJsonWithOsduProperties'
     RESOURCES = 'AbstractSystemProperties.1.0.0.json'
-    COMMON_RESOURCES_NAME = 'AbstractCommonResources.1.0.0'
-    COMMON_RESOURCES = {D_REF: f'../abstract/{COMMON_RESOURCES_NAME}.json'}
+    ABSTRACT_COMMON_RESOURCES = 'AbstractCommonResources'
+    ABSTRACT_REFERENCE_DATA = 'AbstractReferenceType'
+    ABSTRACT_MASTER = 'AbstractMaster'
+    ABSTRACT_FACILITY = 'AbstractFacility'
+    ABSTRACT_PROJECT = 'AbstractProject'
+    ABSTRACT_WPC_GROUP_TYPE = 'AbstractWPCGroupType'
+    ABSTRACT_WORK_PRODUCT_COMPONENT = 'AbstractWorkProductComponent'
+    ABSTRACT_WPC_ACTIVITY = 'AbstractWPCActivity'
+    ABSTRACT_PROJECT_ACTIVITY = 'AbstractProjectActivity'
+    ABSTRACT_DATASET = 'AbstractDataset'
+    ABSTRACT_FILE = 'AbstractFile'
+    ABSTRACT_FILE_COLLECTION = 'AbstractFileCollection'
+    ABSTRACT_COMMON_RESOURCES_DEFAULT_VERSION = 'AbstractCommonResources.1.0.0'
+    DOCUMENTATION_EXCEPTIONS = {
+        ABSTRACT_COMMON_RESOURCES_DEFAULT_VERSION: {
+            'ResourceSecurityClassification': {
+                DESCRIPTION: 'DEPRECATED: This security classification is merely decorative; '
+                             'the security classification associated to the legal.legaltags[] '
+                             'is evaluated by platform services instead.'}}}
     LICENSE_TEXT = 'License.txt'
     SLIM_MASTER_TYPES = ['ReferencePoint', 'ChainedReferencePoint']
     LICENSE_KEY = 'x-osdu-license'
@@ -229,6 +246,7 @@ class Constants(object):
     OSDU_VIRTUAL_PROPERTIES = 'x-osdu-virtual-properties'
     X_GOVERNANCE_MODEL = 'x-osdu-governance-model'
     X_GOVERNANCE_AUTHORITIES = 'x-osdu-governance-authorities'
+    X_COMMON_RESOURCES_VERSION = 'x-osdu-common-resources-version'
     X_NATURAL_KEY = 'x-osdu-natural-key'
     X_SCHEMA_SOURCE = 'x-osdu-schema-source'
     X_INHERITING_FROM = 'x-osdu-inheriting-from-kind'
@@ -237,14 +255,14 @@ class Constants(object):
     X_SIDE_CAR = 'x-osdu-side-car-type-to'
     ABSTRACT_SPATIAL_LOCATION = 'AbstractSpatialLocation'
     # ABSTRACTIONS is for schema generation; only add new abstractions (not existing ones)
-    ABSTRACTIONS = {'AbstractWPCActivity': 'Activity',
-                    'AbstractProjectActivity': 'Activity',
-                    'AbstractReferenceType': 'ReferenceType',
-                    'AbstractWPCGroupType': 'WorkProductComponent',
-                    'AbstractProject': 'Project',
-                    'AbstractDataset': 'Dataset',
-                    'AbstractFile': 'File',
-                    'AbstractFileCollection': 'FileCollection'}  # they don't necessarily exist as type
+    ABSTRACTIONS = {ABSTRACT_WPC_ACTIVITY: 'Activity',
+                    ABSTRACT_PROJECT_ACTIVITY: 'Activity',
+                    ABSTRACT_REFERENCE_DATA: 'ReferenceType',
+                    ABSTRACT_WPC_GROUP_TYPE: 'WorkProductComponent',
+                    ABSTRACT_PROJECT: 'Project',
+                    ABSTRACT_DATASET: 'Dataset',
+                    ABSTRACT_FILE: 'File',
+                    ABSTRACT_FILE_COLLECTION: 'FileCollection'}  # they don't necessarily exist as type
     WORKBOOK_ARRAY_SEPARATOR = '|'
     PROPOSAL_SPECULATIVE_PROPERTY_CREATION = False  # this is not a constant, set by OsduSchemaComposer arguments
     MANIFEST_REF_DATA = 'ReferenceData'
@@ -479,7 +497,7 @@ class Constants(object):
     def is_schema_a_reference_data_type(schema: dict) -> bool:
         with contextlib.suppress(KeyError):
             for prp in schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF]:
-                if Constants.D_REF in prp and 'AbstractReferenceType' in prp[Constants.D_REF]:
+                if Constants.D_REF in prp and Constants.ABSTRACT_REFERENCE_DATA in prp[Constants.D_REF]:
                     return True
         return False
 
@@ -638,9 +656,9 @@ class Constants(object):
     @staticmethod
     def doc_abstractions() -> dict:
         abstractions = copy.deepcopy(Constants.ABSTRACTIONS)
-        abstractions['AbstractMaster'] = 'MasterData'
-        abstractions['AbstractWorkProductComponent'] = 'WorkProductComponent'
-        abstractions['AbstractCommonResources'] = 'CommonResources'
+        abstractions[Constants.ABSTRACT_MASTER] = 'MasterData'
+        abstractions[Constants.ABSTRACT_WORK_PRODUCT_COMPONENT] = 'WorkProductComponent'
+        abstractions[Constants.ABSTRACT_COMMON_RESOURCES] = 'CommonResources'
         return abstractions
 
     @staticmethod
