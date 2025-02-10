@@ -24,7 +24,6 @@
         ]
       },
       "data": {
-        "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Name": "ST0202R08 CMP Gathers",
         "Description": "Volve - Seismic Trace Data CMP Gathers",
         "Components": [
@@ -78,7 +77,6 @@
           }
         ],
         "data": {
-          "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Name": "ST0202R08_PS_PSDM_RAW_PP_TIME.MIG_RAW.POST_Stack.3D.JS-017534",
           "Description": "Volve - Seismic Trace Data - RAW PS PSDM Stack IN PP TIME",
           "Datasets": [
@@ -337,7 +335,6 @@
           ]
         },
         "data": {
-          "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Name": "ST0202R08_PS_PSDM_RAW_PP_TIME.MIG_RAW.POST_Stack.3D.JS-017534",
           "Description": "Volve - Seismic Trace Data - RAW PS PSDM Stack IN PP TIME",
           "TotalSize": "277427976",

@@ -12,7 +12,7 @@ class SchemaToIndexSchema(object):
     __ENTITY_DEPENDENCIES = None
     __REFERENCE_DATA_INDEX_SCHEMA = None
     __INDEX_SCHEMA = f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}ReferenceDataIndexTemplate'
-    __REQUIRED_INCLUDES = ['AbstractCommonResources', 'AbstractReferenceType']
+    __REQUIRED_INCLUDES = [Constants.ABSTRACT_COMMON_RESOURCES, Constants.ABSTRACT_REFERENCE_DATA]
 
     @staticmethod
     def generate_resource():

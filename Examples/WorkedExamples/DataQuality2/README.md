@@ -614,7 +614,6 @@ DataQualitySummary "id": "namespace:work-product-component--DataQualitySummary:w
     ],
     "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "Datasets": [

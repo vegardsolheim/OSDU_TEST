@@ -88,7 +88,6 @@
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5709:",
       "VerticalMeasurementDescription": "Example for an absolute reference at Normaal Amsterdams Peil, EPSG 5709."
     },
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "FrameIdentifier": "0",
     "ReferenceCurveID": "TravelTime",
     "SamplingInterval": 4.0,

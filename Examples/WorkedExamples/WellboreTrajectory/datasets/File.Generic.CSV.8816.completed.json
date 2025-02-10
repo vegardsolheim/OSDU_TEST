@@ -31,7 +31,6 @@
   },
   "meta": [],
   "data": {
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Name": "Dataset Trajectory 8816 completed",
     "Description": "As computed.",
     "TotalSize": "51793",

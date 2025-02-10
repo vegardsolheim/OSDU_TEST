@@ -1556,6 +1556,9 @@ Detailed report of changes _after_ [2023-06-30](./_ChangeReports/ChangeReport-20
        included as single object or as part of an array of remarks.
     2. Corrected descriptions
        in [AbstractWPCActivity:1.2.1](../Guides/MigrationGuides/M20/abstract--AbstractWPCActivity.1.2.0.md).
+    3. The `ResourceSecurityClassification` property in [AbstractCommonResources.1.0.1](./abstract/AbstractCommonResources.1.0.1.md) 
+       is deprecated as it is not used by the platform core services. Instead, root properties `legal.legaltags[]` are 
+       evaluated by platform services.
 6. **Reference Data**
     1. [`osdu:wks:reference-data--ParentMatchingRuleSets:1.1.0`](../Guides/MigrationGuides/M20/reference-data--ParentMatchingRuleSets.1.0.0.md)
        is extended with definitions how attribute values are to be replaced during successful matches.
@@ -2278,6 +2281,16 @@ Detailed report of changes _after_ [2024-11-15](./_ChangeReports/ChangeReport-20
 # Milestone M25.4 Tag v0.28.4
 
 Detailed report of changes _after_ [2025-01-17](./_ChangeReports/ChangeReport-2025-01-17.md).
+
+In [M20](#milestone-m20-tag-v0230) AbstractCommonResources was revised to version 1.0.1 - to deprecate 
+`ResourceSecurityClassification` since it is not used by the core platform services. This version, however, was
+not included by any newer schemas as the 1.0.0 fragment was included programmatically. Newer schema proposals contained
+the instruction to include the 1.0.1 version, but this never happened. As a correction, the proposals for schemas
+created before M25.4 are changed to refer to the actually included AbstractCommonResources.1.0.0. As a side effect, 
+the Authoring schemas are augmented with an extension property to determine the AbstractCommonResources version to 
+include in the final schemas. No final schemas or schema registration resources are changed. From M25.4 on the
+AbstractCommonResources.1.0.1 is included. All example records are changed to drop the deprecated 
+`ResourceSecurityClassification` to avoid confusion.
 
 1. **Generic**
    1. DataQualityRuleSet.1.0.0 revised to [DataQualityRuleSet.1.1.0](../Guides/MigrationGuides/M25.4/reference-data--DataQualityRule.1.0.0.md) with an added `EvaluatedKind` property. EvaluatedKind identifies the kind that a ruleset applies.

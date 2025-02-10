@@ -9,6 +9,7 @@
   "title": "Survey Tool Type",
   "description": "Standardized Type of survey tool used. The content is generally derived from the ISCWSA Set of Generic Tool Codes.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

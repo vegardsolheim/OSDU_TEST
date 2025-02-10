@@ -9,6 +9,7 @@
   "title": "SeismicTraceSortOrder",
   "description": "The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

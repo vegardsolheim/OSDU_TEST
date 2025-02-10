@@ -16,6 +16,7 @@
       ]
     }
   },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.1",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

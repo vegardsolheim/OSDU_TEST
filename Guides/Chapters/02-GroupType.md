@@ -731,7 +731,6 @@ necessarily drawn from the OSDU Forum-approved value lists.
       "meta": [],
       "data": {
         "Source": "Equinor",
-        "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
         "Components": [
           "surrogate-key:wpc-1"
@@ -782,7 +781,6 @@ necessarily drawn from the OSDU Forum-approved value lists.
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5709:",
       "VerticalMeasurementDescription": "Example for an absolute reference at Normaal Amsterdams Peil, EPSG 5709."
     },
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "TopMeasuredDepth": 2182.0,
     "BottomMeasuredDepth": 2481.0088,
     "FrameIdentifier": "0",
@@ -886,7 +884,6 @@ Please note that OSDU has not yet published a schema kind `osdu:wks:dataset--Fil
 ```json
 {
   "data": {
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Name": "Dataset Trajectory 8816 completed",
     "Description": "As computed.",
     "TotalSize": "51793",

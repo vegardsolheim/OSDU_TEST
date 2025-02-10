@@ -9,6 +9,7 @@
   "title": "CementJobType",
   "description": "A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

@@ -9,6 +9,7 @@
   "title": "OAuth2FlowType",
   "description": "Flows, or grants, supported within the OAuth 2.0 authorization framework.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

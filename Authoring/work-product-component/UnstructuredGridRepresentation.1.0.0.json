@@ -5,6 +5,7 @@
   "title": "UnstructuredGridRepresentation",
   "description": "Definition of a collection of polyhedra which are not organized in any dimension.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

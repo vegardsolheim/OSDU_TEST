@@ -188,9 +188,10 @@ class OsduSchemaComposer(object):
     def __customize_abstract(self):
         self.schema = {Constants.LICENSE_KEY: self.license_text}
         for k, v in self.raw_schema.items():  # leave it untouched
-            self.schema[k] = v
-            if k == Constants.D_SCHEMA:
-                self.schema[Constants.X_SCHEMA_SOURCE] = self.entity_info.kind()
+            if k != Constants.X_COMMON_RESOURCES_VERSION:
+                self.schema[k] = v
+                if k == Constants.D_SCHEMA:
+                    self.schema[Constants.X_SCHEMA_SOURCE] = self.entity_info.kind()
 
     def __set_license_text(self):
         license_txt = Utility.get_template_path(Constants.LICENSE_TEXT, True, ignore_extension=True)
@@ -486,7 +487,8 @@ class OsduSchemaComposer(object):
 
     def __merge_data(self):
         try:
-            self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].append(Constants.COMMON_RESOURCES)
+            common_resources = {Constants.D_REF: self.__get_common_resources_version()}
+            self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].append(common_resources)
             if Constants.ALL_OF in self.raw_schema:  # simple, just copy
                 self.schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF].extend(self.raw_schema[
                                                                                                    Constants.ALL_OF])
@@ -503,10 +505,15 @@ class OsduSchemaComposer(object):
             self.__copy_definitions()
             # copy x-osdu tags
             for tag, prp in self.raw_schema.items():
-                if tag.startswith('x-osdu-'):
+                if tag.startswith('x-osdu-') and tag != Constants.X_COMMON_RESOURCES_VERSION:
                     self.schema[tag] = prp
         except KeyError as err:
             Logger.error_abort(f'Unexpected schema error: {str(err)}.')
+
+    def __get_common_resources_version(self) -> str:
+        common_resources_version = self.raw_schema.get(Constants.X_COMMON_RESOURCES_VERSION,
+                                                       Constants.ABSTRACT_COMMON_RESOURCES_DEFAULT_VERSION)
+        return f'../{Constants.ABSTRACT}/{common_resources_version}{Constants.JSON_EXTENSION}'
 
     @staticmethod
     def __name_anonymous_objects(all_of: list):
@@ -908,7 +915,8 @@ class OsduSchemaComposer(object):
     def __add_common_resources(self):
         target = self.schema.get(Constants.PROPERTIES)
         if target is not None:
-            target[Constants.SYS_DATA] = {Constants.ALL_OF: [Constants.COMMON_RESOURCES]}
+            common = {Constants.D_REF: f'../abstract/{Constants.ABSTRACT_COMMON_RESOURCES_DEFAULT_VERSION}.json'}
+            target[Constants.SYS_DATA] = {Constants.ALL_OF: [common]}
 
     @staticmethod
     def __authoring_folder_path(folder: str) -> list:
@@ -1004,7 +1012,7 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __is_reference_data_type(dependency: dict) -> bool:
         dep = dependency.get(EntityDependencies.ED_DEPENDENCIES, [])
-        return any(d.startswith('AbstractReferenceType') for d in dep)
+        return any(d.startswith(Constants.ABSTRACT_REFERENCE_DATA) for d in dep)
 
     def __check_and_record_reference_value_dependencies(self):
         Logger.stage_info_push('Reference Value Dependencies')

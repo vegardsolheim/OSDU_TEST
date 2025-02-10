@@ -5,6 +5,7 @@
   "title": "FileCollection.SEGY",
   "description": "A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractDataset.1.0.0.json"

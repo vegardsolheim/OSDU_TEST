@@ -507,6 +507,7 @@ class Report(object):
     def __add_object_description(self, schema: dict, cumulative_name: str, all_properties: list, parent_type,
                                  parent_schema, required):
         typ = schema.get(Constants.TYPE, 'None')
+        self.__patch_property_info(cumulative_name, schema)  # patch the schema we cannot patch in reality as it is published
         description = schema.get(Constants.DESCRIPTION, '')
         self.__description_in_context_push(description)
         worth_it = self.__is_worth_it(schema)
@@ -583,6 +584,7 @@ class Report(object):
 
     def __add_property_info(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema,
                             is_italic=False):
+        self.__patch_property_info(cumulative_name, schema)
         info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
         fmt = '_{}_' if is_italic else '{}'
         if self.is_deprecated:
@@ -592,6 +594,14 @@ class Report(object):
                 if info[key] != ' ':
                     info[key] = fmt.format(info[key])
         all_properties.append(info)
+
+    def __patch_property_info(self, cumulative_name: str, schema: dict):
+        if doc_ex := Constants.DOCUMENTATION_EXCEPTIONS.get(self.entity_wo_group):
+            if prp_ex := doc_ex.get(cumulative_name):
+                for key, value in prp_ex.items():
+                    schema[key] = value
+                    if isinstance(value, str) and value.startswith(Constants.DEPRECATED):
+                        self.is_deprecated = True
 
     def __process_schema_properties(self, all_properties, cumulative_name, parent_type, schema):
         required = schema.get('required', None)
@@ -614,7 +624,6 @@ class Report(object):
             if is_required
             else 'optional',
         }
-
         self.__set_indexing_info(info, cumulative_name)
         for i in range(2, len(Report.COLUMNS)):
             pp = Report.COLUMNS[i]
