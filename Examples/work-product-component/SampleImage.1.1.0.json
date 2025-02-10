@@ -373,7 +373,7 @@
         "ResolutionSourceTypeID": "namespace:reference-data--SampleImageResolutionSource:Inferred:",
         "ColourSpaceTypeID": "namespace:reference-data--SampleImageColourSpace:Monochrome:",
         "OpticalLightPathTypeID": "namespace:reference-data--SampleImageOpticalLightPath:Incident:",
-        "LightingConditionTypeID": "namespace:reference-data--SampleImageLightingCondition:Ambient:",
+3.        "LightingConditionTypeID": "namespace:reference-data--SampleImageLightingCondition:Tuneable:",
         "OpticalLightFilterTypeID": "namespace:reference-data--SampleImageOpticalLightFilter:Brightfield:",
         "BeamTypeID": "namespace:reference-data--SampleImageBeamType:Electron:",
         "XRayDetectorTypeID": "namespace:reference-data--SampleImageXRayDetector:WavelengthDispersiveDetector:"
