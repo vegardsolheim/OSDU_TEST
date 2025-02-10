@@ -5,6 +5,7 @@
   "title": "File.Image.WorldFile",
   "description": "A file accompanying a File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractDataset.1.0.0.json"

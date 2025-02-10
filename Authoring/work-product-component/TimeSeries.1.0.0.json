@@ -5,6 +5,7 @@
   "title": "Time Series",
   "description": "Stores an ordered list of times, for example used for time-dependent properties (saturation) or geometries (varying reservoir geometry through time).",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

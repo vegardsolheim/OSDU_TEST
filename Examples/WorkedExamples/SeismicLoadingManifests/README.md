@@ -483,7 +483,6 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
           "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
           "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
           "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
-          "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Source": "Example Data Source",
           "Name": "Dataset X221/15",
           "Description": "As originally delivered by ACME.com.",
@@ -692,7 +691,6 @@ The activity instances can refer to an ActivityTemplate, which defines the expec
       "meta": [],
       "data": {
         "Source": "Equinor",
-        "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
         "Components": [
           "surrogate-key:wpc-1"
@@ -1040,7 +1038,6 @@ Outcome (WorkProduct instance is omitted):
   "data": {
     "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
     "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
     "Name": "ST0202R08-PS_PSDM_FULL_OFFSET_DEPTH",

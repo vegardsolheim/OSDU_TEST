@@ -9,6 +9,7 @@
   "title": "Risk Discipline",
   "description": "Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

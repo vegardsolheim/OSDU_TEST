@@ -249,7 +249,6 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
         ]
       },
       "data": {
-        "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Name": "ST0202R08_PS_PSDM_RAW_PP_TIME.MIG_RAW.POST_Stack.3D.JS-017534",
         "Description": "Volve - Seismic Trace Data - RAW PS PSDM Stack IN PP TIME",
         "Components": [
@@ -303,7 +302,6 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
           }
         ],
         "data": {
-          "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Name": "ST0202R08_PS_PSDM_RAW_PP_TIME.MIG_RAW.POST_Stack.3D.JS-017534",
           "Description": "Volve - Seismic Trace Data - RAW PS PSDM Stack IN PP TIME",
           "Datasets": [
@@ -594,7 +592,6 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
           ]
         },
         "data": {
-          "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Name": "ST0202R08_PS_PSDM_RAW_PP_TIME.MIG_RAW.POST_Stack.3D.JS-017534",
           "Description": "Volve - Seismic Trace Data - RAW PS PSDM Stack IN PP TIME",
           "TotalSize": "277427976",
@@ -694,7 +691,6 @@ Offset. The gathers are available for testing.
         ]
       },
       "data": {
-        "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Name": "ST0202R08_PZ_PrSDM_CIP_gathers_in_PP_Time.segy",
         "Description": "Volve - Seismic Trace Data CIP Depth Gathers in time",
         "Components": [
@@ -748,7 +744,6 @@ Offset. The gathers are available for testing.
           }
         ],
         "data": {
-          "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Name": "ST0202R08_PZ_PrSDM_CIP_gathers_in_PP_Time.segy",
           "Description": "Volve - Seismic Trace Data - RST0202R08 3D Line 9985 PZ PrstkDM gathers in  PP TIME",
           "Datasets": [
@@ -1007,7 +1002,6 @@ Offset. The gathers are available for testing.
           ]
         },
         "data": {
-          "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Name": "ST0202R08_PS_PSDM_RAW_PP_TIME.MIG_RAW.POST_Stack.3D.JS-017534",
           "Description": "Volve - Seismic Trace Data - PSDM Line 9985 CIP Gathers in PP time",
           "TotalSize": "277427976",

@@ -5,6 +5,7 @@
   "title": "FaultInterpretation",
   "description": "Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

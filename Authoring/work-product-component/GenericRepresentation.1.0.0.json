@@ -5,6 +5,7 @@
   "title": "GenericRepresentation",
   "description": "1D or 2D representations of Geologic Objects such as fault sticks, horizon surfaces, etc.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"

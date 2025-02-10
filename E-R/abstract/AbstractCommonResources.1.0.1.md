@@ -63,6 +63,15 @@ Common resources to be injected at root 'data' level for every entity, which is 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
+# AbstractCommonResources.1.0.1 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [DataQualityRule.1.1.0](../reference-data/DataQualityRule.1.1.0.md) | allOf | one |  |
+
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+
+
 # About the Report
 
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:

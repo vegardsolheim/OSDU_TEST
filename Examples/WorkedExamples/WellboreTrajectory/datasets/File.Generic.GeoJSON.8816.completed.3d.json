@@ -31,7 +31,6 @@
   },
   "meta": [],
   "data": {
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Name": "Dataset GeoJSON Trajectory 8816 completed",
     "Description": "As computed in 3D.",
     "TotalSize": "14415",

@@ -9,6 +9,7 @@
   "title": "Reservoir Segment Type",
   "description": "List of brief reservoir segment description such as intent/purpose/use",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

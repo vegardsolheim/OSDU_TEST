@@ -9,6 +9,7 @@
   "title": "ActivityOutcomeDetail",
   "description": "Detailed outcomes from a drilling activity",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

@@ -48,7 +48,6 @@
     ],
     "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:Created:",
     "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:Loading:",
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:Public:",
     "Source": "Example Data Source",
     "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
     "Name": "DHICOV_NorthAmericaGOM_InitialCase",
