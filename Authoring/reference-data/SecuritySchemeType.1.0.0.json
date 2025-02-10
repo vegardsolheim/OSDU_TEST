@@ -9,6 +9,7 @@
   "title": "SecuritySchemeType",
   "description": "A type of security scheme, such as OAuth2, used to generate access credentials to a resource.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

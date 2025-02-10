@@ -31,7 +31,6 @@
   },
   "meta": [],
   "data": {
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Name": "Dataset Trajectory 8816 raw",
     "Description": "As originally delivered by TNO.",
     "TotalSize": "10125",

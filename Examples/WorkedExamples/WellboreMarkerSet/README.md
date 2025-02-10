@@ -62,7 +62,6 @@ referring to the file would look like
   },
   "meta": [],
   "data": {
-    "ResourceSecurityClassification": "partition_id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Name": "Dataset WellboreMarkerSet raw",
     "TotalSize": "14742",
     "EncodingFormatTypeID": "partition_id:reference-data--EncodingFormatType:text%2Fcsv:",

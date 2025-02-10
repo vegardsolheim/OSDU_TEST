@@ -91,6 +91,12 @@ class IncludedSchemaFragments(object):
             return f'../{group}/{entity_type}.{version}{Constants.JSON_EXTENSION}'
         return 'error'
 
+    def get_fragment_version(self, entity_type: str) -> str:
+        if fragment := self.fragments.get(f'{Constants.ABSTRACT}{Constants.SEPARATOR_UNESCAPED}{entity_type}'):
+            version = fragment[Constants.VERSION]
+            return f'{entity_type}.{version}'
+        return ''
+
     @staticmethod
     def get_headers() -> list:
         return list(IncludedSchemaFragments.HEADERS.keys())

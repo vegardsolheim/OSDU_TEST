@@ -31,7 +31,6 @@
   },
   "meta": [],
   "data": {
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Equinor",
     "Name": "Dataset no_15!9-f-11_b_LWD85section_LAS2",
     "Description": "Equinor Volve Field Data Village LAS 2.0 example truncated",

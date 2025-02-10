@@ -15,6 +15,7 @@
       ]
     }
   },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractDataset.1.0.0.json"

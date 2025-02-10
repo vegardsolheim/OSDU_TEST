@@ -29505,7 +29505,7 @@
   },
   "reference-data--DataQualityRule.1.1.0": {
     "dependencies": [
-      "AbstractCommonResources.1.0.0",
+      "AbstractCommonResources.1.0.1",
       "AbstractReferenceType.1.0.0"
     ],
     "entity_name": "DataQualityRule",
@@ -29521,7 +29521,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractCommonResources.1.0.0",
+        "targetEntity": "AbstractCommonResources.1.0.1",
         "targetGroup": "abstract",
         "type": "composition"
       },

@@ -10,6 +10,7 @@
   "title": "FluidPhaseType",
   "description": "The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

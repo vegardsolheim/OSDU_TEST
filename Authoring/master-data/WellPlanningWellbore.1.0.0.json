@@ -5,6 +5,7 @@
   "title": "WellPlanningWellbore",
   "description": "A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "properties": {
     "WellboreID": {
       "type": "string",

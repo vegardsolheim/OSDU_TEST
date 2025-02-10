@@ -9,6 +9,7 @@
   "title": "PlugType",
   "description": "Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"

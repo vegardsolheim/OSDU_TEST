@@ -9,6 +9,7 @@
   "title": "Activity Level",
   "description": "Proposed reference values: L1, L2, L3, L4, L5, L6",
   "type": "object",
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.0",
   "allOf": [
     {
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
