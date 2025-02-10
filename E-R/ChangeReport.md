@@ -2281,3 +2281,22 @@ Detailed report of changes _after_ [2025-01-17](./_ChangeReports/ChangeReport-20
 
 1. **Generic**
    1. DataQualityRuleSet.1.0.0 revised to [DataQualityRuleSet.1.1.0](../Guides/MigrationGuides/M25.4/reference-data--DataQualityRule.1.0.0.md) with an added `EvaluatedKind` property. EvaluatedKind identifies the kind that a ruleset applies.
+2. **Geology Petrophysics**
+   1. Added [SampleImage.1.1.0](../E-R/work-product-component/SampleImage.1.1.0.md) following Forum Member contributions and feedback and the `SCHEMA STATUS` changed to **PUBLISHED** with the following changes:
+      1. Added the nested object of `ImageParameters[]`
+      2. Added the `ImageParameters[].ImageParameterType` **OPEN** reference value list [SampleImageParameters](../E-R/reference-data/SampleImageParameters.1.0.0.md)
+      3. Added the related ImageParameter value fields:
+         - `ImageParameters[].NumericParameterValue`
+         - `ImageParameters[].BooleanParameterValue`
+         - `ImageParameters[].StringParameterValue`
+      4. Added the of following `ImageParameters[]` named reference values:
+         - `ImageParameters[].ResolutionSourceTypeID` and **OPEN** reference value list [SampleImageResolutionSource](../E-R/reference-data/SampleImageResolutionSource.1.0.0.md)
+         - `ImageParameters[].ColourSpaceTypeID` and **OPEN** reference value list [SampleImageColourSpace](../E-R/reference-data/SampleImageColourSpace.1.0.0.md) 
+         - `ImageParameters[].OpticalLightPathTypeID` and **OPEN** reference value list [OpticalLightPathTypeID](../E-R/reference-data/SampleImageOpticalLightPath.1.0.0.md) 
+         - `ImageParameters[].OpticalLightFilterTypeID` and **OPEN** reference value list [SampleImageOpticalLightFilter](../E-R/reference-data/SampleImageOpticalLightFilter.1.0.0.md) 
+         - `ImageParameters[].BeamTypeID` and **OPEN** reference value list [SampleImageBeamType](../E-R/reference-data/SampleImageBeamType.1.0.0.md) 
+         - `ImageParameters[].XRayDetectorTypeID` and **OPEN** reference value list [SampleImageXRayDetector](../E-R/reference-data/SampleImageBeamType.1.0.0.md) 
+      5. The previously `.data` level properties are **DEPRECATED**:
+         - `data.Magnification` - Relocated to the `ImageParameters[].ImageParameterType`reference value of `Magnification` along with the `ImageParameterNumericValue`
+         - `data.LightingConditionID` -  Relocated to the `ImageParameters[].LightingConditionTypeID` and added a new (Non PPDM governed) reference value list of [SampleImageLightingCondition](../E-R/reference-data/SampleImageLightingCondition.1.0.0.md)
+         - `data.Remark` - Replaced with the more structured `Remarks[]` and the [AbstractRemark](../E-R/abstract/AbstractRemark.1.0.0.md) fragment 
