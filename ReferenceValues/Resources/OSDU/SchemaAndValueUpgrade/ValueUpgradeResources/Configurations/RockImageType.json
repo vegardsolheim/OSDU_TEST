@@ -1,0 +1,14 @@
+{
+  "{{NAMESPACE}}:reference-data--RockImageType:Micro.Standard:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--RockImageType:OpticalPhotomicrograph:"
+  },
+  "{{NAMESPACE}}:reference-data--RockImageType:Photo:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--RockImageType:OpticalPhotograph:"
+  },
+  "{{NAMESPACE}}:reference-data--RockImageType:SEM.BackScattered:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--RockImageType:Electron.BackscatteredElectron:"
+  },
+  "{{NAMESPACE}}:reference-data--RockImageType:SEM.FocussedIonBeam:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--RockImageType:Electron:"
+  }
+}

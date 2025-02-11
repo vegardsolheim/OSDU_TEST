@@ -1222,6 +1222,9 @@
     "osdu:wks:work-product-component--RockSampleAnalysis:1.1.0",
     "osdu:wks:work-product-component--RockSampleAnalysis:1.2.0"
   ],
+  "osdu:wks:work-product-component--SampleImage:1.1.0": [
+    "osdu:wks:work-product-component--SampleImage:1.0.0"
+  ],
   "osdu:wks:work-product-component--SealedSurfaceFramework:1.1.0": [
     "osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0"
   ],
