@@ -38,6 +38,7 @@ from Scripts.OsduSpellChecker import OsduSpellChecker
 from Scripts.CommunityRepo import CommunityRepo, MilestoneSyncRepo, LocalRepoSetup
 from Scripts.ReferenceValueExamples import ReferenceValueExamples
 from Scripts.RelationshipCompositionChaser import AllEntitiesProperties
+from Scripts.DdmsFootprint import DdmsFootprintInventory
 
 
 class PairedRepos(object):
@@ -1221,6 +1222,7 @@ class OsduApp(wx.Frame):
             Logger.stage_info_pop()
         if self.documentation_to_run.GetValue():
             Logger.stage_info_push('Documentation')
+            DdmsFootprintInventory.reset()  # force refresh
             er_arguments = self.__er_analyzer_arguments()
             if not er_arguments.drop_diagrams and not er_arguments.only_milestone:
                 ItemsRequiringUpdates.reset_state(ItemsRequiringUpdates.DOCUMENTATION_MDS)

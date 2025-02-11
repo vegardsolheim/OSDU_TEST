@@ -213,6 +213,12 @@ A volume of rock that is identified based on some specific attribute, like its m
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 
+# LocalRockVolumeFeature.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Reservoir DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md), Version: DDMS Version 1.1<br>Description: _The data footprint declared by the Reservoir DDMS as capability._ | [Energistics RESQML](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html) _RESQML 2.0.1_: [resqml20.obj_StratigraphicUnitFeature](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-040-0-R-sv2010.html)<br>Energistics RESQML _RESQML 2.2_: resqml22.StratigraphicUnitFeature |
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
