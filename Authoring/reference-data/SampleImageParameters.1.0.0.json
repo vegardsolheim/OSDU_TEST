@@ -1,0 +1,40 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "OPEN",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/SampleImageParameters.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SampleImageParameters",
+  "description": "The Image parameters for this sample image. Examples include magnification, pixel size and camera resolution.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "x-osdu-common-resources-version": "AbstractCommonResources.1.0.1",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "ParameterValueType": {
+          "type": "string",
+          "title": "Parameter Value Type",
+          "description": "The expected `Image Parameter Value Type` for this image parameter, for example, \"Numeric\", \"Boolean\", or \"String\".",
+          "example": "Numeric",
+          "pattern": "^Numeric$|^Boolean$|^String$"
+        }
+      }
+    }
+  ]
+}

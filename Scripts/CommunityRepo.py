@@ -195,7 +195,7 @@ class CommunityRepo(object):
         ti = self.last_milestone_tag()
         commit_user = ti.commit_user if ti else ''
         commit_sha = ti.commit_sha if ti else ''
-        commit_time = ti.commit_date_time
+        commit_time = ti.commit_date_time if ti else ''
         return [
             '\n',
             *(

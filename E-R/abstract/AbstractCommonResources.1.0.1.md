@@ -67,55 +67,16 @@ Common resources to be injected at root 'data' level for every entity, which is 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [AromaticGCMSCompounds.1.0.0](../reference-data/AromaticGCMSCompounds.1.0.0.md) | allOf | one |  |
-| Included by | [BulkPyrolysisMethod.1.0.0](../reference-data/BulkPyrolysisMethod.1.0.0.md) | allOf | one |  |
-| Included by | [CompoundSpecificIsotopeComponents.1.0.0](../reference-data/CompoundSpecificIsotopeComponents.1.0.0.md) | allOf | one |  |
-| Included by | [CompressibilityMeasurementType.1.0.0](../reference-data/CompressibilityMeasurementType.1.0.0.md) | allOf | one |  |
-| Included by | [ConductivityMeasurementMethod.1.0.0](../reference-data/ConductivityMeasurementMethod.1.0.0.md) | allOf | one |  |
-| Included by | [ConsolidationType.1.0.0](../reference-data/ConsolidationType.1.0.0.md) | allOf | one |  |
-| Included by | [CutFluidType.1.0.0](../reference-data/CutFluidType.1.0.0.md) | allOf | one |  |
 | Included by | [DataQualityRule.1.1.0](../reference-data/DataQualityRule.1.1.0.md) | allOf | one |  |
-| Included by | [DesaturationMethod.1.0.0](../reference-data/DesaturationMethod.1.0.0.md) | allOf | one |  |
-| Included by | [DisplacedFluidType.1.0.0](../reference-data/DisplacedFluidType.1.0.0.md) | allOf | one |  |
-| Included by | [DrainageCondition.1.0.0](../reference-data/DrainageCondition.1.0.0.md) | allOf | one |  |
-| Included by | [ElementalAnalysisMethod.1.0.0](../reference-data/ElementalAnalysisMethod.1.0.0.md) | allOf | one |  |
-| Included by | [Elements.1.0.0](../reference-data/Elements.1.0.0.md) | allOf | one |  |
-| Included by | [EndFaceEstimationMethod.1.0.0](../reference-data/EndFaceEstimationMethod.1.0.0.md) | allOf | one |  |
-| Included by | [FluidPhasesPresent.1.0.0](../reference-data/FluidPhasesPresent.1.0.0.md) | allOf | one |  |
-| Included by | [FluidResistivityMeasurementMethod.1.0.0](../reference-data/FluidResistivityMeasurementMethod.1.0.0.md) | allOf | one |  |
-| Included by | [FluidSaturantType.1.0.0](../reference-data/FluidSaturantType.1.0.0.md) | allOf | one |  |
-| Included by | [FluidSystemAnalysisType.1.0.0](../reference-data/FluidSystemAnalysisType.1.0.0.md) | allOf | one |  |
-| Included by | [FractionationComponent.1.0.0](../reference-data/FractionationComponent.1.0.0.md) | allOf | one |  |
-| Included by | [FractionationMethod.1.0.0](../reference-data/FractionationMethod.1.0.0.md) | allOf | one |  |
-| Included by | [GasIsotopeComponents.1.0.0](../reference-data/GasIsotopeComponents.1.0.0.md) | allOf | one |  |
-| Included by | [GCMSCompoundsRatios.1.0.0](../reference-data/GCMSCompoundsRatios.1.0.0.md) | allOf | one |  |
-| Included by | [GCMSMSCompounds.1.0.0](../reference-data/GCMSMSCompounds.1.0.0.md) | allOf | one |  |
-| Included by | [IsotopeRatioElements.1.0.0](../reference-data/IsotopeRatioElements.1.0.0.md) | allOf | one |  |
-| Included by | [Minerals.1.0.0](../reference-data/Minerals.1.0.0.md) | allOf | one |  |
-| Included by | [NMRTestCondition.1.0.0](../reference-data/NMRTestCondition.1.0.0.md) | allOf | one |  |
-| Included by | [NonGasIsotopeComponents.1.0.0](../reference-data/NonGasIsotopeComponents.1.0.0.md) | allOf | one |  |
-| Included by | [PermeabilityMeasurementMethod.1.0.0](../reference-data/PermeabilityMeasurementMethod.1.0.0.md) | allOf | one |  |
-| Included by | [PHMeasurementMethod.1.0.0](../reference-data/PHMeasurementMethod.1.0.0.md) | allOf | one |  |
-| Included by | [SampleInjectionFluidType.1.0.0](../reference-data/SampleInjectionFluidType.1.0.0.md) | allOf | one |  |
-| Included by | [SampleOrganicCompositionComponent.1.0.0](../reference-data/SampleOrganicCompositionComponent.1.0.0.md) | allOf | one |  |
-| Included by | [SampleStressLoadingMethod.1.0.0](../reference-data/SampleStressLoadingMethod.1.0.0.md) | allOf | one |  |
-| Included by | [SampleStressLoadingStage.1.0.0](../reference-data/SampleStressLoadingStage.1.0.0.md) | allOf | one |  |
-| Included by | [SampleTestCondition.1.0.0](../reference-data/SampleTestCondition.1.0.0.md) | allOf | one |  |
-| Included by | [SaturateGCMSCompounds.1.0.0](../reference-data/SaturateGCMSCompounds.1.0.0.md) | allOf | one |  |
-| Included by | [SaturationFluidType.1.0.0](../reference-data/SaturationFluidType.1.0.0.md) | allOf | one |  |
-| Included by | [SaturationMeasurementLocation.1.0.0](../reference-data/SaturationMeasurementLocation.1.0.0.md) | allOf | one |  |
-| Included by | [SaturationPressureType.1.0.0](../reference-data/SaturationPressureType.1.0.0.md) | allOf | one |  |
-| Included by | [SaturationProcessMethod.1.0.0](../reference-data/SaturationProcessMethod.1.0.0.md) | allOf | one |  |
-| Included by | [TensileStrengthMethod.1.0.0](../reference-data/TensileStrengthMethod.1.0.0.md) | allOf | one |  |
-| Included by | [UniaxialCycleType.1.0.0](../reference-data/UniaxialCycleType.1.0.0.md) | allOf | one |  |
-| Included by | [UniaxialTestControlType.1.0.0](../reference-data/UniaxialTestControlType.1.0.0.md) | allOf | one |  |
-| Included by | [ViscosityMethod.1.0.0](../reference-data/ViscosityMethod.1.0.0.md) | allOf | one |  |
-| Included by | [VitriniteMountTechnique.1.0.0](../reference-data/VitriniteMountTechnique.1.0.0.md) | allOf | one |  |
-| Included by | [VitriniteReflectancePopulationType.1.0.0](../reference-data/VitriniteReflectancePopulationType.1.0.0.md) | allOf | one |  |
-| Included by | [WaterSaturationCompositionComponent.1.0.0](../reference-data/WaterSaturationCompositionComponent.1.0.0.md) | allOf | one |  |
-| Included by | [WettabilityIndexType.1.0.0](../reference-data/WettabilityIndexType.1.0.0.md) | allOf | one |  |
-| Included by | [WettabilityPhaseType.1.0.0](../reference-data/WettabilityPhaseType.1.0.0.md) | allOf | one |  |
-| Included by | [WOGnCycleNotation.1.0.0](../reference-data/WOGnCycleNotation.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | allOf | one |  |
+| Included by | [SampleImageBeamType.1.0.0](../reference-data/SampleImageBeamType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageColourSpace.1.0.0](../reference-data/SampleImageColourSpace.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageLightingCondition.1.0.0](../reference-data/SampleImageLightingCondition.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageOpticalLightFilter.1.0.0](../reference-data/SampleImageOpticalLightFilter.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageOpticalLightPath.1.0.0](../reference-data/SampleImageOpticalLightPath.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageParameters.1.0.0](../reference-data/SampleImageParameters.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageResolutionSource.1.0.0](../reference-data/SampleImageResolutionSource.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageXRayDetector.1.0.0](../reference-data/SampleImageXRayDetector.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 

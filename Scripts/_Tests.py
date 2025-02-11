@@ -21,6 +21,7 @@ from Scripts.SchemaToIndexSchema import SchemaToIndexSchema
 from Scripts.CommunityRepo import MilestoneSyncRepo
 from Scripts.PreferredSchemaVersion import PreferredSchemaVersion
 from Scripts.ReferenceValueManifestReader import ReferenceValueManifestReader
+from Scripts.DdmsFootprint import DdmsFootprintInventory
 
 
 class SchemaUtilityUnitTest(unittest.TestCase):
@@ -274,3 +275,14 @@ class SchemaUtilityUnitTest(unittest.TestCase):
         self.assertGreater(len(lines), 10, 'too few lines')
         for line in lines:
             print(line)
+
+    def test_ddms_footprint_inventory(self):
+        inventory = DdmsFootprintInventory()
+        self.assertIsNotNone(inventory)
+        wks_s = ['osdu:wks:work-product-component--Activity:1.2.0', 'osdu:wks:work-product-component--GenericProperty:1.0.0', 'osdu:wks:work-product-component--SamplesAnalysis:1.0.0', 'osdu:wks:reference-data--ElementalMeasurementMethod:1.0.0']
+        for wks in wks_s:
+            lines = DdmsFootprintInventory.wks_covered_by_ddms_report(wks)
+            self.assertIsNotNone(lines)
+            self.assertGreater(len(lines), 0)
+            Utility.save_md(lines, os.path.join(Constants.SCHEMA_ROOT, *Constants.DDMS_FOOTPRINT_CACHE_FOLDER, wks+'.md'))
+

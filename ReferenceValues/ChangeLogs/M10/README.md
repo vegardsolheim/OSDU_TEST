@@ -42,7 +42,7 @@ is prepared for further analysis in Excel.
 
 In some cases UnitQuantity:dimensionless have been changed to the UnitQuantity:none. A number of such cases are
 associated with ratios, which - by name - would better be associated to UnitQuantity:dimensionless. However, it has been
-decided to stay true to the [Energistics PWLS definitions](../../Resources/Energistics/PWLS%20v3.0%20Properties.xlsx)
+decided to stay true to the Energistics PWLS definitions
 _Primary QuantityClass_, which assigns those properties indeed to a non-dimensional quantity.
 
 ## StandardsOrganisation
