@@ -336,7 +336,7 @@
       "namespace:master-data--Sample:SomeUniqueSampleID:"
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "ImageTypeID": "namespace:reference-data--RockImageType:Photo:",
+    "ImageTypeID": "namespace:reference-data--RockImageType:Micro.CrossedPolar:",
     "TopDepthMeasuredDepth": 3000.0,
     "BaseDepthMeasuredDepth": 3000.0,
     "VerticalMeasurement": {

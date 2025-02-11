@@ -210,6 +210,7 @@ DEPRECATED: Empty placeholder schema superseded by osdu:wks:master-data--Sample:
 | Referred to by | [Sample.2.1.0](Sample.2.1.0.md) | ParentSampleIDs[] | many (as array) |  |
 | Referred to by | [SampleChainOfCustodyEvent.1.0.0](SampleChainOfCustodyEvent.1.0.0.md) | SampleID | one |  |
 | Referred to by | [SampleImage.1.0.0](../work-product-component/SampleImage.1.0.0.md) | SampleIDs[] | many (as array) |  |
+| Referred to by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | SampleIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysesReport.1.0.0](../work-product-component/SamplesAnalysesReport.1.0.0.md) | SampleIDs[] | many (as array) |  |
 | Referred to by | [SamplesAnalysis.1.0.0](../work-product-component/SamplesAnalysis.1.0.0.md) | SampleIDs[] | many (as array) |  |
 

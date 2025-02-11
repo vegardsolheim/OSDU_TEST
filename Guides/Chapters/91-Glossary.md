@@ -2537,7 +2537,39 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Sample-Image"></a>
 * **Sample Image**<br>
   (OSDU entity type **SampleImage** in group-type work-product-component) Description: _An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample_<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SampleImage](../../E-R/work-product-component/SampleImage.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--SampleImage](../../E-R/work-product-component/SampleImage.1.1.0.md)
+<a name="Sample-Image-Beam-Type"></a>
+* **Sample Image Beam Type**<br>
+  (OSDU entity type **SampleImageBeamType** in group-type reference-data) Description: _The type of beam used in an electron microscope for a sample image, for example, electron or ion beam._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleImageBeamType](../../E-R/reference-data/SampleImageBeamType.1.0.0.md)
+<a name="Sample-Image-Colour-Space"></a>
+* **Sample Image Colour Space**<br>
+  (OSDU entity type **SampleImageColourSpace** in group-type reference-data) Description: _The colour space for a sample image, for example, could be RGB, Monochrome, or CMYK._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleImageColourSpace](../../E-R/reference-data/SampleImageColourSpace.1.0.0.md)
+<a name="Sample-Image-Lighting-Condition"></a>
+* **Sample Image Lighting Condition**<br>
+  (OSDU entity type **SampleImageLightingCondition** in group-type reference-data) Description: _The mode of lighting for a sample image, for example, Natural, White and Ultraviolet._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleImageLightingCondition](../../E-R/reference-data/SampleImageLightingCondition.1.0.0.md)
+<a name="Sample-Image-Optical-Light-Filter"></a>
+* **Sample Image Optical Light Filter**<br>
+  (OSDU entity type **SampleImageOpticalLightFilter** in group-type reference-data) Description: _The type of filter applied to the light source of a sample image, for example, Cross Polarised, Brightfield and Darkfield._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleImageOpticalLightFilter](../../E-R/reference-data/SampleImageOpticalLightFilter.1.0.0.md)
+<a name="Sample-Image-Optical-Light-Path"></a>
+* **Sample Image Optical Light Path**<br>
+  (OSDU entity type **SampleImageOpticalLightPath** in group-type reference-data) Description: _The light path for a sample image, for example, incident or transmitted._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleImageOpticalLightPath](../../E-R/reference-data/SampleImageOpticalLightPath.1.0.0.md)
+<a name="Sample-Image-Parameters"></a>
+* **Sample Image Parameters**<br>
+  (OSDU entity type **SampleImageParameters** in group-type reference-data) Description: _The Image parameters for this sample image. Examples include magnification, pixel size and camera resolution._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleImageParameters](../../E-R/reference-data/SampleImageParameters.1.0.0.md)
+<a name="Sample-Image-Resolution-Source"></a>
+* **Sample Image Resolution Source**<br>
+  (OSDU entity type **SampleImageResolutionSource** in group-type reference-data) Description: _The source of the pixel resolution for s sample image, for example, it may be inferred from a scale bar or a known reference._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleImageResolutionSource](../../E-R/reference-data/SampleImageResolutionSource.1.0.0.md)
+<a name="Sample-Image-X-Ray-Detector"></a>
+* **Sample Image X Ray Detector**<br>
+  (OSDU entity type **SampleImageXRayDetector** in group-type reference-data) Description: _The type of X Ray detector used for a sample image, for example, Wavelength Dispersive Detector WDS/WDX) and Energy Dispersive Detector (EDS/EDX)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SampleImageXRayDetector](../../E-R/reference-data/SampleImageXRayDetector.1.0.0.md)
 <a name="Sample-Orientation-Type"></a>
 * **Sample Orientation Type**<br>
   (OSDU entity type **SampleOrientationType** in group-type reference-data) Description: _The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path._<br>
