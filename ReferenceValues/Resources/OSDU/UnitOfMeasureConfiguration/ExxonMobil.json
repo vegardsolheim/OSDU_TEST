@@ -3798,6 +3798,10 @@
               "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm%5Bvol%5D:"
             ],
             "Name": "volume per volume",
+            "PropertyType": {
+              "Name": "volume per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11a650af-51b2-4d4d-98c1-4b096d237317:"
+            },
             "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
           },
           {
@@ -7753,6 +7757,10 @@
               "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm%5Bvol%5D:"
             ],
             "Name": "volume per volume",
+            "PropertyType": {
+              "Name": "volume per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11a650af-51b2-4d4d-98c1-4b096d237317:"
+            },
             "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
           },
           {
@@ -11710,6 +11718,10 @@
               "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm%5Bvol%5D:"
             ],
             "Name": "volume per volume",
+            "PropertyType": {
+              "Name": "volume per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11a650af-51b2-4d4d-98c1-4b096d237317:"
+            },
             "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
           },
           {
@@ -15669,6 +15681,10 @@
               "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm%5Bvol%5D:"
             ],
             "Name": "volume per volume",
+            "PropertyType": {
+              "Name": "volume per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:11a650af-51b2-4d4d-98c1-4b096d237317:"
+            },
             "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:1:"
           },
           {

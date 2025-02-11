@@ -356,7 +356,7 @@ Total number of schemas in this group-type: 85
 
 ## "work-product-component" Group-Type Schemas
 
-Total number of schemas in this group-type: 180
+Total number of schemas in this group-type: 181
 
 &rarr; [Usage Guide documentation for group type `work-product-component`, Chapter 2.4 Work Product Component](../Guides/Chapters/02-GroupType.md#24-work-product-component)
 
@@ -453,6 +453,7 @@ Total number of schemas in this group-type: 180
 * [RockSampleAnalysis.1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
 * [RockSampleAnalysis.1.1.0](work-product-component/RockSampleAnalysis.1.1.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
 * [RockSampleAnalysis.1.2.0](work-product-component/RockSampleAnalysis.1.2.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
+* [SampleImage.1.0.0](work-product-component/SampleImage.1.0.0.md) &mdash; _An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample_
 * [SealedSurfaceFramework.1.0.0](work-product-component/SealedSurfaceFramework.1.0.0.md) &mdash; _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SealedSurfaceFramework.1.1.0](work-product-component/SealedSurfaceFramework.1.1.0.md) &mdash; _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
 * [SealedVolumeFramework.1.0.0](work-product-component/SealedVolumeFramework.1.0.0.md) &mdash; _Sealed volume model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._

@@ -1,11 +1,12 @@
 # Energistics Resources
 1. Energistics Unit of Measure Dictionary V1.0
    * Accessible via [Energistics](https://www.energistics.org/energistics-unit-of-measure-standard/).
-   * The original XML document has been converted to JSON (no
-     content changes). The resulting JSON file 
-     [EnergisticsUoM.json](EnergisticsUoM.json) has been added
+   * The Energistics Unit of Measure version 1.0.1 is now produced as JSON resource by Energistics (no
+     content changes by OSDU). The resulting JSON file 
+     [Energistics_Unit_of_Measure_Dictionary.json](Energistics_Unit_of_Measure_Dictionary.json) has been added
      to this repository for further processing and eventually 
-     leading to the OSDU reference value ingestion.
+     leading to the OSDU reference value ingestion. The content corresponds to commit 
+     [82ded9b30c18e0beed0d08461e656623872f8149 in repository energistics/reference-standards/unit-of-measure](https://gitlab.opengroup.org/energistics/reference-standards/unit-of-measure/-/blob/82ded9b30c18e0beed0d08461e656623872f8149/Authoring/json/Energistics_Unit_of_Measure_Dictionary.json) 
    * Energistics also provides mappings from legacy standards. Such names/codes/symbols are added as `NameAlias[]`
      definitions with reference to the legacy standard. They exist as copies in the
      * UnitQuantity [UQ-Mappings](./EnergisticsMappings/UQ-Mappings) folder
@@ -28,7 +29,9 @@
      queries over large populations of log data, making it easier for oil 
      and gas professionals to find and use this valuable data.
    * Resources:
-     1. [Property List 'PWLS v3.0 Properties.xlsx'](PWLS v3.0 Properties.xlsx)
+     1. [Property List 'PWLS_Properties_v3.1.xlsx'](PWLS_Properties_v3.1.xlsx) - This resource is an artefact generated 
+        during continuous integration on the Energistics 
+        [energistics/reference-standards/pwls repository](https://gitlab.opengroup.org/energistics/reference-standards/pwls).  
      1. [Log List 'PWLS v3.0 Logs.xlsx'](PWLS v3.0 Logs.xlsx)
      1. [usage Guide](PWLS_Usage_Guide_v3.0_Doc_v1.0.pdf) 
    * Source URL: http://w3.energistics.org/PWLS/PWLS_v3.0_2021-02-25.zip 

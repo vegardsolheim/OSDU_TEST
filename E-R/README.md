@@ -286,7 +286,7 @@ Total number of schemas in this group-type: 70
 
 ## "reference-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 465
+Total number of schemas in this group-type: 473
 
 &rarr; [Usage Guide documentation for group type `reference-data`, Chapter 2.2 Reference Data](../Guides/Chapters/02-GroupType.md#22-reference-data)
 
@@ -602,6 +602,14 @@ Total number of schemas in this group-type: 465
 * [SampleCompositionComponent.1.0.0](reference-data/SampleCompositionComponent.1.0.0.md) &mdash; _The list of sample components that make up a sample._
 * [SampleContainerServiceType.1.0.0](reference-data/SampleContainerServiceType.1.0.0.md) &mdash; _The list of substances, certified by the manufacturer, that the sample container can hold._
 * [SampleContainerType.1.0.0](reference-data/SampleContainerType.1.0.0.md) &mdash; _The type or kind of the sample container used._
+* [SampleImageBeamType.1.0.0](reference-data/SampleImageBeamType.1.0.0.md) &mdash; _The type of beam used in an electron microscope for a sample image, for example, electron or ion beam._
+* [SampleImageColourSpace.1.0.0](reference-data/SampleImageColourSpace.1.0.0.md) &mdash; _The colour space for a sample image, for example, could be RGB, Monochrome, or CMYK._
+* [SampleImageLightingCondition.1.0.0](reference-data/SampleImageLightingCondition.1.0.0.md) &mdash; _The mode of lighting for a sample image, for example, Natural, White and Ultraviolet._
+* [SampleImageOpticalLightFilter.1.0.0](reference-data/SampleImageOpticalLightFilter.1.0.0.md) &mdash; _The type of filter applied to the light source of a sample image, for example, Cross Polarised, Brightfield and Darkfield._
+* [SampleImageOpticalLightPath.1.0.0](reference-data/SampleImageOpticalLightPath.1.0.0.md) &mdash; _The light path for a sample image, for example, incident or transmitted._
+* [SampleImageParameters.1.0.0](reference-data/SampleImageParameters.1.0.0.md) &mdash; _The Image parameters for this sample image. Examples include magnification, pixel size and camera resolution._
+* [SampleImageResolutionSource.1.0.0](reference-data/SampleImageResolutionSource.1.0.0.md) &mdash; _The source of the pixel resolution for s sample image, for example, it may be inferred from a scale bar or a known reference._
+* [SampleImageXRayDetector.1.0.0](reference-data/SampleImageXRayDetector.1.0.0.md) &mdash; _The type of X Ray detector used for a sample image, for example, Wavelength Dispersive Detector WDS/WDX) and Energy Dispersive Detector (EDS/EDX)._
 * [SampleOrientationType.1.0.1](reference-data/SampleOrientationType.1.0.1.md) &mdash; _The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path._ **(PPDM governed)**
 * [SampleOriginType.1.0.0](reference-data/SampleOriginType.1.0.0.md) &mdash; _This provides information about the type of the origin of the sample. It can be used to determine if the sample was acquired from an original source location, result of recombination, subsampling or derived from some laboratory process._
 * [SamplePreparationMethod.1.0.0](reference-data/SamplePreparationMethod.1.0.0.md) &mdash; _Provide additional details on which industrial/lab method used to conduct the sample preparation._
@@ -820,7 +828,7 @@ Total number of schemas in this group-type: 79
 * [RockFluidUnitInterpretation.1.3.0](work-product-component/RockFluidUnitInterpretation.1.3.0.md) &mdash; _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._
 * [RockImage.1.3.0](work-product-component/RockImage.1.3.0.md) &mdash; _An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample._
 * [RockSampleAnalysis.1.3.0](work-product-component/RockSampleAnalysis.1.3.0.md) &mdash; _The meta-data about a rock sample analysis related to core or outcrop rock samples._
-* [SampleImage.1.0.0](work-product-component/SampleImage.1.0.0.md) &mdash; _An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample_
+* [SampleImage.1.1.0](work-product-component/SampleImage.1.1.0.md) &mdash; _An image captured of rock or fluid samples or specimens, such as core, sidewall core, fluid bottle, or thin section slide. This image, which may be in the form of a photograph, scan, or similar, provides a visual depiction of the sample_
 * [SamplesAnalysesReport.1.0.0](work-product-component/SamplesAnalysesReport.1.0.0.md) &mdash; _Attributes needed to find and retrieve a delivered report containing rock and/or fluid sample analysis data. Often this report contains more than one data frame of analysis data and/or more than one Analysis Family. Examples of this could include end-of-well reports, well completion reports, regional multi-well studies, or SCAL reports. This report can be decomposed into analysis sets via the SamplesAnalysis work-product-component. In other cases, this report contains part of a dataset which could then be aggregated into a SamplesAnalysis work-product-component._
 * [SamplesAnalysis.1.0.0](work-product-component/SamplesAnalysis.1.0.0.md) &mdash; _Attributes needed to find and retrieve the analysis of one particular rock or fluid sample analysis dataset, which generally contains one batch of analyses in one Analysis Family or SubFamily. For example, this could represent one table of data from a SamplesAnalysesReport,  or one dataset delivered as a work-product-component from a lab._
 * [SealedSurfaceFramework.1.2.0](work-product-component/SealedSurfaceFramework.1.2.0.md) &mdash; _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._

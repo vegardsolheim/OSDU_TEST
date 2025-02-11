@@ -68,6 +68,15 @@ Common resources to be injected at root 'data' level for every entity, which is 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [DataQualityRule.1.1.0](../reference-data/DataQualityRule.1.1.0.md) | allOf | one |  |
+| Included by | [SampleImage.1.1.0](../work-product-component/SampleImage.1.1.0.md) | allOf | one |  |
+| Included by | [SampleImageBeamType.1.0.0](../reference-data/SampleImageBeamType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageColourSpace.1.0.0](../reference-data/SampleImageColourSpace.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageLightingCondition.1.0.0](../reference-data/SampleImageLightingCondition.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageOpticalLightFilter.1.0.0](../reference-data/SampleImageOpticalLightFilter.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageOpticalLightPath.1.0.0](../reference-data/SampleImageOpticalLightPath.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageParameters.1.0.0](../reference-data/SampleImageParameters.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageResolutionSource.1.0.0](../reference-data/SampleImageResolutionSource.1.0.0.md) | allOf | one |  |
+| Included by | [SampleImageXRayDetector.1.0.0](../reference-data/SampleImageXRayDetector.1.0.0.md) | allOf | one |  |
 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
