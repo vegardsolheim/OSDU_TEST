@@ -47,7 +47,7 @@ SeismicAcquisitionDocuments and SeismicFieldTraceData refer to the
 
 ## 9.3 Seismic Processing Project
 
-The [Seismic Processing Project](../../E-R/master-data/SeismicProcessingProject.1.3.0.md) is the activity of assembling
+The [Seismic Processing Project](../../E-R/master-data/SeismicProcessingProject.1.4.0.md) is the activity of assembling
 a team of data processors to carry a discrete set of seismic data through a set of workflows with some business
 objective in mind. The chief outcome is a number of trace datasets. Ancillary products appear here, too, such as in
 velocity models. Processing assigns traces to subsurface bin nodes, during which geometrics appear. We call those bin
@@ -85,7 +85,7 @@ Figure 1.
 - A [trace dataset](../../E-R/work-product-component/SeismicTraceData.1.5.1.md) may relate to
   its [Acquisition survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.4.0.md) if there is only one or a chief one,
   but a merged dataset needs to rely on its relation to
-  the [Processing project](../../E-R/master-data/SeismicProcessingProject.1.3.0.md)
+  the [Processing project](../../E-R/master-data/SeismicProcessingProject.1.4.0.md)
 
 Typically, any trace dataset should be related to its chief Acquisition project and to its generating Processing project
 using the explicit properties. This holds for any trace data, whether field, pre-stack, or stacked.
