@@ -14,7 +14,7 @@ We may make a “stand” and clear statement – yes it is needed, and for so a
 Multiple types of Horizon are possible, not all are coming from Seismic source (w/o Seismic, ex: only well markers). 
 “data.InterpretationID” which is the link between SeismicHorizon and HorizonInterpretation.
 - Question – what purpose will SeismicHorizon serve? Seismic DDMS does not have any special use/handling of Horizon data. 
-(Unlike Wellbore DDMS – log data in Apache Parquet). Abhi – Seismic DDMS V3, V4…
+(Unlike Wellbore DDMS – log data in Apache Parquet). Need to check both V3 and V4 versions of Seismic DDMS.
 - Need To consider three type of information: 
 1. Business Meta Data ; 
 2. Meta data to describe data, 
