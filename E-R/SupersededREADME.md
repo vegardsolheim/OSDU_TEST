@@ -130,7 +130,7 @@ Total number of schemas in this group-type: 32
 
 ## "master-data" Group-Type Schemas
 
-Total number of schemas in this group-type: 119
+Total number of schemas in this group-type: 120
 
 &rarr; [Usage Guide documentation for group type `master-data`, Chapter 2.1 Master Data](../Guides/Chapters/02-GroupType.md#21-master-data)
 
@@ -221,6 +221,7 @@ Total number of schemas in this group-type: 119
 * [SeismicProcessingProject.1.0.0](master-data/SeismicProcessingProject.1.0.0.md) &mdash; _A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects._
 * [SeismicProcessingProject.1.1.0](master-data/SeismicProcessingProject.1.1.0.md) &mdash; _A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects._
 * [SeismicProcessingProject.1.2.0](master-data/SeismicProcessingProject.1.2.0.md) &mdash; _A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects._
+* [SeismicProcessingProject.1.3.0](master-data/SeismicProcessingProject.1.3.0.md) &mdash; _A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects._
 * [StorageFacility.1.0.0](master-data/StorageFacility.1.0.0.md) &mdash; _A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc._
 * [StorageFacility.1.1.0](master-data/StorageFacility.1.1.0.md) &mdash; _A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc._
 * [SurveyProgram.1.0.0](master-data/SurveyProgram.1.0.0.md) &mdash; _Describes the non-contextual content of an OSDU Survey Program object._

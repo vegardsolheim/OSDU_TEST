@@ -4,6 +4,14 @@
 
 # Milestone M25.4 Migration
 
+## master-data Group Type
+
+* [Migration from osdu:wks:master-data--SeismicProcessingProject:1.3.0 &rarr; osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data--SeismicProcessingProject.1.3.0.md)
+
+---
+
+[Back to TOC](#TOC)
+
 ## reference-data Group Type
 
 * [Migration from osdu:wks:reference-data--DataQualityRule:1.0.0 &rarr; osdu:wks:reference-data--DataQualityRule:1.1.0](reference-data--DataQualityRule.1.0.0.md)

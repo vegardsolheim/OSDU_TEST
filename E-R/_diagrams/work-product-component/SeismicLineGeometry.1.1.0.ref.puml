@@ -40,6 +40,9 @@ package "master-data Entities" as MasterData <<frame>>
 class "Seismic2DInterpretationSet" <<master-data>> {
 SeismicLineGeometries[].SeismicLineGeometryID
 }
+class "SeismicProcessingProject" <<master-data>> {
+SeismicLineGeometryIDs[]
+}
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>
 {

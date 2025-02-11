@@ -19824,7 +19824,7 @@
       }
     ],
     "superseded_by": "master-data--SeismicProcessingProject.1.1.0",
-    "superseded_by_latest": "master-data--SeismicProcessingProject.1.3.0"
+    "superseded_by_latest": "master-data--SeismicProcessingProject.1.4.0"
   },
   "master-data--SeismicProcessingProject.1.1.0": {
     "dependencies": [
@@ -19884,7 +19884,7 @@
       }
     ],
     "superseded_by": "master-data--SeismicProcessingProject.1.2.0",
-    "superseded_by_latest": "master-data--SeismicProcessingProject.1.3.0"
+    "superseded_by_latest": "master-data--SeismicProcessingProject.1.4.0"
   },
   "master-data--SeismicProcessingProject.1.2.0": {
     "dependencies": [
@@ -19951,7 +19951,7 @@
       }
     ],
     "superseded_by": "master-data--SeismicProcessingProject.1.3.0",
-    "superseded_by_latest": "master-data--SeismicProcessingProject.1.3.0"
+    "superseded_by_latest": "master-data--SeismicProcessingProject.1.4.0"
   },
   "master-data--SeismicProcessingProject.1.3.0": {
     "dependencies": [
@@ -20013,6 +20013,80 @@
         "cardinality": "1",
         "name": "BinGridID",
         "targetEntity": "SeismicBinGrid",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "master-data--SeismicProcessingProject.1.4.0",
+    "superseded_by_latest": "master-data--SeismicProcessingProject.1.4.0"
+  },
+  "master-data--SeismicProcessingProject.1.4.0": {
+    "dependencies": [
+      "AbstractCommonResources.1.0.1",
+      "AbstractMaster.1.2.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.2.0"
+    ],
+    "entity_name": "SeismicProcessingProject",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.2.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--SeismicProcessingProject:1.4.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractCommonResources.1.0.1",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.2.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "SeismicAcquisitionSurveys[]",
+        "targetEntity": "SeismicAcquisitionSurvey",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BinGridID",
+        "targetEntity": "SeismicBinGrid",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SeismicLineGeometryIDs[]",
+        "targetEntity": "SeismicLineGeometry",
         "targetGroup": "work-product-component",
         "type": "relation"
       }

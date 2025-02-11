@@ -203,6 +203,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Seismic3DInterpretationSet.1.2.0](../master-data/Seismic3DInterpretationSet.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.4.0](../master-data/SeismicAcquisitionSurvey.1.4.0.md) | allOf | one |  |
 | Included by | [SeismicProcessingProject.1.3.0](../master-data/SeismicProcessingProject.1.3.0.md) | allOf | one |  |
+| Included by | [SeismicProcessingProject.1.4.0](../master-data/SeismicProcessingProject.1.4.0.md) | allOf | one |  |
 | Included by | [StorageFacility.1.2.0](../master-data/StorageFacility.1.2.0.md) | allOf | one |  |
 | Included by | [SurveyProgram.1.2.0](../master-data/SurveyProgram.1.2.0.md) | allOf | one |  |
 | Included by | [TubularAssembly.2.0.0](../master-data/TubularAssembly.2.0.0.md) | allOf | one |  |

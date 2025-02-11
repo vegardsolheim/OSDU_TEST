@@ -1567,6 +1567,21 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.3.0](master-data/SeismicProcessingProject.1.3.0.md)|data.Parameters[]|nested|-|
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.3.0](master-data/SeismicProcessingProject.1.3.0.md)|data.Parameters[].Keys[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.3.0](master-data/SeismicProcessingProject.1.3.0.md)|data.ActivityStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.TechnicalAssurances[]|nested|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.TechnicalAssurances[].Reviewers[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.TechnicalAssurances[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.TechnicalAssurances[].UnacceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.ProjectNames[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.FundsAuthorizations[]|nested|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.Contractors[]|nested|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.Personnel[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.ProjectSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.ProjectStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.Parameters[]|nested|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.4.0](master-data/SeismicProcessingProject.1.4.0.md)|data.ActivityStates[]|flattened|-|
 |&rarr; [osdu:wks:master-data--StorageFacility:1.0.0](master-data/StorageFacility.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--StorageFacility:1.0.0](master-data/StorageFacility.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--StorageFacility:1.0.0](master-data/StorageFacility.1.0.0.md)|data.FacilityOperators[]|nested|-|
