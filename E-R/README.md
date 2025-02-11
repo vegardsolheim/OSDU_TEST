@@ -606,7 +606,7 @@ Total number of schemas in this group-type: 473
 * [SampleImageLightingCondition.1.0.0](reference-data/SampleImageLightingCondition.1.0.0.md) &mdash; _The mode of lighting for a sample image, for example, Natural, White and Ultraviolet._
 * [SampleImageOpticalLightFilter.1.0.0](reference-data/SampleImageOpticalLightFilter.1.0.0.md) &mdash; _The type of filter applied to the light source of a sample image, for example, Cross Polarised, Brightfield and Darkfield._
 * [SampleImageOpticalLightPath.1.0.0](reference-data/SampleImageOpticalLightPath.1.0.0.md) &mdash; _The light path for a sample image, for example, incident or transmitted._
-* [SampleImageParameters.1.0.0](reference-data/SampleImageParameters.1.0.0.md) &mdash; _The Image parameters for sample related images. Examples include sample image type, magnification and lighting conditions._
+* [SampleImageParameters.1.0.0](reference-data/SampleImageParameters.1.0.0.md) &mdash; _The Image parameters for this sample image. Examples include magnification, pixel size and camera resolution._
 * [SampleImageResolutionSource.1.0.0](reference-data/SampleImageResolutionSource.1.0.0.md) &mdash; _The source of the pixel resolution for s sample image, for example, it may be inferred from a scale bar or a known reference._
 * [SampleImageXRayDetector.1.0.0](reference-data/SampleImageXRayDetector.1.0.0.md) &mdash; _The type of X Ray detector used for a sample image, for example, Wavelength Dispersive Detector WDS/WDX) and Energy Dispersive Detector (EDS/EDX)._
 * [SampleOrientationType.1.0.1](reference-data/SampleOrientationType.1.0.1.md) &mdash; _The orientation of the long axis of a rock sample, relative to the bedding in the source or to the wellbore path._ **(PPDM governed)**

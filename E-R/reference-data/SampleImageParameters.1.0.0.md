@@ -5,7 +5,7 @@
 [[_TOC_]]
 
 # SampleImageParameters [Status: Accepted]
-The Image parameters for sample related images. Examples include sample image type, magnification and lighting conditions.
+The Image parameters for this sample image. Examples include magnification, pixel size and camera resolution.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleImageParameters:1.0.0`
 * Schema status: PUBLISHED
 * First deployed with milestone M25.4, tag v0.28.4

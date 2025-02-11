@@ -2560,7 +2560,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--SampleImageOpticalLightPath](../../E-R/reference-data/SampleImageOpticalLightPath.1.0.0.md)
 <a name="Sample-Image-Parameters"></a>
 * **Sample Image Parameters**<br>
-  (OSDU entity type **SampleImageParameters** in group-type reference-data) Description: _The Image parameters for sample related images. Examples include sample image type, magnification and lighting conditions._<br>
+  (OSDU entity type **SampleImageParameters** in group-type reference-data) Description: _The Image parameters for this sample image. Examples include magnification, pixel size and camera resolution._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SampleImageParameters](../../E-R/reference-data/SampleImageParameters.1.0.0.md)
 <a name="Sample-Image-Resolution-Source"></a>
 * **Sample Image Resolution Source**<br>

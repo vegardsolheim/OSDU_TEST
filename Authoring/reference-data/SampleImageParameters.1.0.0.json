@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/SampleImageParameters.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SampleImageParameters",
-  "description": "The Image parameters for sample related images. Examples include sample image type, magnification and lighting conditions.",
+  "description": "The Image parameters for this sample image. Examples include magnification, pixel size and camera resolution.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

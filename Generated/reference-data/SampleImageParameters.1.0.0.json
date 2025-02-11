@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--SampleImageParameters:1.0.0",
   "title": "SampleImageParameters",
-  "description": "The Image parameters for sample related images. Examples include sample image type, magnification and lighting conditions.",
+  "description": "The Image parameters for this sample image. Examples include magnification, pixel size and camera resolution.",
   "type": "object",
   "properties": {
     "id": {

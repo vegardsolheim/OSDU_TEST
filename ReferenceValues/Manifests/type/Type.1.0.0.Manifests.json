@@ -30783,7 +30783,7 @@
       },
       "data": {
         "Name": "SampleImageParameters",
-        "Description": "The Image parameters for sample related images. Examples include sample image type, magnification and lighting conditions.",
+        "Description": "The Image parameters for this sample image. Examples include magnification, pixel size and camera resolution.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleImageParameters.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SampleImageParameters:1.0.0",
@@ -30820,7 +30820,7 @@
       },
       "data": {
         "Name": "SampleImageParameters.1",
-        "Description": "The Image parameters for sample related images. Examples include sample image type, magnification and lighting conditions.",
+        "Description": "The Image parameters for this sample image. Examples include magnification, pixel size and camera resolution.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SampleImageParameters.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SampleImageParameters:1.0.0",
