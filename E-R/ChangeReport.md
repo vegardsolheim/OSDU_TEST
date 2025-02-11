@@ -2314,4 +2314,4 @@ AbstractCommonResources.1.0.1 is included. All example records are changed to dr
       7. The following image properties (parameters) that were previously located at the `.data` level are **DEPRECATED**:
          - `data.Magnification` - Relocated to the `ImageParameters[].ImageParameterType` reference value of `Magnification` along with the `ImageParameterNumericValue`
          - `data.LightingConditionID` -  Relocated to the `ImageReferenceParameters.LightingConditionTypeID` and added a new (Non PPDM governed) reference value list of [SampleImageLightingCondition](../E-R/reference-data/SampleImageLightingCondition.1.0.0.md)
-         - `data.Remark` - Replaced with the more structured `Remarks[]` and the [AbstractRemark](../E-R/abstract/AbstractRemark.1.0.0.md) fragment hich is flattened for search 
+         - `data.Remark` - Replaced with the more structured `Remarks[]` and the [AbstractRemark](../E-R/abstract/AbstractRemark.1.0.0.md) fragment which is flattened for search 
