@@ -4,7 +4,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 769-PWLS3-1-PropertyType</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 699-ddms-entity-footprint</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2025-01-30T03:11:32+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Chris Hough|_To be updated manually when publishing to the community repository._|
 |Commit SHA|62302869ee7588a75ae5199418100abd9388cbcf|_To be updated manually when publishing to the community repository._|
@@ -145,6 +145,7 @@
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:content--DdmsFootprint:1.0.0`](../content/DdmsFootprint.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:content--SeismicHistogram:1.0.0`](../content/SeismicHistogram.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:content--SeismicTraceNavigation:1.0.0`](../content/SeismicTraceNavigation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 
@@ -1264,10 +1265,11 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 
 # Summary of New Schemas
-**Number of new Schemas: 10**
+**Number of new Schemas: 11**
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:content--DdmsFootprint:1.0.0`](../content/DdmsFootprint.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--DataQualityRule:1.1.0`](../reference-data/DataQualityRule.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SampleImageBeamType:1.0.0`](../reference-data/SampleImageBeamType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SampleImageColourSpace:1.0.0`](../reference-data/SampleImageColourSpace.1.0.0.md)|**New schema**|PUBLISHED|-|

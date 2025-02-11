@@ -265,6 +265,12 @@ PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy o
 **_This reference value type contains more than 81 entries and is therefore truncated. See the reference-values repository for the complete list._**
 
 
+# PropertyType.1.0.0 DDMS Coverage
+
+| DDMS<br>(Domain Data Management Service) | Content Type Name<br>(If empty, the kind is only used by reference) |
+|---|---|
+| DDMS: [Reservoir DDMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/reservoir/home/-/blob/main/README.md), Version: DDMS Version 1.1<br>Description: _The data footprint declared by the Reservoir DDMS as capability._ | [Energistics RESQML](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-000-titlepage.html) _RESQML 2.0.1_: [resqml20.obj_PropertyKind](https://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-500-152-0-R-sv2010.html)<br>Energistics RESQML _RESQML 2.2_: resqml22.PropertyKind |
+
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
 
 
