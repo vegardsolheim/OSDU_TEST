@@ -507,7 +507,7 @@
     "kind": "reference-data--UnitQuantity:1.0.0",
     "Key": "UnitQuantity.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/UnitQuantity.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-02-03T15:32:30+00:00"
   },
   {
     "kind": "reference-data--UnitQuantity:1.0.0",
@@ -519,13 +519,13 @@
     "kind": "reference-data--PropertyType:1.0.0",
     "Key": "PropertyType.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/PropertyType.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-02-03T15:32:57+00:00"
   },
   {
     "kind": "reference-data--UnitOfMeasure:1.0.0",
     "Key": "UnitOfMeasure.1",
     "FileName": "ReferenceValues/Manifests/reference-data/OPEN/UnitOfMeasure.1.json",
-    "LastCommitDate": "2024-02-09T16:51:15+00:00"
+    "LastCommitDate": "2025-02-03T15:32:30+00:00"
   },
   {
     "kind": "reference-data--UnitOfMeasure:1.0.0",

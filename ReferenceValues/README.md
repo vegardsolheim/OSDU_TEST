@@ -15,8 +15,8 @@ of the schema.
 ### Resources Folder
 
 This location holds copies of non-OSDU governed reference values, e.g.,
-the [Energistics unit of Measure Standard](./Resources/Energistics/EnergisticsUoM.json). The governing authorities get
-their separate sub-folders.
+the [Energistics unit of Measure Standard](./Resources/Energistics/Energistics_Unit_of_Measure_Dictionary.json). 
+The governing authorities get their separate sub-folders.
 
 ### Authoring Folder (Workbook Sources)
 

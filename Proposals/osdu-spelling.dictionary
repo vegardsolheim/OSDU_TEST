@@ -1659,6 +1659,7 @@ callf
 callovian
 calmu
 calorific
+calory
 calpdc
 calpdx
 calpdy
@@ -2792,6 +2793,7 @@ crosscorrelation
 crossflow
 crossline
 crosslines
+crosslink
 crosslinked
 crosslinker
 crosslinkers
@@ -3421,6 +3423,7 @@ densgrad
 densgraderr
 densilog
 densitometer
+densometer
 denx
 depa
 depassivation
@@ -11831,8 +11834,10 @@ puls
 pulser
 pumo
 pumpd
+pumpdown
 pumpout
 pumpoutconductor
+pumpside
 pumpslugsweeppillspacer
 pupb
 pupgen
@@ -12799,6 +12804,7 @@ refl
 reflectance
 reflectivity
 refr
+refrac
 refri
 refrig
 refrozen
@@ -15377,6 +15383,7 @@ subsealevel
 subseries
 subsetname
 substage
+substages
 substituent
 substituents
 substroke
@@ -16205,6 +16212,7 @@ triibc
 trilinear
 trimc
 trimethylbenzene
+trimulfrac
 tripintodepth
 tripintodepthwith
 tripinwirelineondrillpipetodepth
