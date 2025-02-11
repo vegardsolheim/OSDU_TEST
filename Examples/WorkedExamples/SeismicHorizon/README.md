@@ -85,8 +85,8 @@ See part-2 of data flow in this diagram.
 and seismicBinGrid .
 - Geophysical Applications can store on the data lake : dataset—TabularData containing column of Values easy to describe in a ColumnBasedTable 
 structure. Easier to implement than ETP and RESQML exports. We need in this case to improve the usage of  the SeismicHorizon WPC schema 
-definition usage by adding to the manifest during Ingestion a columnBasedTable linked to this SeismicHorizonID and 
-use the Dataset—TabularData to refer the recordID of the csv or other raw data file . This is not breaking change, at all.
+definition usage by adding to the manifest during Ingestion a columnBasedTable linked to this SeismicHorizonID and use the Dataset—TabularData 
+to refer the recordID of the csv or other raw data file . This is not breaking change, at all.
 (The same mechanism could be used as well in the future for SeismicFault)
 - A specific Service called by a Earth Modeling Application could be used to create all necessary RESQML json entities and refer in the RESQML 
 Representations and Properties the URI of the dataset—TabularData structure (to do not replicate the Data values)
